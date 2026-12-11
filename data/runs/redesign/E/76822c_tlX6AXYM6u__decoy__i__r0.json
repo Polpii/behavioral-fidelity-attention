@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   620.0,
+   250.0
+  ],
+  [
+   620.0,
+   254.0
+  ],
+  [
+   330.0,
+   400.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   262.0,
+   325.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:42+00:00",
+ "seconds": 10.1,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   637.8,
+   266.1
+  ],
+  [
+   622.5,
+   257.1
+  ],
+  [
+   336.1,
+   411.0
+  ],
+  [
+   303.3,
+   304.3
+  ],
+  [
+   263.7,
+   328.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  263,
+  325
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows gray line rows; orange blob at upper right, no text readable yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1593,
+   "out_tok": 61
+  },
+  {
+   "observation": "Orange highlighted box at gaze shows blank peach fill, no readable text yet; target text unclear.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 254,
+   "belief_present": 50,
+   "fx": 637.8,
+   "fy": 266.1,
+   "in_tok": 1643,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange highlighted box under gaze is blank; no readable text yet, other areas blurred.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 622.5,
+   "fy": 257.1,
+   "in_tok": 1687,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows text lines reading 'break' and 'minutes' on left; target '25 minutes' not confirmed yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 336.1,
+   "fy": 411.0,
+   "in_tok": 1727,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows 'Work Interval' with '25 minutes' text just below, appears to match target.",
+   "decision": "fixate",
+   "x": 262,
+   "y": 325,
+   "belief_present": 70,
+   "fx": 303.3,
+   "fy": 304.3,
+   "in_tok": 1779,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows '25 minutes' in Work Interval field, matching the target text.",
+   "decision": "found",
+   "x": 263,
+   "y": 325,
+   "belief_present": 92,
+   "fx": 263.7,
+   "fy": 328.8,
+   "in_tok": 1822,
+   "out_tok": 60
+  }
+ ]
+}

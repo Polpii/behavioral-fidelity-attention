@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   130.0,
+   380.0
+  ],
+  [
+   100.0,
+   296.0
+  ],
+  [
+   70.0,
+   262.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:50+00:00",
+ "seconds": 6.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   129.3,
+   396.5
+  ],
+  [
+   99.4,
+   302.3
+  ],
+  [
+   63.2,
+   263.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  63,
+  263
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; peripheral text fragments on left like 'y' and 'S' near list items.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 65
+  },
+  {
+   "observation": "List items visible: February 4, 5, 6; Thursday, February 2 not yet seen; check above.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 296,
+   "belief_present": 60,
+   "fx": 129.3,
+   "fy": 396.5,
+   "in_tok": 1381,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Friday, February 3; Thursday, February 2 is just above, unverified.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 262,
+   "belief_present": 60,
+   "fx": 99.4,
+   "fy": 302.3,
+   "in_tok": 1424,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze at Thursday, February 2 label, text appears to read it clearly now.",
+   "decision": "found",
+   "x": 63,
+   "y": 263,
+   "belief_present": 95,
+   "fx": 63.2,
+   "fy": 263.6,
+   "in_tok": 1466,
+   "out_tok": 60
+  }
+ ]
+}

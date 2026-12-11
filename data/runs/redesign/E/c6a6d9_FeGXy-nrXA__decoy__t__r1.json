@@ -1,0 +1,317 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0ebc10",
+  "patience": 14,
+  "speed": -0.14,
+  "hasty": 0.311,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   150.0,
+   420.0
+  ],
+  [
+   150.0,
+   395.0
+  ],
+  [
+   150.0,
+   370.0
+  ],
+  [
+   120.0,
+   340.0
+  ],
+  [
+   100.0,
+   240.0
+  ],
+  [
+   480.0,
+   150.0
+  ],
+  [
+   680.0,
+   620.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   200.0,
+   790.0
+  ],
+  [
+   300.0,
+   790.0
+  ],
+  [
+   120.0,
+   800.0
+  ],
+  [
+   120.0,
+   780.0
+  ],
+  [
+   100.0,
+   870.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:24:07+00:00",
+ "seconds": 30.7,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   157.7,
+   435.7
+  ],
+  [
+   156.5,
+   393.5
+  ],
+  [
+   151.9,
+   368.7
+  ],
+  [
+   123.0,
+   340.7
+  ],
+  [
+   88.8,
+   234.0
+  ],
+  [
+   504.9,
+   160.6
+  ],
+  [
+   638.2,
+   645.0
+  ],
+  [
+   280.3,
+   614.3
+  ],
+  [
+   604.4,
+   211.7
+  ],
+  [
+   246.0,
+   580.6
+  ],
+  [
+   313.3,
+   805.5
+  ],
+  [
+   127.2,
+   801.8
+  ],
+  [
+   123.5,
+   778.1
+  ],
+  [
+   98.8,
+   882.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  67,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows people photo; magenta blob left, no readable text yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1889,
+   "out_tok": 61
+  },
+  {
+   "observation": "Magenta menu at left shows readable items but not yet 'How Do I?'; check the rest of list",
+   "decision": "fixate",
+   "x": 150,
+   "y": 395,
+   "belief_present": 40,
+   "fx": 157.7,
+   "fy": 435.7,
+   "in_tok": 1939,
+   "out_tok": 71
+  },
+  {
+   "observation": "Magenta menu shows items like Graduate Programs, Residencies; 'How Do I?' not seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 370,
+   "belief_present": 55,
+   "fx": 156.5,
+   "fy": 393.5,
+   "in_tok": 1981,
+   "out_tok": 71
+  },
+  {
+   "observation": "Magenta menu items read; first item near top partly hidden, possibly 'How Do I?' above",
+   "decision": "fixate",
+   "x": 120,
+   "y": 340,
+   "belief_present": 45,
+   "fx": 151.9,
+   "fy": 368.7,
+   "in_tok": 2028,
+   "out_tok": 70
+  },
+  {
+   "observation": "Magenta menu top item partly hidden under gaze; 'Join Us' text above, no clear 'How Do I?' yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 240,
+   "belief_present": 55,
+   "fx": 123.0,
+   "fy": 340.7,
+   "in_tok": 2069,
+   "out_tok": 76
+  },
+  {
+   "observation": "Top-left shows Innovation banner; magenta menu below has been read without 'How Do I?'. Need to check other areas.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 88.8,
+   "fy": 234.0,
+   "in_tok": 2121,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current view shows innovation banner with finalists photo; no readable 'How Do I?' here; right side blurred.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 504.9,
+   "fy": 160.6,
+   "in_tok": 2171,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows laptop photo at right; no readable 'How Do I?' here; bottom area blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 638.2,
+   "fy": 645.0,
+   "in_tok": 2217,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows Apply Today graduation photo; no readable How Do I? here, bottom blurred.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 280.3,
+   "fy": 614.3,
+   "in_tok": 2261,
+   "out_tok": 72
+  },
+  {
+   "observation": "Searched most areas; no readable 'How Do I?' yet. Bottom-left and bottom blue area unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 604.4,
+   "fy": 211.7,
+   "in_tok": 2304,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom blue area and bottom-left unchecked; blurred, no readable text there yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 246.0,
+   "fy": 580.6,
+   "in_tok": 2353,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on bottom photo; bottom-left blue area still unchecked, blurred; no How Do I? seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 313.3,
+   "fy": 805.5,
+   "in_tok": 2393,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom-left blue Research menu is near gaze but its items read without How Do I?; check its top area.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 127.2,
+   "fy": 801.8,
+   "in_tok": 2444,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left blue Research menu read; its last item near y=872 unchecked, blurred.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 870,
+   "belief_present": 40,
+   "fx": 123.5,
+   "fy": 778.1,
+   "in_tok": 2487,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Research menu; 'How Do I?' appears at left bottom in red circle, readable item near y=871.",
+   "decision": "found",
+   "x": 67,
+   "y": 871,
+   "belief_present": 85,
+   "fx": 98.8,
+   "fy": 882.5,
+   "in_tok": 2528,
+   "out_tok": 70
+  }
+ ]
+}

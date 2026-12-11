@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "35bd1e_8eeeGA-SNs__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "104fea",
+  "patience": 12,
+  "speed": -0.212,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   515.0
+  ],
+  [
+   600.0,
+   515.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:35+00:00",
+ "seconds": 8.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   586.6,
+   523.3
+  ],
+  [
+   600.9,
+   517.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  600,
+  517
+ ],
+ "steps": [
+  {
+   "observation": "Blurred center shows Translate this page and a partial orange button below, possibly language selector.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 515,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2336,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows Select Language dropdown near center; text readable but target not yet confirmed as the labelled element.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 515,
+   "belief_present": 60,
+   "fx": 586.6,
+   "fy": 523.3,
+   "in_tok": 2387,
+   "out_tok": 69
+  },
+  {
+   "observation": "Select Language dropdown visible within gaze circle, text readable, matches target label",
+   "decision": "found",
+   "x": 600,
+   "y": 517,
+   "belief_present": 95,
+   "fx": 600.9,
+   "fy": 517.3,
+   "in_tok": 2432,
+   "out_tok": 57
+  }
+ ]
+}

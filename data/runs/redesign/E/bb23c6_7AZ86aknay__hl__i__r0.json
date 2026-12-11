@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "bb23c6_7AZ86aknay__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   620.0
+  ],
+  [
+   240.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:14+00:00",
+ "seconds": 5.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   160.0,
+   679.9
+  ],
+  [
+   243.2,
+   541.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  243,
+  576
+ ],
+ "steps": [
+  {
+   "observation": "Blurred poster with central title text; no button visible yet in periphery.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1351,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom area shows navigation icons; no ticket button visible; poster spans screen.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 160.0,
+   "fy": 679.9,
+   "in_tok": 1396,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current fixation shows TICKETS button in the red circle, matching target text",
+   "decision": "found",
+   "x": 243,
+   "y": 576,
+   "belief_present": 92,
+   "fx": 243.2,
+   "fy": 541.8,
+   "in_tok": 1434,
+   "out_tok": 60
+  }
+ ]
+}

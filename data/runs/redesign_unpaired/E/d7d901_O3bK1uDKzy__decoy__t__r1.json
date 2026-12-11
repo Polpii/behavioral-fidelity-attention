@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   620.0,
+   470.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   770.0,
+   280.0
+  ],
+  [
+   790.0,
+   270.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:57:37+00:00",
+ "seconds": 13.0,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   616.0,
+   474.3
+  ],
+  [
+   698.8,
+   314.5
+  ],
+  [
+   773.9,
+   281.1
+  ],
+  [
+   791.9,
+   266.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  791,
+  266
+ ],
+ "steps": [
+  {
+   "observation": "Centre shows blurred text fragments; a nav-like list at right with Popular, Understand, Trouble.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2272,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange link list near centre; text unreadable at periphery; target not yet seen, likely in header or nav area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 616.0,
+   "fy": 474.3,
+   "in_tok": 2330,
+   "out_tok": 74
+  },
+  {
+   "observation": "Orange box top-right shows 'My' and 'Ener...' text; likely the target label is there.",
+   "decision": "fixate",
+   "x": 770,
+   "y": 280,
+   "belief_present": 70,
+   "fx": 698.8,
+   "fy": 314.5,
+   "in_tok": 2375,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows 'Energy Solutions for My Busine...' in orange box; text partly readable, matches target.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 270,
+   "belief_present": 85,
+   "fx": 773.9,
+   "fy": 281.1,
+   "in_tok": 2416,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows orange box reading 'Energy Solutions for My Business', matching target text.",
+   "decision": "found",
+   "x": 791,
+   "y": 266,
+   "belief_present": 92,
+   "fx": 791.9,
+   "fy": 266.7,
+   "in_tok": 2464,
+   "out_tok": 63
+  }
+ ]
+}

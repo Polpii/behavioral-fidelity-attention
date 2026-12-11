@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   560.0,
+   520.0
+  ],
+  [
+   800.0,
+   520.0
+  ],
+  [
+   900.0,
+   700.0
+  ],
+  [
+   1220.0,
+   590.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:59+00:00",
+ "seconds": 14.1,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   566.3,
+   512.3
+  ],
+  [
+   826.8,
+   511.6
+  ],
+  [
+   939.2,
+   702.5
+  ],
+  [
+   1197.7,
+   636.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1197,
+  636
+ ],
+ "steps": [
+  {
+   "observation": "Center shows dark area between two white-bordered boxes; need to check the left and right boxes.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2636,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left box shows hooded figure portrait; text unreadable in periphery; need to check right box.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 566.3,
+   "fy": 512.3,
+   "in_tok": 2688,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right box shows group photo of two women; text not readable in periphery; check lower region.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 826.8,
+   "fy": 511.6,
+   "in_tok": 2728,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on Thunder Force poster; no Vault label visible; other regions unexplored, e.g. the right beige panel.",
+   "decision": "fixate",
+   "x": 1220,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 939.2,
+   "fy": 702.5,
+   "in_tok": 2764,
+   "out_tok": 76
+  },
+  {
+   "observation": "The Vault poster is under my gaze, label readable in the sharp region.",
+   "decision": "found",
+   "x": 1197,
+   "y": 636,
+   "belief_present": 97,
+   "fx": 1197.7,
+   "fy": 636.1,
+   "in_tok": 2816,
+   "out_tok": 56
+  }
+ ]
+}

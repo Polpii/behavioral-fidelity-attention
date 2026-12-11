@@ -1,0 +1,130 @@
+{
+ "agent": "C",
+ "task_id": "fc7118_OzqrO0fcUJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:21+00:00",
+ "seconds": 41.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   160.0,
+   500.0
+  ],
+  [
+   300.0,
+   90.0
+  ],
+  [
+   390.0,
+   48.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   340.0,
+   600.0
+  ],
+  [
+   370.0,
+   500.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  370,
+  500
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with image card and blue button; no clear Options text visible yet",
+   "decision": "fixate",
+   "x": 160,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1223,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred print dialog; blue Print button center, no Options text clear yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 160.0,
+   "fy": 500.0,
+   "in_tok": 1270,
+   "out_tok": 58
+  },
+  {
+   "observation": "Top-right area shows gear icon and plus sign; no Options text visible in sharp view yet",
+   "decision": "fixate",
+   "x": 390,
+   "y": 48,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 90.0,
+   "in_tok": 1304,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-right shows gear and plus icons; Options label not seen; check lower settings area",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 390.0,
+   "fy": 48.0,
+   "in_tok": 1344,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view blurred; lower settings area blurred with labels, no Options text sharp yet",
+   "decision": "fixate",
+   "x": 340,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 560.0,
+   "in_tok": 1381,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows Options tab at right of Print button, blurred; target label likely there",
+   "decision": "fixate",
+   "x": 370,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 340.0,
+   "fy": 600.0,
+   "in_tok": 1419,
+   "out_tok": 59
+  },
+  {
+   "observation": "Options tab sits right of Print button at current gaze; its text appears sharp under the red circle matching target label.",
+   "decision": "found",
+   "x": 370,
+   "y": 500,
+   "belief_present": 92,
+   "fx": 370.0,
+   "fy": 500.0,
+   "in_tok": 1454,
+   "out_tok": 71
+  }
+ ]
+}

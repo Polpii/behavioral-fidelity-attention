@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   150.0
+  ],
+  [
+   120.0,
+   40.0
+  ],
+  [
+   200.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:32+00:00",
+ "seconds": 8.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   173.3,
+   155.0
+  ],
+  [
+   97.6,
+   51.0
+  ],
+  [
+   205.7,
+   51.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  235,
+  50
+ ],
+ "steps": [
+  {
+   "observation": "Central area blank white; peripheral blur shows bands of texture, no readable text yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on headline text about Hawks; nearby text unreadable, date visible; target CSN not seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 173.3,
+   "fy": 155.0,
+   "in_tok": 1373,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows NBC Sports logo top bar; CSN label not visible yet, check nearby top-right area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 97.6,
+   "fy": 51.0,
+   "in_tok": 1420,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on top bar; CSN logo is sharp inside circle at top-right of header.",
+   "decision": "found",
+   "x": 235,
+   "y": 50,
+   "belief_present": 95,
+   "fx": 205.7,
+   "fy": 51.8,
+   "in_tok": 1468,
+   "out_tok": 67
+  }
+ ]
+}

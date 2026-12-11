@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "2c9c76_6ecWykuqSJ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   700.0,
+   120.0
+  ],
+  [
+   655.0,
+   110.0
+  ],
+  [
+   600.0,
+   160.0
+  ],
+  [
+   655.0,
+   207.0
+  ],
+  [
+   651.0,
+   282.0
+  ],
+  [
+   640.0,
+   355.0
+  ],
+  [
+   637.0,
+   466.0
+  ],
+  [
+   620.0,
+   540.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:40:17+00:00",
+ "seconds": 15.8,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   744.9,
+   123.6
+  ],
+  [
+   646.5,
+   113.9
+  ],
+  [
+   601.6,
+   157.0
+  ],
+  [
+   651.1,
+   199.6
+  ],
+  [
+   654.2,
+   291.3
+  ],
+  [
+   637.0,
+   354.2
+  ],
+  [
+   632.2,
+   448.6
+  ],
+  [
+   602.7,
+   546.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  651,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google logo at centre; periphery shows large light areas, no clear Settings label yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1686,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-right toolbar shows icons; a partly visible label near left looks like 'ons' (Settings?) at x~655.",
+   "decision": "fixate",
+   "x": 655,
+   "y": 110,
+   "belief_present": 55,
+   "fx": 744.9,
+   "fy": 123.6,
+   "in_tok": 1741,
+   "out_tok": 79
+  },
+  {
+   "observation": "Toolbar shows actions, favorites, historic tabs; a faint label near left of toolbar, still unclear.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 646.5,
+   "fy": 113.9,
+   "in_tok": 1791,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows Close all tabs and Hide tabs menu items; no Settings label yet readable.",
+   "decision": "fixate",
+   "x": 655,
+   "y": 207,
+   "belief_present": 55,
+   "fx": 601.6,
+   "fy": 157.0,
+   "in_tok": 1838,
+   "out_tok": 66
+  },
+  {
+   "observation": "Menu items Close all tabs, Hide tabs, Downloads visible; Settings not yet seen.",
+   "decision": "fixate",
+   "x": 651,
+   "y": 282,
+   "belief_present": 45,
+   "fx": 651.1,
+   "fy": 199.6,
+   "in_tok": 1880,
+   "out_tok": 68
+  },
+  {
+   "observation": "Menu lists Close all tabs, Hide tabs, Downloads, Sync favorites, Import favorites, Themes; no Settings yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 355,
+   "belief_present": 45,
+   "fx": 654.2,
+   "fy": 291.3,
+   "in_tok": 1924,
+   "out_tok": 82
+  },
+  {
+   "observation": "Menu continues below Tiles; blurred item near y~466 at bottom of menu may be Settings, needs check.",
+   "decision": "fixate",
+   "x": 637,
+   "y": 466,
+   "belief_present": 60,
+   "fx": 637.0,
+   "fy": 354.2,
+   "in_tok": 1982,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom of menu shows a faded item near y~542 that may be Settings; needs closer check.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 540,
+   "belief_present": 70,
+   "fx": 632.2,
+   "fy": 448.6,
+   "in_tok": 2029,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Remove ads and Settings items near bottom of menu; Settings label appears at y~541 but needs confirmation.",
+   "decision": "found",
+   "x": 651,
+   "y": 541,
+   "belief_present": 92,
+   "fx": 602.7,
+   "fy": 546.2,
+   "in_tok": 2070,
+   "out_tok": 76
+  }
+ ]
+}

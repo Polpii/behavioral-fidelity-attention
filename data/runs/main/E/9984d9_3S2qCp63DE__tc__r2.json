@@ -1,0 +1,564 @@
+{
+ "agent": "E",
+ "task_id": "9984d9_3S2qCp63DE",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a021c0",
+  "patience": 17,
+  "speed": -0.026,
+  "hasty": 0.065,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   427.0,
+   333.0
+  ],
+  [
+   426.0,
+   130.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   560.0,
+   470.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   500.0,
+   165.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   760.0,
+   200.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   120.0,
+   230.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   400.0,
+   540.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   300.0,
+   160.0
+  ],
+  [
+   400.0,
+   147.0
+  ],
+  [
+   600.0,
+   135.0
+  ],
+  [
+   560.0,
+   135.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   700.0,
+   390.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:43:44+00:00",
+ "seconds": 49.4,
+ "W": 854,
+ "H": 667,
+ "fixations": [
+  [
+   427.0,
+   333.5
+  ],
+  [
+   427.0,
+   333.0
+  ],
+  [
+   455.8,
+   145.8
+  ],
+  [
+   82.0,
+   575.0
+  ],
+  [
+   299.9,
+   569.8
+  ],
+  [
+   546.0,
+   503.3
+  ],
+  [
+   684.1,
+   640.1
+  ],
+  [
+   323.3,
+   270.7
+  ],
+  [
+   144.8,
+   124.0
+  ],
+  [
+   502.9,
+   235.8
+  ],
+  [
+   645.1,
+   391.5
+  ],
+  [
+   761.3,
+   221.7
+  ],
+  [
+   704.1,
+   572.9
+  ],
+  [
+   322.0,
+   438.4
+  ],
+  [
+   163.6,
+   316.1
+  ],
+  [
+   58.7,
+   162.1
+  ],
+  [
+   116.7,
+   318.5
+  ],
+  [
+   111.8,
+   237.4
+  ],
+  [
+   180.1,
+   483.9
+  ],
+  [
+   398.7,
+   521.4
+  ],
+  [
+   302.1,
+   401.6
+  ],
+  [
+   309.0,
+   147.6
+  ],
+  [
+   371.0,
+   135.4
+  ],
+  [
+   610.6,
+   151.8
+  ],
+  [
+   559.9,
+   128.6
+  ],
+  [
+   728.6,
+   396.7
+  ],
+  [
+   702.4,
+   309.7
+  ],
+  [
+   703.0,
+   396.1
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  703,
+  396
+ ],
+ "steps": [
+  {
+   "observation": "Blue blurred banner with 'cess diagnostic' text; target not yet readable; periphery shows white areas.",
+   "decision": "fixate",
+   "x": 427,
+   "y": 333,
+   "belief_present": 50,
+   "fx": 427.0,
+   "fy": 333.5,
+   "in_tok": 1668,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blue banner dominates centre; white background areas surround it, target text not visible yet.",
+   "decision": "fixate",
+   "x": 426,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 427.0,
+   "fy": 333.0,
+   "in_tok": 1728,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows Private Commit and System labels; no Exodus text visible; blue banner below.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 455.8,
+   "fy": 145.8,
+   "in_tok": 1765,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fovea shows empty white area bottom-left; no Exodus text seen yet, scanning other regions.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 82.0,
+   "fy": 575.0,
+   "in_tok": 1805,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current fovea shows empty white area near bottom center; no Exodus text visible yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 299.9,
+   "fy": 569.8,
+   "in_tok": 1850,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current fovea shows empty white area lower right; no Exodus text visible; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 546.0,
+   "fy": 503.3,
+   "in_tok": 1888,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-right toolbar visible; no Exodus text seen; upper-left and right areas unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 684.1,
+   "fy": 640.1,
+   "in_tok": 1931,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blue banner with diagnostic text in centre; target not readable; unexplored upper-left and right areas remain.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 55,
+   "fx": 323.3,
+   "fy": 270.7,
+   "in_tok": 1976,
+   "out_tok": 70
+  },
+  {
+   "observation": "Upper-left toolbar area visible; no Exodus text seen; right side and table rows unexplored.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 165,
+   "belief_present": 35,
+   "fx": 144.8,
+   "fy": 124.0,
+   "in_tok": 2022,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fovea shows white dialog area; no Exodus text readable; right side unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 502.9,
+   "fy": 235.8,
+   "in_tok": 2065,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fovea on No button; no Exodus text here. Right side and table rows unexplored.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 645.1,
+   "fy": 391.5,
+   "in_tok": 2104,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fovea on empty right area; no Exodus text; unexplored table rows and right side remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 761.3,
+   "fy": 221.7,
+   "in_tok": 2143,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fovea on empty bottom-right area; target not seen; left-middle and table rows unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 704.1,
+   "fy": 572.9,
+   "in_tok": 2184,
+   "out_tok": 67
+  },
+  {
+   "observation": "Fovea on empty area in dialog bottom-left; left-middle and table rows still unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 322.0,
+   "fy": 438.4,
+   "in_tok": 2227,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fovea on the dialog's left area; no Exodus text. Left-middle and table rows remain unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 163.6,
+   "fy": 316.1,
+   "in_tok": 2269,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on process list header area; table rows and left-middle still unread, no Exodus text seen.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 58.7,
+   "fy": 162.1,
+   "in_tok": 2316,
+   "out_tok": 70
+  },
+  {
+   "observation": "Left-middle area inside red circle shows blank white; table rows and lower-left still unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 116.7,
+   "fy": 318.5,
+   "in_tok": 2357,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left-middle area blank; table rows and lower-left still unchecked, no Exodus text seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 111.8,
+   "fy": 237.4,
+   "in_tok": 2398,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fovea shows blank white area lower-left; no Exodus text; unexplored regions remain in table rows.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 540,
+   "belief_present": 30,
+   "fx": 180.1,
+   "fy": 483.9,
+   "in_tok": 2440,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current fovea on empty white area; target text not seen; table rows and lower-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 398.7,
+   "fy": 521.4,
+   "in_tok": 2486,
+   "out_tok": 64
+  },
+  {
+   "observation": "Dialog and bottom-right explored; no Exodus text seen; table rows around y=135-165 mostly unread.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 302.1,
+   "fy": 401.6,
+   "in_tok": 2526,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on process row area; table rows and header mostly unread, no Exodus text seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 147,
+   "belief_present": 35,
+   "fx": 309.0,
+   "fy": 147.6,
+   "in_tok": 2574,
+   "out_tok": 65
+  },
+  {
+   "observation": "Process table header and row mostly read; no Exodus text seen. Right table header area near Working column unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 135,
+   "belief_present": 25,
+   "fx": 371.0,
+   "fy": 135.4,
+   "in_tok": 2615,
+   "out_tok": 68
+  },
+  {
+   "observation": "Process table header and row read; right table header near Working Set unchecked; no Exodus text seen.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 135,
+   "belief_present": 25,
+   "fx": 610.6,
+   "fy": 151.8,
+   "in_tok": 2659,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fovea on Working Set header; no Exodus text seen; most of the screen has been checked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 559.9,
+   "fy": 128.6,
+   "in_tok": 2699,
+   "out_tok": 65
+  },
+  {
+   "observation": "Most of screen checked; no Exodus text seen; remaining unchecked area is the right-middle region near the dialog.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 728.6,
+   "fy": 396.7,
+   "in_tok": 2740,
+   "out_tok": 72
+  },
+  {
+   "observation": "Most of screen checked; right-middle near dialog remains; no Exodus text seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 390,
+   "belief_present": 30,
+   "fx": 702.4,
+   "fy": 309.7,
+   "in_tok": 2788,
+   "out_tok": 64
+  },
+  {
+   "observation": "Most of the screen has been checked; no Exodus text seen anywhere.",
+   "decision": "absent",
+   "x": 703,
+   "y": 396,
+   "belief_present": 8,
+   "fx": 703.0,
+   "fy": 396.1,
+   "in_tok": 2828,
+   "out_tok": 222
+  }
+ ]
+}

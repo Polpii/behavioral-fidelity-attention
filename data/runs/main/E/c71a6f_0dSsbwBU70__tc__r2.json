@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "c71a6f_0dSsbwBU70",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "104fea",
+  "patience": 12,
+  "speed": -0.212,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   780.0,
+   560.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1060.0,
+   120.0
+  ],
+  [
+   610.0,
+   250.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   640.0,
+   30.0
+  ],
+  [
+   680.0,
+   24.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:41:09+00:00",
+ "seconds": 22.7,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   366.6,
+   526.0
+  ],
+  [
+   291.5,
+   452.4
+  ],
+  [
+   849.9,
+   555.9
+  ],
+  [
+   924.7,
+   196.9
+  ],
+  [
+   1053.5,
+   144.8
+  ],
+  [
+   614.0,
+   252.6
+  ],
+  [
+   289.1,
+   106.4
+  ],
+  [
+   609.3,
+   13.7
+  ],
+  [
+   683.5,
+   23.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  684,
+  24
+ ],
+ "steps": [
+  {
+   "observation": "Central sharp area shows a person in grey shirt and a white railing; no clear Search button visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1955,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp area shows food photo with flowers; no Search label visible yet, text near top-left unclear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 366.6,
+   "fy": 526.0,
+   "in_tok": 2011,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows Familiar hosts label; no Search button seen yet nearby.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 291.5,
+   "fy": 452.4,
+   "in_tok": 2054,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on live thumbnail; no Search label visible; top area and right side unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 849.9,
+   "fy": 555.9,
+   "in_tok": 2092,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on person in plaid shirt; top-right and right side unchecked, no Search label seen.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 924.7,
+   "fy": 196.9,
+   "in_tok": 2131,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on top-right thumbnail; no Search label visible; a faint label sits near the centre-left video overlay.",
+   "decision": "fixate",
+   "x": 610,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 1053.5,
+   "fy": 144.8,
+   "in_tok": 2175,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on centre video; Watch LIVE visible, no Search label; top-left and bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 614.0,
+   "fy": 252.6,
+   "in_tok": 2223,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top-left video header; username visible, no Search label seen nearby yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 30,
+   "belief_present": 40,
+   "fx": 289.1,
+   "fy": 106.4,
+   "in_tok": 2271,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at top centre; a search bar with magnifier icon sits just left of the red plus area.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 24,
+   "belief_present": 60,
+   "fx": 609.3,
+   "fy": 13.7,
+   "in_tok": 2308,
+   "out_tok": 65
+  },
+  {
+   "observation": "Magnifier search button sits sharp under gaze at top centre of the search bar.",
+   "decision": "found",
+   "x": 684,
+   "y": 24,
+   "belief_present": 85,
+   "fx": 683.5,
+   "fy": 23.5,
+   "in_tok": 2349,
+   "out_tok": 230
+  }
+ ]
+}

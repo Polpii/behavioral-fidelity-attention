@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "b66ff3_7fPZHPr-gk__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4e7346",
+  "patience": 24,
+  "speed": 0.063,
+  "hasty": 0.025,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   280.0
+  ],
+  [
+   470.0,
+   260.0
+  ],
+  [
+   250.0,
+   560.0
+  ],
+  [
+   620.0,
+   560.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   180.0,
+   150.0
+  ],
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   1000.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:46:37+00:00",
+ "seconds": 25.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   328.5,
+   251.6
+  ],
+  [
+   460.2,
+   254.3
+  ],
+  [
+   239.6,
+   568.2
+  ],
+  [
+   606.0,
+   536.9
+  ],
+  [
+   413.3,
+   300.4
+  ],
+  [
+   219.2,
+   150.6
+  ],
+  [
+   866.9,
+   162.5
+  ],
+  [
+   1005.2,
+   58.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1040,
+  57
+ ],
+ "steps": [
+  {
+   "observation": "Central menu area with small text; target is a blue button labeled TUTORIALS, not yet seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2346,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred blue button-like panels near top-left; text unreadable in periphery, no TUTORIALS label seen yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 328.5,
+   "fy": 251.6,
+   "in_tok": 2401,
+   "out_tok": 74
+  },
+  {
+   "observation": "Featured area with LibreOffice thumbnail; no TUTORIALS label visible yet, left panels blurred.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 460.2,
+   "fy": 254.3,
+   "in_tok": 2451,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on download breadcrumb links; no TUTORIALS button readable here, nearby text is Audio CD links.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 239.6,
+   "fy": 568.2,
+   "in_tok": 2499,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on menu links; no TUTORIALS button readable here, periphery shows blue bars",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 606.0,
+   "fy": 536.9,
+   "in_tok": 2548,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on featured area; no TUTORIALS button seen yet, navigation bar areas unchecked",
+   "decision": "fixate",
+   "x": 180,
+   "y": 150,
+   "belief_present": 55,
+   "fx": 413.3,
+   "fy": 300.4,
+   "in_tok": 2589,
+   "out_tok": 68
+  },
+  {
+   "observation": "Search box area sharp; no TUTORIALS button visible here, navigation bar unchecked on right side",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 219.2,
+   "fy": 150.6,
+   "in_tok": 2633,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on top-right area; blue header bar unchecked, no TUTORIALS label readable yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 866.9,
+   "fy": 162.5,
+   "in_tok": 2676,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on nav bar; TUTORIALS button appears in sharp circle at right, label partly visible",
+   "decision": "found",
+   "x": 1040,
+   "y": 57,
+   "belief_present": 92,
+   "fx": 1005.2,
+   "fy": 58.6,
+   "in_tok": 2720,
+   "out_tok": 67
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "0be8eb_pmCwX1NKna",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:13:06+00:00",
+ "seconds": 5.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   100.0,
+   470.0
+  ],
+  [
+   200.0,
+   640.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with text lines; gray button-like shapes not clearly readable yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1244,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred text lines; no OK button clearly visible yet; lower area unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1295,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp text about release notes; no OK button visible here; lower area unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 50,
+   "fx": 100.0,
+   "fy": 470.0,
+   "in_tok": 1333,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze near bottom; OK button visible in red circle at bottom dialog, matching target gray button.",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 640.0,
+   "in_tok": 1369,
+   "out_tok": 65
+  }
+ ]
+}

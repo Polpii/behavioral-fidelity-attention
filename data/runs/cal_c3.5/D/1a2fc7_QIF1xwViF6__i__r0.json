@@ -1,0 +1,164 @@
+{
+ "agent": "D",
+ "task_id": "1a2fc7_QIF1xwViF6",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:53:00+00:00",
+ "seconds": 15.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   206.0,
+   240.0
+  ],
+  [
+   206.0,
+   240.0
+  ],
+  [
+   206.0,
+   180.0
+  ],
+  [
+   206.0,
+   110.0
+  ],
+  [
+   206.0,
+   60.0
+  ],
+  [
+   120.0,
+   200.0
+  ],
+  [
+   80.0,
+   247.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  80,
+  247
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred menu items; 'Policy' and 'King' text nearby, no clear target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1250,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows 'Policy' text nearby; 'User Agreement' likely in a row above or below.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 300.0,
+   "in_tok": 1308,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at center shows blurred menu rows; 'Policy' text nearby, target not yet seen clearly",
+   "decision": "fixate",
+   "x": 206,
+   "y": 240,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 240.0,
+   "in_tok": 1351,
+   "out_tok": 75
+  },
+  {
+   "observation": "Blurred menu rows; Policy text left of center, target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 240.0,
+   "in_tok": 1397,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at center shows blurred rows; no sharp User Agreement text seen yet; unchecked area above.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 110,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 180.0,
+   "in_tok": 1434,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows blank area near top; rows above unchecked, text 'ack' blurred left.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 110.0,
+   "in_tok": 1480,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top bar with icons and red circle; rows above fixed points remain unchecked, text blurred.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1522,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows Privacy Policy sharp; row at y=246 labeled Agreement blurred, target not confirmed.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 247,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 200.0,
+   "in_tok": 1563,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows User Agreement text sharply inside red circle, matching target exactly.",
+   "decision": "found",
+   "x": 80,
+   "y": 247,
+   "belief_present": 95,
+   "fx": 80.0,
+   "fy": 247.0,
+   "in_tok": 1613,
+   "out_tok": 61
+  }
+ ]
+}

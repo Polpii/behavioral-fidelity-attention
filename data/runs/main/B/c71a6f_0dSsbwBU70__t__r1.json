@@ -1,0 +1,160 @@
+{
+ "agent": "B",
+ "task_id": "c71a6f_0dSsbwBU70",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:43:24+00:00",
+ "seconds": 31.2,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   1100.0,
+   60.0
+  ],
+  [
+   200.0,
+   25.0
+  ],
+  [
+   1040.0,
+   20.0
+  ],
+  [
+   880.0,
+   20.0
+  ],
+  [
+   700.0,
+   20.0
+  ],
+  [
+   685.0,
+   23.0
+  ],
+  [
+   640.0,
+   23.0
+  ],
+  [
+   510.0,
+   23.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  510,
+  23
+ ],
+ "steps": [
+  {
+   "observation": "Blurred video page with Watch Live button; no Search label visible near gaze.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1763,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred top bar with icons; search icon not clearly visible yet; left sidebar unreadable.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 25,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 60.0,
+   "in_tok": 1764,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred page; top bar has logo and a plus icon, no clear Search element yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 20,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 25.0,
+   "in_tok": 1763,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top-right icons visible; no element labelled Search seen yet, center area blurred.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 20,
+   "belief_present": 30,
+   "fx": 1040.0,
+   "fy": 20.0,
+   "in_tok": 1764,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred UI; top bar has plus icon, home icon, viewer count; no clear Search label seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 20,
+   "belief_present": 40,
+   "fx": 880.0,
+   "fy": 20.0,
+   "in_tok": 1763,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred search icon field at top centre; gaze near it, target not yet clear",
+   "decision": "fixate",
+   "x": 685,
+   "y": 23,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 20.0,
+   "in_tok": 1763,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred top bar with search icon at gaze point; target label unclear, search field left of icon",
+   "decision": "fixate",
+   "x": 640,
+   "y": 23,
+   "belief_present": 55,
+   "fx": 685.0,
+   "fy": 23.0,
+   "in_tok": 1763,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top search bar visible; placeholder text near x=510 is blurred, need to check it",
+   "decision": "fixate",
+   "x": 510,
+   "y": 23,
+   "belief_present": 70,
+   "fx": 640.0,
+   "fy": 23.0,
+   "in_tok": 1763,
+   "out_tok": 247
+  },
+  {
+   "observation": "Search field at top center is sharp; placeholder reads Search under gaze.",
+   "decision": "found",
+   "x": 510,
+   "y": 23,
+   "belief_present": 90,
+   "fx": 510.0,
+   "fy": 23.0,
+   "in_tok": 1763,
+   "out_tok": 56
+  }
+ ]
+}

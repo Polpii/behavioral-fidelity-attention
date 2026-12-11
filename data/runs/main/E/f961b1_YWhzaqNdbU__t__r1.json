@@ -1,0 +1,431 @@
+{
+ "agent": "E",
+ "task_id": "f961b1_YWhzaqNdbU",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   640.0,
+   410.0
+  ],
+  [
+   640.0,
+   330.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   692.0,
+   640.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   600.0,
+   700.0
+  ],
+  [
+   470.0,
+   250.0
+  ],
+  [
+   700.0,
+   540.0
+  ],
+  [
+   1000.0,
+   430.0
+  ],
+  [
+   920.0,
+   300.0
+  ],
+  [
+   920.0,
+   445.0
+  ],
+  [
+   920.0,
+   580.0
+  ],
+  [
+   922.0,
+   690.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   870.0,
+   508.0
+  ],
+  [
+   470.0,
+   780.0
+  ],
+  [
+   537.0,
+   845.0
+  ],
+  [
+   470.0,
+   880.0
+  ],
+  [
+   400.0,
+   880.0
+  ],
+  [
+   420.0,
+   860.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:22:24+00:00",
+ "seconds": 55.9,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   647.6,
+   416.9
+  ],
+  [
+   634.6,
+   329.1
+  ],
+  [
+   692.7,
+   487.8
+  ],
+  [
+   705.8,
+   612.0
+  ],
+  [
+   432.8,
+   631.8
+  ],
+  [
+   604.1,
+   678.6
+  ],
+  [
+   502.6,
+   311.4
+  ],
+  [
+   760.8,
+   516.5
+  ],
+  [
+   1016.1,
+   427.3
+  ],
+  [
+   916.0,
+   274.9
+  ],
+  [
+   921.1,
+   440.3
+  ],
+  [
+   922.6,
+   598.5
+  ],
+  [
+   922.1,
+   686.7
+  ],
+  [
+   981.7,
+   515.9
+  ],
+  [
+   877.0,
+   504.4
+  ],
+  [
+   537.3,
+   845.9
+  ],
+  [
+   537.0,
+   845.2
+  ],
+  [
+   466.7,
+   879.2
+  ],
+  [
+   388.7,
+   888.1
+  ],
+  [
+   413.7,
+   864.6
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  413,
+  864
+ ],
+ "steps": [
+  {
+   "observation": "Center shows links 'Reference' and 'Development, Site Prom...' partially visible; target not yet read.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 410,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2529,
+   "out_tok": 69
+  },
+  {
+   "observation": "Center shows links like 'Commands Reference' and 'Web Development'; no 'Results' yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 647.6,
+   "fy": 416.9,
+   "in_tok": 2587,
+   "out_tok": 67
+  },
+  {
+   "observation": "Central text about CGI/Perl; links Commands Reference and Web Development seen; no Results yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 634.6,
+   "fy": 329.1,
+   "in_tok": 2630,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows Web Development and Technical Reviews links; no Results yet, need other areas.",
+   "decision": "fixate",
+   "x": 692,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 692.7,
+   "fy": 487.8,
+   "in_tok": 2673,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows 'HTML pages' and 'scripts' links; no Results label visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 705.8,
+   "fy": 612.0,
+   "in_tok": 2713,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows MySQL and How Do I series links; no Results label visible here.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 432.8,
+   "fy": 631.8,
+   "in_tok": 2754,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows How do I insert date links; no Results label visible here.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 604.1,
+   "fy": 678.6,
+   "in_tok": 2789,
+   "out_tok": 55
+  },
+  {
+   "observation": "Top-left area shows heading and intro text; no Results link visible yet, unexplored regions remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 502.6,
+   "fy": 311.4,
+   "in_tok": 2820,
+   "out_tok": 66
+  },
+  {
+   "observation": "Central area viewed; no Results link visible. Right and lower regions unexplored, blurred periphery.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 760.8,
+   "fy": 516.5,
+   "in_tok": 2862,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right sidebar area blurred; ad-like blocks, no readable Results link yet.",
+   "decision": "fixate",
+   "x": 920,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1016.1,
+   "fy": 427.3,
+   "in_tok": 2906,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on right ad banner; sidebar ads blurred, no readable Results link yet.",
+   "decision": "fixate",
+   "x": 920,
+   "y": 445,
+   "belief_present": 45,
+   "fx": 916.0,
+   "fy": 274.9,
+   "in_tok": 2944,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on sidebar ad; Custom Logo Design visible; no Results link seen yet; lower sidebar blurred.",
+   "decision": "fixate",
+   "x": 920,
+   "y": 580,
+   "belief_present": 35,
+   "fx": 921.1,
+   "fy": 440.3,
+   "in_tok": 2984,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current gaze on sidebar ad near Article City; lower sidebar and 'Webmasters' area still unread.",
+   "decision": "fixate",
+   "x": 922,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 922.6,
+   "fy": 598.5,
+   "in_tok": 3037,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze on Pay Per Click ad; no Results link readable; left column links unchecked near top.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 922.1,
+   "fy": 686.7,
+   "in_tok": 3084,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sidebar ads checked; Domain Registration and Free Contents links read nearby; no Results label yet.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 508,
+   "belief_present": 45,
+   "fx": 981.7,
+   "fy": 515.9,
+   "in_tok": 3127,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sidebar ads read; no Results link seen; left column top and lower-left links unchecked",
+   "decision": "fixate",
+   "x": 470,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 877.0,
+   "fy": 504.4,
+   "in_tok": 3172,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows link list about numbers and generating random text; no Results label readable yet.",
+   "decision": "fixate",
+   "x": 537,
+   "y": 845,
+   "belief_present": 45,
+   "fx": 537.3,
+   "fy": 845.9,
+   "in_tok": 3211,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom links about Perl numbers and random text; no Results label readable yet, lower area cut off",
+   "decision": "fixate",
+   "x": 470,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 537.0,
+   "fy": 845.2,
+   "in_tok": 3249,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom; 'Process tutorials' cut off below; left lower area and bottom unread.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 466.7,
+   "fy": 879.2,
+   "in_tok": 3290,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom-left; htaccess heading visible; lower area below fold unread, no Results seen yet.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 388.7,
+   "fy": 888.1,
+   "in_tok": 3334,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom-left; htaccess heading visible; no Results link seen in any fixated area yet.",
+   "decision": "absent",
+   "x": 413,
+   "y": 864,
+   "belief_present": 12,
+   "fx": 413.7,
+   "fy": 864.6,
+   "in_tok": 3381,
+   "out_tok": 68
+  }
+ ]
+}

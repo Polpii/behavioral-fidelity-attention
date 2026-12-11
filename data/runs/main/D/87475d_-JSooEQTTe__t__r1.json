@@ -1,0 +1,329 @@
+{
+ "agent": "D",
+ "task_id": "87475d_-JSooEQTTe",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:18:28+00:00",
+ "seconds": 57.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   440.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   900.0,
+   250.0
+  ],
+  [
+   880.0,
+   180.0
+  ],
+  [
+   1000.0,
+   178.0
+  ],
+  [
+   1100.0,
+   178.0
+  ],
+  [
+   1150.0,
+   120.0
+  ],
+  [
+   1150.0,
+   60.0
+  ],
+  [
+   1140.0,
+   42.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   180.0,
+   620.0
+  ],
+  [
+   120.0,
+   480.0
+  ],
+  [
+   900.0,
+   700.0
+  ],
+  [
+   1000.0,
+   820.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   600.0,
+   560.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   1080.0,
+   40.0
+  ],
+  [
+   985.0,
+   42.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  985,
+  40
+ ],
+ "steps": [
+  {
+   "observation": "Central dark box with white bright area; text unreadable in periphery, no clear label yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 440,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2247,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central dark box with white bright band; text unreadable, no label visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 440.0,
+   "in_tok": 2298,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on top banner with logo and Cake text; no Search label readable yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 300.0,
+   "in_tok": 2332,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top nav bar with Reviews label near right; Search not yet readable, checking nav area",
+   "decision": "fixate",
+   "x": 880,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 250.0,
+   "in_tok": 2368,
+   "out_tok": 62
+  },
+  {
+   "observation": "Nav bar shows Room Reviews and a partially hidden label to its right; Search not readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 178,
+   "belief_present": 60,
+   "fx": 880.0,
+   "fy": 180.0,
+   "in_tok": 2406,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on nav bar; Poker Tournaments label readable, no Search label yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 178,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 178.0,
+   "in_tok": 2450,
+   "out_tok": 64
+  },
+  {
+   "observation": "Nav bar shows Room Reviews, Poker Tournaments, 2011 WS; no Search label seen yet",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 178.0,
+   "in_tok": 2490,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on top-right sponsor box; no Search label readable yet, nav items checked",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1150.0,
+   "fy": 120.0,
+   "in_tok": 2539,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-right search box with arrow button visible near gaze; checking its label.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 42,
+   "belief_present": 60,
+   "fx": 1150.0,
+   "fy": 60.0,
+   "in_tok": 2578,
+   "out_tok": 58
+  },
+  {
+   "observation": "Top-right search box checked; no readable Search label, bottom and left areas unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 50,
+   "fx": 1140.0,
+   "fy": 42.0,
+   "in_tok": 2612,
+   "out_tok": 342
+  },
+  {
+   "observation": "Bottom-left text block is readable but no Search label; left and bottom areas unexplored.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 780.0,
+   "in_tok": 2650,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left sidebar blurred; Coit Poker label visible; unexplored left-middle and lower-right areas remain.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 180.0,
+   "fy": 620.0,
+   "in_tok": 2689,
+   "out_tok": 72
+  },
+  {
+   "observation": "Left sidebar items readable; no Search label near current gaze; lower-right region unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 120.0,
+   "fy": 480.0,
+   "in_tok": 2737,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-right text block readable partially; no Search label seen yet; lower-right region near gaze unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 700.0,
+   "in_tok": 2777,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-right corner area near gaze shows date text and empty dark region; no Search label visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 820.0,
+   "in_tok": 2824,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-right date area checked; no Search label seen. Top search box unclear; remaining areas unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 2867,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-right search box with arrow button seen earlier; label unclear; center-right panel unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 560.0,
+   "in_tok": 2913,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on Download button; no Search label here; top search box still unclear.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 560.0,
+   "in_tok": 2956,
+   "out_tok": 59
+  },
+  {
+   "observation": "Top search box has faint text at its left edge; label unclear, revisiting it.",
+   "decision": "fixate",
+   "x": 985,
+   "y": 42,
+   "belief_present": 60,
+   "fx": 1080.0,
+   "fy": 40.0,
+   "in_tok": 2991,
+   "out_tok": 59
+  },
+  {
+   "observation": "Search box at top right shows 'Search...' placeholder text, likely the target field.",
+   "decision": "found",
+   "x": 985,
+   "y": 40,
+   "belief_present": 85,
+   "fx": 985.0,
+   "fy": 42.0,
+   "in_tok": 3026,
+   "out_tok": 58
+  }
+ ]
+}

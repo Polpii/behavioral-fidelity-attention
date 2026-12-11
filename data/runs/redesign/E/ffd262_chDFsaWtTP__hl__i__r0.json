@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "ffd262_chDFsaWtTP__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4df59e",
+  "patience": 23,
+  "speed": 0.052,
+  "hasty": 0.181,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   900.0,
+   320.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   600.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:17:56+00:00",
+ "seconds": 16.0,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   280.6,
+   317.9
+  ],
+  [
+   994.7,
+   429.9
+  ],
+  [
+   476.2,
+   611.5
+  ],
+  [
+   309.0,
+   709.7
+  ],
+  [
+   614.2,
+   585.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  620,
+  643
+ ],
+ "steps": [
+  {
+   "observation": "Red popup 'Severe storms' with 'See more' link at center; target title is 'Honor for Pops', not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2368,
+   "out_tok": 75
+  },
+  {
+   "observation": "Nav bar with A&E, Lifestyles, Obituaries; no 'Honor for Pops' text readable yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 280.6,
+   "fy": 317.9,
+   "in_tok": 2432,
+   "out_tok": 74
+  },
+  {
+   "observation": "On-air box shows Ken Laird and discussion text; no Honor for Pops visible.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 994.7,
+   "fy": 429.9,
+   "in_tok": 2482,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows a photo of storm debris; no target text visible nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 476.2,
+   "fy": 611.5,
+   "in_tok": 2521,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on photo area; 'Judge to' text nearby, no Honor for Pops visible yet",
+   "decision": "fixate",
+   "x": 600,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 309.0,
+   "fy": 709.7,
+   "in_tok": 2556,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on 'On the road' item; list below shows 'Honor for Pops' at lower right, looks like target.",
+   "decision": "found",
+   "x": 620,
+   "y": 643,
+   "belief_present": 85,
+   "fx": 614.2,
+   "fy": 585.9,
+   "in_tok": 2599,
+   "out_tok": 69
+  }
+ ]
+}

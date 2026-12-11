@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "1680c9_74MoWD5BwV",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:44:13+00:00",
+ "seconds": 6.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   206.0,
+   250.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  206,
+  250
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text here reads 'San Francisco - Showpla', not the UK Weather forecast target; periphery shows blurred listings.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1243,
+   "out_tok": 83
+  },
+  {
+   "observation": "Current view shows Map view button and address text; no UK Weather forecast visible here.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 120.0,
+   "in_tok": 1310,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp text here reads 'San Francisco - Soma', not the UK Weather forecast target.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1346,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current sharp view shows San Francisco Mid-Market listing; no UK Weather forecast text here.",
+   "decision": "absent",
+   "x": 206,
+   "y": 250,
+   "belief_present": 8,
+   "fx": 206.0,
+   "fy": 250.0,
+   "in_tok": 1388,
+   "out_tok": 67
+  }
+ ]
+}

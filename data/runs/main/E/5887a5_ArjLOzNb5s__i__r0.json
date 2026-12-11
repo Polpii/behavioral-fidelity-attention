@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "5887a5_ArjLOzNb5s",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8af58",
+  "patience": 17,
+  "speed": -0.36,
+  "hasty": 0.413,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   120.0
+  ],
+  [
+   330.0,
+   60.0
+  ],
+  [
+   620.0,
+   200.0
+  ],
+  [
+   200.0,
+   220.0
+  ],
+  [
+   640.0,
+   200.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   600.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:06:36+00:00",
+ "seconds": 21.5,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   130.3,
+   113.6
+  ],
+  [
+   331.2,
+   34.6
+  ],
+  [
+   551.9,
+   186.3
+  ],
+  [
+   200.1,
+   225.9
+  ],
+  [
+   697.4,
+   160.4
+  ],
+  [
+   389.6,
+   618.4
+  ],
+  [
+   370.1,
+   761.9
+  ],
+  [
+   632.1,
+   603.2
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  632,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with text block near gaze; target looks like a photo banner with title, likely upper-left area",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2478,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred page; top-left has a dark photo banner strip, nothing readable matching Truckee title yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 130.3,
+   "fy": 113.6,
+   "in_tok": 2533,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top banner shows Classic Unimogs title, not Truckee; target looks like photo banner with white title text, unseen yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 331.2,
+   "fy": 34.6,
+   "in_tok": 2578,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows a truck photo in a small box; not the Truckee banner. Target likely a photo banner elsewhere.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 551.9,
+   "fy": 186.3,
+   "in_tok": 2629,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on orange truck photo; no Truckee banner seen; page right side blank white",
+   "decision": "fixate",
+   "x": 640,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 200.1,
+   "fy": 225.9,
+   "in_tok": 2680,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right side of page is blank white; target banner likely elsewhere, lower page unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 697.4,
+   "fy": 160.4,
+   "in_tok": 2718,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows a yellow fire truck image and blurry text; no Truckee banner visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 389.6,
+   "fy": 618.4,
+   "in_tok": 2757,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower page shows MVPA logo and footer links; no Truckee banner seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 370.1,
+   "fy": 761.9,
+   "in_tok": 2801,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right side blank white; lower page explored; target photo banner not seen anywhere yet.",
+   "decision": "absent",
+   "x": 632,
+   "y": 603,
+   "belief_present": 15,
+   "fx": 632.1,
+   "fy": 603.2,
+   "in_tok": 2840,
+   "out_tok": 61
+  }
+ ]
+}

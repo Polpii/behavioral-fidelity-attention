@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "11f8c6_5BgLs72ZP_",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:43:00+00:00",
+ "seconds": 13.5,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   1100.0,
+   450.0
+  ],
+  [
+   1066.0,
+   493.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  493
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a portrait and lips; no readable Undo button near gaze.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1788,
+   "out_tok": 69
+  },
+  {
+   "observation": "Radial pen menu; Undo icon visible at lower-left of wheel, label partly unclear.",
+   "decision": "fixate",
+   "x": 1066,
+   "y": 493,
+   "belief_present": 70,
+   "fx": 1100.0,
+   "fy": 450.0,
+   "in_tok": 1789,
+   "out_tok": 67
+  },
+  {
+   "observation": "Radial menu; Undo icon sits under gaze point, label visible at bottom of wedge.",
+   "decision": "found",
+   "x": 1066,
+   "y": 493,
+   "belief_present": 95,
+   "fx": 1066.0,
+   "fy": 493.0,
+   "in_tok": 1789,
+   "out_tok": 64
+  }
+ ]
+}

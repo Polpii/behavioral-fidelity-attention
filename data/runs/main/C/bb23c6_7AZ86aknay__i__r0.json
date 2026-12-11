@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "bb23c6_7AZ86aknay",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:17+00:00",
+ "seconds": 4.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   575.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Blurred poster with title and faint blue button near lower middle; target likely the blue GET TICKETS button.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 575,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1233,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze sits on GET TICKETS button which matches target text; confirming it is the target.",
+   "decision": "found",
+   "x": 206,
+   "y": 575,
+   "belief_present": 92,
+   "fx": 206.0,
+   "fy": 575.0,
+   "in_tok": 1291,
+   "out_tok": 66
+  }
+ ]
+}

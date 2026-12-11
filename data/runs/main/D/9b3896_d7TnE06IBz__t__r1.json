@@ -1,0 +1,179 @@
+{
+ "agent": "D",
+ "task_id": "9b3896_d7TnE06IBz",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:26:38+00:00",
+ "seconds": 25.5,
+ "W": 1068,
+ "H": 667,
+ "fixations": [
+  [
+   534.0,
+   333.5
+  ],
+  [
+   470.0,
+   325.0
+  ],
+  [
+   440.0,
+   245.0
+  ],
+  [
+   430.0,
+   400.0
+  ],
+  [
+   400.0,
+   475.0
+  ],
+  [
+   400.0,
+   555.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   400.0,
+   650.0
+  ],
+  [
+   400.0,
+   640.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  400,
+  650
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze shows partial text 'Poorest' and 'Covid' nearby; target not yet read.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 325,
+   "belief_present": 40,
+   "fx": 534.0,
+   "fy": 333.5,
+   "in_tok": 1772,
+   "out_tok": 68
+  },
+  {
+   "observation": "Central text reads Payments For Poorest, Calls For Boosted Covid; target not yet seen.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 245,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 325.0,
+   "in_tok": 1829,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows 'Do close at record highs' story; target 'Hot? Don't panic!' not visible here.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 440.0,
+   "fy": 245.0,
+   "in_tok": 1872,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows 'lives' story text; 'Hot? Don't panic!' not visible; check lower items",
+   "decision": "fixate",
+   "x": 400,
+   "y": 475,
+   "belief_present": 60,
+   "fx": 430.0,
+   "fy": 400.0,
+   "in_tok": 1920,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows S&P 500 story; 'Hot? Don't panic!' not visible; check lower items",
+   "decision": "fixate",
+   "x": 400,
+   "y": 555,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 475.0,
+   "in_tok": 1966,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows Minneapolis police story; target not visible here, check lower items",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 555.0,
+   "in_tok": 2012,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows Supreme Court story; target not read yet; list continues below",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 400.0,
+   "fy": 620.0,
+   "in_tok": 2048,
+   "out_tok": 64
+  },
+  {
+   "observation": "Supreme Court story visible; list continues below, target not yet seen, scroll area lower.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 620.0,
+   "in_tok": 2083,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows Supreme Court story; list continues below, target not seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 650.0,
+   "in_tok": 2122,
+   "out_tok": 59
+  },
+  {
+   "observation": "Supreme Court story visible; list continues below, target not seen yet.",
+   "decision": "absent",
+   "x": 400,
+   "y": 650,
+   "belief_present": 25,
+   "fx": 400.0,
+   "fy": 640.0,
+   "in_tok": 2157,
+   "out_tok": 60
+  }
+ ]
+}

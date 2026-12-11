@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "e2f692_QMQ9kyAR-V__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   1000.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:49:32+00:00",
+ "seconds": 20.8,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   217.0,
+   188.4
+  ],
+  [
+   1086.0,
+   464.5
+  ],
+  [
+   166.4,
+   712.3
+  ],
+  [
+   941.3,
+   581.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  941,
+  581
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible in blur; target is a stone bridge photo with Countryside label, not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2647,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred periphery shows a coastal thumbnail top-left, no stone bridge visible; text block center; large colour blobs elsewhere.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 217.0,
+   "fy": 188.4,
+   "in_tok": 2703,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current gaze shows hikers photo on right; not a stone bridge. Target likely elsewhere, unexplored areas remain bottom and left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 1086.0,
+   "fy": 464.5,
+   "in_tok": 2761,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on left menu; menu text visible but no stone bridge photo here; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 166.4,
+   "fy": 712.3,
+   "in_tok": 2818,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on red-circled photo shows green foliage and stone bridge-like shape; matches target stone bridge with countryside label.",
+   "decision": "found",
+   "x": 941,
+   "y": 581,
+   "belief_present": 90,
+   "fx": 941.3,
+   "fy": 581.7,
+   "in_tok": 2862,
+   "out_tok": 75
+  }
+ ]
+}

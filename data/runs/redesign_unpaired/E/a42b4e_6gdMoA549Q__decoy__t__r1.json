@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "a42b4e_6gdMoA549Q__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "12a222",
+  "patience": 27,
+  "speed": 0.114,
+  "hasty": 0.146,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   90.0,
+   120.0
+  ],
+  [
+   100.0,
+   160.0
+  ],
+  [
+   111.0,
+   232.0
+  ],
+  [
+   60.0,
+   294.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:12+00:00",
+ "seconds": 8.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   106.3,
+   96.1
+  ],
+  [
+   111.8,
+   161.0
+  ],
+  [
+   109.3,
+   234.2
+  ],
+  [
+   51.2,
+   289.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  33,
+  293
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue screen with white and green regions; sharp text only near center reads 'Items to Pack', not Beans.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1338,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Ingredients header; 'Asparagus' visible at left, no Beans yet; list continues below.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 106.3,
+   "fy": 96.1,
+   "in_tok": 1399,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows Asparagus and a partly visible item below it, not Beans yet.",
+   "decision": "fixate",
+   "x": 111,
+   "y": 232,
+   "belief_present": 60,
+   "fx": 111.8,
+   "fy": 161.0,
+   "in_tok": 1446,
+   "out_tok": 61
+  },
+  {
+   "observation": "Ingredients list shows Asparagus, Bacon, Banana; Beans likely lower in list, unseen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 294,
+   "belief_present": 60,
+   "fx": 109.3,
+   "fy": 234.2,
+   "in_tok": 1483,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Beans row at left; text 'Beans' appears clearly under gaze.",
+   "decision": "found",
+   "x": 33,
+   "y": 293,
+   "belief_present": 92,
+   "fx": 51.2,
+   "fy": 289.1,
+   "in_tok": 1530,
+   "out_tok": 61
+  }
+ ]
+}

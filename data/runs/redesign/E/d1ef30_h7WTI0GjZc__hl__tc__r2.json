@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "d1ef30_h7WTI0GjZc__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   150.0,
+   358.0
+  ],
+  [
+   110.0,
+   358.0
+  ],
+  [
+   60.0,
+   358.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:39+00:00",
+ "seconds": 5.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   152.6,
+   353.1
+  ],
+  [
+   104.0,
+   357.7
+  ],
+  [
+   54.0,
+   358.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  53,
+  358
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on orange-outlined box with plus sign; text beneath is blurred, possibly 1212 field nearby.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 358,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 73
+  },
+  {
+   "observation": "Phone field with partial text 555-1212 visible in orange box, left of gaze.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 358,
+   "belief_present": 80,
+   "fx": 152.6,
+   "fy": 353.1,
+   "in_tok": 1389,
+   "out_tok": 66
+  },
+  {
+   "observation": "Phone field in orange box shows partial text 555-1212; need to verify full label at left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 358,
+   "belief_present": 80,
+   "fx": 104.0,
+   "fy": 357.7,
+   "in_tok": 1426,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on phone field; text reads partially as (212) 555-1212 with plus sign overlapping.",
+   "decision": "found",
+   "x": 53,
+   "y": 358,
+   "belief_present": 92,
+   "fx": 54.0,
+   "fy": 358.6,
+   "in_tok": 1464,
+   "out_tok": 67
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "3eb8f9_LhFvLKu0tQ__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   560.0,
+   640.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   110.0,
+   170.0
+  ],
+  [
+   470.0,
+   178.0
+  ],
+  [
+   560.0,
+   180.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:17:22+00:00",
+ "seconds": 17.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   565.2,
+   642.5
+  ],
+  [
+   343.1,
+   185.6
+  ],
+  [
+   78.8,
+   184.8
+  ],
+  [
+   440.9,
+   167.9
+  ],
+  [
+   578.4,
+   188.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  603,
+  174
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Uniform boot card; target is a dark 'LINKS' button, not seen yet; peripheral text unreadable.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2541,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on Classic boot card; no LINKS button seen, text unreadable in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 565.2,
+   "fy": 642.5,
+   "in_tok": 2607,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze near nav bar; ARTICLES and ABOUT visible but target LINKS not seen yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 170,
+   "belief_present": 45,
+   "fx": 343.1,
+   "fy": 185.6,
+   "in_tok": 2648,
+   "out_tok": 75
+  },
+  {
+   "observation": "Nav bar shows ABOUT and ARTICLES; LINKS button may be further right in nav bar.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 178,
+   "belief_present": 55,
+   "fx": 78.8,
+   "fy": 184.8,
+   "in_tok": 2694,
+   "out_tok": 69
+  },
+  {
+   "observation": "Nav bar shows ABOUT, ARTICLES, METRO EVENTS; LINKS may be past METRO, right side unseen.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 180,
+   "belief_present": 55,
+   "fx": 440.9,
+   "fy": 167.9,
+   "in_tok": 2739,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on LINKS nav button, highlighted orange box; matches target text and style.",
+   "decision": "found",
+   "x": 603,
+   "y": 174,
+   "belief_present": 95,
+   "fx": 578.4,
+   "fy": 188.1,
+   "in_tok": 2795,
+   "out_tok": 65
+  }
+ ]
+}

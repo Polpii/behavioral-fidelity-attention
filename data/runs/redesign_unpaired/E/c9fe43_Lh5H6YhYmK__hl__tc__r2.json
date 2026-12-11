@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "c9fe43_Lh5H6YhYmK__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   510.0,
+   275.0
+  ],
+  [
+   120.0,
+   320.0
+  ],
+  [
+   60.0,
+   262.0
+  ],
+  [
+   60.0,
+   400.0
+  ],
+  [
+   60.0,
+   470.0
+  ],
+  [
+   95.0,
+   506.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:13+00:00",
+ "seconds": 12.9,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   516.1,
+   281.1
+  ],
+  [
+   58.9,
+   321.7
+  ],
+  [
+   50.0,
+   262.6
+  ],
+  [
+   61.6,
+   382.0
+  ],
+  [
+   60.8,
+   474.2
+  ],
+  [
+   102.6,
+   502.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  96,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Gaze in dark center; a grey dropdown-like element with partial text sits above-left, unreadable.",
+   "decision": "fixate",
+   "x": 510,
+   "y": 275,
+   "belief_present": 40,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1839,
+   "out_tok": 68
+  },
+  {
+   "observation": "Central dialog with dropdown and 'Tap to unlock'; peripheral left has blue and orange blobs, unreadable.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 516.1,
+   "fy": 281.1,
+   "in_tok": 1896,
+   "out_tok": 76
+  },
+  {
+   "observation": "Left list in red circle shows Sai2.exe, Resolve, rebelle, Photoshop, Painter; no Blender yet readable.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 262,
+   "belief_present": 45,
+   "fx": 58.9,
+   "fy": 321.7,
+   "in_tok": 1948,
+   "out_tok": 85
+  },
+  {
+   "observation": "Left list visible; items above Zbrush and below Painter not yet read; Blender not seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 50.0,
+   "fy": 262.6,
+   "in_tok": 2004,
+   "out_tok": 69
+  },
+  {
+   "observation": "Left list in red circle shows Painter, MediBangPaint, leonardo, krita; no Blender yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 61.6,
+   "fy": 382.0,
+   "in_tok": 2044,
+   "out_tok": 75
+  },
+  {
+   "observation": "Blender.exe is visible in the orange-highlighted item at the bottom of the list, within the red circle.",
+   "decision": "fixate",
+   "x": 95,
+   "y": 506,
+   "belief_present": 90,
+   "fx": 60.8,
+   "fy": 474.2,
+   "in_tok": 2090,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blender.exe label is sharp inside the red circle at bottom of list.",
+   "decision": "found",
+   "x": 96,
+   "y": 506,
+   "belief_present": 95,
+   "fx": 102.6,
+   "fy": 502.1,
+   "in_tok": 2134,
+   "out_tok": 56
+  }
+ ]
+}

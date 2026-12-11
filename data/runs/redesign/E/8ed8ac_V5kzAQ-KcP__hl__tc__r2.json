@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f34813",
+  "patience": 28,
+  "speed": 0.152,
+  "hasty": 0.013,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   400.0,
+   480.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   520.0,
+   520.0
+  ],
+  [
+   880.0,
+   400.0
+  ],
+  [
+   790.0,
+   250.0
+  ],
+  [
+   809.0,
+   440.0
+  ],
+  [
+   820.0,
+   490.0
+  ],
+  [
+   835.0,
+   580.0
+  ],
+  [
+   832.0,
+   603.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:35:40+00:00",
+ "seconds": 25.2,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   301.6,
+   214.8
+  ],
+  [
+   705.6,
+   343.5
+  ],
+  [
+   373.7,
+   430.1
+  ],
+  [
+   189.2,
+   434.0
+  ],
+  [
+   504.2,
+   565.3
+  ],
+  [
+   847.2,
+   413.3
+  ],
+  [
+   810.0,
+   257.8
+  ],
+  [
+   795.8,
+   396.7
+  ],
+  [
+   816.9,
+   503.6
+  ],
+  [
+   842.3,
+   575.7
+  ],
+  [
+   831.7,
+   606.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  831,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows large white panel and blue header; no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1938,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on a grey bar near top-left; text unreadable; large white areas remain unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 301.6,
+   "fy": 214.8,
+   "in_tok": 1986,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows blank white area near a vertical grey strip; no readable label yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 705.6,
+   "fy": 343.5,
+   "in_tok": 2028,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows blank white area; no readable Monitor:Off label nearby yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 373.7,
+   "fy": 430.1,
+   "in_tok": 2066,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows blank white area on left; no readable label yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 189.2,
+   "fy": 434.0,
+   "in_tok": 2105,
+   "out_tok": 55
+  },
+  {
+   "observation": "Current gaze shows blank white area near bottom; no label readable yet, many regions unchecked.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 504.2,
+   "fy": 565.3,
+   "in_tok": 2136,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows menu items Volume and Media; no Monitor:Off label visible yet.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 847.2,
+   "fy": 413.3,
+   "in_tok": 2177,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows menu items Block, Send Key; Monitor:Off not visible yet, lower menu unchecked.",
+   "decision": "fixate",
+   "x": 809,
+   "y": 440,
+   "belief_present": 55,
+   "fx": 810.0,
+   "fy": 257.8,
+   "in_tok": 2218,
+   "out_tok": 74
+  },
+  {
+   "observation": "Menu shows Volume and Media items; Monitor:Off not visible yet, lower menu unchecked.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 490,
+   "belief_present": 60,
+   "fx": 795.8,
+   "fy": 396.7,
+   "in_tok": 2268,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on media items; lower menu has Win: Toggle and an orange button at bottom, unread.",
+   "decision": "fixate",
+   "x": 835,
+   "y": 580,
+   "belief_present": 60,
+   "fx": 816.9,
+   "fy": 503.6,
+   "in_tok": 2313,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near Win: Toggle Topmost; orange-outlined Monitor: Off label is visible just below, likely target.",
+   "decision": "fixate",
+   "x": 832,
+   "y": 603,
+   "belief_present": 85,
+   "fx": 842.3,
+   "fy": 575.7,
+   "in_tok": 2357,
+   "out_tok": 75
+  },
+  {
+   "observation": "Monitor: Off label with orange outline visible near gaze; verifying its text.",
+   "decision": "found",
+   "x": 831,
+   "y": 603,
+   "belief_present": 92,
+   "fx": 831.7,
+   "fy": 606.3,
+   "in_tok": 2408,
+   "out_tok": 58
+  }
+ ]
+}

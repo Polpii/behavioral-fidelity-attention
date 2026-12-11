@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "5fb771_Lyiwb7RPms",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:47+00:00",
+ "seconds": 9.6,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   400.0,
+   205.0
+  ],
+  [
+   230.0,
+   207.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  227,
+  207
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with red nav bar; sports label likely in red nav strip, not sharp here yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 205,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2348,
+   "out_tok": 66
+  },
+  {
+   "observation": "Nav bar with OPINION, FEATURES, OBITS, CALENDARS; blurred labels to the left, possibly SPORTS near x=230.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 207,
+   "belief_present": 50,
+   "fx": 400.0,
+   "fy": 205.0,
+   "in_tok": 2348,
+   "out_tok": 85
+  },
+  {
+   "observation": "Red nav bar with SPORTS label sharp under gaze at center.",
+   "decision": "found",
+   "x": 227,
+   "y": 207,
+   "belief_present": 95,
+   "fx": 230.0,
+   "fy": 207.0,
+   "in_tok": 2348,
+   "out_tok": 55
+  }
+ ]
+}

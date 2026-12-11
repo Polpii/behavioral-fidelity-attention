@@ -1,0 +1,299 @@
+{
+ "agent": "D",
+ "task_id": "8b14c2_BCmCEB_74x",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:55:35+00:00",
+ "seconds": 59.4,
+ "W": 1184,
+ "H": 665,
+ "fixations": [
+  [
+   592.0,
+   332.5
+  ],
+  [
+   300.0,
+   480.0
+  ],
+  [
+   900.0,
+   250.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   900.0,
+   470.0
+  ],
+  [
+   870.0,
+   480.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1010.0,
+   615.0
+  ],
+  [
+   940.0,
+   615.0
+  ],
+  [
+   940.0,
+   615.0
+  ],
+  [
+   1060.0,
+   630.0
+  ],
+  [
+   1140.0,
+   620.0
+  ],
+  [
+   1130.0,
+   620.0
+  ],
+  [
+   1130.0,
+   620.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   240.0,
+   618.0
+  ],
+  [
+   300.0,
+   615.0
+  ],
+  [
+   120.0,
+   120.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  120,
+  90
+ ],
+ "steps": [
+  {
+   "observation": "Blurred scene with sky and figures; no readable text in periphery; center is plain sky.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 480,
+   "belief_present": 50,
+   "fx": 592.0,
+   "fy": 332.5,
+   "in_tok": 1866,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred snowy scene with a jeans-clad leg; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 480.0,
+   "in_tok": 1918,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze reads text block about Maverick; target label not seen yet, likely a button nearby.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 250.0,
+   "in_tok": 1957,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Maverick text block; SPEED label blurred below, target button likely near it.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 400.0,
+   "in_tok": 1998,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on stats panel; SPEED, BALANCE, AIR labels visible but SELECT RIDER not readable yet.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 470.0,
+   "in_tok": 2039,
+   "out_tok": 77
+  },
+  {
+   "observation": "Stats panel with SPEED, BALANCE, AIR, SPIN visible; SELECT RIDER label not yet readable nearby.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 870.0,
+   "fy": 480.0,
+   "in_tok": 2092,
+   "out_tok": 86
+  },
+  {
+   "observation": "Red circle covers stats bars; no readable SELECT RIDER label. Dark area below may hold button.",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 615,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 540.0,
+   "in_tok": 2149,
+   "out_tok": 206
+  },
+  {
+   "observation": "Current gaze at dark bottom panel; small crosshair and icon visible, no readable label yet.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 615,
+   "belief_present": 60,
+   "fx": 1010.0,
+   "fy": 615.0,
+   "in_tok": 2194,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows EXP button with plus icon; SELECT RIDER label not readable yet nearby.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 615,
+   "belief_present": 60,
+   "fx": 940.0,
+   "fy": 615.0,
+   "in_tok": 2236,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on EXP button with plus icon; SELECT RIDER not readable, unexplored areas remain left and bottom-left.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 630,
+   "belief_present": 45,
+   "fx": 940.0,
+   "fy": 615.0,
+   "in_tok": 2281,
+   "out_tok": 84
+  },
+  {
+   "observation": "Gaze on play-like arrow icon at bottom right; label not readable yet, unexplored areas remain left.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 1060.0,
+   "fy": 630.0,
+   "in_tok": 2336,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on play arrow icon at bottom right; SELECT RIDER label likely the arrow button, not yet read clearly.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 1140.0,
+   "fy": 620.0,
+   "in_tok": 2383,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze on play arrow icon at bottom right; label still unreadable, the play button is the likely candidate.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 1130.0,
+   "fy": 620.0,
+   "in_tok": 2436,
+   "out_tok": 70
+  },
+  {
+   "observation": "Play arrow icon at bottom right; label still unreadable, unexplored left-bottom area remains.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 1130.0,
+   "fy": 620.0,
+   "in_tok": 2482,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left label reads partially as NAME / RATROD; need sharper view of left text.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 618,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2525,
+   "out_tok": 227
+  },
+  {
+   "observation": "Bottom-left label reads NAME / RATROD; the red circle sits on it, no SELECT RIDER yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 615,
+   "belief_present": 60,
+   "fx": 240.0,
+   "fy": 618.0,
+   "in_tok": 2565,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-left label reads NAME / RATROD; no SELECT RIDER seen; unexplored areas remain, try top-left region.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 615.0,
+   "in_tok": 2614,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze now on top-left; red circle covers the SELECT RIDER banner text, which is readable.",
+   "decision": "found",
+   "x": 120,
+   "y": 90,
+   "belief_present": 97,
+   "fx": 120.0,
+   "fy": 120.0,
+   "in_tok": 2669,
+   "out_tok": 65
+  }
+ ]
+}

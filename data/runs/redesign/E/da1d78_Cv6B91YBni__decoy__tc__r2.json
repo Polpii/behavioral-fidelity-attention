@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "da1d78_Cv6B91YBni__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   330.0,
+   470.0
+  ],
+  [
+   330.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:03+00:00",
+ "seconds": 4.6,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   312.5,
+   454.7
+  ],
+  [
+   332.5,
+   493.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  330,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Central figure in red circle; peripheral layout shows no clear button yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1499,
+   "out_tok": 58
+  },
+  {
+   "observation": "Email field and grey Continue button sit just below gaze; Continue looks like target area.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 492,
+   "belief_present": 70,
+   "fx": 312.5,
+   "fy": 454.7,
+   "in_tok": 1546,
+   "out_tok": 61
+  },
+  {
+   "observation": "Continue button is under my gaze, grey background, label readable nearby.",
+   "decision": "found",
+   "x": 330,
+   "y": 492,
+   "belief_present": 92,
+   "fx": 332.5,
+   "fy": 493.4,
+   "in_tok": 1583,
+   "out_tok": 54
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "62f428_RvzdxjJqrK",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:54+00:00",
+ "seconds": 5.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   330.0,
+   100.0
+  ],
+  [
+   150.0,
+   52.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Blurred white screen with yellow header bar; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 100,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1140,
+   "out_tok": 58
+  },
+  {
+   "observation": "Yellow header with blurred title text at top; date row DEC 15 2016 under gaze, not target.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 52,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 100.0,
+   "in_tok": 1140,
+   "out_tok": 67
+  },
+  {
+   "observation": "Title bar reads 'Recent flight searches' under the gaze point, sharp and matching target.",
+   "decision": "found",
+   "x": 150,
+   "y": 52,
+   "belief_present": 97,
+   "fx": 150.0,
+   "fy": 52.0,
+   "in_tok": 1140,
+   "out_tok": 68
+  }
+ ]
+}

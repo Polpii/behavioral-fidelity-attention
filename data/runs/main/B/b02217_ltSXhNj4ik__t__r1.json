@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "b02217_ltSXhNj4ik",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:05+00:00",
+ "seconds": 14.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   560.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   135.0,
+   528.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  135,
+  528
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with a red flyer in center; no clear Learn More button visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2153,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred screen; sharp region shows Offer Manager button, not Learn More. Need to move gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 560.0,
+   "in_tok": 2153,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred page; green button at left bottom near (135,528) resembles Learn More; need to fixate it.",
+   "decision": "fixate",
+   "x": 135,
+   "y": 528,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 2153,
+   "out_tok": 68
+  },
+  {
+   "observation": "Green button labelled Learn More... is under my gaze, clearly readable.",
+   "decision": "found",
+   "x": 135,
+   "y": 528,
+   "belief_present": 97,
+   "fx": 135.0,
+   "fy": 528.0,
+   "in_tok": 2153,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "62f428_RvzdxjJqrK",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:06+00:00",
+ "seconds": 6.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   330.0,
+   105.0
+  ],
+  [
+   150.0,
+   50.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Blurred white screen; yellow header band at top, nothing sharp at gaze.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 105,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1147,
+   "out_tok": 66
+  },
+  {
+   "observation": "Yellow header at top with blurred text; date DEC 15 2016 sharp at gaze, not the target.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 105.0,
+   "in_tok": 1147,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on yellow header reading Recent flight searches; text is the target itself.",
+   "decision": "found",
+   "x": 150,
+   "y": 52,
+   "belief_present": 92,
+   "fx": 150.0,
+   "fy": 50.0,
+   "in_tok": 1147,
+   "out_tok": 58
+  }
+ ]
+}

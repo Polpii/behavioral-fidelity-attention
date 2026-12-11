@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   620.0,
+   250.0
+  ],
+  [
+   576.0,
+   251.0
+  ],
+  [
+   400.0,
+   270.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   620.0,
+   330.0
+  ],
+  [
+   600.0,
+   400.0
+  ],
+  [
+   400.0,
+   470.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   400.0,
+   380.0
+  ],
+  [
+   262.0,
+   452.0
+  ],
+  [
+   240.0,
+   388.0
+  ],
+  [
+   260.0,
+   324.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:15+00:00",
+ "seconds": 26.8,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   576.5,
+   251.2
+  ],
+  [
+   575.9,
+   250.9
+  ],
+  [
+   428.9,
+   258.3
+  ],
+  [
+   309.1,
+   215.7
+  ],
+  [
+   650.8,
+   343.8
+  ],
+  [
+   598.4,
+   395.3
+  ],
+  [
+   392.3,
+   440.1
+  ],
+  [
+   286.0,
+   533.7
+  ],
+  [
+   429.7,
+   397.6
+  ],
+  [
+   282.2,
+   443.9
+  ],
+  [
+   238.6,
+   376.2
+  ],
+  [
+   269.8,
+   327.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  262,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze shows gray horizontal lines and blurry shapes; no readable label yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1594,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows an orange highlighted field with no readable label yet; text unclear.",
+   "decision": "fixate",
+   "x": 576,
+   "y": 251,
+   "belief_present": 50,
+   "fx": 576.5,
+   "fy": 251.2,
+   "in_tok": 1647,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange highlighted field at gaze is unreadable; need to check nearby fields and text.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 270,
+   "belief_present": 50,
+   "fx": 575.9,
+   "fy": 250.9,
+   "in_tok": 1685,
+   "out_tok": 63
+  },
+  {
+   "observation": "Central area shows gray lines and blurry shapes; orange field unreadable; need to check other fields.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 428.9,
+   "fy": 258.3,
+   "in_tok": 1724,
+   "out_tok": 66
+  },
+  {
+   "observation": "Red circle shows Off toggle and Target Intervals text; no 25 minutes label seen yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 309.1,
+   "fy": 215.7,
+   "in_tok": 1766,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows gray lines in lower-right area; no readable label; unexplored lower region remains.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 650.8,
+   "fy": 343.8,
+   "in_tok": 1809,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows gray lines in lower center; no readable label; lower-left unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 598.4,
+   "fy": 395.3,
+   "in_tok": 1852,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at lower-center shows gray lines; lower-left and bottom area still unexplored, no target label seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 392.3,
+   "fy": 440.1,
+   "in_tok": 1892,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at lower-left shows Long Break After and 11 intervals; no 25 minutes seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 286.0,
+   "fy": 533.7,
+   "in_tok": 1939,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurry row with 'minutes' label near lower-left; unclear which number precedes it.",
+   "decision": "fixate",
+   "x": 262,
+   "y": 452,
+   "belief_present": 60,
+   "fx": 429.7,
+   "fy": 397.6,
+   "in_tok": 1985,
+   "out_tok": 203
+  },
+  {
+   "observation": "Current gaze shows Long Break 15 minutes; 25 minutes not seen, checking the Short Break row nearby.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 388,
+   "belief_present": 60,
+   "fx": 282.2,
+   "fy": 443.9,
+   "in_tok": 2024,
+   "out_tok": 74
+  },
+  {
+   "observation": "Work Interval field near left shows '25 minutes' label, but it is only peripherally visible.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 324,
+   "belief_present": 85,
+   "fx": 238.6,
+   "fy": 376.2,
+   "in_tok": 2074,
+   "out_tok": 148
+  },
+  {
+   "observation": "Current gaze is on Work Interval field, where 25 minutes label is visible in the red circle.",
+   "decision": "found",
+   "x": 262,
+   "y": 324,
+   "belief_present": 95,
+   "fx": 269.8,
+   "fy": 327.8,
+   "in_tok": 2114,
+   "out_tok": 68
+  }
+ ]
+}

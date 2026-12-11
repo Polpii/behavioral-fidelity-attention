@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "533099_WiEq7b162o",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:52:48+00:00",
+ "seconds": 6.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   100.0
+  ],
+  [
+   110.0,
+   48.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue bar at top, white content below; no clear target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 100,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1142,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blue header bar with blurred text 'Printer Options' near top-left; target likely there.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 48,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 100.0,
+   "in_tok": 1142,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on blue header reading Printer Options; this matches the target label.",
+   "decision": "found",
+   "x": 110,
+   "y": 48,
+   "belief_present": 90,
+   "fx": 110.0,
+   "fy": 48.0,
+   "in_tok": 1142,
+   "out_tok": 60
+  }
+ ]
+}

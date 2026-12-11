@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "7b6601_iqLbC24_jF",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a78aeb",
+  "patience": 40,
+  "speed": 0.363,
+  "hasty": 0.263,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1040.0,
+   250.0
+  ],
+  [
+   1100.0,
+   400.0
+  ],
+  [
+   560.0,
+   560.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   760.0,
+   660.0
+  ],
+  [
+   1100.0,
+   700.0
+  ],
+  [
+   1100.0,
+   650.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:33:18+00:00",
+ "seconds": 32.2,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   402.4,
+   255.9
+  ],
+  [
+   973.0,
+   336.3
+  ],
+  [
+   1086.4,
+   399.4
+  ],
+  [
+   587.5,
+   675.7
+  ],
+  [
+   942.7,
+   588.6
+  ],
+  [
+   770.2,
+   643.9
+  ],
+  [
+   1089.7,
+   705.6
+  ],
+  [
+   1105.2,
+   647.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1105,
+  647
+ ],
+ "steps": [
+  {
+   "observation": "Sharp circle shows dark text on grey button, not readable as target yet; periphery blurred.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2656,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dark blurred panel at gaze; no readable grey-background target label here yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 402.4,
+   "fy": 255.9,
+   "in_tok": 2710,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows plain grey empty area; no readable label here yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 973.0,
+   "fy": 336.3,
+   "in_tok": 2746,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current gaze on empty grey area; no readable label here; text near center-left unexplored.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 1086.4,
+   "fy": 399.4,
+   "in_tok": 2780,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows body text about jewelry; target label not readable here yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 587.5,
+   "fy": 675.7,
+   "in_tok": 2818,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on body text edge; no readable target label here yet; text lines unexplored.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 942.7,
+   "fy": 588.6,
+   "in_tok": 2852,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on body text about jewelry; no target label readable yet, text lines unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 770.2,
+   "fy": 643.9,
+   "in_tok": 2889,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze near 'This collection' text; the red circle shows a link 'view' below, not clearly target yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 1089.7,
+   "fy": 705.6,
+   "in_tok": 2929,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze near 'This collection is' text; the phrase is visible in the red circle, matching target.",
+   "decision": "found",
+   "x": 1105,
+   "y": 647,
+   "belief_present": 85,
+   "fx": 1105.2,
+   "fy": 647.7,
+   "in_tok": 2975,
+   "out_tok": 64
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "agent": "C",
+ "task_id": "a76ed6_MNa9S7qYf0",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:25:20+00:00",
+ "seconds": 109.4,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   700.0,
+   150.0
+  ],
+  [
+   880.0,
+   60.0
+  ],
+  [
+   480.0,
+   60.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   250.0,
+   470.0
+  ],
+  [
+   200.0,
+   620.0
+  ],
+  [
+   600.0,
+   620.0
+  ],
+  [
+   850.0,
+   650.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   700.0,
+   850.0
+  ],
+  [
+   500.0,
+   700.0
+  ],
+  [
+   500.0,
+   520.0
+  ],
+  [
+   250.0,
+   600.0
+  ],
+  [
+   250.0,
+   560.0
+  ],
+  [
+   180.0,
+   400.0
+  ],
+  [
+   200.0,
+   280.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   900.0,
+   250.0
+  ],
+  [
+   300.0,
+   340.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   720.0,
+   465.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  720,
+  457
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with banner, nav, image strip; target text 'FULL COLOR' not visible yet in sharp area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2178,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred banner and nav; no FULL COLOR text visible; try upper nav area",
+   "decision": "fixate",
+   "x": 700,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 2240,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows blue banner and world map panel; no FULL COLOR text visible here.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 150.0,
+   "in_tok": 2278,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current sharp area shows search box and red circle; no FULL COLOR text visible here.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 880.0,
+   "fy": 60.0,
+   "in_tok": 2316,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp area shows nav links; no FULL COLOR text; unexplored regions remain lower-left and center.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 480.0,
+   "fy": 60.0,
+   "in_tok": 2354,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp area shows bridge image; no FULL COLOR text. Unexplored lower-left region remains.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 2400,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Join Our Team banner; no FULL COLOR text sharp here; lower-left and center unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 250.0,
+   "fy": 470.0,
+   "in_tok": 2445,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on empty lower-left; nothing sharp here. Unexplored center and lower region remain.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 620.0,
+   "in_tok": 2494,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on empty white center; lower area blank, no target visible yet; unexplored right-lower region remains.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 620.0,
+   "in_tok": 2538,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view is blank white lower-right region; no target visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 850.0,
+   "fy": 650.0,
+   "in_tok": 2583,
+   "out_tok": 55
+  },
+  {
+   "observation": "Current view is blank white lower-right region; no target visible yet, unexplored areas remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 780.0,
+   "in_tok": 2614,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view blank white lower-left; unexplored center-bottom region remains untouched.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 850,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 780.0,
+   "in_tok": 2653,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze on empty white bottom area; center-bottom and left-middle still unexplored.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 850.0,
+   "in_tok": 2690,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower region mostly inspected; center-bottom and left-middle remain unexplored; no target seen yet.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 500.0,
+   "fy": 700.0,
+   "in_tok": 2730,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on caring banner area; remaining unexplored left-middle region, no target seen yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 500.0,
+   "fy": 520.0,
+   "in_tok": 2775,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower-left white area near y=500-600 and left-middle region remain unexplored; nothing sharp shows FULL COLOR yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 600.0,
+   "in_tok": 2817,
+   "out_tok": 84
+  },
+  {
+   "observation": "Left-middle region around y=300-450 unexplored; blurred nav and banner only, no FULL COLOR seen.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 560.0,
+   "in_tok": 2872,
+   "out_tok": 78
+  },
+  {
+   "observation": "Left-middle region around y=250-350 unexplored; blurred banner visible, no FULL COLOR seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 280,
+   "belief_present": 35,
+   "fx": 180.0,
+   "fy": 400.0,
+   "in_tok": 2921,
+   "out_tok": 78
+  },
+  {
+   "observation": "Left-middle and banner regions still unchecked; gaze on hero image, no FULL COLOR text seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 280.0,
+   "in_tok": 2970,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many regions checked; no FULL COLOR seen; remaining unexplored area is upper-right hero and center-left.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 3016,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on hero image; upper-right hero and center-left checked mostly; no FULL COLOR text seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 3064,
+   "out_tok": 73
+  },
+  {
+   "observation": "Most regions checked; blurred center-left and remaining areas show no FULL COLOR text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 340,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 250.0,
+   "in_tok": 3113,
+   "out_tok": 66
+  },
+  {
+   "observation": "Most regions checked; center-left and remaining areas still blurred, no FULL COLOR seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 340.0,
+   "in_tok": 3155,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred caring banner with faint FULL COLOR text at upper right, not yet sharp.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 465,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 560.0,
+   "in_tok": 3197,
+   "out_tok": 232
+  },
+  {
+   "observation": "FULL COLOR text is sharp inside the red circle at the caring banner.",
+   "decision": "found",
+   "x": 720,
+   "y": 457,
+   "belief_present": 95,
+   "fx": 720.0,
+   "fy": 465.0,
+   "in_tok": 3238,
+   "out_tok": 321
+  }
+ ]
+}

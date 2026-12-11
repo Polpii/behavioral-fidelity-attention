@@ -1,0 +1,239 @@
+{
+ "agent": "D",
+ "task_id": "8ed8ac_V5kzAQ-KcP",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:38:49+00:00",
+ "seconds": 31.4,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   430.0,
+   300.0
+  ],
+  [
+   560.0,
+   470.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   600.0,
+   560.0
+  ],
+  [
+   880.0,
+   450.0
+  ],
+  [
+   880.0,
+   380.0
+  ],
+  [
+   900.0,
+   520.0
+  ],
+  [
+   880.0,
+   300.0
+  ],
+  [
+   880.0,
+   240.0
+  ],
+  [
+   880.0,
+   180.0
+  ],
+  [
+   830.0,
+   600.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  830,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows white background panels; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1846,
+   "out_tok": 62
+  },
+  {
+   "observation": "Menu items visible near gaze: Opera, notepad, Win: Tog..., none reads Monitor:Off; check lower list.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 200.0,
+   "in_tok": 1892,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on blank white area; menu items above are readable but none is Monitor:Off.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 430.0,
+   "fy": 300.0,
+   "in_tok": 1945,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on blank white area; lower region still unread, no Monitor:Off seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 560.0,
+   "fy": 470.0,
+   "in_tok": 1983,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on blank white lower-left area; no readable text here, lower region unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 2023,
+   "out_tok": 62
+  },
+  {
+   "observation": "Lower-left white area checked, no readable text; upper menu items seen, none Monitor:Off.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 2061,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on blank white lower-middle area; no readable text; right side and bottom unchecked.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 560.0,
+   "in_tok": 2103,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Media Next/Prev/Play-Pause; Monitor:Off not here. Upper-right and bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 880.0,
+   "fy": 450.0,
+   "in_tok": 2144,
+   "out_tok": 83
+  },
+  {
+   "observation": "Current gaze shows Volume and Media items; Monitor:Off not here. Upper-right area and lower-right unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 880.0,
+   "fy": 380.0,
+   "in_tok": 2203,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows Opacity Down/Up and Toggle Topmost; Monitor:Off not here; check upper-right menu.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 520.0,
+   "in_tok": 2254,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Send Key/Run Command area; upper-right menu partly read, no Monitor:Off yet; check top-right items.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 880.0,
+   "fy": 300.0,
+   "in_tok": 2308,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current gaze shows Opacity Up, Default, Block, Send Key; upper-right menu read, no Monitor:Off yet",
+   "decision": "fixate",
+   "x": 880,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 880.0,
+   "fy": 240.0,
+   "in_tok": 2361,
+   "out_tok": 82
+  },
+  {
+   "observation": "Upper-right menu read; bottom-right Toggle Topmost seen; a faint item near bottom-right corner unread.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 880.0,
+   "fy": 180.0,
+   "in_tok": 2414,
+   "out_tok": 74
+  },
+  {
+   "observation": "Monitor: Off is visible in the sharp red circle at lower right",
+   "decision": "found",
+   "x": 830,
+   "y": 603,
+   "belief_present": 97,
+   "fx": 830.0,
+   "fy": 600.0,
+   "in_tok": 2464,
+   "out_tok": 59
+  }
+ ]
+}

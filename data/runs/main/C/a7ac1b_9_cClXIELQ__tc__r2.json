@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "a7ac1b_9_cClXIELQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:57+00:00",
+ "seconds": 10.8,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   271.0,
+   160.0
+  ],
+  [
+   271.0,
+   560.0
+  ],
+  [
+   150.0,
+   625.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  625
+ ],
+ "steps": [
+  {
+   "observation": "Blurred menu list; sharp text reads Run at Windows startup, Night Mode. No Language seen yet.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1291,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred dropdown menu; sharp items are Freeze, Play sound, Show clock. Language not seen; lower menu items unclear.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 160.0,
+   "in_tok": 1351,
+   "out_tok": 80
+  },
+  {
+   "observation": "Sharp text reads Always on Top; Language is blurred near bottom menu item.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 625,
+   "belief_present": 70,
+   "fx": 271.0,
+   "fy": 560.0,
+   "in_tok": 1407,
+   "out_tok": 61
+  },
+  {
+   "observation": "Language text sharp inside red circle at bottom menu item near gaze point.",
+   "decision": "found",
+   "x": 150,
+   "y": 625,
+   "belief_present": 95,
+   "fx": 150.0,
+   "fy": 625.0,
+   "in_tok": 1444,
+   "out_tok": 56
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2b0a5b",
+  "patience": 16,
+  "speed": -0.248,
+  "hasty": 0.102,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   620.0,
+   250.0
+  ],
+  [
+   620.0,
+   253.0
+  ],
+  [
+   620.0,
+   254.0
+  ],
+  [
+   640.0,
+   252.0
+  ],
+  [
+   636.0,
+   250.0
+  ],
+  [
+   700.0,
+   255.0
+  ],
+  [
+   600.0,
+   310.0
+  ],
+  [
+   600.0,
+   370.0
+  ],
+  [
+   593.0,
+   440.0
+  ],
+  [
+   600.0,
+   470.0
+  ],
+  [
+   620.0,
+   500.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   270.0,
+   388.0
+  ],
+  [
+   265.0,
+   324.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:18+00:00",
+ "seconds": 27.0,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   595.3,
+   236.7
+  ],
+  [
+   615.7,
+   252.0
+  ],
+  [
+   620.3,
+   254.4
+  ],
+  [
+   636.9,
+   250.7
+  ],
+  [
+   636.1,
+   249.9
+  ],
+  [
+   710.4,
+   255.8
+  ],
+  [
+   601.9,
+   324.5
+  ],
+  [
+   593.7,
+   375.7
+  ],
+  [
+   586.2,
+   436.0
+  ],
+  [
+   608.2,
+   469.7
+  ],
+  [
+   622.4,
+   501.1
+  ],
+  [
+   337.3,
+   387.7
+  ],
+  [
+   270.1,
+   390.9
+  ],
+  [
+   256.2,
+   333.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  262,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows gray horizontal lines and blurred shapes; orange blob at upper right, no readable text yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1596,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange-outlined element under gaze at upper right is unreadable; need to check its text closely.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 253,
+   "belief_present": 40,
+   "fx": 595.3,
+   "fy": 236.7,
+   "in_tok": 1656,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze now on the orange-outlined element; text still too small to read clearly.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 254,
+   "belief_present": 40,
+   "fx": 615.7,
+   "fy": 252.0,
+   "in_tok": 1696,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange-outlined element under gaze still unreadable; text too small to confirm.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 252,
+   "belief_present": 40,
+   "fx": 620.3,
+   "fy": 254.4,
+   "in_tok": 1731,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on orange-outlined element still unreadable; text too small to confirm target.",
+   "decision": "fixate",
+   "x": 636,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 636.9,
+   "fy": 250.7,
+   "in_tok": 1767,
+   "out_tok": 61
+  },
+  {
+   "observation": "Orange-outlined element still unreadable at gaze; text too small, need different area check.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 255,
+   "belief_present": 45,
+   "fx": 636.1,
+   "fy": 249.9,
+   "in_tok": 1804,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on right side; orange element earlier unreadable; other rows blurred, need to check row below",
+   "decision": "fixate",
+   "x": 600,
+   "y": 310,
+   "belief_present": 40,
+   "fx": 710.4,
+   "fy": 255.8,
+   "in_tok": 1841,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on central empty row area; text unreadable, rows below dropdown still blurred; need check lower rows.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 370,
+   "belief_present": 55,
+   "fx": 601.9,
+   "fy": 324.5,
+   "in_tok": 1882,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on empty gray row; lower rows still blurred, no readable target text yet.",
+   "decision": "fixate",
+   "x": 593,
+   "y": 440,
+   "belief_present": 45,
+   "fx": 593.7,
+   "fy": 375.7,
+   "in_tok": 1928,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on empty gray row; lower rows still blurred, no readable target text yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 586.2,
+   "fy": 436.0,
+   "in_tok": 1967,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on empty gray row; lower rows still blurred, no readable target text yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 608.2,
+   "fy": 469.7,
+   "in_tok": 2005,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on empty gray row; lower rows and left area still blurred, no readable target text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 622.4,
+   "fy": 501.1,
+   "in_tok": 2044,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on left-middle area shows partial text like 'inutes' but target label not clearly readable yet.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 388,
+   "belief_present": 55,
+   "fx": 337.3,
+   "fy": 387.7,
+   "in_tok": 2083,
+   "out_tok": 74
+  },
+  {
+   "observation": "Row above Short Break shows partial '25 minutes' text; need closer look.",
+   "decision": "fixate",
+   "x": 265,
+   "y": 324,
+   "belief_present": 70,
+   "fx": 270.1,
+   "fy": 390.9,
+   "in_tok": 2128,
+   "out_tok": 201
+  },
+  {
+   "observation": "Current gaze lands on the Work Interval field; text reads '25 minutes' clearly in sharp region.",
+   "decision": "found",
+   "x": 262,
+   "y": 324,
+   "belief_present": 95,
+   "fx": 256.2,
+   "fy": 333.1,
+   "in_tok": 2163,
+   "out_tok": 67
+  }
+ ]
+}

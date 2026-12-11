@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "937c27",
+  "patience": 25,
+  "speed": -0.181,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   470.0,
+   330.0
+  ],
+  [
+   474.0,
+   324.0
+  ],
+  [
+   430.0,
+   280.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   330.0,
+   320.0
+  ],
+  [
+   300.0,
+   320.0
+  ],
+  [
+   200.0,
+   340.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:51:34+00:00",
+ "seconds": 16.7,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   474.4,
+   324.9
+  ],
+  [
+   474.0,
+   324.0
+  ],
+  [
+   433.1,
+   267.9
+  ],
+  [
+   388.8,
+   332.7
+  ],
+  [
+   333.2,
+   322.1
+  ],
+  [
+   301.0,
+   320.0
+  ],
+  [
+   177.7,
+   346.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  185,
+  346
+ ],
+ "steps": [
+  {
+   "observation": "Peripheral face-like image with red-brown tones near left; possible Dexter poster at left of gaze.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 2048,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on face image with blood spatter; matches target's face region; Dexter logo not yet confirmed.",
+   "decision": "fixate",
+   "x": 474,
+   "y": 324,
+   "belief_present": 70,
+   "fx": 474.4,
+   "fy": 324.9,
+   "in_tok": 2105,
+   "out_tok": 69
+  },
+  {
+   "observation": "Face with blood spatter matches target face; Dexter logo region left of face not yet seen clearly.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 280,
+   "belief_present": 70,
+   "fx": 474.0,
+   "fy": 324.0,
+   "in_tok": 2150,
+   "out_tok": 66
+  },
+  {
+   "observation": "Face with blood spatter visible below; Dexter logo left of face not yet confirmed",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 70,
+   "fx": 433.1,
+   "fy": 267.9,
+   "in_tok": 2192,
+   "out_tok": 67
+  },
+  {
+   "observation": "Face with blood spatter is sharp; Dexter logo region left of face still unconfirmed.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 320,
+   "belief_present": 70,
+   "fx": 388.8,
+   "fy": 332.7,
+   "in_tok": 2230,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on blue sky area left of face; Dexter logo likely sits left of face, unconfirmed.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 320,
+   "belief_present": 70,
+   "fx": 333.2,
+   "fy": 322.1,
+   "in_tok": 2271,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on blue sky; Dexter logo likely at left, red letters visible in periphery.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 340,
+   "belief_present": 85,
+   "fx": 301.0,
+   "fy": 320.0,
+   "in_tok": 2317,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze at blue area; red DEXTER logo visible in sharp circle at left.",
+   "decision": "found",
+   "x": 185,
+   "y": 346,
+   "belief_present": 95,
+   "fx": 177.7,
+   "fy": 346.9,
+   "in_tok": 2359,
+   "out_tok": 61
+  }
+ ]
+}

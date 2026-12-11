@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d7085c",
+  "patience": 18,
+  "speed": 0.177,
+  "hasty": 0.091,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1200.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:46:19+00:00",
+ "seconds": 7.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1247.6,
+   658.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1247,
+  658
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows dark blurred region between two white-bordered panels; no clear poster visible yet, need to check periphery.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2759,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on right poster showing The Vault title; matches target poster with red circle, text legible nearby.",
+   "decision": "found",
+   "x": 1247,
+   "y": 658,
+   "belief_present": 95,
+   "fx": 1247.6,
+   "fy": 658.8,
+   "in_tok": 2821,
+   "out_tok": 66
+  }
+ ]
+}

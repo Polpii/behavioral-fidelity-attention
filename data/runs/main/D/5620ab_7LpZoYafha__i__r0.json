@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "5620ab_7LpZoYafha",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:13:39+00:00",
+ "seconds": 5.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   160.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   120.0,
+   50.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  120,
+  50
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows 'seen WiFi networks' text and list items; target 'Popwifi Connect' not visible here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 160,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1252,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on 'Popwifi places' item; target 'Popwifi Connect' not clearly read yet, likely nearby list item.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 160.0,
+   "in_tok": 1313,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on header with partial 'nnect' text; target title bar likely near top, verify.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1367,
+   "out_tok": 63
+  },
+  {
+   "observation": "Header at top shows 'Popwifi Connect' text in gaze circle, matching target title.",
+   "decision": "found",
+   "x": 120,
+   "y": 50,
+   "belief_present": 92,
+   "fx": 120.0,
+   "fy": 50.0,
+   "in_tok": 1406,
+   "out_tok": 62
+  }
+ ]
+}

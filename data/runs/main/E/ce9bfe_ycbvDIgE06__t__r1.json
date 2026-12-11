@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "ce9bfe_ycbvDIgE06",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d485f4",
+  "patience": 33,
+  "speed": -0.061,
+  "hasty": 0.271,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   250.0
+  ],
+  [
+   830.0,
+   180.0
+  ],
+  [
+   600.0,
+   60.0
+  ],
+  [
+   675.0,
+   9.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:17:33+00:00",
+ "seconds": 14.9,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   697.6,
+   255.9
+  ],
+  [
+   813.7,
+   179.5
+  ],
+  [
+   586.8,
+   44.9
+  ],
+  [
+   684.6,
+   28.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  684,
+  8
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on text block; peripheral layout shows nav-like items, need to check other areas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2546,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on a card with 'Everything you build' text; no 'Find a Pro' visible yet.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 697.6,
+   "fy": 255.9,
+   "in_tok": 2598,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on 'You Want to Your Site?' header; no Find a Pro visible yet, check top nav.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 813.7,
+   "fy": 179.5,
+   "in_tok": 2641,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blue nav text near top right, possibly Find a Pro; need closer look.",
+   "decision": "fixate",
+   "x": 675,
+   "y": 9,
+   "belief_present": 60,
+   "fx": 586.8,
+   "fy": 44.9,
+   "in_tok": 2687,
+   "out_tok": 165
+  },
+  {
+   "observation": "Top nav strip shows ': DIY :: Find a Pro :: Online' text near gaze; appears to be target text.",
+   "decision": "found",
+   "x": 684,
+   "y": 8,
+   "belief_present": 85,
+   "fx": 684.6,
+   "fy": 28.9,
+   "in_tok": 2722,
+   "out_tok": 71
+  }
+ ]
+}

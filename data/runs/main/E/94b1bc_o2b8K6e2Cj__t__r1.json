@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "94b1bc_o2b8K6e2Cj",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0ebc10",
+  "patience": 14,
+  "speed": -0.14,
+  "hasty": 0.311,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:29+00:00",
+ "seconds": 3.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   289.5,
+   478.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  255,
+  456
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows Download Vice City Zombie Mod ad; target text not visible here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1344,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on red-circled 'VC - Player' area; text partly readable, looks like the target label",
+   "decision": "found",
+   "x": 255,
+   "y": 456,
+   "belief_present": 80,
+   "fx": 289.5,
+   "fy": 478.2,
+   "in_tok": 1395,
+   "out_tok": 68
+  }
+ ]
+}

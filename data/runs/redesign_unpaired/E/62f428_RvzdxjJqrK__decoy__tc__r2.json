@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c711f0",
+  "patience": 20,
+  "speed": 0.039,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   200.0,
+   55.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:25+00:00",
+ "seconds": 4.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   205.8,
+   103.0
+  ],
+  [
+   194.5,
+   57.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  194,
+  53
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; yellow region at top, brown at bottom; no text visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 62
+  },
+  {
+   "observation": "Header text partly visible 'ght searches' at top on yellow; likely target is the header label",
+   "decision": "fixate",
+   "x": 200,
+   "y": 55,
+   "belief_present": 70,
+   "fx": 205.8,
+   "fy": 103.0,
+   "in_tok": 1392,
+   "out_tok": 62
+  },
+  {
+   "observation": "Header text reads 'flight searches' on yellow, partly under the circle; likely the target label.",
+   "decision": "found",
+   "x": 194,
+   "y": 53,
+   "belief_present": 90,
+   "fx": 194.5,
+   "fy": 57.0,
+   "in_tok": 1430,
+   "out_tok": 62
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "2c9c76_6ecWykuqSJ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:23:44+00:00",
+ "seconds": 7.5,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   640.0,
+   340.0
+  ],
+  [
+   620.0,
+   430.0
+  ],
+  [
+   610.0,
+   520.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  652,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Google logo visible at center; blurred periphery, no clear Settings link yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 340,
+   "belief_present": 60,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1596,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows Sync favorites, Import favorites, Themes, Tiles; Settings not yet seen",
+   "decision": "fixate",
+   "x": 620,
+   "y": 430,
+   "belief_present": 55,
+   "fx": 640.0,
+   "fy": 340.0,
+   "in_tok": 1645,
+   "out_tok": 74
+  },
+  {
+   "observation": "Menu shows Language, About, Remove items; Settings not yet seen; check lower menu.",
+   "decision": "fixate",
+   "x": 610,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 620.0,
+   "fy": 430.0,
+   "in_tok": 1690,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze near Remove items; Settings text at lower menu appears sharp nearby.",
+   "decision": "found",
+   "x": 652,
+   "y": 541,
+   "belief_present": 95,
+   "fx": 610.0,
+   "fy": 520.0,
+   "in_tok": 1730,
+   "out_tok": 60
+  }
+ ]
+}

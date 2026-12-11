@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "11f8c6_5BgLs72ZP_",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:43:01+00:00",
+ "seconds": 13.4,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   1100.0,
+   450.0
+  ],
+  [
+   1066.0,
+   500.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  495
+ ],
+ "steps": [
+  {
+   "observation": "Blurred image with lips and signature; no UI buttons visible in sharp view yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1864,
+   "out_tok": 63
+  },
+  {
+   "observation": "Radial menu near gaze; Undo icon label visible at lower-left of wheel, around (1066,510).",
+   "decision": "fixate",
+   "x": 1066,
+   "y": 500,
+   "belief_present": 70,
+   "fx": 1100.0,
+   "fy": 450.0,
+   "in_tok": 1916,
+   "out_tok": 70
+  },
+  {
+   "observation": "Undo label visible in sharp view at lower-left of radial wheel.",
+   "decision": "found",
+   "x": 1066,
+   "y": 495,
+   "belief_present": 95,
+   "fx": 1066.0,
+   "fy": 500.0,
+   "in_tok": 1962,
+   "out_tok": 56
+  }
+ ]
+}

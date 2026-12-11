@@ -1,0 +1,115 @@
+{
+ "agent": "B",
+ "task_id": "890d33_uJMVanpV5-",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:43+00:00",
+ "seconds": 20.4,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   250.0,
+   380.0
+  ],
+  [
+   420.0,
+   500.0
+  ],
+  [
+   250.0,
+   300.0
+  ],
+  [
+   430.0,
+   90.0
+  ],
+  [
+   290.0,
+   87.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  290,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark UI with file list; a light dropdown on left; no clear Remove button yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1299,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dropdown list of file formats visible; no Remove button seen near gaze",
+   "decision": "fixate",
+   "x": 420,
+   "y": 500,
+   "belief_present": 25,
+   "fx": 250.0,
+   "fy": 380.0,
+   "in_tok": 1299,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred UI with dialog and file list; target is a small blue Remove button, not clearly seen yet",
+   "decision": "fixate",
+   "x": 250,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 420.0,
+   "fy": 500.0,
+   "in_tok": 1299,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blurred dialog list with file type options; no Remove button visible near gaze.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 300.0,
+   "in_tok": 1299,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred UI; blue buttons at top; target looks like blue Remove button left of Clear",
+   "decision": "fixate",
+   "x": 290,
+   "y": 87,
+   "belief_present": 45,
+   "fx": 430.0,
+   "fy": 90.0,
+   "in_tok": 1299,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Remove button, which matches target text; confirming it clearly.",
+   "decision": "found",
+   "x": 290,
+   "y": 87,
+   "belief_present": 92,
+   "fx": 290.0,
+   "fy": 87.0,
+   "in_tok": 1299,
+   "out_tok": 56
+  }
+ ]
+}

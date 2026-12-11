@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "87475d_-JSooEQTTe__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "937c27",
+  "patience": 25,
+  "speed": -0.181,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   420.0
+  ],
+  [
+   590.0,
+   300.0
+  ],
+  [
+   760.0,
+   290.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1050.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:24:40+00:00",
+ "seconds": 17.2,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   605.0,
+   418.8
+  ],
+  [
+   587.8,
+   287.0
+  ],
+  [
+   744.1,
+   294.9
+  ],
+  [
+   1022.7,
+   194.0
+  ],
+  [
+   1035.6,
+   69.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1010,
+  38
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; central bright button-like shape under gaze, text unreadable; nothing clearly labelled Search yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2349,
+   "out_tok": 75
+  },
+  {
+   "observation": "Central button under gaze is unreadable; no clear Search label yet in periphery.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 605.0,
+   "fy": 418.8,
+   "in_tok": 2413,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on top banner with chip logo; text 'DAY'S BEST' and 'get a' visible, no Search label yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 290,
+   "belief_present": 45,
+   "fx": 587.8,
+   "fy": 287.0,
+   "in_tok": 2449,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on Cake Poker banner text; no Search label visible in periphery yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 744.1,
+   "fy": 294.9,
+   "in_tok": 2501,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on Poker Tournaments nav item; no Search label seen yet nearby.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 1022.7,
+   "fy": 194.0,
+   "in_tok": 2540,
+   "out_tok": 65
+  },
+  {
+   "observation": "Search box at top right shows faint 'Search...' placeholder under gaze; likely target.",
+   "decision": "found",
+   "x": 1010,
+   "y": 38,
+   "belief_present": 85,
+   "fx": 1035.6,
+   "fy": 69.8,
+   "in_tok": 2581,
+   "out_tok": 62
+  }
+ ]
+}

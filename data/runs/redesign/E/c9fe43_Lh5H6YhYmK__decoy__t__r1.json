@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "c9fe43_Lh5H6YhYmK__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d8c8aa",
+  "patience": 61,
+  "speed": -0.246,
+  "hasty": 0.087,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   510.0,
+   275.0
+  ],
+  [
+   180.0,
+   120.0
+  ],
+  [
+   120.0,
+   320.0
+  ],
+  [
+   110.0,
+   378.0
+  ],
+  [
+   99.0,
+   430.0
+  ],
+  [
+   97.0,
+   500.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:29:10+00:00",
+ "seconds": 14.7,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   507.4,
+   271.2
+  ],
+  [
+   138.1,
+   163.0
+  ],
+  [
+   132.4,
+   320.1
+  ],
+  [
+   99.6,
+   365.9
+  ],
+  [
+   97.6,
+   429.4
+  ],
+  [
+   98.1,
+   499.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  96,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Central area blurred; a dropdown-like element with text 'ope' near upper center, nothing readable yet.",
+   "decision": "fixate",
+   "x": 510,
+   "y": 275,
+   "belief_present": 50,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1833,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows dropdown with None and checkbox Tap to unlock; no Blender.exe yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 507.4,
+   "fy": 271.2,
+   "in_tok": 1891,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current sharp area shows Layout editor and brushcoremini/brushcore exe list; no Blender.exe yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 320,
+   "belief_present": 55,
+   "fx": 138.1,
+   "fy": 163.0,
+   "in_tok": 1935,
+   "out_tok": 77
+  },
+  {
+   "observation": "Sharp area shows rebelle 4.exe highlighted; list continues below with Blender not yet seen.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 378,
+   "belief_present": 60,
+   "fx": 132.4,
+   "fy": 320.1,
+   "in_tok": 1983,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current sharp area shows Painter.exe, MediBangPaintPro, leonardo.exe; no Blender yet.",
+   "decision": "fixate",
+   "x": 99,
+   "y": 430,
+   "belief_present": 60,
+   "fx": 99.6,
+   "fy": 365.9,
+   "in_tok": 2028,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current sharp area shows Illustrator, FL64, Designer; Blender.exe is near bottom, not yet read clearly.",
+   "decision": "fixate",
+   "x": 97,
+   "y": 500,
+   "belief_present": 70,
+   "fx": 97.6,
+   "fy": 429.4,
+   "in_tok": 2078,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blender.exe text visible inside red circle at bottom of list, readable now.",
+   "decision": "found",
+   "x": 96,
+   "y": 506,
+   "belief_present": 97,
+   "fx": 98.1,
+   "fy": 499.9,
+   "in_tok": 2130,
+   "out_tok": 62
+  }
+ ]
+}

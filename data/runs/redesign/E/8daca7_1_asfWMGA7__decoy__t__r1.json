@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "8daca7_1_asfWMGA7__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2b0a5b",
+  "patience": 16,
+  "speed": -0.248,
+  "hasty": 0.102,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   260.0,
+   318.0
+  ],
+  [
+   478.0,
+   200.0
+  ],
+  [
+   470.0,
+   200.0
+  ],
+  [
+   475.0,
+   204.0
+  ],
+  [
+   475.0,
+   318.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:27:41+00:00",
+ "seconds": 16.6,
+ "W": 1184,
+ "H": 667,
+ "fixations": [
+  [
+   592.0,
+   333.5
+  ],
+  [
+   329.6,
+   268.4
+  ],
+  [
+   248.4,
+   312.4
+  ],
+  [
+   451.0,
+   168.3
+  ],
+  [
+   475.9,
+   205.0
+  ],
+  [
+   475.1,
+   204.0
+  ],
+  [
+   474.9,
+   322.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  482,
+  318
+ ],
+ "steps": [
+  {
+   "observation": "Central area is blurred; a dark vertical bar and blue band, no readable label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 592.0,
+   "fy": 333.5,
+   "in_tok": 1952,
+   "out_tok": 62
+  },
+  {
+   "observation": "Left blue band shows a faint label near (260,318) but unreadable; peripheral shapes unclear.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 318,
+   "belief_present": 45,
+   "fx": 329.6,
+   "fy": 268.4,
+   "in_tok": 2003,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view shows Resistor label; neighboring cells blurred, no Capacitor readable yet.",
+   "decision": "fixate",
+   "x": 478,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 248.4,
+   "fy": 312.4,
+   "in_tok": 2047,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows a capacitor symbol at top-middle, but label not yet readable.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 451.0,
+   "fy": 168.3,
+   "in_tok": 2089,
+   "out_tok": 61
+  },
+  {
+   "observation": "Capacitor symbol at gaze point; label under it is not yet readable, need to check label text.",
+   "decision": "fixate",
+   "x": 475,
+   "y": 204,
+   "belief_present": 60,
+   "fx": 475.9,
+   "fy": 205.0,
+   "in_tok": 2126,
+   "out_tok": 64
+  },
+  {
+   "observation": "Capacitor symbol at gaze point; its label sits in the blue band, not yet readable.",
+   "decision": "fixate",
+   "x": 475,
+   "y": 318,
+   "belief_present": 70,
+   "fx": 475.1,
+   "fy": 204.0,
+   "in_tok": 2166,
+   "out_tok": 69
+  },
+  {
+   "observation": "Label 'Capacitor' is readable in the blue band under the gaze point.",
+   "decision": "found",
+   "x": 482,
+   "y": 318,
+   "belief_present": 97,
+   "fx": 474.9,
+   "fy": 322.0,
+   "in_tok": 2206,
+   "out_tok": 172
+  }
+ ]
+}

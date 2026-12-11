@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "533099_WiEq7b162o",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:46+00:00",
+ "seconds": 15.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   150.0,
+   125.0
+  ],
+  [
+   200.0,
+   50.0
+  ],
+  [
+   200.0,
+   50.0
+  ],
+  [
+   200.0,
+   85.0
+  ],
+  [
+   110.0,
+   84.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  84
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with blue header at top and white body; no readable target yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 125,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1212,
+   "out_tok": 56
+  },
+  {
+   "observation": "Header reads Printer Options, likely the title bar, not a button; check the blue header area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 50,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 125.0,
+   "in_tok": 1257,
+   "out_tok": 62
+  },
+  {
+   "observation": "Header at top reads Printer Options in blue bar; current gaze on it, title not a button; check toolbar icons",
+   "decision": "fixate",
+   "x": 200,
+   "y": 50,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 50.0,
+   "in_tok": 1295,
+   "out_tok": 70
+  },
+  {
+   "observation": "Header reads Printer Options as title text, not a button; the body below is blank white",
+   "decision": "fixate",
+   "x": 200,
+   "y": 85,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 50.0,
+   "in_tok": 1341,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gray bar below header shows blurred 'Printer Options' text beside a red plus; target label may be here.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 84,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 85.0,
+   "in_tok": 1375,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gray bar at y=84 shows 'Printer Options' with red plus; gaze already there, text sharp.",
+   "decision": "found",
+   "x": 110,
+   "y": 84,
+   "belief_present": 85,
+   "fx": 110.0,
+   "fy": 84.0,
+   "in_tok": 1419,
+   "out_tok": 68
+  }
+ ]
+}

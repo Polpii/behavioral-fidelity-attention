@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "8ed8ac_V5kzAQ-KcP",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:49:16+00:00",
+ "seconds": 19.8,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   470.0,
+   200.0
+  ],
+  [
+   300.0,
+   110.0
+  ],
+  [
+   880.0,
+   300.0
+  ],
+  [
+   880.0,
+   480.0
+  ],
+  [
+   830.0,
+   603.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  830,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with text list near top center; target text not clearly legible yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1825,
+   "out_tok": 58
+  },
+  {
+   "observation": "Sharp area shows Operation, notepad, Win: Toggle Topmost, Opacity Up/Down; no Monitor:Off here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 200.0,
+   "in_tok": 1872,
+   "out_tok": 86
+  },
+  {
+   "observation": "Current sharp area shows tab labels; no Monitor:Off here. Unexplored areas remain, including right panel.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 110.0,
+   "in_tok": 1929,
+   "out_tok": 77
+  },
+  {
+   "observation": "Right panel lower items are blurred; Monitor:Off may be among them.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 880.0,
+   "fy": 300.0,
+   "in_tok": 1977,
+   "out_tok": 206
+  },
+  {
+   "observation": "Right panel lower items blurred; Monitor:Off likely near 'Win: Toggle Topmost' around y=603.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 603,
+   "belief_present": 60,
+   "fx": 880.0,
+   "fy": 480.0,
+   "in_tok": 2011,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze now on Monitor:Off text area in the right panel, sharp and legible.",
+   "decision": "found",
+   "x": 830,
+   "y": 603,
+   "belief_present": 97,
+   "fx": 830.0,
+   "fy": 603.0,
+   "in_tok": 2061,
+   "out_tok": 60
+  }
+ ]
+}

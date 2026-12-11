@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "c71a6f_0dSsbwBU70",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:36+00:00",
+ "seconds": 25.5,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   150.0,
+   25.0
+  ],
+  [
+   700.0,
+   25.0
+  ],
+  [
+   660.0,
+   22.0
+  ],
+  [
+   510.0,
+   22.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  510,
+  22
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with video thumbnail; no clear search field visible yet, top area unclear",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1849,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top bar has icons and avatar; no search field seen yet near top-left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 25,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 60.0,
+   "in_tok": 1902,
+   "out_tok": 58
+  },
+  {
+   "observation": "Top-left has TikTok logo and plus button; no search field visible there, search bar likely elsewhere",
+   "decision": "fixate",
+   "x": 700,
+   "y": 25,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 25.0,
+   "in_tok": 1936,
+   "out_tok": 72
+  },
+  {
+   "observation": "Search bar with magnifier appears near top center under gaze; target is a faint Search field, likely the one at top center-left.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 22,
+   "belief_present": 70,
+   "fx": 700.0,
+   "fy": 25.0,
+   "in_tok": 1979,
+   "out_tok": 72
+  },
+  {
+   "observation": "Search bar at top center, near gaze; the faint Search placeholder appears left of the magnifier around x=510, y=22, still blurred.",
+   "decision": "fixate",
+   "x": 510,
+   "y": 22,
+   "belief_present": 70,
+   "fx": 660.0,
+   "fy": 22.0,
+   "in_tok": 2027,
+   "out_tok": 84
+  },
+  {
+   "observation": "Gaze is on the search bar placeholder text at top center; the faint Search field matches the target look, confirmed sharp at this location.",
+   "decision": "found",
+   "x": 510,
+   "y": 22,
+   "belief_present": 92,
+   "fx": 510.0,
+   "fy": 22.0,
+   "in_tok": 2082,
+   "out_tok": 79
+  }
+ ]
+}

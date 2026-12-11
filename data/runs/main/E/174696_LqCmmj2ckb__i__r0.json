@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "174696_LqCmmj2ckb",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   205.0,
+   440.0
+  ],
+  [
+   120.0,
+   120.0
+  ],
+  [
+   206.0,
+   50.0
+  ],
+  [
+   197.0,
+   40.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:35+00:00",
+ "seconds": 8.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   205.3,
+   210.1
+  ],
+  [
+   190.4,
+   461.7
+  ],
+  [
+   146.7,
+   134.3
+  ],
+  [
+   197.3,
+   35.1
+  ],
+  [
+   197.3,
+   39.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  197,
+  39
+ ],
+ "steps": [
+  {
+   "observation": "Central text about route planning; target is a short heading, not visible yet; check upper area.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred paragraph text around gaze; no clear Disclaimer heading yet; check lower area.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 205.3,
+   "fy": 210.1,
+   "in_tok": 1390,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred paragraph text around gaze; no Disclaimer heading seen yet; check lower-left area.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 190.4,
+   "fy": 461.7,
+   "in_tok": 1433,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on paragraph text near top; no Disclaimer heading seen yet; the top header area is unexplored",
+   "decision": "fixate",
+   "x": 206,
+   "y": 50,
+   "belief_present": 45,
+   "fx": 146.7,
+   "fy": 134.3,
+   "in_tok": 1478,
+   "out_tok": 70
+  },
+  {
+   "observation": "Header bar at top shows title text near gaze; likely the target heading seen in red circle area, checking it closely.",
+   "decision": "fixate",
+   "x": 197,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 197.3,
+   "fy": 35.1,
+   "in_tok": 1524,
+   "out_tok": 69
+  },
+  {
+   "observation": "Header bar text 'Disclaimer of Privacy' is inside the red circle at the top, matching the target heading exactly.",
+   "decision": "found",
+   "x": 197,
+   "y": 39,
+   "belief_present": 95,
+   "fx": 197.3,
+   "fy": 39.5,
+   "in_tok": 1569,
+   "out_tok": 72
+  }
+ ]
+}

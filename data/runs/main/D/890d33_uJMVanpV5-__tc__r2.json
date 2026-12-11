@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "890d33_uJMVanpV5-",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:41:05+00:00",
+ "seconds": 4.2,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   200.0,
+   90.0
+  ],
+  [
+   262.0,
+   88.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  284,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows file cards with Pending labels; blue background at top-left, no remove label seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1393,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Add Folder button and a blurred blue bar; a 'filter' button sits right of it, no remove label read yet.",
+   "decision": "fixate",
+   "x": 262,
+   "y": 88,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 90.0,
+   "in_tok": 1448,
+   "out_tok": 76
+  },
+  {
+   "observation": "Remove button visible in sharp view at gaze point, blue background, matches target.",
+   "decision": "found",
+   "x": 284,
+   "y": 88,
+   "belief_present": 97,
+   "fx": 262.0,
+   "fy": 88.0,
+   "in_tok": 1500,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "d1ef30_h7WTI0GjZc__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "e1d506",
+  "patience": 23,
+  "speed": 0.187,
+  "hasty": 0.255,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   160.0,
+   362.0
+  ],
+  [
+   110.0,
+   362.0
+  ],
+  [
+   60.0,
+   362.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:57+00:00",
+ "seconds": 6.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   160.4,
+   366.2
+  ],
+  [
+   107.4,
+   364.6
+  ],
+  [
+   59.3,
+   367.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  362
+ ],
+ "steps": [
+  {
+   "observation": "Gaze near a partially visible phone-like label with orange box; text '212' faint, unclear.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 362,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows faint phone-like label with '212' partially visible; target text unclear, needs closer check.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 362,
+   "belief_present": 60,
+   "fx": 160.4,
+   "fy": 366.2,
+   "in_tok": 1397,
+   "out_tok": 74
+  },
+  {
+   "observation": "Faint phone-like label at left inside orange box, partly readable; need closer look",
+   "decision": "fixate",
+   "x": 60,
+   "y": 362,
+   "belief_present": 60,
+   "fx": 107.4,
+   "fy": 364.6,
+   "in_tok": 1442,
+   "out_tok": 59
+  },
+  {
+   "observation": "Faint phone-style placeholder inside orange box, matching the target text pattern.",
+   "decision": "found",
+   "x": 110,
+   "y": 362,
+   "belief_present": 80,
+   "fx": 59.3,
+   "fy": 367.4,
+   "in_tok": 1477,
+   "out_tok": 293
+  }
+ ]
+}

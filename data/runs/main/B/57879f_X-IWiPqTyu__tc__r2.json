@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "57879f_X-IWiPqTyu",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:50+00:00",
+ "seconds": 22.9,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   60.0,
+   740.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  800
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with red sidebars; no black background visible near gaze; target not yet seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2158,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred page; ProBlader logo and share toolbar near gaze; no black background target visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2158,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred page with red sidebar and text; no black background visible near gaze.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2158,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred page; left menu items visible, target text not yet readable; check lower menu area.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 740,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 600.0,
+   "in_tok": 2158,
+   "out_tok": 62
+  },
+  {
+   "observation": "Black sidebar item near bottom reads 'Shop Secure Online', visible in sharp focus area.",
+   "decision": "found",
+   "x": 60,
+   "y": 800,
+   "belief_present": 95,
+   "fx": 60.0,
+   "fy": 740.0,
+   "in_tok": 2158,
+   "out_tok": 71
+  }
+ ]
+}

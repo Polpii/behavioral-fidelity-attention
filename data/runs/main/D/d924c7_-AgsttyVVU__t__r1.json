@@ -1,0 +1,179 @@
+{
+ "agent": "D",
+ "task_id": "d924c7_-AgsttyVVU",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:15:31+00:00",
+ "seconds": 25.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   712.0,
+   300.0
+  ],
+  [
+   600.0,
+   460.0
+  ],
+  [
+   1200.0,
+   560.0
+  ],
+  [
+   1200.0,
+   420.0
+  ],
+  [
+   890.0,
+   600.0
+  ],
+  [
+   340.0,
+   620.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   700.0,
+   340.0
+  ],
+  [
+   1100.0,
+   800.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1130,
+  787
+ ],
+ "steps": [
+  {
+   "observation": "Gaze center shows dark blurred area; white-bordered panels nearby, text unreadable in periphery.",
+   "decision": "fixate",
+   "x": 712,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2546,
+   "out_tok": 74
+  },
+  {
+   "observation": "Central text reads 'Here... only new official' near gaze; target not yet seen; check the white-bordered panels.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 460,
+   "belief_present": 50,
+   "fx": 712.0,
+   "fy": 300.0,
+   "in_tok": 2604,
+   "out_tok": 70
+  },
+  {
+   "observation": "Central panel shows a hooded figure; text unreadable here, need to check other panels.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 460.0,
+   "in_tok": 2650,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on movie poster with Tom Cruise-like cast; title text 'THE' visible, not target; other panels unread.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 560.0,
+   "in_tok": 2688,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on movie poster; middle panel and left side still unread in periphery.",
+   "decision": "fixate",
+   "x": 890,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 1200.0,
+   "fy": 420.0,
+   "in_tok": 2740,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze on central poster; title text unreadable; left poster and other elements unchecked.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 890.0,
+   "fy": 600.0,
+   "in_tok": 2775,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on left poster showing partial 'SMAN' title; target 'The Vault' not visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 340.0,
+   "fy": 620.0,
+   "in_tok": 2814,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on left poster; 'The Vault' not seen; top text and headings still unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 340,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 470.0,
+   "in_tok": 2859,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on popular downloads heading; panels checked; bottom area and right side unread",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 800,
+   "belief_present": 55,
+   "fx": 700.0,
+   "fy": 340.0,
+   "in_tok": 2901,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze near bottom-right card; 'The Vault' label appears under the poster, text readable now.",
+   "decision": "found",
+   "x": 1130,
+   "y": 787,
+   "belief_present": 95,
+   "fx": 1100.0,
+   "fy": 800.0,
+   "in_tok": 2939,
+   "out_tok": 65
+  }
+ ]
+}

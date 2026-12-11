@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "a9793b_9TtatvQxSA__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f177ff",
+  "patience": 9,
+  "speed": 0.126,
+  "hasty": 0.094,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   360.0,
+   350.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:31:55+00:00",
+ "seconds": 8.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   349.1,
+   234.2
+  ],
+  [
+   380.6,
+   356.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  380,
+  352
+ ],
+ "steps": [
+  {
+   "observation": "Dark blurred central mass; no readable text near gaze; grey background areas visible at top-left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2643,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on NEXT LEVEL WEAR text; orange button below is unreadable; check it",
+   "decision": "fixate",
+   "x": 360,
+   "y": 350,
+   "belief_present": 35,
+   "fx": 349.1,
+   "fy": 234.2,
+   "in_tok": 2697,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows SHOP NOW button clearly inside red circle, orange outline, brown fill.",
+   "decision": "found",
+   "x": 380,
+   "y": 352,
+   "belief_present": 95,
+   "fx": 380.6,
+   "fy": 356.3,
+   "in_tok": 2739,
+   "out_tok": 66
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   180.0,
+   560.0
+  ],
+  [
+   100.0,
+   380.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   330.0,
+   500.0
+  ],
+  [
+   340.0,
+   240.0
+  ],
+  [
+   200.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:29+00:00",
+ "seconds": 14.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   180.5,
+   154.5
+  ],
+  [
+   271.0,
+   624.4
+  ],
+  [
+   40.0,
+   434.7
+  ],
+  [
+   112.8,
+   303.8
+  ],
+  [
+   304.0,
+   487.8
+  ],
+  [
+   324.6,
+   247.5
+  ],
+  [
+   197.4,
+   70.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  230,
+  50
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows brown top, white bands, black bottom; no readable text near center.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation shows article headline text about hawks and linen, no CSN label visible yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 180.5,
+   "fy": 154.5,
+   "in_tok": 1395,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation shows article body text about difference, no CSN label visible; periphery unclear.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 271.0,
+   "fy": 624.4,
+   "in_tok": 1434,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation shows left-side body text blurred; no CSN label visible yet, unexplored areas remain.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 40.0,
+   "fy": 434.7,
+   "in_tok": 1473,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current fixation shows headline text about Hawks; no CSN label visible; top-right and lower areas unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 112.8,
+   "fy": 303.8,
+   "in_tok": 1518,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current fixation shows body text mid-screen; no CSN label visible; right and bottom areas unexplored.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 304.0,
+   "fy": 487.8,
+   "in_tok": 1565,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current fixation on headline text; no CSN label visible; top and bottom bars unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 324.6,
+   "fy": 247.5,
+   "in_tok": 1610,
+   "out_tok": 64
+  },
+  {
+   "observation": "CSN logo sits at top center within the sharp fixation circle.",
+   "decision": "found",
+   "x": 230,
+   "y": 50,
+   "belief_present": 85,
+   "fx": 197.4,
+   "fy": 70.1,
+   "in_tok": 1650,
+   "out_tok": 268
+  }
+ ]
+}

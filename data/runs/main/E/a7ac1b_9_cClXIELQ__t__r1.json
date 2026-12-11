@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   271.0,
+   220.0
+  ],
+  [
+   230.0,
+   150.0
+  ],
+  [
+   242.0,
+   60.0
+  ],
+  [
+   250.0,
+   400.0
+  ],
+  [
+   245.0,
+   490.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   130.0,
+   625.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:24:45+00:00",
+ "seconds": 12.5,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   269.4,
+   227.1
+  ],
+  [
+   242.7,
+   148.8
+  ],
+  [
+   250.8,
+   61.0
+  ],
+  [
+   245.1,
+   399.1
+  ],
+  [
+   241.4,
+   483.4
+  ],
+  [
+   208.4,
+   620.6
+  ],
+  [
+   126.8,
+   648.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  126,
+  627
+ ],
+ "steps": [
+  {
+   "observation": "Blurred menu-like items visible; sharp text reads Windows startup and Code, not Language.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1399,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows menu items like 'lock in floating' and 'Windows startup'; no Language yet",
+   "decision": "fixate",
+   "x": 230,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 269.4,
+   "fy": 227.1,
+   "in_tok": 1453,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp text reads 'ound' here; menu items above and below unread, no Language yet.",
+   "decision": "fixate",
+   "x": 242,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 242.7,
+   "fy": 148.8,
+   "in_tok": 1495,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current sharp item reads Help-like text; menu items below remain unread, no Language seen yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 250.8,
+   "fy": 61.0,
+   "in_tok": 1534,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp text reads Mode and line here; no Language yet. Lower items still unread.",
+   "decision": "fixate",
+   "x": 245,
+   "y": 490,
+   "belief_present": 60,
+   "fx": 245.1,
+   "fy": 399.1,
+   "in_tok": 1575,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp text reads 'ge by' and 'on Top' near gaze; no Language yet; lower items unread.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 241.4,
+   "fy": 483.4,
+   "in_tok": 1613,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp text near gaze reads 'guage' at the bottom; the start of the word is still unclear.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 625,
+   "belief_present": 70,
+   "fx": 208.4,
+   "fy": 620.6,
+   "in_tok": 1660,
+   "out_tok": 293
+  },
+  {
+   "observation": "Sharp text near gaze reads 'Language' at bottom-left, within the red circle, target seems visible here.",
+   "decision": "found",
+   "x": 126,
+   "y": 627,
+   "belief_present": 92,
+   "fx": 126.8,
+   "fy": 648.9,
+   "in_tok": 1703,
+   "out_tok": 68
+  }
+ ]
+}

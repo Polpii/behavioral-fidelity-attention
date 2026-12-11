@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "bf2da8_uBe3LPidUH",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:26:51+00:00",
+ "seconds": 21.2,
+ "W": 1306,
+ "H": 668,
+ "fixations": [
+  [
+   653.0,
+   334.0
+  ],
+  [
+   840.0,
+   130.0
+  ],
+  [
+   1000.0,
+   130.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   640.0,
+   260.0
+  ],
+  [
+   400.0,
+   260.0
+  ],
+  [
+   560.0,
+   200.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  450,
+  203
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows colored blobs at top and bottom-left; center is white, no readable search box yet.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 130,
+   "belief_present": 55,
+   "fx": 653.0,
+   "fy": 334.0,
+   "in_tok": 1961,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Wikipedia logo at top; search box not visible here; top row looks like icons, no search field",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 840.0,
+   "fy": 130.0,
+   "in_tok": 2019,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Yahoo icon; top row shows site logos, no search box seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 130.0,
+   "in_tok": 2064,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows blank white area; no search box readable here yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 400.0,
+   "in_tok": 2104,
+   "out_tok": 55
+  },
+  {
+   "observation": "Current gaze shows blank white strip; no readable search box near center yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 260.0,
+   "in_tok": 2135,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current gaze shows More and Search tools menu; target search box not yet seen clearly.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 260.0,
+   "in_tok": 2168,
+   "out_tok": 62
+  },
+  {
+   "observation": "Search input box is under gaze; text placeholder 'what are you looking for?' appears faint but plausible in the search field.",
+   "decision": "found",
+   "x": 450,
+   "y": 203,
+   "belief_present": 80,
+   "fx": 560.0,
+   "fy": 200.0,
+   "in_tok": 2206,
+   "out_tok": 75
+  }
+ ]
+}

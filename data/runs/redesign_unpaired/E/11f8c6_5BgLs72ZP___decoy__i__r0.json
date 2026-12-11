@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "11f8c6_5BgLs72ZP___decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b022c1",
+  "patience": 36,
+  "speed": 0.119,
+  "hasty": 0.137,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   520.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   600.0,
+   450.0
+  ],
+  [
+   1190.0,
+   120.0
+  ],
+  [
+   700.0,
+   540.0
+  ],
+  [
+   1080.0,
+   540.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:26+00:00",
+ "seconds": 17.0,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   261.7,
+   515.8
+  ],
+  [
+   1071.5,
+   216.7
+  ],
+  [
+   626.6,
+   446.9
+  ],
+  [
+   1229.0,
+   190.3
+  ],
+  [
+   764.9,
+   455.2
+  ],
+  [
+   1066.3,
+   530.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Lip-print shape at center, not the undo icon; periphery shows no undo arrow yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1999,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fixation shows tree cluster in lower left; no undo icon visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 30,
+   "fx": 261.7,
+   "fy": 515.8,
+   "in_tok": 2053,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation shows diagonal blue-grey stripe and blurred shapes; no undo icon visible here.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 450,
+   "belief_present": 30,
+   "fx": 1071.5,
+   "fy": 216.7,
+   "in_tok": 2090,
+   "out_tok": 75
+  },
+  {
+   "observation": "Signature and lip print at center; no undo icon seen yet in periphery.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 626.6,
+   "fy": 446.9,
+   "in_tok": 2136,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at right edge showing a face fragment; no undo icon visible yet, large unexplored areas remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1229.0,
+   "fy": 190.3,
+   "in_tok": 2171,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows signature and diagonal stripe; no undo icon here. Unexplored areas remain on left and bottom.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 764.9,
+   "fy": 455.2,
+   "in_tok": 2217,
+   "out_tok": 81
+  },
+  {
+   "observation": "Radial menu inside red circle shows undo arrow icon labeled Undo.",
+   "decision": "found",
+   "x": 1066,
+   "y": 492,
+   "belief_present": 92,
+   "fx": 1066.3,
+   "fy": 530.9,
+   "in_tok": 2269,
+   "out_tok": 249
+  }
+ ]
+}

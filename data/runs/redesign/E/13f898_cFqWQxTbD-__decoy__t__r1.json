@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   130.0,
+   365.0
+  ],
+  [
+   120.0,
+   302.0
+  ],
+  [
+   110.0,
+   262.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:32+00:00",
+ "seconds": 5.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   126.7,
+   361.5
+  ],
+  [
+   130.0,
+   301.4
+  ],
+  [
+   111.9,
+   262.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  111,
+  262
+ ],
+ "steps": [
+  {
+   "observation": "Gaze centered; sharp text visible only near 'y' and 'S' at left edge; target not yet seen.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 365,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp text shows February 3-6 items; target Thursday, February 2 likely just above",
+   "decision": "fixate",
+   "x": 120,
+   "y": 302,
+   "belief_present": 50,
+   "fx": 126.7,
+   "fy": 361.5,
+   "in_tok": 1386,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp text shows February 3 near gaze; February 2 item just above is visible but needs checking.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 262,
+   "belief_present": 70,
+   "fx": 130.0,
+   "fy": 301.4,
+   "in_tok": 1425,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze sits on Thursday, February 2 row; text reads Thursday, February 2 clearly within circle.",
+   "decision": "found",
+   "x": 111,
+   "y": 262,
+   "belief_present": 97,
+   "fx": 111.9,
+   "fy": 262.4,
+   "in_tok": 1467,
+   "out_tok": 69
+  }
+ ]
+}

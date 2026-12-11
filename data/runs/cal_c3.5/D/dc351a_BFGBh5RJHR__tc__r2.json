@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "dc351a_BFGBh5RJHR",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:58:20+00:00",
+ "seconds": 7.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   90.0
+  ],
+  [
+   206.0,
+   66.0
+  ],
+  [
+   150.0,
+   62.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  65
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; pink band at top, text fragments near center; no clear target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 90,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1243,
+   "out_tok": 62
+  },
+  {
+   "observation": "Pink header band at top shows 'Virtuagym Users' text partly visible; need closer look",
+   "decision": "fixate",
+   "x": 206,
+   "y": 66,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 90.0,
+   "in_tok": 1294,
+   "out_tok": 69
+  },
+  {
+   "observation": "Header text partly visible reads 'Virtuagym Users' on pink band; target label not yet confirmed clearly.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 62,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 66.0,
+   "in_tok": 1334,
+   "out_tok": 72
+  },
+  {
+   "observation": "Pink header at top reads 'Android Virtuagym Users' near current gaze; label appears to match target.",
+   "decision": "found",
+   "x": 150,
+   "y": 65,
+   "belief_present": 92,
+   "fx": 150.0,
+   "fy": 62.0,
+   "in_tok": 1382,
+   "out_tok": 66
+  }
+ ]
+}

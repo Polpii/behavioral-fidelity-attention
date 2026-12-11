@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "174696_LqCmmj2ckb",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:04+00:00",
+ "seconds": 6.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   300.0,
+   210.0
+  ],
+  [
+   150.0,
+   50.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  47
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text paragraphs; centre shows route planning text, no clear target heading yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 210,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1144,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred privacy text paragraphs; heading near top band unclear, no target read yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 50,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 210.0,
+   "in_tok": 1144,
+   "out_tok": 68
+  },
+  {
+   "observation": "Title bar reads 'Disclaimer of Privacy' at top, sharp under gaze.",
+   "decision": "found",
+   "x": 150,
+   "y": 47,
+   "belief_present": 95,
+   "fx": 150.0,
+   "fy": 50.0,
+   "in_tok": 1144,
+   "out_tok": 63
+  }
+ ]
+}

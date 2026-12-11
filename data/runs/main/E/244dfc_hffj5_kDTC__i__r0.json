@@ -1,0 +1,583 @@
+{
+ "agent": "E",
+ "task_id": "244dfc_hffj5_kDTC",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   1040.0,
+   300.0
+  ],
+  [
+   905.0,
+   420.0
+  ],
+  [
+   1130.0,
+   600.0
+  ],
+  [
+   1178.0,
+   596.0
+  ],
+  [
+   1184.0,
+   610.0
+  ],
+  [
+   1150.0,
+   560.0
+  ],
+  [
+   1130.0,
+   470.0
+  ],
+  [
+   1170.0,
+   600.0
+  ],
+  [
+   1184.0,
+   600.0
+  ],
+  [
+   1165.0,
+   560.0
+  ],
+  [
+   1040.0,
+   640.0
+  ],
+  [
+   1160.0,
+   600.0
+  ],
+  [
+   1170.0,
+   640.0
+  ],
+  [
+   1175.0,
+   630.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1100.0,
+   590.0
+  ],
+  [
+   1170.0,
+   520.0
+  ],
+  [
+   1175.0,
+   590.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1170.0,
+   520.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1150.0,
+   600.0
+  ],
+  [
+   1175.0,
+   540.0
+  ],
+  [
+   1176.0,
+   575.0
+  ],
+  [
+   1180.0,
+   615.0
+  ],
+  [
+   1100.0,
+   640.0
+  ],
+  [
+   1100.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:09:31+00:00",
+ "seconds": 62.9,
+ "W": 1185,
+ "H": 669,
+ "fixations": [
+  [
+   592.5,
+   334.5
+  ],
+  [
+   325.9,
+   350.1
+  ],
+  [
+   1064.6,
+   317.2
+  ],
+  [
+   913.7,
+   424.8
+  ],
+  [
+   1120.2,
+   603.8
+  ],
+  [
+   1178.5,
+   600.3
+  ],
+  [
+   1183.7,
+   610.4
+  ],
+  [
+   1144.9,
+   556.2
+  ],
+  [
+   1126.1,
+   474.3
+  ],
+  [
+   1155.2,
+   599.0
+  ],
+  [
+   1181.9,
+   598.2
+  ],
+  [
+   1155.5,
+   556.8
+  ],
+  [
+   1012.9,
+   640.1
+  ],
+  [
+   1140.4,
+   569.2
+  ],
+  [
+   1161.5,
+   644.4
+  ],
+  [
+   1175.1,
+   628.6
+  ],
+  [
+   1072.2,
+   271.1
+  ],
+  [
+   1144.5,
+   598.3
+  ],
+  [
+   1156.7,
+   525.0
+  ],
+  [
+   1163.0,
+   583.3
+  ],
+  [
+   1133.9,
+   334.5
+  ],
+  [
+   1169.2,
+   497.1
+  ],
+  [
+   1139.0,
+   268.1
+  ],
+  [
+   1143.2,
+   594.9
+  ],
+  [
+   1170.9,
+   536.3
+  ],
+  [
+   1177.0,
+   569.4
+  ],
+  [
+   1177.5,
+   611.7
+  ],
+  [
+   1109.5,
+   624.6
+  ],
+  [
+   1041.2,
+   292.2
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1041,
+  292
+ ],
+ "steps": [
+  {
+   "observation": "Man in suit with red pen near center; target is small 'Spy' text, not yet confirmed.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 592.5,
+   "fy": 334.5,
+   "in_tok": 1965,
+   "out_tok": 65
+  },
+  {
+   "observation": "Woman in left photo is sharp; no readable Spy text visible yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 325.9,
+   "fy": 350.1,
+   "in_tok": 2019,
+   "out_tok": 59
+  },
+  {
+   "observation": "Woman in purple top on right is sharp; no Spy text visible here.",
+   "decision": "fixate",
+   "x": 905,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 1064.6,
+   "fy": 317.2,
+   "in_tok": 2054,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current fixation on woman's grey trousers; no Spy text visible; left and centre areas checked.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 913.7,
+   "fy": 424.8,
+   "in_tok": 2087,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dark button at bottom right has small text cut off at the right edge.",
+   "decision": "fixate",
+   "x": 1178,
+   "y": 596,
+   "belief_present": 40,
+   "fx": 1120.2,
+   "fy": 603.8,
+   "in_tok": 2130,
+   "out_tok": 236
+  },
+  {
+   "observation": "Dark button at bottom right has cut-off text at right edge; target text not yet confirmed there.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 610,
+   "belief_present": 40,
+   "fx": 1178.5,
+   "fy": 600.3,
+   "in_tok": 2162,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-right button text cut off at edge; right side beyond screen unexplored, possible target there.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1183.7,
+   "fy": 610.4,
+   "in_tok": 2204,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on bottom-right area; small cut-off text near edge; target not confirmed yet.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 1144.9,
+   "fy": 556.2,
+   "in_tok": 2247,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-right button text is cut off at the right edge; the far right region is unexplored.",
+   "decision": "fixate",
+   "x": 1170,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1126.1,
+   "fy": 474.3,
+   "in_tok": 2290,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom-right button text cut off at edge; far right region unexplored, possible target there.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1155.2,
+   "fy": 599.0,
+   "in_tok": 2329,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom-right button text cut off at edge; far right region still unexplored, possible target.",
+   "decision": "fixate",
+   "x": 1165,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1181.9,
+   "fy": 598.2,
+   "in_tok": 2368,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom-right button text still cut off; far right edge region unexplored, possible target there.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 1155.5,
+   "fy": 556.8,
+   "in_tok": 2407,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom-right button has small text cut off; right edge region still unexplored, possible target.",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1012.9,
+   "fy": 640.1,
+   "in_tok": 2446,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-right button text cut off; right edge beyond screen still unexplored, possible target there.",
+   "decision": "fixate",
+   "x": 1170,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 1140.4,
+   "fy": 569.2,
+   "in_tok": 2485,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-right button text cut off; right edge region still unexplored, possible target there.",
+   "decision": "fixate",
+   "x": 1175,
+   "y": 630,
+   "belief_present": 45,
+   "fx": 1161.5,
+   "fy": 644.4,
+   "in_tok": 2527,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-right button text still cut off; right edge unexplored, could hold target.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1175.1,
+   "fy": 628.6,
+   "in_tok": 2565,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom-right button text is cut off; right edge still unchecked, target not confirmed.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 1072.2,
+   "fy": 271.1,
+   "in_tok": 2602,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-right button has cut-off text; right edge region still unexplored, possible target.",
+   "decision": "fixate",
+   "x": 1170,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 1144.5,
+   "fy": 598.3,
+   "in_tok": 2642,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom-right region shows cut-off button text; target text still unconfirmed, right edge unexplored.",
+   "decision": "fixate",
+   "x": 1175,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 1156.7,
+   "fy": 525.0,
+   "in_tok": 2681,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-right button text is cut off at the right edge; far right strip unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1163.0,
+   "fy": 583.3,
+   "in_tok": 2726,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-right button text is cut off; right edge strip still unexplored, target unconfirmed.",
+   "decision": "fixate",
+   "x": 1170,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 1133.9,
+   "fy": 334.5,
+   "in_tok": 2764,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right edge strip beyond screen partly visible; bottom-right button text still unreadable; far right unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1169.2,
+   "fy": 497.1,
+   "in_tok": 2807,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-right button text still cut off; far right strip beyond screen unexplored, moving to the right edge area.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1139.0,
+   "fy": 268.1,
+   "in_tok": 2854,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-right button text still cut off; the far right strip is unexplored, so I'll check the right edge lower down.",
+   "decision": "fixate",
+   "x": 1175,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 1143.2,
+   "fy": 594.9,
+   "in_tok": 2901,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right edge strip still cut off; the bottom-right button text is unreadable from here.",
+   "decision": "fixate",
+   "x": 1176,
+   "y": 575,
+   "belief_present": 45,
+   "fx": 1170.9,
+   "fy": 536.3,
+   "in_tok": 2949,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-right button text still cut off; right edge strip unexplored, need to see far right.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 615,
+   "belief_present": 35,
+   "fx": 1177.0,
+   "fy": 569.4,
+   "in_tok": 2987,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-right button text still cut off; right edge unexplored, possibly target there.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 1177.5,
+   "fy": 611.7,
+   "in_tok": 3027,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-right button text still cut off; right edge unexplored, possibly target there.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1109.5,
+   "fy": 624.6,
+   "in_tok": 3065,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-right button text still cut off; far right strip unexplored, many fixations spent there.",
+   "decision": "absent",
+   "x": 1041,
+   "y": 292,
+   "belief_present": 25,
+   "fx": 1041.2,
+   "fy": 292.2,
+   "in_tok": 3103,
+   "out_tok": 64
+  }
+ ]
+}

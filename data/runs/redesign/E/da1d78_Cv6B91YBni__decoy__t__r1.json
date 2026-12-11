@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "da1d78_Cv6B91YBni__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:29:39+00:00",
+ "seconds": 2.9,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   339.4,
+   487.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  330,
+  490
+ ],
+ "steps": [
+  {
+   "observation": "Central sharp view shows a cartoon superhero figure, not a Continue button; peripheral blobs unreadable.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1509,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on a grey button reading Continue below the email field, text looks like Continue",
+   "decision": "found",
+   "x": 330,
+   "y": 490,
+   "belief_present": 90,
+   "fx": 339.4,
+   "fy": 487.0,
+   "in_tok": 1570,
+   "out_tok": 63
+  }
+ ]
+}

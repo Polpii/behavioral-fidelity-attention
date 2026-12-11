@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "abb05d_BiN-ChPai_",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:12+00:00",
+ "seconds": 4.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   330.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  195,
+  325
+ ],
+ "steps": [
+  {
+   "observation": "Center shows number 3 with gear coins, looks similar to target but needs check; blurred elements above and below.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1161,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp element at gaze shows a gear-and-coin cluster with number 3, matching target.",
+   "decision": "found",
+   "x": 195,
+   "y": 325,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 330.0,
+   "in_tok": 1161,
+   "out_tok": 68
+  }
+ ]
+}

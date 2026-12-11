@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f34813",
+  "patience": 28,
+  "speed": 0.152,
+  "hasty": 0.013,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   180.0,
+   120.0
+  ],
+  [
+   120.0,
+   600.0
+  ],
+  [
+   620.0,
+   180.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   100.0,
+   840.0
+  ],
+  [
+   52.0,
+   870.0
+  ],
+  [
+   56.0,
+   871.0
+  ],
+  [
+   52.0,
+   871.0
+  ],
+  [
+   46.0,
+   871.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:03:11+00:00",
+ "seconds": 33.2,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   198.7,
+   121.5
+  ],
+  [
+   222.2,
+   582.6
+  ],
+  [
+   649.4,
+   184.6
+  ],
+  [
+   718.6,
+   661.4
+  ],
+  [
+   376.6,
+   284.8
+  ],
+  [
+   249.4,
+   615.2
+  ],
+  [
+   166.8,
+   783.0
+  ],
+  [
+   105.1,
+   833.5
+  ],
+  [
+   56.8,
+   861.6
+  ],
+  [
+   56.2,
+   870.6
+  ],
+  [
+   51.7,
+   870.9
+  ],
+  [
+   45.9,
+   871.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  33,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows people photo in center; no clear target icon visible yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1886,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows a photo with a check and people; target is a small blue-arrow 'How Do I?' label, not seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 198.7,
+   "fy": 121.5,
+   "in_tok": 1935,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on Apply To area; text blurred, no How Do I? label visible yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 222.2,
+   "fy": 582.6,
+   "in_tok": 1987,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on certificate photo; no How Do I? label visible; unexplored areas remain at bottom and right.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 649.4,
+   "fy": 184.6,
+   "in_tok": 2025,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on laptop photo at bottom right; no How Do I? label seen yet",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 718.6,
+   "fy": 661.4,
+   "in_tok": 2071,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows Health Hackathon slide; no How Do I? label confirmed yet, unexplored left-bottom areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 376.6,
+   "fy": 284.8,
+   "in_tok": 2108,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze on Apply Today area; no How Do I label seen; bottom-left unexplored",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 249.4,
+   "fy": 615.2,
+   "in_tok": 2163,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-left navy area near gaze shows blurred text; unexplored regions remain on left and right edges.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 840,
+   "belief_present": 40,
+   "fx": 166.8,
+   "fy": 783.0,
+   "in_tok": 2204,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze near Research list; blurred text, 'How Do I?' line seen at bottom-left, needs closer check.",
+   "decision": "fixate",
+   "x": 52,
+   "y": 870,
+   "belief_present": 60,
+   "fx": 105.1,
+   "fy": 833.5,
+   "in_tok": 2249,
+   "out_tok": 73
+  },
+  {
+   "observation": "Research list visible at bottom-left; 'How Do I?' line near y=871 needs closer check.",
+   "decision": "fixate",
+   "x": 56,
+   "y": 871,
+   "belief_present": 75,
+   "fx": 56.8,
+   "fy": 861.6,
+   "in_tok": 2298,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near Research list; 'How Do I?' line at y~871 appears close, needs sharper check.",
+   "decision": "fixate",
+   "x": 52,
+   "y": 871,
+   "belief_present": 70,
+   "fx": 56.2,
+   "fy": 870.6,
+   "in_tok": 2340,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near Research list; 'How Do I?' line at bottom-left, still needs sharper check.",
+   "decision": "fixate",
+   "x": 46,
+   "y": 871,
+   "belief_present": 80,
+   "fx": 51.7,
+   "fy": 870.9,
+   "in_tok": 2384,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze sits on the 'How Do I?' row near the bottom-left Research list.",
+   "decision": "found",
+   "x": 33,
+   "y": 871,
+   "belief_present": 75,
+   "fx": 45.9,
+   "fy": 871.1,
+   "in_tok": 2427,
+   "out_tok": 423
+  }
+ ]
+}

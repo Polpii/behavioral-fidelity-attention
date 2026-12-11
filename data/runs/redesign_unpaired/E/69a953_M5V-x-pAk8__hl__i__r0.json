@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "69a953_M5V-x-pAk8__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "30b73f",
+  "patience": 38,
+  "speed": 0.05,
+  "hasty": 0.038,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   200.0,
+   70.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:06+00:00",
+ "seconds": 4.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   196.4,
+   139.1
+  ],
+  [
+   207.6,
+   71.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  180,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Center shows Argon and Barium items; target 'Choose Ringtone' title not seen yet, likely at top.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1328,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Default alarm and None items; title area at top is orange-highlighted, not clearly readable.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 70,
+   "belief_present": 55,
+   "fx": 196.4,
+   "fy": 139.1,
+   "in_tok": 1388,
+   "out_tok": 70
+  },
+  {
+   "observation": "Title area at top now under gaze shows 'ose Ringtone' highlighted in orange, likely the target title.",
+   "decision": "found",
+   "x": 180,
+   "y": 72,
+   "belief_present": 85,
+   "fx": 207.6,
+   "fy": 71.2,
+   "in_tok": 1434,
+   "out_tok": 73
+  }
+ ]
+}

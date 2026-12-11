@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "2511d9_8rTBgzRIVi__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4249f0",
+  "patience": 15,
+  "speed": -0.165,
+  "hasty": 0.073,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   250.0
+  ],
+  [
+   330.0,
+   160.0
+  ],
+  [
+   560.0,
+   120.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   780.0,
+   400.0
+  ],
+  [
+   1100.0,
+   150.0
+  ],
+  [
+   1040.0,
+   117.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   200.0,
+   330.0
+  ],
+  [
+   520.0,
+   560.0
+  ],
+  [
+   250.0,
+   620.0
+  ],
+  [
+   1000.0,
+   820.0
+  ],
+  [
+   1070.0,
+   885.0
+  ],
+  [
+   1060.0,
+   888.0
+  ],
+  [
+   1070.0,
+   883.0
+  ],
+  [
+   1072.0,
+   884.0
+  ],
+  [
+   1060.0,
+   886.0
+  ],
+  [
+   1090.0,
+   880.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:21+00:00",
+ "seconds": 70.3,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   361.4,
+   232.8
+  ],
+  [
+   332.0,
+   158.5
+  ],
+  [
+   576.1,
+   73.5
+  ],
+  [
+   422.7,
+   297.0
+  ],
+  [
+   821.3,
+   388.8
+  ],
+  [
+   1141.4,
+   96.8
+  ],
+  [
+   1050.5,
+   131.2
+  ],
+  [
+   287.1,
+   98.7
+  ],
+  [
+   204.2,
+   376.0
+  ],
+  [
+   491.6,
+   550.5
+  ],
+  [
+   282.7,
+   632.4
+  ],
+  [
+   1045.1,
+   899.0
+  ],
+  [
+   1070.2,
+   883.3
+  ],
+  [
+   1060.3,
+   888.7
+  ],
+  [
+   1070.8,
+   884.4
+  ],
+  [
+   1072.0,
+   884.1
+  ],
+  [
+   1060.4,
+   883.7
+  ],
+  [
+   1085.2,
+   879.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1060,
+  884
+ ],
+ "steps": [
+  {
+   "observation": "Blurred colourful scene; sharp red structure at centre, no readable text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 2550,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blue nav bar at top-left with partial text; Special Offers link visible, no target text readable yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 361.4,
+   "fy": 232.8,
+   "in_tok": 2600,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-left nav shows Parks, Park Hours, Special Offers; no Disney California Adventure text readable yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 332.0,
+   "fy": 158.5,
+   "in_tok": 2643,
+   "out_tok": 78
+  },
+  {
+   "observation": "Top nav with Parks, Stay, Things; no Disney California Adventure text readable yet in periphery.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 576.1,
+   "fy": 73.5,
+   "in_tok": 2692,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on a blurred building and green bench; no readable text here yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 422.7,
+   "fy": 297.0,
+   "in_tok": 2737,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze on Buena Vista St sign; scene is Disney park imagery, no target text here yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 821.3,
+   "fy": 388.8,
+   "in_tok": 2770,
+   "out_tok": 73
+  },
+  {
+   "observation": "Search Disney search box is sharp here; no Disney California Adventure label yet, likely in the blurred left or lower nav areas.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 117,
+   "belief_present": 60,
+   "fx": 1141.4,
+   "fy": 96.8,
+   "in_tok": 2814,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on Deals & Packages nav; no California Adventure label visible; unexplored left areas remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 1050.5,
+   "fy": 131.2,
+   "in_tok": 2867,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows Parks nav; the target label not yet seen; unexplored areas remain on the left and bottom.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 287.1,
+   "fy": 98.7,
+   "in_tok": 2912,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows Los Pollos-like sign and orange building; no readable California Adventure label yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 204.2,
+   "fy": 376.0,
+   "in_tok": 2960,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on small shop doorway; no readable California Adventure label here yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 491.6,
+   "fy": 550.5,
+   "in_tok": 3004,
+   "out_tok": 59
+  },
+  {
+   "observation": "Doorway area sharp; no California Adventure label here. Unexplored areas remain at bottom and right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 820,
+   "belief_present": 55,
+   "fx": 282.7,
+   "fy": 632.4,
+   "in_tok": 3039,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom edge shows a cyan button partially visible near gaze; need to check its label closely.",
+   "decision": "fixate",
+   "x": 1070,
+   "y": 885,
+   "belief_present": 45,
+   "fx": 1045.1,
+   "fy": 899.0,
+   "in_tok": 3084,
+   "out_tok": 65
+  },
+  {
+   "observation": "Cyan button at bottom edge near gaze shows partial text, likely Disney California Adventure link.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 888,
+   "belief_present": 70,
+   "fx": 1070.2,
+   "fy": 883.3,
+   "in_tok": 3125,
+   "out_tok": 68
+  },
+  {
+   "observation": "Cyan button at bottom edge shows partial text, likely the target link; need closer look.",
+   "decision": "fixate",
+   "x": 1070,
+   "y": 883,
+   "belief_present": 80,
+   "fx": 1060.3,
+   "fy": 888.7,
+   "in_tok": 3169,
+   "out_tok": 63
+  },
+  {
+   "observation": "Cyan button at bottom edge near gaze still only partially readable; likely the target label.",
+   "decision": "fixate",
+   "x": 1072,
+   "y": 884,
+   "belief_present": 70,
+   "fx": 1070.8,
+   "fy": 884.4,
+   "in_tok": 3208,
+   "out_tok": 63
+  },
+  {
+   "observation": "Cyan button at bottom edge still only partly readable; likely the target label.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 886,
+   "belief_present": 70,
+   "fx": 1072.0,
+   "fy": 884.1,
+   "in_tok": 3247,
+   "out_tok": 59
+  },
+  {
+   "observation": "Cyan button at bottom edge still only partly readable; text seems to start with Disney.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 880,
+   "belief_present": 80,
+   "fx": 1060.4,
+   "fy": 883.7,
+   "in_tok": 3282,
+   "out_tok": 63
+  },
+  {
+   "observation": "Cyan button at bottom edge still partly readable; text seems to start with Disney.",
+   "decision": "found",
+   "x": 1060,
+   "y": 884,
+   "belief_present": 85,
+   "fx": 1085.2,
+   "fy": 879.1,
+   "in_tok": 3321,
+   "out_tok": 60
+  }
+ ]
+}

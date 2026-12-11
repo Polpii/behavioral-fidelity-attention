@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "8b14c2_BCmCEB_74x",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:07+00:00",
+ "seconds": 30.5,
+ "W": 1184,
+ "H": 665,
+ "fixations": [
+  [
+   592.0,
+   332.5
+  ],
+  [
+   900.0,
+   60.0
+  ],
+  [
+   200.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue background with figure, snow mountains, dark panel on right; no text visible near gaze.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 592.0,
+   "fy": 332.5,
+   "in_tok": 1865,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on round icon; target is white text on dark banner, likely top-left area of screen",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 60.0,
+   "in_tok": 1921,
+   "out_tok": 62
+  },
+  {
+   "observation": "Target text 'SELECT' on dark banner; current gaze shows 'SELECT RIDER' banner, red circle covers it, text is blurred at edges",
+   "decision": "found",
+   "x": 200,
+   "y": 60,
+   "belief_present": 90,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1959,
+   "out_tok": 83
+  }
+ ]
+}

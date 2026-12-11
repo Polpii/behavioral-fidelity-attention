@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "bb23c6_7AZ86aknay__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:01+00:00",
+ "seconds": 2.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   210.9,
+   562.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  210,
+  576
+ ],
+ "steps": [
+  {
+   "observation": "Blurred poster with large title 'HIDDEN' near center; no readable GET TICKETS button visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1342,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on orange banner; text 'GET TICKETS' appears in sharp view nearby, matching target.",
+   "decision": "found",
+   "x": 210,
+   "y": 576,
+   "belief_present": 92,
+   "fx": 210.9,
+   "fy": 562.7,
+   "in_tok": 1402,
+   "out_tok": 68
+  }
+ ]
+}

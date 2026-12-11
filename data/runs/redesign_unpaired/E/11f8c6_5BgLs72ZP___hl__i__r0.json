@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "11f8c6_5BgLs72ZP___hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "015f21",
+  "patience": 30,
+  "speed": -0.008,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1100.0,
+   120.0
+  ],
+  [
+   1180.0,
+   260.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   180.0,
+   520.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   880.0,
+   480.0
+  ],
+  [
+   1080.0,
+   400.0
+  ],
+  [
+   1068.0,
+   498.0
+  ],
+  [
+   1066.0,
+   497.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:29+00:00",
+ "seconds": 22.4,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   1091.4,
+   123.1
+  ],
+  [
+   1180.7,
+   253.2
+  ],
+  [
+   244.8,
+   249.1
+  ],
+  [
+   156.5,
+   544.2
+  ],
+  [
+   594.1,
+   641.3
+  ],
+  [
+   852.5,
+   506.2
+  ],
+  [
+   1090.0,
+   406.4
+  ],
+  [
+   1080.5,
+   505.2
+  ],
+  [
+   1066.9,
+   498.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a lips icon; the target is an undo arrow with label, not seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1978,
+   "out_tok": 69
+  },
+  {
+   "observation": "Peripheral blur shows no undo arrow icon near current gaze; a blue-white area at top right.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 260,
+   "belief_present": 30,
+   "fx": 1091.4,
+   "fy": 123.1,
+   "in_tok": 2031,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows grey blurred area; no undo arrow visible nearby; checking left-top region.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1180.7,
+   "fy": 253.2,
+   "in_tok": 2075,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows grey textured area on left; no undo icon visible; scanning lower-left and other regions.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 244.8,
+   "fy": 249.1,
+   "in_tok": 2118,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows grey textured area lower-left; no undo icon visible here.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 156.5,
+   "fy": 544.2,
+   "in_tok": 2163,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze at bottom-center; peripheral area shows no undo icon; checking remaining unexplored regions.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 594.1,
+   "fy": 641.3,
+   "in_tok": 2199,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on diagonal line area; no undo arrow visible here; right-middle region unchecked.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 852.5,
+   "fy": 506.2,
+   "in_tok": 2245,
+   "out_tok": 67
+  },
+  {
+   "observation": "Radial pen menu at gaze; orange-highlighted icon lower-left may be undo-like.",
+   "decision": "fixate",
+   "x": 1068,
+   "y": 498,
+   "belief_present": 55,
+   "fx": 1090.0,
+   "fy": 406.4,
+   "in_tok": 2288,
+   "out_tok": 204
+  },
+  {
+   "observation": "Current gaze is on radial menu; orange box near undo icon appears undo-like, verify it.",
+   "decision": "fixate",
+   "x": 1066,
+   "y": 497,
+   "belief_present": 70,
+   "fx": 1080.5,
+   "fy": 505.2,
+   "in_tok": 2331,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze is on radial menu; undo icon with label appears inside orange box, verifying.",
+   "decision": "found",
+   "x": 1066,
+   "y": 492,
+   "belief_present": 92,
+   "fx": 1066.9,
+   "fy": 498.2,
+   "in_tok": 2373,
+   "out_tok": 63
+  }
+ ]
+}

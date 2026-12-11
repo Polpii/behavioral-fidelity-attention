@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "a9793b_9TtatvQxSA",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:29:51+00:00",
+ "seconds": 8.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   340.0,
+   300.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  360,
+  353
+ ],
+ "steps": [
+  {
+   "observation": "Blurred hero banner with dark area; a blue box on left, no clear button visible yet.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2537,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red-circled area shows headline and a dark SHOP NOW button, text partly visible; likely the target.",
+   "decision": "found",
+   "x": 360,
+   "y": 353,
+   "belief_present": 90,
+   "fx": 340.0,
+   "fy": 300.0,
+   "in_tok": 2589,
+   "out_tok": 66
+  }
+ ]
+}

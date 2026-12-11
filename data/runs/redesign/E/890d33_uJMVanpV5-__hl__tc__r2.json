@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "890d33_uJMVanpV5-__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   180.0,
+   110.0
+  ],
+  [
+   330.0,
+   90.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:38:56+00:00",
+ "seconds": 8.4,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   174.7,
+   138.2
+  ],
+  [
+   339.9,
+   101.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  290,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on central area with file cards; no visible 'remove' label yet, peripheral blue regions top-left.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 110,
+   "belief_present": 50,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1477,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blue Add Folder button top-left; no 'remove' label visible yet near gaze; blue region at top-right of left cluster.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 174.7,
+   "fy": 138.2,
+   "in_tok": 1536,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze lands on orange-outlined Remove button, label appears readable within red circle.",
+   "decision": "found",
+   "x": 290,
+   "y": 87,
+   "belief_present": 95,
+   "fx": 339.9,
+   "fy": 101.1,
+   "in_tok": 1588,
+   "out_tok": 60
+  }
+ ]
+}

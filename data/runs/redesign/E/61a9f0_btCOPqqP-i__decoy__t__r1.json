@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "61a9f0_btCOPqqP-i__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   570.0,
+   200.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   900.0,
+   120.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   100.0,
+   300.0
+  ],
+  [
+   60.0,
+   390.0
+  ],
+  [
+   54.0,
+   394.0
+  ],
+  [
+   60.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:26:48+00:00",
+ "seconds": 18.0,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   574.6,
+   185.7
+  ],
+  [
+   603.4,
+   336.5
+  ],
+  [
+   991.5,
+   69.6
+  ],
+  [
+   138.1,
+   365.2
+  ],
+  [
+   103.0,
+   303.8
+  ],
+  [
+   54.0,
+   394.5
+  ],
+  [
+   54.0,
+   394.0
+  ],
+  [
+   56.3,
+   479.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  491
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred table rows; no readable Opacity label yet, check upper region.",
+   "decision": "fixate",
+   "x": 570,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1903,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at table header area; blurred rows nearby, no Opacity label readable yet",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 574.6,
+   "fy": 185.7,
+   "in_tok": 1954,
+   "out_tok": 67
+  },
+  {
+   "observation": "Central table rows readable but no Opacity label; periphery shows large blurred shapes, possibly a menu bar at top or side panels.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 603.4,
+   "fy": 336.5,
+   "in_tok": 1992,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows blank top-right panel area; no Opacity label visible; check left side panels.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 991.5,
+   "fy": 69.6,
+   "in_tok": 2045,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left color picker panel visible; Opacity label likely nearby, not yet readable.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 138.1,
+   "fy": 365.2,
+   "in_tok": 2086,
+   "out_tok": 61
+  },
+  {
+   "observation": "Color picker on left; Opacity label likely near its lower area, not readable yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 390,
+   "belief_present": 60,
+   "fx": 103.0,
+   "fy": 303.8,
+   "in_tok": 2123,
+   "out_tok": 60
+  },
+  {
+   "observation": "Left color picker panel is current focus; Opacity label not yet readable nearby.",
+   "decision": "fixate",
+   "x": 54,
+   "y": 394,
+   "belief_present": 60,
+   "fx": 54.0,
+   "fy": 394.5,
+   "in_tok": 2159,
+   "out_tok": 60
+  },
+  {
+   "observation": "Left color picker explored; Opacity label not readable yet; check lower-left area near Size.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 54.0,
+   "fy": 394.0,
+   "in_tok": 2195,
+   "out_tok": 63
+  },
+  {
+   "observation": "Opacity label visible in lower-left panel near red circle, at its current position.",
+   "decision": "found",
+   "x": 37,
+   "y": 491,
+   "belief_present": 95,
+   "fx": 56.3,
+   "fy": 479.2,
+   "in_tok": 2234,
+   "out_tok": 56
+  }
+ ]
+}

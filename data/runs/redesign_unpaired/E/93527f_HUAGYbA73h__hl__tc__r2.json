@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "93527f_HUAGYbA73h__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "85d8f6",
+  "patience": 36,
+  "speed": 0.321,
+  "hasty": 0.587,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   330.0
+  ],
+  [
+   300.0,
+   385.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:45+00:00",
+ "seconds": 6.3,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   276.6,
+   309.1
+  ],
+  [
+   313.1,
+   381.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Center is dark and empty; blue blobs in left and right periphery, no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1973,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue buttons on left; Lookup button at bottom-left appears highlighted orange, text unclear; check it.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 385,
+   "belief_present": 60,
+   "fx": 276.6,
+   "fy": 309.1,
+   "in_tok": 2025,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lookup button is inside the red circle and appears highlighted orange; text reads Lookup.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 95,
+   "fx": 313.1,
+   "fy": 381.0,
+   "in_tok": 2072,
+   "out_tok": 67
+  }
+ ]
+}

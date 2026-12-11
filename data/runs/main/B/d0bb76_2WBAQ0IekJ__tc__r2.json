@@ -1,0 +1,145 @@
+{
+ "agent": "B",
+ "task_id": "d0bb76_2WBAQ0IekJ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:50+00:00",
+ "seconds": 29.6,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   640.0,
+   60.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   1000.0,
+   290.0
+  ],
+  [
+   820.0,
+   313.0
+  ],
+  [
+   600.0,
+   15.0
+  ],
+  [
+   200.0,
+   15.0
+  ],
+  [
+   55.0,
+   88.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Blurred top blue bar visible; no clear Running label near gaze, need to look at top area",
+   "decision": "fixate",
+   "x": 640,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 1865,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred UI; blue top bar, tabs row below; no clear Running label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 60.0,
+   "in_tok": 1865,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred UI; gaze on Phrase Replace button; blue header at top, no Running seen yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 290,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 1865,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred list with highlighted rows near gaze; blue highlighted row at y~313 unclear text.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 313,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 290.0,
+   "in_tok": 1866,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on dropdown list items; blurred blue header at top, no Running label seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 15,
+   "belief_present": 40,
+   "fx": 820.0,
+   "fy": 313.0,
+   "in_tok": 1865,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blue bar at top, blurred labels; no clear Running element visible yet near gaze",
+   "decision": "fixate",
+   "x": 200,
+   "y": 15,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 15.0,
+   "in_tok": 1865,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred toolbar; green-ish text 'Running' likely at left near (55,88), not yet sharp.",
+   "decision": "fixate",
+   "x": 55,
+   "y": 88,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 15.0,
+   "in_tok": 1865,
+   "out_tok": 70
+  },
+  {
+   "observation": "Green 'Running' text sits in the sharp region at top-left, on a light button.",
+   "decision": "found",
+   "x": 55,
+   "y": 88,
+   "belief_present": 92,
+   "fx": 55.0,
+   "fy": 88.0,
+   "in_tok": 1865,
+   "out_tok": 58
+  }
+ ]
+}

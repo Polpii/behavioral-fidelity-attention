@@ -1,0 +1,895 @@
+{
+ "agent": "C",
+ "task_id": "bf2da8_uBe3LPidUH",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:54:48+00:00",
+ "seconds": 205.3,
+ "W": 1306,
+ "H": 668,
+ "fixations": [
+  [
+   653.0,
+   334.0
+  ],
+  [
+   430.0,
+   250.0
+  ],
+  [
+   380.0,
+   215.0
+  ],
+  [
+   380.0,
+   205.0
+  ],
+  [
+   380.0,
+   203.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   430.0,
+   203.0
+  ],
+  [
+   460.0,
+   204.0
+  ],
+  [
+   500.0,
+   204.0
+  ],
+  [
+   480.0,
+   204.0
+  ],
+  [
+   300.0,
+   204.0
+  ],
+  [
+   260.0,
+   204.0
+  ],
+  [
+   200.0,
+   204.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1200.0,
+   400.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   800.0,
+   600.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   620.0,
+   520.0
+  ],
+  [
+   1000.0,
+   480.0
+  ],
+  [
+   1250.0,
+   300.0
+  ],
+  [
+   1250.0,
+   300.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1000.0,
+   580.0
+  ],
+  [
+   1200.0,
+   500.0
+  ],
+  [
+   900.0,
+   630.0
+  ],
+  [
+   700.0,
+   620.0
+  ],
+  [
+   520.0,
+   620.0
+  ],
+  [
+   300.0,
+   630.0
+  ],
+  [
+   150.0,
+   420.0
+  ],
+  [
+   150.0,
+   520.0
+  ],
+  [
+   240.0,
+   640.0
+  ],
+  [
+   110.0,
+   600.0
+  ],
+  [
+   110.0,
+   640.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   400.0,
+   640.0
+  ],
+  [
+   500.0,
+   560.0
+  ],
+  [
+   1100.0,
+   500.0
+  ],
+  [
+   1000.0,
+   640.0
+  ],
+  [
+   900.0,
+   660.0
+  ],
+  [
+   780.0,
+   660.0
+  ],
+  [
+   780.0,
+   660.0
+  ],
+  [
+   600.0,
+   660.0
+  ],
+  [
+   450.0,
+   660.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   250.0,
+   500.0
+  ],
+  [
+   150.0,
+   640.0
+  ],
+  [
+   120.0,
+   660.0
+  ],
+  [
+   60.0,
+   640.0
+  ],
+  [
+   40.0,
+   655.0
+  ],
+  [
+   60.0,
+   520.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   20.0,
+   300.0
+  ],
+  [
+   200.0,
+   260.0
+  ],
+  [
+   60.0,
+   230.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  60,
+  230
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with social icons on blue header; white content area; search box likely near top middle-left.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 653.0,
+   "fy": 334.0,
+   "in_tok": 1945,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred search results page; search box at top-left area, target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 215,
+   "belief_present": 60,
+   "fx": 430.0,
+   "fy": 250.0,
+   "in_tok": 1997,
+   "out_tok": 60
+  },
+  {
+   "observation": "Search box area at top-left is blurred; target text not yet readable here.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 205,
+   "belief_present": 60,
+   "fx": 380.0,
+   "fy": 215.0,
+   "in_tok": 2033,
+   "out_tok": 56
+  },
+  {
+   "observation": "Search box at top-left is blurred; gaze is on it but text unreadable, needs a closer look.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 203,
+   "belief_present": 60,
+   "fx": 380.0,
+   "fy": 205.0,
+   "in_tok": 2065,
+   "out_tok": 66
+  },
+  {
+   "observation": "Search box at top-left is still blurred; gaze is on it but text unreadable.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 380.0,
+   "fy": 203.0,
+   "in_tok": 2107,
+   "out_tok": 60
+  },
+  {
+   "observation": "Search box at gaze is still blurred; text unreadable; try slightly right in box.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 203,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 200.0,
+   "in_tok": 2143,
+   "out_tok": 61
+  },
+  {
+   "observation": "Search box at gaze still unreadable; text may sit further right in the input field.",
+   "decision": "fixate",
+   "x": 460,
+   "y": 204,
+   "belief_present": 60,
+   "fx": 430.0,
+   "fy": 203.0,
+   "in_tok": 2180,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze at search box right side; placeholder text still unreadable, try further right.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 204,
+   "belief_present": 70,
+   "fx": 460.0,
+   "fy": 204.0,
+   "in_tok": 2214,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on search box right side; placeholder still unreadable, plus sign at center; try further left inside box.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 204,
+   "belief_present": 70,
+   "fx": 500.0,
+   "fy": 204.0,
+   "in_tok": 2249,
+   "out_tok": 68
+  },
+  {
+   "observation": "Search box spans left-middle; placeholder still unreadable at gaze, text likely left of center.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 204,
+   "belief_present": 70,
+   "fx": 480.0,
+   "fy": 204.0,
+   "in_tok": 2293,
+   "out_tok": 65
+  },
+  {
+   "observation": "Search box spans left; placeholder text still unreadable at gaze, plus sign visible; try left part of box.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 204,
+   "belief_present": 70,
+   "fx": 300.0,
+   "fy": 204.0,
+   "in_tok": 2334,
+   "out_tok": 69
+  },
+  {
+   "observation": "Search box placeholder still unreadable; sharp region shows only plus sign; try left part of box.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 204,
+   "belief_present": 60,
+   "fx": 260.0,
+   "fy": 204.0,
+   "in_tok": 2379,
+   "out_tok": 65
+  },
+  {
+   "observation": "Search box text reads Mudassar Yamin, not target; target likely elsewhere, check lower page area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 204.0,
+   "in_tok": 2420,
+   "out_tok": 68
+  },
+  {
+   "observation": "Search box reads Mudassar Yamin; target not found there; check lower page content area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 420.0,
+   "in_tok": 2464,
+   "out_tok": 61
+  },
+  {
+   "observation": "Search box shows Mudassar Yamin, not target; lower content and right side unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 500.0,
+   "in_tok": 2501,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right side of page largely unchecked; blank white area near gaze, target may be there.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 2541,
+   "out_tok": 61
+  },
+  {
+   "observation": "Right side of page remains blurred and unchecked; gaze at blank white area near right edge.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1200.0,
+   "fy": 400.0,
+   "in_tok": 2578,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-right area still unchecked; large blank white region near gaze, nothing readable yet.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 600.0,
+   "in_tok": 2618,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-center area near gaze is blurred blank white; unchecked regions remain, target may be lower left.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 800.0,
+   "fy": 600.0,
+   "in_tok": 2658,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on lower-left result card area; text blurred, unchecked regions remain near lower left and top-right.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 600.0,
+   "in_tok": 2702,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on lower-left result card; text blurred, no target seen yet; unchecked regions remain.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 2747,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on blank white area; no readable search prompt yet, right-middle unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 480,
+   "belief_present": 30,
+   "fx": 620.0,
+   "fy": 520.0,
+   "in_tok": 2790,
+   "out_tok": 256
+  },
+  {
+   "observation": "Many regions checked; blank white areas remain on right side and top-right; target not yet seen.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 480.0,
+   "in_tok": 2830,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top-right settings area; sharp region shows only a plus sign, no target yet.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1250.0,
+   "fy": 300.0,
+   "in_tok": 2870,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-right settings area checked; no target. Unchecked regions remain in lower-right and mid-right.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 1250.0,
+   "fy": 300.0,
+   "in_tok": 2911,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on blank white area right-middle; sharp region shows nothing, lower-right unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 580,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 420.0,
+   "in_tok": 2955,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at lower-right blank white area; sharp region shows nothing, mid-right and lower-middle unchecked.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 580.0,
+   "in_tok": 2999,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at lower-right blank area; search box checked; large unchecked regions remain in lower-middle and left-middle.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 630,
+   "belief_present": 35,
+   "fx": 1200.0,
+   "fy": 500.0,
+   "in_tok": 3049,
+   "out_tok": 73
+  },
+  {
+   "observation": "Lower-middle area near gaze is blank white; unchecked region remains to the left of gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 900.0,
+   "fy": 630.0,
+   "in_tok": 3098,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at lower-left blank area; unchecked region remains to the left of current gaze near bottom.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 620.0,
+   "in_tok": 3139,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at lower-middle blank area; unchecked region remains left of gaze near bottom-left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 630,
+   "belief_present": 35,
+   "fx": 520.0,
+   "fy": 620.0,
+   "in_tok": 3182,
+   "out_tok": 67
+  },
+  {
+   "observation": "Search box reads Mudassar Yamin; target not found; left-middle region near x=150 y=400 unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 630.0,
+   "in_tok": 3225,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows Linkedin result snippet; no 'what are you looking for' prompt visible here, left-middle checked partially.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 420.0,
+   "in_tok": 3273,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on image thumbnail; sharp area shows image, no target text; left-lower region unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 520.0,
+   "in_tok": 3326,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at Facebook result card; text blurred. Lower-left region near bottom still largely unchecked.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 240.0,
+   "fy": 640.0,
+   "in_tok": 3370,
+   "out_tok": 74
+  },
+  {
+   "observation": "Lower-left Facebook card region near bottom still unchecked; gaze currently at left edge area of results.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 110.0,
+   "fy": 600.0,
+   "in_tok": 3415,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower-left Facebook card still blurred; unchecked bottom-left and bottom-center areas remain, no prompt seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 110.0,
+   "fy": 640.0,
+   "in_tok": 3459,
+   "out_tok": 76
+  },
+  {
+   "observation": "Lower-center result card area near bottom still blurred; unchecked regions remain bottom-center.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 660.0,
+   "in_tok": 3511,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at lower Facebook card; text blurred, no prompt seen; bottom-center and right-bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 640.0,
+   "in_tok": 3552,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on image thumbnail area; target not seen; bottom-right and right-middle still partly unchecked near bottom edge.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 500.0,
+   "fy": 560.0,
+   "in_tok": 3605,
+   "out_tok": 77
+  },
+  {
+   "observation": "Right side and lower-right mostly checked; bottom-center and bottom-right near edge still unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 640,
+   "belief_present": 30,
+   "fx": 1100.0,
+   "fy": 500.0,
+   "in_tok": 3658,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at lower-right blank area; bottom-center and bottom-right edge still unchecked, no prompt seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 640.0,
+   "in_tok": 3703,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at bottom-middle blank area; bottom edge still unchecked, target not seen yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 660.0,
+   "in_tok": 3752,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom edge center-left near gaze still unchecked; blurred blank area, no prompt seen yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 780.0,
+   "fy": 660.0,
+   "in_tok": 3795,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom edge near gaze still blurred; most of page checked, no prompt seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 780.0,
+   "fy": 660.0,
+   "in_tok": 3840,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-center area near gaze blurred; unchecked region remains left of center bottom; no prompt seen.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 660.0,
+   "in_tok": 3880,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom edge left-center still unchecked; gaze at bottom-center blank area, no prompt seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 30,
+   "fx": 450.0,
+   "fy": 660.0,
+   "in_tok": 3926,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom edge mostly checked; search box reads Mudassar Yamin; no prompt seen anywhere yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 500,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 660.0,
+   "in_tok": 3973,
+   "out_tok": 73
+  },
+  {
+   "observation": "Most of page checked; gaze at left-middle image thumbnail; remaining unchecked areas are sparse near left edge.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 640,
+   "belief_present": 25,
+   "fx": 250.0,
+   "fy": 500.0,
+   "in_tok": 4022,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on lower-left Facebook card; bottom-left edge still unchecked, no prompt seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 660,
+   "belief_present": 25,
+   "fx": 150.0,
+   "fy": 640.0,
+   "in_tok": 4072,
+   "out_tok": 71
+  },
+  {
+   "observation": "Search box at top reads Mudassar Yamin; target prompt not seen; most page checked, lower-left still uncertain.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 660.0,
+   "in_tok": 4119,
+   "out_tok": 74
+  },
+  {
+   "observation": "Lower-left corner near gaze still blurred; search box at top already checked, no prompt seen.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 655,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 640.0,
+   "in_tok": 4169,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower-left corner blurred; left-middle edge region around y=520 remains unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 40.0,
+   "fy": 655.0,
+   "in_tok": 4210,
+   "out_tok": 304
+  },
+  {
+   "observation": "Left-middle area near gaze is blurred; sharp region shows only the red plus sign and thumbnail edge.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 520.0,
+   "in_tok": 4250,
+   "out_tok": 76
+  },
+  {
+   "observation": "Left-middle edge checked; sharp region shows only plus sign, no prompt; few areas remain unchecked.",
+   "decision": "fixate",
+   "x": 20,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 420.0,
+   "in_tok": 4297,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at left edge plus sign; the red-circled area is empty; remaining unchecked region is the top-left of page near the sidebar.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 25,
+   "fx": 20.0,
+   "fy": 300.0,
+   "in_tok": 4344,
+   "out_tok": 79
+  },
+  {
+   "observation": "Search box reads Mudassar Yamin; no prompt seen. Top-left page area near sidebar unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 260.0,
+   "in_tok": 4399,
+   "out_tok": 72
+  },
+  {
+   "observation": "Search box reads Mudassar Yamin; target prompt not seen; most page checked, top-left unchecked.",
+   "decision": "absent",
+   "x": 60,
+   "y": 230,
+   "belief_present": 10,
+   "fx": 60.0,
+   "fy": 230.0,
+   "in_tok": 4447,
+   "out_tok": 69
+  }
+ ]
+}

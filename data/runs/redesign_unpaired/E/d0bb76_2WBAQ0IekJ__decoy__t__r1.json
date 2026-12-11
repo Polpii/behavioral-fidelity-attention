@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "d0bb76_2WBAQ0IekJ__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "937c27",
+  "patience": 25,
+  "speed": -0.181,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   250.0
+  ],
+  [
+   560.0,
+   240.0
+  ],
+  [
+   790.0,
+   270.0
+  ],
+  [
+   1000.0,
+   340.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   330.0,
+   470.0
+  ],
+  [
+   560.0,
+   600.0
+  ],
+  [
+   1080.0,
+   580.0
+  ],
+  [
+   1200.0,
+   400.0
+  ],
+  [
+   1100.0,
+   200.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   600.0,
+   120.0
+  ],
+  [
+   400.0,
+   125.0
+  ],
+  [
+   300.0,
+   125.0
+  ],
+  [
+   200.0,
+   125.0
+  ],
+  [
+   150.0,
+   88.0
+  ],
+  [
+   55.0,
+   88.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:01:41+00:00",
+ "seconds": 41.3,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   700.8,
+   254.3
+  ],
+  [
+   535.9,
+   227.5
+  ],
+  [
+   790.0,
+   285.3
+  ],
+  [
+   982.5,
+   362.2
+  ],
+  [
+   730.3,
+   467.3
+  ],
+  [
+   299.2,
+   462.1
+  ],
+  [
+   565.2,
+   567.8
+  ],
+  [
+   1052.6,
+   607.1
+  ],
+  [
+   1251.5,
+   446.5
+  ],
+  [
+   1182.9,
+   246.3
+  ],
+  [
+   1004.3,
+   140.7
+  ],
+  [
+   566.1,
+   117.8
+  ],
+  [
+   367.2,
+   136.6
+  ],
+  [
+   298.3,
+   119.7
+  ],
+  [
+   202.6,
+   136.8
+  ],
+  [
+   149.7,
+   104.4
+  ],
+  [
+   43.7,
+   99.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Central menu cluster visible; text unreadable in periphery, labels like Wheel, Stay, Play/Pause nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 2058,
+   "out_tok": 76
+  },
+  {
+   "observation": "Central menu shows Enable, Wheel, WheelClick; Running not visible yet, peripheral text blurred.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 700.8,
+   "fy": 254.3,
+   "in_tok": 2123,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows Wheel, Media, WheelClick labels; no Running yet, check right panel",
+   "decision": "fixate",
+   "x": 790,
+   "y": 270,
+   "belief_present": 45,
+   "fx": 535.9,
+   "fy": 227.5,
+   "in_tok": 2171,
+   "out_tok": 70
+  },
+  {
+   "observation": "Dropdown open showing None, Volume, Media; no Running visible yet near gaze.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 340,
+   "belief_present": 40,
+   "fx": 790.0,
+   "fy": 285.3,
+   "in_tok": 2212,
+   "out_tok": 69
+  },
+  {
+   "observation": "Dropdown shows None, Volume, Media, Tab; no Running visible near gaze; lower area unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 982.5,
+   "fy": 362.2,
+   "in_tok": 2251,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dropdown lists None, Volume, Media, Tab, Wheel, Virtual, Page, Home, Custom; lower-left area unexplored",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 730.3,
+   "fy": 467.3,
+   "in_tok": 2299,
+   "out_tok": 88
+  },
+  {
+   "observation": "Gaze on lower-left area with circle and arrows; no Running label visible; lower-right and bottom unexplored.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 299.2,
+   "fy": 462.1,
+   "in_tok": 2358,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze at lower-middle; blurred panels here, no Running label readable yet; lower-right unexplored.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 565.2,
+   "fy": 567.8,
+   "in_tok": 2406,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at lower-right; orange blur and blurred panels, no readable Running label yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 1052.6,
+   "fy": 607.1,
+   "in_tok": 2453,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right edge region around gaze is blank; no Running label visible yet, upper-right unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 1251.5,
+   "fy": 446.5,
+   "in_tok": 2494,
+   "out_tok": 66
+  },
+  {
+   "observation": "Upper-right region around gaze is blurred; no readable Running label yet near dropdown top.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1182.9,
+   "fy": 246.3,
+   "in_tok": 2536,
+   "out_tok": 65
+  },
+  {
+   "observation": "Upper-right region around gaze is blank; no Running label visible yet, upper area unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 1004.3,
+   "fy": 140.7,
+   "in_tok": 2577,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on top toolbar with Key Mapping tab; Running not visible, tabs area blurred",
+   "decision": "fixate",
+   "x": 400,
+   "y": 125,
+   "belief_present": 45,
+   "fx": 566.1,
+   "fy": 117.8,
+   "in_tok": 2618,
+   "out_tok": 67
+  },
+  {
+   "observation": "Toolbar tabs visible; Running not among Hotkey, Key Mapping, Build; check left tabs",
+   "decision": "fixate",
+   "x": 300,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 367.2,
+   "fy": 136.6,
+   "in_tok": 2661,
+   "out_tok": 70
+  },
+  {
+   "observation": "Toolbar tabs visible; Running not among visible tabs; left tabs partly blurred near Search",
+   "decision": "fixate",
+   "x": 200,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 298.3,
+   "fy": 119.7,
+   "in_tok": 2707,
+   "out_tok": 72
+  },
+  {
+   "observation": "Toolbar tabs checked; Running not seen; left tab area near Add/Remove still unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 88,
+   "belief_present": 35,
+   "fx": 202.6,
+   "fy": 136.8,
+   "in_tok": 2750,
+   "out_tok": 68
+  },
+  {
+   "observation": "Faint green word at top-left, possibly Running, just outside current gaze circle.",
+   "decision": "fixate",
+   "x": 55,
+   "y": 88,
+   "belief_present": 70,
+   "fx": 149.7,
+   "fy": 104.4,
+   "in_tok": 2794,
+   "out_tok": 216
+  },
+  {
+   "observation": "Green bold word Running is visible inside the red circle at top-left.",
+   "decision": "found",
+   "x": 55,
+   "y": 88,
+   "belief_present": 95,
+   "fx": 43.7,
+   "fy": 99.6,
+   "in_tok": 2830,
+   "out_tok": 53
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "192583",
+  "patience": 45,
+  "speed": 0.303,
+  "hasty": 0.132,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   200.0
+  ],
+  [
+   180.0,
+   120.0
+  ],
+  [
+   320.0,
+   170.0
+  ],
+  [
+   450.0,
+   170.0
+  ],
+  [
+   590.0,
+   170.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:48+00:00",
+ "seconds": 15.2,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   286.2,
+   265.2
+  ],
+  [
+   179.2,
+   93.1
+  ],
+  [
+   340.7,
+   192.1
+  ],
+  [
+   445.2,
+   158.6
+  ],
+  [
+   583.2,
+   182.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  583,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Central text is blurry fragments about beers and rooms; no Reviews label visible yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2354,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left nav shows Daily Links and Top 100 items; no Reviews label seen yet",
+   "decision": "fixate",
+   "x": 180,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 286.2,
+   "fy": 265.2,
+   "in_tok": 2405,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top nav bar has blurry items near Bspo logo; a nav label near x=320 looks like Reviews",
+   "decision": "fixate",
+   "x": 320,
+   "y": 170,
+   "belief_present": 40,
+   "fx": 179.2,
+   "fy": 93.1,
+   "in_tok": 2444,
+   "out_tok": 69
+  },
+  {
+   "observation": "Nav bar items: About, Blog, BBshop, A... Reviews may be right of BBshop, unverified.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 340.7,
+   "fy": 192.1,
+   "in_tok": 2489,
+   "out_tok": 71
+  },
+  {
+   "observation": "Archives label sharp at gaze; nav item right of it is blurred, possibly Reviews.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 445.2,
+   "fy": 158.6,
+   "in_tok": 2536,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Reviews label in nav bar, sharp and matching target text.",
+   "decision": "found",
+   "x": 583,
+   "y": 170,
+   "belief_present": 96,
+   "fx": 583.2,
+   "fy": 182.7,
+   "in_tok": 2577,
+   "out_tok": 57
+  }
+ ]
+}

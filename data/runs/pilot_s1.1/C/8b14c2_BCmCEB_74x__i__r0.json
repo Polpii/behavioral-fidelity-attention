@@ -1,0 +1,52 @@
+{
+ "agent": "C",
+ "task_id": "8b14c2_BCmCEB_74x",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:19:51+00:00",
+ "seconds": 30.2,
+ "W": 1184,
+ "H": 665,
+ "fixations": [
+  [
+   592.0,
+   332.5
+  ],
+  [
+   300.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  300,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue background with mountain, character left, dark panels; no text target visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 592.0,
+   "fy": 332.5,
+   "in_tok": 1865,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows SELECT RIDER header text; target looks like SELECT header, appears to match here.",
+   "decision": "found",
+   "x": 300,
+   "y": 60,
+   "belief_present": 85,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1916,
+   "out_tok": 66
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "dc351a_BFGBh5RJHR",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:37+00:00",
+ "seconds": 9.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   60.0
+  ],
+  [
+   206.0,
+   60.0
+  ],
+  [
+   30.0,
+   60.0
+  ],
+  [
+   28.0,
+   52.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  30,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a light pink top bar region; gaze area is white with faint grey bar.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1283,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows pink top bar with 'Virtuagym Users' text, likely the target area, though blurred.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1338,
+   "out_tok": 71
+  },
+  {
+   "observation": "Pink top bar with 'Virtuagym Users' text under gaze; back arrow likely at left edge, not yet verified",
+   "decision": "fixate",
+   "x": 30,
+   "y": 60,
+   "belief_present": 80,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1385,
+   "out_tok": 79
+  },
+  {
+   "observation": "Pink top bar with title text visible; back arrow at left edge near gaze, verifying it.",
+   "decision": "fixate",
+   "x": 28,
+   "y": 52,
+   "belief_present": 70,
+   "fx": 30.0,
+   "fy": 60.0,
+   "in_tok": 1435,
+   "out_tok": 64
+  },
+  {
+   "observation": "Pink top bar with title 'Android Virtuagym Users' and back arrow at left edge, under gaze",
+   "decision": "found",
+   "x": 30,
+   "y": 52,
+   "belief_present": 90,
+   "fx": 28.0,
+   "fy": 52.0,
+   "in_tok": 1475,
+   "out_tok": 72
+  }
+ ]
+}

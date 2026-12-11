@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "ef9433_0NejYkR3Za",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:39:55+00:00",
+ "seconds": 8.3,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   300.0,
+   220.0
+  ],
+  [
+   160.0,
+   340.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  160,
+  340
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze shows dark red gap; blurred colorful cards left and right, no clear blue target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 220,
+   "belief_present": 60,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1870,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows Big Bang Theory card; no dexter label visible; blue background cards elsewhere in periphery.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 340,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 220.0,
+   "in_tok": 1927,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on Dexter card showing DEXTER logo with blue background; label reads Dexter.",
+   "decision": "found",
+   "x": 160,
+   "y": 340,
+   "belief_present": 95,
+   "fx": 160.0,
+   "fy": 340.0,
+   "in_tok": 1977,
+   "out_tok": 64
+  }
+ ]
+}

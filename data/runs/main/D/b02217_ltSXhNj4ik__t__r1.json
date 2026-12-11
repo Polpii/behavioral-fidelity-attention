@@ -1,0 +1,254 @@
+{
+ "agent": "D",
+ "task_id": "b02217_ltSXhNj4ik",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:17:30+00:00",
+ "seconds": 42.9,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   440.0
+  ],
+  [
+   600.0,
+   500.0
+  ],
+  [
+   580.0,
+   500.0
+  ],
+  [
+   600.0,
+   520.0
+  ],
+  [
+   600.0,
+   620.0
+  ],
+  [
+   600.0,
+   690.0
+  ],
+  [
+   620.0,
+   740.0
+  ],
+  [
+   620.0,
+   810.0
+  ],
+  [
+   640.0,
+   860.0
+  ],
+  [
+   640.0,
+   880.0
+  ],
+  [
+   640.0,
+   892.0
+  ],
+  [
+   640.0,
+   870.0
+  ],
+  [
+   640.0,
+   892.0
+  ],
+  [
+   640.0,
+   896.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  655,
+  896
+ ],
+ "steps": [
+  {
+   "observation": "Red packaging-like poster in center; text too small to read in periphery; need closer look",
+   "decision": "fixate",
+   "x": 600,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2250,
+   "out_tok": 60
+  },
+  {
+   "observation": "Red poster in center; small text unreadable in periphery; check its lower text area",
+   "decision": "fixate",
+   "x": 600,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 440.0,
+   "in_tok": 2299,
+   "out_tok": 58
+  },
+  {
+   "observation": "Red poster center; lower text area inside circle still too small to read clearly.",
+   "decision": "fixate",
+   "x": 580,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 500.0,
+   "in_tok": 2333,
+   "out_tok": 57
+  },
+  {
+   "observation": "Red poster center; lower text still unreadable; small text near bottom of poster, try lower area",
+   "decision": "fixate",
+   "x": 600,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 580.0,
+   "fy": 500.0,
+   "in_tok": 2366,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red poster still unreadable at center; small text near bottom, possible button elsewhere",
+   "decision": "fixate",
+   "x": 600,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 520.0,
+   "in_tok": 2405,
+   "out_tok": 61
+  },
+  {
+   "observation": "Offer Manager button sharp under gaze; not Learn More. Text below reads 'have to say'. Check lower area.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 620.0,
+   "in_tok": 2442,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at testimonial area; text 'Fishbowl' visible at right, no Learn More yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 740,
+   "belief_present": 55,
+   "fx": 600.0,
+   "fy": 690.0,
+   "in_tok": 2491,
+   "out_tok": 73
+  },
+  {
+   "observation": "Testimonial text visible under gaze; no Learn More yet; check lower testimonial area",
+   "decision": "fixate",
+   "x": 620,
+   "y": 810,
+   "belief_present": 60,
+   "fx": 620.0,
+   "fy": 740.0,
+   "in_tok": 2535,
+   "out_tok": 63
+  },
+  {
+   "observation": "Testimonial block sharp under gaze; name and title visible, no Learn More link here.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 860,
+   "belief_present": 60,
+   "fx": 620.0,
+   "fy": 810.0,
+   "in_tok": 2574,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at bottom plus-button area; partial text 'Learn Mo...' appears just below, cut off.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 880,
+   "belief_present": 80,
+   "fx": 640.0,
+   "fy": 860.0,
+   "in_tok": 2612,
+   "out_tok": 70
+  },
+  {
+   "observation": "Partial text 'Learn Mo...' appears just below the plus button, cut off at bottom.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 892,
+   "belief_present": 85,
+   "fx": 640.0,
+   "fy": 880.0,
+   "in_tok": 2658,
+   "out_tok": 65
+  },
+  {
+   "observation": "Partial 'Learn Mo...' text visible just below plus button, cut off at bottom edge.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 870,
+   "belief_present": 85,
+   "fx": 640.0,
+   "fy": 892.0,
+   "in_tok": 2699,
+   "out_tok": 66
+  },
+  {
+   "observation": "Partial Learn Mo text visible at bottom edge, cut off; need to look lower.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 892,
+   "belief_present": 85,
+   "fx": 640.0,
+   "fy": 870.0,
+   "in_tok": 2741,
+   "out_tok": 63
+  },
+  {
+   "observation": "Partial Learn Mo text cut off at bottom edge below plus button",
+   "decision": "fixate",
+   "x": 640,
+   "y": 896,
+   "belief_present": 85,
+   "fx": 640.0,
+   "fy": 892.0,
+   "in_tok": 2780,
+   "out_tok": 57
+  },
+  {
+   "observation": "Partial 'Learn Mo' text cut off at bottom edge below the plus button.",
+   "decision": "found",
+   "x": 655,
+   "y": 896,
+   "belief_present": 85,
+   "fx": 640.0,
+   "fy": 896.0,
+   "in_tok": 2813,
+   "out_tok": 305
+  }
+ ]
+}

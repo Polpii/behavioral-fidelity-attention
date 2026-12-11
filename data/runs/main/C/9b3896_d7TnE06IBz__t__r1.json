@@ -1,0 +1,250 @@
+{
+ "agent": "C",
+ "task_id": "9b3896_d7TnE06IBz",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:20+00:00",
+ "seconds": 55.9,
+ "W": 1068,
+ "H": 667,
+ "fixations": [
+  [
+   534.0,
+   333.5
+  ],
+  [
+   400.0,
+   325.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   350.0,
+   480.0
+  ],
+  [
+   380.0,
+   200.0
+  ],
+  [
+   380.0,
+   100.0
+  ],
+  [
+   400.0,
+   20.0
+  ],
+  [
+   400.0,
+   640.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   780.0,
+   400.0
+  ],
+  [
+   780.0,
+   560.0
+  ],
+  [
+   900.0,
+   520.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   950.0,
+   200.0
+  ],
+  [
+   1018.0,
+   620.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1018,
+  620
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with article list and image; text near left column unreadable, need to inspect list.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 325,
+   "belief_present": 50,
+   "fx": 534.0,
+   "fy": 333.5,
+   "in_tok": 1751,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on article list; sharp text shows Dow S&P headline, not target; scanning left column further.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 325.0,
+   "in_tok": 1801,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp text here reads a prosthetics headline, not the target; scanning lower list items.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 1844,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation shows Dow S&P headline, not target; check upper list items",
+   "decision": "fixate",
+   "x": 380,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 350.0,
+   "fy": 480.0,
+   "in_tok": 1883,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp text at gaze shows Forbes Sen. Inhofe headline, not target; upper items unchecked",
+   "decision": "fixate",
+   "x": 380,
+   "y": 100,
+   "belief_present": 60,
+   "fx": 380.0,
+   "fy": 200.0,
+   "in_tok": 1917,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current sharp text at top shows Americans saved $1.6 trillion headline, not target.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 20,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 100.0,
+   "in_tok": 1964,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current sharp text is Dow S&P headline at top; target not seen yet; check lower items",
+   "decision": "fixate",
+   "x": 400,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 20.0,
+   "in_tok": 2003,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows Thomas Twitter headline at bottom; target not yet seen; check remaining lower items.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 640.0,
+   "in_tok": 2042,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current sharp area shows Minneapolis Police headline; target 'Hot? Don't panic!' not visible; check remaining right-side content.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 560.0,
+   "in_tok": 2089,
+   "out_tok": 80
+  },
+  {
+   "observation": "Left list items all checked; right panel is blurred article text, target not seen there yet",
+   "decision": "fixate",
+   "x": 780,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 780.0,
+   "fy": 400.0,
+   "in_tok": 2145,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right panel article text blurred; left list checked without target; need to check right side text near gaze",
+   "decision": "fixate",
+   "x": 900,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 780.0,
+   "fy": 560.0,
+   "in_tok": 2180,
+   "out_tok": 61
+  },
+  {
+   "observation": "Right article panel mostly blurred; current sharp area shows article text, no target; check upper-right region",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 520.0,
+   "in_tok": 2217,
+   "out_tok": 65
+  },
+  {
+   "observation": "Upper-right article area and top-right corner remain unchecked; target not yet seen.",
+   "decision": "fixate",
+   "x": 950,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 2258,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current sharp area shows trading floor photo; target not seen. Blue button bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 1018,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 950.0,
+   "fy": 200.0,
+   "in_tok": 2295,
+   "out_tok": 223
+  },
+  {
+   "observation": "Gaze now at bottom-right blue chat button area; the sharp region shows a blue icon, not the target text.",
+   "decision": "absent",
+   "x": 1018,
+   "y": 620,
+   "belief_present": 8,
+   "fx": 1018.0,
+   "fy": 620.0,
+   "in_tok": 2340,
+   "out_tok": 75
+  }
+ ]
+}

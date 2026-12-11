@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "201918",
+  "patience": 21,
+  "speed": -0.148,
+  "hasty": 0.049,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   180.0,
+   160.0
+  ],
+  [
+   205.0,
+   185.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:53+00:00",
+ "seconds": 7.9,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   169.6,
+   258.1
+  ],
+  [
+   200.8,
+   184.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  215,
+  184
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; orange blob appears upper-left, target likely there.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1956,
+   "out_tok": 57
+  },
+  {
+   "observation": "Orange-highlighted card at top-left; label near top reads like 'Travels' but blurred.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 185,
+   "belief_present": 70,
+   "fx": 169.6,
+   "fy": 258.1,
+   "in_tok": 2002,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange card top-left with green Travels label now sharp inside gaze circle.",
+   "decision": "found",
+   "x": 215,
+   "y": 184,
+   "belief_present": 95,
+   "fx": 200.8,
+   "fy": 184.1,
+   "in_tok": 2043,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   150.0,
+   150.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   620.0,
+   40.0
+  ],
+  [
+   660.0,
+   40.0
+  ],
+  [
+   400.0,
+   40.0
+  ],
+  [
+   520.0,
+   40.0
+  ],
+  [
+   700.0,
+   12.0
+  ],
+  [
+   400.0,
+   20.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   470.0,
+   600.0
+  ],
+  [
+   600.0,
+   780.0
+  ],
+  [
+   200.0,
+   830.0
+  ],
+  [
+   150.0,
+   830.0
+  ],
+  [
+   100.0,
+   790.0
+  ],
+  [
+   70.0,
+   872.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:55:57+00:00",
+ "seconds": 41.6,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   87.2,
+   166.0
+  ],
+  [
+   299.3,
+   82.1
+  ],
+  [
+   596.4,
+   66.3
+  ],
+  [
+   684.2,
+   43.1
+  ],
+  [
+   368.1,
+   7.2
+  ],
+  [
+   527.8,
+   32.0
+  ],
+  [
+   706.9,
+   27.0
+  ],
+  [
+   389.5,
+   20.1
+  ],
+  [
+   123.5,
+   281.2
+  ],
+  [
+   350.0,
+   671.5
+  ],
+  [
+   440.7,
+   619.7
+  ],
+  [
+   608.6,
+   818.6
+  ],
+  [
+   181.7,
+   876.0
+  ],
+  [
+   159.7,
+   839.7
+  ],
+  [
+   113.4,
+   792.8
+  ],
+  [
+   68.8,
+   885.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  70,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Blurred photo of people in center; no readable text visible in periphery yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1879,
+   "out_tok": 58
+  },
+  {
+   "observation": "Sharp check photo at top-left shows a cheque; no 'How Do I?' text visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 87.2,
+   "fy": 166.0,
+   "in_tok": 1926,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on top photo area; 'ABOUT THE' nav text visible at top right, no 'How Do I?' yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 299.3,
+   "fy": 82.1,
+   "in_tok": 1969,
+   "out_tok": 75
+  },
+  {
+   "observation": "Nav bar visible at top; 'PATIENT CARE' and 'FIND FACULTY' sharp nearby, no 'How Do I?' seen yet.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 596.4,
+   "fy": 66.3,
+   "in_tok": 2020,
+   "out_tok": 88
+  },
+  {
+   "observation": "Nav bar sharp near top right; no 'How Do I?' seen yet, checking left nav area.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 684.2,
+   "fy": 43.1,
+   "in_tok": 2084,
+   "out_tok": 67
+  },
+  {
+   "observation": "Nav bar visible at top; no How Do I text seen; checking remaining areas below the nav.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 368.1,
+   "fy": 7.2,
+   "in_tok": 2127,
+   "out_tok": 70
+  },
+  {
+   "observation": "Nav bar sharp at top; Get Started and Information For dropdowns seen, no How Do I visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 12,
+   "belief_present": 60,
+   "fx": 527.8,
+   "fy": 32.0,
+   "in_tok": 2168,
+   "out_tok": 71
+  },
+  {
+   "observation": "Nav bar checked; Make a Gift and search seen; no How Do I? yet; check top-left header area.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 20,
+   "belief_present": 60,
+   "fx": 706.9,
+   "fy": 27.0,
+   "in_tok": 2215,
+   "out_tok": 69
+  },
+  {
+   "observation": "Nav bar checked across top; no How Do I? seen. Unchecked areas remain below and left.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 389.5,
+   "fy": 20.1,
+   "in_tok": 2260,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows photos and 'Innovation' text at left; unchecked lower areas remain, no How Do I seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 123.5,
+   "fy": 281.2,
+   "in_tok": 2302,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows a pink block and an arrow button; text 'oday' partly visible, no How Do I seen yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 350.0,
+   "fy": 671.5,
+   "in_tok": 2350,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view shows gray panel and red circle area; no How Do I text visible yet, lower area unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 440.7,
+   "fy": 619.7,
+   "in_tok": 2397,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows a quote panel at lower right; no How Do I? text seen yet; lower-left area unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 830,
+   "belief_present": 45,
+   "fx": 608.6,
+   "fy": 818.6,
+   "in_tok": 2441,
+   "out_tok": 73
+  },
+  {
+   "observation": "Lower-left list partly visible near gaze; links like Centers & Programs, Labs, Studies & Trials; no How Do I yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 830,
+   "belief_present": 40,
+   "fx": 181.7,
+   "fy": 876.0,
+   "in_tok": 2490,
+   "out_tok": 79
+  },
+  {
+   "observation": "Lower-left link list near gaze; no How Do I? yet. Lower-left panel top unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 159.7,
+   "fy": 839.7,
+   "in_tok": 2545,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange box at lower-left shows blurred text resembling 'How Do I?' near (70,872).",
+   "decision": "fixate",
+   "x": 70,
+   "y": 872,
+   "belief_present": 70,
+   "fx": 113.4,
+   "fy": 792.8,
+   "in_tok": 2589,
+   "out_tok": 212
+  },
+  {
+   "observation": "Current gaze near orange box at lower-left; 'How Do I?' text appears at (70,872) and is highlighted.",
+   "decision": "found",
+   "x": 70,
+   "y": 871,
+   "belief_present": 95,
+   "fx": 68.8,
+   "fy": 885.8,
+   "in_tok": 2631,
+   "out_tok": 71
+  }
+ ]
+}

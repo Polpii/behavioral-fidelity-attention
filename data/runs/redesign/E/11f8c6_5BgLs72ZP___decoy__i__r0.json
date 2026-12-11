@@ -1,0 +1,507 @@
+{
+ "agent": "E",
+ "task_id": "11f8c6_5BgLs72ZP___decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   180.0,
+   560.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   1150.0,
+   300.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   380.0,
+   600.0
+  ],
+  [
+   120.0,
+   600.0
+  ],
+  [
+   40.0,
+   620.0
+  ],
+  [
+   1180.0,
+   600.0
+  ],
+  [
+   900.0,
+   630.0
+  ],
+  [
+   640.0,
+   640.0
+  ],
+  [
+   400.0,
+   640.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   330.0,
+   380.0
+  ],
+  [
+   120.0,
+   150.0
+  ],
+  [
+   300.0,
+   90.0
+  ],
+  [
+   560.0,
+   60.0
+  ],
+  [
+   700.0,
+   40.0
+  ],
+  [
+   1180.0,
+   120.0
+  ],
+  [
+   1190.0,
+   60.0
+  ],
+  [
+   1100.0,
+   200.0
+  ],
+  [
+   1180.0,
+   420.0
+  ],
+  [
+   1040.0,
+   470.0
+  ],
+  [
+   1066.0,
+   490.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:04+00:00",
+ "seconds": 62.7,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   230.3,
+   540.0
+  ],
+  [
+   165.3,
+   304.3
+  ],
+  [
+   1064.6,
+   4.5
+  ],
+  [
+   1143.6,
+   304.1
+  ],
+  [
+   680.1,
+   569.9
+  ],
+  [
+   380.4,
+   566.9
+  ],
+  [
+   128.5,
+   580.9
+  ],
+  [
+   25.4,
+   608.2
+  ],
+  [
+   1229.0,
+   546.9
+  ],
+  [
+   900.8,
+   623.2
+  ],
+  [
+   654.4,
+   644.3
+  ],
+  [
+   417.1,
+   666.0
+  ],
+  [
+   224.6,
+   658.1
+  ],
+  [
+   310.9,
+   402.8
+  ],
+  [
+   151.4,
+   176.8
+  ],
+  [
+   301.2,
+   111.6
+  ],
+  [
+   581.2,
+   19.9
+  ],
+  [
+   706.4,
+   41.9
+  ],
+  [
+   1229.0,
+   10.4
+  ],
+  [
+   1194.6,
+   66.5
+  ],
+  [
+   1113.2,
+   199.3
+  ],
+  [
+   1167.8,
+   413.8
+  ],
+  [
+   1043.0,
+   446.9
+  ],
+  [
+   1069.9,
+   491.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  490
+ ],
+ "steps": [
+  {
+   "observation": "Lips-like black shape at center inside red circle; target is a small undo icon, not seen yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1991,
+   "out_tok": 65
+  },
+  {
+   "observation": "Peripheral view shows no undo icon; left area is tree and grey blur, nothing matching.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 230.3,
+   "fy": 540.0,
+   "in_tok": 2045,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze area shows grey mountain blur; no undo icon visible here yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 165.3,
+   "fy": 304.3,
+   "in_tok": 2086,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows pink and white blur at top right; no undo icon seen yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1064.6,
+   "fy": 4.5,
+   "in_tok": 2124,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows blurred grey-blue area at right; no undo icon visible here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1143.6,
+   "fy": 304.1,
+   "in_tok": 2160,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on blue-grey diagonal stroke; left and bottom-left areas and bottom-right unchecked, nothing undo-like here.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 680.1,
+   "fy": 569.9,
+   "in_tok": 2198,
+   "out_tok": 86
+  },
+  {
+   "observation": "Gaze on tree area bottom-center; no undo icon seen yet, unchecked regions remain on left and bottom.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 380.4,
+   "fy": 566.9,
+   "in_tok": 2255,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on bottom-left grid labels; no undo icon visible, lower-left and bottom-center unchecked.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 128.5,
+   "fy": 580.9,
+   "in_tok": 2304,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom-left corner; undo-like icon not yet seen, bottom-right area unchecked.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 25.4,
+   "fy": 608.2,
+   "in_tok": 2352,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze at right edge; bottom-right area and bottom-center still unchecked, no undo icon seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 630,
+   "belief_present": 60,
+   "fx": 1229.0,
+   "fy": 546.9,
+   "in_tok": 2399,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-right; no undo icon visible here yet, bottom-center unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 900.8,
+   "fy": 623.2,
+   "in_tok": 2445,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at bottom-center; no undo icon visible in sharp region, bottom-center area checked partially.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 654.4,
+   "fy": 644.3,
+   "in_tok": 2487,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze at bottom edge; undo icon not visible here; bottom-center red circle area checked partially, need to look elsewhere.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 417.1,
+   "fy": 666.0,
+   "in_tok": 2532,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at bottom-left area; no undo icon visible in sharp region yet, search continues elsewhere.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 224.6,
+   "fy": 658.1,
+   "in_tok": 2586,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on mountain-forest area; no undo icon visible in sharp region yet; unchecked areas remain top-left and top-center.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 310.9,
+   "fy": 402.8,
+   "in_tok": 2632,
+   "out_tok": 83
+  },
+  {
+   "observation": "Orange-outlined patch inside red circle is not an undo icon; top-center unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 151.4,
+   "fy": 176.8,
+   "in_tok": 2686,
+   "out_tok": 268
+  },
+  {
+   "observation": "Gaze on mountain peak top-left; top-center area still unchecked, no undo icon seen",
+   "decision": "fixate",
+   "x": 560,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 301.2,
+   "fy": 111.6,
+   "in_tok": 2726,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top center; red circle shows pink blur and black shapes, no undo icon yet; top-center area partly unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 581.2,
+   "fy": 19.9,
+   "in_tok": 2767,
+   "out_tok": 76
+  },
+  {
+   "observation": "Top-center checked; remaining unchecked areas are top-right and mid-left region near edges; no undo icon seen yet.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 706.4,
+   "fy": 41.9,
+   "in_tok": 2819,
+   "out_tok": 75
+  },
+  {
+   "observation": "Top-right corner has a red-outlined window control; undo-like icon not confirmed, remaining areas unchecked nearby.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 1229.0,
+   "fy": 10.4,
+   "in_tok": 2870,
+   "out_tok": 76
+  },
+  {
+   "observation": "Top-right window controls checked; undo-like icon not confirmed; unchecked areas remain near right-middle and mid-left.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1194.6,
+   "fy": 66.5,
+   "in_tok": 2922,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze at top-right; undo-like icon not confirmed; right-middle area near the blue circle is unchecked.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 1113.2,
+   "fy": 199.3,
+   "in_tok": 2974,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows pale blue-grey area with a white blob near the pen menu; no undo icon visible; unchecked areas remain.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 1167.8,
+   "fy": 413.8,
+   "in_tok": 3024,
+   "out_tok": 79
+  },
+  {
+   "observation": "Undo icon with label visible in the pie menu near bottom of red circle.",
+   "decision": "fixate",
+   "x": 1066,
+   "y": 490,
+   "belief_present": 85,
+   "fx": 1043.0,
+   "fy": 446.9,
+   "in_tok": 3079,
+   "out_tok": 241
+  },
+  {
+   "observation": "Undo icon with label sits in the pie menu, inside the red circle at gaze.",
+   "decision": "found",
+   "x": 1066,
+   "y": 490,
+   "belief_present": 90,
+   "fx": 1069.9,
+   "fy": 491.1,
+   "in_tok": 3114,
+   "out_tok": 316
+  }
+ ]
+}

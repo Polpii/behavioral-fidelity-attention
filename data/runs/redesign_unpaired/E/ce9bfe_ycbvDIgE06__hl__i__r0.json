@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "ce9bfe_ycbvDIgE06__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "152086",
+  "patience": 29,
+  "speed": 0.251,
+  "hasty": 0.118,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   760.0,
+   530.0
+  ],
+  [
+   752.0,
+   530.0
+  ],
+  [
+   754.0,
+   531.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:49+00:00",
+ "seconds": 10.6,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   778.2,
+   518.5
+  ],
+  [
+   754.5,
+   532.2
+  ],
+  [
+   754.1,
+   530.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  754,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Center shows text blocks; a small red-blue button and orange outlined box nearby, none clearly Find a Pro yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 530,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2547,
+   "out_tok": 74
+  },
+  {
+   "observation": "Orange outlined box at center-left shows Find a Pro text, seems to match target",
+   "decision": "fixate",
+   "x": 752,
+   "y": 530,
+   "belief_present": 70,
+   "fx": 778.2,
+   "fy": 518.5,
+   "in_tok": 2610,
+   "out_tok": 60
+  },
+  {
+   "observation": "Orange box at center reads Find a Pro, matching target text; verifying closely.",
+   "decision": "fixate",
+   "x": 754,
+   "y": 531,
+   "belief_present": 85,
+   "fx": 754.5,
+   "fy": 532.2,
+   "in_tok": 2646,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange outlined box at center clearly reads Find a Pro, matching target text.",
+   "decision": "found",
+   "x": 754,
+   "y": 530,
+   "belief_present": 95,
+   "fx": 754.1,
+   "fy": 530.9,
+   "in_tok": 2682,
+   "out_tok": 58
+  }
+ ]
+}

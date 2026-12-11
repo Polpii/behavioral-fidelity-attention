@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   900.0,
+   300.0
+  ],
+  [
+   900.0,
+   245.0
+  ],
+  [
+   880.0,
+   175.0
+  ],
+  [
+   700.0,
+   175.0
+  ],
+  [
+   560.0,
+   170.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:54:34+00:00",
+ "seconds": 16.8,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   891.7,
+   303.4
+  ],
+  [
+   911.2,
+   231.8
+  ],
+  [
+   879.7,
+   182.5
+  ],
+  [
+   725.2,
+   163.4
+  ],
+  [
+   538.2,
+   164.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text near center reads 'out of your room', 'pensive beers', not Reviews; need to scan elsewhere.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2346,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows a blue highlighted bar near top right, unreadable; small icons beside it; need to check nearby nav items.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 245,
+   "belief_present": 35,
+   "fx": 891.7,
+   "fy": 303.4,
+   "in_tok": 2409,
+   "out_tok": 79
+  },
+  {
+   "observation": "Blue highlighted bar near top right, text unreadable; a nav-like area at top with a Google logo.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 911.2,
+   "fy": 231.8,
+   "in_tok": 2459,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top nav bar partly visible near search box; Reviews label not yet seen, check left of search area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 879.7,
+   "fy": 182.5,
+   "in_tok": 2503,
+   "out_tok": 65
+  },
+  {
+   "observation": "Search bar at top; nav area left of search box not yet checked closely.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 170,
+   "belief_present": 45,
+   "fx": 725.2,
+   "fy": 163.4,
+   "in_tok": 2544,
+   "out_tok": 56
+  },
+  {
+   "observation": "Reviews label is visible sharp inside the red circle at top nav bar.",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 538.2,
+   "fy": 164.9,
+   "in_tok": 2576,
+   "out_tok": 61
+  }
+ ]
+}

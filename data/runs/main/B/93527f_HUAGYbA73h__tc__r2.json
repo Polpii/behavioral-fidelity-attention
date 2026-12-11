@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "93527f_HUAGYbA73h",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:18+00:00",
+ "seconds": 11.7,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   320.0,
+   340.0
+  ],
+  [
+   316.0,
+   385.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue button columns left and right; center sharp area empty; need to check.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 340,
+   "belief_present": 60,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1771,
+   "out_tok": 59
+  },
+  {
+   "observation": "Lookup button visible below Whois, blue background, within blurred region near gaze",
+   "decision": "fixate",
+   "x": 316,
+   "y": 385,
+   "belief_present": 80,
+   "fx": 320.0,
+   "fy": 340.0,
+   "in_tok": 1771,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Lookup button, text reads Lookup on blue background; target found.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 97,
+   "fx": 316.0,
+   "fy": 385.0,
+   "in_tok": 1771,
+   "out_tok": 58
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "agent": "B",
+ "task_id": "d0bb76_2WBAQ0IekJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:23+00:00",
+ "seconds": 28.2,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   560.0,
+   90.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   640.0,
+   400.0
+  ],
+  [
+   300.0,
+   90.0
+  ],
+  [
+   60.0,
+   90.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; central area shows Enable, Wheel, WheelClick, Stay labels; no green Running visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 1873,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sharp view shows Phrase Replace tab and Hotkey Help; no Running label nearby.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 90,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 1873,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blurred UI with tabs; no green Running text visible near center; checking elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 560.0,
+   "fy": 90.0,
+   "in_tok": 1873,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred UI; sharp area shows Wheel Tab cell, not target; green Running text not visible.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 240.0,
+   "in_tok": 1873,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred UI panels; center shows Stay (beta) and Page Down/Up, no green Running text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 90,
+   "belief_present": 30,
+   "fx": 640.0,
+   "fy": 400.0,
+   "in_tok": 1873,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred UI; sharp area shows a plus sign, no green Running text here.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 90.0,
+   "in_tok": 1873,
+   "out_tok": 60
+  },
+  {
+   "observation": "Green Running label sits near top-left, inside the sharp gaze circle.",
+   "decision": "found",
+   "x": 55,
+   "y": 88,
+   "belief_present": 95,
+   "fx": 60.0,
+   "fy": 90.0,
+   "in_tok": 1873,
+   "out_tok": 61
+  }
+ ]
+}

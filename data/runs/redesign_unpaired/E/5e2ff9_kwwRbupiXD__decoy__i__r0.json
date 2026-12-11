@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "5e2ff9_kwwRbupiXD__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8af58",
+  "patience": 17,
+  "speed": -0.36,
+  "hasty": 0.413,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   80.0,
+   150.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:25+00:00",
+ "seconds": 2.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   42.4,
+   153.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  46,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows dark textured bands at top and bottom, orange blob right; nothing text-like yet.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1344,
+   "out_tok": 71
+  },
+  {
+   "observation": "Age label visible in sharp circle near BASIC section at left.",
+   "decision": "found",
+   "x": 46,
+   "y": 225,
+   "belief_present": 90,
+   "fx": 42.4,
+   "fy": 153.9,
+   "in_tok": 1404,
+   "out_tok": 57
+  }
+ ]
+}

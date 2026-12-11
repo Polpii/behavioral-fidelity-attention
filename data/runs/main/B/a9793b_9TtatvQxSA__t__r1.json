@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "a9793b_9TtatvQxSA",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:51+00:00",
+ "seconds": 10.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   360.0,
+   352.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  360,
+  352
+ ],
+ "steps": [
+  {
+   "observation": "Blurred hero banner with dark slide; text block on left, no clear shop now button visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2448,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze near headline; Shop Now button visible just below-left of gaze point.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 352,
+   "belief_present": 80,
+   "fx": 400.0,
+   "fy": 330.0,
+   "in_tok": 2448,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze lands on the dark Shop Now button in the hero banner; text reads Shop Now.",
+   "decision": "found",
+   "x": 360,
+   "y": 352,
+   "belief_present": 95,
+   "fx": 360.0,
+   "fy": 352.0,
+   "in_tok": 2448,
+   "out_tok": 64
+  }
+ ]
+}

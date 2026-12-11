@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "35bd1e_8eeeGA-SNs",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:09+00:00",
+ "seconds": 9.3,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   516.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  600,
+  516
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; a Select Language dropdown visible near center-bottom, likely target.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 516,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2163,
+   "out_tok": 62
+  },
+  {
+   "observation": "Select Language dropdown sharp under gaze, matches target text and arrow.",
+   "decision": "found",
+   "x": 600,
+   "y": 516,
+   "belief_present": 95,
+   "fx": 600.0,
+   "fy": 516.0,
+   "in_tok": 2163,
+   "out_tok": 57
+  }
+ ]
+}

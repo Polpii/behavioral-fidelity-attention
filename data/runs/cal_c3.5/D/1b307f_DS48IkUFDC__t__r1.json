@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "1b307f_DS48IkUFDC",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:55:45+00:00",
+ "seconds": 7.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   220.0
+  ],
+  [
+   272.0,
+   220.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  272,
+  220
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark UI with bright smudges near top-middle; no readable text in periphery",
+   "decision": "fixate",
+   "x": 206,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1234,
+   "out_tok": 67
+  },
+  {
+   "observation": "Button labelled 'Calibrat...' visible at right of factor row, partly readable",
+   "decision": "fixate",
+   "x": 272,
+   "y": 220,
+   "belief_present": 75,
+   "fx": 206.0,
+   "fy": 220.0,
+   "in_tok": 1285,
+   "out_tok": 66
+  },
+  {
+   "observation": "Calibrate button is sharply visible under current gaze at center-right, matching target text.",
+   "decision": "found",
+   "x": 272,
+   "y": 220,
+   "belief_present": 97,
+   "fx": 272.0,
+   "fy": 220.0,
+   "in_tok": 1322,
+   "out_tok": 59
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "61a9f0_btCOPqqP-i",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:41:09+00:00",
+ "seconds": 22.8,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   150.0,
+   470.0
+  ],
+  [
+   60.0,
+   492.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  44,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with table rows; left panel has color picker; no clear Opacity label nearby.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1793,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred UI; left color picker panel visible; no Opacity label seen yet near gaze.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 200.0,
+   "in_tok": 1847,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left color picker dominates; lower-left panel area unexplored, possible opacity slider nearby.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 300.0,
+   "in_tok": 1888,
+   "out_tok": 66
+  },
+  {
+   "observation": "Opacity label appears faintly near left slider at lower-left panel; need sharper look.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 492,
+   "belief_present": 70,
+   "fx": 150.0,
+   "fy": 470.0,
+   "in_tok": 1930,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze at Opacity label area; label reads Opacity clearly here, partially covered by red mark.",
+   "decision": "found",
+   "x": 44,
+   "y": 492,
+   "belief_present": 95,
+   "fx": 60.0,
+   "fy": 492.0,
+   "in_tok": 1968,
+   "out_tok": 66
+  }
+ ]
+}

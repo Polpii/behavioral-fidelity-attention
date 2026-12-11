@@ -1,0 +1,119 @@
+{
+ "agent": "D",
+ "task_id": "d1ef30_h7WTI0GjZc",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:43:59+00:00",
+ "seconds": 10.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   140.0,
+   358.0
+  ],
+  [
+   110.0,
+   358.0
+  ],
+  [
+   60.0,
+   358.0
+  ],
+  [
+   100.0,
+   358.0
+  ],
+  [
+   40.0,
+   358.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  40,
+  358
+ ],
+ "steps": [
+  {
+   "observation": "Red circle shows 'or' and green button area; faint text '1212' at left, not clearly readable.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 358,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1243,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows faint phone-number field text '555-1212' near left; target text partly visible, needs closer look.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 358,
+   "belief_present": 70,
+   "fx": 140.0,
+   "fy": 358.0,
+   "in_tok": 1298,
+   "out_tok": 76
+  },
+  {
+   "observation": "Phone number field text partly visible at left; target looks like the faint phone entry, needs closer look",
+   "decision": "fixate",
+   "x": 60,
+   "y": 358,
+   "belief_present": 70,
+   "fx": 110.0,
+   "fy": 358.0,
+   "in_tok": 1345,
+   "out_tok": 64
+  },
+  {
+   "observation": "Phone field at left shows faint placeholder text; current gaze near '(212' area, unclear.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 358,
+   "belief_present": 70,
+   "fx": 60.0,
+   "fy": 358.0,
+   "in_tok": 1385,
+   "out_tok": 65
+  },
+  {
+   "observation": "Faint placeholder text in phone field at left; gaze near '(212' area still unclear, needs closer look",
+   "decision": "fixate",
+   "x": 40,
+   "y": 358,
+   "belief_present": 75,
+   "fx": 100.0,
+   "fy": 358.0,
+   "in_tok": 1426,
+   "out_tok": 73
+  },
+  {
+   "observation": "Phone field at left shows faint placeholder text; target likely the field text near x=40 already fixated",
+   "decision": "found",
+   "x": 40,
+   "y": 358,
+   "belief_present": 80,
+   "fx": 40.0,
+   "fy": 358.0,
+   "in_tok": 1470,
+   "out_tok": 63
+  }
+ ]
+}

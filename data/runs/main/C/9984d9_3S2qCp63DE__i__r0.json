@@ -1,0 +1,175 @@
+{
+ "agent": "C",
+ "task_id": "9984d9_3S2qCp63DE",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:02+00:00",
+ "seconds": 29.5,
+ "W": 854,
+ "H": 667,
+ "fixations": [
+  [
+   427.0,
+   333.5
+  ],
+  [
+   200.0,
+   150.0
+  ],
+  [
+   430.0,
+   520.0
+  ],
+  [
+   430.0,
+   630.0
+  ],
+  [
+   150.0,
+   380.0
+  ],
+  [
+   600.0,
+   80.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   780.0,
+   400.0
+  ],
+  [
+   60.0,
+   560.0
+  ],
+  [
+   60.0,
+   560.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  60,
+  560
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue dialog with text; no clear Exodus reference visible yet, check toolbar area",
+   "decision": "fixate",
+   "x": 200,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 427.0,
+   "fy": 333.5,
+   "in_tok": 1561,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred task manager UI; dialog in center; nothing resembling Exodus reference yet, check lower areas",
+   "decision": "fixate",
+   "x": 430,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 150.0,
+   "in_tok": 1616,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on empty blurred area below dialog; no Exodus text visible; check bottom bar region",
+   "decision": "fixate",
+   "x": 430,
+   "y": 630,
+   "belief_present": 40,
+   "fx": 430.0,
+   "fy": 520.0,
+   "in_tok": 1662,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows bottom bar with blurred text; no Exodus reference visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 430.0,
+   "fy": 630.0,
+   "in_tok": 1704,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows blurred dialog left area; no Exodus text visible; check remaining regions.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 80,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 380.0,
+   "in_tok": 1744,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on toolbar; no Exodus reference visible; dialog and bottom bar checked, top-right remains blurred",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 80.0,
+   "in_tok": 1786,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top-right area near Help and right toolbar checked; remaining unchecked regions are right side and lower-left.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1836,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on blank right area; no Exodus reference visible; lower-left and right side unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 780.0,
+   "fy": 400.0,
+   "in_tok": 1881,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze at lower-left; blurred area, no Exodus text visible; lower-left unchecked region here.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 560.0,
+   "in_tok": 1924,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-left area blurred; no Exodus text visible; remaining unchecked regions are sparse.",
+   "decision": "absent",
+   "x": 60,
+   "y": 560,
+   "belief_present": 10,
+   "fx": 60.0,
+   "fy": 560.0,
+   "in_tok": 1970,
+   "out_tok": 66
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "agent": "C",
+ "task_id": "368917_g2N-AAWNnK",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:22:03+00:00",
+ "seconds": 156.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   375.0,
+   140.0
+  ],
+  [
+   60.0,
+   660.0
+  ],
+  [
+   375.0,
+   605.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   60.0,
+   90.0
+  ],
+  [
+   60.0,
+   90.0
+  ],
+  [
+   360.0,
+   620.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   300.0,
+   690.0
+  ],
+  [
+   375.0,
+   670.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   385.0,
+   650.0
+  ],
+  [
+   385.0,
+   685.0
+  ],
+  [
+   385.0,
+   700.0
+  ],
+  [
+   330.0,
+   700.0
+  ],
+  [
+   330.0,
+   690.0
+  ],
+  [
+   340.0,
+   620.0
+  ],
+  [
+   30.0,
+   675.0
+  ],
+  [
+   40.0,
+   685.0
+  ],
+  [
+   60.0,
+   680.0
+  ],
+  [
+   60.0,
+   660.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   30.0,
+   640.0
+  ],
+  [
+   30.0,
+   665.0
+  ]
+ ],
+ "decision": "timeout",
+ "answer": [
+  30,
+  685
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dialog covers center; target is a small calendar-like Depart icon, not visible here.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 140,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1231,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred dialog in center; top-right region blurred icons; target calendar Depart not seen yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 375.0,
+   "fy": 140.0,
+   "in_tok": 1285,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-left shows a pencil button and blurred elements; target not clearly visible yet.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 605,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 660.0,
+   "in_tok": 1327,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows scissors and copy icons at bottom-right; not the calendar Depart icon.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 375.0,
+   "fy": 605.0,
+   "in_tok": 1367,
+   "out_tok": 67
+  },
+  {
+   "observation": "Center dialog blurred; bottom-right icons seen; top-left blurred buttons remain unchecked",
+   "decision": "fixate",
+   "x": 60,
+   "y": 90,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 1410,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-left buttons are blurred; the dialog covers center; need to check the top-left area.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 90,
+   "belief_present": 50,
+   "fx": 60.0,
+   "fy": 90.0,
+   "in_tok": 1454,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top-left buttons checked and blurred; dialog covers center; bottom-left and right edges partly unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 90.0,
+   "in_tok": 1493,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-right icons checked; bottom edge partly cut off, unchecked area remains near bottom-center.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 360.0,
+   "fy": 620.0,
+   "in_tok": 1540,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-center under red circle shows blank dark canvas; bottom edge partly unchecked near buttons.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 690,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 640.0,
+   "in_tok": 1586,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom edge near buttons partly unchecked; red circle shows nav bar, no calendar icon seen.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 670,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 690.0,
+   "in_tok": 1632,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom edge partly unchecked; blurred icons near bottom-right edge remain; no calendar icon seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 375.0,
+   "fy": 670.0,
+   "in_tok": 1678,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom-right edge near copy icon partly unchecked; calendar-like icon may be near bottom edge.",
+   "decision": "fixate",
+   "x": 385,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 560.0,
+   "in_tok": 1728,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right edge partly cut off; a partial icon below copy button remains unchecked.",
+   "decision": "fixate",
+   "x": 385,
+   "y": 685,
+   "belief_present": 40,
+   "fx": 385.0,
+   "fy": 650.0,
+   "in_tok": 1774,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom edge partial icon below copy button still unchecked; gaze near bottom-right corner.",
+   "decision": "fixate",
+   "x": 385,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 385.0,
+   "fy": 685.0,
+   "in_tok": 1814,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom edge partial icon near right still blurred; dialog covers center; unchecked left-bottom region.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 385.0,
+   "fy": 700.0,
+   "in_tok": 1856,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom edge partial icon near right still blurred; left-bottom area unchecked near nav bar",
+   "decision": "fixate",
+   "x": 330,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 700.0,
+   "in_tok": 1901,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom edge near right still blurred; partial icons unchecked; left-bottom region near nav bar unchecked.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 330.0,
+   "fy": 690.0,
+   "in_tok": 1943,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-left edge near pencil button still unchecked; partial icon at left bottom edge.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 675,
+   "belief_present": 45,
+   "fx": 340.0,
+   "fy": 620.0,
+   "in_tok": 1991,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-left edge near pencil button still unchecked; partial icon visible there.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 685,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 675.0,
+   "in_tok": 2032,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom-left partial icon near pencil still unclear; left-bottom edge near nav bar unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 680,
+   "belief_present": 45,
+   "fx": 40.0,
+   "fy": 685.0,
+   "in_tok": 2069,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left partial icon near pencil still unclear; many regions checked, target not confirmed.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 680.0,
+   "in_tok": 2115,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-left partial icon near pencil still unclear; many regions checked, target not confirmed.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 660.0,
+   "in_tok": 2157,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-left and bottom-right regions checked repeatedly; calendar Depart icon still unseen, few fixations left.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 2199,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom-left partial icon near pencil button still unclear; last fixations available.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 665,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 640.0,
+   "in_tok": 2250,
+   "out_tok": 60
+  },
+  {
+   "observation": "Last fixation; bottom-left partial icon near pencil still unclear, calendar Depart not seen.",
+   "decision": "timeout",
+   "x": 30,
+   "y": 685,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 665.0,
+   "in_tok": 2286,
+   "out_tok": 68
+  }
+ ]
+}

@@ -1,0 +1,854 @@
+{
+ "agent": "D",
+ "task_id": "53faa2_sHdEvvHsCo",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:37:07+00:00",
+ "seconds": 176.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1030.0,
+   260.0
+  ],
+  [
+   1260.0,
+   800.0
+  ],
+  [
+   1100.0,
+   560.0
+  ],
+  [
+   400.0,
+   570.0
+  ],
+  [
+   700.0,
+   570.0
+  ],
+  [
+   600.0,
+   700.0
+  ],
+  [
+   300.0,
+   790.0
+  ],
+  [
+   700.0,
+   830.0
+  ],
+  [
+   400.0,
+   870.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   900.0,
+   700.0
+  ],
+  [
+   1200.0,
+   460.0
+  ],
+  [
+   500.0,
+   800.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   560.0,
+   720.0
+  ],
+  [
+   330.0,
+   640.0
+  ],
+  [
+   240.0,
+   380.0
+  ],
+  [
+   200.0,
+   650.0
+  ],
+  [
+   330.0,
+   860.0
+  ],
+  [
+   640.0,
+   880.0
+  ],
+  [
+   500.0,
+   600.0
+  ],
+  [
+   1000.0,
+   870.0
+  ],
+  [
+   1300.0,
+   700.0
+  ],
+  [
+   420.0,
+   260.0
+  ],
+  [
+   700.0,
+   360.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   600.0,
+   280.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   180.0,
+   200.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1100.0,
+   60.0
+  ],
+  [
+   900.0,
+   180.0
+  ],
+  [
+   500.0,
+   40.0
+  ],
+  [
+   240.0,
+   120.0
+  ],
+  [
+   640.0,
+   60.0
+  ],
+  [
+   800.0,
+   40.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1200.0,
+   600.0
+  ],
+  [
+   450.0,
+   740.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   1200.0,
+   870.0
+  ],
+  [
+   1300.0,
+   560.0
+  ],
+  [
+   1150.0,
+   700.0
+  ],
+  [
+   1150.0,
+   480.0
+  ],
+  [
+   1380.0,
+   640.0
+  ],
+  [
+   1300.0,
+   380.0
+  ],
+  [
+   1250.0,
+   200.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   300.0,
+   460.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   800.0,
+   760.0
+  ],
+  [
+   1200.0,
+   620.0
+  ],
+  [
+   1000.0,
+   870.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1000,
+  870
+ ],
+ "steps": [
+  {
+   "observation": "Blurred layout; blue text near center reads 'Back to downloads' type, not target; green blobs at top right and bottom right.",
+   "decision": "fixate",
+   "x": 1030,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2557,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current view shows a green Download button; not the target. Large green blob at bottom right.",
+   "decision": "fixate",
+   "x": 1260,
+   "y": 800,
+   "belief_present": 50,
+   "fx": 1030.0,
+   "fy": 260.0,
+   "in_tok": 2622,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows Download Chrome extension button on green; not target. Other green areas blurred.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 1260.0,
+   "fy": 800.0,
+   "in_tok": 2659,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on empty light area; peripheral green blobs at left-middle, no readable SEARCH TICKETS yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 570,
+   "belief_present": 50,
+   "fx": 1100.0,
+   "fy": 560.0,
+   "in_tok": 2699,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on 'Supports' text area; green bar beneath is sharp but no SEARCH TICKETS label visible.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 570,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 570.0,
+   "in_tok": 2749,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on green bar near center; no SEARCH TICKETS label visible; unexplored lower-left and middle-bottom areas remain.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 570.0,
+   "in_tok": 2799,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on dailymotion link; no SEARCH TICKETS label; green areas unexplored at lower-left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 790,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 700.0,
+   "in_tok": 2855,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on facebook/soundcloud list; no SEARCH TICKETS label visible; lower-middle green unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 830,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 790.0,
+   "in_tok": 2903,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze on twitter/hotstar list; no SEARCH TICKETS label; lower-left green area unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 870,
+   "belief_present": 55,
+   "fx": 700.0,
+   "fy": 830.0,
+   "in_tok": 2955,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on streamago/vid list; no SEARCH TICKETS label; unexplored green area lower-middle remains.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 870.0,
+   "in_tok": 3005,
+   "out_tok": 74
+  },
+  {
+   "observation": "Central gaze shows link text; no SEARCH TICKETS label seen; green areas unexplored at bottom-middle and left.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 600.0,
+   "in_tok": 3055,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows vimeo link on white; no green SEARCH TICKETS visible; unexplored green areas remain at right-middle.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 460,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 700.0,
+   "in_tok": 3107,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on Advertising area; no SEARCH TICKETS label; unexplored green areas remain at bottom-middle-left.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 1200.0,
+   "fy": 460.0,
+   "in_tok": 3163,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current view shows only links and blurred green blobs; no readable SEARCH TICKETS label yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 500.0,
+   "fy": 800.0,
+   "in_tok": 3216,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows empty light area right-middle; unexplored green areas remain at bottom-middle-left.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 720,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 3260,
+   "out_tok": 67
+  },
+  {
+   "observation": "Lower-left and bottom-middle green areas remain unexplored; no SEARCH TICKETS label seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 560.0,
+   "fy": 720.0,
+   "in_tok": 3303,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on sendspace link; no SEARCH TICKETS label; unexplored green areas remain elsewhere on screen.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 640.0,
+   "in_tok": 3352,
+   "out_tok": 76
+  },
+  {
+   "observation": "Left-middle area blurred; no readable target; unexplored green regions remain at left-lower side.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 240.0,
+   "fy": 380.0,
+   "in_tok": 3404,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower-left green area near bottom-left remains unexplored; checking the bottom-left corner.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 650.0,
+   "in_tok": 3445,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on streamago/viu list; bottom-middle green areas still unexplored, no SEARCH TICKETS seen.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 860.0,
+   "in_tok": 3486,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at bottom-middle; links visible but no SEARCH TICKETS label; green area lower-left unexplored.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 640.0,
+   "fy": 880.0,
+   "in_tok": 3538,
+   "out_tok": 74
+  },
+  {
+   "observation": "Many areas inspected; no SEARCH TICKETS label seen; green areas near lower-left still unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 870,
+   "belief_present": 40,
+   "fx": 500.0,
+   "fy": 600.0,
+   "in_tok": 3588,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom-right list; green blob near bottom-right unexplored; no SEARCH TICKETS label seen yet.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 870.0,
+   "in_tok": 3636,
+   "out_tok": 78
+  },
+  {
+   "observation": "Large green blurred blob left of the Download button remains unchecked.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 260,
+   "belief_present": 35,
+   "fx": 1300.0,
+   "fy": 700.0,
+   "in_tok": 3690,
+   "out_tok": 225
+  },
+  {
+   "observation": "Current view shows only the Paste box and blurred layout; no SEARCH TICKETS label readable here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 360,
+   "belief_present": 45,
+   "fx": 420.0,
+   "fy": 260.0,
+   "in_tok": 3721,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many areas checked; no SEARCH TICKETS label seen; unexplored green area near top-left of page remains.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 360.0,
+   "in_tok": 3765,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Download button area; no SEARCH TICKETS label; green blob left of button unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 3813,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many areas checked; green blob left of Download button unchecked; no target label seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 280,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 260.0,
+   "in_tok": 3858,
+   "out_tok": 62
+  },
+  {
+   "observation": "Many areas checked; no SEARCH TICKETS label seen; remaining green area near top-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 280.0,
+   "in_tok": 3896,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-left area near gaze is blank; unexplored green region at top-left remains unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 3942,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-left area blank; large unexplored green region remains at top-right and upper-middle blurred areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 180.0,
+   "fy": 200.0,
+   "in_tok": 3982,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many areas checked; top-right green blob near gaze is blurred; upper-middle unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 4026,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-right gaze shows Help link; upper-middle blurred areas and top-right green blob unchecked, no target seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 60.0,
+   "in_tok": 4069,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top header area has blurred green blobs; left-header region still unchecked, no label readable here.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 180.0,
+   "in_tok": 4119,
+   "out_tok": 317
+  },
+  {
+   "observation": "Gaze at top header; many areas checked, no SEARCH TICKETS label seen; unchecked green areas remain at left-top.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 500.0,
+   "fy": 40.0,
+   "in_tok": 4158,
+   "out_tok": 77
+  },
+  {
+   "observation": "Top-left area blank; unchecked green region near upper-middle header remains, no label readable.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 240.0,
+   "fy": 120.0,
+   "in_tok": 4211,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many areas checked; no SEARCH TICKETS label seen; unexplored green blob near top header left of Help.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 60.0,
+   "in_tok": 4250,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top header; Install and Help visible, no SEARCH TICKETS label; unchecked areas remain",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 30,
+   "fx": 800.0,
+   "fy": 40.0,
+   "in_tok": 4297,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many areas checked; no SEARCH TICKETS label seen; unexplored green area near center-right remains.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 4345,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on empty right area; no SEARCH TICKETS label; checking lower-left-middle gap.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 740,
+   "belief_present": 30,
+   "fx": 1200.0,
+   "fy": 600.0,
+   "in_tok": 4391,
+   "out_tok": 460
+  },
+  {
+   "observation": "Many areas checked; no SEARCH TICKETS label seen; remaining unexplored green area near lower-middle right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 450.0,
+   "fy": 740.0,
+   "in_tok": 4436,
+   "out_tok": 74
+  },
+  {
+   "observation": "Many areas checked; no SEARCH TICKETS label seen; green blob near lower-middle unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 870,
+   "belief_present": 25,
+   "fx": 1000.0,
+   "fy": 780.0,
+   "in_tok": 4486,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom-right; green Chrome extension button sharp, no SEARCH TICKETS; unexplored green areas remain mid-right.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1200.0,
+   "fy": 870.0,
+   "in_tok": 4533,
+   "out_tok": 84
+  },
+  {
+   "observation": "Many areas checked; unexplored green region at mid-right near gaze; no label seen yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 1300.0,
+   "fy": 560.0,
+   "in_tok": 4593,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many areas checked; no SEARCH TICKETS label seen; mid-right green area near gaze unchecked.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 480,
+   "belief_present": 25,
+   "fx": 1150.0,
+   "fy": 700.0,
+   "in_tok": 4634,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on mid-right area; no SEARCH TICKETS label visible; many areas checked, none readable here.",
+   "decision": "fixate",
+   "x": 1380,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 1150.0,
+   "fy": 480.0,
+   "in_tok": 4682,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right-middle area is empty light background; no readable SEARCH TICKETS label here.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 380,
+   "belief_present": 30,
+   "fx": 1380.0,
+   "fy": 640.0,
+   "in_tok": 4730,
+   "out_tok": 291
+  },
+  {
+   "observation": "Many areas checked; right-middle and top-right unexplored; no SEARCH TICKETS label seen yet.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 200,
+   "belief_present": 25,
+   "fx": 1300.0,
+   "fy": 380.0,
+   "in_tok": 4769,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top-right empty area; many regions checked, no SEARCH TICKETS seen; green blob unexplored",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 1250.0,
+   "fy": 200.0,
+   "in_tok": 4817,
+   "out_tok": 74
+  },
+  {
+   "observation": "Most regions checked; left-middle area around y=460 still unexplored, no label readable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 460,
+   "belief_present": 30,
+   "fx": 1100.0,
+   "fy": 420.0,
+   "in_tok": 4867,
+   "out_tok": 227
+  },
+  {
+   "observation": "Gaze at left-middle; blurred layout, no readable SEARCH TICKETS label; many areas checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 460.0,
+   "in_tok": 4905,
+   "out_tok": 71
+  },
+  {
+   "observation": "Most areas checked; unexplored gap in middle-bottom links region with no readable label.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 760,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 4952,
+   "out_tok": 416
+  },
+  {
+   "observation": "Gaze on dailymotion area; no SEARCH TICKETS label visible; many areas checked, few left.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 800.0,
+   "fy": 760.0,
+   "in_tok": 4990,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on empty right area; many regions checked, no SEARCH TICKETS label; few areas remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 870,
+   "belief_present": 25,
+   "fx": 1200.0,
+   "fy": 620.0,
+   "in_tok": 5037,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right list checked; no SEARCH TICKETS label; green blob region near mid-left-bottom unexplored.",
+   "decision": "absent",
+   "x": 1000,
+   "y": 870,
+   "belief_present": 8,
+   "fx": 1000.0,
+   "fy": 870.0,
+   "in_tok": 5083,
+   "out_tok": 75
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "agent": "C",
+ "task_id": "ef9433_0NejYkR3Za",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:43:05+00:00",
+ "seconds": 48.4,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   880.0,
+   250.0
+  ],
+  [
+   790.0,
+   420.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   880.0,
+   480.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   240.0,
+   350.0
+  ],
+  [
+   200.0,
+   380.0
+  ],
+  [
+   200.0,
+   330.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  380
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows movie posters; no readable label near center; need to inspect elsewhere.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1843,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows Hotel Transylvania poster; not the target label; need other areas.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 1898,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows The Campaign poster; not the target label; check other posters.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 880.0,
+   "fy": 250.0,
+   "in_tok": 1937,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows a poster with a person near center; no readable target label yet; check left-bottom posters.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 790.0,
+   "fy": 420.0,
+   "in_tok": 1972,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current sharp view shows Cloud Atlas poster; no dexter label; remaining posters unchecked, bottom-right poster next",
+   "decision": "fixate",
+   "x": 880,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 470.0,
+   "in_tok": 2013,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current view shows Skyfall poster sharp; no dexter label; other areas unchecked, left panels blurred.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 880.0,
+   "fy": 480.0,
+   "in_tok": 2066,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view shows Paranormal Activity 4 poster; no dexter label; left panels still unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2114,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows Dexter banner partially; label reads Dexter but need to verify text",
+   "decision": "fixate",
+   "x": 240,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 2160,
+   "out_tok": 63
+  },
+  {
+   "observation": "Dexter banner at left is under gaze; label reads Dexter, verifying exact text",
+   "decision": "fixate",
+   "x": 200,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 240.0,
+   "fy": 350.0,
+   "in_tok": 2199,
+   "out_tok": 62
+  },
+  {
+   "observation": "Dexter banner under gaze reads Dexter; label text 'dexter dexter' not confirmed yet, check nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 380.0,
+   "in_tok": 2237,
+   "out_tok": 75
+  },
+  {
+   "observation": "Dexter banner under gaze reads Dexter; label text still unverified, likely the target",
+   "decision": "found",
+   "x": 200,
+   "y": 380,
+   "belief_present": 80,
+   "fx": 200.0,
+   "fy": 330.0,
+   "in_tok": 2288,
+   "out_tok": 60
+  }
+ ]
+}

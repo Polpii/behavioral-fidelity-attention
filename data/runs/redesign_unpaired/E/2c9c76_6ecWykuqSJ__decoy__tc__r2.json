@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "2c9c76_6ecWykuqSJ__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d3f231",
+  "patience": 21,
+  "speed": 0.078,
+  "hasty": 0.312,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   150.0
+  ],
+  [
+   730.0,
+   95.0
+  ],
+  [
+   400.0,
+   520.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   300.0,
+   110.0
+  ],
+  [
+   700.0,
+   400.0
+  ],
+  [
+   655.0,
+   430.0
+  ],
+  [
+   640.0,
+   580.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:54+00:00",
+ "seconds": 17.8,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   673.6,
+   160.7
+  ],
+  [
+   746.4,
+   106.5
+  ],
+  [
+   373.6,
+   495.4
+  ],
+  [
+   213.7,
+   191.6
+  ],
+  [
+   318.9,
+   104.1
+  ],
+  [
+   653.4,
+   315.9
+  ],
+  [
+   657.5,
+   430.3
+  ],
+  [
+   654.6,
+   581.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  652,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google-like logo at center; no readable Settings label visible yet",
+   "decision": "fixate",
+   "x": 700,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1699,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp area shows Close all tabs and Hide tabs; no Settings label here yet.",
+   "decision": "fixate",
+   "x": 730,
+   "y": 95,
+   "belief_present": 40,
+   "fx": 673.6,
+   "fy": 160.7,
+   "in_tok": 1746,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp area shows favorites and history icons; no Settings label visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 746.4,
+   "fy": 106.5,
+   "in_tok": 1786,
+   "out_tok": 59
+  },
+  {
+   "observation": "Search box and Pesquisa button visible, no Settings label seen yet in center-left area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 373.6,
+   "fy": 495.4,
+   "in_tok": 1821,
+   "out_tok": 63
+  },
+  {
+   "observation": "Orange highlighted box at top-left, unreadable; Settings not yet seen in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 213.7,
+   "fy": 191.6,
+   "in_tok": 1860,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top-left URL bar area; no Settings label seen yet, unexplored right-lower region remains.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 318.9,
+   "fy": 104.1,
+   "in_tok": 1901,
+   "out_tok": 75
+  },
+  {
+   "observation": "Faint blurred label near lower menu area at right; possibly Settings, needs checking.",
+   "decision": "fixate",
+   "x": 655,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 653.4,
+   "fy": 315.9,
+   "in_tok": 1947,
+   "out_tok": 165
+  },
+  {
+   "observation": "Menu list visible; Language and About readable, no Settings label seen yet near gaze.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 580,
+   "belief_present": 40,
+   "fx": 657.5,
+   "fy": 430.3,
+   "in_tok": 1985,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows Settings label sharply at lower menu area, matching target.",
+   "decision": "found",
+   "x": 652,
+   "y": 541,
+   "belief_present": 92,
+   "fx": 654.6,
+   "fy": 581.5,
+   "in_tok": 2023,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,564 @@
+{
+ "agent": "E",
+ "task_id": "d0bb76_2WBAQ0IekJ__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   900.0,
+   40.0
+  ],
+  [
+   300.0,
+   30.0
+  ],
+  [
+   1000.0,
+   20.0
+  ],
+  [
+   700.0,
+   20.0
+  ],
+  [
+   180.0,
+   30.0
+  ],
+  [
+   1000.0,
+   12.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   120.0,
+   400.0
+  ],
+  [
+   900.0,
+   270.0
+  ],
+  [
+   900.0,
+   270.0
+  ],
+  [
+   899.0,
+   300.0
+  ],
+  [
+   900.0,
+   313.0
+  ],
+  [
+   899.0,
+   263.0
+  ],
+  [
+   900.0,
+   262.0
+  ],
+  [
+   860.0,
+   258.0
+  ],
+  [
+   900.0,
+   313.0
+  ],
+  [
+   1000.0,
+   320.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1100.0,
+   380.0
+  ],
+  [
+   1190.0,
+   260.0
+  ],
+  [
+   1150.0,
+   30.0
+  ],
+  [
+   500.0,
+   30.0
+  ],
+  [
+   160.0,
+   20.0
+  ],
+  [
+   60.0,
+   88.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:50+00:00",
+ "seconds": 56.8,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   367.7,
+   107.3
+  ],
+  [
+   798.2,
+   11.8
+  ],
+  [
+   290.5,
+   84.9
+  ],
+  [
+   1059.8,
+   35.7
+  ],
+  [
+   681.0,
+   104.1
+  ],
+  [
+   249.3,
+   30.5
+  ],
+  [
+   1049.6,
+   167.1
+  ],
+  [
+   668.1,
+   489.1
+  ],
+  [
+   205.6,
+   284.6
+  ],
+  [
+   130.6,
+   399.4
+  ],
+  [
+   755.2,
+   412.6
+  ],
+  [
+   899.5,
+   263.4
+  ],
+  [
+   898.5,
+   297.9
+  ],
+  [
+   899.2,
+   313.8
+  ],
+  [
+   905.0,
+   266.0
+  ],
+  [
+   900.2,
+   261.9
+  ],
+  [
+   858.5,
+   250.9
+  ],
+  [
+   923.2,
+   315.3
+  ],
+  [
+   998.0,
+   321.2
+  ],
+  [
+   1092.3,
+   301.4
+  ],
+  [
+   998.4,
+   542.4
+  ],
+  [
+   1081.6,
+   389.3
+  ],
+  [
+   1183.9,
+   257.4
+  ],
+  [
+   1148.6,
+   27.7
+  ],
+  [
+   486.0,
+   0.0
+  ],
+  [
+   116.6,
+   0.0
+  ],
+  [
+   45.7,
+   97.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Central menu-like shapes visible; blue band at top edge, text unreadable in periphery; need to check top-left blue area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 2059,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows menu labels 'Replace', 'Hotkey' near top; blue band at top edge, no Running label seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 367.7,
+   "fy": 107.3,
+   "in_tok": 2122,
+   "out_tok": 77
+  },
+  {
+   "observation": "Blue band at top edge; no readable Running label; menu items Stay, WheelClick visible",
+   "decision": "fixate",
+   "x": 300,
+   "y": 30,
+   "belief_present": 50,
+   "fx": 798.2,
+   "fy": 11.8,
+   "in_tok": 2175,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blue band at top edge; no readable Running label near gaze; try top-right blue area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 20,
+   "belief_present": 45,
+   "fx": 290.5,
+   "fy": 84.9,
+   "in_tok": 2215,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows blue title bar with red circle; no Running label readable here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 20,
+   "belief_present": 40,
+   "fx": 1059.8,
+   "fy": 35.7,
+   "in_tok": 2254,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blue title bar and tabs visible; no readable Running label near gaze yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 30,
+   "belief_present": 60,
+   "fx": 681.0,
+   "fy": 104.1,
+   "in_tok": 2289,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blue title bar visible at top; no readable Running label near gaze yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 12,
+   "belief_present": 40,
+   "fx": 249.3,
+   "fy": 30.5,
+   "in_tok": 2325,
+   "out_tok": 59
+  },
+  {
+   "observation": "Right-side area is blank white and blue smears; no readable Running label here.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1049.6,
+   "fy": 167.1,
+   "in_tok": 2360,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze on central lower menu area; no readable Running label; blue regions remain unchecked at left and lower right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 668.1,
+   "fy": 489.1,
+   "in_tok": 2393,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows VolumeMute on blue left panel; not Running. Check lower-left blue area.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 205.6,
+   "fy": 284.6,
+   "in_tok": 2439,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows Page Down/Up on white panel; no Running label; blue area near right unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 270,
+   "belief_present": 40,
+   "fx": 130.6,
+   "fy": 399.4,
+   "in_tok": 2483,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right-side blue smeared band near Media items; no readable Running label yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 270,
+   "belief_present": 45,
+   "fx": 755.2,
+   "fy": 412.6,
+   "in_tok": 2527,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on blue highlighted row reading blurry; text not clearly Running yet",
+   "decision": "fixate",
+   "x": 899,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 899.5,
+   "fy": 263.4,
+   "in_tok": 2561,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze on blurry highlighted row; the row below at y~313 looks like blue item, unread.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 313,
+   "belief_present": 45,
+   "fx": 898.5,
+   "fy": 297.9,
+   "in_tok": 2598,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on highlighted row at y~313 reads blurry; the rows above are unclear; need to check the row at y~263 more closely.",
+   "decision": "fixate",
+   "x": 899,
+   "y": 263,
+   "belief_present": 40,
+   "fx": 899.2,
+   "fy": 313.8,
+   "in_tok": 2641,
+   "out_tok": 79
+  },
+  {
+   "observation": "Highlighted rows near gaze are blurry; row at y~263 still unread, need closer look",
+   "decision": "fixate",
+   "x": 900,
+   "y": 262,
+   "belief_present": 40,
+   "fx": 905.0,
+   "fy": 266.0,
+   "in_tok": 2696,
+   "out_tok": 64
+  },
+  {
+   "observation": "Highlighted row at y~263 still blurry; text near gaze reads Volume-like, not Running yet.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 258,
+   "belief_present": 40,
+   "fx": 900.2,
+   "fy": 261.9,
+   "in_tok": 2736,
+   "out_tok": 69
+  },
+  {
+   "observation": "Highlighted row at gaze reads Volume-like; the blue row lower at y~313 still unread, Running not seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 313,
+   "belief_present": 40,
+   "fx": 858.5,
+   "fy": 250.9,
+   "in_tok": 2781,
+   "out_tok": 73
+  },
+  {
+   "observation": "Highlighted rows near gaze read Volume and Volume-like; no Running label seen yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 320,
+   "belief_present": 35,
+   "fx": 923.2,
+   "fy": 315.3,
+   "in_tok": 2830,
+   "out_tok": 70
+  },
+  {
+   "observation": "Highlighted blue rows near right list read Volume-like; Running not seen; left blue panel checked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 998.0,
+   "fy": 321.2,
+   "in_tok": 2870,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on blue row reads Volume; Running label not seen in visited areas yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1092.3,
+   "fy": 301.4,
+   "in_tok": 2914,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on right list area; blue rows checked; Running not seen; lower-right blank region unchecked",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 998.4,
+   "fy": 542.4,
+   "in_tok": 2953,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right list shows Volume, Media, Tab, Window; Running not seen yet; check upper-right blue band",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 1081.6,
+   "fy": 389.3,
+   "in_tok": 2997,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on red circle area at top right; blue title bar visible, no Running label readable here.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 30,
+   "belief_present": 40,
+   "fx": 1183.9,
+   "fy": 257.4,
+   "in_tok": 3043,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many regions checked; no Running label seen; top-left blue title bar area unchecked near menu.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 30,
+   "belief_present": 35,
+   "fx": 1148.6,
+   "fy": 27.7,
+   "in_tok": 3083,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many regions checked, no Running label; top-left blue title area near menu unchecked",
+   "decision": "fixate",
+   "x": 160,
+   "y": 20,
+   "belief_present": 35,
+   "fx": 486.0,
+   "fy": 0.0,
+   "in_tok": 3124,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-left orange-highlighted button area near gaze reads blurry; Running label possibly there, needs closer look.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 88,
+   "belief_present": 40,
+   "fx": 116.6,
+   "fy": 0.0,
+   "in_tok": 3160,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange-highlighted button at top-left looks like Running label, within red circle now sharp.",
+   "decision": "found",
+   "x": 55,
+   "y": 88,
+   "belief_present": 92,
+   "fx": 45.7,
+   "fy": 97.4,
+   "in_tok": 3207,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "d7d901_O3bK1uDKzy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:41+00:00",
+ "seconds": 16.6,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   880.0,
+   200.0
+  ],
+  [
+   838.0,
+   275.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  838,
+  275
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; a blue heading 'Popular energy topics' at right, no clear target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2167,
+   "out_tok": 65
+  },
+  {
+   "observation": "Login panel sharp at gaze; no 'Energy solutions for my business' visible here yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 420.0,
+   "in_tok": 2221,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange box shows 'Energy solutions for My Home'; 'My Business' box directly below, likely target.",
+   "decision": "fixate",
+   "x": 838,
+   "y": 275,
+   "belief_present": 80,
+   "fx": 880.0,
+   "fy": 200.0,
+   "in_tok": 2262,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on 'My Business' orange box; text 'Energy solutions for My Business' appears sharp here.",
+   "decision": "found",
+   "x": 838,
+   "y": 275,
+   "belief_present": 95,
+   "fx": 838.0,
+   "fy": 275.0,
+   "in_tok": 2307,
+   "out_tok": 68
+  }
+ ]
+}

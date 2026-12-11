@@ -1,0 +1,524 @@
+{
+ "agent": "D",
+ "task_id": "b66ff3_7fPZHPr-gk",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:31:41+00:00",
+ "seconds": 92.8,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   480.0,
+   500.0
+  ],
+  [
+   250.0,
+   620.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   700.0,
+   660.0
+  ],
+  [
+   690.0,
+   742.0
+  ],
+  [
+   400.0,
+   800.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   980.0,
+   690.0
+  ],
+  [
+   960.0,
+   600.0
+  ],
+  [
+   1000.0,
+   530.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   340.0,
+   360.0
+  ],
+  [
+   300.0,
+   320.0
+  ],
+  [
+   600.0,
+   200.0
+  ],
+  [
+   240.0,
+   560.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   60.0,
+   250.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   400.0,
+   60.0
+  ],
+  [
+   760.0,
+   60.0
+  ],
+  [
+   1050.0,
+   120.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1054,
+  58
+ ],
+ "steps": [
+  {
+   "observation": "Central text panel visible but unreadable; blurred periphery shows blue background, no clear target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2256,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at left panel; text unreadable; blurred thumbnails and white boxes visible, no clear Tutorials label yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2311,
+   "out_tok": 77
+  },
+  {
+   "observation": "Right panel thumbnail sharp but shows a software window, not Tutorials label; text near right panel blurred.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 2364,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at lower center; text near bottom reads Answers Converters, not Tutorials; need other areas.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 480.0,
+   "fy": 500.0,
+   "in_tok": 2410,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-left link list is sharp here; text reads downloads links, no Tutorials yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 250.0,
+   "fy": 620.0,
+   "in_tok": 2455,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fixation shows link list with Sound Players, no Tutorials; check remaining lower-right links.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 560.0,
+   "in_tok": 2496,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on lower-right link list; text readable but no Tutorials label seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2539,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows Antivirus and File Managers links; no Tutorials label yet.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 742,
+   "belief_present": 55,
+   "fx": 700.0,
+   "fy": 660.0,
+   "in_tok": 2577,
+   "out_tok": 190
+  },
+  {
+   "observation": "Current view shows Text Viewers and Video Tools links; no Tutorials label seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 800,
+   "belief_present": 55,
+   "fx": 690.0,
+   "fy": 742.0,
+   "in_tok": 2614,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows Conversion and Codecs links; no Tutorials label, install button below.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 800.0,
+   "in_tok": 2655,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right sidebar shows Screen Savers, Sys Utils, Web Design; Tutorials not yet seen clearly.",
+   "decision": "fixate",
+   "x": 980,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 780.0,
+   "in_tok": 2694,
+   "out_tok": 80
+  },
+  {
+   "observation": "Right sidebar shows Security, Screen Savers, Sys Utils; no Tutorials label seen yet.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 980.0,
+   "fy": 690.0,
+   "in_tok": 2745,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right sidebar partly seen; Tutorials label not among readable items yet; upper sidebar unexplored",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 530,
+   "belief_present": 45,
+   "fx": 960.0,
+   "fy": 600.0,
+   "in_tok": 2792,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right sidebar top items Economics, Games Play, Graphics visible; no Tutorials seen; unexplored area remains",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 530.0,
+   "in_tok": 2838,
+   "out_tok": 75
+  },
+  {
+   "observation": "Right sidebar top items visible clearly; Tutorials not among them; unexplored top-left area of sidebar remains.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 470.0,
+   "in_tok": 2889,
+   "out_tok": 79
+  },
+  {
+   "observation": "Sidebar top items read Audio, Coding, Networking, Desktop Tuning; no Tutorials seen; left panels unexplored.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 360,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 400.0,
+   "in_tok": 2939,
+   "out_tok": 80
+  },
+  {
+   "observation": "Central panel text unreadable here; Tutorials not seen in sidebar or link lists yet; left top area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 340.0,
+   "fy": 360.0,
+   "in_tok": 2995,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sidebar and link lists checked; top header area and left panels still unexplored; no Tutorials seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 320.0,
+   "in_tok": 3044,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top header area and left panels unexplored; sidebar and link lists checked without Tutorials.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 200.0,
+   "in_tok": 3090,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current link list readable here; no Tutorials label. Bottom-right and top areas largely checked; try mid-left links.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 240.0,
+   "fy": 560.0,
+   "in_tok": 3130,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows link list near Board Games and Puzzle; no Tutorials label visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 3178,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows link list near Pop-Up and Morphers; no Tutorials label visible; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 3219,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current view shows Antivirus and More links; no Tutorials label visible nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 700.0,
+   "in_tok": 3268,
+   "out_tok": 61
+  },
+  {
+   "observation": "Left panel and mid-left links remain unread; Tutorials not seen yet; checking unexplored bottom-left area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 3305,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-left link rows visible but no Tutorials label; unexplored areas remain near left edge and header.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 700.0,
+   "in_tok": 3354,
+   "out_tok": 69
+  },
+  {
+   "observation": "Mid-left link rows checked; no Tutorials label seen; sidebar and links mostly explored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 600.0,
+   "in_tok": 3399,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many areas checked; Tutorials not seen; sidebar top and header largely explored, left edge remains.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 600.0,
+   "in_tok": 3442,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left edge and header largely unexplored; current gaze on left panel text, no Tutorials seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 100.0,
+   "fy": 400.0,
+   "in_tok": 3486,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left edge and header area still unexplored; no Tutorials label seen in checked regions.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 250.0,
+   "in_tok": 3528,
+   "out_tok": 62
+  },
+  {
+   "observation": "Many areas checked; Tutorials not seen; header and top-right unexplored, moving gaze to header area.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 3566,
+   "out_tok": 69
+  },
+  {
+   "observation": "Header area checked; top-right region near logo unexplored, no Tutorials seen yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 60.0,
+   "in_tok": 3611,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top-right header near logo; no Tutorials label visible; most areas checked.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 760.0,
+   "fy": 60.0,
+   "in_tok": 3650,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red circle covers sidebar top; 'TUTORIALS' label appears at top right, sharp now under gaze area.",
+   "decision": "found",
+   "x": 1054,
+   "y": 58,
+   "belief_present": 92,
+   "fx": 1050.0,
+   "fy": 120.0,
+   "in_tok": 3690,
+   "out_tok": 72
+  }
+ ]
+}

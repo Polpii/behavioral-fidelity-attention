@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "d1ef30_h7WTI0GjZc",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:13+00:00",
+ "seconds": 4.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   110.0,
+   358.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  358
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen; faint text near gaze at left shows phone-like string, not yet clear",
+   "decision": "fixate",
+   "x": 110,
+   "y": 358,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1146,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near phone-number input field; placeholder text shows the target phone number.",
+   "decision": "found",
+   "x": 110,
+   "y": 358,
+   "belief_present": 92,
+   "fx": 110.0,
+   "fy": 358.0,
+   "in_tok": 1146,
+   "out_tok": 57
+  }
+ ]
+}

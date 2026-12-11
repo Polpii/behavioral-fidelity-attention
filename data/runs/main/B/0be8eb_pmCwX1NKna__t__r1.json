@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "0be8eb_pmCwX1NKna",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:39+00:00",
+ "seconds": 7.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   206.0,
+   660.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text list of release notes; no clear OK button visible near gaze.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1135,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred dialog with an OK button at bottom centre, near gaze.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 660,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 600.0,
+   "in_tok": 1135,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze lands on a sharp red-circled OK button at bottom center.",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 95,
+   "fx": 206.0,
+   "fy": 660.0,
+   "in_tok": 1135,
+   "out_tok": 56
+  }
+ ]
+}

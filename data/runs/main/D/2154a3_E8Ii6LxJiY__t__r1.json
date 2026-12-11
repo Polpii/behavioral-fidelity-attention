@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "2154a3_E8Ii6LxJiY",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:15:51+00:00",
+ "seconds": 11.3,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   470.0,
+   175.0
+  ],
+  [
+   560.0,
+   170.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Central text fragments visible, mostly beer-related; no Reviews label yet; scanning elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2249,
+   "out_tok": 69
+  },
+  {
+   "observation": "Nav bar shows BBlog and BBshop; Reviews label not visible yet, likely nearby in nav area.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 175,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 2307,
+   "out_tok": 72
+  },
+  {
+   "observation": "Nav bar shows BBlog, BBshop, Archives; a partially blurred label 'Re...' sits just right of Archives.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 170,
+   "belief_present": 85,
+   "fx": 470.0,
+   "fy": 175.0,
+   "in_tok": 2355,
+   "out_tok": 77
+  },
+  {
+   "observation": "Reviews label is sharp inside the red circle at nav bar center-right.",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 97,
+   "fx": 560.0,
+   "fy": 170.0,
+   "in_tok": 2408,
+   "out_tok": 61
+  }
+ ]
+}

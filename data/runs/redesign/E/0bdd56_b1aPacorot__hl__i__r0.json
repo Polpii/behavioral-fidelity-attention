@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "0bdd56_b1aPacorot__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   160.0,
+   228.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:44+00:00",
+ "seconds": 4.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   203.5,
+   181.9
+  ],
+  [
+   154.5,
+   219.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  228
+ ],
+ "steps": [
+  {
+   "observation": "Center shows Nursing and Pumping text in pink; target is pink text with giraffe icon, likely a menu item nearby.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 25,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1363,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows Measurements text in pink, but icon unclear; giraffe icon not verified",
+   "decision": "fixate",
+   "x": 160,
+   "y": 228,
+   "belief_present": 60,
+   "fx": 203.5,
+   "fy": 181.9,
+   "in_tok": 1427,
+   "out_tok": 71
+  },
+  {
+   "observation": "Measurements row is at gaze; giraffe icon at left edge appears yellow-brown, likely matching target.",
+   "decision": "found",
+   "x": 60,
+   "y": 228,
+   "belief_present": 85,
+   "fx": 154.5,
+   "fy": 219.8,
+   "in_tok": 1469,
+   "out_tok": 73
+  }
+ ]
+}

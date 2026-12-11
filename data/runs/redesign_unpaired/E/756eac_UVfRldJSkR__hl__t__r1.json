@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "756eac_UVfRldJSkR__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   205.0,
+   381.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:50+00:00",
+ "seconds": 2.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   204.0,
+   380.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  203,
+  380
+ ],
+ "steps": [
+  {
+   "observation": "Gaze lands on the orange 'Level 1' box already visible in the centre.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 381,
+   "belief_present": 85,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1323,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze already on orange 'Level 1' box in centre; text appears legible there.",
+   "decision": "found",
+   "x": 203,
+   "y": 380,
+   "belief_present": 95,
+   "fx": 204.0,
+   "fy": 380.7,
+   "in_tok": 1372,
+   "out_tok": 59
+  }
+ ]
+}

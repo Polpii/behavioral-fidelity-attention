@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "de271c_7X-d99jX1u",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:12:49+00:00",
+ "seconds": 2.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   270.0,
+   630.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  270,
+  632
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a green blob near lower center resembles target green button.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 630,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1248,
+   "out_tok": 57
+  },
+  {
+   "observation": "Green play button sits at lower right, now sharp under gaze; matches target.",
+   "decision": "found",
+   "x": 270,
+   "y": 632,
+   "belief_present": 95,
+   "fx": 270.0,
+   "fy": 630.0,
+   "in_tok": 1294,
+   "out_tok": 56
+  }
+ ]
+}

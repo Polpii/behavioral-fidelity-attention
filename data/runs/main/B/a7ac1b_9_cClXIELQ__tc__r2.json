@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "a7ac1b_9_cClXIELQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:51+00:00",
+ "seconds": 8.0,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   145.0,
+   628.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  145,
+  628
+ ],
+ "steps": [
+  {
+   "observation": "Blurred menu items; sharp text at center reads Run at Windows startup, Night Mode. No Language yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1215,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred menu list; Always on Top sharp at gaze; Language item near bottom, not yet sharp",
+   "decision": "fixate",
+   "x": 145,
+   "y": 628,
+   "belief_present": 70,
+   "fx": 300.0,
+   "fy": 560.0,
+   "in_tok": 1215,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp text 'Language' under gaze at bottom of menu, matches target",
+   "decision": "found",
+   "x": 145,
+   "y": 628,
+   "belief_present": 95,
+   "fx": 145.0,
+   "fy": 628.0,
+   "in_tok": 1215,
+   "out_tok": 62
+  }
+ ]
+}

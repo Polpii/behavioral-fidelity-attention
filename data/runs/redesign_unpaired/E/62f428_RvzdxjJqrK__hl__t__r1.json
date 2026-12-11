@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d7085c",
+  "patience": 18,
+  "speed": 0.177,
+  "hasty": 0.091,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   100.0
+  ],
+  [
+   120.0,
+   52.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:41+00:00",
+ "seconds": 3.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   199.7,
+   55.4
+  ],
+  [
+   129.6,
+   57.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  129,
+  53
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows yellow band at top and dark texture at bottom; center blank, no text visible.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 100,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1329,
+   "out_tok": 68
+  },
+  {
+   "observation": "Yellow band at top shows text fragment 'flight searches' near gaze; need to read full label",
+   "decision": "fixate",
+   "x": 120,
+   "y": 52,
+   "belief_present": 60,
+   "fx": 199.7,
+   "fy": 55.4,
+   "in_tok": 1386,
+   "out_tok": 64
+  },
+  {
+   "observation": "Header text 'Recent flight searches' is visible in sharp view at current gaze near top bar.",
+   "decision": "found",
+   "x": 129,
+   "y": 53,
+   "belief_present": 95,
+   "fx": 129.6,
+   "fy": 57.6,
+   "in_tok": 1426,
+   "out_tok": 63
+  }
+ ]
+}

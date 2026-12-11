@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "bb23c6_7AZ86aknay__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:28+00:00",
+ "seconds": 2.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   214.2,
+   585.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  208,
+  576
+ ],
+ "steps": [
+  {
+   "observation": "Blurred movie poster with title text 'HIDDEN' near center; no visible ticket button yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue GET TICKETS button visible just below center, gaze near it; text readable within circle.",
+   "decision": "found",
+   "x": 208,
+   "y": 576,
+   "belief_present": 92,
+   "fx": 214.2,
+   "fy": 585.5,
+   "in_tok": 1399,
+   "out_tok": 62
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d325c0",
+  "patience": 20,
+  "speed": 0.143,
+  "hasty": 0.028,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1000.0,
+   240.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:49:07+00:00",
+ "seconds": 8.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   375.3,
+   249.3
+  ],
+  [
+   998.6,
+   186.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  998,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a figure's legs in a dark scene; target text not visible here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2678,
+   "out_tok": 59
+  },
+  {
+   "observation": "Text 'vies and' visible at gaze; likely 'Movies and TV' banner, target not yet seen",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 240,
+   "belief_present": 30,
+   "fx": 375.3,
+   "fy": 249.3,
+   "in_tok": 2726,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze lands on orange banner reading 'AMAZON Good Omens', matching target text closely.",
+   "decision": "found",
+   "x": 998,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 998.6,
+   "fy": 186.4,
+   "in_tok": 2771,
+   "out_tok": 70
+  }
+ ]
+}

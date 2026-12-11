@@ -1,0 +1,488 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7da9c0",
+  "patience": 16,
+  "speed": -0.404,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   900.0,
+   150.0
+  ],
+  [
+   950.0,
+   520.0
+  ],
+  [
+   780.0,
+   600.0
+  ],
+  [
+   780.0,
+   570.0
+  ],
+  [
+   700.0,
+   630.0
+  ],
+  [
+   600.0,
+   590.0
+  ],
+  [
+   490.0,
+   580.0
+  ],
+  [
+   400.0,
+   540.0
+  ],
+  [
+   330.0,
+   600.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   110.0,
+   600.0
+  ],
+  [
+   60.0,
+   560.0
+  ],
+  [
+   40.0,
+   620.0
+  ],
+  [
+   60.0,
+   470.0
+  ],
+  [
+   41.0,
+   370.0
+  ],
+  [
+   40.0,
+   230.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   1100.0,
+   480.0
+  ],
+  [
+   1150.0,
+   300.0
+  ],
+  [
+   1040.0,
+   540.0
+  ],
+  [
+   150.0,
+   200.0
+  ],
+  [
+   190.0,
+   190.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:41:00+00:00",
+ "seconds": 51.5,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   861.3,
+   175.4
+  ],
+  [
+   935.3,
+   565.9
+  ],
+  [
+   761.2,
+   600.3
+  ],
+  [
+   778.6,
+   565.8
+  ],
+  [
+   696.1,
+   622.3
+  ],
+  [
+   587.7,
+   617.0
+  ],
+  [
+   499.8,
+   573.2
+  ],
+  [
+   398.2,
+   541.7
+  ],
+  [
+   351.5,
+   600.0
+  ],
+  [
+   206.1,
+   612.4
+  ],
+  [
+   113.9,
+   604.8
+  ],
+  [
+   57.4,
+   547.9
+  ],
+  [
+   33.2,
+   628.2
+  ],
+  [
+   41.2,
+   462.8
+  ],
+  [
+   47.5,
+   360.0
+  ],
+  [
+   37.7,
+   224.1
+  ],
+  [
+   1185.0,
+   314.3
+  ],
+  [
+   975.8,
+   416.7
+  ],
+  [
+   1093.4,
+   468.4
+  ],
+  [
+   1151.1,
+   315.2
+  ],
+  [
+   1054.3,
+   524.9
+  ],
+  [
+   43.9,
+   204.3
+  ],
+  [
+   203.5,
+   190.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  222,
+  185
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; peripheral dark clutter top and left, no orange visible yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1956,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows dark clutter band at top; no orange background seen yet; checking lower right area.",
+   "decision": "fixate",
+   "x": 950,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 861.3,
+   "fy": 175.4,
+   "in_tok": 2007,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on flowers lower right; no readable Travels label visible yet, orange-ish blur nearby.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 935.3,
+   "fy": 565.9,
+   "in_tok": 2049,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on lower flower cluster; orange-ish blur around, no readable Travels label yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 570,
+   "belief_present": 40,
+   "fx": 761.2,
+   "fy": 600.3,
+   "in_tok": 2094,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on lower flower cluster; no readable Travels label, orange blur nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 630,
+   "belief_present": 40,
+   "fx": 778.6,
+   "fy": 565.8,
+   "in_tok": 2136,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on lower-left flower area; no readable Travels label, faint orange blur left of center.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 696.1,
+   "fy": 622.3,
+   "in_tok": 2176,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on lower flower area; still no readable Travels label, orange blur left.",
+   "decision": "fixate",
+   "x": 490,
+   "y": 580,
+   "belief_present": 55,
+   "fx": 587.7,
+   "fy": 617.0,
+   "in_tok": 2218,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze on flowers lower left; orange blur left of center, no readable Travels label yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 499.8,
+   "fy": 573.2,
+   "in_tok": 2254,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on butterfly area lower left; faint orange-ish blur, no readable Travels label yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 398.2,
+   "fy": 541.7,
+   "in_tok": 2295,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on lower-left flowers; no readable Travels label yet; unexplored left grass area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 351.5,
+   "fy": 600.0,
+   "in_tok": 2340,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on lower-left flower area; no readable Travels label, unexplored far-left grass.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 206.1,
+   "fy": 612.4,
+   "in_tok": 2383,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows flowers at far left; no readable Travels label yet; left-bottom area unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 113.9,
+   "fy": 604.8,
+   "in_tok": 2425,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at far left bottom; unexplored area remains near left panel, bottom-left icons visible but no Travels label read.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 57.4,
+   "fy": 547.9,
+   "in_tok": 2470,
+   "out_tok": 74
+  },
+  {
+   "observation": "Recycle Bin icon sharp at bottom-left; no Travels label read yet; unexplored areas remain upper-left and right side.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 33.2,
+   "fy": 628.2,
+   "in_tok": 2520,
+   "out_tok": 83
+  },
+  {
+   "observation": "Left panel shows Essay and Selections; no Travels label read yet in sharp view.",
+   "decision": "fixate",
+   "x": 41,
+   "y": 370,
+   "belief_present": 45,
+   "fx": 41.2,
+   "fy": 462.8,
+   "in_tok": 2574,
+   "out_tok": 62
+  },
+  {
+   "observation": "Left panel read: Calendar, Essay, Selections; no Travels label yet; upper-left region unexplored.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 47.5,
+   "fy": 360.0,
+   "in_tok": 2612,
+   "out_tok": 71
+  },
+  {
+   "observation": "Left panel read: Diary, Calendar, Essay, Selections; no Travels label; right side unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 37.7,
+   "fy": 224.1,
+   "in_tok": 2659,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right side unexplored; red circle at right edge, need to check right region with orange background.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1185.0,
+   "fy": 314.3,
+   "in_tok": 2706,
+   "out_tok": 61
+  },
+  {
+   "observation": "Right-middle area is blank white; no orange background visible nearby yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 975.8,
+   "fy": 416.7,
+   "in_tok": 2742,
+   "out_tok": 58
+  },
+  {
+   "observation": "Right-edge area near gaze shows blurred pale shapes; no readable Travels label or orange background yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1093.4,
+   "fy": 468.4,
+   "in_tok": 2776,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right edge near gaze shows blank white; no orange background or Travels label readable yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 1151.1,
+   "fy": 315.2,
+   "in_tok": 2822,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze area shows blurred flowers; no readable Travels label; orange regions unexplored upper-left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1054.3,
+   "fy": 524.9,
+   "in_tok": 2861,
+   "out_tok": 70
+  },
+  {
+   "observation": "Left panel shows Diary, Calendar, Essay, Selections; orange-ish blurred area upper-left near dark clutter unexplored.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 190,
+   "belief_present": 45,
+   "fx": 43.9,
+   "fy": 204.3,
+   "in_tok": 2907,
+   "out_tok": 81
+  },
+  {
+   "observation": "Travels label visible in the upper-left thumbnail under current gaze, green tag on photo, matches target.",
+   "decision": "found",
+   "x": 222,
+   "y": 185,
+   "belief_present": 95,
+   "fx": 203.5,
+   "fy": 190.9,
+   "in_tok": 2964,
+   "out_tok": 66
+  }
+ ]
+}

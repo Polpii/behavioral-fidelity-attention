@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "0be8eb_pmCwX1NKna__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "e1d506",
+  "patience": 23,
+  "speed": 0.187,
+  "hasty": 0.255,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   600.0
+  ],
+  [
+   206.0,
+   658.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:16+00:00",
+ "seconds": 4.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   228.9,
+   592.0
+  ],
+  [
+   218.6,
+   651.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on grey text area; peripheral shows blurred light UI, no clear OK button yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near bottom; a dark bar at bottom shows a partially visible button label, possibly OK.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 658,
+   "belief_present": 40,
+   "fx": 228.9,
+   "fy": 592.0,
+   "in_tok": 1398,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom dark bar; OK label appears centered near (206,660) in red circle.",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 92,
+   "fx": 218.6,
+   "fy": 651.6,
+   "in_tok": 1442,
+   "out_tok": 63
+  }
+ ]
+}

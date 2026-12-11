@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c20c91",
+  "patience": 22,
+  "speed": -0.289,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   250.0
+  ],
+  [
+   572.0,
+   170.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:42+00:00",
+ "seconds": 6.8,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   602.1,
+   231.9
+  ],
+  [
+   583.8,
+   171.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  583,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Central text lines visible but unreadable; blue blobs at top and edges, no clear Reviews label yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2344,
+   "out_tok": 69
+  },
+  {
+   "observation": "Reviews label visible in blue bar at top, near gaze; reading it clearly now.",
+   "decision": "fixate",
+   "x": 572,
+   "y": 170,
+   "belief_present": 85,
+   "fx": 602.1,
+   "fy": 231.9,
+   "in_tok": 2402,
+   "out_tok": 67
+  },
+  {
+   "observation": "Reviews label is sharp in the blue bar under the gaze point.",
+   "decision": "found",
+   "x": 583,
+   "y": 170,
+   "belief_present": 97,
+   "fx": 583.8,
+   "fy": 171.0,
+   "in_tok": 2440,
+   "out_tok": 54
+  }
+ ]
+}

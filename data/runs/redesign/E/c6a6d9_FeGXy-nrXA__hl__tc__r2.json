@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de1b9f",
+  "patience": 37,
+  "speed": 0.484,
+  "hasty": 0.492,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   620.0,
+   180.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   150.0,
+   800.0
+  ],
+  [
+   120.0,
+   810.0
+  ],
+  [
+   70.0,
+   872.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:32:19+00:00",
+ "seconds": 17.6,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   683.2,
+   155.9
+  ],
+  [
+   198.6,
+   267.8
+  ],
+  [
+   140.8,
+   600.1
+  ],
+  [
+   315.7,
+   789.1
+  ],
+  [
+   159.3,
+   793.5
+  ],
+  [
+   122.2,
+   811.8
+  ],
+  [
+   69.6,
+   874.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  69,
+  872
+ ],
+ "steps": [
+  {
+   "observation": "Central photo of people; no blue button visible in periphery yet; blurred layout elsewhere.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1898,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on check photo; blurred periphery shows no clear blue button yet; text unreadable.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 683.2,
+   "fy": 155.9,
+   "in_tok": 1952,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows event title text, not a blue How Do I button; periphery unclear",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 198.6,
+   "fy": 267.8,
+   "in_tok": 1994,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows a faded Apr button over photo; no How Do I visible yet, lower-left unchecked",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 140.8,
+   "fy": 600.1,
+   "in_tok": 2031,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower area shows photo with gloved hand; blue background visible at lower-left, unchecked",
+   "decision": "fixate",
+   "x": 150,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 315.7,
+   "fy": 789.1,
+   "in_tok": 2077,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blue panel lower-left shows partial menu text; gaze near it, need closer look at links.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 810,
+   "belief_present": 60,
+   "fx": 159.3,
+   "fy": 793.5,
+   "in_tok": 2117,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blue panel lower-left has menu links; orange-outlined item near bottom looks like a button, needs closer check.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 872,
+   "belief_present": 60,
+   "fx": 122.2,
+   "fy": 811.8,
+   "in_tok": 2157,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange-outlined item at lower-left reads How Do I?, matching target text on blue.",
+   "decision": "found",
+   "x": 69,
+   "y": 872,
+   "belief_present": 92,
+   "fx": 69.6,
+   "fy": 874.2,
+   "in_tok": 2204,
+   "out_tok": 61
+  }
+ ]
+}

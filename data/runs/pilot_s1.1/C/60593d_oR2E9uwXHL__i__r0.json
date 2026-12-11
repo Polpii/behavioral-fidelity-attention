@@ -1,0 +1,397 @@
+{
+ "agent": "C",
+ "task_id": "60593d_oR2E9uwXHL",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:22:10+00:00",
+ "seconds": 173.3,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   250.0,
+   780.0
+  ],
+  [
+   510.0,
+   790.0
+  ],
+  [
+   555.0,
+   781.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   400.0,
+   60.0
+  ],
+  [
+   640.0,
+   25.0
+  ],
+  [
+   700.0,
+   20.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   790.0,
+   860.0
+  ],
+  [
+   790.0,
+   20.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   400.0,
+   880.0
+  ],
+  [
+   200.0,
+   870.0
+  ],
+  [
+   150.0,
+   885.0
+  ],
+  [
+   500.0,
+   888.0
+  ],
+  [
+   760.0,
+   20.0
+  ],
+  [
+   790.0,
+   20.0
+  ],
+  [
+   785.0,
+   22.0
+  ],
+  [
+   785.0,
+   22.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   745.0,
+   60.0
+  ],
+  [
+   790.0,
+   22.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   770.0,
+   60.0
+  ]
+ ],
+ "decision": "timeout",
+ "answer": [
+  790,
+  22
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with hero image, red banner text, and three cards below; no button text readable yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1789,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred page; red banner and cards visible, no readable Create PivotTable button yet",
+   "decision": "fixate",
+   "x": 510,
+   "y": 790,
+   "belief_present": 25,
+   "fx": 250.0,
+   "fy": 780.0,
+   "in_tok": 1841,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on card area; blurred buttons visible at right card; no readable target yet.",
+   "decision": "fixate",
+   "x": 555,
+   "y": 781,
+   "belief_present": 50,
+   "fx": 510.0,
+   "fy": 790.0,
+   "in_tok": 1879,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on right card's Read more button; text sharp but reads Read more, not target.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 555.0,
+   "fy": 781.0,
+   "in_tok": 1916,
+   "out_tok": 61
+  },
+  {
+   "observation": "Hero banner blurred; no Create PivotTable button visible; top nav area unexamined.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 1953,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top nav area; nav links blurred, no Create PivotTable visible yet",
+   "decision": "fixate",
+   "x": 640,
+   "y": 25,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 60.0,
+   "in_tok": 1993,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top nav links blurred; right side search icon and remaining areas unchecked; no target seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 20,
+   "belief_present": 45,
+   "fx": 640.0,
+   "fy": 25.0,
+   "in_tok": 2032,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top nav checked mostly; search icon and right edge unchecked; lower page largely blurred, no target seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 20.0,
+   "in_tok": 2074,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view blurred; cards and footer checked; search icon and right edge unchecked; lower page unexamined",
+   "decision": "fixate",
+   "x": 790,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 2120,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at bottom-right corner; a red circle marks area; search icon and right edge unchecked.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 20,
+   "belief_present": 35,
+   "fx": 790.0,
+   "fy": 860.0,
+   "in_tok": 2164,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze at top-right nav; search icon area unchecked, no target readable yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 30,
+   "fx": 790.0,
+   "fy": 20.0,
+   "in_tok": 2207,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at bottom edge; footer area blurred with a plus icon, no target readable yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 2245,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom footer area near gaze is blurred dark bar; target button text not yet seen; check lower-left footer region.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 870,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 880.0,
+   "in_tok": 2286,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom footer dark bar is blurred; lower-left footer region unchecked, gaze currently at bottom-left area.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 885,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 870.0,
+   "in_tok": 2334,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom footer dark bar still blurred; lower-left footer region near gaze unreadable; no target seen.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 888,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 885.0,
+   "in_tok": 2384,
+   "out_tok": 70
+  },
+  {
+   "observation": "Footer dark bar still blurred; search icon and right edge area unchecked; target not seen yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 20,
+   "belief_present": 35,
+   "fx": 500.0,
+   "fy": 888.0,
+   "in_tok": 2430,
+   "out_tok": 66
+  },
+  {
+   "observation": "Most areas checked; search icon and right edge near top still unchecked, gaze at top-right.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 20,
+   "belief_present": 35,
+   "fx": 760.0,
+   "fy": 20.0,
+   "in_tok": 2472,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-right search icon and right edge still unchecked; gaze near there but not sharply verified.",
+   "decision": "fixate",
+   "x": 785,
+   "y": 22,
+   "belief_present": 25,
+   "fx": 790.0,
+   "fy": 20.0,
+   "in_tok": 2512,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top-right nav; search icon area still unclear, target not yet readable.",
+   "decision": "fixate",
+   "x": 785,
+   "y": 22,
+   "belief_present": 35,
+   "fx": 785.0,
+   "fy": 22.0,
+   "in_tok": 2552,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at top-right nav; search icon area still unclear; right edge unchecked, target not readable yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 30,
+   "fx": 785.0,
+   "fy": 22.0,
+   "in_tok": 2589,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-right nav; search icon and right edge remain unchecked, nearly all else viewed.",
+   "decision": "fixate",
+   "x": 745,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 700.0,
+   "fy": 120.0,
+   "in_tok": 2634,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze at top-right nav; search icon area near right edge still unverified.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 22,
+   "belief_present": 25,
+   "fx": 745.0,
+   "fy": 60.0,
+   "in_tok": 2678,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at top-right nav; search icon and right edge still unverified, most of page checked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 25,
+   "fx": 790.0,
+   "fy": 22.0,
+   "in_tok": 2713,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top-right; search icon and right edge still unverified; most of page checked.",
+   "decision": "fixate",
+   "x": 770,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 700.0,
+   "fy": 470.0,
+   "in_tok": 2752,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at top-right nav; search icon and right edge still unverified, most of page checked.",
+   "decision": "timeout",
+   "x": 790,
+   "y": 22,
+   "belief_present": 25,
+   "fx": 770.0,
+   "fy": 60.0,
+   "in_tok": 2789,
+   "out_tok": 63
+  }
+ ]
+}

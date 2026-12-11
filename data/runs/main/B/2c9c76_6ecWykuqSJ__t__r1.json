@@ -1,0 +1,175 @@
+{
+ "agent": "B",
+ "task_id": "2c9c76_6ecWykuqSJ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:54+00:00",
+ "seconds": 32.6,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   640.0,
+   200.0
+  ],
+  [
+   640.0,
+   320.0
+  ],
+  [
+   655.0,
+   90.0
+  ],
+  [
+   600.0,
+   220.0
+  ],
+  [
+   730.0,
+   110.0
+  ],
+  [
+   860.0,
+   45.0
+  ],
+  [
+   760.0,
+   230.0
+  ],
+  [
+   700.0,
+   400.0
+  ],
+  [
+   640.0,
+   540.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  650,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google page; a menu on the right with items, none readable yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1499,
+   "out_tok": 57
+  },
+  {
+   "observation": "Sharp area shows Close all tabs, Hide tabs, Downloads; Settings not visible yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 320,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 200.0,
+   "in_tok": 1499,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred side menu with items; no clear Settings label near gaze yet.",
+   "decision": "fixate",
+   "x": 655,
+   "y": 90,
+   "belief_present": 50,
+   "fx": 640.0,
+   "fy": 320.0,
+   "in_tok": 1499,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred side panel with actions, favorites icons; Settings not visible yet, possibly in panel below",
+   "decision": "fixate",
+   "x": 600,
+   "y": 220,
+   "belief_present": 45,
+   "fx": 655.0,
+   "fy": 90.0,
+   "in_tok": 1499,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view shows Close all tabs, Hide tabs, Downloads; no Settings label here.",
+   "decision": "fixate",
+   "x": 730,
+   "y": 110,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 220.0,
+   "in_tok": 1499,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blurred panel with actions, favorites, historic tabs; no clear Settings label visible yet.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 45,
+   "belief_present": 40,
+   "fx": 730.0,
+   "fy": 110.0,
+   "in_tok": 1499,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred browser menu panel open; menu items on right, cannot read labels clearly yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 230,
+   "belief_present": 50,
+   "fx": 860.0,
+   "fy": 45.0,
+   "in_tok": 1499,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred side panel with menu items like Close all tabs, Downloads; no clear Settings yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 760.0,
+   "fy": 230.0,
+   "in_tok": 1499,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dropdown menu on right; Settings item at bottom, blurred, near y=540.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 540,
+   "belief_present": 70,
+   "fx": 700.0,
+   "fy": 400.0,
+   "in_tok": 1499,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red circle sits on Settings label in dropdown menu; text is sharp and matches target.",
+   "decision": "found",
+   "x": 650,
+   "y": 541,
+   "belief_present": 97,
+   "fx": 640.0,
+   "fy": 540.0,
+   "in_tok": 1499,
+   "out_tok": 61
+  }
+ ]
+}

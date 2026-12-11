@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "ce9bfe_ycbvDIgE06",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:11+00:00",
+ "seconds": 8.7,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   753.0,
+   530.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  753,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows Online Site Builder text; Find a Pro link visible in periphery below, not yet read.",
+   "decision": "fixate",
+   "x": 753,
+   "y": 530,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2428,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp view shows the Find a Pro heading and its diagram inside the red circle.",
+   "decision": "found",
+   "x": 753,
+   "y": 530,
+   "belief_present": 95,
+   "fx": 753.0,
+   "fy": 530.0,
+   "in_tok": 2487,
+   "out_tok": 66
+  }
+ ]
+}

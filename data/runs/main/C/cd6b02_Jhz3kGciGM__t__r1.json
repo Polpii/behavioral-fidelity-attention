@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "cd6b02_Jhz3kGciGM",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:28+00:00",
+ "seconds": 17.5,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   900.0,
+   150.0
+  ],
+  [
+   400.0,
+   420.0
+  ],
+  [
+   120.0,
+   560.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  120,
+  580
+ ],
+ "steps": [
+  {
+   "observation": "Blurred street scene with cars and yellow lanes; no legible text near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1843,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on green bridge structure; no legible text here, blurred periphery elsewhere.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 330.0,
+   "in_tok": 1893,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on LIVE timer area; no legible text beyond timer; periphery blurred",
+   "decision": "fixate",
+   "x": 400,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 150.0,
+   "in_tok": 1933,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on bridge end; no legible text nearby, periphery blurred. Target not yet seen.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 400.0,
+   "fy": 420.0,
+   "in_tok": 1972,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze lands on bottom-left blue banner reading INSTARAM, sharp now; matches target.",
+   "decision": "found",
+   "x": 120,
+   "y": 580,
+   "belief_present": 97,
+   "fx": 120.0,
+   "fy": 560.0,
+   "in_tok": 2015,
+   "out_tok": 66
+  }
+ ]
+}

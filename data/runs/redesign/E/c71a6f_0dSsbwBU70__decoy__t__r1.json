@@ -1,0 +1,469 @@
+{
+ "agent": "E",
+ "task_id": "c71a6f_0dSsbwBU70__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a3b27",
+  "patience": 30,
+  "speed": -0.062,
+  "hasty": 0.077,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   250.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   900.0,
+   110.0
+  ],
+  [
+   1020.0,
+   600.0
+  ],
+  [
+   1032.0,
+   600.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   600.0,
+   560.0
+  ],
+  [
+   790.0,
+   560.0
+  ],
+  [
+   650.0,
+   620.0
+  ],
+  [
+   650.0,
+   640.0
+  ],
+  [
+   650.0,
+   636.0
+  ],
+  [
+   700.0,
+   640.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   1040.0,
+   650.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1020.0,
+   60.0
+  ],
+  [
+   1067.0,
+   22.0
+  ],
+  [
+   600.0,
+   20.0
+  ],
+  [
+   685.0,
+   24.0
+  ],
+  [
+   684.0,
+   24.0
+  ],
+  [
+   660.0,
+   20.0
+  ],
+  [
+   686.0,
+   22.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:01+00:00",
+ "seconds": 58.0,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   607.7,
+   255.8
+  ],
+  [
+   307.9,
+   124.7
+  ],
+  [
+   974.9,
+   142.4
+  ],
+  [
+   1032.1,
+   503.6
+  ],
+  [
+   1033.6,
+   584.3
+  ],
+  [
+   382.5,
+   634.4
+  ],
+  [
+   557.8,
+   544.3
+  ],
+  [
+   774.1,
+   565.4
+  ],
+  [
+   657.9,
+   626.8
+  ],
+  [
+   650.6,
+   636.6
+  ],
+  [
+   650.0,
+   636.0
+  ],
+  [
+   705.0,
+   641.7
+  ],
+  [
+   701.0,
+   649.9
+  ],
+  [
+   1037.0,
+   665.0
+  ],
+  [
+   1108.0,
+   266.1
+  ],
+  [
+   1019.9,
+   67.5
+  ],
+  [
+   1074.1,
+   16.6
+  ],
+  [
+   647.0,
+   15.3
+  ],
+  [
+   688.4,
+   26.4
+  ],
+  [
+   683.2,
+   23.3
+  ],
+  [
+   656.6,
+   19.8
+  ],
+  [
+   688.7,
+   19.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  688,
+  20
+ ],
+ "steps": [
+  {
+   "observation": "Blurred scene with a person and railing; text near top of figure unreadable at periphery.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1944,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central button reads Watch LIVE; no Search label visible yet, check other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 607.7,
+   "fy": 255.8,
+   "in_tok": 1995,
+   "out_tok": 61
+  },
+  {
+   "observation": "Top-left shows a profile avatar with username text, not Search label; keep scanning right side.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 110,
+   "belief_present": 35,
+   "fx": 307.9,
+   "fy": 124.7,
+   "in_tok": 2032,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right side shows small thumbnails with a pink LIVE tag; no Search label visible yet.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 974.9,
+   "fy": 142.4,
+   "in_tok": 2071,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-right thumbnail with dog and woman; no readable Search label in periphery.",
+   "decision": "fixate",
+   "x": 1032,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1032.1,
+   "fy": 503.6,
+   "in_tok": 2113,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-right thumbnail inspected; no Search label. Unexplored areas remain at bottom-left and top-right.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 1033.6,
+   "fy": 584.3,
+   "in_tok": 2153,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze on bottom-left LIVE thumbnail with cupcake; text there is unreadable, no Search label seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 382.5,
+   "fy": 634.4,
+   "in_tok": 2203,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current gaze on middle bottom thumbnail; no Search label readable yet; unexplored bottom-middle and right areas remain.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 557.8,
+   "fy": 544.3,
+   "in_tok": 2256,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze on bottom-middle thumbnail; text unreadable; a dark-tinted bottom-center area unexplored.",
+   "decision": "fixate",
+   "x": 650,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 774.1,
+   "fy": 565.4,
+   "in_tok": 2309,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze on bottom-middle card; orange-outlined text box at bottom center unreadable, unexplored",
+   "decision": "fixate",
+   "x": 650,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 657.9,
+   "fy": 626.8,
+   "in_tok": 2361,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange-outlined text box at bottom center is near gaze but still unreadable; check it closely",
+   "decision": "fixate",
+   "x": 650,
+   "y": 636,
+   "belief_present": 45,
+   "fx": 650.6,
+   "fy": 636.6,
+   "in_tok": 2407,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on orange-outlined bottom text box, still unreadable; unexplored areas remain at top-right and bottom edge.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 650.0,
+   "fy": 636.0,
+   "in_tok": 2447,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on orange-outlined bottom text box, still unreadable; Search label not yet seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 705.0,
+   "fy": 641.7,
+   "in_tok": 2499,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on bottom text box still unreadable; top-right and bottom edge unexplored, no Search label seen yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 701.0,
+   "fy": 649.9,
+   "in_tok": 2541,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at bottom-right card; text there reads Soaking up the gorgeous, no Search label; top-right unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1037.0,
+   "fy": 665.0,
+   "in_tok": 2591,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at right thumbnail edge; no Search label seen; top-right area is unexplored",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1108.0,
+   "fy": 266.1,
+   "in_tok": 2643,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-right icons are unreadable in periphery; a small icon cluster remains unchecked.",
+   "decision": "fixate",
+   "x": 1067,
+   "y": 22,
+   "belief_present": 45,
+   "fx": 1019.9,
+   "fy": 67.5,
+   "in_tok": 2684,
+   "out_tok": 220
+  },
+  {
+   "observation": "Top-right icons seen but no Search label; top-middle and left areas remain unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 20,
+   "belief_present": 40,
+   "fx": 1074.1,
+   "fy": 16.6,
+   "in_tok": 2725,
+   "out_tok": 466
+  },
+  {
+   "observation": "Search icon is visible at top near the search bar, magnifier at right of input field.",
+   "decision": "fixate",
+   "x": 685,
+   "y": 24,
+   "belief_present": 70,
+   "fx": 647.0,
+   "fy": 15.3,
+   "in_tok": 2764,
+   "out_tok": 59
+  },
+  {
+   "observation": "Search magnifier icon at top-center sits in the search bar; gaze is nearby but label unverified.",
+   "decision": "fixate",
+   "x": 684,
+   "y": 24,
+   "belief_present": 60,
+   "fx": 688.4,
+   "fy": 26.4,
+   "in_tok": 2799,
+   "out_tok": 67
+  },
+  {
+   "observation": "Search magnifier icon sits in top search bar; label not yet verified closely.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 20,
+   "belief_present": 70,
+   "fx": 683.2,
+   "fy": 23.3,
+   "in_tok": 2842,
+   "out_tok": 64
+  },
+  {
+   "observation": "Search magnifier in top search bar; gaze nearby but label still unverified, so I will look closer.",
+   "decision": "fixate",
+   "x": 686,
+   "y": 22,
+   "belief_present": 70,
+   "fx": 656.6,
+   "fy": 19.8,
+   "in_tok": 2877,
+   "out_tok": 66
+  },
+  {
+   "observation": "Search magnifier icon in top search bar; label still unverified up close.",
+   "decision": "found",
+   "x": 688,
+   "y": 20,
+   "belief_present": 85,
+   "fx": 688.7,
+   "fy": 19.1,
+   "in_tok": 2919,
+   "out_tok": 54
+  }
+ ]
+}

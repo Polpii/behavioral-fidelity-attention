@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "bb23c6_7AZ86aknay__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a7080",
+  "patience": 10,
+  "speed": -0.103,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:44+00:00",
+ "seconds": 2.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   204.7,
+   565.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  204,
+  572
+ ],
+ "steps": [
+  {
+   "observation": "Blurred poster with central title 'HIDDEN' and figure; no blue button visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1332,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blue button with 'GET TICKETS' text is visible under gaze, readable now.",
+   "decision": "found",
+   "x": 204,
+   "y": 572,
+   "belief_present": 97,
+   "fx": 204.7,
+   "fy": 565.9,
+   "in_tok": 1386,
+   "out_tok": 65
+  }
+ ]
+}

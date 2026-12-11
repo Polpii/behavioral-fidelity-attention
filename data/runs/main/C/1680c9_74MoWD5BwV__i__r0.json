@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "1680c9_74MoWD5BwV",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:30+00:00",
+ "seconds": 12.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   330.0,
+   300.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  330,
+  300
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page of address cards; no clear weather heading visible in periphery yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1229,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred search results with address cards; no weather heading visible; top area still unchecked",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 200.0,
+   "fy": 120.0,
+   "in_tok": 1278,
+   "out_tok": 60
+  },
+  {
+   "observation": "Address cards visible; no weather heading seen; lower area and right side unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 200.0,
+   "fy": 470.0,
+   "in_tok": 1314,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current fixation shows address card; no weather heading. Lower area and right side unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 1350,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows address cards; no weather heading visible; right side and bottom unchecked",
+   "decision": "absent",
+   "x": 330,
+   "y": 300,
+   "belief_present": 8,
+   "fx": 330.0,
+   "fy": 300.0,
+   "in_tok": 1388,
+   "out_tok": 65
+  }
+ ]
+}

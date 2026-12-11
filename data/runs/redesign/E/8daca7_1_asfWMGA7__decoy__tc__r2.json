@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "8daca7_1_asfWMGA7__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "56f999",
+  "patience": 16,
+  "speed": -0.318,
+  "hasty": 0.496,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   200.0
+  ],
+  [
+   820.0,
+   200.0
+  ],
+  [
+   1000.0,
+   230.0
+  ],
+  [
+   240.0,
+   430.0
+  ],
+  [
+   430.0,
+   400.0
+  ],
+  [
+   680.0,
+   440.0
+  ],
+  [
+   250.0,
+   450.0
+  ],
+  [
+   900.0,
+   430.0
+  ],
+  [
+   915.0,
+   460.0
+  ],
+  [
+   1000.0,
+   440.0
+  ],
+  [
+   990.0,
+   430.0
+  ],
+  [
+   1100.0,
+   500.0
+  ],
+  [
+   1040.0,
+   345.0
+  ],
+  [
+   1036.0,
+   330.0
+  ],
+  [
+   200.0,
+   330.0
+  ],
+  [
+   240.0,
+   316.0
+  ],
+  [
+   1000.0,
+   340.0
+  ],
+  [
+   940.0,
+   530.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:36:23+00:00",
+ "seconds": 40.6,
+ "W": 1184,
+ "H": 667,
+ "fixations": [
+  [
+   592.0,
+   333.5
+  ],
+  [
+   358.7,
+   186.8
+  ],
+  [
+   770.0,
+   243.1
+  ],
+  [
+   1020.1,
+   249.8
+  ],
+  [
+   355.8,
+   241.0
+  ],
+  [
+   415.1,
+   399.3
+  ],
+  [
+   677.1,
+   466.8
+  ],
+  [
+   298.8,
+   398.6
+  ],
+  [
+   915.2,
+   354.7
+  ],
+  [
+   921.9,
+   467.8
+  ],
+  [
+   990.1,
+   430.8
+  ],
+  [
+   990.0,
+   430.0
+  ],
+  [
+   1087.3,
+   480.5
+  ],
+  [
+   1036.7,
+   347.7
+  ],
+  [
+   1038.0,
+   329.8
+  ],
+  [
+   212.2,
+   355.4
+  ],
+  [
+   240.0,
+   314.6
+  ],
+  [
+   908.1,
+   389.8
+  ],
+  [
+   930.5,
+   513.4
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  930,
+  513
+ ],
+ "steps": [
+  {
+   "observation": "Central area is blurred; a white-ish region with a dark line structure; need to check other areas",
+   "decision": "fixate",
+   "x": 330,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 592.0,
+   "fy": 333.5,
+   "in_tok": 1970,
+   "out_tok": 67
+  },
+  {
+   "observation": "Upper-left area sharp but shows only a dark line and bracket shapes; no label visible yet",
+   "decision": "fixate",
+   "x": 820,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 358.7,
+   "fy": 186.8,
+   "in_tok": 2021,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows a plot with sine curve; no Capacitor label readable here; check other white cells.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 770.0,
+   "fy": 243.1,
+   "in_tok": 2062,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on a diagram with labels Power Supply, Discharge, Threshold, Control Voltage; no Capacitor label seen yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 1020.1,
+   "fy": 249.8,
+   "in_tok": 2106,
+   "out_tok": 87
+  },
+  {
+   "observation": "Upper-left cell sharp: only a dark zigzag line and bracket shapes, no Capacitor label.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 355.8,
+   "fy": 241.0,
+   "in_tok": 2164,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows a diode symbol in the lower-middle cell; no Capacitor label readable yet.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 415.1,
+   "fy": 399.3,
+   "in_tok": 2210,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on op-amp diagram; no Capacitor label here. Remaining unchecked white cells lower-left and lower-right.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 677.1,
+   "fy": 466.8,
+   "in_tok": 2255,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current cell shows a coil-like symbol, not a readable Capacitor label; lower-right cell unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 298.8,
+   "fy": 398.6,
+   "in_tok": 2308,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower-right cell under gaze is blurred; its label area unreadable, remaining unchecked cell.",
+   "decision": "fixate",
+   "x": 915,
+   "y": 460,
+   "belief_present": 45,
+   "fx": 915.2,
+   "fy": 354.7,
+   "in_tok": 2355,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on star-delta cell; its label is unreadable, and the orange-highlighted cell on the right is unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 921.9,
+   "fy": 467.8,
+   "in_tok": 2399,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on lower-right cell with resistor-like symbol; orange highlight cell unchecked, label unreadable",
+   "decision": "fixate",
+   "x": 990,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 990.1,
+   "fy": 430.8,
+   "in_tok": 2449,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on resistor-like symbol in highlighted cell; label still unreadable, orange area on right unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 990.0,
+   "fy": 430.0,
+   "in_tok": 2497,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on orange cell's right part; dark grey region, label unreadable; cell still unchecked.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 345,
+   "belief_present": 40,
+   "fx": 1087.3,
+   "fy": 480.5,
+   "in_tok": 2546,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on orange-highlighted cell; its label still unreadable; top-left cell label also unchecked.",
+   "decision": "fixate",
+   "x": 1036,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 1036.7,
+   "fy": 347.7,
+   "in_tok": 2590,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange-highlighted cell still unreadable; top-left cell label unchecked, could be Capacitor.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 1038.0,
+   "fy": 329.8,
+   "in_tok": 2636,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on coil cell; label area unreadable. Top-left cell label unchecked, could be Capacitor.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 316,
+   "belief_present": 35,
+   "fx": 212.2,
+   "fy": 355.4,
+   "in_tok": 2681,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze on resistor cell label; still unreadable, Capacitor label not yet confirmed anywhere.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 340,
+   "belief_present": 35,
+   "fx": 240.0,
+   "fy": 314.6,
+   "in_tok": 2729,
+   "out_tok": 72
+  },
+  {
+   "observation": "Star-delta cell label unreadable; many cells checked, no Capacitor label seen yet",
+   "decision": "fixate",
+   "x": 940,
+   "y": 530,
+   "belief_present": 35,
+   "fx": 908.1,
+   "fy": 389.8,
+   "in_tok": 2776,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on star-delta cell; its label unreadable, many cells checked, none show Capacitor.",
+   "decision": "absent",
+   "x": 930,
+   "y": 513,
+   "belief_present": 15,
+   "fx": 930.5,
+   "fy": 513.4,
+   "in_tok": 2816,
+   "out_tok": 66
+  }
+ ]
+}

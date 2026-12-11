@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "08d1eb_eIVxvgIzBd",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:49:19+00:00",
+ "seconds": 6.3,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   1020.0,
+   320.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1020,
+  320
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen; gray-background row at center, blue buttons around; no clear target yet.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1771,
+   "out_tok": 64
+  },
+  {
+   "observation": "Disconnect button is visible in the red circle, grey background, sharp.",
+   "decision": "found",
+   "x": 1020,
+   "y": 320,
+   "belief_present": 97,
+   "fx": 1020.0,
+   "fy": 320.0,
+   "in_tok": 1772,
+   "out_tok": 56
+  }
+ ]
+}

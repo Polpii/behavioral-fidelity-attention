@@ -1,0 +1,509 @@
+{
+ "agent": "D",
+ "task_id": "02622b_de5Xiu1CK1",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:58:24+00:00",
+ "seconds": 123.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   330.0,
+   32.0
+  ],
+  [
+   1000.0,
+   32.0
+  ],
+  [
+   1100.0,
+   200.0
+  ],
+  [
+   1200.0,
+   400.0
+  ],
+  [
+   1200.0,
+   600.0
+  ],
+  [
+   1200.0,
+   780.0
+  ],
+  [
+   1100.0,
+   670.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   400.0,
+   840.0
+  ],
+  [
+   150.0,
+   860.0
+  ],
+  [
+   600.0,
+   850.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   850.0,
+   850.0
+  ],
+  [
+   1100.0,
+   850.0
+  ],
+  [
+   1250.0,
+   700.0
+  ],
+  [
+   600.0,
+   650.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   120.0,
+   700.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   60.0,
+   780.0
+  ],
+  [
+   60.0,
+   880.0
+  ],
+  [
+   230.0,
+   880.0
+  ],
+  [
+   500.0,
+   880.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1200.0,
+   880.0
+  ],
+  [
+   1300.0,
+   40.0
+  ],
+  [
+   1130.0,
+   35.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1130,
+  35
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark interface with colorful blobs; center shows bright beige and blue regions, no readable text.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2550,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows an eye in a dark face image; no readable Templates label here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 640.0,
+   "fy": 120.0,
+   "in_tok": 2607,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top-left shows Menu and All dropdown in a bar; search field nearby, no Templates seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 32,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 2643,
+   "out_tok": 69
+  },
+  {
+   "observation": "Search bar with All dropdown and Menu at top; no Templates label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 32,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 32.0,
+   "in_tok": 2688,
+   "out_tok": 62
+  },
+  {
+   "observation": "Search bar with red plus icon and search button; no Templates label visible nearby.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 32.0,
+   "in_tok": 2726,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows an up-next card with title and play button; no Templates label visible.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 200.0,
+   "in_tok": 2762,
+   "out_tok": 59
+  },
+  {
+   "observation": "Up-next card text is blurred; no Templates label visible near gaze, unexplored areas remain lower screen.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 1200.0,
+   "fy": 400.0,
+   "in_tok": 2797,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on up-next third card; lower screen and bottom area unexplored, no Templates seen yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 780,
+   "belief_present": 50,
+   "fx": 1200.0,
+   "fy": 600.0,
+   "in_tok": 2844,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower right; unexplored bottom-left and center areas remain, no Templates seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 670,
+   "belief_present": 60,
+   "fx": 1200.0,
+   "fy": 780.0,
+   "in_tok": 2889,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows Browse trailers; unexplored bottom-left and center areas remain, no Templates seen.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 670.0,
+   "in_tok": 2934,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-left and center-bottom areas unexplored; bottom edge shows a light thumbnail strip near gaze.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 840,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 780.0,
+   "in_tok": 2981,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at bottom thumbnail; unexplored bottom-left and center areas remain, no Templates seen.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 840.0,
+   "in_tok": 3031,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-left thumbnails visible; Templates label not seen yet; unexplored left-center and bottom areas remain.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 850,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 860.0,
+   "in_tok": 3078,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom-center thumbnails remain unchecked; Templates may be in unexplored middle-bottom area near featured row.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 850.0,
+   "in_tok": 3128,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows featured row edge; the middle-bottom and right thumbnails remain unchecked, no Templates seen.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 850,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 780.0,
+   "in_tok": 3178,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at bottom-right thumbnail; Templates label not readable yet; right-bottom area unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 850,
+   "belief_present": 45,
+   "fx": 850.0,
+   "fy": 850.0,
+   "in_tok": 3229,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-right area near gaze is dark; unchecked regions remain in lower middle and right edge.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 850.0,
+   "in_tok": 3277,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right side and bottom explored; lower-middle and left-center areas remain unchecked, no Templates seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 1250.0,
+   "fy": 700.0,
+   "in_tok": 3321,
+   "out_tok": 71
+  },
+  {
+   "observation": "Center shows blurred movie title area; unexplored left-middle and lower-middle regions remain unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 650.0,
+   "in_tok": 3368,
+   "out_tok": 69
+  },
+  {
+   "observation": "Featured today row visible; left-middle and lower-left areas unchecked, no Templates readable yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 780.0,
+   "in_tok": 3413,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left-middle area near current gaze shows a red thumbnail; left-middle region still unchecked, Templates not readable yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 120.0,
+   "fy": 700.0,
+   "in_tok": 3456,
+   "out_tok": 75
+  },
+  {
+   "observation": "Left-middle poster checked; Templates label not readable; unexplored areas remain in lower-middle and left edge.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 560.0,
+   "in_tok": 3507,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at featured row left; no Templates label readable, remaining unchecked areas are center-left bottom and right edge.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 780.0,
+   "in_tok": 3554,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at featured row left; Templates label not visible. Unchecked areas remain near bottom center-left.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 880.0,
+   "in_tok": 3603,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on red neon thumbnail; bottom-center area near Featured row still unchecked, no Templates readable.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 230.0,
+   "fy": 880.0,
+   "in_tok": 3648,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on bottom-center thumbnail; Templates label not readable yet, bottom-center area remains unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 500.0,
+   "fy": 880.0,
+   "in_tok": 3696,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-center thumbnails checked; Templates label still unseen; right-middle thumbnail area near Featured row unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 3745,
+   "out_tok": 78
+  },
+  {
+   "observation": "Right-middle featured row area near x=900-1000 y=880 remains unchecked; no Templates seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 780.0,
+   "in_tok": 3799,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom-right dark thumbnail area; most of screen checked, no Templates seen; remaining unchecked near bottom edge right.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3847,
+   "out_tok": 83
+  },
+  {
+   "observation": "Most of the screen is checked; the top-right corner has not been inspected yet.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 880.0,
+   "in_tok": 3906,
+   "out_tok": 247
+  },
+  {
+   "observation": "Gaze at top-right; Watchlist and Sign In readable, no Templates label yet.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 35,
+   "belief_present": 40,
+   "fx": 1300.0,
+   "fy": 40.0,
+   "in_tok": 3942,
+   "out_tok": 221
+  },
+  {
+   "observation": "Top-right area checked; Watchlist and Sign In visible, Templates not seen; most regions inspected.",
+   "decision": "absent",
+   "x": 1130,
+   "y": 35,
+   "belief_present": 10,
+   "fx": 1130.0,
+   "fy": 35.0,
+   "in_tok": 3983,
+   "out_tok": 69
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "c9fe43_Lh5H6YhYmK",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d8c8aa",
+  "patience": 61,
+  "speed": -0.246,
+  "hasty": 0.087,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   505.0,
+   275.0
+  ],
+  [
+   380.0,
+   430.0
+  ],
+  [
+   240.0,
+   330.0
+  ],
+  [
+   200.0,
+   375.0
+  ],
+  [
+   130.0,
+   318.0
+  ],
+  [
+   100.0,
+   300.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   100.0,
+   505.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:24:19+00:00",
+ "seconds": 16.2,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   502.3,
+   271.1
+  ],
+  [
+   356.7,
+   453.9
+  ],
+  [
+   253.4,
+   330.2
+  ],
+  [
+   188.3,
+   361.4
+  ],
+  [
+   128.4,
+   317.4
+  ],
+  [
+   100.5,
+   300.0
+  ],
+  [
+   86.6,
+   418.5
+  ],
+  [
+   81.6,
+   506.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  95,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Central area blurred; a dropdown-like element near top-middle, text unreadable from afar.",
+   "decision": "fixate",
+   "x": 505,
+   "y": 275,
+   "belief_present": 40,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1833,
+   "out_tok": 64
+  },
+  {
+   "observation": "Central dropdown shows None; Shift and Tap to unlock visible; no Blender.exe yet",
+   "decision": "fixate",
+   "x": 380,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 502.3,
+   "fy": 271.1,
+   "in_tok": 1886,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows checkboxes Hide Taskbar and Sticky Keys; no Blender.exe visible yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 356.7,
+   "fy": 453.9,
+   "in_tok": 1929,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blue bar at left with label '...exe' partly visible; likely Blender.exe, needs closer read.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 375,
+   "belief_present": 70,
+   "fx": 253.4,
+   "fy": 330.2,
+   "in_tok": 1978,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on list items; highlighted blue row partly visible, label still unclear.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 318,
+   "belief_present": 60,
+   "fx": 188.3,
+   "fy": 361.4,
+   "in_tok": 2022,
+   "out_tok": 61
+  },
+  {
+   "observation": "Highlighted list row reads 'ebelle 4.exe'; other list items visible, Blender not yet confirmed.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 128.4,
+   "fy": 317.4,
+   "in_tok": 2059,
+   "out_tok": 73
+  },
+  {
+   "observation": "List shows Zbrush, Sai2, Resolve, Photoshop, Painter, MediBang; Blender not yet seen clearly",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 100.5,
+   "fy": 300.0,
+   "in_tok": 2108,
+   "out_tok": 79
+  },
+  {
+   "observation": "List continues below; bottom item near y=505 looks like Blender.exe but unclear.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 505,
+   "belief_present": 60,
+   "fx": 86.6,
+   "fy": 418.5,
+   "in_tok": 2163,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze near Blender.exe label at bottom of list, text appears readable now within red circle",
+   "decision": "found",
+   "x": 95,
+   "y": 506,
+   "belief_present": 95,
+   "fx": 81.6,
+   "fy": 506.7,
+   "in_tok": 2201,
+   "out_tok": 66
+  }
+ ]
+}

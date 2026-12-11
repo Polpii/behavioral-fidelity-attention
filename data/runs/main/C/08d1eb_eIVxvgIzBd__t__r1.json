@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "08d1eb_eIVxvgIzBd",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:04+00:00",
+ "seconds": 7.5,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   1020.0,
+   320.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1020,
+  320
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen; central area shows grey bar and blue buttons, no clear text",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1841,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze sits on Disconnect button at right; text reads Disconnect, matching target.",
+   "decision": "found",
+   "x": 1020,
+   "y": 320,
+   "belief_present": 95,
+   "fx": 1020.0,
+   "fy": 320.0,
+   "in_tok": 1891,
+   "out_tok": 62
+  }
+ ]
+}

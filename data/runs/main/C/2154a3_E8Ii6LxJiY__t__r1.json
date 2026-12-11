@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "2154a3_E8Ii6LxJiY",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:34+00:00",
+ "seconds": 9.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   640.0,
+   180.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; central text list visible, no clear Reviews label near gaze yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2228,
+   "out_tok": 61
+  },
+  {
+   "observation": "Nav bar near gaze shows a label reading Reviews at left of cursor, sharp now.",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 640.0,
+   "fy": 180.0,
+   "in_tok": 2278,
+   "out_tok": 68
+  }
+ ]
+}

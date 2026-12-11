@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "a42b4e_6gdMoA549Q",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:14+00:00",
+ "seconds": 6.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   60.0,
+   230.0
+  ],
+  [
+   40.0,
+   293.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  40,
+  293
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list rows on left under a blue overlay; text unreadable, no clear Beans label yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1212,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp region shows Banana; Beans label visible just below at left, still blurry.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 293,
+   "belief_present": 70,
+   "fx": 60.0,
+   "fy": 230.0,
+   "in_tok": 1268,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on Beans row; label appears to read Beans, sharp text confirms it",
+   "decision": "found",
+   "x": 40,
+   "y": 293,
+   "belief_present": 95,
+   "fx": 40.0,
+   "fy": 293.0,
+   "in_tok": 1305,
+   "out_tok": 64
+  }
+ ]
+}

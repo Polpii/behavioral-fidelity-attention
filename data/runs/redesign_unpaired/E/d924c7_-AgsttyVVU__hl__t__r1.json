@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   880.0,
+   470.0
+  ],
+  [
+   880.0,
+   590.0
+  ],
+  [
+   871.0,
+   609.0
+  ],
+  [
+   871.0,
+   740.0
+  ],
+  [
+   1230.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:52+00:00",
+ "seconds": 17.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1023.5,
+   458.0
+  ],
+  [
+   874.3,
+   486.8
+  ],
+  [
+   871.3,
+   609.4
+  ],
+  [
+   871.0,
+   609.0
+  ],
+  [
+   874.2,
+   712.8
+  ],
+  [
+   1211.5,
+   582.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1211,
+  582
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows dark blurred region; white-outlined boxes at left and right of gaze, unreadable text.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2635,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at right of white-outlined card; card text unreadable; other cards blurred, need to check the central card",
+   "decision": "fixate",
+   "x": 880,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 1023.5,
+   "fy": 458.0,
+   "in_tok": 2694,
+   "out_tok": 68
+  },
+  {
+   "observation": "Central card shows a woman's portrait; label text unreadable at this distance, need closer look at card title area",
+   "decision": "fixate",
+   "x": 880,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 874.3,
+   "fy": 486.8,
+   "in_tok": 2738,
+   "out_tok": 71
+  },
+  {
+   "observation": "Central card portrait is sharp now; title text not yet readable, check card lower area",
+   "decision": "fixate",
+   "x": 871,
+   "y": 609,
+   "belief_present": 50,
+   "fx": 871.3,
+   "fy": 609.4,
+   "in_tok": 2780,
+   "out_tok": 59
+  },
+  {
+   "observation": "Central card portrait sharp but no title readable; check card lower area or other cards",
+   "decision": "fixate",
+   "x": 871,
+   "y": 740,
+   "belief_present": 45,
+   "fx": 871.0,
+   "fy": 609.0,
+   "in_tok": 2815,
+   "out_tok": 63
+  },
+  {
+   "observation": "Central card shows Thunder Force poster; title text not The Vault; other cards unreadable.",
+   "decision": "fixate",
+   "x": 1230,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 874.2,
+   "fy": 712.8,
+   "in_tok": 2849,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right card shows THE VAULT-like poster text, partially readable under gaze; title appears to read The Vault.",
+   "decision": "found",
+   "x": 1211,
+   "y": 582,
+   "belief_present": 92,
+   "fx": 1211.5,
+   "fy": 582.1,
+   "in_tok": 2890,
+   "out_tok": 69
+  }
+ ]
+}

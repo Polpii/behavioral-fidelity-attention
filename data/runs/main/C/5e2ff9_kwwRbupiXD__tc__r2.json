@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "5e2ff9_kwwRbupiXD",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:16+00:00",
+ "seconds": 3.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   60.0,
+   185.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  47,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Blurred form screen; upper-left has label-like text near y=185 and y=230; checking left area.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 185,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1217,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows Age label with May 09 2017 under Basic section, upper-left",
+   "decision": "found",
+   "x": 47,
+   "y": 225,
+   "belief_present": 95,
+   "fx": 60.0,
+   "fy": 185.0,
+   "in_tok": 1272,
+   "out_tok": 60
+  }
+ ]
+}

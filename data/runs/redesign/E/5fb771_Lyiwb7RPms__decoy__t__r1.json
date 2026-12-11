@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "5fb771_Lyiwb7RPms__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a78aeb",
+  "patience": 40,
+  "speed": 0.363,
+  "hasty": 0.263,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   207.0
+  ],
+  [
+   700.0,
+   208.0
+  ],
+  [
+   300.0,
+   210.0
+  ],
+  [
+   240.0,
+   208.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:23:15+00:00",
+ "seconds": 15.3,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   1076.9,
+   249.9
+  ],
+  [
+   994.7,
+   216.1
+  ],
+  [
+   707.2,
+   203.8
+  ],
+  [
+   347.5,
+   246.2
+  ],
+  [
+   231.2,
+   215.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  227,
+  208
+ ],
+ "steps": [
+  {
+   "observation": "Sharp circle shows a headline about Capito visits Logan; not 'sports' yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2550,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top-right subscription button; nearby nav items blurred, no clear sports label yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 207,
+   "belief_present": 50,
+   "fx": 1076.9,
+   "fy": 249.9,
+   "in_tok": 2604,
+   "out_tok": 67
+  },
+  {
+   "observation": "Nav bar shows Finance and Subscription; sports label not visible yet, left nav items blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 208,
+   "belief_present": 60,
+   "fx": 994.7,
+   "fy": 216.1,
+   "in_tok": 2646,
+   "out_tok": 67
+  },
+  {
+   "observation": "Nav bar shows Entertainment, Classes, Businesses, Finance, Subscription; no sports label seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 210,
+   "belief_present": 45,
+   "fx": 707.2,
+   "fy": 203.8,
+   "in_tok": 2689,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows OPINION and nav area; no sports label visible, left nav items blurred.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 208,
+   "belief_present": 50,
+   "fx": 347.5,
+   "fy": 246.2,
+   "in_tok": 2739,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp circle now shows the SPORTS nav label clearly at top left.",
+   "decision": "found",
+   "x": 227,
+   "y": 208,
+   "belief_present": 95,
+   "fx": 231.2,
+   "fy": 215.2,
+   "in_tok": 2780,
+   "out_tok": 57
+  }
+ ]
+}

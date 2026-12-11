@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "57879f_X-IWiPqTyu__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "201918",
+  "patience": 21,
+  "speed": -0.148,
+  "hasty": 0.049,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   400.0,
+   750.0
+  ],
+  [
+   250.0,
+   300.0
+  ],
+  [
+   120.0,
+   320.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   40.0,
+   345.0
+  ],
+  [
+   60.0,
+   620.0
+  ],
+  [
+   60.0,
+   792.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:07:38+00:00",
+ "seconds": 24.8,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   965.1,
+   584.4
+  ],
+  [
+   468.8,
+   767.1
+  ],
+  [
+   209.5,
+   357.7
+  ],
+  [
+   121.9,
+   317.5
+  ],
+  [
+   69.0,
+   304.1
+  ],
+  [
+   44.7,
+   347.2
+  ],
+  [
+   35.8,
+   627.8
+  ],
+  [
+   70.2,
+   827.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  50,
+  795
+ ],
+ "steps": [
+  {
+   "observation": "Central white panel with skating text; black background not visible yet; checking dark areas elsewhere.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2344,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right side is plain grey; no black background visible here, checking elsewhere.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 750,
+   "belief_present": 40,
+   "fx": 965.1,
+   "fy": 584.4,
+   "in_tok": 2397,
+   "out_tok": 63
+  },
+  {
+   "observation": "Lower-left white panel with text; no black background visible; target not yet seen.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 468.8,
+   "fy": 767.1,
+   "in_tok": 2431,
+   "out_tok": 58
+  },
+  {
+   "observation": "Top-left shows share bar and news flash; black area near left edge at y~300-330 unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 209.5,
+   "fy": 357.7,
+   "in_tok": 2465,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left menu has black header bar 'General Information' near gaze; target text not readable yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 121.9,
+   "fy": 317.5,
+   "in_tok": 2507,
+   "out_tok": 62
+  },
+  {
+   "observation": "Black header bar on left menu is near gaze but target text unreadable; check remaining areas.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 345,
+   "belief_present": 40,
+   "fx": 69.0,
+   "fy": 304.1,
+   "in_tok": 2545,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left menu black header is near gaze but text unreadable; other dark areas unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 44.7,
+   "fy": 347.2,
+   "in_tok": 2584,
+   "out_tok": 62
+  },
+  {
+   "observation": "Black blob at lower-left edge near y~790 is unchecked; Register NOW is not the target.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 792,
+   "belief_present": 45,
+   "fx": 35.8,
+   "fy": 627.8,
+   "in_tok": 2622,
+   "out_tok": 240
+  },
+  {
+   "observation": "Black header 'Shop Secure Online' at lower left near gaze; text appears to match target.",
+   "decision": "found",
+   "x": 50,
+   "y": 795,
+   "belief_present": 85,
+   "fx": 70.2,
+   "fy": 827.1,
+   "in_tok": 2664,
+   "out_tok": 62
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "agent": "D",
+ "task_id": "a9793b_9TtatvQxSA",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:02:41+00:00",
+ "seconds": 30.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1260.0,
+   700.0
+  ],
+  [
+   1260.0,
+   590.0
+  ],
+  [
+   1260.0,
+   860.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1000.0,
+   700.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   340.0,
+   352.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  360,
+  352
+ ],
+ "steps": [
+  {
+   "observation": "Dark blurred blob in center; peripheral shapes unclear, no readable button yet.",
+   "decision": "fixate",
+   "x": 1260,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2558,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red pants product at bottom right; no readable SHOP NOW button seen yet.",
+   "decision": "fixate",
+   "x": 1260,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 1260.0,
+   "fy": 700.0,
+   "in_tok": 2611,
+   "out_tok": 62
+  },
+  {
+   "observation": "Social share bar and red pants product; no SHOP NOW button readable yet nearby",
+   "decision": "fixate",
+   "x": 1260,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 1260.0,
+   "fy": 590.0,
+   "in_tok": 2649,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red pants product with sharp view; no SHOP NOW button visible near gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 1260.0,
+   "fy": 860.0,
+   "in_tok": 2687,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows model shirt product; no SHOP NOW button readable nearby; dark banner above unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 700.0,
+   "in_tok": 2724,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current sharp view shows a man's face in dark banner; no SHOP NOW button here yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2771,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current sharp view shows grey tank model; no SHOP NOW button here; unexplored areas remain left and bottom.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 700.0,
+   "in_tok": 2813,
+   "out_tok": 74
+  },
+  {
+   "observation": "Dark banner explored partly; no readable SHOP NOW yet; left and bottom-left areas unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2863,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows NEXT WEAR banner with a SHOP NOW button just below, partly blurred.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 352,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2910,
+   "out_tok": 75
+  },
+  {
+   "observation": "SHOP NOW button sits inside red circle at gaze; matches target text and dark style.",
+   "decision": "found",
+   "x": 360,
+   "y": 352,
+   "belief_present": 92,
+   "fx": 340.0,
+   "fy": 352.0,
+   "in_tok": 2956,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,792 @@
+{
+ "agent": "E",
+ "task_id": "5e2ff9_TSPKrhBSV7",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "578bc6",
+  "patience": 26,
+  "speed": 0.279,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   235.0,
+   300.0
+  ],
+  [
+   286.0,
+   480.0
+  ],
+  [
+   330.0,
+   200.0
+  ],
+  [
+   120.0,
+   420.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   120.0,
+   330.0
+  ],
+  [
+   330.0,
+   430.0
+  ],
+  [
+   360.0,
+   280.0
+  ],
+  [
+   100.0,
+   470.0
+  ],
+  [
+   60.0,
+   330.0
+  ],
+  [
+   60.0,
+   120.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   60.0,
+   440.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   340.0,
+   600.0
+  ],
+  [
+   380.0,
+   450.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   360.0,
+   620.0
+  ],
+  [
+   370.0,
+   470.0
+  ],
+  [
+   360.0,
+   250.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   360.0,
+   500.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   395.0,
+   580.0
+  ],
+  [
+   400.0,
+   650.0
+  ],
+  [
+   60.0,
+   660.0
+  ],
+  [
+   60.0,
+   700.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   380.0,
+   690.0
+  ],
+  [
+   404.0,
+   600.0
+  ],
+  [
+   405.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:15:34+00:00",
+ "seconds": 61.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   190.2,
+   152.5
+  ],
+  [
+   235.9,
+   622.7
+  ],
+  [
+   286.2,
+   303.4
+  ],
+  [
+   259.2,
+   477.9
+  ],
+  [
+   373.7,
+   201.3
+  ],
+  [
+   137.4,
+   409.0
+  ],
+  [
+   198.0,
+   587.9
+  ],
+  [
+   123.6,
+   278.4
+  ],
+  [
+   276.5,
+   126.9
+  ],
+  [
+   245.2,
+   312.9
+  ],
+  [
+   318.8,
+   545.1
+  ],
+  [
+   129.2,
+   393.5
+  ],
+  [
+   320.2,
+   411.9
+  ],
+  [
+   343.4,
+   282.3
+  ],
+  [
+   89.7,
+   515.4
+  ],
+  [
+   57.4,
+   362.5
+  ],
+  [
+   58.2,
+   111.5
+  ],
+  [
+   23.5,
+   290.4
+  ],
+  [
+   51.2,
+   425.2
+  ],
+  [
+   321.2,
+   672.9
+  ],
+  [
+   181.3,
+   318.7
+  ],
+  [
+   292.9,
+   582.1
+  ],
+  [
+   382.5,
+   453.8
+  ],
+  [
+   205.7,
+   547.8
+  ],
+  [
+   357.0,
+   609.9
+  ],
+  [
+   355.4,
+   450.8
+  ],
+  [
+   321.1,
+   217.4
+  ],
+  [
+   281.1,
+   335.8
+  ],
+  [
+   275.0,
+   518.7
+  ],
+  [
+   358.4,
+   509.2
+  ],
+  [
+   312.1,
+   389.2
+  ],
+  [
+   409.1,
+   590.3
+  ],
+  [
+   406.9,
+   654.4
+  ],
+  [
+   22.0,
+   633.8
+  ],
+  [
+   46.6,
+   698.5
+  ],
+  [
+   236.6,
+   625.7
+  ],
+  [
+   404.0,
+   698.5
+  ],
+  [
+   405.6,
+   599.5
+  ],
+  [
+   403.8,
+   565.1
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  403,
+  565
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows dark textured bands at top and bottom; center is plain white, no button visible.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1363,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows a form field labeled location; no green button visible in periphery.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 190.2,
+   "fy": 152.5,
+   "in_tok": 1419,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current fixation shows plain white area with blue-gray band below; no green button visible.",
+   "decision": "fixate",
+   "x": 235,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 235.9,
+   "fy": 622.7,
+   "in_tok": 1452,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze on plain white area; periphery shows no green button yet.",
+   "decision": "fixate",
+   "x": 286,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 286.2,
+   "fy": 303.4,
+   "in_tok": 1488,
+   "out_tok": 56
+  },
+  {
+   "observation": "Gaze on plain white area; no green button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 259.2,
+   "fy": 477.9,
+   "in_tok": 1520,
+   "out_tok": 56
+  },
+  {
+   "observation": "Central area plain white; top and bottom dark bands; no green button visible yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 373.7,
+   "fy": 201.3,
+   "in_tok": 1552,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on empty white area; no green button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 137.4,
+   "fy": 409.0,
+   "in_tok": 1586,
+   "out_tok": 56
+  },
+  {
+   "observation": "Current gaze on blue-gray band area; no green button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 198.0,
+   "fy": 587.9,
+   "in_tok": 1618,
+   "out_tok": 60
+  },
+  {
+   "observation": "Eight fixations show plain white areas and dark bands; no green button seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 123.6,
+   "fy": 278.4,
+   "in_tok": 1654,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows location form area; no green button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 276.5,
+   "fy": 126.9,
+   "in_tok": 1690,
+   "out_tok": 55
+  },
+  {
+   "observation": "Ten fixations on white areas and bands; no green button seen yet; large unexplored regions remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 30,
+   "fx": 245.2,
+   "fy": 312.9,
+   "in_tok": 1721,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation shows plain white area; no green button visible; large regions unexplored on right and bottom-left.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 330,
+   "belief_present": 30,
+   "fx": 318.8,
+   "fy": 545.1,
+   "in_tok": 1763,
+   "out_tok": 68
+  },
+  {
+   "observation": "Plain white area near gaze; large unexplored regions remain on right side and upper left.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 430,
+   "belief_present": 35,
+   "fx": 129.2,
+   "fy": 393.5,
+   "in_tok": 1807,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows plain white area; no green button visible; right side and top-right unexplored.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 280,
+   "belief_present": 35,
+   "fx": 320.2,
+   "fy": 411.9,
+   "in_tok": 1844,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze on white area; upper-left and lower-right remain unexplored, no green button seen yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 343.4,
+   "fy": 282.3,
+   "in_tok": 1881,
+   "out_tok": 67
+  },
+  {
+   "observation": "Fifteen fixations on white areas and bands; no green button seen; upper-left and lower-left unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 89.7,
+   "fy": 515.4,
+   "in_tok": 1924,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on left white area; upper-left and lower-left regions still unexplored, no green button seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 120,
+   "belief_present": 30,
+   "fx": 57.4,
+   "fy": 362.5,
+   "in_tok": 1970,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-left; red circle shows login header and location form, no green button visible yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 58.2,
+   "fy": 111.5,
+   "in_tok": 2012,
+   "out_tok": 62
+  },
+  {
+   "observation": "Eighteen fixations on white areas and bands; no green button seen; unexplored left-middle and bottom-right remain.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 440,
+   "belief_present": 35,
+   "fx": 23.5,
+   "fy": 290.4,
+   "in_tok": 2050,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on left white area; no green button visible; bottom-right and left-middle still unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 25,
+   "fx": 51.2,
+   "fy": 425.2,
+   "in_tok": 2099,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom bar shows blue-gray band with checkmark; no green button visible yet in periphery.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 321.2,
+   "fy": 672.9,
+   "in_tok": 2140,
+   "out_tok": 66
+  },
+  {
+   "observation": "Nineteen fixations on white areas and bands; no green button seen; bottom-right unexplored near checkmark region",
+   "decision": "fixate",
+   "x": 340,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 181.3,
+   "fy": 318.7,
+   "in_tok": 2182,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom-right area near checkmark is blue-gray; green button not yet seen, unexplored regions remain.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 450,
+   "belief_present": 25,
+   "fx": 292.9,
+   "fy": 582.1,
+   "in_tok": 2229,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on white area right side; no green button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 382.5,
+   "fy": 453.8,
+   "in_tok": 2275,
+   "out_tok": 57
+  },
+  {
+   "observation": "Explored most areas; no green button seen; bottom-right and right-middle remain unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 205.7,
+   "fy": 547.8,
+   "in_tok": 2308,
+   "out_tok": 64
+  },
+  {
+   "observation": "Explored most of screen; no green button seen; right-middle area unchecked.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 470,
+   "belief_present": 25,
+   "fx": 357.0,
+   "fy": 609.9,
+   "in_tok": 2348,
+   "out_tok": 58
+  },
+  {
+   "observation": "Explored most areas; no green button seen; right-middle and top-right remain unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 250,
+   "belief_present": 25,
+   "fx": 355.4,
+   "fy": 450.8,
+   "in_tok": 2382,
+   "out_tok": 62
+  },
+  {
+   "observation": "Explored most of screen; no green button seen; right-middle and top-right remain unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 30,
+   "fx": 321.1,
+   "fy": 217.4,
+   "in_tok": 2420,
+   "out_tok": 63
+  },
+  {
+   "observation": "Explored most of screen; no green button seen; right-middle area unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 25,
+   "fx": 281.1,
+   "fy": 335.8,
+   "in_tok": 2459,
+   "out_tok": 58
+  },
+  {
+   "observation": "Explored most of screen; no green button seen; right-middle area near 355,450 checked, remaining unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 500,
+   "belief_present": 30,
+   "fx": 275.0,
+   "fy": 518.7,
+   "in_tok": 2493,
+   "out_tok": 70
+  },
+  {
+   "observation": "Explored most of screen; no green button seen; right-middle area mostly checked, nothing green.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 30,
+   "fx": 358.4,
+   "fy": 509.2,
+   "in_tok": 2539,
+   "out_tok": 64
+  },
+  {
+   "observation": "Explored most of screen; no green button seen; right edge and bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 395,
+   "y": 580,
+   "belief_present": 25,
+   "fx": 312.1,
+   "fy": 389.2,
+   "in_tok": 2579,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze near right edge; right-edge and bottom-right remain unchecked; no green button seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 650,
+   "belief_present": 35,
+   "fx": 409.1,
+   "fy": 590.3,
+   "in_tok": 2617,
+   "out_tok": 69
+  },
+  {
+   "observation": "Peripheral view shows no green button; bottom-left band area still unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 660,
+   "belief_present": 30,
+   "fx": 406.9,
+   "fy": 654.4,
+   "in_tok": 2662,
+   "out_tok": 293
+  },
+  {
+   "observation": "Bottom-left Done button area is blue-gray; no green button seen yet, bottom-left band unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 22.0,
+   "fy": 633.8,
+   "in_tok": 2697,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-left; Done button blue-gray; no green button seen anywhere yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 46.6,
+   "fy": 698.5,
+   "in_tok": 2743,
+   "out_tok": 66
+  },
+  {
+   "observation": "Explored most of screen; no green button seen; bottom-right corner near checkmark remains unchecked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 690,
+   "belief_present": 25,
+   "fx": 236.6,
+   "fy": 625.7,
+   "in_tok": 2785,
+   "out_tok": 67
+  },
+  {
+   "observation": "Explored most of screen; no green button seen; bottom-right corner near checkmark unchecked, gaze at right edge.",
+   "decision": "fixate",
+   "x": 404,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 404.0,
+   "fy": 698.5,
+   "in_tok": 2828,
+   "out_tok": 73
+  },
+  {
+   "observation": "Explored most of screen; no green button seen; right-middle area near 26 partly unchecked.",
+   "decision": "fixate",
+   "x": 405,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 405.6,
+   "fy": 599.5,
+   "in_tok": 2877,
+   "out_tok": 64
+  },
+  {
+   "observation": "Explored nearly the whole screen across 39 fixations; no green Sign up button seen.",
+   "decision": "absent",
+   "x": 403,
+   "y": 565,
+   "belief_present": 10,
+   "fx": 403.8,
+   "fy": 565.1,
+   "in_tok": 2917,
+   "out_tok": 377
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "agent": "B",
+ "task_id": "b66ff3_7fPZHPr-gk",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:34+00:00",
+ "seconds": 54.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   150.0
+  ],
+  [
+   900.0,
+   560.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1050.0,
+   420.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1000.0,
+   230.0
+  ],
+  [
+   1050.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1050,
+  58
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with text blocks and panels; no clear tutorials-style blue button visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2165,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred periphery shows header, search bar, featured thumbnails; no clear tutorials button yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 150.0,
+   "in_tok": 2165,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred page; right sidebar links visible, no tutorials-style blue button sharp yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 560.0,
+   "in_tok": 2165,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred sidebar buttons and category header; no tutorials-styled button visible near gaze yet.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2166,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred sidebar categories; no clear TUTORIALS button visible near gaze yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1050.0,
+   "fy": 420.0,
+   "in_tok": 2166,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred sidebar list of menu items; no tutorials-styled blue button visible near gaze.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2166,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred sidebar buttons; no clear TUTORIALS label visible near gaze, only category list.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 2166,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred sidebar buttons; none clearly reads TUTORIALS yet, candidates below DRIVERS area unclear.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 230.0,
+   "in_tok": 2166,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on TUTORIALS button in right nav; text reads TUTORIALS, matches target.",
+   "decision": "found",
+   "x": 1050,
+   "y": 58,
+   "belief_present": 95,
+   "fx": 1050.0,
+   "fy": 60.0,
+   "in_tok": 2166,
+   "out_tok": 66
+  }
+ ]
+}

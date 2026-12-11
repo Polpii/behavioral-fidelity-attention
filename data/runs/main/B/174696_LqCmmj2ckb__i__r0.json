@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "174696_LqCmmj2ckb",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:20+00:00",
+ "seconds": 12.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   260.0
+  ],
+  [
+   60.0,
+   423.0
+  ],
+  [
+   200.0,
+   150.0
+  ],
+  [
+   200.0,
+   50.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  47
+ ],
+ "steps": [
+  {
+   "observation": "Blurred body text with headings; no clear target visible yet in sharp region.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1155,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred paragraphs visible; no clear target text near gaze yet; headings at left look like candidates.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 423,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 260.0,
+   "in_tok": 1155,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred page with Cautions section; no clear Disclaimer of Privacy heading visible yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 423.0,
+   "in_tok": 1155,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred header bar at top reads like a title; target text may be there, need to check",
+   "decision": "fixate",
+   "x": 200,
+   "y": 50,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 150.0,
+   "in_tok": 1155,
+   "out_tok": 58
+  },
+  {
+   "observation": "Title bar reads Disclaimer of Privacy, sharp inside red circle at top center.",
+   "decision": "found",
+   "x": 200,
+   "y": 47,
+   "belief_present": 92,
+   "fx": 200.0,
+   "fy": 50.0,
+   "in_tok": 1155,
+   "out_tok": 62
+  }
+ ]
+}

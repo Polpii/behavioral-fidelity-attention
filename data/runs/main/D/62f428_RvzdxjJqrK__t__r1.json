@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "62f428_RvzdxjJqrK",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:28:25+00:00",
+ "seconds": 5.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   120.0
+  ],
+  [
+   150.0,
+   55.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  53
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows yellow top band and dark bottom band; center white, no clear text yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1237,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows text fragment 'ght searches' in yellow header; target likely this header text, verify left portion.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 55,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 120.0,
+   "in_tok": 1292,
+   "out_tok": 76
+  },
+  {
+   "observation": "Header text 'Recent flight searches' visible in yellow band; current gaze shows it clearly.",
+   "decision": "found",
+   "x": 150,
+   "y": 53,
+   "belief_present": 95,
+   "fx": 150.0,
+   "fy": 55.0,
+   "in_tok": 1339,
+   "out_tok": 64
+  }
+ ]
+}

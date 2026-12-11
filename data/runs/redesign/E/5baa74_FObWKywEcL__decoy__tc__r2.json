@@ -1,0 +1,336 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a3b27",
+  "patience": 30,
+  "speed": -0.062,
+  "hasty": 0.077,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1180.0,
+   600.0
+  ],
+  [
+   1220.0,
+   640.0
+  ],
+  [
+   1100.0,
+   660.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1072.0,
+   326.0
+  ],
+  [
+   1100.0,
+   325.0
+  ],
+  [
+   1000.0,
+   130.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   1100.0,
+   240.0
+  ],
+  [
+   1000.0,
+   238.0
+  ],
+  [
+   1000.0,
+   238.0
+  ],
+  [
+   1100.0,
+   238.0
+  ],
+  [
+   1150.0,
+   238.0
+  ],
+  [
+   900.0,
+   238.0
+  ],
+  [
+   1110.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:34:30+00:00",
+ "seconds": 45.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1222.6,
+   556.0
+  ],
+  [
+   1213.4,
+   638.1
+  ],
+  [
+   1106.5,
+   645.3
+  ],
+  [
+   1020.6,
+   294.2
+  ],
+  [
+   1070.7,
+   327.2
+  ],
+  [
+   1100.7,
+   327.0
+  ],
+  [
+   1032.5,
+   130.3
+  ],
+  [
+   465.3,
+   202.8
+  ],
+  [
+   1050.7,
+   154.7
+  ],
+  [
+   1006.6,
+   210.9
+  ],
+  [
+   1000.4,
+   237.5
+  ],
+  [
+   1095.7,
+   245.6
+  ],
+  [
+   1158.5,
+   242.1
+  ],
+  [
+   922.8,
+   214.1
+  ],
+  [
+   1172.0,
+   446.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1168,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Central text block is blurred; no readable Search button yet, peripheral layout unclear.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2634,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right-side dark blue menu buttons visible; 'Notification' and 'Events' readable, Search not yet seen.",
+   "decision": "fixate",
+   "x": 1220,
+   "y": 640,
+   "belief_present": 50,
+   "fx": 1222.6,
+   "fy": 556.0,
+   "in_tok": 2686,
+   "out_tok": 74
+  },
+  {
+   "observation": "Right menu shows Notification, Events, and a third partly hidden button; Search not yet confirmed.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 1213.4,
+   "fy": 638.1,
+   "in_tok": 2736,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right menu shows Notification, Events, Quick Links; no Search seen yet, Apply Now below.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1106.5,
+   "fy": 645.3,
+   "in_tok": 2780,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred button labelled Search-like text at right of gaze, near top right dark button.",
+   "decision": "fixate",
+   "x": 1072,
+   "y": 326,
+   "belief_present": 60,
+   "fx": 1020.6,
+   "fy": 294.2,
+   "in_tok": 2825,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on 'Search Cours...' dark button; text partly readable, likely Search Courses, verifying label.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 325,
+   "belief_present": 70,
+   "fx": 1070.7,
+   "fy": 327.2,
+   "in_tok": 2863,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on 'Search Courses' button; label reads Search Courses, not plain Search; need check other areas",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 130,
+   "belief_present": 35,
+   "fx": 1100.7,
+   "fy": 327.0,
+   "in_tok": 2911,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on top nav; Alumni readable, no plain Search button seen yet; check top-left area.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 1032.5,
+   "fy": 130.3,
+   "in_tok": 2957,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on top-left logo area; no plain Search button seen yet; check grey search area",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 465.3,
+   "fy": 202.8,
+   "in_tok": 3000,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top nav shows Alumni and Portal; no plain Search button seen yet; grey area near Contact unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 238,
+   "belief_present": 45,
+   "fx": 1050.7,
+   "fy": 154.7,
+   "in_tok": 3039,
+   "out_tok": 73
+  },
+  {
+   "observation": "Search Courses button seen; plain Search target not found yet; grey area near Contact unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 238,
+   "belief_present": 45,
+   "fx": 1006.6,
+   "fy": 210.9,
+   "in_tok": 3088,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Contact/Research nav; grey region near Contact still unclear, no plain Search seen.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 238,
+   "belief_present": 45,
+   "fx": 1000.4,
+   "fy": 237.5,
+   "in_tok": 3130,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Research & Innovation nav; grey region near Contact still unclear, no plain Search seen.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 238,
+   "belief_present": 45,
+   "fx": 1095.7,
+   "fy": 245.6,
+   "in_tok": 3175,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Research & Innovation nav; Search not seen; grey area near Contact, left of gaze, unexplored",
+   "decision": "fixate",
+   "x": 900,
+   "y": 238,
+   "belief_present": 45,
+   "fx": 1158.5,
+   "fy": 242.1,
+   "in_tok": 3221,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Placements nav; grey search-like area near Contact unexplored, no plain Search seen yet.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 922.8,
+   "fy": 214.1,
+   "in_tok": 3270,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on grey Search button in sidebar, label reads Search; target inside red circle.",
+   "decision": "found",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 92,
+   "fx": 1172.0,
+   "fy": 446.1,
+   "in_tok": 3317,
+   "out_tok": 62
+  }
+ ]
+}

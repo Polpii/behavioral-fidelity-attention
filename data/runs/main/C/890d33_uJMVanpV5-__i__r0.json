@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "890d33_uJMVanpV5-",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:38+00:00",
+ "seconds": 14.7,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   200.0,
+   330.0
+  ],
+  [
+   380.0,
+   88.0
+  ],
+  [
+   285.0,
+   87.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  285,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with dropdown menu and file list; target is a small blue Remove button, not clearly visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1375,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dropdown menu visible; target is a small blue Remove button, likely in blurred background; check blue buttons at top",
+   "decision": "fixate",
+   "x": 380,
+   "y": 88,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 330.0,
+   "in_tok": 1435,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blue Remove button visible at top-left of toolbar, blurred; check it.",
+   "decision": "fixate",
+   "x": 285,
+   "y": 87,
+   "belief_present": 60,
+   "fx": 380.0,
+   "fy": 88.0,
+   "in_tok": 1482,
+   "out_tok": 60
+  },
+  {
+   "observation": "Remove button at top toolbar appears at gaze point, matching target text and style.",
+   "decision": "found",
+   "x": 285,
+   "y": 87,
+   "belief_present": 92,
+   "fx": 285.0,
+   "fy": 87.0,
+   "in_tok": 1518,
+   "out_tok": 62
+  }
+ ]
+}

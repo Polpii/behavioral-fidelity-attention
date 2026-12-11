@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "2c9c76_6ecWykuqSJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:49+00:00",
+ "seconds": 8.7,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   640.0,
+   355.0
+  ],
+  [
+   700.0,
+   540.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  700,
+  540
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google page centre; right side has a faint sidebar menu with icons.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 355,
+   "belief_present": 60,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1592,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sidebar menu visible on right; Settings item likely near bottom of menu, blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 355.0,
+   "in_tok": 1641,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Settings item with red circle; text reads Settings with gear icon, matches target.",
+   "decision": "found",
+   "x": 700,
+   "y": 540,
+   "belief_present": 95,
+   "fx": 700.0,
+   "fy": 540.0,
+   "in_tok": 1681,
+   "out_tok": 62
+  }
+ ]
+}

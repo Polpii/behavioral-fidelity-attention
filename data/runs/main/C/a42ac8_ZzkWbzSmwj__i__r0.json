@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "a42ac8_ZzkWbzSmwj",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:48+00:00",
+ "seconds": 13.2,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   90.0,
+   20.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows District Market image, not a File button; target is small blue File label.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1824,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at Share/View ribbon area; target File tab likely at top-left menu",
+   "decision": "fixate",
+   "x": 90,
+   "y": 20,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1872,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue File tab visible at top-left ribbon, under the red circle area",
+   "decision": "found",
+   "x": 37,
+   "y": 48,
+   "belief_present": 92,
+   "fx": 90.0,
+   "fy": 20.0,
+   "in_tok": 1909,
+   "out_tok": 55
+  }
+ ]
+}

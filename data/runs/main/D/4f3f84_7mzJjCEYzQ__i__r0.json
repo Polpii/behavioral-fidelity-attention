@@ -1,0 +1,554 @@
+{
+ "agent": "D",
+ "task_id": "4f3f84_7mzJjCEYzQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:14:32+00:00",
+ "seconds": 45.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   100.0,
+   300.0
+  ],
+  [
+   100.0,
+   120.0
+  ],
+  [
+   300.0,
+   280.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   340.0,
+   330.0
+  ],
+  [
+   380.0,
+   180.0
+  ],
+  [
+   360.0,
+   420.0
+  ],
+  [
+   100.0,
+   470.0
+  ],
+  [
+   60.0,
+   620.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   150.0,
+   90.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   300.0,
+   110.0
+  ],
+  [
+   200.0,
+   40.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   60.0,
+   320.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   120.0,
+   130.0
+  ],
+  [
+   240.0,
+   60.0
+  ],
+  [
+   60.0,
+   50.0
+  ],
+  [
+   60.0,
+   260.0
+  ],
+  [
+   200.0,
+   240.0
+  ],
+  [
+   120.0,
+   690.0
+  ],
+  [
+   300.0,
+   40.0
+  ],
+  [
+   240.0,
+   150.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   150.0,
+   380.0
+  ],
+  [
+   150.0,
+   380.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  150,
+  380
+ ],
+ "steps": [
+  {
+   "observation": "Blurred centre shows a line of grey text, likely body copy; no clear target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1250,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at top centre shows empty dark area; text line below previously seen, not target.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1301,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at lower centre shows empty dark area; no target text visible in red circle.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1338,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze shows dark empty area left of text; no target visible yet, periphery mostly blank.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 300.0,
+   "in_tok": 1375,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-left shows dark area with header text 'Manage' blurred; no target text seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 50,
+   "fx": 100.0,
+   "fy": 120.0,
+   "in_tok": 1416,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows empty dark area near middle-right; target text not yet seen anywhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 280.0,
+   "in_tok": 1456,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze shows empty dark area lower right; no target text visible yet, most of screen unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 1496,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at lower right shows empty dark area; target text not seen; unchecked regions remain at right and bottom.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 1538,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows empty dark area at middle-right; no target text visible; right edge unchecked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 340.0,
+   "fy": 330.0,
+   "in_tok": 1585,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze shows empty dark area at upper right; no target text visible; right edge partly unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 180.0,
+   "in_tok": 1627,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows empty dark area with node dots; no target text seen; unchecked regions remain at bottom-left and left-middle.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 360.0,
+   "fy": 420.0,
+   "in_tok": 1669,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows empty dark area; unchecked regions remain at bottom-left and left-middle.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 100.0,
+   "fy": 470.0,
+   "in_tok": 1722,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at lower-left shows empty dark area; target text not seen; unchecked regions remain at top-left and upper-middle.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 620.0,
+   "in_tok": 1765,
+   "out_tok": 76
+  },
+  {
+   "observation": "Top-left region near gaze is empty dark; unchecked areas remain at upper-middle and left edge.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 200.0,
+   "in_tok": 1817,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows dark area with header 'Manage connec'; upper-middle unchecked, target not seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 90.0,
+   "in_tok": 1861,
+   "out_tok": 72
+  },
+  {
+   "observation": "Most of screen checked; no target text seen; remaining unchecked area near top-right header and mid-left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 110,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 1909,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows empty dark area near top right; target text not seen; header area partly unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 110.0,
+   "in_tok": 1952,
+   "out_tok": 65
+  },
+  {
+   "observation": "Most of screen checked; header area and mid-left remain; no target text seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 40.0,
+   "in_tok": 1993,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze at top-left shows dark area; most screen checked, mid-left and header partly unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 200.0,
+   "in_tok": 2029,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at left-middle shows dark area; most of screen checked, target text not seen; mid-left region near gaze now checked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 60.0,
+   "fy": 320.0,
+   "in_tok": 2072,
+   "out_tok": 75
+  },
+  {
+   "observation": "Most of screen checked; centre text is body copy, no target seen; mid-left and header partly unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 2123,
+   "out_tok": 68
+  },
+  {
+   "observation": "Most of screen checked; header and mid-left areas remain unchecked, no target seen.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 130,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 560.0,
+   "in_tok": 2167,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows dark area near top-left; target text not visible; most screen checked, header remains unchecked",
+   "decision": "fixate",
+   "x": 240,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 130.0,
+   "in_tok": 2205,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at header area shows title text; no 'Our services include' line seen; header partly unchecked, most of screen checked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 50,
+   "belief_present": 25,
+   "fx": 240.0,
+   "fy": 60.0,
+   "in_tok": 2247,
+   "out_tok": 73
+  },
+  {
+   "observation": "Most of screen checked; header left and mid-left areas remain unchecked, no target seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 260,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 50.0,
+   "in_tok": 2296,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at left-middle shows dark area; most screen checked, target text not seen, mid-left checked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 240,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 260.0,
+   "in_tok": 2335,
+   "out_tok": 68
+  },
+  {
+   "observation": "Most of screen checked; target text not seen; header and centre-left remain unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 690,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 240.0,
+   "in_tok": 2379,
+   "out_tok": 61
+  },
+  {
+   "observation": "Most of screen checked; no target seen; header and centre-left remain, gaze moving to unexplored area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 690.0,
+   "in_tok": 2416,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at header; title visible, no services line; centre-left and header remain unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 150,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 40.0,
+   "in_tok": 2460,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at top centre shows dark area and header; target text not seen; centre-left still unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 240.0,
+   "fy": 150.0,
+   "in_tok": 2498,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on dark left-middle area; centre-left region still unchecked, no target seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 300.0,
+   "in_tok": 2540,
+   "out_tok": 65
+  },
+  {
+   "observation": "Most of screen checked; centre-left area near gaze still unchecked, no services line seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 420.0,
+   "in_tok": 2581,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at left-middle; most screen checked, no services line seen; centre-left unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 380,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 420.0,
+   "in_tok": 2620,
+   "out_tok": 65
+  },
+  {
+   "observation": "Most screen checked; centre-left unchecked; no services line seen yet, gaze moves there.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 380.0,
+   "in_tok": 2661,
+   "out_tok": 65
+  },
+  {
+   "observation": "Centre-left region around gaze shows only the red circle and node dots; no services line visible.",
+   "decision": "absent",
+   "x": 150,
+   "y": 380,
+   "belief_present": 10,
+   "fx": 150.0,
+   "fy": 380.0,
+   "in_tok": 2702,
+   "out_tok": 61
+  }
+ ]
+}

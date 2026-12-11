@@ -1,0 +1,160 @@
+{
+ "agent": "C",
+ "task_id": "c6a6d9_FeGXy-nrXA",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:18+00:00",
+ "seconds": 29.1,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   120.0,
+   180.0
+  ],
+  [
+   620.0,
+   470.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   600.0,
+   800.0
+  ],
+  [
+   300.0,
+   830.0
+  ],
+  [
+   120.0,
+   820.0
+  ],
+  [
+   70.0,
+   870.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  68,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Central photo of students; blurred periphery shows pink and blue blocks, no readable text yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1766,
+   "out_tok": 65
+  },
+  {
+   "observation": "Pink Education panel visible on left, text small; no 'How Do I?' readable yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 400.0,
+   "in_tok": 1820,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred top banner with innovation sheet and check photo; no readable 'How Do I?' visible yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 120.0,
+   "fy": 180.0,
+   "in_tok": 1858,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on man photo; right side unexplored; no readable How Do I? yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 620.0,
+   "fy": 470.0,
+   "in_tok": 1903,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on Apply Today graduation photo; no How Do I? text visible here; unexplored bottom banner remains.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 800,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 1939,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on quote panel bottom right; text readable but not How Do I; bottom-left blue image unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 830,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 800.0,
+   "in_tok": 1988,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left blue panel with faint text is unexplored; gaze is on vial image.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 830.0,
+   "in_tok": 2034,
+   "out_tok": 63
+  },
+  {
+   "observation": "Research panel list visible; 'How Do I?' text appears near (70,870), in sharp region near gaze",
+   "decision": "fixate",
+   "x": 70,
+   "y": 870,
+   "belief_present": 85,
+   "fx": 120.0,
+   "fy": 820.0,
+   "in_tok": 2073,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near 'How Do I?' item in Research list, appears at about (70,870) in sharp region.",
+   "decision": "found",
+   "x": 68,
+   "y": 871,
+   "belief_present": 95,
+   "fx": 70.0,
+   "fy": 870.0,
+   "in_tok": 2117,
+   "out_tok": 66
+  }
+ ]
+}

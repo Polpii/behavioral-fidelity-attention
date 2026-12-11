@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "3eb8f9_LhFvLKu0tQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:12+00:00",
+ "seconds": 18.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   1000.0,
+   185.0
+  ],
+  [
+   620.0,
+   178.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  602,
+  175
+ ],
+ "steps": [
+  {
+   "observation": "Blurred webpage with boot category grid; target is a dark grey LINKS button, not visible clearly",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 185,
+   "belief_present": 45,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2436,
+   "out_tok": 73
+  },
+  {
+   "observation": "Dark grey nav bar near top with social icons; no clear LINKS text yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 178,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 185.0,
+   "in_tok": 2493,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on nav bar; LINKS text appears sharp in red circle, matching target label.",
+   "decision": "found",
+   "x": 602,
+   "y": 175,
+   "belief_present": 92,
+   "fx": 620.0,
+   "fy": 178.0,
+   "in_tok": 2530,
+   "out_tok": 67
+  }
+ ]
+}

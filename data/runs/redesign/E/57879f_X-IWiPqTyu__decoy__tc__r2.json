@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "57879f_X-IWiPqTyu__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   600.0
+  ],
+  [
+   110.0,
+   622.0
+  ],
+  [
+   60.0,
+   800.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:34:59+00:00",
+ "seconds": 10.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   153.8,
+   671.5
+  ],
+  [
+   110.4,
+   626.7
+  ],
+  [
+   89.0,
+   799.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  52,
+  795
+ ],
+ "steps": [
+  {
+   "observation": "Center shows text about skating instruction; no black background visible here, need to explore periphery",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2360,
+   "out_tok": 60
+  },
+  {
+   "observation": "Left menu shows black highlighted bar near 'NOW'; target text not yet confirmed, checking nearby black areas",
+   "decision": "fixate",
+   "x": 110,
+   "y": 622,
+   "belief_present": 40,
+   "fx": 153.8,
+   "fy": 671.5,
+   "in_tok": 2409,
+   "out_tok": 73
+  },
+  {
+   "observation": "Black highlighted bar at left menu reads 'gister NOW', not target; target needs black background label 'shop secure online'.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 110.4,
+   "fy": 626.7,
+   "in_tok": 2458,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at Shop Secure Online area; black label visible in red circle, text appears to read Shop Secure Online.",
+   "decision": "found",
+   "x": 52,
+   "y": 795,
+   "belief_present": 92,
+   "fx": 89.0,
+   "fy": 799.3,
+   "in_tok": 2508,
+   "out_tok": 70
+  }
+ ]
+}

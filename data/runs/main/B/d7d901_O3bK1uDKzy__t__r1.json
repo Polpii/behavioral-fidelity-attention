@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "d7d901_O3bK1uDKzy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:37+00:00",
+ "seconds": 14.2,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   640.0,
+   190.0
+  ],
+  [
+   820.0,
+   282.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  820,
+  282
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; popular energy links visible, no clear target text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2091,
+   "out_tok": 56
+  },
+  {
+   "observation": "Blurred page; smart meter image at gaze; text near top-left unreadable, no clear target yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 190,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2091,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred page; orange panel at right has 'My Home' and 'My Business' labels; business option likely target.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 282,
+   "belief_present": 55,
+   "fx": 640.0,
+   "fy": 190.0,
+   "in_tok": 2091,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on 'My Business' orange button; its text is 'Energy Solutions for My Business', plausibly the target.",
+   "decision": "found",
+   "x": 820,
+   "y": 282,
+   "belief_present": 85,
+   "fx": 820.0,
+   "fy": 282.0,
+   "in_tok": 2091,
+   "out_tok": 71
+  }
+ ]
+}

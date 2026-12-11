@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "95ce3a_nw5iboy4nC__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb1eec",
+  "patience": 31,
+  "speed": -0.033,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   900.0,
+   430.0
+  ],
+  [
+   737.0,
+   477.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1090.0,
+   400.0
+  ],
+  [
+   560.0,
+   420.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:54+00:00",
+ "seconds": 16.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   893.5,
+   456.1
+  ],
+  [
+   716.7,
+   477.1
+  ],
+  [
+   995.6,
+   387.0
+  ],
+  [
+   1095.8,
+   412.6
+  ],
+  [
+   608.7,
+   391.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  588,
+  345
+ ],
+ "steps": [
+  {
+   "observation": "Dark central band with orange blobs; gaze sits on black area, no readable text yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 430,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2634,
+   "out_tok": 62
+  },
+  {
+   "observation": "Dark area near gaze shows no readable text; small white buttons at left of black band",
+   "decision": "fixate",
+   "x": 737,
+   "y": 477,
+   "belief_present": 50,
+   "fx": 893.5,
+   "fy": 456.1,
+   "in_tok": 2685,
+   "out_tok": 59
+  },
+  {
+   "observation": "Black band with small white circles near gaze; no readable learn more text yet; check right side of band.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 716.7,
+   "fy": 477.1,
+   "in_tok": 2720,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on dark area near pale figure; no readable learn more text here yet.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 995.6,
+   "fy": 387.0,
+   "in_tok": 2759,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on dark area right of figure; no readable learn more text yet; scan left band.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1095.8,
+   "fy": 412.6,
+   "in_tok": 2796,
+   "out_tok": 62
+  },
+  {
+   "observation": "Button labelled 'Learn more' is visible at upper left of black band, within gaze circle area.",
+   "decision": "found",
+   "x": 588,
+   "y": 345,
+   "belief_present": 95,
+   "fx": 608.7,
+   "fy": 391.2,
+   "in_tok": 2834,
+   "out_tok": 63
+  }
+ ]
+}

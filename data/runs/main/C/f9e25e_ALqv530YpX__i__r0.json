@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:26+00:00",
+ "seconds": 8.5,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   430.0,
+   380.0
+  ],
+  [
+   455.0,
+   190.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  430,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with color swatches, dropdowns; target is small dropdown '80%' likely at right side.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1276,
+   "out_tok": 69
+  },
+  {
+   "observation": "Red circle shows 11 point dropdown; target 80% dropdown likely in upper right area with similar dropdown style.",
+   "decision": "fixate",
+   "x": 455,
+   "y": 190,
+   "belief_present": 60,
+   "fx": 430.0,
+   "fy": 380.0,
+   "in_tok": 1334,
+   "out_tok": 73
+  },
+  {
+   "observation": "80% dropdown sits just below the 20% dropdown, inside the sharp region.",
+   "decision": "found",
+   "x": 430,
+   "y": 225,
+   "belief_present": 92,
+   "fx": 455.0,
+   "fy": 190.0,
+   "in_tok": 1383,
+   "out_tok": 253
+  }
+ ]
+}

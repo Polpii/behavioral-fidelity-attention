@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "a76ed6_MNa9S7qYf0",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:14+00:00",
+ "seconds": 13.3,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   730.0,
+   462.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  730,
+  462
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows photo and 'caring' word; target 'FULL COLOR' not visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2199,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze shows 'caring in FULL COLOR' banner; FULL COLOR text appears near gaze, needs confirmation.",
+   "decision": "fixate",
+   "x": 730,
+   "y": 462,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 470.0,
+   "in_tok": 2254,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze shows 'caring in FULL COLOR' banner; FULL COLOR text sharp near gaze, matches target style.",
+   "decision": "found",
+   "x": 730,
+   "y": 462,
+   "belief_present": 90,
+   "fx": 730.0,
+   "fy": 462.0,
+   "in_tok": 2308,
+   "out_tok": 80
+  }
+ ]
+}

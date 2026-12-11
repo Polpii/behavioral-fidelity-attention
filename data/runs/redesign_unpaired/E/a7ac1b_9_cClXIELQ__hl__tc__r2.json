@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "201918",
+  "patience": 21,
+  "speed": -0.148,
+  "hasty": 0.049,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   220.0
+  ],
+  [
+   200.0,
+   90.0
+  ],
+  [
+   180.0,
+   390.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   150.0,
+   628.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:44+00:00",
+ "seconds": 11.7,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   218.3,
+   239.1
+  ],
+  [
+   178.6,
+   111.1
+  ],
+  [
+   150.7,
+   360.6
+  ],
+  [
+   182.5,
+   471.8
+  ],
+  [
+   209.9,
+   587.3
+  ],
+  [
+   150.7,
+   635.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  145,
+  628
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with partial text 'Windows start' and 'code' near center; target not yet read.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1401,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred list items; central text reads 'clock in float' and 'Windows start', none is Language.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 218.3,
+   "fy": 239.1,
+   "in_tok": 1455,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp area shows 'Snooze' and blurred list; no Language label yet; Help button at top.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 390,
+   "belief_present": 60,
+   "fx": 178.6,
+   "fy": 111.1,
+   "in_tok": 1496,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current sharp area shows 'Night Mode' and 'Single line'; no Language label; lower list still blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 150.7,
+   "fy": 360.6,
+   "in_tok": 1539,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current sharp area shows 'Arrange by' and 'Single line'; no Language label; lower items blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 182.5,
+   "fy": 471.8,
+   "in_tok": 1586,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp area shows 'Always on Top'; bottom item near (150,628) looks like 'guage' or 'Language' still blurred.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 628,
+   "belief_present": 60,
+   "fx": 209.9,
+   "fy": 587.3,
+   "in_tok": 1632,
+   "out_tok": 85
+  },
+  {
+   "observation": "Gaze on bottom item reads 'Language' clearly inside red circle, matching target.",
+   "decision": "found",
+   "x": 145,
+   "y": 628,
+   "belief_present": 95,
+   "fx": 150.7,
+   "fy": 635.5,
+   "in_tok": 1688,
+   "out_tok": 66
+  }
+ ]
+}

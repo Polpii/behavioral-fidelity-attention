@@ -1,0 +1,239 @@
+{
+ "agent": "D",
+ "task_id": "5887a5_ArjLOzNb5s",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:20:41+00:00",
+ "seconds": 35.4,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   300.0,
+   220.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   400.0,
+   860.0
+  ],
+  [
+   600.0,
+   620.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   900.0,
+   150.0
+  ],
+  [
+   450.0,
+   120.0
+  ],
+  [
+   200.0,
+   100.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   570.0,
+   220.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  570,
+  220
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text nearby mentions model year and EPA exempt, not Truckee; need to check other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2188,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp truck image at gaze; no Truckee text visible here; text block lower right seen earlier lacks it.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 220.0,
+   "in_tok": 2245,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp text at gaze shows Classic Unimogs intro; no Truckee label. Need to check lower areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2292,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze at 404 Fire Trucks link; sharp text here, no Truckee label; check lower area.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2340,
+   "out_tok": 69
+  },
+  {
+   "observation": "Footer links and MVPA logo visible; no Truckee label seen yet near gaze.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 780.0,
+   "in_tok": 2385,
+   "out_tok": 63
+  },
+  {
+   "observation": "Dropdown shows fire trucks; footer and logo checked; no Truckee label found yet; check remaining areas",
+   "decision": "fixate",
+   "x": 400,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 600.0,
+   "in_tok": 2424,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on footer copyright and SEO text; no Truckee label visible yet, areas unchecked remain",
+   "decision": "fixate",
+   "x": 600,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 860.0,
+   "in_tok": 2471,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at right-side dropdown area; no Truckee label sharp; unchecked regions remain at top and right.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 620.0,
+   "in_tok": 2516,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on empty right area; no Truckee label sharp; top and right regions unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 300.0,
+   "in_tok": 2563,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on empty right area; top-left and upper regions remain unchecked, nothing sharp yet.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 150.0,
+   "in_tok": 2603,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-left and upper regions remain unchecked; the header area is blurred, no Truckee label sharp yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 100,
+   "belief_present": 45,
+   "fx": 450.0,
+   "fy": 120.0,
+   "in_tok": 2647,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top-left header area; blurred foliage, no readable Truckee label yet; unchecked regions remain.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 100.0,
+   "in_tok": 2693,
+   "out_tok": 72
+  },
+  {
+   "observation": "Header and most text areas checked; right photo thumbnail region still unchecked.",
+   "decision": "fixate",
+   "x": 570,
+   "y": 220,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 60.0,
+   "in_tok": 2741,
+   "out_tok": 249
+  },
+  {
+   "observation": "Gaze on right military truck photo; sharp image but no Truckee label visible; right photo thumbnail now checked.",
+   "decision": "absent",
+   "x": 570,
+   "y": 220,
+   "belief_present": 15,
+   "fx": 570.0,
+   "fy": 220.0,
+   "in_tok": 2776,
+   "out_tok": 71
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "agent": "B",
+ "task_id": "5eb5e5__l2h_tdsMZ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:20:07+00:00",
+ "seconds": 45.2,
+ "W": 1305,
+ "H": 666,
+ "fixations": [
+  [
+   652.5,
+   333.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   640.0,
+   250.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  640,
+  250
+ ],
+ "steps": [
+  {
+   "observation": "Green panels with smiley text; the target is a pinkish gradient bar, not text. Likely a candidate in the blurred strip.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 30,
+   "fx": 652.5,
+   "fy": 333.0,
+   "in_tok": 1957,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blurred UI with tabs and green boxes; no clear match to the target bar yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1957,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on smiley text in green bar; target '[ Smile ]' text not clearly matching yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 1957,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp text at gaze reads '[ Smile ]' inside a kaomoji line; matches target text.",
+   "decision": "found",
+   "x": 640,
+   "y": 250,
+   "belief_present": 95,
+   "fx": 640.0,
+   "fy": 250.0,
+   "in_tok": 1957,
+   "out_tok": 67
+  }
+ ]
+}

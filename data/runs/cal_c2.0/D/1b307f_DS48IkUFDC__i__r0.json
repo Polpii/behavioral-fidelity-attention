@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "1b307f_DS48IkUFDC",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:31+00:00",
+ "seconds": 5.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   160.0,
+   296.0
+  ],
+  [
+   280.0,
+   215.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  280,
+  220
+ ],
+ "steps": [
+  {
+   "observation": "Dark UI with cloud-like shapes; upper area has light button-like elements, center empty.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 296,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1241,
+   "out_tok": 69
+  },
+  {
+   "observation": "Center shows grey slider bar; peripheral buttons at upper right and right blurred, no clear Calibrate button yet.",
+   "decision": "fixate",
+   "x": 280,
+   "y": 215,
+   "belief_present": 35,
+   "fx": 160.0,
+   "fy": 296.0,
+   "in_tok": 1294,
+   "out_tok": 79
+  },
+  {
+   "observation": "Calibrate button sits under current gaze, sharp and matching target text.",
+   "decision": "found",
+   "x": 280,
+   "y": 220,
+   "belief_present": 95,
+   "fx": 280.0,
+   "fy": 215.0,
+   "in_tok": 1344,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "c9fe43_Lh5H6YhYmK",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:56+00:00",
+ "seconds": 13.8,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   180.0,
+   320.0
+  ],
+  [
+   100.0,
+   420.0
+  ],
+  [
+   100.0,
+   490.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  96,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; sharp area shows empty dark panel, no Blender.exe label visible.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1723,
+   "out_tok": 65
+  },
+  {
+   "observation": "Process list visible; sharp area shows Rebelle_4.exe, not Blender.exe; list continues below.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 320.0,
+   "in_tok": 1777,
+   "out_tok": 70
+  },
+  {
+   "observation": "Process list continues; red circle shows leonardo, krita, Illustrator, FL64 but not Blender yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 490,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 420.0,
+   "in_tok": 1823,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on CLIPStudioPaint.exe; Blender.exe label visible just below at bottom of list.",
+   "decision": "found",
+   "x": 96,
+   "y": 506,
+   "belief_present": 95,
+   "fx": 100.0,
+   "fy": 490.0,
+   "in_tok": 1870,
+   "out_tok": 69
+  }
+ ]
+}

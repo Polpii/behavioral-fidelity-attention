@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "533099_WiEq7b162o__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "937c27",
+  "patience": 25,
+  "speed": -0.181,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   100.0
+  ],
+  [
+   120.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:12+00:00",
+ "seconds": 4.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   175.9,
+   85.5
+  ],
+  [
+   119.6,
+   57.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  111,
+  49
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows brown texture at top, black texture at bottom, white middle; no blue visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 100,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sharp region shows 'Options' text on blue-grey bar near top; likely 'printer options' header partly visible.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 50,
+   "belief_present": 70,
+   "fx": 175.9,
+   "fy": 85.5,
+   "in_tok": 1400,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view shows 'Printer Options' text on blue-grey bar at top, matching target.",
+   "decision": "found",
+   "x": 111,
+   "y": 49,
+   "belief_present": 92,
+   "fx": 119.6,
+   "fy": 57.5,
+   "in_tok": 1448,
+   "out_tok": 63
+  }
+ ]
+}

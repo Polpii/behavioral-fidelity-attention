@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "890d33_uJMVanpV5-__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   560.0,
+   200.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   180.0,
+   90.0
+  ],
+  [
+   500.0,
+   420.0
+  ],
+  [
+   675.0,
+   484.0
+  ],
+  [
+   300.0,
+   100.0
+  ],
+  [
+   400.0,
+   85.0
+  ],
+  [
+   340.0,
+   87.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:54+00:00",
+ "seconds": 14.6,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   565.5,
+   193.8
+  ],
+  [
+   625.1,
+   307.1
+  ],
+  [
+   114.2,
+   67.5
+  ],
+  [
+   621.7,
+   450.3
+  ],
+  [
+   671.0,
+   482.5
+  ],
+  [
+   249.6,
+   178.5
+  ],
+  [
+   412.8,
+   86.5
+  ],
+  [
+   349.0,
+   98.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  285,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Center shows file list items with Pending status; no clear remove button visible yet; blurred periphery.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1477,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows a title and file path near 'Language Processing'; no remove button visible yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 565.5,
+   "fy": 193.8,
+   "in_tok": 1531,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows file paths and Pending items; no remove label readable yet; blue background areas at top-left.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 625.1,
+   "fy": 307.1,
+   "in_tok": 1572,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-left shows View and Help menus and Add Files buttons; no remove label seen yet.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 114.2,
+   "fy": 67.5,
+   "in_tok": 1615,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on grey bar near bottom-right; a blurred button sits at lower right, label unreadable.",
+   "decision": "fixate",
+   "x": 675,
+   "y": 484,
+   "belief_present": 55,
+   "fx": 621.7,
+   "fy": 450.3,
+   "in_tok": 1655,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows Convert button at lower right; no remove label readable; need to check left blue area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 100,
+   "belief_present": 60,
+   "fx": 671.0,
+   "fy": 482.5,
+   "in_tok": 1699,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on file list; no remove label readable; blue area at top-left unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 85,
+   "belief_present": 60,
+   "fx": 249.6,
+   "fy": 178.5,
+   "in_tok": 1740,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at Clear button area; red circle covers Clear, which is blue but not labelled remove.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 87,
+   "belief_present": 45,
+   "fx": 412.8,
+   "fy": 86.5,
+   "in_tok": 1778,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze is on the Remove button area; the orange-outlined button reads Remove, blue background.",
+   "decision": "found",
+   "x": 285,
+   "y": 87,
+   "belief_present": 95,
+   "fx": 349.0,
+   "fy": 98.8,
+   "in_tok": 1820,
+   "out_tok": 63
+  }
+ ]
+}

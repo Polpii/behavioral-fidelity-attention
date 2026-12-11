@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "61a9f0_btCOPqqP-i",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   760.0,
+   190.0
+  ],
+  [
+   620.0,
+   260.0
+  ],
+  [
+   600.0,
+   400.0
+  ],
+  [
+   520.0,
+   200.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   300.0,
+   210.0
+  ],
+  [
+   200.0,
+   330.0
+  ],
+  [
+   150.0,
+   470.0
+  ],
+  [
+   60.0,
+   470.0
+  ],
+  [
+   38.0,
+   491.0
+  ],
+  [
+   36.0,
+   491.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:22:22+00:00",
+ "seconds": 24.0,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   768.4,
+   164.3
+  ],
+  [
+   625.1,
+   315.1
+  ],
+  [
+   622.1,
+   387.8
+  ],
+  [
+   504.0,
+   216.9
+  ],
+  [
+   337.6,
+   309.7
+  ],
+  [
+   293.4,
+   215.0
+  ],
+  [
+   208.4,
+   344.2
+  ],
+  [
+   143.3,
+   486.7
+  ],
+  [
+   68.1,
+   480.1
+  ],
+  [
+   35.7,
+   488.6
+  ],
+  [
+   35.9,
+   491.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  36,
+  491
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred table rows; text near gaze unreadable except Wind Bikes and Childrens rows; no Opacity seen yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 190,
+   "belief_present": 50,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1903,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze in empty white area top-right; no text readable here, periphery shows blank space.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 768.4,
+   "fy": 164.3,
+   "in_tok": 1973,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central table rows visible; no Opacity label readable near gaze; try lower rows",
+   "decision": "fixate",
+   "x": 600,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 625.1,
+   "fy": 315.1,
+   "in_tok": 2011,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows numeric table rows; no Opacity label readable nearby; try upper-left table area.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 622.1,
+   "fy": 387.8,
+   "in_tok": 2047,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows order table header area; no Opacity label readable nearby; check left panel.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 504.0,
+   "fy": 216.9,
+   "in_tok": 2091,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left panel shows color picker; gaze near it, no Opacity label readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 210,
+   "belief_present": 60,
+   "fx": 337.6,
+   "fy": 309.7,
+   "in_tok": 2130,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on color picker RGB panel; no Opacity label visible; left panel lower area unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 293.4,
+   "fy": 215.0,
+   "in_tok": 2167,
+   "out_tok": 68
+  },
+  {
+   "observation": "Color picker panel visible; Opacity label not yet seen; lower-left area of picker unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 208.4,
+   "fy": 344.2,
+   "in_tok": 2211,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on lower-left slider area; no readable Opacity label nearby; slider track visible.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 143.3,
+   "fy": 486.7,
+   "in_tok": 2254,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on slider track; Opacity label appears at left near (36,491), within lower-left panel, seen in periphery but needs confirmation.",
+   "decision": "fixate",
+   "x": 38,
+   "y": 491,
+   "belief_present": 80,
+   "fx": 68.1,
+   "fy": 480.1,
+   "in_tok": 2295,
+   "out_tok": 81
+  },
+  {
+   "observation": "Opacity label visible at left near current gaze, needs closer confirmation.",
+   "decision": "fixate",
+   "x": 36,
+   "y": 491,
+   "belief_present": 85,
+   "fx": 35.7,
+   "fy": 488.6,
+   "in_tok": 2352,
+   "out_tok": 58
+  },
+  {
+   "observation": "Opacity label appears at left near current gaze, lower-left panel, text readable",
+   "decision": "found",
+   "x": 36,
+   "y": 491,
+   "belief_present": 92,
+   "fx": 35.9,
+   "fy": 491.1,
+   "in_tok": 2386,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "agent": "D",
+ "task_id": "d0bb76_2WBAQ0IekJ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:24:45+00:00",
+ "seconds": 50.0,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   600.0,
+   260.0
+  ],
+  [
+   470.0,
+   400.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   790.0,
+   290.0
+  ],
+  [
+   560.0,
+   470.0
+  ],
+  [
+   560.0,
+   200.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   560.0,
+   560.0
+  ],
+  [
+   560.0,
+   600.0
+  ],
+  [
+   480.0,
+   600.0
+  ],
+  [
+   360.0,
+   580.0
+  ],
+  [
+   900.0,
+   420.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   860.0,
+   470.0
+  ],
+  [
+   860.0,
+   520.0
+  ],
+  [
+   1100.0,
+   380.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1180.0,
+   600.0
+  ],
+  [
+   1180.0,
+   300.0
+  ],
+  [
+   1180.0,
+   200.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   700.0,
+   80.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  700,
+  80
+ ],
+ "steps": [
+  {
+   "observation": "Gaze center shows Wheel and Stay text; blurred labels around, none readable as Running yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 1956,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze shows MediaPlayPause; peripheral blurred labels, none readable as Running yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 260.0,
+   "in_tok": 2012,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze shows Wheel Page Down text; the list continues with blurred labels elsewhere, none readable as Running.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 470.0,
+   "fy": 400.0,
+   "in_tok": 2056,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze shows Wheel and WheelClick; right side has blurred list items near x=790, not readable yet.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 290,
+   "belief_present": 55,
+   "fx": 700.0,
+   "fy": 300.0,
+   "in_tok": 2105,
+   "out_tok": 75
+  },
+  {
+   "observation": "Dropdown shows None, Volume, Media, Tab; no Running visible yet, left list checked partly.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 790.0,
+   "fy": 290.0,
+   "in_tok": 2151,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze shows Wheel Page Down text; top-left list partly checked, no Running yet",
+   "decision": "fixate",
+   "x": 560,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 560.0,
+   "fy": 470.0,
+   "in_tok": 2196,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows Media and MediaPlayPause; Running not readable, upper-left area partly unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 560.0,
+   "fy": 200.0,
+   "in_tok": 2236,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Tab and Wheel labels; upper-left region checked, Running not readable yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 200.0,
+   "in_tok": 2283,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on empty box area; lower region unchecked, no Running readable yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 560.0,
+   "fy": 560.0,
+   "in_tok": 2327,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on empty box area; lower-left and lower region still unchecked, no Running visible.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 560.0,
+   "fy": 600.0,
+   "in_tok": 2363,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze near bottom box shows blurred text 'top' at left; lower-left region partly unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 580,
+   "belief_present": 35,
+   "fx": 480.0,
+   "fy": 600.0,
+   "in_tok": 2403,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze shows VirtualDesktop; remaining unchecked areas are right and upper-right blurred regions.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 360.0,
+   "fy": 580.0,
+   "in_tok": 2447,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dropdown list shows None, Volume, Media, Tab, VirtualDesktop; Running not seen, right side unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 420.0,
+   "in_tok": 2494,
+   "out_tok": 78
+  },
+  {
+   "observation": "Dropdown list partly read; remaining dropdown items below End and right side unchecked.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2548,
+   "out_tok": 62
+  },
+  {
+   "observation": "Dropdown items visible up to Custom; no Running readable yet, lower dropdown area unchecked.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 860.0,
+   "fy": 470.0,
+   "in_tok": 2586,
+   "out_tok": 73
+  },
+  {
+   "observation": "Dropdown items visible up to Custom; Running not seen; upper-right and right areas unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 860.0,
+   "fy": 520.0,
+   "in_tok": 2630,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on empty right area; dropdown list visible but no Running label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 380.0,
+   "in_tok": 2674,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on empty area below dropdown; right and bottom-right regions remain unchecked, no Running seen.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 540.0,
+   "in_tok": 2712,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-right corner checked area empty; remaining unchecked regions are upper-right and top bar; no Running seen yet.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1180.0,
+   "fy": 600.0,
+   "in_tok": 2759,
+   "out_tok": 76
+  },
+  {
+   "observation": "Dropdown open showing Volume selected; right-top area unchecked, no Running seen yet.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 1180.0,
+   "fy": 300.0,
+   "in_tok": 2811,
+   "out_tok": 66
+  },
+  {
+   "observation": "Upper-right area near gaze is empty background; top bar and upper-right unchecked, no Running seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 1180.0,
+   "fy": 200.0,
+   "in_tok": 2853,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on empty background top right; top bar region unchecked, no Running seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 80,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 2898,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze at top bar; tabs read Hotkey, Key Mapping, Builtin Functions; no Running seen yet.",
+   "decision": "absent",
+   "x": 700,
+   "y": 80,
+   "belief_present": 8,
+   "fx": 700.0,
+   "fy": 80.0,
+   "in_tok": 2934,
+   "out_tok": 75
+  }
+ ]
+}

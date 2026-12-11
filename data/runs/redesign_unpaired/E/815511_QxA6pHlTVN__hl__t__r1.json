@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "815511_QxA6pHlTVN__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "192583",
+  "patience": 45,
+  "speed": 0.303,
+  "hasty": 0.132,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   480.0,
+   360.0
+  ],
+  [
+   240.0,
+   230.0
+  ],
+  [
+   470.0,
+   130.0
+  ],
+  [
+   612.0,
+   150.0
+  ],
+  [
+   180.0,
+   330.0
+  ],
+  [
+   80.0,
+   330.0
+  ],
+  [
+   340.0,
+   200.0
+  ],
+  [
+   350.0,
+   190.0
+  ],
+  [
+   340.0,
+   380.0
+  ],
+  [
+   80.0,
+   160.0
+  ],
+  [
+   217.0,
+   175.0
+  ],
+  [
+   760.0,
+   330.0
+  ],
+  [
+   600.0,
+   560.0
+  ],
+  [
+   380.0,
+   540.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   100.0,
+   575.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   70.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:00:45+00:00",
+ "seconds": 53.4,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   486.0,
+   330.1
+  ],
+  [
+   228.5,
+   250.2
+  ],
+  [
+   466.4,
+   139.9
+  ],
+  [
+   613.6,
+   166.7
+  ],
+  [
+   196.5,
+   385.6
+  ],
+  [
+   73.6,
+   353.9
+  ],
+  [
+   287.4,
+   214.1
+  ],
+  [
+   355.8,
+   193.4
+  ],
+  [
+   327.1,
+   368.2
+  ],
+  [
+   71.1,
+   180.3
+  ],
+  [
+   204.4,
+   174.7
+  ],
+  [
+   677.8,
+   392.2
+  ],
+  [
+   618.2,
+   553.5
+  ],
+  [
+   398.2,
+   516.8
+  ],
+  [
+   153.7,
+   549.5
+  ],
+  [
+   93.8,
+   570.3
+  ],
+  [
+   201.0,
+   608.8
+  ],
+  [
+   52.6,
+   495.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  70,
+  475
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center-right dark area; blurred clusters top-left and left; a small label near 515,358 partly visible.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 360,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1966,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current view shows a book card 'The Machinery of the Universe', not Studies; peripheral clusters unreadable.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 486.0,
+   "fy": 330.1,
+   "in_tok": 2027,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current view shows a red book card with blurred title; text unreadable, not clearly Studies.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 228.5,
+   "fy": 250.2,
+   "in_tok": 2075,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on 'Diary' card; text reads Diary, not Studies. Other cards unexamined.",
+   "decision": "fixate",
+   "x": 612,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 466.4,
+   "fy": 139.9,
+   "in_tok": 2114,
+   "out_tok": 68
+  },
+  {
+   "observation": "Drafts card under gaze reads Drafts, not Studies; left cards unchecked",
+   "decision": "fixate",
+   "x": 180,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 613.6,
+   "fy": 166.7,
+   "in_tok": 2158,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Algebra of Logic card; text reads differently, not Studies; left card unchecked",
+   "decision": "fixate",
+   "x": 80,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 196.5,
+   "fy": 385.6,
+   "in_tok": 2196,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on Principia card; its label reads Philosophiae Naturalis, not Studies; other cards unchecked.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 73.6,
+   "fy": 353.9,
+   "in_tok": 2238,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on card near top-middle; its blurred label may read Studies, unclear.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 190,
+   "belief_present": 55,
+   "fx": 287.4,
+   "fy": 214.1,
+   "in_tok": 2288,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on Sketches card; label reads Sketches. Dark blue unexamined card in lower middle remains unchecked, and the red Notes card title is blurred.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 355.8,
+   "fy": 193.4,
+   "in_tok": 2326,
+   "out_tok": 89
+  },
+  {
+   "observation": "Current gaze on Space, Time and Gravitation; leftmost top card still unchecked.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 327.1,
+   "fy": 368.2,
+   "in_tok": 2391,
+   "out_tok": 444
+  },
+  {
+   "observation": "Gaze on All pages card; its label reads '# All pages', not Studies. Notes card title blurred.",
+   "decision": "fixate",
+   "x": 217,
+   "y": 175,
+   "belief_present": 45,
+   "fx": 71.1,
+   "fy": 180.3,
+   "in_tok": 2431,
+   "out_tok": 68
+  },
+  {
+   "observation": "Visible card titles do not read Studies; the right side of the screen is empty and unchecked.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 204.4,
+   "fy": 174.7,
+   "in_tok": 2475,
+   "out_tok": 530
+  },
+  {
+   "observation": "Right and lower screen areas look empty or blurred; no Studies label seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 677.8,
+   "fy": 392.2,
+   "in_tok": 2514,
+   "out_tok": 276
+  },
+  {
+   "observation": "Most card titles checked; lower-left and bottom-middle areas remain unexamined.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 618.2,
+   "fy": 553.5,
+   "in_tok": 2551,
+   "out_tok": 236
+  },
+  {
+   "observation": "Research card label is visible but not Studies; lower-left area is unexamined.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 398.2,
+   "fy": 516.8,
+   "in_tok": 2589,
+   "out_tok": 458
+  },
+  {
+   "observation": "Lower-left card under gaze is blurred; its label needs a closer look.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 575,
+   "belief_present": 35,
+   "fx": 153.7,
+   "fy": 549.5,
+   "in_tok": 2623,
+   "out_tok": 255
+  },
+  {
+   "observation": "Homeworks read under gaze; Code and Research seen, no Studies label yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 93.8,
+   "fy": 570.3,
+   "in_tok": 2657,
+   "out_tok": 858
+  },
+  {
+   "observation": "Lower-left Homeworks and Code checked; Research seen; Studies label not found yet; the orange-outlined small card near Annotation is unchecked.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 201.0,
+   "fy": 608.8,
+   "in_tok": 2694,
+   "out_tok": 84
+  },
+  {
+   "observation": "Orange-outlined small label reads Studies, inside the sharp gaze circle.",
+   "decision": "found",
+   "x": 70,
+   "y": 475,
+   "belief_present": 95,
+   "fx": 52.6,
+   "fy": 495.2,
+   "in_tok": 2754,
+   "out_tok": 174
+  }
+ ]
+}

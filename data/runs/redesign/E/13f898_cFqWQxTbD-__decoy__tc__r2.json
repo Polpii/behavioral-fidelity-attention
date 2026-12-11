@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4fa6c3",
+  "patience": 41,
+  "speed": 0.059,
+  "hasty": 0.16,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   120.0,
+   345.0
+  ],
+  [
+   100.0,
+   262.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:34+00:00",
+ "seconds": 5.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   126.8,
+   345.5
+  ],
+  [
+   101.0,
+   248.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  248
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on blurred center; faint text fragments at left, orange band lower, no clear target yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 345,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation shows 'Friday, February 4' nearby; target 'Thursday, February 2' likely above at top list item.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 262,
+   "belief_present": 60,
+   "fx": 126.8,
+   "fy": 345.5,
+   "in_tok": 1395,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows 'Thursday, February 2' clearly inside red circle, matching target text.",
+   "decision": "found",
+   "x": 100,
+   "y": 248,
+   "belief_present": 95,
+   "fx": 101.0,
+   "fy": 248.5,
+   "in_tok": 1446,
+   "out_tok": 64
+  }
+ ]
+}

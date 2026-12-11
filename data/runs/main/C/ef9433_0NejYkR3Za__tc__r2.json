@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "ef9433_0NejYkR3Za",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:49:53+00:00",
+ "seconds": 7.3,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   200.0,
+   330.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  330
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows movie posters on red curtain background; no blue-labelled dexter element clearly visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1849,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Dexter poster; blue background with red DEXTER text, label 'Dexter' below, seems to match target.",
+   "decision": "found",
+   "x": 200,
+   "y": 330,
+   "belief_present": 90,
+   "fx": 200.0,
+   "fy": 330.0,
+   "in_tok": 1911,
+   "out_tok": 77
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "862bf5_YQDZjKEFs9__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c20c91",
+  "patience": 22,
+  "speed": -0.289,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   372.0
+  ],
+  [
+   207.0,
+   456.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:06+00:00",
+ "seconds": 5.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   205.5,
+   371.1
+  ],
+  [
+   208.1,
+   458.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  208,
+  456
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows sticker art and text 'tap INSTALL to get Awesome Stickers' near center; INSTALL word appears in the sharp circle but is unclear.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 372,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1321,
+   "out_tok": 89
+  },
+  {
+   "observation": "Orange button below text reads INSTALL in periphery; need closer look to confirm.",
+   "decision": "fixate",
+   "x": 207,
+   "y": 456,
+   "belief_present": 80,
+   "fx": 205.5,
+   "fy": 371.1,
+   "in_tok": 1399,
+   "out_tok": 61
+  },
+  {
+   "observation": "Orange button with INSTALL label is under my gaze, clearly readable now.",
+   "decision": "found",
+   "x": 208,
+   "y": 456,
+   "belief_present": 97,
+   "fx": 208.1,
+   "fy": 458.2,
+   "in_tok": 1436,
+   "out_tok": 57
+  }
+ ]
+}

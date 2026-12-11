@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "548c01__1TerKwucV",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:07+00:00",
+ "seconds": 4.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   406.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  406
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list with Presentation, Content and structure, Behavior; target likely the second option",
+   "decision": "fixate",
+   "x": 200,
+   "y": 406,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1169,
+   "out_tok": 62
+  },
+  {
+   "observation": "Target radio row 'Content and structure' is sharp under gaze, matches target text.",
+   "decision": "found",
+   "x": 200,
+   "y": 406,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 406.0,
+   "in_tok": 1169,
+   "out_tok": 59
+  }
+ ]
+}

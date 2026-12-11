@@ -1,0 +1,164 @@
+{
+ "agent": "D",
+ "task_id": "a76ed6_MNa9S7qYf0",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:56:28+00:00",
+ "seconds": 33.4,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   600.0,
+   520.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   250.0,
+   420.0
+  ],
+  [
+   850.0,
+   200.0
+  ],
+  [
+   400.0,
+   400.0
+  ],
+  [
+   520.0,
+   400.0
+  ],
+  [
+   740.0,
+   400.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  745,
+  458
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows a photo and 'caring' text; no FULL COLOR label visible yet, blurred periphery elsewhere.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2191,
+   "out_tok": 78
+  },
+  {
+   "observation": "Sharp view shows footer links Privacy Policy and Politique de confidentialit\u00e9; no FULL COLOR yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 520.0,
+   "in_tok": 2258,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows Marine image and Choose button; no FULL COLOR label visible here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 300.0,
+   "in_tok": 2307,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze in empty white area below footer; nothing sharp here, periphery shows no FULL COLOR label yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 400.0,
+   "fy": 620.0,
+   "in_tok": 2347,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Marine Paints area; no FULL COLOR label sharp here, unexplored regions remain.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 250.0,
+   "fy": 420.0,
+   "in_tok": 2395,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on world map; no FULL COLOR label sharp here; unexplored areas remain in left and middle nav.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 850.0,
+   "fy": 200.0,
+   "in_tok": 2441,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Professional Coatings nav; no FULL COLOR label readable yet, other nav items unexplored.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 400.0,
+   "in_tok": 2489,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze sees Product Finishes nav; no FULL COLOR label; unexplored nav items remain to the right and left.",
+   "decision": "fixate",
+   "x": 740,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 520.0,
+   "fy": 400.0,
+   "in_tok": 2537,
+   "out_tok": 80
+  },
+  {
+   "observation": "FULL COLOR label appears in the 'caring in FULL COLOR' banner near the red circle.",
+   "decision": "found",
+   "x": 745,
+   "y": 458,
+   "belief_present": 85,
+   "fx": 740.0,
+   "fy": 400.0,
+   "in_tok": 2588,
+   "out_tok": 343
+  }
+ ]
+}

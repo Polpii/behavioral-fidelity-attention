@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d8c8aa",
+  "patience": 61,
+  "speed": -0.246,
+  "hasty": 0.087,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   240.0,
+   170.0
+  ],
+  [
+   100.0,
+   170.0
+  ],
+  [
+   400.0,
+   169.0
+  ],
+  [
+   700.0,
+   180.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:15:46+00:00",
+ "seconds": 15.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   309.8,
+   214.3
+  ],
+  [
+   232.6,
+   169.6
+  ],
+  [
+   104.3,
+   153.6
+  ],
+  [
+   376.8,
+   114.8
+  ],
+  [
+   645.6,
+   172.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  590,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Central text lines visible; target is a small blue button labeled Reviews, not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2346,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue nav bar with Blog and BBshop visible; Reviews not seen yet, likely nearby on left",
+   "decision": "fixate",
+   "x": 240,
+   "y": 170,
+   "belief_present": 55,
+   "fx": 309.8,
+   "fy": 214.3,
+   "in_tok": 2398,
+   "out_tok": 75
+  },
+  {
+   "observation": "Nav bar shows About, BBlog, BBshop; no Reviews button visible yet",
+   "decision": "fixate",
+   "x": 100,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 232.6,
+   "fy": 169.6,
+   "in_tok": 2444,
+   "out_tok": 63
+  },
+  {
+   "observation": "Nav bar shows Home, About, Blog, BBshop; no Reviews button seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 169,
+   "belief_present": 60,
+   "fx": 104.3,
+   "fy": 153.6,
+   "in_tok": 2483,
+   "out_tok": 66
+  },
+  {
+   "observation": "Nav bar shows Home, About, BBlog, BBshop, Archive; no Reviews button visible yet",
+   "decision": "fixate",
+   "x": 700,
+   "y": 180,
+   "belief_present": 55,
+   "fx": 376.8,
+   "fy": 114.8,
+   "in_tok": 2525,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze near Reviews button; orange-outlined label 'ews' visible in sharp region, matches target.",
+   "decision": "found",
+   "x": 590,
+   "y": 170,
+   "belief_present": 92,
+   "fx": 645.6,
+   "fy": 172.9,
+   "in_tok": 2571,
+   "out_tok": 67
+  }
+ ]
+}

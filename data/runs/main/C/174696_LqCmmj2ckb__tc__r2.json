@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "174696_LqCmmj2ckb",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:22+00:00",
+ "seconds": 13.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   60.0,
+   262.0
+  ],
+  [
+   60.0,
+   424.0
+  ],
+  [
+   60.0,
+   160.0
+  ],
+  [
+   160.0,
+   46.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  160,
+  46
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text paragraphs; section headings visible at left, none clearly readable yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 262,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1226,
+   "out_tok": 62
+  },
+  {
+   "observation": "Purpose heading sharp here; it reads Purpose, not Disclaimer of Privacy. Check other headings.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 424,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 262.0,
+   "in_tok": 1277,
+   "out_tok": 77
+  },
+  {
+   "observation": "Cautions heading sharp here; reads Cautions, not Disclaimer of Privacy. Other sections remain blurred.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 424.0,
+   "in_tok": 1325,
+   "out_tok": 75
+  },
+  {
+   "observation": "Blurred title bar at top may be the Disclaimer heading; the other headings were checked.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 46,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 160.0,
+   "in_tok": 1376,
+   "out_tok": 200
+  },
+  {
+   "observation": "Current gaze on title bar reads Disclaimer of Privacy clearly, matching target heading.",
+   "decision": "found",
+   "x": 160,
+   "y": 46,
+   "belief_present": 95,
+   "fx": 160.0,
+   "fy": 46.0,
+   "in_tok": 1415,
+   "out_tok": 69
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "4f3f84_7mzJjCEYzQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:44:17+00:00",
+ "seconds": 9.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   150.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   206.0,
+   250.0
+  ],
+  [
+   206.0,
+   450.0
+  ],
+  [
+   206.0,
+   620.0
+  ],
+  [
+   206.0,
+   230.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  206,
+  230
+ ],
+ "steps": [
+  {
+   "observation": "Central text reads 'phone had been connec'; no yellow background visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1242,
+   "out_tok": 59
+  },
+  {
+   "observation": "Top and bottom areas are textured dark noise; center shows text, no yellow seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 150.0,
+   "in_tok": 1290,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows dark background with no yellow; lower area is empty grey.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1330,
+   "out_tok": 57
+  },
+  {
+   "observation": "Central gaze shows grey background with no yellow; text partially readable, no target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 450,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 250.0,
+   "in_tok": 1363,
+   "out_tok": 61
+  },
+  {
+   "observation": "Center shows 'phone had been connec' text on grey; no yellow background seen in fixated regions.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 450.0,
+   "in_tok": 1400,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at lower area shows grey background; no yellow seen in fixated regions yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 620.0,
+   "in_tok": 1442,
+   "out_tok": 67
+  },
+  {
+   "observation": "Fixated regions show grey background; no yellow seen; unexplored areas remain at sides and top.",
+   "decision": "absent",
+   "x": 206,
+   "y": 230,
+   "belief_present": 12,
+   "fx": 206.0,
+   "fy": 230.0,
+   "in_tok": 1480,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "agent": "E",
+ "task_id": "c92f85_Cv1qu4AoL0",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de66b5",
+  "patience": 15,
+  "speed": -0.15,
+  "hasty": 0.153,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   120.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   420.0,
+   620.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   700.0,
+   90.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1010.0,
+   200.0
+  ],
+  [
+   1000.0,
+   160.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   250.0,
+   90.0
+  ],
+  [
+   150.0,
+   560.0
+  ],
+  [
+   880.0,
+   600.0
+  ],
+  [
+   1100.0,
+   640.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:12:34+00:00",
+ "seconds": 26.7,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   605.5,
+   130.7
+  ],
+  [
+   326.4,
+   514.9
+  ],
+  [
+   395.7,
+   609.8
+  ],
+  [
+   1059.5,
+   571.2
+  ],
+  [
+   707.4,
+   104.9
+  ],
+  [
+   1016.8,
+   337.0
+  ],
+  [
+   1017.5,
+   237.2
+  ],
+  [
+   980.8,
+   157.9
+  ],
+  [
+   407.9,
+   163.5
+  ],
+  [
+   218.6,
+   135.2
+  ],
+  [
+   161.7,
+   476.7
+  ],
+  [
+   891.0,
+   602.7
+  ],
+  [
+   1084.5,
+   651.2
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1084,
+  651
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark interface with bright blobs; no readable text near gaze; target is small text link",
+   "decision": "fixate",
+   "x": 600,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1971,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on animation desk card; no Partners text visible, searching lower areas",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 605.5,
+   "fy": 130.7,
+   "in_tok": 2023,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on category list; no Partners text readable here, right-side labels blurred",
+   "decision": "fixate",
+   "x": 420,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 326.4,
+   "fy": 514.9,
+   "in_tok": 2058,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on lower-left area; no Partners text readable; right side unexplored",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 395.7,
+   "fy": 609.8,
+   "in_tok": 2093,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on bottom-right icons; no Partners text visible; upper-right and center-right unexplored",
+   "decision": "fixate",
+   "x": 700,
+   "y": 90,
+   "belief_present": 45,
+   "fx": 1059.5,
+   "fy": 571.2,
+   "in_tok": 2129,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on upper-right dark area; no Partners text visible; right-center and upper areas unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 707.4,
+   "fy": 104.9,
+   "in_tok": 2172,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on right panel with red X and small xxxx text; Partners not seen yet, upper-left unexplored",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1016.8,
+   "fy": 337.0,
+   "in_tok": 2217,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right panel shows small xxxx text; target Partners not yet seen, upper-left unexplored",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 160,
+   "belief_present": 35,
+   "fx": 1017.5,
+   "fy": 237.2,
+   "in_tok": 2264,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right panel text xxxx blurred; no Partners seen; upper-left area unexplored",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 980.8,
+   "fy": 157.9,
+   "in_tok": 2305,
+   "out_tok": 63
+  },
+  {
+   "observation": "Upper-left area still unexplored; large blurred region around gaze, no Partners text seen yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 90,
+   "belief_present": 45,
+   "fx": 407.9,
+   "fy": 163.5,
+   "in_tok": 2344,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze in upper-left region, still no Partners text visible; lower-left and center explored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 218.6,
+   "fy": 135.2,
+   "in_tok": 2386,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on left-side panel; no Partners text readable; many areas explored, lower-right unexplored.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 161.7,
+   "fy": 476.7,
+   "in_tok": 2425,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many areas explored; lower-right region near gaze unexplored besides bottom icons; no Partners seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 891.0,
+   "fy": 602.7,
+   "in_tok": 2469,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom-right; Delete/Duplicate icons seen; no Partners text found yet.",
+   "decision": "absent",
+   "x": 1084,
+   "y": 651,
+   "belief_present": 15,
+   "fx": 1084.5,
+   "fy": 651.2,
+   "in_tok": 2517,
+   "out_tok": 68
+  }
+ ]
+}

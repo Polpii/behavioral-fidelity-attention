@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "a42b4e_6gdMoA549Q",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:27+00:00",
+ "seconds": 6.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   60.0,
+   170.0
+  ],
+  [
+   40.0,
+   293.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  40,
+  293
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue overlay covers most of screen; list items visible at top-left, target not clear yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 170,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1217,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred list shows Asparagus, Bacon, Banana, Beans below; Beans label visible near y=293.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 293,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 170.0,
+   "in_tok": 1272,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Beans row; label reads Beans in sharp view, white background row.",
+   "decision": "found",
+   "x": 40,
+   "y": 293,
+   "belief_present": 95,
+   "fx": 40.0,
+   "fy": 293.0,
+   "in_tok": 1320,
+   "out_tok": 58
+  }
+ ]
+}

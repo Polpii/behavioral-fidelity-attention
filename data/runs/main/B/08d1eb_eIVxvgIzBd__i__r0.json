@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "08d1eb_eIVxvgIzBd",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:18+00:00",
+ "seconds": 10.7,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   400.0,
+   390.0
+  ],
+  [
+   1020.0,
+   318.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1020,
+  318
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue buttons and grey bars; center shows grey bar, no clear target text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 390,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1773,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred chat bubbles; red circle shows message text, no Disconnect button visible here",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 318,
+   "belief_present": 25,
+   "fx": 400.0,
+   "fy": 390.0,
+   "in_tok": 1773,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gray Disconnect button sits under Stranger 2, sharp inside gaze circle.",
+   "decision": "found",
+   "x": 1020,
+   "y": 318,
+   "belief_present": 92,
+   "fx": 1020.0,
+   "fy": 318.0,
+   "in_tok": 1774,
+   "out_tok": 63
+  }
+ ]
+}

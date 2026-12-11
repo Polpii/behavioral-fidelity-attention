@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "35bd1e_8eeeGA-SNs__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   515.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:33:35+00:00",
+ "seconds": 10.0,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   606.2,
+   520.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  595,
+  516
+ ],
+ "steps": [
+  {
+   "observation": "Central panel shows 'Translate this page' and an orange element below, likely 'select language' button.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 515,
+   "belief_present": 70,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2349,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange-outlined 'Select Language' dropdown under 'Translate this page' is near gaze; text partly readable.",
+   "decision": "found",
+   "x": 595,
+   "y": 516,
+   "belief_present": 85,
+   "fx": 606.2,
+   "fy": 520.0,
+   "in_tok": 2402,
+   "out_tok": 71
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "agent": "D",
+ "task_id": "ede16b_mJ6-_VL9MQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:15:47+00:00",
+ "seconds": 15.6,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   800.0,
+   460.0
+  ],
+  [
+   1150.0,
+   300.0
+  ],
+  [
+   1250.0,
+   420.0
+  ],
+  [
+   1100.0,
+   650.0
+  ],
+  [
+   1140.0,
+   703.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1140,
+  703
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows a hand and dark panel; right of it a dark card with text 'PI...', 'aver'.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 460,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2453,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view shows dark card text about PM Modi, not the target; peripheral layout unclear.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 800.0,
+   "fy": 460.0,
+   "in_tok": 2513,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp view shows a Qualcomm Snapdragon banner, not NEWS18 PICKS; text unreadable nearby.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1150.0,
+   "fy": 300.0,
+   "in_tok": 2554,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on LIVE TV red bar; text not NEWS18 PICKS. Remaining unchecked areas: lower page, left and right.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 650,
+   "belief_present": 55,
+   "fx": 1250.0,
+   "fy": 420.0,
+   "in_tok": 2609,
+   "out_tok": 82
+  },
+  {
+   "observation": "Peripheral label near gaze reads NEWS18 PI, likely the target; verifying the text below.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 703,
+   "belief_present": 70,
+   "fx": 1100.0,
+   "fy": 650.0,
+   "in_tok": 2667,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze now on NEWS18 PICKS label, red text visible in sharp view; target matches.",
+   "decision": "found",
+   "x": 1140,
+   "y": 703,
+   "belief_present": 95,
+   "fx": 1140.0,
+   "fy": 703.0,
+   "in_tok": 2711,
+   "out_tok": 65
+  }
+ ]
+}

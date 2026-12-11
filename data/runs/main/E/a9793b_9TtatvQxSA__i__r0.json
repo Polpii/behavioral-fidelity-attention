@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "a9793b_9TtatvQxSA",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1250.0,
+   700.0
+  ],
+  [
+   1200.0,
+   600.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   170.0,
+   760.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   1000.0,
+   700.0
+  ],
+  [
+   300.0,
+   380.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:02:38+00:00",
+ "seconds": 27.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1201.7,
+   731.9
+  ],
+  [
+   1200.5,
+   605.2
+  ],
+  [
+   1116.1,
+   440.7
+  ],
+  [
+   374.5,
+   806.1
+  ],
+  [
+   141.2,
+   786.5
+  ],
+  [
+   709.4,
+   769.1
+  ],
+  [
+   941.4,
+   710.6
+  ],
+  [
+   303.9,
+   401.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  360,
+  352
+ ],
+ "steps": [
+  {
+   "observation": "Dark blurred banner in center; peripheral view shows no clear button yet, red blob lower right maybe a button.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2647,
+   "out_tok": 72
+  },
+  {
+   "observation": "Red-outlined figure lower right; no readable SHOP NOW button seen yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1201.7,
+   "fy": 731.9,
+   "in_tok": 2708,
+   "out_tok": 63
+  },
+  {
+   "observation": "Social share buttons near top right of product; no SHOP NOW button readable yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1200.5,
+   "fy": 605.2,
+   "in_tok": 2747,
+   "out_tok": 61
+  },
+  {
+   "observation": "Dark banner with figure at gaze; no readable SHOP NOW button yet; lower-left product tiles unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1116.1,
+   "fy": 440.7,
+   "in_tok": 2784,
+   "out_tok": 74
+  },
+  {
+   "observation": "Lower-left product tiles visible only blurred; no readable SHOP NOW button yet, checking remaining area.",
+   "decision": "fixate",
+   "x": 170,
+   "y": 760,
+   "belief_present": 45,
+   "fx": 374.5,
+   "fy": 806.1,
+   "in_tok": 2834,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze on lower-left model tile; no readable SHOP NOW button here yet, others blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 141.2,
+   "fy": 786.5,
+   "in_tok": 2881,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower-middle product tiles blurred; no readable SHOP NOW button seen yet, center tile unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 709.4,
+   "fy": 769.1,
+   "in_tok": 2925,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on grey-striped model tile; no readable SHOP NOW button seen yet, top-left area unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 941.4,
+   "fy": 710.6,
+   "in_tok": 2973,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze shows a blurred SHOP NOW-like button at left; it appears to match target.",
+   "decision": "found",
+   "x": 360,
+   "y": 352,
+   "belief_present": 85,
+   "fx": 303.9,
+   "fy": 401.4,
+   "in_tok": 3023,
+   "out_tok": 63
+  }
+ ]
+}

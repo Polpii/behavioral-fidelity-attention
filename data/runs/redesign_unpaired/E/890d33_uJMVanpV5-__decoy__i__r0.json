@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "890d33_uJMVanpV5-__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   300.0
+  ],
+  [
+   640.0,
+   400.0
+  ],
+  [
+   690.0,
+   470.0
+  ],
+  [
+   470.0,
+   200.0
+  ],
+  [
+   470.0,
+   330.0
+  ],
+  [
+   600.0,
+   140.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   700.0,
+   440.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   520.0,
+   410.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   470.0,
+   240.0
+  ],
+  [
+   200.0,
+   130.0
+  ],
+  [
+   268.0,
+   87.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:59+00:00",
+ "seconds": 29.8,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   577.6,
+   297.2
+  ],
+  [
+   628.4,
+   381.1
+  ],
+  [
+   696.0,
+   466.8
+  ],
+  [
+   431.2,
+   200.8
+  ],
+  [
+   479.5,
+   329.4
+  ],
+  [
+   627.3,
+   109.6
+  ],
+  [
+   162.2,
+   445.8
+  ],
+  [
+   569.6,
+   289.7
+  ],
+  [
+   730.5,
+   199.7
+  ],
+  [
+   699.5,
+   347.5
+  ],
+  [
+   685.8,
+   441.8
+  ],
+  [
+   656.2,
+   310.8
+  ],
+  [
+   540.4,
+   389.1
+  ],
+  [
+   322.5,
+   458.1
+  ],
+  [
+   470.6,
+   233.0
+  ],
+  [
+   197.5,
+   118.0
+  ],
+  [
+   269.4,
+   73.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  284,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows file list items; no clear Remove button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1485,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows file list entries; no blue Remove button seen yet; check right side panel.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 577.6,
+   "fy": 297.2,
+   "in_tok": 1533,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on grey row near index.doc; no blue Remove button visible here yet, check right side.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 628.4,
+   "fy": 381.1,
+   "in_tok": 1571,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Convert button area; no blue Remove button visible nearby, check upper file rows.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 696.0,
+   "fy": 466.8,
+   "in_tok": 1612,
+   "out_tok": 65
+  },
+  {
+   "observation": "Converting and pending file rows visible; no blue Remove button seen yet in upper area.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 431.2,
+   "fy": 200.8,
+   "in_tok": 1653,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red circle shows file rows; no blue Remove button visible near gaze; unexplored area lower-left and top-right remain.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 140,
+   "belief_present": 45,
+   "fx": 479.5,
+   "fy": 329.4,
+   "in_tok": 1691,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on top progress area; no blue Remove button seen; lower-left unexplored",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 627.3,
+   "fy": 109.6,
+   "in_tok": 1741,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze in lower-left dropdown area; no blue Remove button seen yet; check file rows right side.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 162.2,
+   "fy": 445.8,
+   "in_tok": 1779,
+   "out_tok": 68
+  },
+  {
+   "observation": "File rows and dropdown visible; no blue Remove button seen; right side unchecked",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 569.6,
+   "fy": 289.7,
+   "in_tok": 1823,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on right edge near red circle; no blue Remove button visible yet, check rows below",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 730.5,
+   "fy": 199.7,
+   "in_tok": 1860,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red circle area shows empty row border; no blue Remove button seen yet near right rows.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 699.5,
+   "fy": 347.5,
+   "in_tok": 1899,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at Convert area; target blue Remove button not seen yet; lower-middle and right rows unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 685.8,
+   "fy": 441.8,
+   "in_tok": 1937,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows file rows and red-circled empty area; no blue Remove button visible yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 410,
+   "belief_present": 45,
+   "fx": 656.2,
+   "fy": 310.8,
+   "in_tok": 1984,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near grey row and orange button; no blue Remove button visible yet in periphery",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 540.4,
+   "fy": 389.1,
+   "in_tok": 2023,
+   "out_tok": 62
+  },
+  {
+   "observation": "Dropdown and file rows checked; Remove button not yet seen; unexplored area near top-left list rows",
+   "decision": "fixate",
+   "x": 470,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 322.5,
+   "fy": 458.1,
+   "in_tok": 2061,
+   "out_tok": 68
+  },
+  {
+   "observation": "Red circle shows file rows; no blue Remove button visible; top-left area unexplored",
+   "decision": "fixate",
+   "x": 200,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 470.6,
+   "fy": 233.0,
+   "in_tok": 2105,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blue button beside Add Folder, partly obscured, may be the Remove button.",
+   "decision": "fixate",
+   "x": 268,
+   "y": 87,
+   "belief_present": 70,
+   "fx": 197.5,
+   "fy": 118.0,
+   "in_tok": 2143,
+   "out_tok": 177
+  },
+  {
+   "observation": "Remove button visible in red circle at top, matches target text",
+   "decision": "found",
+   "x": 284,
+   "y": 87,
+   "belief_present": 95,
+   "fx": 269.4,
+   "fy": 73.6,
+   "in_tok": 2179,
+   "out_tok": 54
+  }
+ ]
+}

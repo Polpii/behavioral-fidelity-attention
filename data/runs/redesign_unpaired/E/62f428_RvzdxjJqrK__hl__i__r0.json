@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb1eec",
+  "patience": 31,
+  "speed": -0.033,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   40.0
+  ],
+  [
+   40.0,
+   24.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:09+00:00",
+ "seconds": 4.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   215.9,
+   20.6
+  ],
+  [
+   17.0,
+   14.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  28,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; yellow header band at top, dark texture at bottom.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1352,
+   "out_tok": 58
+  },
+  {
+   "observation": "Yellow header with partial text 'ight searches' under gaze; menu icon not yet seen clearly.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 24,
+   "belief_present": 60,
+   "fx": 215.9,
+   "fy": 20.6,
+   "in_tok": 1399,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near top-left; hamburger menu icon and title in header visible at left, appears to match target.",
+   "decision": "found",
+   "x": 28,
+   "y": 52,
+   "belief_present": 92,
+   "fx": 17.0,
+   "fy": 14.6,
+   "in_tok": 1443,
+   "out_tok": 64
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   660.0,
+   330.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   1090.0,
+   400.0
+  ],
+  [
+   1100.0,
+   540.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   340.0,
+   200.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   150.0,
+   400.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:43+00:00",
+ "seconds": 19.8,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   659.6,
+   326.9
+  ],
+  [
+   1014.3,
+   290.1
+  ],
+  [
+   1084.5,
+   400.1
+  ],
+  [
+   1136.3,
+   520.7
+  ],
+  [
+   1129.0,
+   305.5
+  ],
+  [
+   416.2,
+   311.1
+  ],
+  [
+   145.1,
+   463.9
+  ],
+  [
+   154.4,
+   390.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  190,
+  370
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze on dark red column; a labelled card with orange border to the right, text partly readable as 'Hotel'.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1961,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current card reads Hotel Transylvania, not dexter; need to check other cards",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 659.6,
+   "fy": 326.9,
+   "in_tok": 2022,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current card at gaze is Paramount-like, text unreadable; need to check other cards",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 1014.3,
+   "fy": 290.1,
+   "in_tok": 2059,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on Paranormal Activity card; text unreadable; target not yet seen; check remaining cards.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 1084.5,
+   "fy": 400.1,
+   "in_tok": 2097,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Some People Just Can't Handle Halloween poster; no dexter label readable here yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1136.3,
+   "fy": 520.7,
+   "in_tok": 2144,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Paranormal Activity card; left and bottom-left regions still unchecked.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 1129.0,
+   "fy": 305.5,
+   "in_tok": 2189,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on face poster at left; left and bottom-left cards unchecked, no dexter label seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 416.2,
+   "fy": 311.1,
+   "in_tok": 2229,
+   "out_tok": 68
+  },
+  {
+   "observation": "Small grey 'Dexter' label appears above the Suits card at top-left, needs a closer look.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 145.1,
+   "fy": 463.9,
+   "in_tok": 2273,
+   "out_tok": 187
+  },
+  {
+   "observation": "Dexter label visible under gaze at left card; text reads Dexter, matching target",
+   "decision": "found",
+   "x": 190,
+   "y": 370,
+   "belief_present": 85,
+   "fx": 154.4,
+   "fy": 390.0,
+   "in_tok": 2315,
+   "out_tok": 58
+  }
+ ]
+}

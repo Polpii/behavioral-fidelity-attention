@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "95ce3a_nw5iboy4nC__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   700.0,
+   268.0
+  ],
+  [
+   650.0,
+   345.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:31:54+00:00",
+ "seconds": 18.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   997.3,
+   155.5
+  ],
+  [
+   716.6,
+   207.5
+  ],
+  [
+   706.7,
+   268.5
+  ],
+  [
+   658.6,
+   351.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  636,
+  345
+ ],
+ "steps": [
+  {
+   "observation": "Dark background region around gaze; no readable text yet, peripheral blobs only.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2634,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze near 'Go+' text on dark area; 'learn more' not readable yet, check nearby text.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 997.3,
+   "fy": 155.5,
+   "in_tok": 2683,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on 'with SoundCloud Go+' headline; subtext below reads 'you listen offline', 'learn more' not yet seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 268,
+   "belief_present": 60,
+   "fx": 716.6,
+   "fy": 207.5,
+   "in_tok": 2728,
+   "out_tok": 81
+  },
+  {
+   "observation": "Subtext and orange button visible; 'learn more' link not readable yet, likely near the left outlined button area.",
+   "decision": "fixate",
+   "x": 650,
+   "y": 345,
+   "belief_present": 60,
+   "fx": 706.7,
+   "fy": 268.5,
+   "in_tok": 2785,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on outlined button showing 'learn more' text with plus icon, reads clearly now.",
+   "decision": "found",
+   "x": 636,
+   "y": 345,
+   "belief_present": 95,
+   "fx": 658.6,
+   "fy": 351.4,
+   "in_tok": 2830,
+   "out_tok": 63
+  }
+ ]
+}

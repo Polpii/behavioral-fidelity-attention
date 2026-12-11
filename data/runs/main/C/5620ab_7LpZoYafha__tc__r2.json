@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "5620ab_7LpZoYafha",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:17+00:00",
+ "seconds": 4.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   180.0,
+   492.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  180,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings list; gaze on WiFi networks row; bottom row near y=510 has a toggle-like item, target may be there.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 492,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1222,
+   "out_tok": 77
+  },
+  {
+   "observation": "Sharp text reads 'Enable Popwifi Connect' under current gaze; target label matches.",
+   "decision": "found",
+   "x": 180,
+   "y": 492,
+   "belief_present": 95,
+   "fx": 180.0,
+   "fy": 492.0,
+   "in_tok": 1288,
+   "out_tok": 64
+  }
+ ]
+}

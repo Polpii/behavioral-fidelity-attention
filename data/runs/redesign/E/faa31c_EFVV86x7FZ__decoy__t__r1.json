@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "578bc6",
+  "patience": 26,
+  "speed": 0.279,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   180.0
+  ],
+  [
+   120.0,
+   480.0
+  ],
+  [
+   600.0,
+   560.0
+  ],
+  [
+   1000.0,
+   200.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:13+00:00",
+ "seconds": 11.1,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   331.6,
+   222.7
+  ],
+  [
+   150.4,
+   461.8
+  ],
+  [
+   615.2,
+   581.3
+  ],
+  [
+   983.0,
+   244.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  977,
+  177
+ ],
+ "steps": [
+  {
+   "observation": "Central dielectric diagram visible; no legible digit 5 nearby, only blurred periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1964,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left panel shows Code and Design labels; no digit 5 visible yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 331.6,
+   "fy": 222.7,
+   "in_tok": 2019,
+   "out_tok": 71
+  },
+  {
+   "observation": "Left panel shows an orange-outlined dark bar; no legible digit 5 yet, most of screen unchecked",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 150.4,
+   "fy": 461.8,
+   "in_tok": 2061,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current fixation shows a C and equals sign; no digit 5 yet; right side unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 615.2,
+   "fy": 581.3,
+   "in_tok": 2108,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows an input field with value 5 near the epsilon label, sharp enough to read.",
+   "decision": "found",
+   "x": 977,
+   "y": 177,
+   "belief_present": 92,
+   "fx": 983.0,
+   "fy": 244.9,
+   "in_tok": 2149,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "87475d_-JSooEQTTe",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:09+00:00",
+ "seconds": 14.3,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   1040.0,
+   45.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  995,
+  43
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with image of seeds in bowl; no clear search field visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2163,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred blue header with logo and nav; no clear search box visible near gaze.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 45,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 2163,
+   "out_tok": 66
+  },
+  {
+   "observation": "Search box with grey placeholder text at top right, sharp under gaze.",
+   "decision": "found",
+   "x": 995,
+   "y": 43,
+   "belief_present": 85,
+   "fx": 1040.0,
+   "fy": 45.0,
+   "in_tok": 2164,
+   "out_tok": 55
+  }
+ ]
+}

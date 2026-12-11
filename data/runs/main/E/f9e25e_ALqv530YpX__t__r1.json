@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d485f4",
+  "patience": 33,
+  "speed": -0.061,
+  "hasty": 0.271,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   200.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:23:04+00:00",
+ "seconds": 2.8,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   377.5,
+   196.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  430,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Center shows dropdown 'Microsoft Sans Serif' and checkbox; no legible 80 % visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1381,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows 80% label in right column near Normal row, readable within circle.",
+   "decision": "found",
+   "x": 430,
+   "y": 225,
+   "belief_present": 90,
+   "fx": 377.5,
+   "fy": 196.0,
+   "in_tok": 1444,
+   "out_tok": 56
+  }
+ ]
+}

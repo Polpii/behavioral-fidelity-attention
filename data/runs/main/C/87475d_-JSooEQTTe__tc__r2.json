@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "87475d_-JSooEQTTe",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:26+00:00",
+ "seconds": 23.8,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   1120.0,
+   130.0
+  ],
+  [
+   1163.0,
+   42.0
+  ],
+  [
+   1163.0,
+   42.0
+  ],
+  [
+   1000.0,
+   42.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  42
+ ],
+ "steps": [
+  {
+   "observation": "Blurry UI: blue list left, food image center, orange panel right; no clear Search button seen",
+   "decision": "fixate",
+   "x": 1120,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2231,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-right has a search input with arrow button; search button likely near it, blurry",
+   "decision": "fixate",
+   "x": 1163,
+   "y": 42,
+   "belief_present": 40,
+   "fx": 1120.0,
+   "fy": 130.0,
+   "in_tok": 2285,
+   "out_tok": 59
+  },
+  {
+   "observation": "Top-right search input with small arrow button sharp under gaze; button not clearly labelled Search",
+   "decision": "fixate",
+   "x": 1163,
+   "y": 42,
+   "belief_present": 60,
+   "fx": 1163.0,
+   "fy": 42.0,
+   "in_tok": 2320,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-right search input with small arrow button; not clearly labelled Search yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 42,
+   "belief_present": 45,
+   "fx": 1163.0,
+   "fy": 42.0,
+   "in_tok": 2361,
+   "out_tok": 64
+  },
+  {
+   "observation": "Search input box sharp under gaze shows placeholder text Search...; likely the target field.",
+   "decision": "found",
+   "x": 1000,
+   "y": 42,
+   "belief_present": 80,
+   "fx": 1000.0,
+   "fy": 42.0,
+   "in_tok": 2396,
+   "out_tok": 61
+  }
+ ]
+}

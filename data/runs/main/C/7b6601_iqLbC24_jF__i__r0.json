@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "7b6601_iqLbC24_jF",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:35+00:00",
+ "seconds": 25.3,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   1150.0,
+   770.0
+  ],
+  [
+   630.0,
+   165.0
+  ],
+  [
+   746.0,
+   168.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  746,
+  168
+ ],
+ "steps": [
+  {
+   "observation": "Blurred product photo with stamp; navigation bar at top, text block below; no clear target text yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 770,
+   "belief_present": 40,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2541,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on view more link; target text 'THE COLLECTION' likely in nav bar at top, unseen clearly.",
+   "decision": "fixate",
+   "x": 630,
+   "y": 165,
+   "belief_present": 55,
+   "fx": 1150.0,
+   "fy": 770.0,
+   "in_tok": 2597,
+   "out_tok": 73
+  },
+  {
+   "observation": "Nav bar shows HOME (dark) and a light THE COLLECTION tab next to it, now in sharp view.",
+   "decision": "fixate",
+   "x": 746,
+   "y": 168,
+   "belief_present": 75,
+   "fx": 630.0,
+   "fy": 165.0,
+   "in_tok": 2646,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on THE COLLECTION tab, sharp text matches target label exactly.",
+   "decision": "found",
+   "x": 746,
+   "y": 168,
+   "belief_present": 97,
+   "fx": 746.0,
+   "fy": 168.0,
+   "in_tok": 2694,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "0be8eb_pmCwX1NKna__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d8c8aa",
+  "patience": 61,
+  "speed": -0.246,
+  "hasty": 0.087,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   210.0,
+   660.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:12+00:00",
+ "seconds": 4.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.5,
+   561.0
+  ],
+  [
+   210.6,
+   668.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dialog with text lines; gaze center shows no readable OK button yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 60
+  },
+  {
+   "observation": "Orange-highlighted button at bottom looks like candidate; likely OK button under blur",
+   "decision": "fixate",
+   "x": 210,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 206.5,
+   "fy": 561.0,
+   "in_tok": 1376,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on orange-outlined button reading OK at bottom center, appears to be target",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 92,
+   "fx": 210.6,
+   "fy": 668.9,
+   "in_tok": 1414,
+   "out_tok": 59
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "2cb6b4_JagSyhR1-T",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:02+00:00",
+ "seconds": 27.5,
+ "W": 1069,
+ "H": 666,
+ "fixations": [
+  [
+   534.5,
+   333.0
+  ],
+  [
+   534.0,
+   180.0
+  ],
+  [
+   520.0,
+   91.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  533,
+  91
+ ],
+ "steps": [
+  {
+   "observation": "Blurred center shows Add clause and a plus-sign row; no clear Close icon visible yet.",
+   "decision": "fixate",
+   "x": 534,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 534.5,
+   "fy": 333.0,
+   "in_tok": 1777,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred top area shows a Close label near the top of the sheet; need to check it.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 91,
+   "belief_present": 60,
+   "fx": 534.0,
+   "fy": 180.0,
+   "in_tok": 1832,
+   "out_tok": 60
+  },
+  {
+   "observation": "Close icon with label sits sharp inside red circle at top, matching target.",
+   "decision": "found",
+   "x": 533,
+   "y": 91,
+   "belief_present": 95,
+   "fx": 520.0,
+   "fy": 91.0,
+   "in_tok": 1868,
+   "out_tok": 55
+  }
+ ]
+}

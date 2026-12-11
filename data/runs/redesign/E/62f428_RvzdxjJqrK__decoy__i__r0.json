@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   60.0
+  ],
+  [
+   120.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:00+00:00",
+ "seconds": 3.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   269.7,
+   101.2
+  ],
+  [
+   100.0,
+   59.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  29,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Blank white center; yellow textured band at top, brown band at bottom; nothing target-like yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1360,
+   "out_tok": 66
+  },
+  {
+   "observation": "Yellow header band at top with partial text 'arches' near gaze; target likely the header bar text",
+   "decision": "fixate",
+   "x": 120,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 269.7,
+   "fy": 101.2,
+   "in_tok": 1415,
+   "out_tok": 69
+  },
+  {
+   "observation": "Header bar at top shows 'Recent flight searches' with menu icon near gaze; matches target.",
+   "decision": "found",
+   "x": 29,
+   "y": 52,
+   "belief_present": 92,
+   "fx": 100.0,
+   "fy": 59.9,
+   "in_tok": 1455,
+   "out_tok": 64
+  }
+ ]
+}

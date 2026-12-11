@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "e643f8__-uST7wNPi",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:12+00:00",
+ "seconds": 44.9,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1150.0,
+   330.0
+  ],
+  [
+   1150.0,
+   630.0
+  ],
+  [
+   1220.0,
+   580.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1232,
+  578
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with central promo banner; target small red underlined 'more' link not visible yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2531,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right panel shows sharp text but no red underlined 'more' link nearby yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 630,
+   "belief_present": 60,
+   "fx": 1150.0,
+   "fy": 330.0,
+   "in_tok": 2584,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows red-circled area near eagle graphic; no red underlined 'more' link clearly visible yet.",
+   "decision": "fixate",
+   "x": 1220,
+   "y": 580,
+   "belief_present": 60,
+   "fx": 1150.0,
+   "fy": 630.0,
+   "in_tok": 2622,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red underlined 'more' link visible inside red circle near right panel.",
+   "decision": "found",
+   "x": 1232,
+   "y": 578,
+   "belief_present": 92,
+   "fx": 1220.0,
+   "fy": 580.0,
+   "in_tok": 2669,
+   "out_tok": 168
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "agent": "D",
+ "task_id": "83ba29_Q2qe-SH_Uc",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:06:08+00:00",
+ "seconds": 45.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   470.0,
+   455.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1000.0,
+   760.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   200.0,
+   180.0
+  ],
+  [
+   200.0,
+   180.0
+  ],
+  [
+   1100.0,
+   620.0
+  ],
+  [
+   1300.0,
+   300.0
+  ],
+  [
+   1300.0,
+   600.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   400.0,
+   650.0
+  ],
+  [
+   700.0,
+   680.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  700,
+  680
+ ],
+ "steps": [
+  {
+   "observation": "Gaze center shows fragment 'mail?' nearby; blurred layout, no clear target yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 455,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2576,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze shows 'Forgot Pass...' link; login form layout, no target text yet visible.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 470.0,
+   "fy": 455.0,
+   "in_tok": 2632,
+   "out_tok": 66
+  },
+  {
+   "observation": "Login page with blurred periphery; no 'Wishes concerning the trip' text visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 2674,
+   "out_tok": 66
+  },
+  {
+   "observation": "Login page; current gaze shows Continue with Facebook button, no target text here",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 2716,
+   "out_tok": 59
+  },
+  {
+   "observation": "Login page with Continue with Apple button at gaze; no target text seen; unexplored areas remain",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 760,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 540.0,
+   "in_tok": 2751,
+   "out_tok": 66
+  },
+  {
+   "observation": "Login page; gaze over empty blurred area bottom-right, no target text visible",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 760.0,
+   "in_tok": 2793,
+   "out_tok": 60
+  },
+  {
+   "observation": "Login page; gaze over blurred empty area; target text not seen, left side unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2829,
+   "out_tok": 62
+  },
+  {
+   "observation": "Login page; gaze on Password field, no target text; top-left and left areas unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 2867,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at top-left corner; blurred periphery, login page, no target text seen yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 180.0,
+   "in_tok": 2905,
+   "out_tok": 72
+  },
+  {
+   "observation": "Login page; top-left explored, no target text; right and bottom-left regions still unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 180.0,
+   "in_tok": 2953,
+   "out_tok": 64
+  },
+  {
+   "observation": "Login page; gaze at blurred empty right-bottom area; target not seen; right edge and bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 1100.0,
+   "fy": 620.0,
+   "in_tok": 2993,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze at right edge shows only blurred empty area; right-side regions remain unexplored.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1300.0,
+   "fy": 300.0,
+   "in_tok": 3043,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at right edge blurred empty; bottom-left and left-middle unexplored, target not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 1300.0,
+   "fy": 600.0,
+   "in_tok": 3084,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Log In button; blurred periphery; bottom-left and left-middle regions unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 560.0,
+   "in_tok": 3130,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Log In button; bottom-left area still unexplored, no target seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 700.0,
+   "in_tok": 3174,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on bottom-left blurred area; all regions sampled except center-bottom blurred block; no target text seen",
+   "decision": "fixate",
+   "x": 700,
+   "y": 680,
+   "belief_present": 25,
+   "fx": 400.0,
+   "fy": 650.0,
+   "in_tok": 3213,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on terms text block; center-bottom explored, no target text seen; all regions sampled, nothing matches.",
+   "decision": "absent",
+   "x": 700,
+   "y": 680,
+   "belief_present": 12,
+   "fx": 700.0,
+   "fy": 680.0,
+   "in_tok": 3260,
+   "out_tok": 70
+  }
+ ]
+}

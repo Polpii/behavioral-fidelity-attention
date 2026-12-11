@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "da1d78_Cv6B91YBni",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   330.0,
+   470.0
+  ],
+  [
+   330.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:11:01+00:00",
+ "seconds": 5.7,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   306.6,
+   465.0
+  ],
+  [
+   332.4,
+   493.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  332,
+  493
+ ],
+ "steps": [
+  {
+   "observation": "Central cartoon character with red circle; peripheral blurred shapes, no grey button visible yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1508,
+   "out_tok": 71
+  },
+  {
+   "observation": "Grey Continue button sits just below the email field, near gaze.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 492,
+   "belief_present": 85,
+   "fx": 306.6,
+   "fy": 465.0,
+   "in_tok": 1563,
+   "out_tok": 282
+  },
+  {
+   "observation": "Grey Continue button is under the email field; the gaze is now on it, though the text is hard to read.",
+   "decision": "found",
+   "x": 332,
+   "y": 493,
+   "belief_present": 85,
+   "fx": 332.4,
+   "fy": 493.2,
+   "in_tok": 1593,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "815511_QxA6pHlTVN__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4fa6c3",
+  "patience": 41,
+  "speed": 0.059,
+  "hasty": 0.16,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   470.0,
+   360.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   180.0,
+   360.0
+  ],
+  [
+   800.0,
+   150.0
+  ],
+  [
+   1100.0,
+   190.0
+  ],
+  [
+   1110.0,
+   190.0
+  ],
+  [
+   1106.0,
+   193.0
+  ],
+  [
+   1120.0,
+   193.0
+  ],
+  [
+   1117.0,
+   190.0
+  ],
+  [
+   1117.0,
+   200.0
+  ],
+  [
+   1117.0,
+   215.0
+  ],
+  [
+   1150.0,
+   200.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:00:29+00:00",
+ "seconds": 25.3,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   474.9,
+   360.6
+  ],
+  [
+   305.9,
+   305.5
+  ],
+  [
+   176.2,
+   354.6
+  ],
+  [
+   878.6,
+   306.9
+  ],
+  [
+   1142.0,
+   211.4
+  ],
+  [
+   1106.1,
+   193.9
+  ],
+  [
+   1106.0,
+   193.0
+  ],
+  [
+   1117.3,
+   193.1
+  ],
+  [
+   1117.3,
+   190.2
+  ],
+  [
+   1117.6,
+   198.1
+  ],
+  [
+   1120.0,
+   218.2
+  ],
+  [
+   1143.4,
+   195.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1120,
+  200
+ ],
+ "steps": [
+  {
+   "observation": "Gaze in empty dark area; a label fragment near a light panel to the left at center-left.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 360,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1958,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows a book titled Machinery of the Universe; not Studies. Peripheral blobs elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 474.9,
+   "fy": 360.6,
+   "in_tok": 2010,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Space, Time and Gravitation book; no Studies label visible, peripheral clutter elsewhere.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 360,
+   "belief_present": 60,
+   "fx": 305.9,
+   "fy": 305.5,
+   "in_tok": 2058,
+   "out_tok": 73
+  },
+  {
+   "observation": "Algebra of Logic book sharp under gaze; no Studies label; other items blurred in periphery",
+   "decision": "fixate",
+   "x": 800,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 176.2,
+   "fy": 354.6,
+   "in_tok": 2107,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze in empty dark area on right; peripheral shapes blurred, no Studies label seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 190,
+   "belief_present": 45,
+   "fx": 878.6,
+   "fy": 306.9,
+   "in_tok": 2149,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on orange-outlined tab at right edge; label not readable yet, checking it.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 190,
+   "belief_present": 45,
+   "fx": 1142.0,
+   "fy": 211.4,
+   "in_tok": 2194,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on orange-outlined tab at right; it's a dark box with a red plus, label unreadable from here.",
+   "decision": "fixate",
+   "x": 1106,
+   "y": 193,
+   "belief_present": 40,
+   "fx": 1106.1,
+   "fy": 193.9,
+   "in_tok": 2234,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange-outlined tab at right is still unreadable; label not confirmed as Studies yet.",
+   "decision": "fixate",
+   "x": 1120,
+   "y": 193,
+   "belief_present": 45,
+   "fx": 1106.0,
+   "fy": 193.0,
+   "in_tok": 2281,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange-outlined tab at right still unreadable; gaze is already on it, label not confirmed.",
+   "decision": "fixate",
+   "x": 1117,
+   "y": 190,
+   "belief_present": 45,
+   "fx": 1117.3,
+   "fy": 193.1,
+   "in_tok": 2323,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on orange-outlined tab at right still unreadable after several fixations; label not confirmed.",
+   "decision": "fixate",
+   "x": 1117,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 1117.3,
+   "fy": 190.2,
+   "in_tok": 2366,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange-outlined tab at right still unreadable after several fixations; gaze already on it.",
+   "decision": "fixate",
+   "x": 1117,
+   "y": 215,
+   "belief_present": 40,
+   "fx": 1117.6,
+   "fy": 198.1,
+   "in_tok": 2410,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange-outlined tab at right still unreadable after many fixations; need to look elsewhere or accept it as Studies.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 1120.0,
+   "fy": 218.2,
+   "in_tok": 2450,
+   "out_tok": 74
+  },
+  {
+   "observation": "Orange-outlined tab at right still unreadable after many fixations; likely the Studies tab.",
+   "decision": "found",
+   "x": 1120,
+   "y": 200,
+   "belief_present": 70,
+   "fx": 1143.4,
+   "fy": 195.9,
+   "in_tok": 2500,
+   "out_tok": 64
+  }
+ ]
+}

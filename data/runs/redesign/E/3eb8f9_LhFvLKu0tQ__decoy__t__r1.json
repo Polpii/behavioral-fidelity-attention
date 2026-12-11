@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "3eb8f9_LhFvLKu0tQ__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a3b27",
+  "patience": 30,
+  "speed": -0.062,
+  "hasty": 0.077,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   575.0,
+   410.0
+  ],
+  [
+   880.0,
+   470.0
+  ],
+  [
+   1070.0,
+   590.0
+  ],
+  [
+   1075.0,
+   680.0
+  ],
+  [
+   905.0,
+   670.0
+  ],
+  [
+   600.0,
+   660.0
+  ],
+  [
+   600.0,
+   820.0
+  ],
+  [
+   830.0,
+   830.0
+  ],
+  [
+   1060.0,
+   830.0
+  ],
+  [
+   1040.0,
+   400.0
+  ],
+  [
+   560.0,
+   330.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   283.0,
+   680.0
+  ],
+  [
+   286.0,
+   770.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   520.0,
+   90.0
+  ],
+  [
+   597.0,
+   173.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:25:12+00:00",
+ "seconds": 49.9,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   573.1,
+   421.3
+  ],
+  [
+   952.4,
+   495.3
+  ],
+  [
+   1075.9,
+   578.1
+  ],
+  [
+   1063.3,
+   658.4
+  ],
+  [
+   894.7,
+   683.6
+  ],
+  [
+   580.4,
+   675.9
+  ],
+  [
+   612.3,
+   832.2
+  ],
+  [
+   823.6,
+   860.8
+  ],
+  [
+   1066.6,
+   800.8
+  ],
+  [
+   995.2,
+   420.8
+  ],
+  [
+   452.4,
+   326.8
+  ],
+  [
+   273.0,
+   573.6
+  ],
+  [
+   286.2,
+   668.6
+  ],
+  [
+   298.3,
+   766.5
+  ],
+  [
+   375.7,
+   66.9
+  ],
+  [
+   540.9,
+   105.0
+  ],
+  [
+   587.2,
+   161.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  602,
+  173
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Uniform boot; label reads Uniform, not LINKS. Roots label partly visible nearby.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 410,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2531,
+   "out_tok": 72
+  },
+  {
+   "observation": "Work Boots label seen; not LINKS. Other items blurred in periphery, need checking.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 573.1,
+   "fy": 421.3,
+   "in_tok": 2592,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Other boots item; label not LINKS. Peripheral labels below row unclear.",
+   "decision": "fixate",
+   "x": 1070,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 952.4,
+   "fy": 495.3,
+   "in_tok": 2632,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Moccasins label, not LINKS; lower row items blurred, need checking.",
+   "decision": "fixate",
+   "x": 1075,
+   "y": 680,
+   "belief_present": 50,
+   "fx": 1075.9,
+   "fy": 578.1,
+   "in_tok": 2674,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on Moccasins; lower-left row items blurred, LINKS text not seen yet.",
+   "decision": "fixate",
+   "x": 905,
+   "y": 670,
+   "belief_present": 55,
+   "fx": 1063.3,
+   "fy": 658.4,
+   "in_tok": 2717,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on harness boot; lower-left row and bottom items still blurred, no LINKS seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 660,
+   "belief_present": 55,
+   "fx": 894.7,
+   "fy": 683.6,
+   "in_tok": 2760,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on Classic boot; bottom row items still blurred, LINKS not seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 820,
+   "belief_present": 55,
+   "fx": 580.4,
+   "fy": 675.9,
+   "in_tok": 2804,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Shirts item; label reads Shirts, not LINKS. Bottom-right items blurred, need checking.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 830,
+   "belief_present": 45,
+   "fx": 612.3,
+   "fy": 832.2,
+   "in_tok": 2846,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Hats item; label reads Hats, not LINKS. Bottom-right item blurred, unchecked.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 830,
+   "belief_present": 40,
+   "fx": 823.6,
+   "fy": 860.8,
+   "in_tok": 2896,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on Accessories item; label reads Accessories, not LINKS. Remaining area unchecked.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1066.6,
+   "fy": 800.8,
+   "in_tok": 2946,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many labels checked; LINKS not found. Left column and top band remain unchecked and blurred.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 995.2,
+   "fy": 420.8,
+   "in_tok": 2992,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left column and top band still unchecked; the blurred area near the header text is unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 452.4,
+   "fy": 326.8,
+   "in_tok": 3033,
+   "out_tok": 61
+  },
+  {
+   "observation": "Left menu shows Shirts, Hats, Accessories; orange blob below is unchecked.",
+   "decision": "fixate",
+   "x": 283,
+   "y": 680,
+   "belief_present": 45,
+   "fx": 273.0,
+   "fy": 573.6,
+   "in_tok": 3070,
+   "out_tok": 316
+  },
+  {
+   "observation": "Current gaze on sidebar 67 years badge; left menu text unreadable; orange blob below unchecked.",
+   "decision": "fixate",
+   "x": 286,
+   "y": 770,
+   "belief_present": 35,
+   "fx": 286.2,
+   "fy": 668.6,
+   "in_tok": 3111,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sidebar badge and logo checked; no LINKS. Top banner area still unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 298.3,
+   "fy": 766.5,
+   "in_tok": 3157,
+   "out_tok": 244
+  },
+  {
+   "observation": "Top banner right side is blurred; LINKS could be in the header navigation area unchecked.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 375.7,
+   "fy": 66.9,
+   "in_tok": 3197,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar shows partially visible text near x=595, possibly LINKS.",
+   "decision": "fixate",
+   "x": 597,
+   "y": 173,
+   "belief_present": 60,
+   "fx": 540.9,
+   "fy": 105.0,
+   "in_tok": 3236,
+   "out_tok": 131
+  },
+  {
+   "observation": "Gaze on nav bar; LINKS text appears centered near x=602, y=173 within the red circle.",
+   "decision": "found",
+   "x": 602,
+   "y": 173,
+   "belief_present": 90,
+   "fx": 587.2,
+   "fy": 161.4,
+   "in_tok": 3271,
+   "out_tok": 66
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c93c52",
+  "patience": 24,
+  "speed": -0.213,
+  "hasty": 0.068,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   130.0,
+   343.0
+  ],
+  [
+   110.0,
+   262.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:06+00:00",
+ "seconds": 6.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   124.9,
+   338.5
+  ],
+  [
+   107.9,
+   252.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  78,
+  262
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; peripheral text fragments on left near y=343 and y=381, unreadable.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 343,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1357,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows date list items; target 'Thursday, February 2' not yet clearly seen; February 2 appears peripherally above.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 262,
+   "belief_present": 60,
+   "fx": 124.9,
+   "fy": 338.5,
+   "in_tok": 1412,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp text inside circle reads 'hursday, February 2' matching target date line.",
+   "decision": "found",
+   "x": 78,
+   "y": 262,
+   "belief_present": 92,
+   "fx": 107.9,
+   "fy": 252.0,
+   "in_tok": 1464,
+   "out_tok": 336
+  }
+ ]
+}

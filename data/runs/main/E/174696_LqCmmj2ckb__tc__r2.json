@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "174696_LqCmmj2ckb",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   210.0,
+   440.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   229.0,
+   300.0
+  ],
+  [
+   200.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:43:59+00:00",
+ "seconds": 10.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   218.3,
+   141.0
+  ],
+  [
+   197.5,
+   433.5
+  ],
+  [
+   203.0,
+   208.3
+  ],
+  [
+   229.7,
+   573.8
+  ],
+  [
+   259.4,
+   274.8
+  ],
+  [
+   163.6,
+   49.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  163,
+  47
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on centre text about route planning; no clear target yet; periphery shows grey blocks.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1352,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows privacy-like text about improving user experience; no clear target yet",
+   "decision": "fixate",
+   "x": 210,
+   "y": 440,
+   "belief_present": 45,
+   "fx": 218.3,
+   "fy": 141.0,
+   "in_tok": 1406,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze shows text about anonymous data and consent; no clear Disclaimer of Privacy heading yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 197.5,
+   "fy": 433.5,
+   "in_tok": 1440,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows body text about user experience; no disclaimer heading visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 203.0,
+   "fy": 208.3,
+   "in_tok": 1486,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on consent paragraph near bottom; 'Agree' button below; no disclaimer heading seen yet.",
+   "decision": "fixate",
+   "x": 229,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 229.7,
+   "fy": 573.8,
+   "in_tok": 1521,
+   "out_tok": 72
+  },
+  {
+   "observation": "Body text fragments visible; no disclaimer heading seen yet; top header region unchecked closely.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 259.4,
+   "fy": 274.8,
+   "in_tok": 1569,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp header text reads 'Disclaimer of Pr...' at top, matching the target label.",
+   "decision": "found",
+   "x": 163,
+   "y": 47,
+   "belief_present": 85,
+   "fx": 163.6,
+   "fy": 49.6,
+   "in_tok": 1611,
+   "out_tok": 218
+  }
+ ]
+}

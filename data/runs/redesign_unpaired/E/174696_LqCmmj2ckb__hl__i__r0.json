@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "174696_LqCmmj2ckb__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3ddd24",
+  "patience": 31,
+  "speed": -0.244,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   190.0,
+   90.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:20+00:00",
+ "seconds": 4.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   190.6,
+   221.7
+  ],
+  [
+   197.0,
+   59.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  197,
+  47
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text paragraphs visible; central area shows body text, no clear match yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1354,
+   "out_tok": 61
+  },
+  {
+   "observation": "Upper text shows privacy-like paragraph; no clear 'Disclaimer of Privacy' heading seen yet.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 190.6,
+   "fy": 221.7,
+   "in_tok": 1404,
+   "out_tok": 74
+  },
+  {
+   "observation": "Orange header bar at top reads Disclaimer of Privacy, appears to match target text.",
+   "decision": "found",
+   "x": 197,
+   "y": 47,
+   "belief_present": 90,
+   "fx": 197.0,
+   "fy": 59.9,
+   "in_tok": 1454,
+   "out_tok": 61
+  }
+ ]
+}

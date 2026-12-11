@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "da1d78_Cv6B91YBni__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4fa6c3",
+  "patience": 41,
+  "speed": 0.059,
+  "hasty": 0.16,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   480.0
+  ],
+  [
+   330.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:58+00:00",
+ "seconds": 5.0,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   347.0,
+   478.9
+  ],
+  [
+   332.3,
+   491.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  332,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Central cartoon character in red circle; no Continue button visible; blurred shapes elsewhere.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1507,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange-bordered button labelled Continue sits just below the email field, under my gaze.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 492,
+   "belief_present": 70,
+   "fx": 347.0,
+   "fy": 478.9,
+   "in_tok": 1562,
+   "out_tok": 67
+  },
+  {
+   "observation": "Continue button is under my gaze, labelled Continue on tan background.",
+   "decision": "found",
+   "x": 332,
+   "y": 492,
+   "belief_present": 92,
+   "fx": 332.3,
+   "fy": 491.2,
+   "in_tok": 1600,
+   "out_tok": 54
+  }
+ ]
+}

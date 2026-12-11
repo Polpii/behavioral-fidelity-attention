@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   430.0,
+   200.0
+  ],
+  [
+   470.0,
+   240.0
+  ],
+  [
+   470.0,
+   110.0
+  ],
+  [
+   490.0,
+   260.0
+  ],
+  [
+   860.0,
+   420.0
+  ],
+  [
+   851.0,
+   428.0
+  ],
+  [
+   300.0,
+   450.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   800.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:19:43+00:00",
+ "seconds": 18.5,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   435.7,
+   179.5
+  ],
+  [
+   473.2,
+   239.3
+  ],
+  [
+   472.7,
+   94.6
+  ],
+  [
+   500.5,
+   276.9
+  ],
+  [
+   851.2,
+   428.8
+  ],
+  [
+   851.0,
+   427.9
+  ],
+  [
+   190.8,
+   400.9
+  ],
+  [
+   296.8,
+   524.9
+  ],
+  [
+   827.0,
+   552.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  832,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view; large white area, blue band at top, orange patch lower right.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1935,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows Key Map table text; target 'Monitor: Off' not seen yet nearby.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 435.7,
+   "fy": 179.5,
+   "in_tok": 1986,
+   "out_tok": 66
+  },
+  {
+   "observation": "Key Map table visible; list items read as Win commands, no Monitor Off yet",
+   "decision": "fixate",
+   "x": 470,
+   "y": 110,
+   "belief_present": 45,
+   "fx": 473.2,
+   "fy": 239.3,
+   "in_tok": 2028,
+   "out_tok": 65
+  },
+  {
+   "observation": "Key Map table visible; Win commands listed, no Monitor Off yet seen clearly.",
+   "decision": "fixate",
+   "x": 490,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 472.7,
+   "fy": 94.6,
+   "in_tok": 2064,
+   "out_tok": 64
+  },
+  {
+   "observation": "Key Map table seen; Win commands listed, no Monitor Off yet; right side unexplored.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 500.5,
+   "fy": 276.9,
+   "in_tok": 2104,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right panel shows Volume and Media commands; no Monitor Off seen yet nearby.",
+   "decision": "fixate",
+   "x": 851,
+   "y": 428,
+   "belief_present": 40,
+   "fx": 851.2,
+   "fy": 428.8,
+   "in_tok": 2146,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right panel checked; Volume and Media commands, no Monitor Off. Left lower area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 851.0,
+   "fy": 427.9,
+   "in_tok": 2186,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left lower area blank white; unexplored. Target not seen yet; checking lower left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 190.8,
+   "fy": 400.9,
+   "in_tok": 2230,
+   "out_tok": 62
+  },
+  {
+   "observation": "Lower left area blank white; right panel checked; bottom right orange patch unexplored.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 296.8,
+   "fy": 524.9,
+   "in_tok": 2268,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-highlighted 'Monitor: Off' visible in lower right near current gaze, matches target.",
+   "decision": "found",
+   "x": 832,
+   "y": 603,
+   "belief_present": 97,
+   "fx": 827.0,
+   "fy": 552.4,
+   "in_tok": 2306,
+   "out_tok": 66
+  }
+ ]
+}

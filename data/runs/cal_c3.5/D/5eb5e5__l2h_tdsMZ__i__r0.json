@@ -1,0 +1,374 @@
+{
+ "agent": "D",
+ "task_id": "5eb5e5__l2h_tdsMZ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:53:33+00:00",
+ "seconds": 79.6,
+ "W": 1305,
+ "H": 666,
+ "fixations": [
+  [
+   652.5,
+   333.0
+  ],
+  [
+   600.0,
+   250.0
+  ],
+  [
+   652.0,
+   333.0
+  ],
+  [
+   600.0,
+   250.0
+  ],
+  [
+   700.0,
+   340.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   1150.0,
+   120.0
+  ],
+  [
+   1200.0,
+   120.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   600.0,
+   560.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1180.0,
+   420.0
+  ],
+  [
+   1180.0,
+   240.0
+  ],
+  [
+   400.0,
+   240.0
+  ],
+  [
+   150.0,
+   200.0
+  ],
+  [
+   400.0,
+   60.0
+  ],
+  [
+   80.0,
+   30.0
+  ],
+  [
+   80.0,
+   112.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  80,
+  112
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; sees a pink bar and a faint '{Smile}' label above; target label is a Smile-labelled strip.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 652.5,
+   "fy": 333.0,
+   "in_tok": 2054,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at text label '((\u00b0_\u00b0) [ Smile ]' near center; target is a pink strip with Smile label, likely the pink bar nearby.",
+   "decision": "fixate",
+   "x": 652,
+   "y": 333,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 250.0,
+   "in_tok": 2119,
+   "out_tok": 82
+  },
+  {
+   "observation": "Label '?((\u00b0_\u00b0) [ Smile ]' sits above the pink bar; the bar matches target colour but label text needs checking.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 250,
+   "belief_present": 70,
+   "fx": 652.0,
+   "fy": 333.0,
+   "in_tok": 2177,
+   "out_tok": 76
+  },
+  {
+   "observation": "Smile label near center reads '((\u00b0_\u00b0) [ Smile ]' but target strip is pinkish bar; need verify bar.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 340,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 250.0,
+   "in_tok": 2229,
+   "out_tok": 74
+  },
+  {
+   "observation": "Pink bar and Smile label are near centre, but the bar lacks the target's blue right end.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 340.0,
+   "in_tok": 2279,
+   "out_tok": 573
+  },
+  {
+   "observation": "Gaze on top pale strip; bar lacks target's blue right end; checking other strips.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 120.0,
+   "in_tok": 2319,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on blue-right top strip; target has pink-to-blue gradient strip, not yet matched here.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1150.0,
+   "fy": 120.0,
+   "in_tok": 2359,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top-right strip has blue end but gaze area shows no clear Smile label match yet; checking lower-left pink strip.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 120.0,
+   "in_tok": 2406,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top-left strip near gaze is pale pink; target strip has pink-to-blue gradient, unverified here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 2455,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top strip has pink-to-blue gradient near right; the Smile label text sits center-left, unmatched yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 120.0,
+   "in_tok": 2501,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top strip right side is pinkish; target strip has pink-to-blue gradient, bottom-right unexplored",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 2549,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom-right blue area; no clear Smile strip seen yet; target strip unverified here.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 600.0,
+   "in_tok": 2596,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right blue strip seen; no Smile label here. Target strip likely elsewhere, unexplored lower-left region remains.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 600.0,
+   "in_tok": 2642,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze at lower-left orange strip; no Smile label visible here; target strip unverified.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 560.0,
+   "in_tok": 2696,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on pink-red bottom strip; no clear Smile label here; unexplored right-middle region remains.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 560.0,
+   "in_tok": 2736,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows green panel center; target strip with Smile label not confirmed; right-middle area unexplored.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 420.0,
+   "in_tok": 2784,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on green right-middle panel; no Smile label here; upper-right and lower regions remain unchecked.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 1180.0,
+   "fy": 420.0,
+   "in_tok": 2831,
+   "out_tok": 71
+  },
+  {
+   "observation": "Green panel at right; the Smile label seen earlier was near center-left; upper-left region still unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 1180.0,
+   "fy": 240.0,
+   "in_tok": 2878,
+   "out_tok": 68
+  },
+  {
+   "observation": "Upper-left region near gaze is green panel; unchecked area remains, Smile label was center-left, need verify upper-left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 240.0,
+   "in_tok": 2922,
+   "out_tok": 74
+  },
+  {
+   "observation": "Upper-left green panel near gaze is empty; unchecked areas remain, including the upper-left corner strip.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 200.0,
+   "in_tok": 2972,
+   "out_tok": 70
+  },
+  {
+   "observation": "Upper-left corner strip unchecked; top-left area near Live Text button is blurred, target strip may be there.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 30,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 60.0,
+   "in_tok": 3018,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-left strip with 'Smile' label near gaze; the target strip is still unverified, so check the top-left strip.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 112,
+   "belief_present": 45,
+   "fx": 80.0,
+   "fy": 30.0,
+   "in_tok": 3064,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top-left strip with Smile label; current red circle covers the label area, matching target style.",
+   "decision": "found",
+   "x": 80,
+   "y": 112,
+   "belief_present": 85,
+   "fx": 80.0,
+   "fy": 112.0,
+   "in_tok": 3112,
+   "out_tok": 63
+  }
+ ]
+}

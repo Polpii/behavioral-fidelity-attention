@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "08d1eb_eIVxvgIzBd__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "cc4b02",
+  "patience": 32,
+  "speed": -0.455,
+  "hasty": 0.348,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   470.0,
+   600.0
+  ],
+  [
+   900.0,
+   470.0
+  ],
+  [
+   1020.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:59:36+00:00",
+ "seconds": 13.9,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   309.1,
+   187.5
+  ],
+  [
+   708.2,
+   271.9
+  ],
+  [
+   286.4,
+   468.3
+  ],
+  [
+   491.2,
+   584.7
+  ],
+  [
+   959.9,
+   439.2
+  ],
+  [
+   1032.3,
+   329.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1020,
+  319
+ ],
+ "steps": [
+  {
+   "observation": "Blurred striped blue and grey bands; no readable text visible in periphery yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1964,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current fixation shows chat bubble 'Gimmicky' and 'Looks very nice'; no disconnect text yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 309.1,
+   "fy": 187.5,
+   "in_tok": 2014,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current fixation shows blue bubble area; no disconnect text visible; periphery shows bands only.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 708.2,
+   "fy": 271.9,
+   "in_tok": 2065,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation shows bottom-left empty area; no readable disconnect text nearby.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 286.4,
+   "fy": 468.3,
+   "in_tok": 2107,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze at bottom centre shows empty white space; no readable disconnect text.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 491.2,
+   "fy": 584.7,
+   "in_tok": 2145,
+   "out_tok": 61
+  },
+  {
+   "observation": "Right side is blurred grey and orange; no readable disconnect text in periphery yet.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 959.9,
+   "fy": 439.2,
+   "in_tok": 2182,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on orange-outlined Disconnect button near Stranger 2; text reads Disconnect clearly.",
+   "decision": "found",
+   "x": 1020,
+   "y": 319,
+   "belief_present": 95,
+   "fx": 1032.3,
+   "fy": 329.5,
+   "in_tok": 2221,
+   "out_tok": 70
+  }
+ ]
+}

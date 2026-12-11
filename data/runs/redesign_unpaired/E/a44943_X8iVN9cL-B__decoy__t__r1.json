@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "aa5b0c",
+  "patience": 34,
+  "speed": 0.148,
+  "hasty": 0.044,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   470.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   620.0,
+   345.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1290.0,
+   260.0
+  ],
+  [
+   1330.0,
+   260.0
+  ],
+  [
+   1400.0,
+   520.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1060.0,
+   500.0
+  ],
+  [
+   1050.0,
+   520.0
+  ],
+  [
+   1049.0,
+   540.0
+  ],
+  [
+   1060.0,
+   560.0
+  ],
+  [
+   1060.0,
+   598.0
+  ],
+  [
+   1050.0,
+   480.0
+  ],
+  [
+   1140.0,
+   510.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:58:22+00:00",
+ "seconds": 51.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   304.8,
+   538.4
+  ],
+  [
+   694.6,
+   375.1
+  ],
+  [
+   623.6,
+   357.5
+  ],
+  [
+   715.0,
+   298.1
+  ],
+  [
+   317.4,
+   195.1
+  ],
+  [
+   1128.7,
+   255.0
+  ],
+  [
+   1306.8,
+   272.8
+  ],
+  [
+   1329.2,
+   261.6
+  ],
+  [
+   1393.2,
+   521.8
+  ],
+  [
+   1033.9,
+   476.2
+  ],
+  [
+   1052.9,
+   499.6
+  ],
+  [
+   1049.4,
+   518.5
+  ],
+  [
+   1045.8,
+   539.2
+  ],
+  [
+   1057.9,
+   558.8
+  ],
+  [
+   1062.3,
+   606.0
+  ],
+  [
+   1078.0,
+   490.3
+  ],
+  [
+   1147.8,
+   509.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1147,
+  509
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a dark page with a central image; no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2651,
+   "out_tok": 59
+  },
+  {
+   "observation": "Sharp view shows 'free trial' button and 'at \u20ac5.99/month' text; not the target title.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 304.8,
+   "fy": 538.4,
+   "in_tok": 2699,
+   "out_tok": 66
+  },
+  {
+   "observation": "Central image of a seated man; no readable title text near gaze yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 345,
+   "belief_present": 60,
+   "fx": 694.6,
+   "fy": 375.1,
+   "in_tok": 2741,
+   "out_tok": 55
+  },
+  {
+   "observation": "Sharp view shows 'popular for \u20ac5.99' text; no Good Omens title yet, blurred periphery elsewhere.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 623.6,
+   "fy": 357.5,
+   "in_tok": 2772,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sharp view near gaze shows seated man image; title text not visible yet, blurred text at top-left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 715.0,
+   "fy": 298.1,
+   "in_tok": 2823,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp view shows headline area; no Good Omens label, blurred text elsewhere on left and right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 317.4,
+   "fy": 195.1,
+   "in_tok": 2866,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current sharp view shows The Grand Tour poster with Amazon Original label; not Good Omens yet.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 1128.7,
+   "fy": 255.0,
+   "in_tok": 2910,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp view shows Jack Ryan poster; Good Omens not yet seen, check other posters.",
+   "decision": "fixate",
+   "x": 1330,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 1306.8,
+   "fy": 272.8,
+   "in_tok": 2956,
+   "out_tok": 69
+  },
+  {
+   "observation": "Jack Ryan poster sharp; Good Omens not seen. Central image of Good Omens character may be the title area; check the poster row right of Jack Ryan.",
+   "decision": "fixate",
+   "x": 1400,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 1329.2,
+   "fy": 261.6,
+   "in_tok": 3001,
+   "out_tok": 88
+  },
+  {
+   "observation": "Current view shows Marvelous Mrs Maisel poster; Good Omens not yet seen, check the lower-left or center image title.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 1393.2,
+   "fy": 521.8,
+   "in_tok": 3065,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze on poster with Amazon label, likely Good Omens card; text still blurry, check closely.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 1033.9,
+   "fy": 476.2,
+   "in_tok": 3119,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on poster with Amazon label; text still blurry, need closer check of title.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 1052.9,
+   "fy": 499.6,
+   "in_tok": 3164,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Amazon-labelled poster in red circle; title still blurry, need closer look at poster text.",
+   "decision": "fixate",
+   "x": 1049,
+   "y": 540,
+   "belief_present": 70,
+   "fx": 1049.4,
+   "fy": 518.5,
+   "in_tok": 3202,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Amazon-labelled poster in red circle; title still blurry, need closer look at lower poster text.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 1045.8,
+   "fy": 539.2,
+   "in_tok": 3248,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Amazon-labelled poster in red circle; title still blurry, lower poster unread.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 598,
+   "belief_present": 60,
+   "fx": 1057.9,
+   "fy": 558.8,
+   "in_tok": 3296,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Guava poster in red circle; title reads Guava, not Good Omens; the upper Amazon poster above still unread.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 480,
+   "belief_present": 55,
+   "fx": 1062.3,
+   "fy": 606.0,
+   "in_tok": 3340,
+   "out_tok": 78
+  },
+  {
+   "observation": "Red circle sits on Amazon-labelled poster; Good Omens title text partly visible near its right side.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 510,
+   "belief_present": 80,
+   "fx": 1078.0,
+   "fy": 490.3,
+   "in_tok": 3394,
+   "out_tok": 69
+  },
+  {
+   "observation": "Good Omens title visible in red circle on Amazon Original poster; text reads Good Omens clearly.",
+   "decision": "found",
+   "x": 1147,
+   "y": 509,
+   "belief_present": 95,
+   "fx": 1147.8,
+   "fy": 509.9,
+   "in_tok": 3439,
+   "out_tok": 67
+  }
+ ]
+}

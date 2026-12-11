@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "87475d_-JSooEQTTe__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d325c0",
+  "patience": 20,
+  "speed": 0.143,
+  "hasty": 0.028,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   200.0
+  ],
+  [
+   330.0,
+   560.0
+  ],
+  [
+   700.0,
+   160.0
+  ],
+  [
+   1000.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:48:10+00:00",
+ "seconds": 13.2,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   616.3,
+   206.3
+  ],
+  [
+   362.6,
+   604.7
+  ],
+  [
+   653.8,
+   110.4
+  ],
+  [
+   979.8,
+   87.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  42
+ ],
+ "steps": [
+  {
+   "observation": "Central blurred region with white bright patch; no readable text yet in periphery.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2352,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current view shows 'Best Poker Free' and 'DAY'S BEST OFFER' text; target is a faint 'Search...' field, not yet seen.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 616.3,
+   "fy": 206.3,
+   "in_tok": 2399,
+   "out_tok": 91
+  },
+  {
+   "observation": "Current view shows blue panel with $1,000 and Sign Up text; no Search field seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 362.6,
+   "fy": 604.7,
+   "in_tok": 2461,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top header with Stats and Blog links; no Search field visible yet near top right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 653.8,
+   "fy": 110.4,
+   "in_tok": 2503,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze at top right; a white search box appears near (1000,40), text sharp within circle.",
+   "decision": "found",
+   "x": 1000,
+   "y": 42,
+   "belief_present": 92,
+   "fx": 979.8,
+   "fy": 87.4,
+   "in_tok": 2538,
+   "out_tok": 62
+  }
+ ]
+}

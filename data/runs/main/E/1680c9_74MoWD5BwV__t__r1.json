@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "1680c9_74MoWD5BwV",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   120.0,
+   180.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   110.0,
+   300.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   60.0,
+   500.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   360.0,
+   120.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   360.0,
+   60.0
+  ],
+  [
+   200.0,
+   690.0
+  ],
+  [
+   60.0,
+   620.0
+  ],
+  [
+   60.0,
+   690.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   300.0,
+   660.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:29:22+00:00",
+ "seconds": 24.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   141.5,
+   170.5
+  ],
+  [
+   290.8,
+   586.4
+  ],
+  [
+   183.6,
+   325.7
+  ],
+  [
+   276.6,
+   453.5
+  ],
+  [
+   175.0,
+   95.1
+  ],
+  [
+   366.7,
+   642.8
+  ],
+  [
+   166.9,
+   241.0
+  ],
+  [
+   72.7,
+   450.2
+  ],
+  [
+   259.4,
+   227.2
+  ],
+  [
+   364.9,
+   130.6
+  ],
+  [
+   193.6,
+   639.7
+  ],
+  [
+   387.0,
+   163.5
+  ],
+  [
+   253.3,
+   600.1
+  ],
+  [
+   40.0,
+   628.2
+  ],
+  [
+   67.6,
+   686.6
+  ],
+  [
+   229.7,
+   603.1
+  ],
+  [
+   312.0,
+   667.9
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  312,
+  667
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with address-like text; current view shows Francisco Showplace, not UK weather.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 65
+  },
+  {
+   "observation": "Peripheral view shows map controls and address text; no weather element visible nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 141.5,
+   "fy": 170.5,
+   "in_tok": 1381,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows Soma address text; no UK weather element visible in periphery.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 290.8,
+   "fy": 586.4,
+   "in_tok": 1416,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows address text near Market Street; no UK weather element visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 183.6,
+   "fy": 325.7,
+   "in_tok": 1450,
+   "out_tok": 56
+  },
+  {
+   "observation": "Address listings visible; no UK weather element seen yet; search remaining areas.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 276.6,
+   "fy": 453.5,
+   "in_tok": 1482,
+   "out_tok": 59
+  },
+  {
+   "observation": "Search results list addresses; top area has search bar; no UK weather element seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 175.0,
+   "fy": 95.1,
+   "in_tok": 1517,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows Soma address text and bottom-right icon; no UK weather element visible.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 366.7,
+   "fy": 642.8,
+   "in_tok": 1553,
+   "out_tok": 62
+  },
+  {
+   "observation": "Address listings and map controls seen; no UK weather element found yet in periphery.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 166.9,
+   "fy": 241.0,
+   "in_tok": 1591,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows Showplace address and open hours; no UK weather element seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 72.7,
+   "fy": 450.2,
+   "in_tok": 1626,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current view shows Mid-Market address text; no weather element visible. Many areas remain unchecked, including the top-right and lower areas.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 259.4,
+   "fy": 227.2,
+   "in_tok": 1660,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current view shows Street view button and red circle area; no UK weather element visible nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 364.9,
+   "fy": 130.6,
+   "in_tok": 1713,
+   "out_tok": 61
+  },
+  {
+   "observation": "Many address listings checked; no UK weather element seen. Top-right and lower areas unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 193.6,
+   "fy": 639.7,
+   "in_tok": 1750,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows Street view button and red circle; no UK weather element visible; lower areas unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 387.0,
+   "fy": 163.5,
+   "in_tok": 1791,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many address listings checked; no weather element seen; lower-left and bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 253.3,
+   "fy": 600.1,
+   "in_tok": 1833,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-left and bottom areas remain unchecked; nothing weather-like seen so far.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 40.0,
+   "fy": 628.2,
+   "in_tok": 1873,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-left and bottom areas remain unchecked; bottom nav bar area near gaze not yet inspected.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 67.6,
+   "fy": 686.6,
+   "in_tok": 1913,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many address listings checked; bottom nav and lower areas unchecked; no weather element seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 229.7,
+   "fy": 603.1,
+   "in_tok": 1960,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom nav bar and lower areas unchecked; no weather element seen near current gaze.",
+   "decision": "absent",
+   "x": 312,
+   "y": 667,
+   "belief_present": 15,
+   "fx": 312.0,
+   "fy": 667.9,
+   "in_tok": 2002,
+   "out_tok": 63
+  }
+ ]
+}

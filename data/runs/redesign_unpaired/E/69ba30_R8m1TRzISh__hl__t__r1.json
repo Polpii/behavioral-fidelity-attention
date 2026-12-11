@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "69ba30_R8m1TRzISh__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7f761a",
+  "patience": 36,
+  "speed": 0.414,
+  "hasty": 0.173,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   180.0
+  ],
+  [
+   210.0,
+   140.0
+  ],
+  [
+   120.0,
+   90.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:13+00:00",
+ "seconds": 6.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   217.5,
+   200.5
+  ],
+  [
+   210.7,
+   140.0
+  ],
+  [
+   117.2,
+   76.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  117,
+  85
+ ],
+ "steps": [
+  {
+   "observation": "Center shows number pad digits 2, 5, 8; need to search for Enter Pin Code label.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 66
+  },
+  {
+   "observation": "Pin entry box under faint text near top; label reads initial pin code, not yet clear",
+   "decision": "fixate",
+   "x": 210,
+   "y": 140,
+   "belief_present": 55,
+   "fx": 217.5,
+   "fy": 200.5,
+   "in_tok": 1398,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange highlighted box at top-left shows partial text 'code'; likely the Enter Pin Code label area.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 90,
+   "belief_present": 70,
+   "fx": 210.7,
+   "fy": 140.0,
+   "in_tok": 1435,
+   "out_tok": 75
+  },
+  {
+   "observation": "Orange highlighted box at top-left reads 'Enter Pin Code' in sharp view.",
+   "decision": "found",
+   "x": 117,
+   "y": 85,
+   "belief_present": 92,
+   "fx": 117.2,
+   "fy": 76.7,
+   "in_tok": 1481,
+   "out_tok": 63
+  }
+ ]
+}

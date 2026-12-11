@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "0be8eb_pmCwX1NKna__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   206.0,
+   655.0
+  ],
+  [
+   206.0,
+   660.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:51+00:00",
+ "seconds": 5.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.3,
+   571.5
+  ],
+  [
+   197.3,
+   672.1
+  ],
+  [
+   201.9,
+   659.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  659
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with text lines; no OK button visible near center; checking lower area.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1333,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gray button with OK-like label at bottom near y=655, partially visible in periphery.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 655,
+   "belief_present": 70,
+   "fx": 200.3,
+   "fy": 571.5,
+   "in_tok": 1382,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-outlined OK button visible at bottom center, gaze near it; verify label.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 660,
+   "belief_present": 85,
+   "fx": 197.3,
+   "fy": 672.1,
+   "in_tok": 1420,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-outlined OK button at bottom center appears to match target label.",
+   "decision": "found",
+   "x": 206,
+   "y": 659,
+   "belief_present": 92,
+   "fx": 201.9,
+   "fy": 659.6,
+   "in_tok": 1458,
+   "out_tok": 54
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "1b307f_DS48IkUFDC",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:57:21+00:00",
+ "seconds": 6.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   163.0,
+   296.0
+  ],
+  [
+   290.0,
+   298.0
+  ],
+  [
+   277.0,
+   220.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  277,
+  220
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on dark area; peripheral buttons near top show a light bar and a dark button at right.",
+   "decision": "fixate",
+   "x": 163,
+   "y": 296,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1239,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on grey slider bar; blurred buttons at top right and right, text unreadable.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 298,
+   "belief_present": 50,
+   "fx": 163.0,
+   "fy": 296.0,
+   "in_tok": 1293,
+   "out_tok": 64
+  },
+  {
+   "observation": "Peripheral Calibrate-like button visible near top right at around (277,220), unread yet",
+   "decision": "fixate",
+   "x": 277,
+   "y": 220,
+   "belief_present": 70,
+   "fx": 290.0,
+   "fy": 298.0,
+   "in_tok": 1333,
+   "out_tok": 68
+  },
+  {
+   "observation": "Calibrate button is inside red circle at gaze point, text readable and matches target.",
+   "decision": "found",
+   "x": 277,
+   "y": 220,
+   "belief_present": 97,
+   "fx": 277.0,
+   "fy": 220.0,
+   "in_tok": 1372,
+   "out_tok": 63
+  }
+ ]
+}

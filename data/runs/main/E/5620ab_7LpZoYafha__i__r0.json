@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_7LpZoYafha",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a03819",
+  "patience": 18,
+  "speed": -0.287,
+  "hasty": 0.343,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   180.0,
+   60.0
+  ],
+  [
+   60.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:41+00:00",
+ "seconds": 5.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   180.1,
+   223.9
+  ],
+  [
+   182.7,
+   48.9
+  ],
+  [
+   64.8,
+   48.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  64,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on center list; text reads 'seen WiFi networks', not target. Peripheral list items below and above unclear.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1354,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on 'wifi Network usage'; not target. Other items blurred, title bar at top unclear.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 180.1,
+   "fy": 223.9,
+   "in_tok": 1416,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on title bar showing 'Connect' with red plus; target 'Popwifi Connect' likely in title area at top-left, blurred.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 50,
+   "belief_present": 45,
+   "fx": 182.7,
+   "fy": 48.9,
+   "in_tok": 1461,
+   "out_tok": 86
+  },
+  {
+   "observation": "Title bar at top-left reads Popwifi Connect, matching target text; gaze is already there.",
+   "decision": "found",
+   "x": 64,
+   "y": 48,
+   "belief_present": 92,
+   "fx": 64.8,
+   "fy": 48.0,
+   "in_tok": 1518,
+   "out_tok": 63
+  }
+ ]
+}

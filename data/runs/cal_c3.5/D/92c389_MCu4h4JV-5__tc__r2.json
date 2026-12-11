@@ -1,0 +1,269 @@
+{
+ "agent": "D",
+ "task_id": "92c389_MCu4h4JV-5",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:57:10+00:00",
+ "seconds": 48.6,
+ "W": 1187,
+ "H": 667,
+ "fixations": [
+  [
+   593.5,
+   333.5
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   940.0,
+   580.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   150.0,
+   620.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   620.0,
+   30.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   1050.0,
+   520.0
+  ],
+  [
+   1000.0,
+   290.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1050.0,
+   140.0
+  ],
+  [
+   1100.0,
+   60.0
+  ],
+  [
+   1010.0,
+   45.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  45
+ ],
+ "steps": [
+  {
+   "observation": "Central card with blurred text; Keyboard label not readable yet, peripheral shapes unclear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.5,
+   "in_tok": 1869,
+   "out_tok": 66
+  },
+  {
+   "observation": "Coin card sharp at gaze; no Keyboard label visible here; text on cards unreadable",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1924,
+   "out_tok": 66
+  },
+  {
+   "observation": "Keyboard shortcuts panel at gaze shows Shift+A/F/J/K, Sync, Mark All; no Keyboard label yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 1966,
+   "out_tok": 84
+  },
+  {
+   "observation": "Gaze at bottom-right shortcuts panel; Shift+M, Mobilize, Share visible but no Keyboard label yet.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2026,
+   "out_tok": 84
+  },
+  {
+   "observation": "Gaze on bottom-right shortcuts panel; Keyboard label not seen yet, unexplored areas remain left-bottom and top.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 940.0,
+   "fy": 580.0,
+   "in_tok": 2081,
+   "out_tok": 85
+  },
+  {
+   "observation": "Gaze on bottom-left card; keyboard label not readable; unexplored top-left and bottom-left areas remain.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 2137,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-left card sharp at gaze; no Keyboard label; unexplored top-left remains.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 55,
+   "fx": 150.0,
+   "fy": 620.0,
+   "in_tok": 2186,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at top-left coin card; no Keyboard label seen; top bar area unexplored",
+   "decision": "fixate",
+   "x": 620,
+   "y": 30,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 2229,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top bar area now near gaze; still no readable Keyboard label; check remaining right-middle region.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 620.0,
+   "fy": 30.0,
+   "in_tok": 2269,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Feed List panel; Keyboard label not readable; right-middle region unexplored",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 400.0,
+   "in_tok": 2312,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows Article View shortcuts; no Keyboard label; right-middle partly unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 290,
+   "belief_present": 45,
+   "fx": 1050.0,
+   "fy": 520.0,
+   "in_tok": 2356,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on shortcuts panel; no Keyboard label seen; right-middle and top-right unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 290.0,
+   "in_tok": 2402,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Feed List panel; Keyboard label not seen. Remaining unexplored: top-right area and right-middle.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 140,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 420.0,
+   "in_tok": 2449,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on shortcuts panel top; Keyboard label not visible; top-right header area unexplored",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 1050.0,
+   "fy": 140.0,
+   "in_tok": 2501,
+   "out_tok": 68
+  },
+  {
+   "observation": "Header text near top-right reads partly as '...oard', possibly the Keyboard label; need to fixate it.",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 45,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 60.0,
+   "in_tok": 2545,
+   "out_tok": 232
+  },
+  {
+   "observation": "Gaze is near the Keyboard header; the label is visible in the red circle.",
+   "decision": "found",
+   "x": 1000,
+   "y": 45,
+   "belief_present": 95,
+   "fx": 1010.0,
+   "fy": 45.0,
+   "in_tok": 2591,
+   "out_tok": 58
+  }
+ ]
+}

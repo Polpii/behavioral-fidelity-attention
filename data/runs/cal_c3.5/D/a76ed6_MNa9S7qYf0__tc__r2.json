@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "a76ed6_MNa9S7qYf0",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:56:45+00:00",
+ "seconds": 30.2,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   390.0
+  ],
+  [
+   200.0,
+   380.0
+  ],
+  [
+   200.0,
+   380.0
+  ],
+  [
+   700.0,
+   390.0
+  ],
+  [
+   640.0,
+   455.0
+  ],
+  [
+   710.0,
+   458.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  710,
+  458
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows 'caring' text and a face photo; no 'FULL COLOR' here yet, periphery is blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2191,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp view shows Team text and blue panel; no FULL COLOR here. Check the upper-left panel area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 390,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 2256,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Professional & Commercial Coating panel; no FULL COLOR text here. Check upper-left panel.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 390.0,
+   "in_tok": 2303,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows Homeowner Paints panel; no FULL COLOR text visible yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 380.0,
+   "in_tok": 2352,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view shows Homeowner Paints panel; no FULL COLOR text; periphery blurred. Unchecked areas remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 390,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 380.0,
+   "in_tok": 2401,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on Protective & Marine panel; no FULL COLOR text read here yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 455,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 390.0,
+   "in_tok": 2454,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows 'caring in FULL COLOR' logo; FULL text is blurred nearby, verify it.",
+   "decision": "fixate",
+   "x": 710,
+   "y": 458,
+   "belief_present": 70,
+   "fx": 640.0,
+   "fy": 455.0,
+   "in_tok": 2500,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on FULL COLOR logo region; text 'FULL' appears under gaze, verifying the letters clearly.",
+   "decision": "found",
+   "x": 710,
+   "y": 458,
+   "belief_present": 90,
+   "fx": 710.0,
+   "fy": 458.0,
+   "in_tok": 2549,
+   "out_tok": 72
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "a42ac8_ZzkWbzSmwj",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:40:02+00:00",
+ "seconds": 9.8,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   430.0,
+   370.0
+  ],
+  [
+   230.0,
+   200.0
+  ],
+  [
+   120.0,
+   190.0
+  ],
+  [
+   60.0,
+   30.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows District Market image; no File label here. Blue patch at left-center.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 370,
+   "belief_present": 40,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1841,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows Bangkok Street Food icon; no File label here, blue patch peripheral.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 430.0,
+   "fy": 370.0,
+   "in_tok": 1891,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view shows a folder icon with partial label; blue patch at left edge, no File label yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 190,
+   "belief_present": 55,
+   "fx": 230.0,
+   "fy": 200.0,
+   "in_tok": 1934,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sidebar shows Quick access, iCloud Drive, iCloud Photos; no File label sharp yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 30,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 190.0,
+   "in_tok": 1976,
+   "out_tok": 71
+  },
+  {
+   "observation": "File tab visible sharply at top-left on blue background, matches target.",
+   "decision": "found",
+   "x": 37,
+   "y": 48,
+   "belief_present": 97,
+   "fx": 60.0,
+   "fy": 30.0,
+   "in_tok": 2023,
+   "out_tok": 53
+  }
+ ]
+}

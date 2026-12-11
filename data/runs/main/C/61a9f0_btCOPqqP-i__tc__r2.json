@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "61a9f0_btCOPqqP-i",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:48:55+00:00",
+ "seconds": 19.8,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   200.0,
+   260.0
+  ],
+  [
+   240.0,
+   400.0
+  ],
+  [
+   200.0,
+   480.0
+  ],
+  [
+   60.0,
+   515.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  33,
+  491
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with a red-themed panel on left, list on right; no clear Opacity label seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1799,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred color picker on left; no Opacity label visible yet; list on right unexamined.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 260.0,
+   "in_tok": 1856,
+   "out_tok": 63
+  },
+  {
+   "observation": "Color picker left; sliders below at y~470 and y~515 may be opacity sliders; unclear",
+   "decision": "fixate",
+   "x": 200,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 240.0,
+   "fy": 400.0,
+   "in_tok": 1895,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sliders at y~470 and y~515 in left panel; Opacity label likely near the lower slider, still unreadable.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 515,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 480.0,
+   "in_tok": 1937,
+   "out_tok": 73
+  },
+  {
+   "observation": "Opacity label visible in sharp view at left, above lower slider; target found.",
+   "decision": "found",
+   "x": 33,
+   "y": 491,
+   "belief_present": 95,
+   "fx": 60.0,
+   "fy": 515.0,
+   "in_tok": 1986,
+   "out_tok": 56
+  }
+ ]
+}

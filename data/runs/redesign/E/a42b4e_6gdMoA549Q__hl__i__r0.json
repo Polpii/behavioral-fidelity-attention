@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "a42b4e_6gdMoA549Q__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   120.0,
+   470.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   63.0,
+   480.0
+  ],
+  [
+   60.0,
+   690.0
+  ],
+  [
+   52.0,
+   540.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   40.0,
+   355.0
+  ],
+  [
+   38.0,
+   294.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:28+00:00",
+ "seconds": 15.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   114.1,
+   484.1
+  ],
+  [
+   63.4,
+   607.7
+  ],
+  [
+   48.3,
+   476.2
+  ],
+  [
+   52.1,
+   644.4
+  ],
+  [
+   41.3,
+   540.4
+  ],
+  [
+   63.6,
+   416.6
+  ],
+  [
+   44.9,
+   347.6
+  ],
+  [
+   31.1,
+   296.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  31,
+  296
+ ],
+ "steps": [
+  {
+   "observation": "Blue field with white and green blobs; text in center is blurred, not readable yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows dialog text 'Add other items to your dish', no Beans visible yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 114.1,
+   "fy": 484.1,
+   "in_tok": 1390,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on 'Chicken breast' list item; list below dialog, Beans not visible yet nearby.",
+   "decision": "fixate",
+   "x": 63,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 63.4,
+   "fy": 607.7,
+   "in_tok": 1428,
+   "out_tok": 69
+  },
+  {
+   "observation": "Dialog overlay covers list; list items below show Chicken breasts, Lebanese fun; Beans not seen yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 48.3,
+   "fy": 476.2,
+   "in_tok": 1473,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Lebanese item; list items above are blurred and unreadable, Beans not seen yet",
+   "decision": "fixate",
+   "x": 52,
+   "y": 540,
+   "belief_present": 55,
+   "fx": 52.1,
+   "fy": 644.4,
+   "in_tok": 1522,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dialog covers list; items above gaze at Chicken are blurred, Beans not seen yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 41.3,
+   "fy": 540.4,
+   "in_tok": 1565,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dialog covers list; list items above gaze still blurred, Beans not seen yet",
+   "decision": "fixate",
+   "x": 40,
+   "y": 355,
+   "belief_present": 40,
+   "fx": 63.6,
+   "fy": 416.6,
+   "in_tok": 1606,
+   "out_tok": 66
+  },
+  {
+   "observation": "Beans-like orange highlighted item visible at top left near gaze, needs closer check",
+   "decision": "fixate",
+   "x": 38,
+   "y": 294,
+   "belief_present": 60,
+   "fx": 44.9,
+   "fy": 347.6,
+   "in_tok": 1643,
+   "out_tok": 61
+  },
+  {
+   "observation": "Orange highlighted item at left reads Beans, matching target text; gaze is on it",
+   "decision": "found",
+   "x": 31,
+   "y": 296,
+   "belief_present": 92,
+   "fx": 31.1,
+   "fy": 296.6,
+   "in_tok": 1680,
+   "out_tok": 64
+  }
+ ]
+}

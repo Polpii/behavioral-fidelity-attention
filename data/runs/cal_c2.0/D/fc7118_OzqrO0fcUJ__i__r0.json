@@ -1,0 +1,239 @@
+{
+ "agent": "D",
+ "task_id": "fc7118_OzqrO0fcUJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:54+00:00",
+ "seconds": 25.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   150.0,
+   280.0
+  ],
+  [
+   150.0,
+   455.0
+  ],
+  [
+   180.0,
+   620.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   390.0,
+   160.0
+  ],
+  [
+   351.0,
+   48.0
+  ],
+  [
+   391.0,
+   48.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   90.0,
+   705.0
+  ],
+  [
+   320.0,
+   705.0
+  ],
+  [
+   240.0,
+   330.0
+  ],
+  [
+   330.0,
+   580.0
+  ],
+  [
+   368.0,
+   500.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  368,
+  500
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a green panel with a blue button near top; target text unreadable, need to check it.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1244,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows a Minecraft-style image with a small dark label; text unreadable, target 'Options' not confirmed.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 455,
+   "belief_present": 25,
+   "fx": 150.0,
+   "fy": 280.0,
+   "in_tok": 1300,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current view shows Print button and page count; no Options text readable nearby.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 455.0,
+   "in_tok": 1349,
+   "out_tok": 56
+  },
+  {
+   "observation": "Gaze on lower blank area; no Options text readable here; upper bar and bottom icons unchecked",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 180.0,
+   "fy": 620.0,
+   "in_tok": 1381,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top bar shows Manage Printers and a gear icon; the Options target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 160,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1424,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top bar has gear icon near Manage Printers; target Options may be near gear or menu at top right.",
+   "decision": "fixate",
+   "x": 351,
+   "y": 48,
+   "belief_present": 60,
+   "fx": 390.0,
+   "fy": 160.0,
+   "in_tok": 1466,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-right gear icon and overflow menu; Options text not yet readable, check the menu dots.",
+   "decision": "fixate",
+   "x": 391,
+   "y": 48,
+   "belief_present": 45,
+   "fx": 351.0,
+   "fy": 48.0,
+   "in_tok": 1508,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-right plus icon; the gear icon was checked, Options text still unreadable; bottom-left and middle unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 391.0,
+   "fy": 48.0,
+   "in_tok": 1553,
+   "out_tok": 78
+  },
+  {
+   "observation": "Bottom bar icons are blurred; bottom-left and middle areas unchecked, target Options not yet seen.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 705,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 700.0,
+   "in_tok": 1607,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom-left back icon checked; middle and lower-right areas remain unchecked, Options text not seen.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 705,
+   "belief_present": 40,
+   "fx": 90.0,
+   "fy": 705.0,
+   "in_tok": 1654,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-right recents icon area is blurred; middle and lower-right unchecked, Options not seen yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 320.0,
+   "fy": 705.0,
+   "in_tok": 1699,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many regions checked; middle-right and lower-right text areas remain unchecked for Options.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 580,
+   "belief_present": 35,
+   "fx": 240.0,
+   "fy": 330.0,
+   "in_tok": 1745,
+   "out_tok": 68
+  },
+  {
+   "observation": "Partially visible Options label sits at right edge beside Print button, needs closer look.",
+   "decision": "fixate",
+   "x": 368,
+   "y": 500,
+   "belief_present": 70,
+   "fx": 330.0,
+   "fy": 580.0,
+   "in_tok": 1784,
+   "out_tok": 135
+  },
+  {
+   "observation": "Gaze is on the Options button at right of Print; the red circle covers the Options label, which appears to match the target text.",
+   "decision": "found",
+   "x": 368,
+   "y": 500,
+   "belief_present": 90,
+   "fx": 368.0,
+   "fy": 500.0,
+   "in_tok": 1820,
+   "out_tok": 73
+  }
+ ]
+}

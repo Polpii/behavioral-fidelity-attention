@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1200.0,
+   560.0
+  ],
+  [
+   470.0,
+   440.0
+  ],
+  [
+   556.0,
+   470.0
+  ],
+  [
+   600.0,
+   640.0
+  ],
+  [
+   900.0,
+   560.0
+  ],
+  [
+   931.0,
+   620.0
+  ],
+  [
+   1217.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:30:23+00:00",
+ "seconds": 25.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1217.9,
+   538.1
+  ],
+  [
+   556.4,
+   412.9
+  ],
+  [
+   567.1,
+   470.7
+  ],
+  [
+   587.3,
+   666.3
+  ],
+  [
+   931.7,
+   527.8
+  ],
+  [
+   915.5,
+   629.8
+  ],
+  [
+   1221.7,
+   610.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1218,
+  610
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze on dark area between two white-outlined panels; no readable text yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2636,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on movie poster panel at right; text unreadable; other panels blurred, no clear match yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 440,
+   "belief_present": 45,
+   "fx": 1217.9,
+   "fy": 538.1,
+   "in_tok": 2686,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on left dark panel with red figure; title text not yet readable.",
+   "decision": "fixate",
+   "x": 556,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 556.4,
+   "fy": 412.9,
+   "in_tok": 2730,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current panel shows red figure poster; title text still unreadable, no Vault label seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 640,
+   "belief_present": 50,
+   "fx": 567.1,
+   "fy": 470.7,
+   "in_tok": 2763,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on The President poster title; no Vault label seen, middle panel unexamined.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 587.3,
+   "fy": 666.3,
+   "in_tok": 2803,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on middle poster with two women; title text not readable, middle panel unexamined",
+   "decision": "fixate",
+   "x": 931,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 931.7,
+   "fy": 527.8,
+   "in_tok": 2842,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on middle poster bottom; text unreadable; right poster panel and other areas unchecked.",
+   "decision": "fixate",
+   "x": 1217,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 915.5,
+   "fy": 629.8,
+   "in_tok": 2879,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on The Vault poster; title visible in red circle, matching target label.",
+   "decision": "found",
+   "x": 1218,
+   "y": 610,
+   "belief_present": 95,
+   "fx": 1221.7,
+   "fy": 610.3,
+   "in_tok": 2923,
+   "out_tok": 58
+  }
+ ]
+}

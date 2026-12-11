@@ -1,0 +1,130 @@
+{
+ "agent": "C",
+ "task_id": "244dfc_hffj5_kDTC",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:41:42+00:00",
+ "seconds": 32.4,
+ "W": 1185,
+ "H": 669,
+ "fixations": [
+  [
+   592.5,
+   334.5
+  ],
+  [
+   300.0,
+   80.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1160.0,
+   600.0
+  ],
+  [
+   1040.0,
+   600.0
+  ],
+  [
+   480.0,
+   598.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  481,
+  591
+ ],
+ "steps": [
+  {
+   "observation": "Central photo of a detective with pipe and magnifier; no readable Spy label visible yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 80,
+   "belief_present": 30,
+   "fx": 592.5,
+   "fy": 334.5,
+   "in_tok": 1840,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred periphery shows photos; label text near top-left is 'Alpha'; no Spy label seen yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 80.0,
+   "in_tok": 1892,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on bottom-left caption of left photo; text unreadable. Other captions unseen, right cards blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 1938,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on right card caption, unreadable; central detective card captions seen partly; check bottom-right caption area of far-right cards",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 1987,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze on far-right card area; caption at right edge partly visible, text unreadable",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 1160.0,
+   "fy": 600.0,
+   "in_tok": 2040,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on right card caption, still unreadable; central detective card caption area blurred, unchecked",
+   "decision": "fixate",
+   "x": 480,
+   "y": 598,
+   "belief_present": 40,
+   "fx": 1040.0,
+   "fy": 600.0,
+   "in_tok": 2078,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on central detective card caption; 'Spy' label appears at bottom-left of that card, readable now.",
+   "decision": "found",
+   "x": 481,
+   "y": 591,
+   "belief_present": 95,
+   "fx": 480.0,
+   "fy": 598.0,
+   "in_tok": 2119,
+   "out_tok": 67
+  }
+ ]
+}

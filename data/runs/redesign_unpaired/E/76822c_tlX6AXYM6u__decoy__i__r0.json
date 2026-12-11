@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fdbc2d",
+  "patience": 26,
+  "speed": 0.389,
+  "hasty": 0.103,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   640.0,
+   240.0
+  ],
+  [
+   620.0,
+   255.0
+  ],
+  [
+   622.0,
+   257.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   470.0,
+   200.0
+  ],
+  [
+   600.0,
+   160.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   300.0,
+   260.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   300.0,
+   322.0
+  ],
+  [
+   262.0,
+   324.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:56+00:00",
+ "seconds": 22.4,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   632.4,
+   232.6
+  ],
+  [
+   622.0,
+   257.5
+  ],
+  [
+   622.0,
+   257.0
+  ],
+  [
+   709.4,
+   245.4
+  ],
+  [
+   596.7,
+   303.3
+  ],
+  [
+   482.1,
+   207.9
+  ],
+  [
+   588.8,
+   166.4
+  ],
+  [
+   630.0,
+   125.4
+  ],
+  [
+   318.7,
+   206.3
+  ],
+  [
+   322.8,
+   389.9
+  ],
+  [
+   305.2,
+   317.6
+  ],
+  [
+   257.0,
+   320.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  257,
+  322
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows gray horizontal lines and blurred shapes; no target-like text visible yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1601,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange-highlighted small button near gaze shows blank peach fill, no readable text yet",
+   "decision": "fixate",
+   "x": 620,
+   "y": 255,
+   "belief_present": 45,
+   "fx": 632.4,
+   "fy": 232.6,
+   "in_tok": 1655,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange-highlighted button at gaze shows peach fill with a red plus; no readable text yet.",
+   "decision": "fixate",
+   "x": 622,
+   "y": 257,
+   "belief_present": 40,
+   "fx": 622.0,
+   "fy": 257.5,
+   "in_tok": 1694,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange button at gaze shows peach fill, no readable text; target text not yet confirmed.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 622.0,
+   "fy": 257.0,
+   "in_tok": 1736,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows blank white area right of orange button; no readable target text here yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 709.4,
+   "fy": 245.4,
+   "in_tok": 1776,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at center shows gray lines and blank area; no readable target text yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 596.7,
+   "fy": 303.3,
+   "in_tok": 1812,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at upper-left blank area; the orange button region was checked but text unclear; search more of the field.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 482.1,
+   "fy": 207.9,
+   "in_tok": 1847,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at upper area shows blurred text 'ke (works)' but no target-like text; orange button checked earlier.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 588.8,
+   "fy": 166.4,
+   "in_tok": 1890,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at upper area shows only blurred text; target not yet seen clearly anywhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 630.0,
+   "fy": 125.4,
+   "in_tok": 1938,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at left toggle area; Off label and 'Notification' visible but no target text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 318.7,
+   "fy": 206.3,
+   "in_tok": 1978,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze area shows 'minutes' row partially; target '25 minutes' not yet seen clearly.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 322,
+   "belief_present": 45,
+   "fx": 322.8,
+   "fy": 389.9,
+   "in_tok": 2018,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze near Work Interval field; '25 minutes' appears at left of field but needs confirmation up close",
+   "decision": "fixate",
+   "x": 262,
+   "y": 324,
+   "belief_present": 60,
+   "fx": 305.2,
+   "fy": 317.6,
+   "in_tok": 2063,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze at 25 minutes field in red circle; text matches target closely",
+   "decision": "found",
+   "x": 257,
+   "y": 322,
+   "belief_present": 92,
+   "fx": 257.0,
+   "fy": 320.7,
+   "in_tok": 2108,
+   "out_tok": 56
+  }
+ ]
+}

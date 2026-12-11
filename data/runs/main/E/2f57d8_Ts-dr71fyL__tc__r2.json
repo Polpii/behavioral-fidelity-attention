@@ -1,0 +1,317 @@
+{
+ "agent": "E",
+ "task_id": "2f57d8_Ts-dr71fyL",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   380.0,
+   603.0
+  ],
+  [
+   350.0,
+   655.0
+  ],
+  [
+   240.0,
+   640.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   100.0,
+   660.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   60.0,
+   610.0
+  ],
+  [
+   330.0,
+   600.0
+  ],
+  [
+   340.0,
+   600.0
+  ],
+  [
+   370.0,
+   595.0
+  ],
+  [
+   200.0,
+   30.0
+  ],
+  [
+   300.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:44:41+00:00",
+ "seconds": 20.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   234.4,
+   148.8
+  ],
+  [
+   293.5,
+   588.2
+  ],
+  [
+   381.6,
+   602.3
+  ],
+  [
+   348.6,
+   666.7
+  ],
+  [
+   263.8,
+   630.5
+  ],
+  [
+   191.8,
+   605.1
+  ],
+  [
+   112.6,
+   672.6
+  ],
+  [
+   76.0,
+   597.6
+  ],
+  [
+   58.2,
+   608.0
+  ],
+  [
+   279.5,
+   594.8
+  ],
+  [
+   340.8,
+   607.8
+  ],
+  [
+   369.9,
+   594.0
+  ],
+  [
+   220.5,
+   130.8
+  ],
+  [
+   286.8,
+   72.6
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  286,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Central red timer button visible; no blue background or Learn More text seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1329,
+   "out_tok": 58
+  },
+  {
+   "observation": "Central red timer and dark jumbled background; no blue background seen yet, check lower area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 234.4,
+   "fy": 148.8,
+   "in_tok": 1376,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows Yahoo Search ad text; right side has a small blue-ish icon near bottom right edge.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 603,
+   "belief_present": 45,
+   "fx": 293.5,
+   "fy": 588.2,
+   "in_tok": 1414,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on Yahoo ad near bottom right; Cancel button and ad area visible, no Learn More yet",
+   "decision": "fixate",
+   "x": 350,
+   "y": 655,
+   "belief_present": 60,
+   "fx": 381.6,
+   "fy": 602.3,
+   "in_tok": 1462,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Cancel button; ad banner above has no Learn More visible yet; left bottom area unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 348.6,
+   "fy": 666.7,
+   "in_tok": 1509,
+   "out_tok": 71
+  },
+  {
+   "observation": "Pause and Cancel buttons seen; no Learn More yet; left bottom area unchecked",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 263.8,
+   "fy": 630.5,
+   "in_tok": 1556,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on ad banner left area; Attorneys text visible, no Learn More yet",
+   "decision": "fixate",
+   "x": 100,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 191.8,
+   "fy": 605.1,
+   "in_tok": 1597,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Finish button; left bottom area checked, no Learn More seen yet; ad banner left still unclear.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 112.6,
+   "fy": 672.6,
+   "in_tok": 1635,
+   "out_tok": 72
+  },
+  {
+   "observation": "Ad banner left side unclear; Affordable Tax Attorneys text, no Learn More seen yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 610,
+   "belief_present": 40,
+   "fx": 76.0,
+   "fy": 597.6,
+   "in_tok": 1683,
+   "out_tok": 68
+  },
+  {
+   "observation": "Ad banner at top-right of bottom area still unclear; Learn More may be small text there, unchecked right portion",
+   "decision": "fixate",
+   "x": 330,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 58.2,
+   "fy": 608.0,
+   "in_tok": 1727,
+   "out_tok": 75
+  },
+  {
+   "observation": "Ad banners at bottom show tax attorney text; Learn More not yet seen on right ad portion.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 279.5,
+   "fy": 594.8,
+   "in_tok": 1773,
+   "out_tok": 67
+  },
+  {
+   "observation": "Ad banner right portion near Yahoo text still unclear; Learn More may be small text there.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 595,
+   "belief_present": 35,
+   "fx": 340.8,
+   "fy": 607.8,
+   "in_tok": 1816,
+   "out_tok": 69
+  },
+  {
+   "observation": "Ad banner right portion checked; Learn More still not clearly seen; top area unchecked",
+   "decision": "fixate",
+   "x": 200,
+   "y": 30,
+   "belief_present": 35,
+   "fx": 369.9,
+   "fy": 594.0,
+   "in_tok": 1856,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top area; dark jumbled background, no blue background seen; top region unchecked",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 220.5,
+   "fy": 130.8,
+   "in_tok": 1895,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top area is dark jumbled background with status icons; no blue Learn More seen yet.",
+   "decision": "absent",
+   "x": 286,
+   "y": 72,
+   "belief_present": 15,
+   "fx": 286.8,
+   "fy": 72.6,
+   "in_tok": 1934,
+   "out_tok": 61
+  }
+ ]
+}

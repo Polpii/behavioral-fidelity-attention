@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "862bf5_YQDZjKEFs9__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d3f231",
+  "patience": 21,
+  "speed": 0.078,
+  "hasty": 0.312,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   455.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:46+00:00",
+ "seconds": 2.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   211.9,
+   450.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  208,
+  456
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on central text; orange button below shows blurred text, possibly Install.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 455,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1335,
+   "out_tok": 59
+  },
+  {
+   "observation": "Orange INSTALL button centered below text; gaze near it, label appears to read INSTALL",
+   "decision": "found",
+   "x": 208,
+   "y": 456,
+   "belief_present": 92,
+   "fx": 211.9,
+   "fy": 450.3,
+   "in_tok": 1383,
+   "out_tok": 62
+  }
+ ]
+}

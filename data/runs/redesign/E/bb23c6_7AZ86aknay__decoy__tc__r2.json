@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "bb23c6_7AZ86aknay__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   200.0,
+   572.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:43+00:00",
+ "seconds": 4.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   248.1,
+   536.7
+  ],
+  [
+   194.0,
+   575.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  208,
+  576
+ ],
+ "steps": [
+  {
+   "observation": "Blurred poster with central title 'IDDE' and figure; no readable GET TICKETS button yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1348,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blue band with 'TICKETS' text visible under gaze; 'GET' likely to its left, partly blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 572,
+   "belief_present": 80,
+   "fx": 248.1,
+   "fy": 536.7,
+   "in_tok": 1405,
+   "out_tok": 77
+  },
+  {
+   "observation": "Blue band with 'GET TICKETS' text is under current gaze, legible now.",
+   "decision": "found",
+   "x": 208,
+   "y": 576,
+   "belief_present": 97,
+   "fx": 194.0,
+   "fy": 575.2,
+   "in_tok": 1453,
+   "out_tok": 59
+  }
+ ]
+}

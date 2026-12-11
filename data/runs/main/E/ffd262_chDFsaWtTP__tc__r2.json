@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "ffd262_chDFsaWtTP",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   880.0,
+   330.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   700.0,
+   650.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:32:45+00:00",
+ "seconds": 17.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   316.0,
+   285.1
+  ],
+  [
+   906.9,
+   375.8
+  ],
+  [
+   405.2,
+   547.3
+  ],
+  [
+   167.8,
+   700.0
+  ],
+  [
+   690.9,
+   586.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  664,
+  643
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on red popup card with 'Severe storms' text; not the target brown background.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2365,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on nav area; Home header and Lifestyles menu visible, no brown target yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 316.0,
+   "fy": 285.1,
+   "in_tok": 2415,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on ON AIR black box; no brown background target visible nearby.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 906.9,
+   "fy": 375.8,
+   "in_tok": 2456,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows storm photo with worker; no brown Honor button seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 405.2,
+   "fy": 547.3,
+   "in_tok": 2491,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze on Last News area; no Honor button visible, brown text unclear nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 167.8,
+   "fy": 700.0,
+   "in_tok": 2526,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze near 'Pops' button text in sharp circle; label reads 'Honor for Pops' on brown button.",
+   "decision": "found",
+   "x": 664,
+   "y": 643,
+   "belief_present": 92,
+   "fx": 690.9,
+   "fy": 586.0,
+   "in_tok": 2565,
+   "out_tok": 70
+  }
+ ]
+}

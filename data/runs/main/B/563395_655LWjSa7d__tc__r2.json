@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "563395_655LWjSa7d",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:11+00:00",
+ "seconds": 8.0,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   595.0,
+   575.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  595,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; sharp nav items near gaze; a large blurred 'Welcome' heading lower-left of center.",
+   "decision": "fixate",
+   "x": 595,
+   "y": 575,
+   "belief_present": 70,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2355,
+   "out_tok": 77
+  },
+  {
+   "observation": "Welcome heading is sharp under gaze on green background, matches target.",
+   "decision": "found",
+   "x": 595,
+   "y": 575,
+   "belief_present": 95,
+   "fx": 595.0,
+   "fy": 575.0,
+   "in_tok": 2355,
+   "out_tok": 54
+  }
+ ]
+}

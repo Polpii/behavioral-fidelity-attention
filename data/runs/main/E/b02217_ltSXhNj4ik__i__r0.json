@@ -1,0 +1,621 @@
+{
+ "agent": "E",
+ "task_id": "b02217_ltSXhNj4ik",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   560.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   400.0,
+   760.0
+  ],
+  [
+   1000.0,
+   820.0
+  ],
+  [
+   1000.0,
+   860.0
+  ],
+  [
+   640.0,
+   870.0
+  ],
+  [
+   677.0,
+   870.0
+  ],
+  [
+   400.0,
+   880.0
+  ],
+  [
+   640.0,
+   880.0
+  ],
+  [
+   900.0,
+   860.0
+  ],
+  [
+   700.0,
+   760.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   1040.0,
+   760.0
+  ],
+  [
+   1000.0,
+   820.0
+  ],
+  [
+   1040.0,
+   870.0
+  ],
+  [
+   1100.0,
+   860.0
+  ],
+  [
+   1130.0,
+   880.0
+  ],
+  [
+   1133.0,
+   884.0
+  ],
+  [
+   200.0,
+   870.0
+  ],
+  [
+   186.0,
+   880.0
+  ],
+  [
+   470.0,
+   860.0
+  ],
+  [
+   300.0,
+   860.0
+  ],
+  [
+   150.0,
+   640.0
+  ],
+  [
+   600.0,
+   780.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   120.0,
+   515.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:04:39+00:00",
+ "seconds": 107.2,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   605.4,
+   587.9
+  ],
+  [
+   1088.4,
+   647.3
+  ],
+  [
+   673.6,
+   476.5
+  ],
+  [
+   172.7,
+   783.4
+  ],
+  [
+   421.1,
+   778.9
+  ],
+  [
+   925.2,
+   820.8
+  ],
+  [
+   982.8,
+   872.1
+  ],
+  [
+   677.2,
+   899.0
+  ],
+  [
+   678.6,
+   874.3
+  ],
+  [
+   374.4,
+   845.0
+  ],
+  [
+   658.7,
+   875.1
+  ],
+  [
+   932.4,
+   880.9
+  ],
+  [
+   683.9,
+   723.8
+  ],
+  [
+   979.8,
+   601.0
+  ],
+  [
+   729.5,
+   760.5
+  ],
+  [
+   1070.2,
+   746.2
+  ],
+  [
+   1002.6,
+   833.4
+  ],
+  [
+   1038.1,
+   859.4
+  ],
+  [
+   1091.4,
+   864.5
+  ],
+  [
+   1133.9,
+   884.3
+  ],
+  [
+   1133.0,
+   884.1
+  ],
+  [
+   186.3,
+   899.0
+  ],
+  [
+   187.9,
+   879.4
+  ],
+  [
+   481.4,
+   844.5
+  ],
+  [
+   304.6,
+   790.4
+  ],
+  [
+   171.8,
+   654.9
+  ],
+  [
+   658.0,
+   794.2
+  ],
+  [
+   353.0,
+   504.1
+  ],
+  [
+   194.2,
+   423.8
+  ],
+  [
+   111.9,
+   499.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  135,
+  528
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a red flyer card at center-right, no clear Learn More button yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2342,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fixation shows Offer Manager button near center; not the Learn More target. Peripheral area unclear.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 605.4,
+   "fy": 587.9,
+   "in_tok": 2395,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze near 'our clients' red-circled area; blurry, no Learn More text visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 1088.4,
+   "fy": 647.3,
+   "in_tok": 2441,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation on flyer area; no Learn More text readable; unexplored lower-left and right regions remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 673.6,
+   "fy": 476.5,
+   "in_tok": 2483,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower-left area blurred; no Learn More visible yet, unexplored regions remain on left and bottom.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 760,
+   "belief_present": 55,
+   "fx": 172.7,
+   "fy": 783.4,
+   "in_tok": 2528,
+   "out_tok": 69
+  },
+  {
+   "observation": "Peripheral view shows no Learn More button; lower-right and bottom areas unexplored",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 820,
+   "belief_present": 35,
+   "fx": 421.1,
+   "fy": 778.9,
+   "in_tok": 2573,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on clients logos; no Learn More text readable; bottom area below circle unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 925.2,
+   "fy": 820.8,
+   "in_tok": 2612,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom area below clients logos unexplored; no Learn More seen yet near gaze.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 982.8,
+   "fy": 872.1,
+   "in_tok": 2653,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red circle near bottom center shows partial link text 'Latest Listing'; Learn More may be below.",
+   "decision": "fixate",
+   "x": 677,
+   "y": 870,
+   "belief_present": 40,
+   "fx": 677.2,
+   "fy": 899.0,
+   "in_tok": 2692,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom edge partially visible; links near bottom cut off, Learn More may lie below.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 880,
+   "belief_present": 55,
+   "fx": 678.6,
+   "fy": 874.3,
+   "in_tok": 2735,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom links cut off; Learn More likely below visible area near bottom row",
+   "decision": "fixate",
+   "x": 640,
+   "y": 880,
+   "belief_present": 55,
+   "fx": 374.4,
+   "fy": 845.0,
+   "in_tok": 2774,
+   "out_tok": 58
+  },
+  {
+   "observation": "Bottom links cut off at screen edge; Learn More may lie just below visible area.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 658.7,
+   "fy": 875.1,
+   "in_tok": 2808,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom row links cut off at edge; Learn More not seen yet, unexplored areas remain around the middle-right.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 760,
+   "belief_present": 40,
+   "fx": 932.4,
+   "fy": 880.9,
+   "in_tok": 2845,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on Fishbowl testimonial; no Learn More visible; unexplored middle-right and upper-left areas remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 683.9,
+   "fy": 723.8,
+   "in_tok": 2893,
+   "out_tok": 83
+  },
+  {
+   "observation": "Bottom row links cut off; Learn More may sit below; unexplored middle-left remains.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 979.8,
+   "fy": 601.0,
+   "in_tok": 2946,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on testimonial; Learn More not seen. Upper-left and middle-right remain unexplored.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 760,
+   "belief_present": 45,
+   "fx": 729.5,
+   "fy": 760.5,
+   "in_tok": 2986,
+   "out_tok": 71
+  },
+  {
+   "observation": "Clients logos visible; no Learn More button seen near current gaze; bottom-right area unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 1070.2,
+   "fy": 746.2,
+   "in_tok": 3033,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom row links cut off; Learn More not seen; bottom-right area still unexplored.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 1002.6,
+   "fy": 833.4,
+   "in_tok": 3077,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom row links cut off; Learn More not yet seen; bottom-right area unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 860,
+   "belief_present": 55,
+   "fx": 1038.1,
+   "fy": 859.4,
+   "in_tok": 3118,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom row links cut off at edge; Learn More still not seen; check bottom-right text area.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 1091.4,
+   "fy": 864.5,
+   "in_tok": 3160,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at bottom-right; red circle shows partial links, no Learn More seen yet; check lower-left edge area.",
+   "decision": "fixate",
+   "x": 1133,
+   "y": 884,
+   "belief_present": 40,
+   "fx": 1133.9,
+   "fy": 884.3,
+   "in_tok": 3202,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom row links cut off at edge; Learn More not seen; check lower-left bottom area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 870,
+   "belief_present": 40,
+   "fx": 1133.0,
+   "fy": 884.1,
+   "in_tok": 3252,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-left red circle shows partial link text cut off at the edge",
+   "decision": "fixate",
+   "x": 186,
+   "y": 880,
+   "belief_present": 60,
+   "fx": 186.3,
+   "fy": 899.0,
+   "in_tok": 3293,
+   "out_tok": 407
+  },
+  {
+   "observation": "Bottom-left edge shows cut-off link text; no Learn More seen yet; bottom-center region partly unchecked.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 187.9,
+   "fy": 879.4,
+   "in_tok": 3325,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom row links cut off; Learn More not yet seen; lower-left area near edge partly unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 481.4,
+   "fy": 844.5,
+   "in_tok": 3375,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows blurred periphery; no Learn More button visible; unexplored area remains around left-middle and upper-left regions.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 304.6,
+   "fy": 790.4,
+   "in_tok": 3420,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on left featured partner area; no Learn More visible; many regions checked already.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 171.8,
+   "fy": 654.9,
+   "in_tok": 3473,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom row links cut off; many regions checked, Learn More still unseen; upper-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 658.0,
+   "fy": 794.2,
+   "in_tok": 3510,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; upper-left blurred hero area and left panel unexplored; no Learn More seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 353.0,
+   "fy": 504.1,
+   "in_tok": 3554,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on left panel text; no Learn More visible, upper-left area remains; green button near left-bottom unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 515,
+   "belief_present": 45,
+   "fx": 194.2,
+   "fy": 423.8,
+   "in_tok": 3600,
+   "out_tok": 74
+  },
+  {
+   "observation": "Green Learn More button is inside the red circle, now sharp and readable",
+   "decision": "found",
+   "x": 135,
+   "y": 528,
+   "belief_present": 95,
+   "fx": 111.9,
+   "fy": 499.2,
+   "in_tok": 3650,
+   "out_tok": 54
+  }
+ ]
+}

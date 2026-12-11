@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "57879f_X-IWiPqTyu",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:50+00:00",
+ "seconds": 21.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   950.0,
+   300.0
+  ],
+  [
+   100.0,
+   620.0
+  ],
+  [
+   75.0,
+   800.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  50,
+  800
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with red sidebars; central text block; no black background visible near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2234,
+   "out_tok": 60
+  },
+  {
+   "observation": "Central text block visible; no black background seen; right side is grey, unexplored.",
+   "decision": "fixate",
+   "x": 950,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2283,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on grey right panel; no black background visible here; left edge has black bars.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 950.0,
+   "fy": 300.0,
+   "in_tok": 2317,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sidebar menu near gaze; black bars at top and bottom of left sidebar, no target text read yet.",
+   "decision": "fixate",
+   "x": 75,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 620.0,
+   "in_tok": 2353,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze near Shop Secure Online black button in sidebar, text legible",
+   "decision": "found",
+   "x": 50,
+   "y": 800,
+   "belief_present": 95,
+   "fx": 75.0,
+   "fy": 800.0,
+   "in_tok": 2398,
+   "out_tok": 56
+  }
+ ]
+}

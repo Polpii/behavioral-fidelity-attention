@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "509783_XbCXTiSw1z",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   254.0,
+   372.0
+  ],
+  [
+   258.0,
+   370.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:48+00:00",
+ "seconds": 4.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   260.0,
+   371.6
+  ],
+  [
+   257.9,
+   370.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  257,
+  368
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on central window pair; right panel looks like Happy Birthday card, needs closer check.",
+   "decision": "fixate",
+   "x": 254,
+   "y": 372,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1355,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right panel in center shows a Happy Birthday card, similar to target; checking it closely",
+   "decision": "fixate",
+   "x": 258,
+   "y": 370,
+   "belief_present": 70,
+   "fx": 260.0,
+   "fy": 371.6,
+   "in_tok": 1409,
+   "out_tok": 67
+  },
+  {
+   "observation": "Happy Birthday card in center right panel looks like target; matching blue border and balloons.",
+   "decision": "found",
+   "x": 257,
+   "y": 368,
+   "belief_present": 90,
+   "fx": 257.9,
+   "fy": 370.3,
+   "in_tok": 1447,
+   "out_tok": 60
+  }
+ ]
+}

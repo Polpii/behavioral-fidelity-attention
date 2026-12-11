@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "815511_QxA6pHlTVN__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de66b5",
+  "patience": 15,
+  "speed": -0.15,
+  "hasty": 0.153,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   470.0,
+   360.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   700.0,
+   400.0
+  ],
+  [
+   240.0,
+   365.0
+  ],
+  [
+   620.0,
+   560.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   120.0,
+   420.0
+  ],
+  [
+   52.0,
+   475.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:25+00:00",
+ "seconds": 19.5,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   440.6,
+   358.2
+  ],
+  [
+   292.5,
+   299.2
+  ],
+  [
+   683.4,
+   385.1
+  ],
+  [
+   199.5,
+   338.1
+  ],
+  [
+   668.9,
+   560.3
+  ],
+  [
+   312.6,
+   513.9
+  ],
+  [
+   78.7,
+   396.0
+  ],
+  [
+   44.5,
+   487.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  475
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on empty dark area; a faint text-like label sits left near a bordered box.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 360,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1971,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows a book card titled 'The Machinery of the Universe'; target reads 'Studies', not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 440.6,
+   "fy": 358.2,
+   "in_tok": 2022,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on 'Space, Time and Gravitation' card; no 'Studies' text visible here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 292.5,
+   "fy": 299.2,
+   "in_tok": 2071,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on empty dark area right of book cards; no Studies text visible nearby",
+   "decision": "fixate",
+   "x": 240,
+   "y": 365,
+   "belief_present": 45,
+   "fx": 683.4,
+   "fy": 385.1,
+   "in_tok": 2114,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Algebra of Logic card; no Studies text visible, other regions blurred.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 199.5,
+   "fy": 338.1,
+   "in_tok": 2150,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on empty dark area bottom right; book cards upper-left searched, nothing matching Studies.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 668.9,
+   "fy": 560.3,
+   "in_tok": 2190,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Research card bottom; faint label reads Research, no Studies visible yet nearby.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 312.6,
+   "fy": 513.9,
+   "in_tok": 2234,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near Principia card; a faint 'Studies' label appears just below it, at lower left",
+   "decision": "fixate",
+   "x": 52,
+   "y": 475,
+   "belief_present": 60,
+   "fx": 78.7,
+   "fy": 396.0,
+   "in_tok": 2276,
+   "out_tok": 69
+  },
+  {
+   "observation": "Studies label sits at lower left, inside red circle near gaze; looks like target match",
+   "decision": "found",
+   "x": 55,
+   "y": 475,
+   "belief_present": 85,
+   "fx": 44.5,
+   "fy": 487.1,
+   "in_tok": 2316,
+   "out_tok": 58
+  }
+ ]
+}

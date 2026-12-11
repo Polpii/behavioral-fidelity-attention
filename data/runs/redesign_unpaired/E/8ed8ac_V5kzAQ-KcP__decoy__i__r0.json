@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   200.0
+  ],
+  [
+   440.0,
+   238.0
+  ],
+  [
+   620.0,
+   420.0
+  ],
+  [
+   760.0,
+   520.0
+  ],
+  [
+   800.0,
+   600.0
+  ],
+  [
+   800.0,
+   603.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:50:11+00:00",
+ "seconds": 15.4,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   403.0,
+   188.3
+  ],
+  [
+   439.9,
+   230.2
+  ],
+  [
+   637.5,
+   387.9
+  ],
+  [
+   756.6,
+   533.0
+  ],
+  [
+   777.4,
+   594.6
+  ],
+  [
+   801.0,
+   601.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  830,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Central white area with blurred layout; no clear target visible in periphery; top has blue band.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1930,
+   "out_tok": 62
+  },
+  {
+   "observation": "Menu items visible near gaze; text 'Win: Toggle' and 'Win: Op...' but target 'Monitor: Off' not seen yet.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 238,
+   "belief_present": 40,
+   "fx": 403.0,
+   "fy": 188.3,
+   "in_tok": 1981,
+   "out_tok": 84
+  },
+  {
+   "observation": "Menu items near gaze show Win: Opacity Down; no Monitor: Off visible yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 439.9,
+   "fy": 230.2,
+   "in_tok": 2041,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows empty white area; menu items seen above but no Monitor: Off yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 637.5,
+   "fy": 387.9,
+   "in_tok": 2083,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows menu items Win: Op... ; a partially visible 'Monito...' item lies just below, near bottom of menu.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 756.6,
+   "fy": 533.0,
+   "in_tok": 2121,
+   "out_tok": 83
+  },
+  {
+   "observation": "Current gaze shows Win: Op... items; 'Monitor: Of...' item partly visible just below, needs closer look",
+   "decision": "fixate",
+   "x": 800,
+   "y": 603,
+   "belief_present": 75,
+   "fx": 777.4,
+   "fy": 594.6,
+   "in_tok": 2175,
+   "out_tok": 78
+  },
+  {
+   "observation": "Monitor: Off text is sharp in the red circle, right at gaze.",
+   "decision": "found",
+   "x": 830,
+   "y": 603,
+   "belief_present": 95,
+   "fx": 801.0,
+   "fy": 601.1,
+   "in_tok": 2224,
+   "out_tok": 209
+  }
+ ]
+}

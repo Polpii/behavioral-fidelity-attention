@@ -1,0 +1,298 @@
+{
+ "agent": "E",
+ "task_id": "c71a6f_0dSsbwBU70__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a021c0",
+  "patience": 17,
+  "speed": -0.026,
+  "hasty": 0.065,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   610.0,
+   250.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   700.0,
+   60.0
+  ],
+  [
+   685.0,
+   22.0
+  ],
+  [
+   684.0,
+   22.0
+  ],
+  [
+   684.0,
+   22.0
+  ],
+  [
+   700.0,
+   18.0
+  ],
+  [
+   660.0,
+   18.0
+  ],
+  [
+   640.0,
+   14.0
+  ],
+  [
+   700.0,
+   20.0
+  ],
+  [
+   700.0,
+   14.0
+  ],
+  [
+   699.0,
+   14.0
+  ],
+  [
+   720.0,
+   12.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:06+00:00",
+ "seconds": 32.5,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   607.1,
+   238.7
+  ],
+  [
+   306.9,
+   102.4
+  ],
+  [
+   763.2,
+   14.4
+  ],
+  [
+   684.4,
+   10.9
+  ],
+  [
+   685.7,
+   25.4
+  ],
+  [
+   684.0,
+   21.5
+  ],
+  [
+   697.7,
+   19.3
+  ],
+  [
+   659.5,
+   14.4
+  ],
+  [
+   640.7,
+   16.9
+  ],
+  [
+   687.0,
+   20.0
+  ],
+  [
+   699.3,
+   14.1
+  ],
+  [
+   699.1,
+   13.9
+  ],
+  [
+   722.7,
+   9.4
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  722,
+  9
+ ],
+ "steps": [
+  {
+   "observation": "Blurred photo with a person and railing; small text near the top of the figure, unreadable here",
+   "decision": "fixate",
+   "x": 610,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1944,
+   "out_tok": 67
+  },
+  {
+   "observation": "Central button reads Watch LIVE; no Search element seen yet in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 607.1,
+   "fy": 238.7,
+   "in_tok": 1995,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top-left shows a profile card with 'rooftop' text; no Search label visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 306.9,
+   "fy": 102.4,
+   "in_tok": 2031,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top bar near gaze shows faint icon at left, no readable Search label yet",
+   "decision": "fixate",
+   "x": 685,
+   "y": 22,
+   "belief_present": 55,
+   "fx": 763.2,
+   "fy": 14.4,
+   "in_tok": 2070,
+   "out_tok": 59
+  },
+  {
+   "observation": "Search icon magnifier visible in top search bar right of gaze, near gaze point",
+   "decision": "fixate",
+   "x": 684,
+   "y": 22,
+   "belief_present": 60,
+   "fx": 684.4,
+   "fy": 10.9,
+   "in_tok": 2105,
+   "out_tok": 60
+  },
+  {
+   "observation": "Magnifier search icon sits in top search bar under gaze; need closer check.",
+   "decision": "fixate",
+   "x": 684,
+   "y": 22,
+   "belief_present": 60,
+   "fx": 685.7,
+   "fy": 25.4,
+   "in_tok": 2141,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top search bar under gaze shows magnifier icon; text 'Search' not yet confirmed clearly.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 18,
+   "belief_present": 60,
+   "fx": 684.0,
+   "fy": 21.5,
+   "in_tok": 2176,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top search bar under gaze shows magnifier icon; label still unconfirmed, need closer look at text.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 18,
+   "belief_present": 60,
+   "fx": 697.7,
+   "fy": 19.3,
+   "in_tok": 2221,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top search bar under gaze shows magnifier icon; label still unconfirmed, need closer look.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 14,
+   "belief_present": 60,
+   "fx": 659.5,
+   "fy": 14.4,
+   "in_tok": 2265,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top search bar near gaze shows magnifier icon; label still unconfirmed, need closer look at text.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 20,
+   "belief_present": 55,
+   "fx": 640.7,
+   "fy": 16.9,
+   "in_tok": 2307,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top search bar shows magnifier icon under gaze; label still unconfirmed, need closer look at text.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 14,
+   "belief_present": 60,
+   "fx": 687.0,
+   "fy": 20.0,
+   "in_tok": 2351,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top search bar under gaze shows magnifier icon; label still unclear after many fixations.",
+   "decision": "fixate",
+   "x": 699,
+   "y": 14,
+   "belief_present": 40,
+   "fx": 699.3,
+   "fy": 14.1,
+   "in_tok": 2395,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top search bar under gaze shows magnifier icon, label still unreadable after many fixations.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 12,
+   "belief_present": 40,
+   "fx": 699.1,
+   "fy": 13.9,
+   "in_tok": 2434,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top search bar magnifier under gaze still unreadable; many fixations spent here already",
+   "decision": "absent",
+   "x": 722,
+   "y": 9,
+   "belief_present": 25,
+   "fx": 722.7,
+   "fy": 9.4,
+   "in_tok": 2474,
+   "out_tok": 65
+  }
+ ]
+}

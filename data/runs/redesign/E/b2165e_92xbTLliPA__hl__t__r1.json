@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   900.0,
+   200.0
+  ],
+  [
+   898.0,
+   88.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   1023.0,
+   389.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   120.0,
+   130.0
+  ],
+  [
+   110.0,
+   62.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:27:24+00:00",
+ "seconds": 16.6,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   914.1,
+   155.4
+  ],
+  [
+   907.5,
+   94.6
+  ],
+  [
+   1023.9,
+   389.5
+  ],
+  [
+   1023.0,
+   388.9
+  ],
+  [
+   246.1,
+   198.8
+  ],
+  [
+   90.3,
+   141.6
+  ],
+  [
+   125.3,
+   47.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery with a bright cross-shaped window frame at centre; no readable text yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1965,
+   "out_tok": 70
+  },
+  {
+   "observation": "Small dark sign with a label near the door at top-right, too blurred to read",
+   "decision": "fixate",
+   "x": 898,
+   "y": 88,
+   "belief_present": 35,
+   "fx": 914.1,
+   "fy": 155.4,
+   "in_tok": 2019,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sign near door at top-right is sharp but reads as a pictogram, not Information text.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 907.5,
+   "fy": 94.6,
+   "in_tok": 2052,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on a dark object at lower right, still blurred; no readable Information label yet.",
+   "decision": "fixate",
+   "x": 1023,
+   "y": 389,
+   "belief_present": 40,
+   "fx": 1023.9,
+   "fy": 389.5,
+   "in_tok": 2091,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on dark lower-right object still blurred; no readable Information label; left side unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1023.0,
+   "fy": 388.9,
+   "in_tok": 2130,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp text at left reads 'and her mother' and 'the' fragments; no Information label yet, left side partly unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 246.1,
+   "fy": 198.8,
+   "in_tok": 2171,
+   "out_tok": 75
+  },
+  {
+   "observation": "Orange-highlighted word at top-left looks like the target label, but still blurred.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 62,
+   "belief_present": 60,
+   "fx": 90.3,
+   "fy": 141.6,
+   "in_tok": 2222,
+   "out_tok": 60
+  },
+  {
+   "observation": "Orange-highlighted word at top-left looks like Information label, currently inside red circle and readable.",
+   "decision": "found",
+   "x": 110,
+   "y": 60,
+   "belief_present": 90,
+   "fx": 125.3,
+   "fy": 47.0,
+   "in_tok": 2258,
+   "out_tok": 63
+  }
+ ]
+}

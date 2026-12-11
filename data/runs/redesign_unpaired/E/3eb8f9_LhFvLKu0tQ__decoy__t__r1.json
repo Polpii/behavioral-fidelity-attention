@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "3eb8f9_LhFvLKu0tQ__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   300.0,
+   175.0
+  ],
+  [
+   420.0,
+   175.0
+  ],
+  [
+   560.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:24+00:00",
+ "seconds": 14.7,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   395.1,
+   324.2
+  ],
+  [
+   216.0,
+   126.3
+  ],
+  [
+   291.8,
+   178.3
+  ],
+  [
+   415.9,
+   194.6
+  ],
+  [
+   556.4,
+   189.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  603,
+  174
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows Roots and Uniform labels with boot images; target LINKS not seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2552,
+   "out_tok": 65
+  },
+  {
+   "observation": "Peripheral text blurred; left column has small labels near gaze, nothing readable as LINKS yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 395.1,
+   "fy": 324.2,
+   "in_tok": 2606,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-left logo and nav bar with HOME and ABOUT; no LINKS visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 175,
+   "belief_present": 60,
+   "fx": 216.0,
+   "fy": 126.3,
+   "in_tok": 2650,
+   "out_tok": 66
+  },
+  {
+   "observation": "Nav bar shows HOME, ABOUT, ARTIC... partially visible; LINKS not seen yet, check right side of nav.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 291.8,
+   "fy": 178.3,
+   "in_tok": 2692,
+   "out_tok": 84
+  },
+  {
+   "observation": "Nav bar visible; METRO and items to the right are blurred, LINKS may be further right.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 175,
+   "belief_present": 45,
+   "fx": 415.9,
+   "fy": 194.6,
+   "in_tok": 2747,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze now on nav bar near METRO EVENTS; LINKS label visible at right, sharp enough to read.",
+   "decision": "found",
+   "x": 603,
+   "y": 174,
+   "belief_present": 92,
+   "fx": 556.4,
+   "fy": 189.0,
+   "in_tok": 2787,
+   "out_tok": 70
+  }
+ ]
+}

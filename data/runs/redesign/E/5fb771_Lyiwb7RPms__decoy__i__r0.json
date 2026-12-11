@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "5fb771_Lyiwb7RPms__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4e7346",
+  "patience": 24,
+  "speed": 0.063,
+  "hasty": 0.025,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   120.0
+  ],
+  [
+   300.0,
+   207.0
+  ],
+  [
+   225.0,
+   208.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:16:04+00:00",
+ "seconds": 12.0,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   384.9,
+   156.0
+  ],
+  [
+   281.7,
+   230.2
+  ],
+  [
+   234.0,
+   212.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  227,
+  208
+ ],
+ "steps": [
+  {
+   "observation": "Center shows article headline; red SPORTS tag likely at top-left area of red band or elsewhere; need to check red bars.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2541,
+   "out_tok": 74
+  },
+  {
+   "observation": "Red nav bar with OPINION and FEATURES visible; SPORTS label partly hidden at left edge of nav.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 207,
+   "belief_present": 60,
+   "fx": 384.9,
+   "fy": 156.0,
+   "in_tok": 2604,
+   "out_tok": 73
+  },
+  {
+   "observation": "Nav bar shows SPORTS label at left, partly visible under gaze area; need closer check.",
+   "decision": "fixate",
+   "x": 225,
+   "y": 208,
+   "belief_present": 60,
+   "fx": 281.7,
+   "fy": 230.2,
+   "in_tok": 2653,
+   "out_tok": 65
+  },
+  {
+   "observation": "SPORTS red nav tab visible under current gaze, label appears to match target text",
+   "decision": "found",
+   "x": 227,
+   "y": 208,
+   "belief_present": 90,
+   "fx": 234.0,
+   "fy": 212.0,
+   "in_tok": 2694,
+   "out_tok": 57
+  }
+ ]
+}

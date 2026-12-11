@@ -1,0 +1,550 @@
+{
+ "agent": "C",
+ "task_id": "f961b1_YWhzaqNdbU",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:41+00:00",
+ "seconds": 180.3,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   420.0,
+   410.0
+  ],
+  [
+   380.0,
+   90.0
+  ],
+  [
+   445.0,
+   125.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   830.0,
+   125.0
+  ],
+  [
+   620.0,
+   700.0
+  ],
+  [
+   240.0,
+   330.0
+  ],
+  [
+   920.0,
+   115.0
+  ],
+  [
+   1080.0,
+   300.0
+  ],
+  [
+   900.0,
+   560.0
+  ],
+  [
+   925.0,
+   600.0
+  ],
+  [
+   920.0,
+   600.0
+  ],
+  [
+   900.0,
+   790.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   600.0,
+   850.0
+  ],
+  [
+   400.0,
+   870.0
+  ],
+  [
+   380.0,
+   890.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1000.0,
+   700.0
+  ],
+  [
+   1000.0,
+   870.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   920.0,
+   880.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   500.0,
+   870.0
+  ],
+  [
+   560.0,
+   640.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   470.0,
+   40.0
+  ],
+  [
+   600.0,
+   40.0
+  ],
+  [
+   780.0,
+   40.0
+  ],
+  [
+   900.0,
+   40.0
+  ],
+  [
+   1000.0,
+   40.0
+  ],
+  [
+   1000.0,
+   500.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1000,
+  500
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on blurred link area; target looks like small red icon with text, not clearly seen yet.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 410,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2432,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Perl reference link; blurred periphery shows header with red icon at top-left",
+   "decision": "fixate",
+   "x": 380,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 420.0,
+   "fy": 410.0,
+   "in_tok": 2486,
+   "out_tok": 68
+  },
+  {
+   "observation": "Red circle at top-left header; red icon near Best Western banner, not clearly identified yet.",
+   "decision": "fixate",
+   "x": 445,
+   "y": 125,
+   "belief_present": 55,
+   "fx": 380.0,
+   "fy": 90.0,
+   "in_tok": 2525,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp area shows Best Western banner; no clear red-icon target yet here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 55,
+   "fx": 445.0,
+   "fy": 125.0,
+   "in_tok": 2565,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current sharp area shows Best Western banner ad; no matching red icon with text here.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 2601,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current sharp area shows Best Western ad; no matching red icon with text here.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 830.0,
+   "fy": 125.0,
+   "in_tok": 2638,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current sharp area shows blurred link list; no red icon with text matching target here.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 620.0,
+   "fy": 700.0,
+   "in_tok": 2673,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at left empty blue background; target is a small red icon with text, unexplored areas remain on right and lower page.",
+   "decision": "fixate",
+   "x": 920,
+   "y": 115,
+   "belief_present": 60,
+   "fx": 240.0,
+   "fy": 330.0,
+   "in_tok": 2708,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on Best Western ad; target red icon with text not seen here; right sidebar unexplored",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 920.0,
+   "fy": 115.0,
+   "in_tok": 2755,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on empty blue background right of page; right sidebar and lower page still unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 1080.0,
+   "fy": 300.0,
+   "in_tok": 2799,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on Register Guy sidebar ad; target red icon with text not matching clearly yet, check Free Contents area.",
+   "decision": "fixate",
+   "x": 925,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 900.0,
+   "fy": 560.0,
+   "in_tok": 2838,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze on Register Guy ad; sidebar Free Contents articlecity icon with red text nearby, unverified",
+   "decision": "fixate",
+   "x": 920,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 925.0,
+   "fy": 600.0,
+   "in_tok": 2889,
+   "out_tok": 78
+  },
+  {
+   "observation": "Sidebar articlecity icon region remains unverified; lower page and right sidebar unchecked",
+   "decision": "fixate",
+   "x": 900,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 920.0,
+   "fy": 600.0,
+   "in_tok": 2938,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on Xero ad; sidebar and lower page still blurred; target small red icon with text unverified",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 790.0,
+   "in_tok": 2979,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Xero ad corner; lower sidebar and lower page still unchecked, bottom-left content area unexamined.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3025,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on Xero ad corner; lower page and bottom-left still unchecked, target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 850,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3077,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on lower list; red-circled area shows link text, no matching red icon yet; bottom-left unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 850.0,
+   "in_tok": 3125,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at lower-left list; bottom-left .htaccess area still blurred and unexamined.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 890,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 870.0,
+   "in_tok": 3174,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze at bottom-left .htaccess heading; target small red icon with text still not seen clearly.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 890.0,
+   "in_tok": 3216,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many areas checked; target red icon with text still unseen; remaining unchecked areas are lower-right and bottom.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 3261,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at right sidebar; remaining unchecked areas lower-right and bottom; target not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 870,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 700.0,
+   "in_tok": 3309,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at lower right ad corner; target red icon with text not seen; lower-right page unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 870.0,
+   "in_tok": 3356,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at right sidebar ad corner; target icon not seen; lower-right and bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 780.0,
+   "in_tok": 3400,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-right and bottom areas remain unchecked; sidebar ad corners seen without target so far.",
+   "decision": "fixate",
+   "x": 920,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 3448,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on Xero ad bottom; red-circled area shows Loved by text, no target icon; page bottom still unclear.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 920.0,
+   "fy": 880.0,
+   "in_tok": 3491,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at bottom Xero ad; lower page area still blurred, target icon not seen; bottom-left checked partly.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 870,
+   "belief_present": 55,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 3543,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at bottom list; many areas checked, target red icon still unseen; top-left header and lower-left remain blurred.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 500.0,
+   "fy": 870.0,
+   "in_tok": 3593,
+   "out_tok": 74
+  },
+  {
+   "observation": "Center sharp area shows MySQL link and list items; no red icon with text matching target.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 560.0,
+   "fy": 640.0,
+   "in_tok": 3643,
+   "out_tok": 61
+  },
+  {
+   "observation": "Many regions checked; target red icon with text unseen; unchecked upper-left header and left blank margin areas remain.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 330.0,
+   "in_tok": 3680,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top CGI logo header; target red icon with text not visible in sharp area; header area partly checked",
+   "decision": "fixate",
+   "x": 600,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 470.0,
+   "fy": 40.0,
+   "in_tok": 3727,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on CGI header; target red icon with text still unseen; top-right header area unchecked.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 40,
+   "belief_present": 55,
+   "fx": 600.0,
+   "fy": 40.0,
+   "in_tok": 3771,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top header near skyline; target red icon with text still unseen; top-right header unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 780.0,
+   "fy": 40.0,
+   "in_tok": 3812,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top header near skyline; red-circled area shows city skyline, no target icon; top-right unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 40.0,
+   "in_tok": 3854,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top-right header; skyline visible, no target icon; remaining unchecked areas are sparse.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 40.0,
+   "in_tok": 3902,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on right sidebar; all major regions checked, no target icon seen; sidebar lower areas partly covered.",
+   "decision": "absent",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 15,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 3948,
+   "out_tok": 72
+  }
+ ]
+}

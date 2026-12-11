@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b840f",
+  "patience": 38,
+  "speed": 0.539,
+  "hasty": 0.474,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   90.0
+  ],
+  [
+   200.0,
+   55.0
+  ],
+  [
+   150.0,
+   52.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:29+00:00",
+ "seconds": 6.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   193.5,
+   153.7
+  ],
+  [
+   198.5,
+   49.8
+  ],
+  [
+   143.5,
+   51.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  143,
+  51
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; yellow region at top, dark noise at bottom.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 90,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1349,
+   "out_tok": 57
+  },
+  {
+   "observation": "Yellow header band at top with text; current gaze shows blurred text area, target likely in yellow header",
+   "decision": "fixate",
+   "x": 200,
+   "y": 55,
+   "belief_present": 60,
+   "fx": 193.5,
+   "fy": 153.7,
+   "in_tok": 1395,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows yellow header with text 'flight searches' partially readable; need confirm full label.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 52,
+   "belief_present": 60,
+   "fx": 198.5,
+   "fy": 49.8,
+   "in_tok": 1436,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on yellow header; text 'Recent flight searches' appears in header at current gaze, seems to match target.",
+   "decision": "found",
+   "x": 143,
+   "y": 51,
+   "belief_present": 85,
+   "fx": 143.5,
+   "fy": 51.3,
+   "in_tok": 1478,
+   "out_tok": 69
+  }
+ ]
+}

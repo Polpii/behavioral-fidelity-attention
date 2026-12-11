@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "a76ed6_MNa9S7qYf0",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:04+00:00",
+ "seconds": 34.6,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   700.0,
+   450.0
+  ],
+  [
+   760.0,
+   458.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  760,
+  458
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with banner, nav tabs, and a face image; no clear FULL COLOR text visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2102,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp view shows 'caring in FULL COLOR' banner; target text likely in this banner, rightward region.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 458,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 450.0,
+   "in_tok": 2102,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Living in FULL COLOR logo; text matches target closely.",
+   "decision": "found",
+   "x": 760,
+   "y": 458,
+   "belief_present": 95,
+   "fx": 760.0,
+   "fy": 458.0,
+   "in_tok": 2102,
+   "out_tok": 57
+  }
+ ]
+}

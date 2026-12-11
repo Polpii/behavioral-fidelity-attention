@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "b66ff3_7fPZHPr-gk",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:31+00:00",
+ "seconds": 21.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   150.0
+  ],
+  [
+   160.0,
+   330.0
+  ],
+  [
+   470.0,
+   340.0
+  ],
+  [
+   1050.0,
+   180.0
+  ],
+  [
+   1050.0,
+   58.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1052,
+  58
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with columns of content; navigation area at top-left unclear, need to inspect.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2229,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred page; search box top-left, header, feature columns; no clear Tutorials label yet",
+   "decision": "fixate",
+   "x": 160,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 150.0,
+   "in_tok": 2281,
+   "out_tok": 69
+  },
+  {
+   "observation": "Feature cards visible; middle card title blurred near center-right, no clear Tutorials label yet",
+   "decision": "fixate",
+   "x": 470,
+   "y": 340,
+   "belief_present": 60,
+   "fx": 160.0,
+   "fy": 330.0,
+   "in_tok": 2321,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows LibreOffice card; no Tutorials label visible; top navigation unseen",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 180,
+   "belief_present": 45,
+   "fx": 470.0,
+   "fy": 340.0,
+   "in_tok": 2362,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right sidebar shows a blurred button labelled TUTORIALS at top, near y=57, above Scripts.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 58,
+   "belief_present": 80,
+   "fx": 1050.0,
+   "fy": 180.0,
+   "in_tok": 2403,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze near Tutorials button in right sidebar, label appears sharp under gaze",
+   "decision": "found",
+   "x": 1052,
+   "y": 58,
+   "belief_present": 95,
+   "fx": 1050.0,
+   "fy": 58.0,
+   "in_tok": 2451,
+   "out_tok": 66
+  }
+ ]
+}

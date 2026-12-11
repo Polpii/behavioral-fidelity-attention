@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "815511_QxA6pHlTVN",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   430.0,
+   380.0
+  ],
+  [
+   330.0,
+   380.0
+  ],
+  [
+   640.0,
+   180.0
+  ],
+  [
+   260.0,
+   370.0
+  ],
+  [
+   100.0,
+   370.0
+  ],
+  [
+   300.0,
+   540.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   230.0,
+   560.0
+  ],
+  [
+   220.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:40:08+00:00",
+ "seconds": 24.7,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   440.7,
+   353.8
+  ],
+  [
+   331.8,
+   381.9
+  ],
+  [
+   643.6,
+   183.0
+  ],
+  [
+   285.2,
+   379.5
+  ],
+  [
+   90.8,
+   327.7
+  ],
+  [
+   336.7,
+   548.3
+  ],
+  [
+   646.0,
+   518.6
+  ],
+  [
+   898.2,
+   387.7
+  ],
+  [
+   979.5,
+   177.5
+  ],
+  [
+   74.1,
+   563.1
+  ],
+  [
+   227.7,
+   595.1
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  227,
+  595
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a small text label near center-left, no clear Studies element yet.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1956,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current fixation shows a book titled The Machinery of the Universe; not Studies. Left book partly visible.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 440.7,
+   "fy": 353.8,
+   "in_tok": 2006,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows book 'Space, Time and Gravitation'; not Studies. Need to check other areas.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 331.8,
+   "fy": 381.9,
+   "in_tok": 2051,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows Drafts book; not Studies. Left edge book labelled partly 'Logic'; check left side.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 370,
+   "belief_present": 55,
+   "fx": 643.6,
+   "fy": 183.0,
+   "in_tok": 2095,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows Algebra of Logic book; not Studies. Other shelves unchecked at left and bottom.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 370,
+   "belief_present": 40,
+   "fx": 285.2,
+   "fy": 379.5,
+   "in_tok": 2142,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows Principia book; not Studies. Lower shelves and bottom area unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 90.8,
+   "fy": 327.7,
+   "in_tok": 2188,
+   "out_tok": 65
+  },
+  {
+   "observation": "Research book sharp at gaze; no Studies label; other shelves unchecked on right side.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 336.7,
+   "fy": 548.3,
+   "in_tok": 2229,
+   "out_tok": 63
+  },
+  {
+   "observation": "Checked most books; no Studies label yet. Right side and bottom-right area unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 646.0,
+   "fy": 518.6,
+   "in_tok": 2268,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right side of screen is empty blue background; no Studies element visible there yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 898.2,
+   "fy": 387.7,
+   "in_tok": 2307,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right side and bottom-right still blank; Studies not seen yet, checking lower-left shelf region.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 979.5,
+   "fy": 177.5,
+   "in_tok": 2341,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-left Homeworks book sharp; Studies label not seen; bottom-left shelf partly checked, Research sharp.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 74.1,
+   "fy": 563.1,
+   "in_tok": 2384,
+   "out_tok": 76
+  },
+  {
+   "observation": "Code book sharp at gaze; no Studies label; bottom row checked, Studies not found.",
+   "decision": "absent",
+   "x": 227,
+   "y": 595,
+   "belief_present": 10,
+   "fx": 227.7,
+   "fy": 595.1,
+   "in_tok": 2436,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "9dd93b_jUUm0F0RE4",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:58+00:00",
+ "seconds": 8.8,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   180.0,
+   180.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  180,
+  180
+ ],
+ "steps": [
+  {
+   "observation": "Blurred white page with a dark header bar and a small image top-left; no clear target yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1799,
+   "out_tok": 62
+  },
+  {
+   "observation": "Target-like Travels thumbnail sits at gaze point, clearly matching image with green label.",
+   "decision": "found",
+   "x": 180,
+   "y": 180,
+   "belief_present": 95,
+   "fx": 180.0,
+   "fy": 180.0,
+   "in_tok": 1799,
+   "out_tok": 62
+  }
+ ]
+}

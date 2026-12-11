@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4e7346",
+  "patience": 24,
+  "speed": 0.063,
+  "hasty": 0.025,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   850.0,
+   230.0
+  ],
+  [
+   820.0,
+   275.0
+  ],
+  [
+   820.0,
+   280.0
+  ],
+  [
+   830.0,
+   268.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:34:17+00:00",
+ "seconds": 13.1,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   840.9,
+   216.6
+  ],
+  [
+   819.1,
+   275.7
+  ],
+  [
+   820.0,
+   280.0
+  ],
+  [
+   829.2,
+   265.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  820,
+  279
+ ],
+ "steps": [
+  {
+   "observation": "Center shows menu text 'Popula', 'Understand', 'Trouble' on white; orange blob top-right is peripheral.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 230,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2278,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on 'Energy Solutions for My Home'; the 'My Business' orange button is just below, unread.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 275,
+   "belief_present": 70,
+   "fx": 840.9,
+   "fy": 216.6,
+   "in_tok": 2343,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on 'Energy Solutions for My Business' button; text partly readable, target label appears here.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 280,
+   "belief_present": 85,
+   "fx": 819.1,
+   "fy": 275.7,
+   "in_tok": 2390,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on 'Energy Solutions for My Business' button; label appears to match target, checking closely.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 268,
+   "belief_present": 85,
+   "fx": 820.0,
+   "fy": 280.0,
+   "in_tok": 2433,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on 'Energy Solutions for My Business' button; label matches target text on orange.",
+   "decision": "found",
+   "x": 820,
+   "y": 279,
+   "belief_present": 92,
+   "fx": 829.2,
+   "fy": 265.8,
+   "in_tok": 2476,
+   "out_tok": 62
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   330.0,
+   60.0
+  ],
+  [
+   60.0,
+   620.0
+  ],
+  [
+   60.0,
+   40.0
+  ],
+  [
+   150.0,
+   50.0
+  ],
+  [
+   200.0,
+   50.0
+  ],
+  [
+   230.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:43:38+00:00",
+ "seconds": 11.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   180.5,
+   154.5
+  ],
+  [
+   369.7,
+   88.1
+  ],
+  [
+   0.0,
+   731.0
+  ],
+  [
+   28.1,
+   56.8
+  ],
+  [
+   139.2,
+   44.9
+  ],
+  [
+   196.2,
+   51.8
+  ],
+  [
+   229.6,
+   51.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  229,
+  51
+ ],
+ "steps": [
+  {
+   "observation": "Central area is blank white; dark jumbled bands at top and bottom, nothing legible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top article text; 'Hawks: Jonathan' visible, no CSN label seen yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 60,
+   "belief_present": 30,
+   "fx": 180.5,
+   "fy": 154.5,
+   "in_tok": 1397,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top-right share icon and red mark; no CSN label visible nearby; article text blurred elsewhere.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 369.7,
+   "fy": 88.1,
+   "in_tok": 1441,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-left corner shows a small icon near red circle; no CSN label seen yet; top-left logo area unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 40,
+   "belief_present": 30,
+   "fx": 0.0,
+   "fy": 731.0,
+   "in_tok": 1485,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at top-left X button; top logo area with colourful blob is unexplored near CSN-like shape",
+   "decision": "fixate",
+   "x": 150,
+   "y": 50,
+   "belief_present": 40,
+   "fx": 28.1,
+   "fy": 56.8,
+   "in_tok": 1535,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near top-left; the NBC-style logo with CSN text sits at top center, partly visible in periphery.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 50,
+   "belief_present": 70,
+   "fx": 139.2,
+   "fy": 44.9,
+   "in_tok": 1579,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze at top-left; CSN logo sits at top center, partly visible; need to verify its text.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 50,
+   "belief_present": 70,
+   "fx": 196.2,
+   "fy": 51.8,
+   "in_tok": 1626,
+   "out_tok": 67
+  },
+  {
+   "observation": "CSN logo sits at top center, gaze near it; label appears to read CSN in sharp view.",
+   "decision": "found",
+   "x": 229,
+   "y": 51,
+   "belief_present": 90,
+   "fx": 229.6,
+   "fy": 51.5,
+   "in_tok": 1669,
+   "out_tok": 63
+  }
+ ]
+}

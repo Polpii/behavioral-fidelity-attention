@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "578bc6",
+  "patience": 26,
+  "speed": 0.279,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   520.0,
+   330.0
+  ],
+  [
+   660.0,
+   320.0
+  ],
+  [
+   430.0,
+   330.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   195.0,
+   340.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:41+00:00",
+ "seconds": 22.8,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   522.7,
+   337.1
+  ],
+  [
+   653.5,
+   328.6
+  ],
+  [
+   415.1,
+   313.6
+  ],
+  [
+   321.3,
+   233.8
+  ],
+  [
+   315.2,
+   319.9
+  ],
+  [
+   190.8,
+   343.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  190,
+  343
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a face with eyes at left and an orange-framed element at right; target not yet confirmed.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 2051,
+   "out_tok": 71
+  },
+  {
+   "observation": "Face with eye and forehead visible in sharp circle, but no DEXTER logo seen yet; orange element at right unclear.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 320,
+   "belief_present": 55,
+   "fx": 522.7,
+   "fy": 337.1,
+   "in_tok": 2111,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows orange-framed Hotel Transylvania poster, not Dexter; face image at left resembles target's face.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 653.5,
+   "fy": 328.6,
+   "in_tok": 2162,
+   "out_tok": 75
+  },
+  {
+   "observation": "Face with bloody forehead resembles target, but DEXTER logo not yet seen; check left thumbnails",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 415.1,
+   "fy": 313.6,
+   "in_tok": 2213,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp circle shows Big Bang Theory cast thumbnail; no DEXTER logo here. Bloody-forehead face panel below still unverified.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 321.3,
+   "fy": 233.8,
+   "in_tok": 2258,
+   "out_tok": 85
+  },
+  {
+   "observation": "Blurred red DEXTER-like logo on blue panel left of bloody-forehead face; verifying.",
+   "decision": "fixate",
+   "x": 195,
+   "y": 340,
+   "belief_present": 70,
+   "fx": 315.2,
+   "fy": 319.9,
+   "in_tok": 2319,
+   "out_tok": 242
+  },
+  {
+   "observation": "Red DEXTER logo in red circle at left, matching target; gaze near it.",
+   "decision": "found",
+   "x": 190,
+   "y": 343,
+   "belief_present": 95,
+   "fx": 190.8,
+   "fy": 343.1,
+   "in_tok": 2363,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "2511d9_8rTBgzRIVi__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   677.0,
+   450.0
+  ],
+  [
+   677.0,
+   400.0
+  ],
+  [
+   735.0,
+   384.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:16:25+00:00",
+ "seconds": 19.6,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   677.0,
+   450.0
+  ],
+  [
+   673.7,
+   392.5
+  ],
+  [
+   736.5,
+   380.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  736,
+  380
+ ],
+ "steps": [
+  {
+   "observation": "Blurred red tram in center near gaze; the circled region looks like the target tram.",
+   "decision": "fixate",
+   "x": 677,
+   "y": 450,
+   "belief_present": 80,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 3291,
+   "out_tok": 60
+  },
+  {
+   "observation": "Red tram with white roof in center; circled area matches target tram, needs close check.",
+   "decision": "fixate",
+   "x": 677,
+   "y": 400,
+   "belief_present": 80,
+   "fx": 677.0,
+   "fy": 450.0,
+   "in_tok": 3340,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red tram with white roof and Buena Vista sign partly visible near center.",
+   "decision": "fixate",
+   "x": 735,
+   "y": 384,
+   "belief_present": 85,
+   "fx": 673.7,
+   "fy": 392.5,
+   "in_tok": 3375,
+   "out_tok": 306
+  },
+  {
+   "observation": "Red tram with Buena Vista sign visible in sharp circle; matches target closely.",
+   "decision": "found",
+   "x": 736,
+   "y": 380,
+   "belief_present": 95,
+   "fx": 736.5,
+   "fy": 380.9,
+   "in_tok": 3409,
+   "out_tok": 60
+  }
+ ]
+}

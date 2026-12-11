@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   271.0,
+   215.0
+  ],
+  [
+   230.0,
+   430.0
+  ],
+  [
+   235.0,
+   160.0
+  ],
+  [
+   223.0,
+   90.0
+  ],
+  [
+   234.0,
+   40.0
+  ],
+  [
+   300.0,
+   20.0
+  ],
+  [
+   440.0,
+   120.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   180.0,
+   628.0
+  ],
+  [
+   150.0,
+   628.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:38:48+00:00",
+ "seconds": 16.7,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   261.6,
+   230.4
+  ],
+  [
+   235.3,
+   468.5
+  ],
+  [
+   223.4,
+   157.0
+  ],
+  [
+   234.3,
+   92.8
+  ],
+  [
+   227.8,
+   42.3
+  ],
+  [
+   303.3,
+   20.9
+  ],
+  [
+   449.2,
+   112.9
+  ],
+  [
+   214.0,
+   629.7
+  ],
+  [
+   181.0,
+   627.3
+  ],
+  [
+   155.0,
+   633.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  140,
+  628
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text reads 'Windows start' and 'Node' near gaze; Language not seen yet.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 215,
+   "belief_present": 50,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1409,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows 'lock in floating' and nearby menu items; no Language yet",
+   "decision": "fixate",
+   "x": 230,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 261.6,
+   "fy": 230.4,
+   "in_tok": 1465,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp text reads 'de line' and 'ge by' here; no Language label yet, check upper menu items.",
+   "decision": "fixate",
+   "x": 235,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 235.3,
+   "fy": 468.5,
+   "in_tok": 1501,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp text here reads 'sound'; no Language label. Upper menu items still unchecked.",
+   "decision": "fixate",
+   "x": 223,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 223.4,
+   "fy": 157.0,
+   "in_tok": 1546,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp text here reads 'ze' near Help; no Language label visible yet.",
+   "decision": "fixate",
+   "x": 234,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 234.3,
+   "fy": 92.8,
+   "in_tok": 1587,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze near Help at top; upper menu area around Help and above still unchecked, Language not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 20,
+   "belief_present": 60,
+   "fx": 227.8,
+   "fy": 42.3,
+   "in_tok": 1623,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows blurred menu; top-right area near gaze unchecked, Help at top left seen, no Language yet.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 303.3,
+   "fy": 20.9,
+   "in_tok": 1667,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze at top-right menu area; blurred items below, no Language label readable yet; lower menu items unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 449.2,
+   "fy": 112.9,
+   "in_tok": 1717,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at lower-left; text near gaze reads 'guage+', likely Language partially visible.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 628,
+   "belief_present": 80,
+   "fx": 214.0,
+   "fy": 629.7,
+   "in_tok": 1764,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows 'anguage' at bottom-left, likely the Language item partially visible; needs closer check.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 628,
+   "belief_present": 80,
+   "fx": 181.0,
+   "fy": 627.3,
+   "in_tok": 1806,
+   "out_tok": 71
+  },
+  {
+   "observation": "Language label visible in red circle at bottom-left, reads Language clearly near gaze.",
+   "decision": "found",
+   "x": 140,
+   "y": 628,
+   "belief_present": 95,
+   "fx": 155.0,
+   "fy": 633.7,
+   "in_tok": 1853,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "5fb771_Lyiwb7RPms__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   520.0,
+   350.0
+  ],
+  [
+   700.0,
+   540.0
+  ],
+  [
+   520.0,
+   300.0
+  ],
+  [
+   700.0,
+   610.0
+  ],
+  [
+   400.0,
+   250.0
+  ],
+  [
+   530.0,
+   208.0
+  ],
+  [
+   600.0,
+   210.0
+  ],
+  [
+   300.0,
+   208.0
+  ],
+  [
+   250.0,
+   208.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:55:14+00:00",
+ "seconds": 31.0,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   545.4,
+   374.6
+  ],
+  [
+   692.7,
+   532.2
+  ],
+  [
+   517.4,
+   316.0
+  ],
+  [
+   719.4,
+   594.2
+  ],
+  [
+   437.8,
+   222.9
+  ],
+  [
+   516.2,
+   210.9
+  ],
+  [
+   593.6,
+   215.1
+  ],
+  [
+   329.1,
+   156.9
+  ],
+  [
+   246.0,
+   214.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  227,
+  208
+ ],
+ "steps": [
+  {
+   "observation": "Sharp circle shows article title 'Capito visits Logan Co...', not 'sports'; check nearby items.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 350,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2534,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp view shows article 'Logan...' with thumbnail; no 'sports' label here yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 545.4,
+   "fy": 374.6,
+   "in_tok": 2594,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows article text 'pawned guilty' blurred; 'News Updates' header at top-left unexamined.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 692.7,
+   "fy": 532.2,
+   "in_tok": 2637,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on News Updates header; no sports label visible here, nearby items checked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 610,
+   "belief_present": 50,
+   "fx": 517.4,
+   "fy": 316.0,
+   "in_tok": 2684,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows 'pleads guilty' headline; no 'sports' label visible; navigation area unexamined.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 719.4,
+   "fy": 594.2,
+   "in_tok": 2720,
+   "out_tok": 70
+  },
+  {
+   "observation": "Nav bar shows OPINION and FEATURES; the sports label may be just right of FEATURES.",
+   "decision": "fixate",
+   "x": 530,
+   "y": 208,
+   "belief_present": 55,
+   "fx": 437.8,
+   "fy": 222.9,
+   "in_tok": 2766,
+   "out_tok": 67
+  },
+  {
+   "observation": "Nav bar shows CALENDAR next to current gaze; sports label not seen yet, left of OPINION unexamined",
+   "decision": "fixate",
+   "x": 600,
+   "y": 210,
+   "belief_present": 50,
+   "fx": 516.2,
+   "fy": 210.9,
+   "in_tok": 2809,
+   "out_tok": 73
+  },
+  {
+   "observation": "Nav bar shows CALENDAR and ENTERTAINMENT; sports label not seen yet, left of OPINION unexamined.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 208,
+   "belief_present": 45,
+   "fx": 593.6,
+   "fy": 215.1,
+   "in_tok": 2858,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze at nav bar left area; OBITS visible, sports label not seen yet, left of OBITS unexamined.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 208,
+   "belief_present": 45,
+   "fx": 329.1,
+   "fy": 156.9,
+   "in_tok": 2913,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on nav bar; SPORTS label appears sharp in the red circle at upper left.",
+   "decision": "found",
+   "x": 227,
+   "y": 208,
+   "belief_present": 92,
+   "fx": 246.0,
+   "fy": 214.0,
+   "in_tok": 2962,
+   "out_tok": 63
+  }
+ ]
+}

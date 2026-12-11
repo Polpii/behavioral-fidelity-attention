@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   700.0,
+   200.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   1040.0,
+   400.0
+  ],
+  [
+   1085.0,
+   430.0
+  ],
+  [
+   890.0,
+   420.0
+  ],
+  [
+   640.0,
+   560.0
+  ],
+  [
+   310.0,
+   330.0
+  ],
+  [
+   180.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:38+00:00",
+ "seconds": 21.0,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   679.3,
+   204.8
+  ],
+  [
+   1031.0,
+   256.0
+  ],
+  [
+   1043.2,
+   404.0
+  ],
+  [
+   1081.5,
+   424.4
+  ],
+  [
+   875.2,
+   426.4
+  ],
+  [
+   617.5,
+   536.1
+  ],
+  [
+   327.9,
+   337.5
+  ],
+  [
+   170.8,
+   337.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  340
+ ],
+ "steps": [
+  {
+   "observation": "Central dark red column; blurred colourful blobs left and right; nothing blue-labelled clear yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1959,
+   "out_tok": 68
+  },
+  {
+   "observation": "Movie poster with cartoon characters at gaze; 'Hotel' text, not dexter label; check other areas",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 679.3,
+   "fy": 204.8,
+   "in_tok": 2016,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on right thumbnail with dark blue screen; label unreadable, need closer check",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1031.0,
+   "fy": 256.0,
+   "in_tok": 2063,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right thumbnail with red circle; small poster text unreadable; need check of lower right card.",
+   "decision": "fixate",
+   "x": 1085,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 1043.2,
+   "fy": 404.0,
+   "in_tok": 2103,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on lower-right poster with small text; not readable as dexter; checking other cards",
+   "decision": "fixate",
+   "x": 890,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1081.5,
+   "fy": 424.4,
+   "in_tok": 2143,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on james bond poster card; label not readable; other cards unchecked, left side blurred.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 875.2,
+   "fy": 426.4,
+   "in_tok": 2181,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Cloud Atlas poster; text unreadable; left blurred blobs unchecked, need closer look.",
+   "decision": "fixate",
+   "x": 310,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 617.5,
+   "fy": 536.1,
+   "in_tok": 2222,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on left blue-background wide banner; sharp area shows blue sky and face, no label visible yet",
+   "decision": "fixate",
+   "x": 180,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 327.9,
+   "fy": 337.5,
+   "in_tok": 2271,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blue-background Dexter banner is sharp in view, with the DEXTER logo and label.",
+   "decision": "found",
+   "x": 200,
+   "y": 340,
+   "belief_present": 92,
+   "fx": 170.8,
+   "fy": 337.7,
+   "in_tok": 2315,
+   "out_tok": 233
+  }
+ ]
+}

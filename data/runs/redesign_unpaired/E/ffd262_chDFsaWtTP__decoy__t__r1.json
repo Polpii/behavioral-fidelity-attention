@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "ffd262_chDFsaWtTP__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   880.0,
+   320.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   628.0,
+   643.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:57+00:00",
+ "seconds": 12.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   294.9,
+   298.2
+  ],
+  [
+   854.2,
+   306.7
+  ],
+  [
+   624.9,
+   600.4
+  ],
+  [
+   631.5,
+   643.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  628,
+  643
+ ],
+ "steps": [
+  {
+   "observation": "Red popup card with 'Severe storms' text near center; target not yet identified.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2351,
+   "out_tok": 59
+  },
+  {
+   "observation": "Nav bar with Lifestyles, Obituaries; no clear Honor for pops visible yet",
+   "decision": "fixate",
+   "x": 880,
+   "y": 320,
+   "belief_present": 45,
+   "fx": 294.9,
+   "fy": 298.2,
+   "in_tok": 2399,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Classifieds, Autos, Special Reports; no Honor for pops visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 854.2,
+   "fy": 306.7,
+   "in_tok": 2441,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on 'Magic touch' list item; 'Honor for Pops' text just below, partly readable.",
+   "decision": "fixate",
+   "x": 628,
+   "y": 643,
+   "belief_present": 70,
+   "fx": 624.9,
+   "fy": 600.4,
+   "in_tok": 2486,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows 'Honor for Pops' text clearly in the list below Magic touch.",
+   "decision": "found",
+   "x": 628,
+   "y": 643,
+   "belief_present": 95,
+   "fx": 631.5,
+   "fy": 643.8,
+   "in_tok": 2531,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "72cfd2_AX5CV1bwsW",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:27+00:00",
+ "seconds": 14.2,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   150.0,
+   215.0
+  ],
+  [
+   150.0,
+   324.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen with thumbnails; target has red cartoon character icon, not visible yet near gaze.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 215,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1801,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Tutitu TV tile; target Appu Series red-cover thumbnail visible below at left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 324,
+   "belief_present": 70,
+   "fx": 150.0,
+   "fy": 215.0,
+   "in_tok": 1801,
+   "out_tok": 70
+  },
+  {
+   "observation": "Target Appu Series thumbnail is visible in sharp view at gaze point, matching exactly.",
+   "decision": "found",
+   "x": 150,
+   "y": 324,
+   "belief_present": 97,
+   "fx": 150.0,
+   "fy": 324.0,
+   "in_tok": 1801,
+   "out_tok": 64
+  }
+ ]
+}

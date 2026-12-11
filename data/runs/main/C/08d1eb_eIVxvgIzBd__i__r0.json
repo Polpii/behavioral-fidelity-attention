@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "08d1eb_eIVxvgIzBd",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:23+00:00",
+ "seconds": 12.6,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   593.0,
+   390.0
+  ],
+  [
+   1020.0,
+   318.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1020,
+  318
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue buttons and grey bars; center region unclear, no readable Disconnect label yet.",
+   "decision": "fixate",
+   "x": 593,
+   "y": 390,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1849,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred blue buttons; center sharp shows plain blue bar, no readable label yet.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 318,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 390.0,
+   "in_tok": 1905,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Disconnect button in red circle, label appears sharp and matches target.",
+   "decision": "found",
+   "x": 1020,
+   "y": 318,
+   "belief_present": 95,
+   "fx": 1020.0,
+   "fy": 318.0,
+   "in_tok": 1946,
+   "out_tok": 60
+  }
+ ]
+}

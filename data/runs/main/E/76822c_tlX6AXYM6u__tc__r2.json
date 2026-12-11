@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   150.0
+  ],
+  [
+   300.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:41:13+00:00",
+ "seconds": 6.2,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   287.5,
+   144.0
+  ],
+  [
+   277.3,
+   334.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  262,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred horizontal lines; no readable text yet, check upper-left content.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1596,
+   "out_tok": 63
+  },
+  {
+   "observation": "Upper-left toggles visible; no '25 minutes' label readable yet; lower area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 287.5,
+   "fy": 144.0,
+   "in_tok": 1648,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows '25 minutes' label in sharp focus under Work Interval field.",
+   "decision": "found",
+   "x": 262,
+   "y": 324,
+   "belief_present": 95,
+   "fx": 277.3,
+   "fy": 334.3,
+   "in_tok": 1691,
+   "out_tok": 61
+  }
+ ]
+}

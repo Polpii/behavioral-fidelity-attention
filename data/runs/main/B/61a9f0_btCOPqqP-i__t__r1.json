@@ -1,0 +1,445 @@
+{
+ "agent": "B",
+ "task_id": "61a9f0_btCOPqqP-i",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:04+00:00",
+ "seconds": 105.6,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   405.0,
+   192.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   405.0,
+   192.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   280.0,
+   110.0
+  ],
+  [
+   600.0,
+   200.0
+  ],
+  [
+   575.0,
+   100.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   405.0,
+   192.0
+  ],
+  [
+   300.0,
+   80.0
+  ],
+  [
+   485.0,
+   80.0
+  ],
+  [
+   575.0,
+   82.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   200.0,
+   473.0
+  ],
+  [
+   200.0,
+   515.0
+  ],
+  [
+   300.0,
+   515.0
+  ],
+  [
+   200.0,
+   473.0
+  ],
+  [
+   200.0,
+   515.0
+  ],
+  [
+   180.0,
+   492.0
+  ],
+  [
+   60.0,
+   492.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  40,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Blurred document-like screen; gaze on Ali Childrens row, no Opacity label visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1717,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred UI; green underlined text near (405,191) may be Opacity label, needs checking.",
+   "decision": "fixate",
+   "x": 405,
+   "y": 192,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1717,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred UI with a color picker on left; sharp area shows Order ID and table headers, no Opacity visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 405.0,
+   "fy": 192.0,
+   "in_tok": 1717,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred PDF viewer with color picker; toolbar icons nearby, no clear Opacity label visible.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 120.0,
+   "in_tok": 1717,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred UI with currency values and bonus orders; no clear Opacity label near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 640.0,
+   "fy": 300.0,
+   "in_tok": 1717,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred UI; green highlighted text near top-right of gaze, possibly Opacity label at ~405,192.",
+   "decision": "fixate",
+   "x": 405,
+   "y": 192,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1717,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blurred UI with a colour picker on left; sharp text near gaze reads Order ID, not Opacity.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 405.0,
+   "fy": 192.0,
+   "in_tok": 1717,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred colour picker panel; no readable Opacity label near gaze yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 330.0,
+   "in_tok": 1717,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred UI with price rows and bonus orders; no clear Opacity label near gaze.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 640.0,
+   "fy": 300.0,
+   "in_tok": 1717,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred table and color picker; no clear Opacity label near gaze yet.",
+   "decision": "fixate",
+   "x": 280,
+   "y": 110,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 200.0,
+   "in_tok": 1717,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred toolbar and color picker; no clearly readable Opacity label near gaze.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 280.0,
+   "fy": 110.0,
+   "in_tok": 1717,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp area shows Order Date, Order Amount, dollar values; no Opacity label visible here.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 200.0,
+   "in_tok": 1717,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred toolbar and document; no readable Opacity label near gaze; color panel left.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 575.0,
+   "fy": 100.0,
+   "in_tok": 1717,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred UI with color picker; no readable Opacity label near gaze yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 1717,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred UI; green-underlined label near top right of dialog, possibly Opacity, needs check",
+   "decision": "fixate",
+   "x": 405,
+   "y": 192,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1717,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred UI; sharp area shows Order ID and table headers, no Opacity label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 80,
+   "belief_present": 40,
+   "fx": 405.0,
+   "fy": 192.0,
+   "in_tok": 1717,
+   "out_tok": 67
+  },
+  {
+   "observation": "Toolbar icons near gaze; no Opacity label visible yet, blurred periphery on right.",
+   "decision": "fixate",
+   "x": 485,
+   "y": 80,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 80.0,
+   "in_tok": 1717,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred toolbar icons near gaze; no legible Opacity label visible yet.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 82,
+   "belief_present": 50,
+   "fx": 485.0,
+   "fy": 80.0,
+   "in_tok": 1717,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred toolbar icons near gaze; no readable Opacity label visible; blurred left panel may hold it.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 575.0,
+   "fy": 82.0,
+   "in_tok": 1717,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred colour picker dominates; no readable Opacity label near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 1717,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred color picker panel; sliders visible but no sharp Opacity label near gaze.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 473,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 1717,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp area shows a slider with thumb; no readable Opacity label here yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 515,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 473.0,
+   "in_tok": 1717,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred color picker and slider rows; the sharp area shows no Opacity label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 515,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 515.0,
+   "in_tok": 1717,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred color picker panel with sliders; no readable Opacity label near gaze yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 473,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 515.0,
+   "in_tok": 1717,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp area shows a slider with a thumb; label unreadable, likely a different control.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 515,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 473.0,
+   "in_tok": 1717,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred panel with color picker; slider rows near gaze, label at left unclear.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 492,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 515.0,
+   "in_tok": 1717,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp label at gaze reads Opacity? Small text near left slider row; need closer check.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 492,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 492.0,
+   "in_tok": 1717,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze near Opacity label in sharp circle; label reads Opacity at left.",
+   "decision": "found",
+   "x": 40,
+   "y": 492,
+   "belief_present": 95,
+   "fx": 60.0,
+   "fy": 492.0,
+   "in_tok": 1717,
+   "out_tok": 59
+  }
+ ]
+}

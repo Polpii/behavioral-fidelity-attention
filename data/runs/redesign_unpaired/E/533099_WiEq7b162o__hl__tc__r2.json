@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "533099_WiEq7b162o__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   245.0,
+   40.0
+  ],
+  [
+   200.0,
+   20.0
+  ],
+  [
+   140.0,
+   49.0
+  ],
+  [
+   110.0,
+   49.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:15+00:00",
+ "seconds": 8.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   245.2,
+   97.3
+  ],
+  [
+   248.1,
+   42.2
+  ],
+  [
+   198.0,
+   22.3
+  ],
+  [
+   144.1,
+   59.7
+  ],
+  [
+   101.5,
+   54.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  101,
+  54
+ ],
+ "steps": [
+  {
+   "observation": "Central area blank white; blurred textures at top and bottom, no clear blue visible.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1328,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top region shows blue-grey bar near gaze, text unreadable; need closer look at blue elements",
+   "decision": "fixate",
+   "x": 245,
+   "y": 40,
+   "belief_present": 55,
+   "fx": 245.2,
+   "fy": 97.3,
+   "in_tok": 1378,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top bar with small icons near gaze; blue-grey band, text unreadable; other areas blank or blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 20,
+   "belief_present": 45,
+   "fx": 248.1,
+   "fy": 42.2,
+   "in_tok": 1420,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze near top toolbar with icons; blue-grey bar below shows 'Options' text partly visible at left, need closer look at its label.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 49,
+   "belief_present": 45,
+   "fx": 198.0,
+   "fy": 22.3,
+   "in_tok": 1466,
+   "out_tok": 84
+  },
+  {
+   "observation": "Current gaze shows 'Printer Options' label in blue-grey bar at top; text readable but not confirmed blue background element.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 49,
+   "belief_present": 70,
+   "fx": 144.1,
+   "fy": 59.7,
+   "in_tok": 1521,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows 'Printer Options' label on blue-grey bar, but the target needs blue background confirmed; partly readable.",
+   "decision": "found",
+   "x": 101,
+   "y": 54,
+   "belief_present": 80,
+   "fx": 101.5,
+   "fy": 54.6,
+   "in_tok": 1572,
+   "out_tok": 80
+  }
+ ]
+}

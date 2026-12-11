@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "d1e801_0UMQcXvVSD",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:32+00:00",
+ "seconds": 31.7,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   480.0,
+   600.0
+  ],
+  [
+   760.0,
+   640.0
+  ],
+  [
+   850.0,
+   500.0
+  ],
+  [
+   850.0,
+   300.0
+  ],
+  [
+   850.0,
+   650.0
+  ],
+  [
+   250.0,
+   780.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  228,
+  719
+ ],
+ "steps": [
+  {
+   "observation": "Central sharp view shows a spaceship game image; no BMW text visible here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2256,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on blank white area left; no BMW text visible, only blurred shapes around.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2304,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp view shows motorcycle ad with Mahindra text; no BMW text visible yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 480.0,
+   "fy": 600.0,
+   "in_tok": 2342,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current sharp view shows blank area near right column; no BMW text visible, periphery blurred.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 760.0,
+   "fy": 640.0,
+   "in_tok": 2384,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right column shows phone thumbnails; current sharp view shows phone image, no BMW text visible.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 850.0,
+   "fy": 500.0,
+   "in_tok": 2424,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows phone thumbnail; no BMW text visible, rest of page blurred.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 850.0,
+   "fy": 300.0,
+   "in_tok": 2466,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp view shows phone image in right column; no BMW text visible; left and bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 850.0,
+   "fy": 650.0,
+   "in_tok": 2507,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp view shows list with BMW at top of red circle, matching target text.",
+   "decision": "found",
+   "x": 228,
+   "y": 719,
+   "belief_present": 92,
+   "fx": 250.0,
+   "fy": 780.0,
+   "in_tok": 2552,
+   "out_tok": 56
+  }
+ ]
+}

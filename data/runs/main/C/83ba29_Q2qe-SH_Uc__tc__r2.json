@@ -1,0 +1,250 @@
+{
+ "agent": "C",
+ "task_id": "83ba29_Q2qe-SH_Uc",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:48:47+00:00",
+ "seconds": 74.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   290.0,
+   300.0
+  ],
+  [
+   290.0,
+   540.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1000.0,
+   360.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1000.0,
+   660.0
+  ],
+  [
+   640.0,
+   780.0
+  ],
+  [
+   330.0,
+   800.0
+  ],
+  [
+   120.0,
+   850.0
+  ],
+  [
+   100.0,
+   60.0
+  ],
+  [
+   100.0,
+   60.0
+  ],
+  [
+   1300.0,
+   100.0
+  ],
+  [
+   1000.0,
+   899.0
+  ],
+  [
+   1200.0,
+   820.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1200,
+  820
+ ],
+ "steps": [
+  {
+   "observation": "Blurred login page; center shows 'Password or Email?' text, no clear target yet.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2536,
+   "out_tok": 62
+  },
+  {
+   "observation": "Login page visible; Email field sharp here, no target text seen yet.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 290.0,
+   "fy": 300.0,
+   "in_tok": 2587,
+   "out_tok": 56
+  },
+  {
+   "observation": "Login page; Log In button sharp here, no target text seen; check other areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 290.0,
+   "fy": 540.0,
+   "in_tok": 2619,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on empty blurred area top-right; no target visible; social login buttons blurred on right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 360,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 2654,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Facebook button, sharp text reads Continue with Facebook; not target.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 360.0,
+   "in_tok": 2696,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Continue with Apple button; sharp text not target. Remaining unchecked areas: footer, bottom, lower-left.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 2736,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on blurred footer text; terms paragraph, no target seen yet; check bottom-left.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 660.0,
+   "in_tok": 2791,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on blurred footer terms text; bottom-left region still unchecked, no target seen.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 640.0,
+   "fy": 780.0,
+   "in_tok": 2834,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-left corner is blurred empty white space; no target visible there yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 850,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 800.0,
+   "in_tok": 2875,
+   "out_tok": 59
+  },
+  {
+   "observation": "Bottom-left corner checked; blurred white space, no target. Top-left logo area still unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 850.0,
+   "in_tok": 2910,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-left corner shows Wix logo with red circle; logo area unchecked, no target text seen yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 60.0,
+   "in_tok": 2953,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-right and far-right regions remain unchecked; logo area showed no target text.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 60.0,
+   "in_tok": 2997,
+   "out_tok": 233
+  },
+  {
+   "observation": "Gaze at top-right corner; area is blurred empty white space, no target visible.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 900,
+   "belief_present": 25,
+   "fx": 1300.0,
+   "fy": 100.0,
+   "in_tok": 3034,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom-right corner area is blurred and unchecked; no target seen so far.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 820,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 899.0,
+   "in_tok": 3071,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom-right area blurred and empty near gaze; most regions checked, no target text seen.",
+   "decision": "absent",
+   "x": 1200,
+   "y": 820,
+   "belief_present": 15,
+   "fx": 1200.0,
+   "fy": 820.0,
+   "in_tok": 3108,
+   "out_tok": 64
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "ede16b_mJ6-_VL9MQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:46:37+00:00",
+ "seconds": 22.4,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   1190.0,
+   230.0
+  ],
+  [
+   1000.0,
+   165.0
+  ],
+  [
+   350.0,
+   240.0
+  ],
+  [
+   1050.0,
+   600.0
+  ],
+  [
+   1150.0,
+   703.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1150,
+  703
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on news card with Modi image; text too blurred to read; the target label not visible here.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2438,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on PROPERTY button area; nearby social icons; target label not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 165,
+   "belief_present": 45,
+   "fx": 1190.0,
+   "fy": 230.0,
+   "in_tok": 2491,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at language dropdown; nearby text blurred; no NEWS18 PICKS label visible yet.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 165.0,
+   "in_tok": 2531,
+   "out_tok": 70
+  },
+  {
+   "observation": "Nav bar near gaze shows Nation, Cricket, Movies; no NEWS18 PICKS label clear yet.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 350.0,
+   "fy": 240.0,
+   "in_tok": 2577,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on center between cards; right sidebar shows faint red NEWS18 PICKS heading lower right.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 703,
+   "belief_present": 70,
+   "fx": 1050.0,
+   "fy": 600.0,
+   "in_tok": 2629,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red-circled NEWS18 PICKS label is sharp under current gaze, matching target text.",
+   "decision": "found",
+   "x": 1150,
+   "y": 703,
+   "belief_present": 97,
+   "fx": 1150.0,
+   "fy": 703.0,
+   "in_tok": 2676,
+   "out_tok": 64
+  }
+ ]
+}

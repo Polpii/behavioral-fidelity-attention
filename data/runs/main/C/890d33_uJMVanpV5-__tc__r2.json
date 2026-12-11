@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "890d33_uJMVanpV5-",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:57+00:00",
+ "seconds": 7.0,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   300.0,
+   87.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  285,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; a blue button row at top and a list of files; no clear target yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1372,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred UI with blue buttons at top; the blue-background Remove button may be near top row.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 87,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 60.0,
+   "in_tok": 1422,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red circle sits on the Remove button; label reads Remove on blue background, looks like target.",
+   "decision": "found",
+   "x": 285,
+   "y": 87,
+   "belief_present": 92,
+   "fx": 300.0,
+   "fy": 87.0,
+   "in_tok": 1462,
+   "out_tok": 61
+  }
+ ]
+}

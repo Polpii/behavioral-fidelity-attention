@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "ba9a37",
+  "patience": 30,
+  "speed": -0.147,
+  "hasty": 0.464,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   900.0,
+   300.0
+  ],
+  [
+   1040.0,
+   160.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   600.0,
+   320.0
+  ],
+  [
+   500.0,
+   250.0
+  ],
+  [
+   430.0,
+   170.0
+  ],
+  [
+   530.0,
+   170.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:31:47+00:00",
+ "seconds": 20.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   938.2,
+   373.7
+  ],
+  [
+   1043.2,
+   192.1
+  ],
+  [
+   677.5,
+   281.4
+  ],
+  [
+   602.2,
+   324.0
+  ],
+  [
+   502.2,
+   251.2
+  ],
+  [
+   429.4,
+   162.5
+  ],
+  [
+   529.6,
+   169.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  570,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text nearby reads sentences about rooms and beers; no Reviews label visible yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2357,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right side shows social icons and a BBspx-like button; no readable Reviews label near gaze.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 938.2,
+   "fy": 373.7,
+   "in_tok": 2412,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows search box area; no Reviews label visible; blue background regions top-left.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 1043.2,
+   "fy": 192.1,
+   "in_tok": 2454,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows blue bar with partial text 'res.' nearby; unclear label, not yet confirmed as Reviews.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 320,
+   "belief_present": 45,
+   "fx": 677.5,
+   "fy": 281.4,
+   "in_tok": 2493,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blue bar at top shows partial text; no clear Reviews label yet, need check the blue bar left.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 250,
+   "belief_present": 55,
+   "fx": 602.2,
+   "fy": 324.0,
+   "in_tok": 2545,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue bar at top-left shows partial text 'ives |' near gaze; need to check its left part.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 170,
+   "belief_present": 55,
+   "fx": 502.2,
+   "fy": 251.2,
+   "in_tok": 2588,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue nav bar shows Shop, Archives, and a partly hidden label after the divider; check it.",
+   "decision": "fixate",
+   "x": 530,
+   "y": 170,
+   "belief_present": 55,
+   "fx": 429.4,
+   "fy": 162.5,
+   "in_tok": 2630,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Reviews label in nav bar, sharp and readable now",
+   "decision": "found",
+   "x": 570,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 529.6,
+   "fy": 169.0,
+   "in_tok": 2673,
+   "out_tok": 62
+  }
+ ]
+}

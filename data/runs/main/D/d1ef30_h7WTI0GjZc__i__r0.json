@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "d1ef30_h7WTI0GjZc",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:13:32+00:00",
+ "seconds": 7.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   140.0,
+   358.0
+  ],
+  [
+   100.0,
+   358.0
+  ],
+  [
+   60.0,
+   358.0
+  ],
+  [
+   120.0,
+   358.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  120,
+  358
+ ],
+ "steps": [
+  {
+   "observation": "Gaze center shows blurred dialog; faint phone-like text near left at 1212 partially visible",
+   "decision": "fixate",
+   "x": 140,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1254,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze shows faint phone-number-like text in input field at left; likely the target, needs confirmation.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 358,
+   "belief_present": 70,
+   "fx": 140.0,
+   "fy": 358.0,
+   "in_tok": 1309,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on faint phone number in input field; text matches target pattern but needs confirmation",
+   "decision": "fixate",
+   "x": 60,
+   "y": 358,
+   "belief_present": 80,
+   "fx": 100.0,
+   "fy": 358.0,
+   "in_tok": 1352,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on input field placeholder phone number; faint gray text resembling target, still unconfirmed",
+   "decision": "fixate",
+   "x": 120,
+   "y": 358,
+   "belief_present": 70,
+   "fx": 60.0,
+   "fy": 358.0,
+   "in_tok": 1390,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on gray phone placeholder in input field; matches target text but still unclear",
+   "decision": "found",
+   "x": 120,
+   "y": 358,
+   "belief_present": 80,
+   "fx": 120.0,
+   "fy": 358.0,
+   "in_tok": 1432,
+   "out_tok": 58
+  }
+ ]
+}

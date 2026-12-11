@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3d437e",
+  "patience": 26,
+  "speed": -0.239,
+  "hasty": 0.062,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   420.0,
+   170.0
+  ],
+  [
+   580.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:41+00:00",
+ "seconds": 9.7,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   287.7,
+   150.1
+  ],
+  [
+   426.8,
+   180.5
+  ],
+  [
+   580.1,
+   171.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Center shows blurred text lines; no Reviews label visible yet; blue regions at top and left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2344,
+   "out_tok": 65
+  },
+  {
+   "observation": "Nav bar with BBlog and BBshop on blue; Reviews not visible yet, check right of nav bar.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 287.7,
+   "fy": 150.1,
+   "in_tok": 2398,
+   "out_tok": 71
+  },
+  {
+   "observation": "Nav bar shows BBlog, BBshop, Archives; Reviews likely right of Archives on orange blur",
+   "decision": "fixate",
+   "x": 580,
+   "y": 175,
+   "belief_present": 60,
+   "fx": 426.8,
+   "fy": 180.5,
+   "in_tok": 2445,
+   "out_tok": 76
+  },
+  {
+   "observation": "Reviews label is visible inside the red circle on the nav bar, highlighted orange.",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 97,
+   "fx": 580.1,
+   "fy": 171.1,
+   "in_tok": 2492,
+   "out_tok": 60
+  }
+ ]
+}

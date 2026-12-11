@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "a42ac8_ZzkWbzSmwj__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   200.0
+  ],
+  [
+   330.0,
+   520.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   150.0,
+   100.0
+  ],
+  [
+   110.0,
+   50.0
+  ],
+  [
+   40.0,
+   46.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:51:45+00:00",
+ "seconds": 14.7,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   614.5,
+   178.7
+  ],
+  [
+   379.2,
+   416.4
+  ],
+  [
+   154.8,
+   188.2
+  ],
+  [
+   153.2,
+   80.5
+  ],
+  [
+   115.5,
+   46.6
+  ],
+  [
+   36.3,
+   36.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a District Market thumbnail; target is a small 'File' label, not seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1942,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Downloads folder icon; no File label visible nearby, peripheral icons blurred",
+   "decision": "fixate",
+   "x": 330,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 614.5,
+   "fy": 178.7,
+   "in_tok": 1996,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Bangkok Street thumbnail; no File label visible, peripheral icons blurred",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 30,
+   "fx": 379.2,
+   "fy": 416.4,
+   "in_tok": 2038,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Cloud Drive sidebar; target 'File' not seen yet, check top area.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 154.8,
+   "fy": 188.2,
+   "in_tok": 2081,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-left menu area shows Home and Share tabs; a File menu label may be near top-left.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 50,
+   "belief_present": 45,
+   "fx": 153.2,
+   "fy": 80.5,
+   "in_tok": 2123,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-left ribbon shows File tab at left edge, partly blurred; gaze near Home tab.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 46,
+   "belief_present": 60,
+   "fx": 115.5,
+   "fy": 46.6,
+   "in_tok": 2163,
+   "out_tok": 67
+  },
+  {
+   "observation": "File tab is visible at top-left, blue highlighted, matching target label; gaze is near it.",
+   "decision": "found",
+   "x": 37,
+   "y": 48,
+   "belief_present": 92,
+   "fx": 36.3,
+   "fy": 36.0,
+   "in_tok": 2206,
+   "out_tok": 67
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7f761a",
+  "patience": 36,
+  "speed": 0.414,
+  "hasty": 0.173,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   120.0
+  ],
+  [
+   450.0,
+   400.0
+  ],
+  [
+   430.0,
+   480.0
+  ],
+  [
+   431.0,
+   330.0
+  ],
+  [
+   426.0,
+   250.0
+  ],
+  [
+   600.0,
+   400.0
+  ],
+  [
+   760.0,
+   420.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   780.0,
+   260.0
+  ],
+  [
+   600.0,
+   450.0
+  ],
+  [
+   500.0,
+   520.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   300.0,
+   445.0
+  ],
+  [
+   300.0,
+   388.0
+  ],
+  [
+   268.0,
+   324.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:11+00:00",
+ "seconds": 25.9,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   253.4,
+   139.4
+  ],
+  [
+   429.0,
+   392.9
+  ],
+  [
+   431.3,
+   489.2
+  ],
+  [
+   426.2,
+   333.6
+  ],
+  [
+   441.6,
+   259.2
+  ],
+  [
+   622.2,
+   412.8
+  ],
+  [
+   741.6,
+   422.8
+  ],
+  [
+   604.6,
+   296.5
+  ],
+  [
+   780.9,
+   271.0
+  ],
+  [
+   582.5,
+   416.4
+  ],
+  [
+   483.8,
+   528.5
+  ],
+  [
+   295.2,
+   528.9
+  ],
+  [
+   300.8,
+   450.0
+  ],
+  [
+   299.5,
+   383.8
+  ],
+  [
+   270.0,
+   324.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  270,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows only layout; center region has horizontal lines, no readable text yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1607,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows Dark Theme and Daily Notification toggles; no 25 minutes label visible yet.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 253.4,
+   "fy": 139.4,
+   "in_tok": 1660,
+   "out_tok": 69
+  },
+  {
+   "observation": "Center shows horizontal lines, likely list rows; no readable text yet. Checking lower area.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 429.0,
+   "fy": 392.9,
+   "in_tok": 1705,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current center shows list rows with no readable text; lower rows still unchecked.",
+   "decision": "fixate",
+   "x": 431,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 431.3,
+   "fy": 489.2,
+   "in_tok": 1746,
+   "out_tok": 58
+  },
+  {
+   "observation": "Center shows list rows still unreadable; upper list rows near top unchecked.",
+   "decision": "fixate",
+   "x": 426,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 426.2,
+   "fy": 333.6,
+   "in_tok": 1780,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current center shows list rows still unreadable; lower rows near bottom unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 441.6,
+   "fy": 259.2,
+   "in_tok": 1815,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current center shows list rows with no readable text; right side unchecked, fixating empty region.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 622.2,
+   "fy": 412.8,
+   "in_tok": 1852,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows empty list area near dropdown; no readable text yet, right side unchecked",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 741.6,
+   "fy": 422.8,
+   "in_tok": 1890,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows empty list row area; no readable text, upper-right region unchecked.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 260,
+   "belief_present": 55,
+   "fx": 604.6,
+   "fy": 296.5,
+   "in_tok": 1930,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on spinner buttons; row labels unreadable in periphery; lower rows unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 780.9,
+   "fy": 271.0,
+   "in_tok": 1968,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on empty list area; lower rows and bottom-right still unchecked, no readable text yet.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 582.5,
+   "fy": 416.4,
+   "in_tok": 2011,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on empty list row; bottom area and lower-left rows still unchecked, no label read.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 483.8,
+   "fy": 528.5,
+   "in_tok": 2054,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on list row near bottom; 11 intervals visible, no 25 minutes label yet; check the row above with minutes label.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 445,
+   "belief_present": 45,
+   "fx": 295.2,
+   "fy": 528.9,
+   "in_tok": 2096,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze near 15 minutes row; 25 minutes label not seen, check the row with 2 minutes above.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 388,
+   "belief_present": 60,
+   "fx": 300.8,
+   "fy": 450.0,
+   "in_tok": 2149,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange-highlighted row near y=324 may read 25 minutes; needs a closer look.",
+   "decision": "fixate",
+   "x": 268,
+   "y": 324,
+   "belief_present": 70,
+   "fx": 299.5,
+   "fy": 383.8,
+   "in_tok": 2196,
+   "out_tok": 192
+  },
+  {
+   "observation": "Gaze is on the orange-highlighted Work Interval field, which reads 25 minutes, matching target.",
+   "decision": "found",
+   "x": 270,
+   "y": 324,
+   "belief_present": 90,
+   "fx": 270.0,
+   "fy": 324.3,
+   "in_tok": 2236,
+   "out_tok": 67
+  }
+ ]
+}

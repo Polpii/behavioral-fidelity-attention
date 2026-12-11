@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "11f8c6_5BgLs72ZP___decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   180.0,
+   420.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1090.0,
+   200.0
+  ],
+  [
+   1040.0,
+   470.0
+  ],
+  [
+   1066.0,
+   495.0
+  ],
+  [
+   1066.0,
+   494.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:30+00:00",
+ "seconds": 18.5,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   365.9,
+   183.6
+  ],
+  [
+   207.5,
+   454.9
+  ],
+  [
+   995.0,
+   542.4
+  ],
+  [
+   1146.5,
+   265.2
+  ],
+  [
+   1049.9,
+   476.5
+  ],
+  [
+   1069.2,
+   496.3
+  ],
+  [
+   1065.5,
+   493.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  503
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows a lip-print graphic; no readable Undo label seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1996,
+   "out_tok": 60
+  },
+  {
+   "observation": "Left area shows grey textured blobs; orange and green patches; no readable Undo label yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 365.9,
+   "fy": 183.6,
+   "in_tok": 2045,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows grey textured area with a tree; no Undo label visible here.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 207.5,
+   "fy": 454.9,
+   "in_tok": 2085,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows blue-grey area with white blob; no readable Undo label here.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 995.0,
+   "fy": 542.4,
+   "in_tok": 2121,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows grey area near right edge; no Undo label readable here yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 1146.5,
+   "fy": 265.2,
+   "in_tok": 2159,
+   "out_tok": 61
+  },
+  {
+   "observation": "Pie menu near gaze shows Undo icon at lower area; label 'Undo' seen in blur, verify closely.",
+   "decision": "fixate",
+   "x": 1066,
+   "y": 495,
+   "belief_present": 75,
+   "fx": 1049.9,
+   "fy": 476.5,
+   "in_tok": 2196,
+   "out_tok": 79
+  },
+  {
+   "observation": "Pie menu lower area shows Undo icon with red X; current gaze near it, label partly visible.",
+   "decision": "fixate",
+   "x": 1066,
+   "y": 494,
+   "belief_present": 85,
+   "fx": 1069.2,
+   "fy": 496.3,
+   "in_tok": 2246,
+   "out_tok": 67
+  },
+  {
+   "observation": "Pie menu Undo icon is at my gaze; label partly visible, seems to read Undo.",
+   "decision": "found",
+   "x": 1066,
+   "y": 503,
+   "belief_present": 85,
+   "fx": 1065.5,
+   "fy": 493.2,
+   "in_tok": 2289,
+   "out_tok": 69
+  }
+ ]
+}

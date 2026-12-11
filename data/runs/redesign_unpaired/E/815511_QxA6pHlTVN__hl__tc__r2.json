@@ -1,0 +1,526 @@
+{
+ "agent": "E",
+ "task_id": "815511_QxA6pHlTVN__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c93c52",
+  "patience": 24,
+  "speed": -0.213,
+  "hasty": 0.068,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   470.0,
+   380.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   730.0,
+   150.0
+  ],
+  [
+   460.0,
+   150.0
+  ],
+  [
+   600.0,
+   160.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   300.0,
+   540.0
+  ],
+  [
+   222.0,
+   590.0
+  ],
+  [
+   60.0,
+   380.0
+  ],
+  [
+   340.0,
+   380.0
+  ],
+  [
+   700.0,
+   540.0
+  ],
+  [
+   330.0,
+   560.0
+  ],
+  [
+   340.0,
+   571.0
+  ],
+  [
+   274.0,
+   529.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   287.0,
+   530.0
+  ],
+  [
+   290.0,
+   560.0
+  ],
+  [
+   290.0,
+   540.0
+  ],
+  [
+   296.0,
+   560.0
+  ],
+  [
+   290.0,
+   545.0
+  ],
+  [
+   296.0,
+   540.0
+  ],
+  [
+   300.0,
+   575.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   299.0,
+   540.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:08+00:00",
+ "seconds": 58.6,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   485.3,
+   360.8
+  ],
+  [
+   292.6,
+   157.0
+  ],
+  [
+   723.7,
+   114.9
+  ],
+  [
+   445.1,
+   180.6
+  ],
+  [
+   587.3,
+   177.3
+  ],
+  [
+   902.5,
+   432.4
+  ],
+  [
+   1000.1,
+   277.5
+  ],
+  [
+   157.0,
+   591.7
+  ],
+  [
+   222.9,
+   585.6
+  ],
+  [
+   62.1,
+   371.1
+  ],
+  [
+   340.2,
+   385.2
+  ],
+  [
+   654.6,
+   485.4
+  ],
+  [
+   274.3,
+   529.8
+  ],
+  [
+   338.4,
+   582.4
+  ],
+  [
+   264.7,
+   536.4
+  ],
+  [
+   299.0,
+   562.6
+  ],
+  [
+   283.9,
+   530.9
+  ],
+  [
+   296.1,
+   560.3
+  ],
+  [
+   289.0,
+   538.2
+  ],
+  [
+   294.1,
+   559.8
+  ],
+  [
+   290.6,
+   544.8
+  ],
+  [
+   296.9,
+   539.8
+  ],
+  [
+   302.4,
+   577.5
+  ],
+  [
+   299.8,
+   562.7
+  ],
+  [
+   297.1,
+   535.7
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  297,
+  535
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on dark teal area; a small label near left-center with text, unreadable here.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1956,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current fixation shows a book card titled The Machinery of the Universe; not the target.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 485.3,
+   "fy": 360.8,
+   "in_tok": 2006,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current fixation shows Quick Notes and Sketches cards; no Studies label visible yet.",
+   "decision": "fixate",
+   "x": 730,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 292.6,
+   "fy": 157.0,
+   "in_tok": 2043,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on empty dark area; top row cards seen, Studies not yet found; check remaining cards to the right",
+   "decision": "fixate",
+   "x": 460,
+   "y": 150,
+   "belief_present": 55,
+   "fx": 723.7,
+   "fy": 114.9,
+   "in_tok": 2084,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Diary card; Studies label not visible; right cards unexamined, check top-right card.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 445.1,
+   "fy": 180.6,
+   "in_tok": 2129,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Drafts card; Studies label not visible; remaining area unchecked to the far right and bottom.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 587.3,
+   "fy": 177.3,
+   "in_tok": 2171,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on empty dark area bottom-right; no Studies label visible in periphery",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 902.5,
+   "fy": 432.4,
+   "in_tok": 2217,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on empty dark area right side; no Studies label seen yet, bottom-left unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 1000.1,
+   "fy": 277.5,
+   "in_tok": 2255,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows Homeworks and Cooz cards; no Studies label readable yet.",
+   "decision": "fixate",
+   "x": 222,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 157.0,
+   "fy": 591.7,
+   "in_tok": 2298,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fixation shows Code card; no Studies label visible; bottom-left cards checked, Studies not seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 222.9,
+   "fy": 585.6,
+   "in_tok": 2338,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze on Philosophiae Principia card; no Studies label visible; blue backgrounds seen in middle area unchecked.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 62.1,
+   "fy": 371.1,
+   "in_tok": 2386,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze on Space, Time and Gravity card; blue background but label reads differently; check remaining unexamined areas",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 340.2,
+   "fy": 385.2,
+   "in_tok": 2439,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many cards checked; no Studies label seen; the blue-background area near bottom-middle unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 654.6,
+   "fy": 485.4,
+   "in_tok": 2487,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue-background card at bottom right of Code shows partial 'Stud' label, unreadable in periphery.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 571,
+   "belief_present": 80,
+   "fx": 274.3,
+   "fy": 529.8,
+   "in_tok": 2530,
+   "out_tok": 179
+  },
+  {
+   "observation": "Current gaze on Research card; blue background there, label reads Research, not Studies.",
+   "decision": "fixate",
+   "x": 274,
+   "y": 529,
+   "belief_present": 45,
+   "fx": 338.4,
+   "fy": 582.4,
+   "in_tok": 2575,
+   "out_tok": 60
+  },
+  {
+   "observation": "Many cards checked; Studies label not seen; Code card area near gaze is unclear, check remaining blue card region",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 264.7,
+   "fy": 536.4,
+   "in_tok": 2611,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blue card near gaze shows partial 'Stud' label earlier; check its label closely at its center.",
+   "decision": "fixate",
+   "x": 287,
+   "y": 530,
+   "belief_present": 60,
+   "fx": 299.0,
+   "fy": 562.6,
+   "in_tok": 2657,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue card near gaze shows partial Stud label; check its center closely.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 560,
+   "belief_present": 70,
+   "fx": 283.9,
+   "fy": 530.9,
+   "in_tok": 2699,
+   "out_tok": 57
+  },
+  {
+   "observation": "Blue card near gaze shows partial Stud label; center still unreadable, checking closer",
+   "decision": "fixate",
+   "x": 290,
+   "y": 540,
+   "belief_present": 70,
+   "fx": 296.1,
+   "fy": 560.3,
+   "in_tok": 2732,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blue card near gaze shows partial Stud label; centre still unreadable, checking closer",
+   "decision": "fixate",
+   "x": 296,
+   "y": 560,
+   "belief_present": 70,
+   "fx": 289.0,
+   "fy": 538.2,
+   "in_tok": 2770,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue card near gaze shows partial Stud label; center still unreadable, need closer look at its label.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 545,
+   "belief_present": 70,
+   "fx": 294.1,
+   "fy": 559.8,
+   "in_tok": 2809,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue card near gaze shows partial Stud label; center still unreadable, need closer look.",
+   "decision": "fixate",
+   "x": 296,
+   "y": 540,
+   "belief_present": 70,
+   "fx": 290.6,
+   "fy": 544.8,
+   "in_tok": 2851,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue card near gaze shows partial Stud label; center still unreadable, need to fixate its label directly.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 575,
+   "belief_present": 85,
+   "fx": 296.9,
+   "fy": 539.8,
+   "in_tok": 2890,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blue card near gaze shows partial Stud label; center still unreadable, fixating its label directly.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 70,
+   "fx": 302.4,
+   "fy": 577.5,
+   "in_tok": 2934,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue card near gaze shows partial Stud label; still unreadable, fixating its label",
+   "decision": "fixate",
+   "x": 299,
+   "y": 540,
+   "belief_present": 70,
+   "fx": 299.8,
+   "fy": 562.7,
+   "in_tok": 2976,
+   "out_tok": 62
+  },
+  {
+   "observation": "Repeated fixations on blue card show Research label, not Studies; no other match seen.",
+   "decision": "absent",
+   "x": 297,
+   "y": 535,
+   "belief_present": 20,
+   "fx": 297.1,
+   "fy": 535.7,
+   "in_tok": 3014,
+   "out_tok": 560
+  }
+ ]
+}

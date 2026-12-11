@@ -1,0 +1,854 @@
+{
+ "agent": "D",
+ "task_id": "f961b1_YWhzaqNdbU",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:10:15+00:00",
+ "seconds": 150.3,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   675.0,
+   300.0
+  ],
+  [
+   610.0,
+   240.0
+  ],
+  [
+   610.0,
+   120.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   690.0,
+   695.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   930.0,
+   560.0
+  ],
+  [
+   920.0,
+   680.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   940.0,
+   230.0
+  ],
+  [
+   700.0,
+   140.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   365.0,
+   240.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   420.0,
+   860.0
+  ],
+  [
+   380.0,
+   870.0
+  ],
+  [
+   380.0,
+   870.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   400.0,
+   880.0
+  ],
+  [
+   560.0,
+   880.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   840.0,
+   780.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   700.0,
+   540.0
+  ],
+  [
+   620.0,
+   480.0
+  ],
+  [
+   470.0,
+   300.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   500.0,
+   420.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   700.0,
+   540.0
+  ],
+  [
+   560.0,
+   460.0
+  ],
+  [
+   470.0,
+   600.0
+  ],
+  [
+   340.0,
+   420.0
+  ],
+  [
+   340.0,
+   330.0
+  ],
+  [
+   340.0,
+   560.0
+  ],
+  [
+   340.0,
+   520.0
+  ],
+  [
+   340.0,
+   520.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   930.0,
+   440.0
+  ],
+  [
+   1000.0,
+   430.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   360.0,
+   240.0
+  ],
+  [
+   345.0,
+   690.0
+  ],
+  [
+   400.0,
+   700.0
+  ],
+  [
+   600.0,
+   780.0
+  ],
+  [
+   700.0,
+   695.0
+  ],
+  [
+   800.0,
+   760.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  800,
+  760
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows links 'Reference' and 'Development, Site Prom...' but no clear target icon yet.",
+   "decision": "fixate",
+   "x": 675,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2453,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Perl tips text and links; target icon with red X-like element not seen yet nearby.",
+   "decision": "fixate",
+   "x": 610,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 675.0,
+   "fy": 300.0,
+   "in_tok": 2511,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Tutorials heading; target icon with red X not seen; peripheral area unexplored.",
+   "decision": "fixate",
+   "x": 610,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 610.0,
+   "fy": 240.0,
+   "in_tok": 2553,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on banner; target small red-and-white icon not seen here; left and right areas unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 610.0,
+   "fy": 120.0,
+   "in_tok": 2596,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left edge region sharp now; shows MySQL-like text and link, no red-and-white target icon seen",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2638,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows links with a red plus-like icon near 700,780; not the target yet.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 695,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 780.0,
+   "in_tok": 2681,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on list of links; no clear red-and-white target icon visible yet; right side unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 690.0,
+   "fy": 695.0,
+   "in_tok": 2718,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right sidebar shows a Register Guy and Logos button area; target icon not yet confirmed there.",
+   "decision": "fixate",
+   "x": 930,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 2761,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on sidebar; target icon not confirmed; lower-right area and upper-right still unexplored.",
+   "decision": "fixate",
+   "x": 920,
+   "y": 680,
+   "belief_present": 45,
+   "fx": 930.0,
+   "fy": 560.0,
+   "in_tok": 2804,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on sidebar ad area; the target-like red-white icon not confirmed; lower-right unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 920.0,
+   "fy": 680.0,
+   "in_tok": 2849,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at lower-right ad; small red plus icon visible but target not confirmed; upper-right unexplored",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 780.0,
+   "in_tok": 2897,
+   "out_tok": 76
+  },
+  {
+   "observation": "Upper-right area is blurred and empty; target icon not seen; checking remaining unexplored regions.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2944,
+   "out_tok": 68
+  },
+  {
+   "observation": "Upper-right blank area checked; sidebar Response button at top-right resembles target-like icon, unconfirmed.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 2988,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on RevResponse ad at top sidebar; target icon not clearly confirmed; still unsure",
+   "decision": "fixate",
+   "x": 700,
+   "y": 140,
+   "belief_present": 30,
+   "fx": 940.0,
+   "fy": 230.0,
+   "in_tok": 3036,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on top banner; target small red-and-white icon not visible; left-top and bottom-left areas unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 140.0,
+   "in_tok": 3082,
+   "out_tok": 72
+  },
+  {
+   "observation": "Left-top area blurred; target-like red-white icon may be near the red X at top-left of Tutorials area.",
+   "decision": "fixate",
+   "x": 365,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 3130,
+   "out_tok": 69
+  },
+  {
+   "observation": "Left-top area near Tutorials heading still blurred; bottom-left and lower-left regions unexplored, target icon unconfirmed.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 365.0,
+   "fy": 240.0,
+   "in_tok": 3175,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze shows bulleted question links; bottom-left and lower-left still unexplored, no target confirmed.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 780.0,
+   "in_tok": 3230,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-left area near gaze still blurred; unexplored lower-left region with red-white icon possibility",
+   "decision": "fixate",
+   "x": 380,
+   "y": 870,
+   "belief_present": 35,
+   "fx": 420.0,
+   "fy": 860.0,
+   "in_tok": 3277,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-left area near gaze still blurred; little new detail visible; target icon not found yet.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 870,
+   "belief_present": 40,
+   "fx": 380.0,
+   "fy": 870.0,
+   "in_tok": 3321,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-left still blurred; lower-left unexplored; no target confirmed after many fixations.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 870.0,
+   "in_tok": 3362,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows How-To links and MySQL text; no red-white target icon confirmed here; many areas checked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 600.0,
+   "in_tok": 3404,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom-left; lower-left and bottom-center areas still blurred, target icon not confirmed.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 880.0,
+   "in_tok": 3449,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-center area near gaze is blurred; the target icon is small and not yet confirmed.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 560.0,
+   "fy": 880.0,
+   "in_tok": 3496,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-center near gaze still blurred; right-bottom ad and lower-middle unexplored; target icon not confirmed.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 3537,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on lower-right ad; no red-white target icon confirmed; many areas checked, upper-middle links unclear",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 840.0,
+   "fy": 780.0,
+   "in_tok": 3589,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Commands Reference area; target icon not seen; many regions checked, upper-middle links unclear.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 420.0,
+   "in_tok": 3638,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many regions checked; target icon not confirmed; upper-middle links near Web Development unclear, revisit there.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 540.0,
+   "in_tok": 3684,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Web Development link area; target red-white icon not confirmed; many regions checked, few left.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 620.0,
+   "fy": 480.0,
+   "in_tok": 3730,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many regions checked without confirming target; upper-middle and mid-left remain uncertain, few areas left.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 470.0,
+   "fy": 300.0,
+   "in_tok": 3773,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right sidebar ad area blurred; target red-white icon unconfirmed; many regions checked, few remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 3818,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; target icon unconfirmed; unexplored mid-left and upper-middle areas remain blurred.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 3865,
+   "out_tok": 73
+  },
+  {
+   "observation": "Many regions checked; target icon unconfirmed; mid-left area near Tutorials still blurred.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 500.0,
+   "fy": 420.0,
+   "in_tok": 3914,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze near Perl text; target red-white icon not confirmed; many regions checked, few remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 25,
+   "fx": 400.0,
+   "fy": 330.0,
+   "in_tok": 3957,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; target icon not confirmed; mid-left and upper-middle still blurred.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 460,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 540.0,
+   "in_tok": 3999,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many regions checked; target icon not confirmed; mid-left and upper-middle areas still blurred.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 560.0,
+   "fy": 460.0,
+   "in_tok": 4040,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many regions checked; target icon not confirmed; mid-left area still blurred, few remain.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 470.0,
+   "fy": 600.0,
+   "in_tok": 4083,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many regions checked; mid-left area near Perl text still blurred, target not confirmed.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 340.0,
+   "fy": 420.0,
+   "in_tok": 4123,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; target red-white icon not confirmed; mid-left area near Perl text remains blurred.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 340.0,
+   "fy": 330.0,
+   "in_tok": 4162,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at left edge near Apache area; still no target icon confirmed after many fixations; mid-left blurred.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 340.0,
+   "fy": 560.0,
+   "in_tok": 4207,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at left edge near Apache; mid-left still blurred; target icon unconfirmed after many fixations.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 340.0,
+   "fy": 520.0,
+   "in_tok": 4254,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at left edge near Apache; many regions checked, target still unconfirmed, few areas remain unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 30,
+   "fx": 340.0,
+   "fy": 520.0,
+   "in_tok": 4301,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-center area still blurred; many regions checked, target icon not confirmed; few areas remain unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 4349,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many regions checked; target red-white icon still unconfirmed; lower-right ad area near gaze blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 25,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 4397,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on sidebar Register/Logos area; still no clear target icon; many regions checked.",
+   "decision": "fixate",
+   "x": 930,
+   "y": 440,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 4444,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Need Logos sidebar ad; target small red-white icon not clearly confirmed; many areas checked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 430,
+   "belief_present": 35,
+   "fx": 930.0,
+   "fy": 440.0,
+   "in_tok": 4485,
+   "out_tok": 74
+  },
+  {
+   "observation": "Many regions checked; target red-white icon unconfirmed; remaining unexplored spots are sparse, mid-upper left blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 430.0,
+   "in_tok": 4535,
+   "out_tok": 79
+  },
+  {
+   "observation": "Many regions checked; target unconfirmed; remaining unexplored spots are sparse, mid-left blurred.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 4590,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; target red-white icon still unseen; gaze near Perl text, mid-left blurred.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 240,
+   "belief_present": 25,
+   "fx": 400.0,
+   "fy": 330.0,
+   "in_tok": 4637,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many regions checked; target red-white icon still unconfirmed; checking lower-left list edge.",
+   "decision": "fixate",
+   "x": 345,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 360.0,
+   "fy": 240.0,
+   "in_tok": 4682,
+   "out_tok": 436
+  },
+  {
+   "observation": "Gaze at left edge of How-To list; blurred area, no target icon confirmed; many regions checked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 345.0,
+   "fy": 690.0,
+   "in_tok": 4723,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at lower-left list; text blurred; many regions checked without confirming target icon.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 700.0,
+   "in_tok": 4767,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; target icon still unconfirmed; gaze on lower list, middle-right text blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 695,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 780.0,
+   "in_tok": 4806,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many regions checked; target red-white icon still not confirmed; right-middle list text blurred.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 760,
+   "belief_present": 25,
+   "fx": 700.0,
+   "fy": 695.0,
+   "in_tok": 4851,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on lower-right list; target small red-white icon still not confirmed; many regions checked.",
+   "decision": "absent",
+   "x": 800,
+   "y": 760,
+   "belief_present": 25,
+   "fx": 800.0,
+   "fy": 760.0,
+   "in_tok": 4891,
+   "out_tok": 64
+  }
+ ]
+}

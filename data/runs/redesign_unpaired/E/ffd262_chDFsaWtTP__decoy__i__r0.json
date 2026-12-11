@@ -1,0 +1,507 @@
+{
+ "agent": "E",
+ "task_id": "ffd262_chDFsaWtTP__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "953b55",
+  "patience": 34,
+  "speed": 0.03,
+  "hasty": 0.53,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   330.0,
+   120.0
+  ],
+  [
+   600.0,
+   160.0
+  ],
+  [
+   530.0,
+   260.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   470.0,
+   790.0
+  ],
+  [
+   300.0,
+   720.0
+  ],
+  [
+   480.0,
+   860.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   1000.0,
+   820.0
+  ],
+  [
+   300.0,
+   850.0
+  ],
+  [
+   200.0,
+   800.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   250.0,
+   740.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1060.0,
+   560.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1000.0,
+   360.0
+  ],
+  [
+   1100.0,
+   340.0
+  ],
+  [
+   560.0,
+   600.0
+  ],
+  [
+   620.0,
+   640.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:49:40+00:00",
+ "seconds": 71.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   313.5,
+   184.3
+  ],
+  [
+   294.4,
+   247.6
+  ],
+  [
+   308.3,
+   116.7
+  ],
+  [
+   597.7,
+   171.9
+  ],
+  [
+   509.4,
+   255.8
+  ],
+  [
+   681.9,
+   505.7
+  ],
+  [
+   383.3,
+   625.7
+  ],
+  [
+   738.0,
+   782.6
+  ],
+  [
+   487.5,
+   806.7
+  ],
+  [
+   321.0,
+   694.7
+  ],
+  [
+   441.3,
+   885.1
+  ],
+  [
+   702.1,
+   793.3
+  ],
+  [
+   1013.3,
+   857.6
+  ],
+  [
+   513.7,
+   820.1
+  ],
+  [
+   211.8,
+   815.3
+  ],
+  [
+   193.2,
+   639.6
+  ],
+  [
+   260.3,
+   720.7
+  ],
+  [
+   944.2,
+   601.9
+  ],
+  [
+   1050.3,
+   570.7
+  ],
+  [
+   1081.8,
+   276.5
+  ],
+  [
+   996.6,
+   358.1
+  ],
+  [
+   1088.1,
+   341.6
+  ],
+  [
+   548.7,
+   730.9
+  ],
+  [
+   622.1,
+   635.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  627,
+  643
+ ],
+ "steps": [
+  {
+   "observation": "Red popup 'Severe storms' with 'See more' near center; target is a title bar 'Honor for Pops', not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2368,
+   "out_tok": 77
+  },
+  {
+   "observation": "Blurred header with 'Hon' text near center-left; possible match but unreadable in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 313.5,
+   "fy": 184.3,
+   "in_tok": 2434,
+   "out_tok": 65
+  },
+  {
+   "observation": "Header logo area blurred; 'Honor for Pops' title bar not clearly visible yet; check nearby region.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 294.4,
+   "fy": 247.6,
+   "in_tok": 2475,
+   "out_tok": 71
+  },
+  {
+   "observation": "Pink dessert ad at gaze; no readable Honor title here; check other areas",
+   "decision": "fixate",
+   "x": 600,
+   "y": 160,
+   "belief_present": 30,
+   "fx": 308.3,
+   "fy": 116.7,
+   "in_tok": 2522,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows a yellow dessert ad; no readable Honor title here, checking the orange bar area.",
+   "decision": "fixate",
+   "x": 530,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 597.7,
+   "fy": 171.9,
+   "in_tok": 2558,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange bar at gaze shows only a plus sign; no readable Honor title nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 509.4,
+   "fy": 255.8,
+   "in_tok": 2603,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red popup at gaze; no Honor title visible; lower-left and lower regions unchecked",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 30,
+   "fx": 681.9,
+   "fy": 505.7,
+   "in_tok": 2642,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows a photo with a red circle; no Honor title visible here; lower regions unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 30,
+   "fx": 383.3,
+   "fy": 625.7,
+   "in_tok": 2682,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows a photo with a man reading; no Honor title visible nearby.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 738.0,
+   "fy": 782.6,
+   "in_tok": 2724,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on lower photo strip; 'Honor's inside' header blurred; target title bar not yet seen clearly.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 720,
+   "belief_present": 45,
+   "fx": 487.5,
+   "fy": 806.7,
+   "in_tok": 2759,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on photo left-lower area; lower-left text 'ryde to' blurred, no Honor title seen.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 321.0,
+   "fy": 694.7,
+   "in_tok": 2808,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower area below photos partially visible; unchecked regions remain at bottom and right, text blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 441.3,
+   "fy": 885.1,
+   "in_tok": 2855,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower photo captions unreadable; right side and bottom edge remain unchecked in periphery.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 702.1,
+   "fy": 793.3,
+   "in_tok": 2897,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows bottom-right video area; no Honor title visible, lower-left unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 850,
+   "belief_present": 45,
+   "fx": 1013.3,
+   "fy": 857.6,
+   "in_tok": 2939,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-left area near 'ryde to' and bottom-left unchecked; no Honor title seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 800,
+   "belief_present": 35,
+   "fx": 513.7,
+   "fy": 820.1,
+   "in_tok": 2979,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower-left headlines; no Honor title readable yet; upper-left and bottom-left areas remain unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 211.8,
+   "fy": 815.3,
+   "in_tok": 3024,
+   "out_tok": 76
+  },
+  {
+   "observation": "Lower-left area blurred; headlines unreadable; upper-left sidebar region unchecked.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 740,
+   "belief_present": 35,
+   "fx": 193.2,
+   "fy": 639.6,
+   "in_tok": 3076,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower-left headlines blurred; no readable Honor title yet; bottom-left and right sidebar unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 260.3,
+   "fy": 720.7,
+   "in_tok": 3118,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on family ad; no readable Honor title; upper-right and mid-left unchecked",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 944.2,
+   "fy": 601.9,
+   "in_tok": 3166,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right ad and Listen Now area checked; no readable Honor title; upper-right region unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1050.3,
+   "fy": 570.7,
+   "in_tok": 3207,
+   "out_tok": 67
+  },
+  {
+   "observation": "Upper-right search box and nav area blurred; no readable Honor title; unchecked regions remain upper-right and mid-left.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 360,
+   "belief_present": 35,
+   "fx": 1081.8,
+   "fy": 276.5,
+   "in_tok": 3250,
+   "out_tok": 81
+  },
+  {
+   "observation": "Upper-right nav and Marcellus Shale area blurred; no readable Honor title near gaze.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 340,
+   "belief_present": 35,
+   "fx": 996.6,
+   "fy": 358.1,
+   "in_tok": 3301,
+   "out_tok": 68
+  },
+  {
+   "observation": "Upper-right nav and Blogs area checked; no readable Honor title; mid-left and gray banner areas unchecked.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1088.1,
+   "fy": 341.6,
+   "in_tok": 3345,
+   "out_tok": 74
+  },
+  {
+   "observation": "Lower-left headlines and mid-left gray area remain unchecked; gaze at photo strip, no readable Honor title.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 548.7,
+   "fy": 730.9,
+   "in_tok": 3395,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on red popup list; 'Honor for Pops' menu item visible at left-center, appears to match target.",
+   "decision": "found",
+   "x": 627,
+   "y": 643,
+   "belief_present": 85,
+   "fx": 622.1,
+   "fy": 635.6,
+   "in_tok": 3445,
+   "out_tok": 68
+  }
+ ]
+}

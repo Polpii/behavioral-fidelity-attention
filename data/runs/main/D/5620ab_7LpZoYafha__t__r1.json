@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "5620ab_7LpZoYafha",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:28:45+00:00",
+ "seconds": 8.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   290.0
+  ],
+  [
+   206.0,
+   214.0
+  ],
+  [
+   206.0,
+   440.0
+  ],
+  [
+   160.0,
+   492.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  160,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on 'seen WiFi networks' text; peripheral labels like 'Radio' and 'usernames' visible, no Popwifi yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 290,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1238,
+   "out_tok": 84
+  },
+  {
+   "observation": "Current view shows WiFi radio and networks text; no Popwifi Connect seen yet nearby.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 214,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 290.0,
+   "in_tok": 1311,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows Network usage, WiFi radio, seen networks; no Popwifi Connect yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 440,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 214.0,
+   "in_tok": 1354,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on 'with usernames' text; faint 'connect' label visible below at lower-left area.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 492,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 440.0,
+   "in_tok": 1398,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze now on 'Popwifi Connect' label; text reads clearly at current fixation.",
+   "decision": "found",
+   "x": 160,
+   "y": 492,
+   "belief_present": 97,
+   "fx": 160.0,
+   "fy": 492.0,
+   "in_tok": 1440,
+   "out_tok": 63
+  }
+ ]
+}

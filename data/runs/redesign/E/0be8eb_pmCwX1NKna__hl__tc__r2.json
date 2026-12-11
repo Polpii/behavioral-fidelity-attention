@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "0be8eb_pmCwX1NKna__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "e1d506",
+  "patience": 23,
+  "speed": 0.187,
+  "hasty": 0.255,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   208.0,
+   655.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:15+00:00",
+ "seconds": 5.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   225.0,
+   553.4
+  ],
+  [
+   226.7,
+   645.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows grey panels and text lines; no clear OK button visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange-highlighted button near bottom looks like a candidate; peripheral shape suggests a button label",
+   "decision": "fixate",
+   "x": 208,
+   "y": 655,
+   "belief_present": 35,
+   "fx": 225.0,
+   "fy": 553.4,
+   "in_tok": 1395,
+   "out_tok": 72
+  },
+  {
+   "observation": "Orange-outlined button at bottom with label inside, likely OK; gaze near it.",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 90,
+   "fx": 226.7,
+   "fy": 645.6,
+   "in_tok": 1438,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "57879f_X-IWiPqTyu__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7da9c0",
+  "patience": 16,
+  "speed": -0.404,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   620.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   200.0,
+   440.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   600.0,
+   820.0
+  ],
+  [
+   604.0,
+   790.0
+  ],
+  [
+   880.0,
+   560.0
+  ],
+  [
+   640.0,
+   560.0
+  ],
+  [
+   560.0,
+   200.0
+  ],
+  [
+   300.0,
+   130.0
+  ],
+  [
+   120.0,
+   60.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   60.0,
+   430.0
+  ],
+  [
+   60.0,
+   620.0
+  ],
+  [
+   60.0,
+   780.0
+  ],
+  [
+   63.0,
+   796.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:58:46+00:00",
+ "seconds": 48.9,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   331.5,
+   599.9
+  ],
+  [
+   579.9,
+   268.5
+  ],
+  [
+   897.4,
+   403.9
+  ],
+  [
+   207.3,
+   664.4
+  ],
+  [
+   209.1,
+   463.8
+  ],
+  [
+   348.6,
+   757.6
+  ],
+  [
+   604.1,
+   873.1
+  ],
+  [
+   593.4,
+   781.2
+  ],
+  [
+   868.7,
+   541.5
+  ],
+  [
+   652.9,
+   517.7
+  ],
+  [
+   546.9,
+   169.2
+  ],
+  [
+   334.5,
+   137.0
+  ],
+  [
+   131.1,
+   10.9
+  ],
+  [
+   307.9,
+   47.7
+  ],
+  [
+   27.7,
+   473.3
+  ],
+  [
+   55.8,
+   597.5
+  ],
+  [
+   63.6,
+   748.1
+  ],
+  [
+   50.6,
+   798.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  50,
+  798
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible; no clear target text yet; need to check other areas.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2339,
+   "out_tok": 56
+  },
+  {
+   "observation": "Central text block visible; no 'shop secure online' label seen near gaze yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 331.5,
+   "fy": 599.9,
+   "in_tok": 2384,
+   "out_tok": 60
+  },
+  {
+   "observation": "Logo area near gaze; no target text visible. Right side is blank grey panel, unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 579.9,
+   "fy": 268.5,
+   "in_tok": 2420,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right grey panel is blank at gaze; no target text visible nearby; left and bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 55,
+   "fx": 897.4,
+   "fy": 403.9,
+   "in_tok": 2461,
+   "out_tok": 69
+  },
+  {
+   "observation": "Left text block near gaze shows Programs and Guaranteed; no target label visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 440,
+   "belief_present": 50,
+   "fx": 207.3,
+   "fy": 664.4,
+   "in_tok": 2506,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left article block near gaze shows Flash headline and text; no shop secure label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 209.1,
+   "fy": 463.8,
+   "in_tok": 2545,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom text block near gaze shows skating copy; no 'shop secure online' label visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 348.6,
+   "fy": 757.6,
+   "in_tok": 2584,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom area near gaze shows 'the solution for you' and 'Register Now'; target not yet read.",
+   "decision": "fixate",
+   "x": 604,
+   "y": 790,
+   "belief_present": 50,
+   "fx": 604.1,
+   "fy": 873.1,
+   "in_tok": 2626,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze region shows skating text; no 'shop secure online' label readable nearby yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 593.4,
+   "fy": 781.2,
+   "in_tok": 2670,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right grey panel blank here; text blocks checked, no target label seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 868.7,
+   "fy": 541.5,
+   "in_tok": 2710,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze shows Skating Instruction text; no shop secure online label seen; top-left and top area unchecked",
+   "decision": "fixate",
+   "x": 560,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 652.9,
+   "fy": 517.7,
+   "in_tok": 2745,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at GoDaddy logo area; target label not readable yet; unchecked regions remain left top.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 546.9,
+   "fy": 169.2,
+   "in_tok": 2791,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at GoDaddy header; top-left area and banner unchecked, target not readable yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 334.5,
+   "fy": 137.0,
+   "in_tok": 2835,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top-left banner; unchecked area near GO button and email box, target not readable yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 131.1,
+   "fy": 10.9,
+   "in_tok": 2877,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at GoDaddy header; left edge and lower-left unchecked, target label not yet read.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 307.9,
+   "fy": 47.7,
+   "in_tok": 2917,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at left menu; left sidebar items readable but no shop secure online label seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 27.7,
+   "fy": 473.3,
+   "in_tok": 2960,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left sidebar menu checked; remaining unchecked area is lower-left below the menu, near bottom edge.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 55.8,
+   "fy": 597.5,
+   "in_tok": 3000,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze now near sidebar bottom; a 'Shop Secure Online' label appears at lower-left, readable as candidate.",
+   "decision": "fixate",
+   "x": 63,
+   "y": 796,
+   "belief_present": 70,
+   "fx": 63.6,
+   "fy": 748.1,
+   "in_tok": 3046,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at sidebar; 'Shop Secure Online' label is in red circle now, reads clearly.",
+   "decision": "found",
+   "x": 50,
+   "y": 798,
+   "belief_present": 95,
+   "fx": 50.6,
+   "fy": 798.4,
+   "in_tok": 3098,
+   "out_tok": 67
+  }
+ ]
+}

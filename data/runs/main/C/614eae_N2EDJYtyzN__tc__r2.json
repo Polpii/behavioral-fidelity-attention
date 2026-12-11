@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "614eae_N2EDJYtyzN",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:52:44+00:00",
+ "seconds": 3.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   477.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  477
+ ],
+ "steps": [
+  {
+   "observation": "Blurred article page; a grey Share button appears in the periphery near center-lower.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 477,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1217,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on grey Share button, text reads Share clearly in sharp region.",
+   "decision": "found",
+   "x": 206,
+   "y": 477,
+   "belief_present": 95,
+   "fx": 206.0,
+   "fy": 477.0,
+   "in_tok": 1266,
+   "out_tok": 57
+  }
+ ]
+}

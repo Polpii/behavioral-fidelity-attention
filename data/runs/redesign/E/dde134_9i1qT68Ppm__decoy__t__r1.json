@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "56f999",
+  "patience": 16,
+  "speed": -0.318,
+  "hasty": 0.496,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   720.0,
+   260.0
+  ],
+  [
+   1200.0,
+   260.0
+  ],
+  [
+   1000.0,
+   284.0
+  ],
+  [
+   400.0,
+   270.0
+  ],
+  [
+   330.0,
+   265.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:24:22+00:00",
+ "seconds": 15.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   690.7,
+   274.8
+  ],
+  [
+   1205.5,
+   284.5
+  ],
+  [
+   990.3,
+   314.5
+  ],
+  [
+   400.8,
+   312.5
+  ],
+  [
+   331.7,
+   264.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  331,
+  264
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows colored blobs; a sharp image sits below gaze; no readable text yet.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2653,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on yellow button in top nav bar; text not readable yet; nearby items unclear.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 690.7,
+   "fy": 274.8,
+   "in_tok": 2710,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Women's Wellness button; text partly readable, not Coronavirus 2021.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 284,
+   "belief_present": 50,
+   "fx": 1205.5,
+   "fy": 284.5,
+   "in_tok": 2752,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on teal button with partly hidden text 'OD'; not the target. Other buttons unexamined.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 270,
+   "belief_present": 60,
+   "fx": 990.3,
+   "fy": 314.5,
+   "in_tok": 2793,
+   "out_tok": 69
+  },
+  {
+   "observation": "Teal button at left under gaze shows partial text '21', likely the target; verifying.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 265,
+   "belief_present": 60,
+   "fx": 400.8,
+   "fy": 312.5,
+   "in_tok": 2838,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on teal left button shows 'RUS 2021' clearly, matching target text.",
+   "decision": "found",
+   "x": 331,
+   "y": 264,
+   "belief_present": 95,
+   "fx": 331.7,
+   "fy": 264.0,
+   "in_tok": 2875,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "93527f_HUAGYbA73h__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "782607",
+  "patience": 21,
+  "speed": -0.051,
+  "hasty": 0.551,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   380.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:51:49+00:00",
+ "seconds": 3.7,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   320.3,
+   365.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue blobs left and right; no clear button visible at center.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1968,
+   "out_tok": 56
+  },
+  {
+   "observation": "Lookup button visible in red circle, appears to match target text and style.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 85,
+   "fx": 320.3,
+   "fy": 365.8,
+   "in_tok": 2013,
+   "out_tok": 53
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "244dfc_hffj5_kDTC__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "953b55",
+  "patience": 34,
+  "speed": 0.03,
+  "hasty": 0.53,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   520.0,
+   345.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   1100.0,
+   590.0
+  ],
+  [
+   1000.0,
+   604.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   880.0,
+   600.0
+  ],
+  [
+   640.0,
+   650.0
+  ],
+  [
+   400.0,
+   640.0
+  ],
+  [
+   500.0,
+   603.0
+  ],
+  [
+   492.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:50:12+00:00",
+ "seconds": 26.9,
+ "W": 1185,
+ "H": 669,
+ "fixations": [
+  [
+   592.5,
+   334.5
+  ],
+  [
+   510.1,
+   344.4
+  ],
+  [
+   1013.8,
+   312.8
+  ],
+  [
+   328.2,
+   565.3
+  ],
+  [
+   200.4,
+   612.1
+  ],
+  [
+   1032.0,
+   596.1
+  ],
+  [
+   1004.2,
+   609.5
+  ],
+  [
+   999.0,
+   600.0
+  ],
+  [
+   892.4,
+   617.1
+  ],
+  [
+   658.5,
+   649.4
+  ],
+  [
+   392.2,
+   599.6
+  ],
+  [
+   496.5,
+   607.5
+  ],
+  [
+   490.8,
+   600.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  480,
+  592
+ ],
+ "steps": [
+  {
+   "observation": "Central figure in dark suit with red object near left hand; peripheral view blurry, no clear Spy text yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 345,
+   "belief_present": 30,
+   "fx": 592.5,
+   "fy": 334.5,
+   "in_tok": 1965,
+   "out_tok": 70
+  },
+  {
+   "observation": "Red pipe object near left hand; text not legible yet. Need to check the blurry label areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 25,
+   "fx": 510.1,
+   "fy": 344.4,
+   "in_tok": 2024,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right side shows a woman in purple top; no Spy text visible nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 1013.8,
+   "fy": 312.8,
+   "in_tok": 2065,
+   "out_tok": 58
+  },
+  {
+   "observation": "Bottom-left caption bar shows partial text 'stranger' but no clear Spy label yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 328.2,
+   "fy": 565.3,
+   "in_tok": 2099,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-left caption reads Chat with a randomly picked stranger; no Spy label seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 200.4,
+   "fy": 612.1,
+   "in_tok": 2141,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on bottom-right caption bar; text partly hidden, no Spy label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 604,
+   "belief_present": 40,
+   "fx": 1032.0,
+   "fy": 596.1,
+   "in_tok": 2186,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-right caption bar partly visible; no Spy label seen yet, text hidden by circle edge.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1004.2,
+   "fy": 609.5,
+   "in_tok": 2230,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right caption bar partly hidden; target word Spy not yet seen clearly.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 999.0,
+   "fy": 600.0,
+   "in_tok": 2275,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-right caption bar partly visible; no Spy label seen yet, text hidden.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 892.4,
+   "fy": 617.1,
+   "in_tok": 2315,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom edge; partial view of a progress bar, no Spy label seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 658.5,
+   "fy": 649.4,
+   "in_tok": 2355,
+   "out_tok": 65
+  },
+  {
+   "observation": "Middle card caption bar partly hidden behind dark image; 'Spy' label likely there, unverified.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 603,
+   "belief_present": 60,
+   "fx": 392.2,
+   "fy": 599.6,
+   "in_tok": 2396,
+   "out_tok": 68
+  },
+  {
+   "observation": "Middle card caption bar at bottom reads Spy; label likely there, needs verification.",
+   "decision": "fixate",
+   "x": 492,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 496.5,
+   "fy": 607.5,
+   "in_tok": 2440,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on middle card caption; Spy label appears at bottom center, matching target text.",
+   "decision": "found",
+   "x": 480,
+   "y": 592,
+   "belief_present": 92,
+   "fx": 490.8,
+   "fy": 600.7,
+   "in_tok": 2478,
+   "out_tok": 60
+  }
+ ]
+}

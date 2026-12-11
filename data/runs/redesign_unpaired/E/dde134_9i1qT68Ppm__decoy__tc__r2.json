@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a021c0",
+  "patience": 17,
+  "speed": -0.026,
+  "hasty": 0.065,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   240.0,
+   260.0
+  ],
+  [
+   300.0,
+   265.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:04:37+00:00",
+ "seconds": 9.1,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   213.5,
+   277.2
+  ],
+  [
+   299.0,
+   272.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  299,
+  272
+ ],
+ "steps": [
+  {
+   "observation": "Center shows white space and a blurred photo; no readable blue target yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2641,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze on teal banner showing CORONAVIRUS 2 text; need to read the full label.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 265,
+   "belief_present": 40,
+   "fx": 213.5,
+   "fy": 277.2,
+   "in_tok": 2687,
+   "out_tok": 66
+  },
+  {
+   "observation": "Teal banner reads CORONAVIRUS 2021 clearly now, matching the target label.",
+   "decision": "found",
+   "x": 299,
+   "y": 272,
+   "belief_present": 96,
+   "fx": 299.0,
+   "fy": 272.6,
+   "in_tok": 2729,
+   "out_tok": 63
+  }
+ ]
+}

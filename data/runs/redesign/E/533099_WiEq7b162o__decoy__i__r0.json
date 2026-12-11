@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "533099_WiEq7b162o__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "12a222",
+  "patience": 27,
+  "speed": 0.114,
+  "hasty": 0.146,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   330.0,
+   60.0
+  ],
+  [
+   60.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:50+00:00",
+ "seconds": 5.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   189.1,
+   119.3
+  ],
+  [
+   319.5,
+   51.6
+  ],
+  [
+   72.6,
+   52.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  72,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows blue top band and brown bottom band; center is blank white.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1373,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze shows a blue-ish header bar with blurred text; target-like title bar not clearly readable yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 189.1,
+   "fy": 119.3,
+   "in_tok": 1423,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows blue header bar with plus icon and overflow dots at right; not the target.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 50,
+   "belief_present": 35,
+   "fx": 319.5,
+   "fy": 51.6,
+   "in_tok": 1469,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows header bar with back arrow and printer icon, title Printer Options, matching target area",
+   "decision": "found",
+   "x": 72,
+   "y": 52,
+   "belief_present": 85,
+   "fx": 72.6,
+   "fy": 52.9,
+   "in_tok": 1509,
+   "out_tok": 64
+  }
+ ]
+}

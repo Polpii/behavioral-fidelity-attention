@@ -1,0 +1,224 @@
+{
+ "agent": "D",
+ "task_id": "a7ac1b_9_cClXIELQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:41:19+00:00",
+ "seconds": 21.4,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   271.0,
+   215.0
+  ],
+  [
+   271.0,
+   150.0
+  ],
+  [
+   271.0,
+   440.0
+  ],
+  [
+   271.0,
+   555.0
+  ],
+  [
+   271.0,
+   625.0
+  ],
+  [
+   271.0,
+   625.0
+  ],
+  [
+   271.0,
+   640.0
+  ],
+  [
+   271.0,
+   660.0
+  ],
+  [
+   271.0,
+   655.0
+  ],
+  [
+   200.0,
+   628.0
+  ],
+  [
+   150.0,
+   628.0
+  ],
+  [
+   110.0,
+   628.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  628
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text near gaze reads 'Windows start' and 'Node'; peripheral blurred text rows above and below.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 215,
+   "belief_present": 50,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1312,
+   "out_tok": 78
+  },
+  {
+   "observation": "Sharp text reads 'lock in floating' and 'Windows start'; no 'Language' seen yet near gaze.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 150,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 215.0,
+   "in_tok": 1374,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp text near gaze reads 'sound'; no 'Language' visible; rows below already checked.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 440,
+   "belief_present": 55,
+   "fx": 271.0,
+   "fy": 150.0,
+   "in_tok": 1423,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp text near gaze reads 'ine' and 'ige by'; no 'Language' yet; rows below unchecked.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 555,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 440.0,
+   "in_tok": 1466,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current sharp text reads 'on Top'; no Language here. Rows below unchecked.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 625,
+   "belief_present": 45,
+   "fx": 271.0,
+   "fy": 555.0,
+   "in_tok": 1517,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current sharp text near gaze reads 'ge' at bottom; 'Language' not yet seen; rows below unchecked.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 625,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 625.0,
+   "in_tok": 1556,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom row near gaze reads 'ge'; rows further below are unchecked, so keep scanning downward.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 640,
+   "belief_present": 55,
+   "fx": 271.0,
+   "fy": 625.0,
+   "in_tok": 1607,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom row near gaze reads 'ge'; rows further below unchecked, scan downward.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 640.0,
+   "in_tok": 1653,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom row near gaze reads 'ge'; rows below unchecked, target may be lower.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 655,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 660.0,
+   "in_tok": 1694,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom row near gaze reads 'ge', likely 'Language' partially; need to check left text",
+   "decision": "fixate",
+   "x": 200,
+   "y": 628,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 655.0,
+   "in_tok": 1735,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom row at gaze reads 'nguage' partially; likely the Language label, need sharper check left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 628,
+   "belief_present": 70,
+   "fx": 200.0,
+   "fy": 628.0,
+   "in_tok": 1776,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom row at gaze reads 'nguage' partially; need sharper check on left text",
+   "decision": "fixate",
+   "x": 110,
+   "y": 628,
+   "belief_present": 85,
+   "fx": 150.0,
+   "fy": 628.0,
+   "in_tok": 1820,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows 'Language' label near bottom-left, partially read; red circle near it.",
+   "decision": "found",
+   "x": 110,
+   "y": 628,
+   "belief_present": 92,
+   "fx": 110.0,
+   "fy": 628.0,
+   "in_tok": 1858,
+   "out_tok": 62
+  }
+ ]
+}

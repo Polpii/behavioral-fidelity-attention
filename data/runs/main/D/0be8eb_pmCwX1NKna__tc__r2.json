@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "0be8eb_pmCwX1NKna",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:43:27+00:00",
+ "seconds": 5.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   480.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   206.0,
+   660.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dialog-like text around center; no OK button clearly visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 480,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1238,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred dialog text; sharp area shows 'JSON' and 'invisible sign' text, no OK button yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 480.0,
+   "in_tok": 1286,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows dialog text; an OK button is visible at bottom center near y=660.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 660,
+   "belief_present": 80,
+   "fx": 206.0,
+   "fy": 600.0,
+   "in_tok": 1335,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows an OK button at bottom center, grey background, near y=660.",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 95,
+   "fx": 206.0,
+   "fy": 660.0,
+   "in_tok": 1374,
+   "out_tok": 63
+  }
+ ]
+}

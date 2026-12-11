@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "5e2ff9_kwwRbupiXD__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7f761a",
+  "patience": 36,
+  "speed": 0.414,
+  "hasty": 0.173,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   60.0,
+   210.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:56+00:00",
+ "seconds": 2.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   90.3,
+   183.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  47,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows no readable text; only colour blobs at top, bottom, and left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 210,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1337,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange-highlighted element labelled Age is visible near gaze, readable clearly.",
+   "decision": "found",
+   "x": 47,
+   "y": 225,
+   "belief_present": 95,
+   "fx": 90.3,
+   "fy": 183.4,
+   "in_tok": 1390,
+   "out_tok": 60
+  }
+ ]
+}

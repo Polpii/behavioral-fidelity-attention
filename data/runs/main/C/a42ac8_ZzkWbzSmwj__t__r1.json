@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "a42ac8_ZzkWbzSmwj",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:30+00:00",
+ "seconds": 10.3,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   160.0,
+   40.0
+  ],
+  [
+   40.0,
+   48.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows folders and thumbnails; the sharp area shows District Market, not File.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1814,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top-left ribbon area shows a blue File tab partially visible at left, near Home tab",
+   "decision": "fixate",
+   "x": 40,
+   "y": 48,
+   "belief_present": 70,
+   "fx": 160.0,
+   "fy": 40.0,
+   "in_tok": 1869,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blue File tab visible at top-left under gaze; text is sharp enough to confirm File label.",
+   "decision": "found",
+   "x": 37,
+   "y": 48,
+   "belief_present": 97,
+   "fx": 40.0,
+   "fy": 48.0,
+   "in_tok": 1908,
+   "out_tok": 63
+  }
+ ]
+}

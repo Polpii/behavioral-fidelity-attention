@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "563395_655LWjSa7d__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   560.0,
+   490.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   595.0,
+   575.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:48:27+00:00",
+ "seconds": 13.4,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   561.5,
+   471.6
+  ],
+  [
+   420.4,
+   268.9
+  ],
+  [
+   724.0,
+   510.0
+  ],
+  [
+   589.0,
+   557.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  595,
+  573
+ ],
+ "steps": [
+  {
+   "observation": "Central menu bar shows Calendar and News; a partial word left of Calendar, possibly target area.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 490,
+   "belief_present": 35,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2552,
+   "out_tok": 66
+  },
+  {
+   "observation": "Menu bar with Get Involved, Calendar, News; no Welcome text visible yet",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 561.5,
+   "fy": 471.6,
+   "in_tok": 2607,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on hummingbird photo; no Welcome text visible here, only blurred periphery.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 420.4,
+   "fy": 268.9,
+   "in_tok": 2646,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred word 'Welcome' appears below menu bar near center-left, around (595,575).",
+   "decision": "fixate",
+   "x": 595,
+   "y": 575,
+   "belief_present": 70,
+   "fx": 724.0,
+   "fy": 510.0,
+   "in_tok": 2687,
+   "out_tok": 64
+  },
+  {
+   "observation": "Welcome text is sharp inside the red circle at gaze point, matching target.",
+   "decision": "found",
+   "x": 595,
+   "y": 573,
+   "belief_present": 95,
+   "fx": 589.0,
+   "fy": 557.6,
+   "in_tok": 2727,
+   "out_tok": 57
+  }
+ ]
+}

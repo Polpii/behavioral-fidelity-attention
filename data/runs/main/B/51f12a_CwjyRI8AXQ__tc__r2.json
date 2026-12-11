@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "51f12a_CwjyRI8AXQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:52:56+00:00",
+ "seconds": 10.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   370.0,
+   655.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   205.0,
+   175.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  175
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark interface; faint elements at top and bottom right, nothing clearly labelled VIEW yet.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 655,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1143,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred dark screen; bottom-right shows FILL AND SIGN button, not VIEW; nothing clear yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 370.0,
+   "fy": 655.0,
+   "in_tok": 1143,
+   "out_tok": 75
+  },
+  {
+   "observation": "Blurred peripheral view; a grey bar near top with small label, possibly VIEW at top band",
+   "decision": "fixate",
+   "x": 205,
+   "y": 175,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 1143,
+   "out_tok": 65
+  },
+  {
+   "observation": "VIEW button visible at gaze center on grey bar, label readable.",
+   "decision": "found",
+   "x": 205,
+   "y": 175,
+   "belief_present": 97,
+   "fx": 205.0,
+   "fy": 175.0,
+   "in_tok": 1143,
+   "out_tok": 54
+  }
+ ]
+}

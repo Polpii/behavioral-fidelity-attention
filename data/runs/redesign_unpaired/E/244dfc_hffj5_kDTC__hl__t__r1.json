@@ -1,0 +1,564 @@
+{
+ "agent": "E",
+ "task_id": "244dfc_hffj5_kDTC__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   900.0,
+   250.0
+  ],
+  [
+   1060.0,
+   540.0
+  ],
+  [
+   590.0,
+   150.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   700.0,
+   610.0
+  ],
+  [
+   693.0,
+   600.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   1069.0,
+   589.0
+  ],
+  [
+   1150.0,
+   300.0
+  ],
+  [
+   1170.0,
+   330.0
+  ],
+  [
+   1184.0,
+   400.0
+  ],
+  [
+   1176.0,
+   470.0
+  ],
+  [
+   1140.0,
+   560.0
+  ],
+  [
+   1170.0,
+   420.0
+  ],
+  [
+   1175.0,
+   590.0
+  ],
+  [
+   1184.0,
+   600.0
+  ],
+  [
+   1140.0,
+   620.0
+  ],
+  [
+   1176.0,
+   600.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1176.0,
+   620.0
+  ],
+  [
+   1180.0,
+   590.0
+  ],
+  [
+   1165.0,
+   655.0
+  ],
+  [
+   1160.0,
+   650.0
+  ],
+  [
+   1165.0,
+   600.0
+  ],
+  [
+   1176.0,
+   620.0
+  ],
+  [
+   1163.0,
+   655.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:59:42+00:00",
+ "seconds": 63.5,
+ "W": 1185,
+ "H": 669,
+ "fixations": [
+  [
+   592.5,
+   334.5
+  ],
+  [
+   293.6,
+   262.1
+  ],
+  [
+   994.0,
+   261.3
+  ],
+  [
+   1087.6,
+   523.2
+  ],
+  [
+   631.9,
+   0.0
+  ],
+  [
+   263.4,
+   610.7
+  ],
+  [
+   693.1,
+   663.3
+  ],
+  [
+   692.8,
+   597.5
+  ],
+  [
+   1069.4,
+   589.6
+  ],
+  [
+   1069.1,
+   589.0
+  ],
+  [
+   1136.5,
+   296.0
+  ],
+  [
+   1176.6,
+   336.3
+  ],
+  [
+   1183.1,
+   390.6
+  ],
+  [
+   1170.6,
+   479.0
+  ],
+  [
+   1150.8,
+   562.4
+  ],
+  [
+   1146.0,
+   393.6
+  ],
+  [
+   1176.3,
+   541.9
+  ],
+  [
+   1184.0,
+   606.1
+  ],
+  [
+   1144.9,
+   617.6
+  ],
+  [
+   1184.0,
+   600.4
+  ],
+  [
+   1126.5,
+   332.8
+  ],
+  [
+   1184.0,
+   563.0
+  ],
+  [
+   1174.9,
+   592.3
+  ],
+  [
+   1160.5,
+   650.1
+  ],
+  [
+   1160.0,
+   650.0
+  ],
+  [
+   1170.9,
+   599.4
+  ],
+  [
+   1175.3,
+   617.4
+  ],
+  [
+   1165.6,
+   660.4
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1165,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Central sharp region shows a man in suit with tie; no readable 'Spy' label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 592.5,
+   "fy": 334.5,
+   "in_tok": 1958,
+   "out_tok": 71
+  },
+  {
+   "observation": "Woman's face in sharp region; no readable Spy label here; check other areas.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 293.6,
+   "fy": 262.1,
+   "in_tok": 2013,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows two women talking in sharp region; no Spy label visible here.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 994.0,
+   "fy": 261.3,
+   "in_tok": 2048,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows a woman in jeans in sharp region; no Spy label visible here.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 1087.6,
+   "fy": 523.2,
+   "in_tok": 2083,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred periphery shows photos; no readable Spy label yet; check lower-left area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 631.9,
+   "fy": 0.0,
+   "in_tok": 2120,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current sharp region shows caption 'randomly picked stranger' near bottom; no Spy label yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 610,
+   "belief_present": 40,
+   "fx": 263.4,
+   "fy": 610.7,
+   "in_tok": 2159,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom area shows a partly visible button with a plus sign; no Spy label read yet.",
+   "decision": "fixate",
+   "x": 693,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 693.1,
+   "fy": 663.3,
+   "in_tok": 2203,
+   "out_tok": 63
+  },
+  {
+   "observation": "Caption at bottom reads 'randomly picked stranger' and 'your question'; no Spy label seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 692.8,
+   "fy": 597.5,
+   "in_tok": 2242,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows woman in jeans and plus button; no Spy label visible yet.",
+   "decision": "fixate",
+   "x": 1069,
+   "y": 589,
+   "belief_present": 50,
+   "fx": 1069.4,
+   "fy": 589.6,
+   "in_tok": 2290,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows woman in jeans and plus button; no Spy label visible yet; right edge unexplored.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1069.1,
+   "fy": 589.0,
+   "in_tok": 2327,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right edge partly visible photo; plus button at right; no Spy label read yet, check right edge.",
+   "decision": "fixate",
+   "x": 1170,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 1136.5,
+   "fy": 296.0,
+   "in_tok": 2372,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right edge partly visible photo; target label not yet seen, check right edge further.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1176.6,
+   "fy": 336.3,
+   "in_tok": 2414,
+   "out_tok": 60
+  },
+  {
+   "observation": "Right edge partly visible photo with red circle; unexplored area beyond right edge, need to check further right.",
+   "decision": "fixate",
+   "x": 1176,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 1183.1,
+   "fy": 390.6,
+   "in_tok": 2450,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right edge partly visible photo with red circle; cannot read labels yet; check further right area.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1170.6,
+   "fy": 479.0,
+   "in_tok": 2494,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right edge partially visible photo; no readable Spy label yet, need to check further right.",
+   "decision": "fixate",
+   "x": 1170,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1150.8,
+   "fy": 562.4,
+   "in_tok": 2534,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right edge still unexplored; a partial photo with overlay text is cut off beyond the panel.",
+   "decision": "fixate",
+   "x": 1175,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 1146.0,
+   "fy": 393.6,
+   "in_tok": 2572,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right edge partially visible photo with overlay text cut off; need to look further right.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1176.3,
+   "fy": 541.9,
+   "in_tok": 2614,
+   "out_tok": 60
+  },
+  {
+   "observation": "Right edge partially visible photo with overlay cut off; need to look further right.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1184.0,
+   "fy": 606.1,
+   "in_tok": 2650,
+   "out_tok": 59
+  },
+  {
+   "observation": "Right edge partially visible photo with overlay text cut off; right side still unexplored.",
+   "decision": "fixate",
+   "x": 1176,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1144.9,
+   "fy": 617.6,
+   "in_tok": 2685,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right edge still unexplored; partial photo with cut-off overlay text beyond panel.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1184.0,
+   "fy": 600.4,
+   "in_tok": 2723,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right edge still shows cut-off photo panels; the far right needs scrolling, unexplored area beyond carousel.",
+   "decision": "fixate",
+   "x": 1176,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1126.5,
+   "fy": 332.8,
+   "in_tok": 2763,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right edge is cut off; a partial photo with overlay text sits beyond the panel, needs scrolling right.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 1184.0,
+   "fy": 563.0,
+   "in_tok": 2812,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right edge cut-off panel with overlay text; far right still unexplored beyond carousel.",
+   "decision": "fixate",
+   "x": 1165,
+   "y": 655,
+   "belief_present": 40,
+   "fx": 1174.9,
+   "fy": 592.3,
+   "in_tok": 2859,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right edge still cut off; carousel continues beyond panel, plus button at bottom right.",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 1160.5,
+   "fy": 650.1,
+   "in_tok": 2900,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right edge still cut off; carousel continues beyond panel, need to scroll right.",
+   "decision": "fixate",
+   "x": 1165,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1160.0,
+   "fy": 650.0,
+   "in_tok": 2940,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right edge still cut off; carousel continues beyond panel, need to scroll right to check.",
+   "decision": "fixate",
+   "x": 1176,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 1170.9,
+   "fy": 599.4,
+   "in_tok": 2978,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right edge still cut off; carousel continues beyond panel, need to scroll right.",
+   "decision": "fixate",
+   "x": 1163,
+   "y": 655,
+   "belief_present": 40,
+   "fx": 1175.3,
+   "fy": 617.4,
+   "in_tok": 3018,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right edge still cut off; carousel continues beyond panel, no Spy label seen.",
+   "decision": "absent",
+   "x": 1165,
+   "y": 660,
+   "belief_present": 15,
+   "fx": 1165.6,
+   "fy": 660.4,
+   "in_tok": 3056,
+   "out_tok": 62
+  }
+ ]
+}

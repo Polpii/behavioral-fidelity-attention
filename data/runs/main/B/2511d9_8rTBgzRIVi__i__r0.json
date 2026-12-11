@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "2511d9_8rTBgzRIVi",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:04+00:00",
+ "seconds": 18.1,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   720.0,
+   430.0
+  ],
+  [
+   760.0,
+   385.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  760,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Blurred scene shows red tram with Buena Vista sign; target likely the tram at center-right.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 430,
+   "belief_present": 70,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 3110,
+   "out_tok": 66
+  },
+  {
+   "observation": "Red tram with Buena Vista St sign visible in periphery; need to confirm target location near top center.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 385,
+   "belief_present": 85,
+   "fx": 720.0,
+   "fy": 430.0,
+   "in_tok": 3110,
+   "out_tok": 66
+  },
+  {
+   "observation": "Target tram sign BUENA VISTA ST is sharp under gaze; red tram visible.",
+   "decision": "found",
+   "x": 760,
+   "y": 385,
+   "belief_present": 97,
+   "fx": 760.0,
+   "fy": 385.0,
+   "in_tok": 3110,
+   "out_tok": 63
+  }
+ ]
+}

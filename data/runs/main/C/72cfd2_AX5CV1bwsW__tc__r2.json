@@ -1,0 +1,130 @@
+{
+ "agent": "C",
+ "task_id": "72cfd2_AX5CV1bwsW",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:49:45+00:00",
+ "seconds": 26.2,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   375.0,
+   320.0
+  ],
+  [
+   375.0,
+   430.0
+  ],
+  [
+   375.0,
+   545.0
+  ],
+  [
+   155.0,
+   545.0
+  ],
+  [
+   155.0,
+   220.0
+  ],
+  [
+   200.0,
+   325.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  215,
+  330
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows thumbnails and a Tututu banner; no readable target yet.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1846,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows Kids Pedia tile; target 'appu series' not seen; check other tiles.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 375.0,
+   "fy": 320.0,
+   "in_tok": 1899,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows Learn Box tile; not appu series. Check lower-left tile row next.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 545,
+   "belief_present": 55,
+   "fx": 375.0,
+   "fy": 430.0,
+   "in_tok": 1943,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows Hoopla Kidz tile; not appu series. Lower-left tile row unchecked.",
+   "decision": "fixate",
+   "x": 155,
+   "y": 545,
+   "belief_present": 40,
+   "fx": 375.0,
+   "fy": 545.0,
+   "in_tok": 1984,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on Nursery Day tile; no 'appu series' label read yet; remaining unchecked tiles top-left.",
+   "decision": "fixate",
+   "x": 155,
+   "y": 220,
+   "belief_present": 40,
+   "fx": 155.0,
+   "fy": 545.0,
+   "in_tok": 2031,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on Tututu TV tile; Appu Series tile is the tile below, unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 325,
+   "belief_present": 70,
+   "fx": 155.0,
+   "fy": 220.0,
+   "in_tok": 2081,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze now on Appu Series tile; label reads APPU SERIES clearly in red circle.",
+   "decision": "found",
+   "x": 215,
+   "y": 330,
+   "belief_present": 97,
+   "fx": 200.0,
+   "fy": 325.0,
+   "in_tok": 2124,
+   "out_tok": 64
+  }
+ ]
+}

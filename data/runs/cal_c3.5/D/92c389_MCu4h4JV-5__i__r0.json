@@ -1,0 +1,209 @@
+{
+ "agent": "D",
+ "task_id": "92c389_MCu4h4JV-5",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:38+00:00",
+ "seconds": 36.5,
+ "W": 1187,
+ "H": 667,
+ "fixations": [
+  [
+   593.5,
+   333.5
+  ],
+  [
+   180.0,
+   60.0
+  ],
+  [
+   180.0,
+   30.0
+  ],
+  [
+   60.0,
+   30.0
+  ],
+  [
+   60.0,
+   330.0
+  ],
+  [
+   60.0,
+   330.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1050.0,
+   400.0
+  ],
+  [
+   1000.0,
+   130.0
+  ],
+  [
+   955.0,
+   45.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  935,
+  45
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with article card and photo; no clear back-arrow Keyboard header visible yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.5,
+   "in_tok": 1899,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows Starred Items header; target Keyboard header not here, likely elsewhere.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 30,
+   "belief_present": 40,
+   "fx": 180.0,
+   "fy": 60.0,
+   "in_tok": 1954,
+   "out_tok": 66
+  },
+  {
+   "observation": "Starred Items header is here; target Keyboard header not visible, likely elsewhere on screen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 30,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 30.0,
+   "in_tok": 1996,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top-left header; Starred Items visible, no Keyboard back-arrow here; left menu area unexplored below",
+   "decision": "fixate",
+   "x": 60,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 30.0,
+   "in_tok": 2037,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze at left edge; blurred cards visible, no Keyboard back-arrow header seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 60.0,
+   "fy": 330.0,
+   "in_tok": 2087,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left edge explored; cards blurred. Keyboard header likely in unexplored lower or right areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 60.0,
+   "fy": 330.0,
+   "in_tok": 2131,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows App Submission card blurred; no Keyboard back-arrow header visible nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2174,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows card footers blurred; no Keyboard back-arrow header seen; right side unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2216,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right settings panel visible but text blurred; Keyboard header not yet seen there.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 2261,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right panel shows keyboard shortcut list; current gaze near Next/Previous; no back-arrow Keyboard header seen yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 1050.0,
+   "fy": 400.0,
+   "in_tok": 2299,
+   "out_tok": 84
+  },
+  {
+   "observation": "Faint Keyboard header with back-arrow icon at top of right panel, needs sharp check.",
+   "decision": "fixate",
+   "x": 955,
+   "y": 45,
+   "belief_present": 70,
+   "fx": 1000.0,
+   "fy": 130.0,
+   "in_tok": 2354,
+   "out_tok": 178
+  },
+  {
+   "observation": "Gaze already on Keyboard header with back-arrow at top right; target appears matched there.",
+   "decision": "found",
+   "x": 935,
+   "y": 45,
+   "belief_present": 95,
+   "fx": 955.0,
+   "fy": 45.0,
+   "in_tok": 2395,
+   "out_tok": 61
+  }
+ ]
+}

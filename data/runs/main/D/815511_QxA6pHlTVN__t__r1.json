@@ -1,0 +1,224 @@
+{
+ "agent": "D",
+ "task_id": "815511_QxA6pHlTVN",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:23:46+00:00",
+ "seconds": 28.5,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   470.0,
+   360.0
+  ],
+  [
+   820.0,
+   200.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   470.0,
+   130.0
+  ],
+  [
+   200.0,
+   180.0
+  ],
+  [
+   220.0,
+   330.0
+  ],
+  [
+   80.0,
+   330.0
+  ],
+  [
+   90.0,
+   170.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   345.0,
+   375.0
+  ],
+  [
+   1000.0,
+   500.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1000,
+  500
+ ],
+ "steps": [
+  {
+   "observation": "Gaze center is empty dark area; a small label fragment near left panel at x~515.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 360,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1861,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on a book card 'The Machinery of the Universe'; not the target. Other clusters blurred.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 470.0,
+   "fy": 360.0,
+   "in_tok": 1911,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on empty dark area; right side unexplored, blurred clusters elsewhere.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 820.0,
+   "fy": 200.0,
+   "in_tok": 1956,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on empty dark area; blurred clusters at top-left and bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 640.0,
+   "fy": 420.0,
+   "in_tok": 1996,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on 'Code' book card; not the target. Left and top clusters still unread.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 130,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 560.0,
+   "in_tok": 2038,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on 'Diary' card, not target; left and top-left clusters still unread.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 470.0,
+   "fy": 130.0,
+   "in_tok": 2076,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Quick Notes card, not target; left-middle cluster and right side still unread.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 180.0,
+   "in_tok": 2114,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Algebra of Logic card, not target; left cluster and right side still unread.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 220.0,
+   "fy": 330.0,
+   "in_tok": 2154,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Principia card in left-middle; text reads Philosophiae Naturalis, not Studies. Top-left dark card unread.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 170,
+   "belief_present": 45,
+   "fx": 80.0,
+   "fy": 330.0,
+   "in_tok": 2193,
+   "out_tok": 84
+  },
+  {
+   "observation": "Gaze on All pages card; text reads '# All pages', not Studies. Remaining areas unread on right.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 90.0,
+   "fy": 170.0,
+   "in_tok": 2248,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Drafts card, not target; dark middle card and bottom-left card unread.",
+   "decision": "fixate",
+   "x": 345,
+   "y": 375,
+   "belief_present": 55,
+   "fx": 640.0,
+   "fy": 120.0,
+   "in_tok": 2293,
+   "out_tok": 209
+  },
+  {
+   "observation": "Gaze on Space, Time and Gravitation card; not Studies. Remaining unread areas are sparse; bottom-right empty.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 25,
+   "fx": 345.0,
+   "fy": 375.0,
+   "in_tok": 2332,
+   "out_tok": 84
+  },
+  {
+   "observation": "All visible book cards checked; no 'Studies' label found, right side appears empty.",
+   "decision": "absent",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 20,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 2387,
+   "out_tok": 287
+  }
+ ]
+}

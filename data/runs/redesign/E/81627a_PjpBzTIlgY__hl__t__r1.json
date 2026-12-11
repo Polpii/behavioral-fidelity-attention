@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "81627a_PjpBzTIlgY__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4df59e",
+  "patience": 23,
+  "speed": 0.052,
+  "hasty": 0.181,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   250.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1150.0,
+   300.0
+  ],
+  [
+   1160.0,
+   600.0
+  ],
+  [
+   1110.0,
+   672.0
+  ],
+  [
+   1300.0,
+   650.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:41+00:00",
+ "seconds": 24.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   333.4,
+   337.9
+  ],
+  [
+   189.9,
+   297.8
+  ],
+  [
+   907.3,
+   338.9
+  ],
+  [
+   1160.6,
+   322.3
+  ],
+  [
+   1110.1,
+   577.5
+  ],
+  [
+   1116.5,
+   691.4
+  ],
+  [
+   1319.2,
+   655.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1319,
+  671
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows large colour blocks; no readable text yet near gaze.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2643,
+   "out_tok": 61
+  },
+  {
+   "observation": "Center-left shows partial text 'nance by C' and 'for an intimate virtu'; no Electronics visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 333.4,
+   "fy": 337.9,
+   "in_tok": 2693,
+   "out_tok": 73
+  },
+  {
+   "observation": "Center-left shows Dell promo text; no Electronics label visible yet nearby.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 189.9,
+   "fy": 297.8,
+   "in_tok": 2742,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right side shows colorful blurred abstract imagery; no readable Electronics label near gaze.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 907.3,
+   "fy": 338.9,
+   "in_tok": 2779,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right side shows abstract imagery; no readable Electronics label near current gaze.",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1160.6,
+   "fy": 322.3,
+   "in_tok": 2821,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze near icon with small blurred label below; text unreadable, likely a category label. Check the label below.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 672,
+   "belief_present": 40,
+   "fx": 1110.1,
+   "fy": 577.5,
+   "in_tok": 2858,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on 'Servers & Storage' label; Electronics not visible; check nearby category tiles to the right.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 1116.5,
+   "fy": 691.4,
+   "in_tok": 2902,
+   "out_tok": 72
+  },
+  {
+   "observation": "Electronics label is visible under headphone icon at gaze point, highlighted tile.",
+   "decision": "found",
+   "x": 1319,
+   "y": 671,
+   "belief_present": 95,
+   "fx": 1319.2,
+   "fy": 655.7,
+   "in_tok": 2950,
+   "out_tok": 60
+  }
+ ]
+}

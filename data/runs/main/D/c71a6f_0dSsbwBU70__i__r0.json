@@ -1,0 +1,239 @@
+{
+ "agent": "D",
+ "task_id": "c71a6f_0dSsbwBU70",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:11:06+00:00",
+ "seconds": 31.7,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   880.0,
+   90.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   1040.0,
+   600.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   60.0,
+   120.0
+  ],
+  [
+   120.0,
+   20.0
+  ],
+  [
+   400.0,
+   25.0
+  ],
+  [
+   640.0,
+   25.0
+  ],
+  [
+   660.0,
+   24.0
+  ],
+  [
+   520.0,
+   24.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  500,
+  24
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a person in light shirt and dark background; no search box visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1870,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows a user profile card; no search field under gaze yet",
+   "decision": "fixate",
+   "x": 880,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 1922,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on live badge and viewer count; no search box here, top-right is live stats.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 880.0,
+   "fy": 90.0,
+   "in_tok": 1954,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on video area; no search box visible; search bar likely elsewhere, try top-left or bottom",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 420.0,
+   "in_tok": 1991,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on video top area; no search box seen; try bottom-left or right edge.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 120.0,
+   "in_tok": 2034,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on bottom-right live thumbnail; no search box visible here, bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 1040.0,
+   "fy": 600.0,
+   "in_tok": 2071,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom-left graph area; no search box visible; top-left and mid-left unexplored",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 2115,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on sidebar user list; no search box visible; top-left area unexplored",
+   "decision": "fixate",
+   "x": 60,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 300.0,
+   "in_tok": 2157,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze on left nav; target is a light grey search box, not yet seen. Unexplored: top-center header area.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 20,
+   "belief_present": 50,
+   "fx": 60.0,
+   "fy": 120.0,
+   "in_tok": 2193,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on TikTok logo at top-left; no search box visible here; explore top header center.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 25,
+   "belief_present": 55,
+   "fx": 120.0,
+   "fy": 20.0,
+   "in_tok": 2240,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze at top header center shows only red circle area; no search box clearly visible yet, header right side unexplored.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 25,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 25.0,
+   "in_tok": 2279,
+   "out_tok": 70
+  },
+  {
+   "observation": "Header search bar with magnifier icon is near gaze; placeholder text needs a closer look.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 24,
+   "belief_present": 75,
+   "fx": 640.0,
+   "fy": 25.0,
+   "in_tok": 2325,
+   "out_tok": 447
+  },
+  {
+   "observation": "Search bar at top center is near gaze; placeholder text still needs closer look at left part of bar.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 24,
+   "belief_present": 70,
+   "fx": 660.0,
+   "fy": 24.0,
+   "in_tok": 2365,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze is on the search bar; placeholder text reads Search, matching target.",
+   "decision": "found",
+   "x": 500,
+   "y": 24,
+   "belief_present": 92,
+   "fx": 520.0,
+   "fy": 24.0,
+   "in_tok": 2406,
+   "out_tok": 58
+  }
+ ]
+}

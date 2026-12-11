@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "5eb5e5__l2h_tdsMZ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:54:24+00:00",
+ "seconds": 23.7,
+ "W": 1305,
+ "H": 666,
+ "fixations": [
+  [
+   652.5,
+   333.0
+  ],
+  [
+   652.0,
+   250.0
+  ],
+  [
+   652.0,
+   455.0
+  ],
+  [
+   300.0,
+   450.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   1150.0,
+   455.0
+  ],
+  [
+   1150.0,
+   455.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1150,
+  455
+ ],
+ "steps": [
+  {
+   "observation": "Gaze centre shows pink bar; label '{ Smile }' sharp above at top, not target text yet.",
+   "decision": "fixate",
+   "x": 652,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 652.5,
+   "fy": 333.0,
+   "in_tok": 1958,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze shows '[ Smile ]' label, not '[smile]' target; another blurred label lower center.",
+   "decision": "fixate",
+   "x": 652,
+   "y": 455,
+   "belief_present": 45,
+   "fx": 652.0,
+   "fy": 250.0,
+   "in_tok": 2016,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows '[ Smile ]' label, not '[smile]'; other labels are blurred decoys.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 652.0,
+   "fy": 455.0,
+   "in_tok": 2061,
+   "out_tok": 71
+  },
+  {
+   "observation": "Three Smile-style labels checked; none read exactly [smile]; left area unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 450.0,
+   "in_tok": 2108,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at upper-left green area; labels checked so far are decoys, none reads [smile]; right side unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 300.0,
+   "in_tok": 2147,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on empty green area right side; no label here, right side unexplored.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 455,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 250.0,
+   "in_tok": 2196,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on empty green area at lower right; no label visible here.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 455,
+   "belief_present": 55,
+   "fx": 1150.0,
+   "fy": 455.0,
+   "in_tok": 2230,
+   "out_tok": 55
+  },
+  {
+   "observation": "Lower right green area empty; all visible labels are decoys; unexplored regions remain.",
+   "decision": "absent",
+   "x": 1150,
+   "y": 455,
+   "belief_present": 15,
+   "fx": 1150.0,
+   "fy": 455.0,
+   "in_tok": 2261,
+   "out_tok": 62
+  }
+ ]
+}

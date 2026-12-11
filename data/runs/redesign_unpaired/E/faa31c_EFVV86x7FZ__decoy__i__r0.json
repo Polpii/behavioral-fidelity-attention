@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0a02de",
+  "patience": 25,
+  "speed": 0.087,
+  "hasty": 0.1,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1000.0,
+   210.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:50:51+00:00",
+ "seconds": 6.5,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   913.8,
+   267.2
+  ],
+  [
+   1013.4,
+   210.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1062,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows a dielectric diagram and blurred textures; target is a small '5' and cross, not visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1954,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze near 'unity \u03b5r' label; target is a small '5' and cross, not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 210,
+   "belief_present": 50,
+   "fx": 913.8,
+   "fy": 267.2,
+   "in_tok": 2014,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows an input box containing '5' with an X mark, matching target.",
+   "decision": "found",
+   "x": 1062,
+   "y": 176,
+   "belief_present": 95,
+   "fx": 1013.4,
+   "fy": 210.7,
+   "in_tok": 2056,
+   "out_tok": 58
+  }
+ ]
+}

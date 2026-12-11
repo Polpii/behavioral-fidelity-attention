@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "b02217_ltSXhNj4ik",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:31:46+00:00",
+ "seconds": 5.3,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   150.0,
+   530.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  135,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Central red promotional panel visible; no green Learn More button clearly seen yet; green blob at left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 530,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2255,
+   "out_tok": 66
+  },
+  {
+   "observation": "Green Learn More button visible inside red circle at left, text readable.",
+   "decision": "found",
+   "x": 135,
+   "y": 530,
+   "belief_present": 96,
+   "fx": 150.0,
+   "fy": 530.0,
+   "in_tok": 2310,
+   "out_tok": 58
+  }
+ ]
+}

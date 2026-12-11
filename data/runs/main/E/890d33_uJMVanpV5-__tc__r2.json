@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "890d33_uJMVanpV5-",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   150.0,
+   90.0
+  ],
+  [
+   470.0,
+   80.0
+  ],
+  [
+   600.0,
+   200.0
+  ],
+  [
+   300.0,
+   230.0
+  ],
+  [
+   470.0,
+   215.0
+  ],
+  [
+   640.0,
+   60.0
+  ],
+  [
+   300.0,
+   85.0
+  ],
+  [
+   283.0,
+   88.0
+  ],
+  [
+   285.0,
+   87.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:41:18+00:00",
+ "seconds": 16.3,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   144.0,
+   122.0
+  ],
+  [
+   490.0,
+   102.4
+  ],
+  [
+   601.0,
+   200.5
+  ],
+  [
+   319.5,
+   264.2
+  ],
+  [
+   455.0,
+   226.8
+  ],
+  [
+   646.2,
+   73.0
+  ],
+  [
+   411.7,
+   83.5
+  ],
+  [
+   290.5,
+   51.7
+  ],
+  [
+   283.8,
+   84.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  283,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on center; blurred periphery shows blue band at top-left; no clear remove label yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1477,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near Add Files/Add Folder buttons; blue band at top, no remove label read yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 80,
+   "belief_present": 60,
+   "fx": 144.0,
+   "fy": 122.0,
+   "in_tok": 1532,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on progress bar area; blue band at top-left, no remove label readable yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 490.0,
+   "fy": 102.4,
+   "in_tok": 1575,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on file list; blurred periphery shows blue-ish button bands, no remove label readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 230,
+   "belief_present": 55,
+   "fx": 601.0,
+   "fy": 200.5,
+   "in_tok": 1613,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze over dialog with file format text; blue band regions seen at top, no remove label readable yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 215,
+   "belief_present": 60,
+   "fx": 319.5,
+   "fy": 264.2,
+   "in_tok": 1657,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on file entry #6; blurred periphery shows file rows but no readable remove label yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 455.0,
+   "fy": 226.8,
+   "in_tok": 1699,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-right controls; no remove label readable; blue regions remain unchecked near file rows.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 85,
+   "belief_present": 60,
+   "fx": 646.2,
+   "fy": 73.0,
+   "in_tok": 1741,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Clear button; blue band at top-left near Add Files, no remove label readable yet.",
+   "decision": "fixate",
+   "x": 283,
+   "y": 88,
+   "belief_present": 55,
+   "fx": 411.7,
+   "fy": 83.5,
+   "in_tok": 1784,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze is on Remove button area; label appears readable near center top, verifying target.",
+   "decision": "fixate",
+   "x": 285,
+   "y": 87,
+   "belief_present": 70,
+   "fx": 290.5,
+   "fy": 51.7,
+   "in_tok": 1826,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze near Remove button at top; label appears readable, verifying it is the target.",
+   "decision": "found",
+   "x": 283,
+   "y": 87,
+   "belief_present": 92,
+   "fx": 283.8,
+   "fy": 84.0,
+   "in_tok": 1862,
+   "out_tok": 58
+  }
+ ]
+}

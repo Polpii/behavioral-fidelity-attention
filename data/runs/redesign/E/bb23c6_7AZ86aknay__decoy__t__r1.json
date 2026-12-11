@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "bb23c6_7AZ86aknay__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:41+00:00",
+ "seconds": 3.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   169.9,
+   602.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  169,
+  577
+ ],
+ "steps": [
+  {
+   "observation": "Blurred movie poster with title text 'HIDDEN' in center; no GET TICKETS visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1321,
+   "out_tok": 75
+  },
+  {
+   "observation": "Blue button in lower area reads GET TICK... partially; gaze is near it, text legible enough to confirm.",
+   "decision": "found",
+   "x": 169,
+   "y": 577,
+   "belief_present": 92,
+   "fx": 169.9,
+   "fy": 602.7,
+   "in_tok": 1380,
+   "out_tok": 68
+  }
+ ]
+}

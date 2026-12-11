@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "94b1bc_o2b8K6e2Cj",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:04+00:00",
+ "seconds": 4.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   205.0,
+   457.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  457
+ ],
+ "steps": [
+  {
+   "observation": "Purple ad banner with Download Vice City text; white button below reads Cheats GTA VC Player.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 457,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1150,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on white button reading Cheats GTA+VC - Player, appears to be target text.",
+   "decision": "found",
+   "x": 205,
+   "y": 457,
+   "belief_present": 92,
+   "fx": 205.0,
+   "fy": 457.0,
+   "in_tok": 1150,
+   "out_tok": 62
+  }
+ ]
+}

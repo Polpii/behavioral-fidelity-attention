@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "93527f_HUAGYbA73h__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   380.0
+  ],
+  [
+   316.0,
+   385.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:51:52+00:00",
+ "seconds": 5.5,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   295.0,
+   421.5
+  ],
+  [
+   308.8,
+   382.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Center view shows only dark background; blurred blue clusters left and right, no clear button.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1960,
+   "out_tok": 61
+  },
+  {
+   "observation": "Red circle over WakeOnLan button; Lookup button just above, looks like target text.",
+   "decision": "fixate",
+   "x": 316,
+   "y": 385,
+   "belief_present": 60,
+   "fx": 295.0,
+   "fy": 421.5,
+   "in_tok": 2010,
+   "out_tok": 67
+  },
+  {
+   "observation": "Red circle is on Lookup button; text reads Lookup, matches target.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 92,
+   "fx": 308.8,
+   "fy": 382.8,
+   "in_tok": 2048,
+   "out_tok": 56
+  }
+ ]
+}

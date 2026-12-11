@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   470.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   985.0,
+   160.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:05:13+00:00",
+ "seconds": 12.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   288.7,
+   490.4
+  ],
+  [
+   981.9,
+   210.9
+  ],
+  [
+   983.1,
+   157.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  983,
+  157
+ ],
+ "steps": [
+  {
+   "observation": "Blurred centre shows a person sitting; no readable text near gaze, peripheral layout unclear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2683,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue button 'Start your free trial' at gaze; no Good Omens logo visible here",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 288.7,
+   "fy": 490.4,
+   "in_tok": 2739,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze near 'Good Omens' title card at top right; text partially readable, looks like target area.",
+   "decision": "fixate",
+   "x": 985,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 981.9,
+   "fy": 210.9,
+   "in_tok": 2778,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Good Omens title card at top right; text reads 'Good Om' with Amazon Original above, matching target.",
+   "decision": "found",
+   "x": 983,
+   "y": 157,
+   "belief_present": 90,
+   "fx": 983.1,
+   "fy": 157.4,
+   "in_tok": 2819,
+   "out_tok": 76
+  }
+ ]
+}

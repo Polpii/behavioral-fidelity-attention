@@ -1,0 +1,145 @@
+{
+ "agent": "C",
+ "task_id": "cd6b02_Jhz3kGciGM",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:05+00:00",
+ "seconds": 31.5,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   1060.0,
+   380.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1040.0,
+   560.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   600.0,
+   560.0
+  ],
+  [
+   300.0,
+   520.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  590
+ ],
+ "steps": [
+  {
+   "observation": "Blurred scene of cars on a road; no legible text visible near gaze, orange blur at right edge.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 380,
+   "belief_present": 55,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1849,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp view shows orange building block with no legible text; target not here yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 1060.0,
+   "fy": 380.0,
+   "in_tok": 1906,
+   "out_tok": 58
+  },
+  {
+   "observation": "Sharp view shows dark road and pause/LIVE HUD; no orange Instaram sign here.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 1940,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on orange building block, no legible text; left and bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 420.0,
+   "in_tok": 1984,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on orange building block near bottom right; no legible text; bottom-left unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 1040.0,
+   "fy": 560.0,
+   "in_tok": 2023,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on orange building bottom right; no legible text. Left side and bottom unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2064,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on dark road near center-bottom; no orange Instaram sign visible; left side unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 560.0,
+   "in_tok": 2104,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp view at gaze shows a blurry orange sign with partial text, likely INSTARAM, at lower left.",
+   "decision": "found",
+   "x": 200,
+   "y": 590,
+   "belief_present": 85,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 2148,
+   "out_tok": 70
+  }
+ ]
+}

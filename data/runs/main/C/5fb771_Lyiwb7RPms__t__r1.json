@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "5fb771_Lyiwb7RPms",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:51+00:00",
+ "seconds": 13.8,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   400.0,
+   205.0
+  ],
+  [
+   230.0,
+   207.0
+  ],
+  [
+   228.0,
+   207.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  228,
+  207
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows Capito visits Logan CoC article; no sports label here. Red nav bar above likely holds categories.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 205,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2424,
+   "out_tok": 74
+  },
+  {
+   "observation": "Nav bar has red tabs; OPINION and FEATURES sharp, no sports label yet; check left nav items.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 207,
+   "belief_present": 50,
+   "fx": 400.0,
+   "fy": 205.0,
+   "in_tok": 2487,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on nav bar; SPORTS tab appears near current gaze but text not yet clearly read.",
+   "decision": "fixate",
+   "x": 228,
+   "y": 207,
+   "belief_present": 70,
+   "fx": 230.0,
+   "fy": 207.0,
+   "in_tok": 2535,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on nav bar; SPORTS tab text is sharp now and reads sports.",
+   "decision": "found",
+   "x": 228,
+   "y": 207,
+   "belief_present": 95,
+   "fx": 228.0,
+   "fy": 207.0,
+   "in_tok": 2579,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "62f428_RvzdxjJqrK",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:03+00:00",
+ "seconds": 3.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  53
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen; yellow header band at top, white body, no clear text visible at center.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1223,
+   "out_tok": 61
+  },
+  {
+   "observation": "Yellow header shows blurred title 'Recent flight searches' under current gaze; text is sharp here.",
+   "decision": "found",
+   "x": 206,
+   "y": 53,
+   "belief_present": 95,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1273,
+   "out_tok": 71
+  }
+ ]
+}

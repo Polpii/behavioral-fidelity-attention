@@ -1,0 +1,412 @@
+{
+ "agent": "E",
+ "task_id": "57879f_X-IWiPqTyu",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   900.0,
+   560.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   300.0,
+   180.0
+  ],
+  [
+   450.0,
+   780.0
+  ],
+  [
+   367.0,
+   790.0
+  ],
+  [
+   400.0,
+   885.0
+  ],
+  [
+   560.0,
+   870.0
+  ],
+  [
+   640.0,
+   860.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   560.0,
+   870.0
+  ],
+  [
+   250.0,
+   870.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   150.0,
+   700.0
+  ],
+  [
+   100.0,
+   760.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:06:08+00:00",
+ "seconds": 55.7,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   925.7,
+   564.6
+  ],
+  [
+   1015.5,
+   245.9
+  ],
+  [
+   958.4,
+   584.6
+  ],
+  [
+   630.7,
+   702.6
+  ],
+  [
+   329.3,
+   472.7
+  ],
+  [
+   259.5,
+   687.9
+  ],
+  [
+   350.1,
+   324.5
+  ],
+  [
+   305.4,
+   159.0
+  ],
+  [
+   367.5,
+   676.8
+  ],
+  [
+   362.4,
+   800.0
+  ],
+  [
+   398.4,
+   887.7
+  ],
+  [
+   578.1,
+   839.5
+  ],
+  [
+   632.3,
+   856.6
+  ],
+  [
+   689.6,
+   885.4
+  ],
+  [
+   565.5,
+   893.6
+  ],
+  [
+   262.6,
+   816.0
+  ],
+  [
+   203.8,
+   610.9
+  ],
+  [
+   140.5,
+   702.9
+  ],
+  [
+   101.0,
+   754.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  795
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible; gaze on white panel with red text, no clear Shop Secure Online button yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2352,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on grey empty area right of panel; no button visible here, text blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 925.7,
+   "fy": 564.6,
+   "in_tok": 2408,
+   "out_tok": 66
+  },
+  {
+   "observation": "Grey empty area right side; no button-like text visible in periphery here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1015.5,
+   "fy": 245.9,
+   "in_tok": 2445,
+   "out_tok": 57
+  },
+  {
+   "observation": "Grey empty right area again; no button text visible; white panel left unexplored at bottom.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 958.4,
+   "fy": 584.6,
+   "in_tok": 2477,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central white panel text visible but no Shop Secure Online button yet; check left areas",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 630.7,
+   "fy": 702.6,
+   "in_tok": 2515,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current fixation on left panel text; no Shop Secure Online button seen yet, check lower-left white area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 329.3,
+   "fy": 472.7,
+   "in_tok": 2551,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on left panel lower text; target black-on-white button not yet seen; check upper-left and lower areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 259.5,
+   "fy": 687.9,
+   "in_tok": 2595,
+   "out_tok": 71
+  },
+  {
+   "observation": "Left panel lower text checked; no Shop Secure Online button seen. Upper-left header area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 350.1,
+   "fy": 324.5,
+   "in_tok": 2642,
+   "out_tok": 69
+  },
+  {
+   "observation": "Upper-left header checked; target not seen. Lower area of white panel unexplored near bottom.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 305.4,
+   "fy": 159.0,
+   "in_tok": 2687,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on left panel lower text; no Shop Secure Online button seen yet, lower white area unexplored.",
+   "decision": "fixate",
+   "x": 367,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 367.5,
+   "fy": 676.8,
+   "in_tok": 2728,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on lower text; no Shop Secure Online button seen; bottom white area near y=880 unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 885,
+   "belief_present": 45,
+   "fx": 362.4,
+   "fy": 800.0,
+   "in_tok": 2774,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom white area near current gaze unexplored; target not yet seen; check bottom region.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 398.4,
+   "fy": 887.7,
+   "in_tok": 2822,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze near register-now text; no black Shop Secure Online button visible yet; check lower-right panel area",
+   "decision": "fixate",
+   "x": 640,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 578.1,
+   "fy": 839.5,
+   "in_tok": 2861,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower-right panel area checked; no black Shop Secure Online button visible yet; red circle near bottom.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 632.3,
+   "fy": 856.6,
+   "in_tok": 2905,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom white panel area near current gaze; no black Shop Secure Online button seen yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 689.6,
+   "fy": 885.4,
+   "in_tok": 2950,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom area near gaze checked; no black Shop Secure Online button seen; lower-left unexplored.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 870,
+   "belief_present": 35,
+   "fx": 565.5,
+   "fy": 893.6,
+   "in_tok": 2990,
+   "out_tok": 69
+  },
+  {
+   "observation": "Searched most of the white panel; no black Shop Secure Online button seen yet; left-middle area unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 262.6,
+   "fy": 816.0,
+   "in_tok": 3035,
+   "out_tok": 70
+  },
+  {
+   "observation": "Left edge area near gaze is blurred; the target black button not seen yet; checking the left-middle red text region.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 203.8,
+   "fy": 610.9,
+   "in_tok": 3081,
+   "out_tok": 69
+  },
+  {
+   "observation": "Left sidebar menu with black bars; current gaze near menu; target button may be among items below",
+   "decision": "fixate",
+   "x": 100,
+   "y": 760,
+   "belief_present": 35,
+   "fx": 140.5,
+   "fy": 702.9,
+   "in_tok": 3126,
+   "out_tok": 62
+  },
+  {
+   "observation": "Black bar with white text 'n Secure' and 'ine' below, matching target style in sidebar.",
+   "decision": "found",
+   "x": 60,
+   "y": 795,
+   "belief_present": 90,
+   "fx": 101.0,
+   "fy": 754.2,
+   "in_tok": 3164,
+   "out_tok": 328
+  }
+ ]
+}

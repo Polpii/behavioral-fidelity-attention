@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "08d1eb_eIVxvgIzBd",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:10+00:00",
+ "seconds": 15.0,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   700.0,
+   390.0
+  ],
+  [
+   560.0,
+   385.0
+  ],
+  [
+   1020.0,
+   320.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1020,
+  320
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen with blue buttons; center shows gray bar, no clear text yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 390,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1765,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred layout; blue bars and grey rows, no readable text near gaze.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 385,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 390.0,
+   "in_tok": 1765,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred blue buttons; center shows a blue bar with text, unclear label; none readable as disconnect.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 560.0,
+   "fy": 385.0,
+   "in_tok": 1765,
+   "out_tok": 70
+  },
+  {
+   "observation": "Disconnect button is sharp inside gaze circle at center-right.",
+   "decision": "found",
+   "x": 1020,
+   "y": 320,
+   "belief_present": 95,
+   "fx": 1020.0,
+   "fy": 320.0,
+   "in_tok": 1766,
+   "out_tok": 55
+  }
+ ]
+}

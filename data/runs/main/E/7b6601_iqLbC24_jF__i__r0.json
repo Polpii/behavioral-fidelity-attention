@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "7b6601_iqLbC24_jF",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d3f231",
+  "patience": 21,
+  "speed": 0.078,
+  "hasty": 0.312,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   400.0,
+   420.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   700.0,
+   160.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:05:12+00:00",
+ "seconds": 22.0,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   974.1,
+   289.0
+  ],
+  [
+   1088.4,
+   398.4
+  ],
+  [
+   253.4,
+   498.2
+  ],
+  [
+   111.5,
+   304.8
+  ],
+  [
+   350.1,
+   101.5
+  ],
+  [
+   698.5,
+   180.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  726,
+  168
+ ],
+ "steps": [
+  {
+   "observation": "Sharp circle shows a grey blob with dark marks, not clearly text; peripheral layout unclear.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2659,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows blurry grey region; the earlier blob near centre-left has dark marks, not clear text.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 974.1,
+   "fy": 289.0,
+   "in_tok": 2717,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view is blurry grey; nothing text-like sharp near gaze; blob earlier had dark marks.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1088.4,
+   "fy": 398.4,
+   "in_tok": 2762,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows plain white surface with no text near left gaze; blob earlier unclear.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 253.4,
+   "fy": 498.2,
+   "in_tok": 2807,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view at left shows plain grey background, no text near gaze.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 111.5,
+   "fy": 304.8,
+   "in_tok": 2847,
+   "out_tok": 56
+  },
+  {
+   "observation": "Sharp view shows RFRM logo and small 'vintage' text, not the target phrase.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 160,
+   "belief_present": 30,
+   "fx": 350.1,
+   "fy": 101.5,
+   "in_tok": 2879,
+   "out_tok": 64
+  },
+  {
+   "observation": "Nav bar shows THE COLLECTION label near gaze, appears to match target text.",
+   "decision": "found",
+   "x": 726,
+   "y": 168,
+   "belief_present": 85,
+   "fx": 698.5,
+   "fy": 180.8,
+   "in_tok": 2919,
+   "out_tok": 60
+  }
+ ]
+}

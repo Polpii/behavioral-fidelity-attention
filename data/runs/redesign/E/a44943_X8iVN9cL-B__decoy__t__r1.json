@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "953b55",
+  "patience": 34,
+  "speed": 0.03,
+  "hasty": 0.53,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1003.0,
+   180.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:26:12+00:00",
+ "seconds": 10.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   369.5,
+   272.2
+  ],
+  [
+   1004.0,
+   217.1
+  ],
+  [
+   1003.5,
+   178.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1003,
+  160
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark UI with a sharp photo at center; no readable text yet, need to check other areas.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2656,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on hero text 'movies and' with subtext; no Good Omens label visible yet; photo at right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 369.5,
+   "fy": 272.2,
+   "in_tok": 2711,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp-ish 'Good Omens' text visible near gaze, thumbnail beside it; need to verify label.",
+   "decision": "fixate",
+   "x": 1003,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 1004.0,
+   "fy": 217.1,
+   "in_tok": 2758,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Good Omens label reads 'AMAZON ORIGINAL Good Omen' clearly, matching target.",
+   "decision": "found",
+   "x": 1003,
+   "y": 160,
+   "belief_present": 92,
+   "fx": 1003.5,
+   "fy": 178.7,
+   "in_tok": 2807,
+   "out_tok": 74
+  }
+ ]
+}

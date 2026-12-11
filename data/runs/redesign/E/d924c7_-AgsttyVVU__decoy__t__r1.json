@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "30b73f",
+  "patience": 38,
+  "speed": 0.05,
+  "hasty": 0.038,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   600.0,
+   470.0
+  ],
+  [
+   1200.0,
+   500.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:33+00:00",
+ "seconds": 17.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   348.4,
+   367.9
+  ],
+  [
+   626.9,
+   494.0
+  ],
+  [
+   1257.2,
+   587.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1257,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; blurred periphery shows large blocks, no readable text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2630,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred periphery shows colored panels; no readable text yet near gaze.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 348.4,
+   "fy": 367.9,
+   "in_tok": 2680,
+   "out_tok": 59
+  },
+  {
+   "observation": "Center panel shows hooded figure artwork; text not readable yet; other panels blurred.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 626.9,
+   "fy": 494.0,
+   "in_tok": 2715,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right poster in sharp view shows small text; title reads 'THE VAULT' area partly visible.",
+   "decision": "found",
+   "x": 1257,
+   "y": 600,
+   "belief_present": 92,
+   "fx": 1257.2,
+   "fy": 587.6,
+   "in_tok": 2755,
+   "out_tok": 65
+  }
+ ]
+}

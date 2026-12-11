@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "614eae_N2EDJYtyzN__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8af58",
+  "patience": 17,
+  "speed": -0.36,
+  "hasty": 0.413,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   620.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   200.0,
+   477.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:07+00:00",
+ "seconds": 5.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   337.0,
+   693.1
+  ],
+  [
+   283.1,
+   527.7
+  ],
+  [
+   224.1,
+   490.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  477
+ ],
+ "steps": [
+  {
+   "observation": "Central blurred text reads 'lose close game' and a date line; no Share button visible yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1334,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze near bottom-right ad; Learn More banner and nav bar visible, no Share label readable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 337.0,
+   "fy": 693.1,
+   "in_tok": 1386,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred label near (200,477) above article text looks like 'Share' but unclear.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 477,
+   "belief_present": 40,
+   "fx": 283.1,
+   "fy": 527.7,
+   "in_tok": 1430,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows a sharp 'Share' label at center-left button area, matching target text.",
+   "decision": "found",
+   "x": 205,
+   "y": 477,
+   "belief_present": 92,
+   "fx": 224.1,
+   "fy": 490.8,
+   "in_tok": 1467,
+   "out_tok": 61
+  }
+ ]
+}

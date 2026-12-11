@@ -1,0 +1,194 @@
+{
+ "agent": "D",
+ "task_id": "449b4f_bbjw8A9pie",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:28:28+00:00",
+ "seconds": 18.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   234.0,
+   330.0
+  ],
+  [
+   120.0,
+   200.0
+  ],
+  [
+   120.0,
+   100.0
+  ],
+  [
+   120.0,
+   440.0
+  ],
+  [
+   200.0,
+   540.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   120.0,
+   270.0
+  ],
+  [
+   120.0,
+   385.0
+  ],
+  [
+   320.0,
+   218.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  300,
+  218
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grid of tiles with labels; center tiles visible, text 'Stat' near bell tile, 'Holida' near palm tile",
+   "decision": "fixate",
+   "x": 234,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1234,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current view shows Station Ala, Holiday, Local tiles; no Seat map visible yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 234.0,
+   "fy": 330.0,
+   "in_tok": 1302,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows Trains by no, Station status, Local, Station Alerts; no Seat map seen yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 100,
+   "belief_present": 50,
+   "fx": 120.0,
+   "fy": 200.0,
+   "in_tok": 1343,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows PNR status tile sharp; no Seat map visible; unexplored lower grid area remains",
+   "decision": "fixate",
+   "x": 120,
+   "y": 440,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 100.0,
+   "in_tok": 1387,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower area below Book a confirmed train is blurred; unexplored region remains",
+   "decision": "fixate",
+   "x": 200,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 440.0,
+   "in_tok": 1431,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows Uber offer card; lower area blurred, no Seat map seen yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 540.0,
+   "in_tok": 1466,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Credit Karma card at bottom; lower area blurred, no Seat map seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 640.0,
+   "in_tok": 1504,
+   "out_tok": 73
+  },
+  {
+   "observation": "Explored most tiles; no Seat map seen; left-middle grid tiles near Pune/Hotels partly unexplored",
+   "decision": "fixate",
+   "x": 120,
+   "y": 270,
+   "belief_present": 45,
+   "fx": 330.0,
+   "fy": 300.0,
+   "in_tok": 1548,
+   "out_tok": 74
+  },
+  {
+   "observation": "Explored most tiles; no Seat map seen; left-middle tiles near Budget hotels partly unexplored",
+   "decision": "fixate",
+   "x": 120,
+   "y": 385,
+   "belief_present": 40,
+   "fx": 120.0,
+   "fy": 270.0,
+   "in_tok": 1598,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right-column tile at upper middle looks like it may read Seat map; unchecked.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 218,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 385.0,
+   "in_tok": 1644,
+   "out_tok": 281
+  },
+  {
+   "observation": "Red circle now covers the Seat map tile label, text reads Seat map at current gaze.",
+   "decision": "found",
+   "x": 300,
+   "y": 218,
+   "belief_present": 95,
+   "fx": 320.0,
+   "fy": 218.0,
+   "in_tok": 1681,
+   "out_tok": 66
+  }
+ ]
+}

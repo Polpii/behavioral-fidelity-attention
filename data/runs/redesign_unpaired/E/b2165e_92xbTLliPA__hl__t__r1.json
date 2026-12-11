@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4fa6c3",
+  "patience": 41,
+  "speed": 0.059,
+  "hasty": 0.16,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   240.0,
+   160.0
+  ],
+  [
+   700.0,
+   90.0
+  ],
+  [
+   900.0,
+   480.0
+  ],
+  [
+   1050.0,
+   300.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   120.0,
+   600.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   1100.0,
+   60.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   110.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:59:35+00:00",
+ "seconds": 28.9,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   318.8,
+   251.0
+  ],
+  [
+   249.5,
+   136.2
+  ],
+  [
+   739.2,
+   172.6
+  ],
+  [
+   941.2,
+   453.6
+  ],
+  [
+   1049.8,
+   286.9
+  ],
+  [
+   316.6,
+   524.9
+  ],
+  [
+   133.3,
+   556.9
+  ],
+  [
+   627.8,
+   531.3
+  ],
+  [
+   986.0,
+   68.1
+  ],
+  [
+   1059.8,
+   588.3
+  ],
+  [
+   354.6,
+   125.8
+  ],
+  [
+   94.5,
+   90.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a bright cross-shaped window pattern and dark shapes; no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1957,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on gray panel with faint text above; text is unreadable, label not confirmed.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 160,
+   "belief_present": 30,
+   "fx": 318.8,
+   "fy": 251.0,
+   "in_tok": 2016,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current text reads 'kidnapper during a... and her mother se', not Information; need other areas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 249.5,
+   "fy": 136.2,
+   "in_tok": 2055,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows a woman in dark jacket; no Information label visible; top-left text is a subtitle-like caption.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 739.2,
+   "fy": 172.6,
+   "in_tok": 2095,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred periphery shows bright window, person in jacket, grey chair; no readable Information label yet.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 941.2,
+   "fy": 453.6,
+   "in_tok": 2142,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right side shows shelf with papers in sharp circle; no Information label readable yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1049.8,
+   "fy": 286.9,
+   "in_tok": 2186,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on gray door area; no Information label readable; remaining areas unexplored at bottom and left.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 316.6,
+   "fy": 524.9,
+   "in_tok": 2232,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left area sharp now shows only gray floor; no Information label visible; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 133.3,
+   "fy": 556.9,
+   "in_tok": 2275,
+   "out_tok": 69
+  },
+  {
+   "observation": "Playback controls visible at bottom center; no Information label seen; top-left and corners unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 627.8,
+   "fy": 531.3,
+   "in_tok": 2320,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp area shows dark jacket and shelf; no Information label; top-left corner and bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 986.0,
+   "fy": 68.1,
+   "in_tok": 2361,
+   "out_tok": 73
+  },
+  {
+   "observation": "Playback controls and caption visible; no Information label yet; top-left orange box unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1059.8,
+   "fy": 588.3,
+   "in_tok": 2410,
+   "out_tok": 63
+  },
+  {
+   "observation": "Caption text visible but not Information; top-left orange box still unexplored.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 354.6,
+   "fy": 125.8,
+   "in_tok": 2449,
+   "out_tok": 57
+  },
+  {
+   "observation": "Orange box top-left with red-circled Information label is visible near gaze; confirming it.",
+   "decision": "found",
+   "x": 100,
+   "y": 60,
+   "belief_present": 92,
+   "fx": 94.5,
+   "fy": 90.1,
+   "in_tok": 2482,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "agent": "B",
+ "task_id": "e643f8__-uST7wNPi",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:22+00:00",
+ "seconds": 56.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   1200.0,
+   180.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1180.0,
+   580.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1234,
+  578
+ ],
+ "steps": [
+  {
+   "observation": "Blurred promo banner with QUALITY and sample dozen text; no clear red 'more' link yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2455,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred banner with red-ish text; circle shows 'click for' area, target not clearly seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 30,
+   "fx": 900.0,
+   "fy": 400.0,
+   "in_tok": 2455,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred page; sharp area shows banner and search box, no red 'more' link visible yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 150.0,
+   "in_tok": 2456,
+   "out_tok": 65
+  },
+  {
+   "observation": "Search box area with red search button; target 'more' link not seen clearly yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 180.0,
+   "in_tok": 2456,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred promo panel with checkout and eyewear text; no clear red 'more' link visible yet.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 580,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2456,
+   "out_tok": 68
+  },
+  {
+   "observation": "Red circle around gaze shows a small red 'more' link near right; target looks like it",
+   "decision": "found",
+   "x": 1234,
+   "y": 578,
+   "belief_present": 85,
+   "fx": 1180.0,
+   "fy": 580.0,
+   "in_tok": 2456,
+   "out_tok": 64
+  }
+ ]
+}

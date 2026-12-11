@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "2511d9_8rTBgzRIVi__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7e94a5",
+  "patience": 34,
+  "speed": 0.114,
+  "hasty": 0.308,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   900.0,
+   330.0
+  ],
+  [
+   860.0,
+   300.0
+  ],
+  [
+   830.0,
+   225.0
+  ],
+  [
+   790.0,
+   375.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   1095.0,
+   420.0
+  ],
+  [
+   1150.0,
+   375.0
+  ],
+  [
+   1160.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:04:20+00:00",
+ "seconds": 29.2,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   925.8,
+   321.1
+  ],
+  [
+   859.5,
+   290.5
+  ],
+  [
+   819.3,
+   225.9
+  ],
+  [
+   763.1,
+   386.3
+  ],
+  [
+   395.8,
+   499.8
+  ],
+  [
+   952.0,
+   574.1
+  ],
+  [
+   981.8,
+   277.8
+  ],
+  [
+   1122.0,
+   407.3
+  ],
+  [
+   1143.4,
+   373.7
+  ],
+  [
+   1162.7,
+   326.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1162,
+  326
+ ],
+ "steps": [
+  {
+   "observation": "Central red-and-white structure visible, but text unreadable in periphery; need to check nearby signage.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 2572,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on tower and rooftop sign area; text still unclear, need closer look at signage.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 925.8,
+   "fy": 321.1,
+   "in_tok": 2627,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on rooftop area; a small white sign near top-left at (830,225) is unreadable, need closer look.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 225,
+   "belief_present": 30,
+   "fx": 859.5,
+   "fy": 290.5,
+   "in_tok": 2667,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on Annual Pass panel; target not readable here, sign on rooftop area unclear.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 375,
+   "belief_present": 40,
+   "fx": 819.3,
+   "fy": 225.9,
+   "in_tok": 2714,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Buena Vista street sign sharp; target text not matching here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 763.1,
+   "fy": 386.3,
+   "in_tok": 2756,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current fixation shows a sharp building facade; no Disney California Adventure text visible here yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 395.8,
+   "fy": 499.8,
+   "in_tok": 2791,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current fixation shows a red tram and sign; no Disney California Adventure text visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 952.0,
+   "fy": 574.1,
+   "in_tok": 2832,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on More Options area; no Disney California Adventure text visible yet in periphery.",
+   "decision": "fixate",
+   "x": 1095,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 981.8,
+   "fy": 277.8,
+   "in_tok": 2872,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on Buena Vista sign at right; target text not visible yet, check the right sign area.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 375,
+   "belief_present": 60,
+   "fx": 1122.0,
+   "fy": 407.3,
+   "in_tok": 2912,
+   "out_tok": 67
+  },
+  {
+   "observation": "Red circle at Buena Vista sign; Disney California Adventure sign sits just above it, partly sharp.",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 330,
+   "belief_present": 70,
+   "fx": 1143.4,
+   "fy": 373.7,
+   "in_tok": 2955,
+   "out_tok": 71
+  },
+  {
+   "observation": "Disney California Adventure sign is in the red circle area, appears to match target text.",
+   "decision": "found",
+   "x": 1162,
+   "y": 326,
+   "belief_present": 85,
+   "fx": 1162.7,
+   "fy": 326.8,
+   "in_tok": 3002,
+   "out_tok": 58
+  }
+ ]
+}

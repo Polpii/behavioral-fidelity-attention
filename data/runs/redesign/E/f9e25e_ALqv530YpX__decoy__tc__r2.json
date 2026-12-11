@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b65a82",
+  "patience": 30,
+  "speed": -0.107,
+  "hasty": 0.112,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   420.0
+  ],
+  [
+   110.0,
+   330.0
+  ],
+  [
+   440.0,
+   540.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   80.0,
+   470.0
+  ],
+  [
+   445.0,
+   300.0
+  ],
+  [
+   470.0,
+   520.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   100.0,
+   540.0
+  ],
+  [
+   470.0,
+   160.0
+  ],
+  [
+   440.0,
+   224.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:36:41+00:00",
+ "seconds": 20.7,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   393.7,
+   425.2
+  ],
+  [
+   87.4,
+   298.5
+  ],
+  [
+   428.2,
+   596.4
+  ],
+  [
+   190.8,
+   104.4
+  ],
+  [
+   83.8,
+   453.8
+  ],
+  [
+   390.0,
+   379.3
+  ],
+  [
+   479.9,
+   505.7
+  ],
+  [
+   295.3,
+   607.0
+  ],
+  [
+   122.5,
+   548.9
+  ],
+  [
+   473.3,
+   165.7
+  ],
+  [
+   445.3,
+   229.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  418,
+  223
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows dropdown-like controls; no readable 80 % yet; peripheral blur.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1379,
+   "out_tok": 65
+  },
+  {
+   "observation": "Peripheral blur; controls near center-right, no readable 80 % yet; check left-middle area.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 393.7,
+   "fy": 425.2,
+   "in_tok": 1433,
+   "out_tok": 71
+  },
+  {
+   "observation": "Left panel shows Normal and Other Settings; no 80 % visible yet, check lower-right dropdown area.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 87.4,
+   "fy": 298.5,
+   "in_tok": 1475,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Rate this app link; no 80 % readable nearby; check upper area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 428.2,
+   "fy": 596.4,
+   "in_tok": 1522,
+   "out_tok": 64
+  },
+  {
+   "observation": "Upper area shows color swatches and title; no 80 % readable yet, check lower-left region.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 190.8,
+   "fy": 104.4,
+   "in_tok": 1562,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on orange button near left; no readable 80 % here, unchecked areas remain.",
+   "decision": "fixate",
+   "x": 445,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 83.8,
+   "fy": 453.8,
+   "in_tok": 1602,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze near Size dropdown; 11 point visible, no 80 % seen; unchecked areas remain on right and lower-left",
+   "decision": "fixate",
+   "x": 470,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 390.0,
+   "fy": 379.3,
+   "in_tok": 1642,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze on red circle area near right edge; empty region, no 80 % visible; unchecked areas remain upper-right and lower-left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 479.9,
+   "fy": 505.7,
+   "in_tok": 1695,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at bottom-center; nothing readable nearby; unchecked areas remain on left and upper-right.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 295.3,
+   "fy": 607.0,
+   "in_tok": 1749,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze at bottom-left text; no 80 % seen yet; upper-right region unchecked.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 122.5,
+   "fy": 548.9,
+   "in_tok": 1795,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze is near the red circle; a dropdown reading 80 % seems visible at upper right, partly blurred.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 224,
+   "belief_present": 70,
+   "fx": 473.3,
+   "fy": 165.7,
+   "in_tok": 1838,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze is within the red circle on the 80% dropdown, which reads 80% clearly.",
+   "decision": "found",
+   "x": 418,
+   "y": 223,
+   "belief_present": 92,
+   "fx": 445.3,
+   "fy": 229.5,
+   "in_tok": 1886,
+   "out_tok": 63
+  }
+ ]
+}

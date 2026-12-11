@@ -1,0 +1,164 @@
+{
+ "agent": "D",
+ "task_id": "5fb771_Lyiwb7RPms",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:16:18+00:00",
+ "seconds": 23.8,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   520.0,
+   300.0
+  ],
+  [
+   760.0,
+   300.0
+  ],
+  [
+   900.0,
+   205.0
+  ],
+  [
+   620.0,
+   205.0
+  ],
+  [
+   470.0,
+   205.0
+  ],
+  [
+   300.0,
+   205.0
+  ],
+  [
+   228.0,
+   207.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  228,
+  207
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text reads 'Capito visits Logan Co', not 'sports'; nearby list items blurred.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2445,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top-left nav area; sharp text is only a blue link 'New...' nearby; target 'sports' not seen yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 2504,
+   "out_tok": 77
+  },
+  {
+   "observation": "Nav bar shows News and Updates links; sports not visible yet, other nav items blurred to the right.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 520.0,
+   "fy": 300.0,
+   "in_tok": 2557,
+   "out_tok": 67
+  },
+  {
+   "observation": "Nav bar items right of News Updates are blurred; red header band has faint labels, need check.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 205,
+   "belief_present": 60,
+   "fx": 760.0,
+   "fy": 300.0,
+   "in_tok": 2600,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows BUSINESSES in red nav; left nav labels still blurred, sports not confirmed.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 205,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 205.0,
+   "in_tok": 2639,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows ENTERTAINMENT in red nav; left nav labels blurred, sports not confirmed.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 205,
+   "belief_present": 50,
+   "fx": 620.0,
+   "fy": 205.0,
+   "in_tok": 2686,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows FEATURES in red nav; left nav labels like CALENDAR blurred, sports not seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 205,
+   "belief_present": 55,
+   "fx": 470.0,
+   "fy": 205.0,
+   "in_tok": 2735,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on OBITS; leftmost nav label partly blurred reads like SPORTS at x~228.",
+   "decision": "fixate",
+   "x": 228,
+   "y": 207,
+   "belief_present": 70,
+   "fx": 300.0,
+   "fy": 205.0,
+   "in_tok": 2784,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows SPORTS label sharply inside red circle in nav bar.",
+   "decision": "found",
+   "x": 228,
+   "y": 207,
+   "belief_present": 95,
+   "fx": 228.0,
+   "fy": 207.0,
+   "in_tok": 2829,
+   "out_tok": 59
+  }
+ ]
+}

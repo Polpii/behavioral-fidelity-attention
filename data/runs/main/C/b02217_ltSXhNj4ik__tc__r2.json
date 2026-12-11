@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "b02217_ltSXhNj4ik",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:46:58+00:00",
+ "seconds": 8.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   120.0,
+   525.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  120,
+  528
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; a red flyer in center, green button at left mid-lower area",
+   "decision": "fixate",
+   "x": 120,
+   "y": 525,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2234,
+   "out_tok": 63
+  },
+  {
+   "observation": "Green Learn More button sits under current gaze; text appears to match target.",
+   "decision": "found",
+   "x": 120,
+   "y": 528,
+   "belief_present": 92,
+   "fx": 120.0,
+   "fy": 525.0,
+   "in_tok": 2281,
+   "out_tok": 54
+  }
+ ]
+}

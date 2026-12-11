@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "563395_655LWjSa7d__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   560.0,
+   490.0
+  ],
+  [
+   596.0,
+   575.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:17:30+00:00",
+ "seconds": 8.4,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   556.9,
+   483.6
+  ],
+  [
+   599.0,
+   561.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  598,
+  572
+ ],
+ "steps": [
+  {
+   "observation": "Central nav bar visible with Calendar and News; need to check nearby menu items for Welcome.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 490,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2552,
+   "out_tok": 65
+  },
+  {
+   "observation": "Nav bar with Get Involved and Calendar; Welcome heading visible blurred below nav.",
+   "decision": "fixate",
+   "x": 596,
+   "y": 575,
+   "belief_present": 40,
+   "fx": 556.9,
+   "fy": 483.6,
+   "in_tok": 2606,
+   "out_tok": 66
+  },
+  {
+   "observation": "Welcome text sharp in gaze circle, matches target exactly.",
+   "decision": "found",
+   "x": 598,
+   "y": 572,
+   "belief_present": 95,
+   "fx": 599.0,
+   "fy": 561.5,
+   "in_tok": 2648,
+   "out_tok": 59
+  }
+ ]
+}

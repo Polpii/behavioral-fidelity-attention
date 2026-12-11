@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "93527f_HUAGYbA73h",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:40:08+00:00",
+ "seconds": 6.1,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   300.0,
+   360.0
+  ],
+  [
+   316.0,
+   385.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue patches left and right; center is dark, no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 360,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1868,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze near Whois button; Lookup button sits just below, readable only if fixated.",
+   "decision": "fixate",
+   "x": 316,
+   "y": 385,
+   "belief_present": 70,
+   "fx": 300.0,
+   "fy": 360.0,
+   "in_tok": 1915,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze is on the Lookup button, which reads clearly as the target.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 97,
+   "fx": 316.0,
+   "fy": 385.0,
+   "in_tok": 1953,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "a44943_X8iVN9cL-B",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:18:43+00:00",
+ "seconds": 15.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1060.0,
+   380.0
+  ],
+  [
+   940.0,
+   330.0
+  ],
+  [
+   1075.0,
+   480.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1075,
+  480
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; sharp view shows a person sitting, no text readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2559,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows Amazon Original and Good Omens-like text partly; cluster near Spooky Ogre area, not confirmed.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 420.0,
+   "in_tok": 2610,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current view shows American Gods poster; Good Omens label not visible here.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 1060.0,
+   "fy": 380.0,
+   "in_tok": 2666,
+   "out_tok": 57
+  },
+  {
+   "observation": "Sharp view shows The Wall poster; Good Omens not here, Amazon label below American Gods.",
+   "decision": "fixate",
+   "x": 1075,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 940.0,
+   "fy": 330.0,
+   "in_tok": 2699,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current sharp view shows Good Omens poster with Amazon Original label, centered in red circle.",
+   "decision": "found",
+   "x": 1075,
+   "y": 480,
+   "belief_present": 92,
+   "fx": 1075.0,
+   "fy": 480.0,
+   "in_tok": 2743,
+   "out_tok": 64
+  }
+ ]
+}

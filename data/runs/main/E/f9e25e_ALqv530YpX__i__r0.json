@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a02b6",
+  "patience": 21,
+  "speed": -0.197,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   375.0
+  ],
+  [
+   300.0,
+   425.0
+  ],
+  [
+   330.0,
+   240.0
+  ],
+  [
+   430.0,
+   470.0
+  ],
+  [
+   470.0,
+   380.0
+  ],
+  [
+   430.0,
+   180.0
+  ],
+  [
+   452.0,
+   226.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:09:45+00:00",
+ "seconds": 18.8,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   314.0,
+   185.0
+  ],
+  [
+   314.7,
+   382.1
+  ],
+  [
+   300.8,
+   427.1
+  ],
+  [
+   335.0,
+   221.6
+  ],
+  [
+   422.3,
+   445.0
+  ],
+  [
+   470.9,
+   378.8
+  ],
+  [
+   421.6,
+   194.0
+  ],
+  [
+   464.4,
+   222.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  440,
+  224
+ ],
+ "steps": [
+  {
+   "observation": "Central region blurred; dropdown-like element near bottom-left of circle, looks like font selector; target is small zoom box",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1386,
+   "out_tok": 72
+  },
+  {
+   "observation": "Checkboxes list visible; a dropdown-like element at lower center, not yet confirmed as zoom box.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 375,
+   "belief_present": 40,
+   "fx": 314.0,
+   "fy": 185.0,
+   "in_tok": 1447,
+   "out_tok": 70
+  },
+  {
+   "observation": "Font dropdown visible near gaze; a second dropdown below it at lower center, unconfirmed as zoom box.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 425,
+   "belief_present": 60,
+   "fx": 314.7,
+   "fy": 382.1,
+   "in_tok": 1493,
+   "out_tok": 72
+  },
+  {
+   "observation": "Second dropdown below font selector, partly visible; zoom box not confirmed yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 300.8,
+   "fy": 427.1,
+   "in_tok": 1541,
+   "out_tok": 61
+  },
+  {
+   "observation": "Checkbox list seen; zoom-like dropdowns unchecked on right and lower areas.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 335.0,
+   "fy": 221.6,
+   "in_tok": 1578,
+   "out_tok": 336
+  },
+  {
+   "observation": "Gaze on right side; the 11 point size box is blurred; target zoom dropdown not yet confirmed",
+   "decision": "fixate",
+   "x": 470,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 422.3,
+   "fy": 445.0,
+   "in_tok": 1619,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp view shows 11 point size box, not the 80% zoom dropdown; checking the unexplored right-side boxes.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 180,
+   "belief_present": 45,
+   "fx": 470.9,
+   "fy": 378.8,
+   "in_tok": 1664,
+   "out_tok": 340
+  },
+  {
+   "observation": "Current gaze on size box; the 80% dropdown at top-right of circle seen earlier, unconfirmed",
+   "decision": "fixate",
+   "x": 452,
+   "y": 226,
+   "belief_present": 60,
+   "fx": 421.6,
+   "fy": 194.0,
+   "in_tok": 1715,
+   "out_tok": 75
+  },
+  {
+   "observation": "80% dropdown with chevron sits inside the red circle, matching the target.",
+   "decision": "found",
+   "x": 440,
+   "y": 224,
+   "belief_present": 92,
+   "fx": 464.4,
+   "fy": 222.2,
+   "in_tok": 1761,
+   "out_tok": 294
+  }
+ ]
+}

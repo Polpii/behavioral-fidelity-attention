@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "35bd1e_8eeeGA-SNs",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   515.0
+  ],
+  [
+   600.0,
+   516.0
+  ],
+  [
+   600.0,
+   516.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:04:25+00:00",
+ "seconds": 11.8,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   608.7,
+   509.2
+  ],
+  [
+   601.0,
+   515.9
+  ],
+  [
+   599.9,
+   515.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  600,
+  516
+ ],
+ "steps": [
+  {
+   "observation": "Center shows Translate this page widget; a Select Language dropdown appears just below, partly visible.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 515,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2349,
+   "out_tok": 65
+  },
+  {
+   "observation": "Select Language dropdown visible just below gaze, partly under red circle; verify it closely",
+   "decision": "fixate",
+   "x": 600,
+   "y": 516,
+   "belief_present": 70,
+   "fx": 608.7,
+   "fy": 509.2,
+   "in_tok": 2403,
+   "out_tok": 67
+  },
+  {
+   "observation": "Select Language dropdown is at gaze point, appears to match target; verifying closely.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 516,
+   "belief_present": 85,
+   "fx": 601.0,
+   "fy": 515.9,
+   "in_tok": 2441,
+   "out_tok": 66
+  },
+  {
+   "observation": "Select Language dropdown at gaze appears to match target; text reads Select Language with arrows.",
+   "decision": "found",
+   "x": 600,
+   "y": 516,
+   "belief_present": 92,
+   "fx": 599.9,
+   "fy": 515.9,
+   "in_tok": 2478,
+   "out_tok": 62
+  }
+ ]
+}

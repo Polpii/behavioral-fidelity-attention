@@ -1,0 +1,545 @@
+{
+ "agent": "E",
+ "task_id": "a9793b_9TtatvQxSA",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f177ff",
+  "patience": 9,
+  "speed": 0.126,
+  "hasty": 0.094,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   700.0
+  ],
+  [
+   1000.0,
+   760.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   1004.0,
+   525.0
+  ],
+  [
+   1000.0,
+   700.0
+  ],
+  [
+   1240.0,
+   480.0
+  ],
+  [
+   1245.0,
+   585.0
+  ],
+  [
+   1040.0,
+   600.0
+  ],
+  [
+   400.0,
+   580.0
+  ],
+  [
+   420.0,
+   600.0
+  ],
+  [
+   1000.0,
+   860.0
+  ],
+  [
+   1060.0,
+   860.0
+  ],
+  [
+   1200.0,
+   860.0
+  ],
+  [
+   1250.0,
+   760.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1100.0,
+   890.0
+  ],
+  [
+   1040.0,
+   895.0
+  ],
+  [
+   1100.0,
+   870.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   200.0,
+   880.0
+  ],
+  [
+   200.0,
+   880.0
+  ],
+  [
+   120.0,
+   885.0
+  ],
+  [
+   117.0,
+   895.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:32:24+00:00",
+ "seconds": 80.9,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   349.1,
+   734.2
+  ],
+  [
+   1115.5,
+   795.3
+  ],
+  [
+   1004.3,
+   525.2
+  ],
+  [
+   1004.0,
+   525.0
+  ],
+  [
+   984.5,
+   702.9
+  ],
+  [
+   1229.9,
+   495.6
+  ],
+  [
+   1245.6,
+   586.3
+  ],
+  [
+   1025.4,
+   570.6
+  ],
+  [
+   298.0,
+   540.3
+  ],
+  [
+   424.5,
+   601.6
+  ],
+  [
+   1019.2,
+   854.7
+  ],
+  [
+   1060.2,
+   852.8
+  ],
+  [
+   1184.8,
+   881.7
+  ],
+  [
+   1239.5,
+   790.6
+  ],
+  [
+   986.2,
+   864.8
+  ],
+  [
+   995.8,
+   878.7
+  ],
+  [
+   1111.2,
+   881.3
+  ],
+  [
+   1032.3,
+   899.0
+  ],
+  [
+   1103.3,
+   870.3
+  ],
+  [
+   780.3,
+   894.6
+  ],
+  [
+   284.2,
+   851.0
+  ],
+  [
+   293.0,
+   874.1
+  ],
+  [
+   200.6,
+   880.8
+  ],
+  [
+   200.0,
+   880.1
+  ],
+  [
+   117.5,
+   877.0
+  ],
+  [
+   118.9,
+   898.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  118,
+  898
+ ],
+ "steps": [
+  {
+   "observation": "Dark blurred central mass; peripheral white band below with coloured blobs, no clear text visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2643,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on lower-left figure area; no readable button text visible yet in periphery.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 760,
+   "belief_present": 40,
+   "fx": 349.1,
+   "fy": 734.2,
+   "in_tok": 2698,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on right-lower figure area; white shirt figure, red pants; no readable button here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 1115.5,
+   "fy": 795.3,
+   "in_tok": 2736,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on dark banner with a dark label; text unreadable, no clear shop now button yet.",
+   "decision": "fixate",
+   "x": 1004,
+   "y": 525,
+   "belief_present": 40,
+   "fx": 1004.3,
+   "fy": 525.2,
+   "in_tok": 2777,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on dark banner with label; text still unreadable, no shop now button confirmed.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1004.0,
+   "fy": 525.0,
+   "in_tok": 2819,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on central model figure; no shop now button visible yet in sharp view",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 984.5,
+   "fy": 702.9,
+   "in_tok": 2858,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on dark jacket area; no readable shop now button; try the grey strip near top-right label",
+   "decision": "fixate",
+   "x": 1245,
+   "y": 585,
+   "belief_present": 45,
+   "fx": 1229.9,
+   "fy": 495.6,
+   "in_tok": 2894,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows Tweet, Pin it, and 616 share buttons; no shop now button visible.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1245.6,
+   "fy": 586.3,
+   "in_tok": 2937,
+   "out_tok": 69
+  },
+  {
+   "observation": "Share buttons region checked; no shop now button visible. Grey area unexplored on lower-left strip.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 1025.4,
+   "fy": 570.6,
+   "in_tok": 2982,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on grey lower-left strip near headline; no shop now button readable yet.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 298.0,
+   "fy": 540.3,
+   "in_tok": 3025,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on headline area; still no readable shop now button; unexplored regions remain lower-right and bottom.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 424.5,
+   "fy": 601.6,
+   "in_tok": 3062,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on model tank-top figure; lower-right red-circled area unexplored, bottom edge still unchecked.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 1019.2,
+   "fy": 854.7,
+   "in_tok": 3108,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on model figure lower-right; bottom edge and right side still unchecked for shop now button.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 860,
+   "belief_present": 55,
+   "fx": 1060.2,
+   "fy": 852.8,
+   "in_tok": 3157,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on red pants and shoe; no shop now button visible; bottom edge unchecked below.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 760,
+   "belief_present": 40,
+   "fx": 1184.8,
+   "fy": 881.7,
+   "in_tok": 3201,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on red pants and shoe; no shop now button visible; bottom edge unchecked below.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 1239.5,
+   "fy": 790.6,
+   "in_tok": 3245,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom edge below model shorts unchecked; grey strip may hold shop now button",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 986.2,
+   "fy": 864.8,
+   "in_tok": 3288,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom edge below model shorts is still sharp-unchecked; no shop now button seen yet, bottom strip remains.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 890,
+   "belief_present": 45,
+   "fx": 995.8,
+   "fy": 878.7,
+   "in_tok": 3325,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom edge below model still unchecked; grey strip may hold shop now button near bottom.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 895,
+   "belief_present": 45,
+   "fx": 1111.2,
+   "fy": 881.3,
+   "in_tok": 3376,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at bottom edge of model; no shop now button readable yet; bottom strip below figure unexplored",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 1032.3,
+   "fy": 899.0,
+   "in_tok": 3417,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom edge of model area still unchecked; current gaze shows no shop now button; left bottom unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 1103.3,
+   "fy": 870.3,
+   "in_tok": 3463,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom edge of red-circled product; no shop now button readable; bottom-left area unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 780.3,
+   "fy": 894.6,
+   "in_tok": 3509,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left product area near red circle; no readable shop now button yet, lower edge unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 55,
+   "fx": 284.2,
+   "fy": 851.0,
+   "in_tok": 3555,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-left product area near red circle; no readable shop now button; bottom edge partly unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 293.0,
+   "fy": 874.1,
+   "in_tok": 3597,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on bottom-left product near red circle; no readable shop now button; bottom edge partly unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 200.6,
+   "fy": 880.8,
+   "in_tok": 3640,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on bottom-left product; no readable shop now button yet; bottom-left edge area unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 885,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 880.1,
+   "in_tok": 3687,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on bottom-left product; bottom edge of screen still partly unchecked, no shop now seen.",
+   "decision": "fixate",
+   "x": 117,
+   "y": 895,
+   "belief_present": 35,
+   "fx": 117.5,
+   "fy": 877.0,
+   "in_tok": 3733,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom edge near red circle checked many times; no shop now button seen; bottom strip mostly explored.",
+   "decision": "absent",
+   "x": 118,
+   "y": 898,
+   "belief_present": 12,
+   "fx": 118.9,
+   "fy": 898.0,
+   "in_tok": 3778,
+   "out_tok": 67
+  }
+ ]
+}

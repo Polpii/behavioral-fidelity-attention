@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c711f0",
+  "patience": 20,
+  "speed": 0.039,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   320.0,
+   200.0
+  ],
+  [
+   160.0,
+   430.0
+  ],
+  [
+   420.0,
+   560.0
+  ],
+  [
+   200.0,
+   200.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:19:44+00:00",
+ "seconds": 10.5,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   329.2,
+   268.0
+  ],
+  [
+   115.0,
+   395.6
+  ],
+  [
+   459.8,
+   536.3
+  ],
+  [
+   157.4,
+   131.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  62
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a window frame and dark shapes; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1977,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows grey panel and white window frame; no readable Information text here.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 430,
+   "belief_present": 30,
+   "fx": 329.2,
+   "fy": 268.0,
+   "in_tok": 2029,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current sharp view shows dark brown wall; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 115.0,
+   "fy": 395.6,
+   "in_tok": 2064,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current sharp view shows a dark jacketed figure and window; no text visible here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 30,
+   "fx": 459.8,
+   "fy": 536.3,
+   "in_tok": 2098,
+   "out_tok": 60
+  },
+  {
+   "observation": "Red title text 'Information' visible at top-left in sharp circle, matching target wording.",
+   "decision": "found",
+   "x": 100,
+   "y": 62,
+   "belief_present": 92,
+   "fx": 157.4,
+   "fy": 131.5,
+   "in_tok": 2134,
+   "out_tok": 60
+  }
+ ]
+}

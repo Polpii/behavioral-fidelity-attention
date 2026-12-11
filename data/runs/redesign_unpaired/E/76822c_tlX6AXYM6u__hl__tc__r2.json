@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   320.0
+  ],
+  [
+   270.0,
+   325.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:53+00:00",
+ "seconds": 5.6,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   299.3,
+   288.2
+  ],
+  [
+   267.3,
+   325.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  267,
+  325
+ ],
+ "steps": [
+  {
+   "observation": "Sharp center shows only horizontal grey lines; no readable text yet. Peripheral orange blob at left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1604,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange-highlighted box at left shows text resembling 25 minutes under work interval.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 325,
+   "belief_present": 60,
+   "fx": 299.3,
+   "fy": 288.2,
+   "in_tok": 1663,
+   "out_tok": 67
+  },
+  {
+   "observation": "Red circle shows orange-highlighted box reading 25 minutes under Work Interval; target seems present.",
+   "decision": "found",
+   "x": 267,
+   "y": 325,
+   "belief_present": 92,
+   "fx": 267.3,
+   "fy": 325.7,
+   "in_tok": 1701,
+   "out_tok": 66
+  }
+ ]
+}

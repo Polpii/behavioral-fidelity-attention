@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "533099_WiEq7b162o__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "937c27",
+  "patience": 25,
+  "speed": -0.181,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   100.0
+  ],
+  [
+   120.0,
+   48.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:13+00:00",
+ "seconds": 4.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   169.9,
+   85.5
+  ],
+  [
+   119.6,
+   55.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  119,
+  49
+ ],
+ "steps": [
+  {
+   "observation": "Blank white center; blue textured band at top, brown band at bottom. Nothing readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 100,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blue header band shows 'Options' text near top; likely the target 'printer options' is here.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 48,
+   "belief_present": 70,
+   "fx": 169.9,
+   "fy": 85.5,
+   "in_tok": 1395,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows 'Printer Options' text on blue header at this gaze point.",
+   "decision": "found",
+   "x": 119,
+   "y": 49,
+   "belief_present": 95,
+   "fx": 119.6,
+   "fy": 55.1,
+   "in_tok": 1434,
+   "out_tok": 59
+  }
+ ]
+}

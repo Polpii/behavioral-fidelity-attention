@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "95ce3a_nw5iboy4nC",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:42+00:00",
+ "seconds": 9.0,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   590.0,
+   345.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  590,
+  345
+ ],
+ "steps": [
+  {
+   "observation": "Blurred hero banner; a dark outlined button at left resembles 'Learn more'.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 345,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2524,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on outlined button reading 'Learn more'; text appears to match target.",
+   "decision": "found",
+   "x": 590,
+   "y": 345,
+   "belief_present": 95,
+   "fx": 590.0,
+   "fy": 345.0,
+   "in_tok": 2576,
+   "out_tok": 58
+  }
+ ]
+}

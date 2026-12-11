@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "449b4f_bbjw8A9pie",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:08+00:00",
+ "seconds": 13.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   100.0,
+   220.0
+  ],
+  [
+   100.0,
+   440.0
+  ],
+  [
+   250.0,
+   280.0
+  ],
+  [
+   290.0,
+   219.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  290,
+  219
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows list rows and icons; no clear Seat map text yet, need to check other areas.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1225,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Station status; left column rows visible but no Seat map text; check lower-left and other rows.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 440,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 220.0,
+   "in_tok": 1282,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on Book a confirmed bus ticket; no Seat map text visible, periphery shows other rows blurred.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 440.0,
+   "in_tok": 1325,
+   "out_tok": 74
+  },
+  {
+   "observation": "Right column row beside Seat map text appears near gaze; verifying its label sharply.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 219,
+   "belief_present": 85,
+   "fx": 250.0,
+   "fy": 280.0,
+   "in_tok": 1375,
+   "out_tok": 332
+  },
+  {
+   "observation": "Gaze on Seat map row; text reads Seat map clearly inside red circle.",
+   "decision": "found",
+   "x": 290,
+   "y": 219,
+   "belief_present": 95,
+   "fx": 290.0,
+   "fy": 219.0,
+   "in_tok": 1412,
+   "out_tok": 64
+  }
+ ]
+}

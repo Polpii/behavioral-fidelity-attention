@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "abb05d_BiN-ChPai_",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:35+00:00",
+ "seconds": 2.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   201.6,
+   332.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  195,
+  330
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows a gear-and-number-3 cluster near center, partly blurred; similar to target, need check.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1363,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gear-and-number-3 cluster at center is sharp now, matching the target closely.",
+   "decision": "found",
+   "x": 195,
+   "y": 330,
+   "belief_present": 90,
+   "fx": 201.6,
+   "fy": 332.1,
+   "in_tok": 1421,
+   "out_tok": 65
+  }
+ ]
+}

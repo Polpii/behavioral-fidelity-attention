@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   150.0
+  ],
+  [
+   240.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:24:51+00:00",
+ "seconds": 5.5,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   284.2,
+   151.7
+  ],
+  [
+   245.5,
+   335.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  262,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at centre shows grey horizontal bars, no readable text; periphery blurred. Need to check other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1594,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows dark theme and daily notification toggles; target text not visible here, check lower-left area.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 284.2,
+   "fy": 151.7,
+   "in_tok": 1655,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red-circled field reads \"25 minutes\" under Work Interval, clearly visible.",
+   "decision": "found",
+   "x": 262,
+   "y": 324,
+   "belief_present": 95,
+   "fx": 245.5,
+   "fy": 335.2,
+   "in_tok": 1697,
+   "out_tok": 168
+  }
+ ]
+}

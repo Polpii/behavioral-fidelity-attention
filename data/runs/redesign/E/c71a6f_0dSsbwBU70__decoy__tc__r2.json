@@ -1,0 +1,507 @@
+{
+ "agent": "E",
+ "task_id": "c71a6f_0dSsbwBU70__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "104fea",
+  "patience": 12,
+  "speed": -0.212,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   615.0,
+   250.0
+  ],
+  [
+   655.0,
+   245.0
+  ],
+  [
+   900.0,
+   250.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1020.0,
+   60.0
+  ],
+  [
+   1107.0,
+   22.0
+  ],
+  [
+   1067.0,
+   20.0
+  ],
+  [
+   150.0,
+   560.0
+  ],
+  [
+   120.0,
+   400.0
+  ],
+  [
+   120.0,
+   600.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   1040.0,
+   600.0
+  ],
+  [
+   640.0,
+   400.0
+  ],
+  [
+   300.0,
+   580.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   120.0,
+   480.0
+  ],
+  [
+   110.0,
+   330.0
+  ],
+  [
+   60.0,
+   30.0
+  ],
+  [
+   110.0,
+   30.0
+  ],
+  [
+   60.0,
+   20.0
+  ],
+  [
+   130.0,
+   25.0
+  ],
+  [
+   121.0,
+   30.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:32+00:00",
+ "seconds": 65.9,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   366.2,
+   255.7
+  ],
+  [
+   590.7,
+   199.6
+  ],
+  [
+   666.0,
+   244.4
+  ],
+  [
+   854.4,
+   248.1
+  ],
+  [
+   991.9,
+   150.9
+  ],
+  [
+   1020.8,
+   60.5
+  ],
+  [
+   1104.0,
+   18.2
+  ],
+  [
+   1063.8,
+   18.3
+  ],
+  [
+   202.4,
+   552.9
+  ],
+  [
+   134.0,
+   386.0
+  ],
+  [
+   141.4,
+   601.5
+  ],
+  [
+   592.1,
+   612.2
+  ],
+  [
+   922.9,
+   656.3
+  ],
+  [
+   1043.3,
+   611.4
+  ],
+  [
+   637.4,
+   507.9
+  ],
+  [
+   283.9,
+   599.5
+  ],
+  [
+   171.8,
+   428.2
+  ],
+  [
+   110.9,
+   472.8
+  ],
+  [
+   96.3,
+   339.7
+  ],
+  [
+   13.2,
+   0.0
+  ],
+  [
+   94.6,
+   27.5
+  ],
+  [
+   62.0,
+   23.9
+  ],
+  [
+   121.3,
+   30.1
+  ],
+  [
+   121.0,
+   30.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  120,
+  30
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; central area shows a person and a white bar, no clear Search button yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1955,
+   "out_tok": 63
+  },
+  {
+   "observation": "Small text box near (615,248) may read Search; needs a closer look.",
+   "decision": "fixate",
+   "x": 615,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 366.2,
+   "fy": 255.7,
+   "in_tok": 2007,
+   "out_tok": 149
+  },
+  {
+   "observation": "Current gaze shows a white button reading Watch LIVE; Search not seen yet, check right of it.",
+   "decision": "fixate",
+   "x": 655,
+   "y": 245,
+   "belief_present": 45,
+   "fx": 590.7,
+   "fy": 199.6,
+   "in_tok": 2039,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows Watch LIVE button; right side of screen is blurred, no Search seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 666.0,
+   "fy": 244.4,
+   "in_tok": 2082,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on man in plaid shirt; no Search button visible nearby, right side blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 854.4,
+   "fy": 248.1,
+   "in_tok": 2124,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right-side thumbnails are visible but no Search label readable yet; top-right area unchecked.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 991.9,
+   "fy": 150.9,
+   "in_tok": 2165,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-right icons visible but labels unreadable; search may be among header icons, need closer look.",
+   "decision": "fixate",
+   "x": 1107,
+   "y": 22,
+   "belief_present": 45,
+   "fx": 1020.8,
+   "fy": 60.5,
+   "in_tok": 2207,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-right header icons visible but unreadable; current gaze on bell-like icon, no Search label yet.",
+   "decision": "fixate",
+   "x": 1067,
+   "y": 20,
+   "belief_present": 45,
+   "fx": 1104.0,
+   "fy": 18.2,
+   "in_tok": 2247,
+   "out_tok": 69
+  },
+  {
+   "observation": "Header icons checked; the bell-like icon has no Search label. Left and bottom areas remain blurred and unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1063.8,
+   "fy": 18.3,
+   "in_tok": 2292,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on counter area; bottom-left and left regions still unchecked, blurred; no Search label readable yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 202.4,
+   "fy": 552.9,
+   "in_tok": 2341,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on left user list; names readable but no Search label; bottom-left region unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 134.0,
+   "fy": 386.0,
+   "in_tok": 2389,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left and bottom regions still blurred; bottom-right and lower-center unchecked; no Search label seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 141.4,
+   "fy": 601.5,
+   "in_tok": 2429,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on bottom video thumbnail; bottom-right and lower text still blurred, no Search label seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 592.1,
+   "fy": 612.2,
+   "in_tok": 2476,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-right corner near gaze shows blurred LIVE card text; no Search label readable yet; unchecked areas remain.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 922.9,
+   "fy": 656.3,
+   "in_tok": 2523,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze on bottom-right live card; text blurred; no Search label seen yet anywhere.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 1043.3,
+   "fy": 611.4,
+   "in_tok": 2576,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on bottom-center card; left column and lower text still unclear, no Search label seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 637.4,
+   "fy": 507.9,
+   "in_tok": 2618,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-left area near gaze still blurred; no Search label readable; unchecked regions remain on left mid-screen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 30,
+   "fx": 283.9,
+   "fy": 599.5,
+   "in_tok": 2659,
+   "out_tok": 73
+  },
+  {
+   "observation": "Left user list checked partly; mid-left list items near (100,470) and (100,520) remain unread, no Search seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 171.8,
+   "fy": 428.2,
+   "in_tok": 2708,
+   "out_tok": 74
+  },
+  {
+   "observation": "Left user list visible but names blurred; no Search label seen yet near gaze.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 110.9,
+   "fy": 472.8,
+   "in_tok": 2758,
+   "out_tok": 59
+  },
+  {
+   "observation": "Left list checked partly; top-left and search-like area near header unchecked; no Search label seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 30,
+   "belief_present": 45,
+   "fx": 96.3,
+   "fy": 339.7,
+   "in_tok": 2793,
+   "out_tok": 66
+  },
+  {
+   "observation": "Header search icon likely sits beside the TikTok logo, top-left, still blurred; unchecked.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 30,
+   "belief_present": 60,
+   "fx": 13.2,
+   "fy": 0.0,
+   "in_tok": 2835,
+   "out_tok": 147
+  },
+  {
+   "observation": "Gaze at top-left logo area; a search-like icon may sit beside the TikTok logo, still unclear.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 20,
+   "belief_present": 60,
+   "fx": 94.6,
+   "fy": 27.5,
+   "in_tok": 2878,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top-left logo; header search-like icon may be beside logo but unclear; need closer look at header area right of logo.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 25,
+   "belief_present": 55,
+   "fx": 62.0,
+   "fy": 23.9,
+   "in_tok": 2924,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at top-left logo area; header search icon likely beside logo but still unreadable in periphery.",
+   "decision": "fixate",
+   "x": 121,
+   "y": 30,
+   "belief_present": 60,
+   "fx": 121.3,
+   "fy": 30.1,
+   "in_tok": 2974,
+   "out_tok": 67
+  },
+  {
+   "observation": "Header beside logo is blank white; no grey Search element seen in any checked region.",
+   "decision": "absent",
+   "x": 120,
+   "y": 30,
+   "belief_present": 25,
+   "fx": 121.0,
+   "fy": 30.0,
+   "in_tok": 3017,
+   "out_tok": 507
+  }
+ ]
+}

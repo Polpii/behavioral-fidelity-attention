@@ -1,0 +1,239 @@
+{
+ "agent": "D",
+ "task_id": "244dfc_hffj5_kDTC",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:38:34+00:00",
+ "seconds": 33.1,
+ "W": 1185,
+ "H": 669,
+ "fixations": [
+  [
+   592.5,
+   334.5
+  ],
+  [
+   380.0,
+   330.0
+  ],
+  [
+   1040.0,
+   300.0
+  ],
+  [
+   780.0,
+   420.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   700.0,
+   160.0
+  ],
+  [
+   730.0,
+   260.0
+  ],
+  [
+   740.0,
+   230.0
+  ],
+  [
+   520.0,
+   170.0
+  ],
+  [
+   470.0,
+   240.0
+  ],
+  [
+   480.0,
+   280.0
+  ],
+  [
+   500.0,
+   420.0
+  ],
+  [
+   470.0,
+   540.0
+  ],
+  [
+   484.0,
+   592.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  480,
+  591
+ ],
+ "steps": [
+  {
+   "observation": "Central figure in dark suit with blurred periphery; no readable Spy label yet",
+   "decision": "fixate",
+   "x": 380,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 334.5,
+   "in_tok": 1866,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left woman with long hair in red circle; no Spy label visible; black background is central figure area",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 380.0,
+   "fy": 330.0,
+   "in_tok": 1915,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right woman in purple top in sharp view; no Spy label. Dark background is center figure area, already seen partly.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 1040.0,
+   "fy": 300.0,
+   "in_tok": 1954,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on magnifier near central figure; no readable Spy label yet, black area around suit unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 780.0,
+   "fy": 420.0,
+   "in_tok": 2000,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on black background above suit; no readable Spy label visible yet, still searching dark area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 2044,
+   "out_tok": 64
+  },
+  {
+   "observation": "Dark background area around the suit's right side still unchecked; no Spy label seen yet.",
+   "decision": "fixate",
+   "x": 730,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 160.0,
+   "in_tok": 2084,
+   "out_tok": 62
+  },
+  {
+   "observation": "Dark background right of suit top still unchecked; no Spy label read yet.",
+   "decision": "fixate",
+   "x": 740,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 730.0,
+   "fy": 260.0,
+   "in_tok": 2122,
+   "out_tok": 58
+  },
+  {
+   "observation": "Dark background left of suit top unchecked; no Spy label seen yet in center area.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 170,
+   "belief_present": 55,
+   "fx": 740.0,
+   "fy": 230.0,
+   "in_tok": 2156,
+   "out_tok": 61
+  },
+  {
+   "observation": "Central dark figure's hat and face area; black background left of hat unchecked.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 520.0,
+   "fy": 170.0,
+   "in_tok": 2193,
+   "out_tok": 58
+  },
+  {
+   "observation": "Dark background area left of the suit still unchecked; no Spy label seen yet.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 470.0,
+   "fy": 240.0,
+   "in_tok": 2227,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dark background areas checked repeatedly; no Spy label seen yet; lower-left dark region unchecked",
+   "decision": "fixate",
+   "x": 500,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 480.0,
+   "fy": 280.0,
+   "in_tok": 2263,
+   "out_tok": 69
+  },
+  {
+   "observation": "Dark background regions checked repeatedly; no Spy label seen; lower-left dark area unchecked.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 500.0,
+   "fy": 420.0,
+   "in_tok": 2308,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows the Spy label text just below-left of the dark poster, now readable nearby",
+   "decision": "fixate",
+   "x": 484,
+   "y": 592,
+   "belief_present": 85,
+   "fx": 470.0,
+   "fy": 540.0,
+   "in_tok": 2352,
+   "out_tok": 64
+  },
+  {
+   "observation": "Spy label is readable at lower-left of dark poster, within current gaze circle.",
+   "decision": "found",
+   "x": 480,
+   "y": 591,
+   "belief_present": 95,
+   "fx": 484.0,
+   "fy": 592.0,
+   "in_tok": 2392,
+   "out_tok": 63
+  }
+ ]
+}

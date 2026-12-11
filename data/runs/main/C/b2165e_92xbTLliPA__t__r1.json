@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "b2165e_92xbTLliPA",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:41:52+00:00",
+ "seconds": 10.1,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   180.0,
+   150.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  105,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred office scene; center shows window and a person; no readable labels yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1839,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred scene; left side has faint text blocks near top-left, unreadable; need to check there",
+   "decision": "fixate",
+   "x": 180,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 1886,
+   "out_tok": 69
+  },
+  {
+   "observation": "Red heading text 'Information' at top-left, sharp inside circle region near heading.",
+   "decision": "found",
+   "x": 105,
+   "y": 60,
+   "belief_present": 95,
+   "fx": 180.0,
+   "fy": 150.0,
+   "in_tok": 1926,
+   "out_tok": 59
+  }
+ ]
+}

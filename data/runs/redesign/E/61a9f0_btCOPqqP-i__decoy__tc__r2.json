@@ -1,0 +1,355 @@
+{
+ "agent": "E",
+ "task_id": "61a9f0_btCOPqqP-i__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a03819",
+  "patience": 18,
+  "speed": -0.287,
+  "hasty": 0.343,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   200.0
+  ],
+  [
+   640.0,
+   200.0
+  ],
+  [
+   560.0,
+   470.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   640.0,
+   460.0
+  ],
+  [
+   900.0,
+   300.0
+  ],
+  [
+   620.0,
+   560.0
+  ],
+  [
+   880.0,
+   520.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   300.0,
+   500.0
+  ],
+  [
+   200.0,
+   515.0
+  ],
+  [
+   120.0,
+   420.0
+  ],
+  [
+   100.0,
+   300.0
+  ],
+  [
+   60.0,
+   500.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:35:42+00:00",
+ "seconds": 42.6,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   702.2,
+   175.1
+  ],
+  [
+   649.7,
+   203.6
+  ],
+  [
+   588.9,
+   461.0
+  ],
+  [
+   355.5,
+   299.2
+  ],
+  [
+   295.3,
+   238.3
+  ],
+  [
+   310.3,
+   400.3
+  ],
+  [
+   675.4,
+   469.8
+  ],
+  [
+   943.6,
+   349.8
+  ],
+  [
+   669.5,
+   569.9
+  ],
+  [
+   873.0,
+   512.7
+  ],
+  [
+   220.2,
+   471.2
+  ],
+  [
+   318.2,
+   502.5
+  ],
+  [
+   183.8,
+   513.4
+  ],
+  [
+   130.3,
+   425.4
+  ],
+  [
+   122.6,
+   290.1
+  ],
+  [
+   52.0,
+   483.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  491
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a row with small text; sharp area shows 'Wind Bikes' and 'Childrens', not Opacity.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1922,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows blurred area near 'Order Amount' and 'orders'; no Opacity label sharp here",
+   "decision": "fixate",
+   "x": 640,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 702.2,
+   "fy": 175.1,
+   "in_tok": 1986,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows Order Amount and bonus orders rows; no Opacity label visible yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 649.7,
+   "fy": 203.6,
+   "in_tok": 2033,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows numeric rows; no Opacity label sharp here yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 588.9,
+   "fy": 461.0,
+   "in_tok": 2075,
+   "out_tok": 60
+  },
+  {
+   "observation": "Dark panel on left shows hex and color values; sharp area unclear, possibly Opacity label nearby",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 355.5,
+   "fy": 299.2,
+   "in_tok": 2111,
+   "out_tok": 68
+  },
+  {
+   "observation": "Dark color picker panel on left; hex and RGB values visible, no Opacity label sharp yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 295.3,
+   "fy": 238.3,
+   "in_tok": 2155,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on dark color picker; hex and RGB visible, no Opacity label seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 460,
+   "belief_present": 45,
+   "fx": 310.3,
+   "fy": 400.3,
+   "in_tok": 2198,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows numeric rows; no Opacity label sharp here; grey background areas unexplored on right.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 675.4,
+   "fy": 469.8,
+   "in_tok": 2239,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on empty light grey area at right; no Opacity label visible in sharp region.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 943.6,
+   "fy": 349.8,
+   "in_tok": 2285,
+   "out_tok": 62
+  },
+  {
+   "observation": "Numeric rows visible; no Opacity label sharp here; right grey area unexplored near bottom",
+   "decision": "fixate",
+   "x": 880,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 669.5,
+   "fy": 569.9,
+   "in_tok": 2323,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on empty light area; no Opacity label sharp; grey background unexplored at bottom left.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 873.0,
+   "fy": 512.7,
+   "in_tok": 2365,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left color picker sliders visible; the bottom slider area near gaze is unexplored, Opacity label may be there.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 220.2,
+   "fy": 471.2,
+   "in_tok": 2409,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on slider area; bottom slider region near gaze unexplored, Opacity label may be nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 515,
+   "belief_present": 55,
+   "fx": 318.2,
+   "fy": 502.5,
+   "in_tok": 2456,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sliders area sharp; no Opacity label seen yet near gaze, left panel unexplored lower left.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 183.8,
+   "fy": 513.4,
+   "in_tok": 2502,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on dark picker; sliders and hex visible, no Opacity label sharp yet; left panel lower area unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 130.3,
+   "fy": 425.4,
+   "in_tok": 2547,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on left color picker; sliders and hex visible, no Opacity label sharp yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 122.6,
+   "fy": 290.1,
+   "in_tok": 2599,
+   "out_tok": 65
+  },
+  {
+   "observation": "Opacity label sits just below gaze, in the sharp region near the left slider.",
+   "decision": "found",
+   "x": 37,
+   "y": 491,
+   "belief_present": 92,
+   "fx": 52.0,
+   "fy": 483.0,
+   "in_tok": 2640,
+   "out_tok": 200
+  }
+ ]
+}

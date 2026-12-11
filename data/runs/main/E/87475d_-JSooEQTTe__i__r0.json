@@ -1,0 +1,355 @@
+{
+ "agent": "E",
+ "task_id": "87475d_-JSooEQTTe",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7da9c0",
+  "patience": 16,
+  "speed": -0.404,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   450.0
+  ],
+  [
+   640.0,
+   455.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   700.0,
+   240.0
+  ],
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   1080.0,
+   180.0
+  ],
+  [
+   1150.0,
+   100.0
+  ],
+  [
+   200.0,
+   800.0
+  ],
+  [
+   150.0,
+   730.0
+  ],
+  [
+   120.0,
+   185.0
+  ],
+  [
+   300.0,
+   175.0
+  ],
+  [
+   1100.0,
+   40.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:04:51+00:00",
+ "seconds": 58.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   954.0,
+   484.0
+  ],
+  [
+   623.5,
+   430.4
+  ],
+  [
+   365.0,
+   473.3
+  ],
+  [
+   193.1,
+   633.6
+  ],
+  [
+   225.8,
+   272.7
+  ],
+  [
+   744.1,
+   712.0
+  ],
+  [
+   444.1,
+   234.8
+  ],
+  [
+   724.8,
+   255.0
+  ],
+  [
+   943.8,
+   232.9
+  ],
+  [
+   1079.5,
+   163.7
+  ],
+  [
+   1158.5,
+   97.3
+  ],
+  [
+   268.2,
+   899.0
+  ],
+  [
+   153.6,
+   720.2
+  ],
+  [
+   148.1,
+   169.3
+  ],
+  [
+   321.4,
+   154.8
+  ],
+  [
+   1043.0,
+   64.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  990,
+  37
+ ],
+ "steps": [
+  {
+   "observation": "Central dark box with white field; peripheral layout shows no clear text field yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2349,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows promo text and Download button; no search field visible nearby.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 455,
+   "belief_present": 40,
+   "fx": 954.0,
+   "fy": 484.0,
+   "in_tok": 2397,
+   "out_tok": 56
+  },
+  {
+   "observation": "Central white field inside dark box, no search placeholder text visible yet; left blue area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 623.5,
+   "fy": 430.4,
+   "in_tok": 2429,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left blue list items show $1,000 and Review text; no search placeholder visible here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 365.0,
+   "fy": 473.3,
+   "in_tok": 2470,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows Days to Sign-up banner; no search placeholder visible here yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 193.1,
+   "fy": 633.6,
+   "in_tok": 2507,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on left header area showing Ranking text; no search placeholder seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 225.8,
+   "fy": 272.7,
+   "in_tok": 2547,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom-right area shows checkmarks and small text; no search field visible yet here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 744.1,
+   "fy": 712.0,
+   "in_tok": 2584,
+   "out_tok": 61
+  },
+  {
+   "observation": "Top header area near gaze shows dark bar; no search field visible yet here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 444.1,
+   "fy": 234.8,
+   "in_tok": 2621,
+   "out_tok": 58
+  },
+  {
+   "observation": "Top header and offer area seen; no search placeholder visible; unexplored right nav region remains.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 45,
+   "fx": 724.8,
+   "fy": 255.0,
+   "in_tok": 2655,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top-right nav; no search placeholder visible; right nav region unexplored",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 943.8,
+   "fy": 232.9,
+   "in_tok": 2695,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top-right nav; PartyPoker logo and Poker Tournaments visible, no search field yet",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 1079.5,
+   "fy": 163.7,
+   "in_tok": 2734,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top-right nav explored; no search field visible. Unexplored: bottom-left area and center-left nav.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 1158.5,
+   "fy": 97.3,
+   "in_tok": 2781,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom area near gaze shows red circle; bottom-left unexplored, faint search box possibly at left bottom",
+   "decision": "fixate",
+   "x": 150,
+   "y": 730,
+   "belief_present": 35,
+   "fx": 268.2,
+   "fy": 899.0,
+   "in_tok": 2825,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-left text block is readable but no search placeholder; top-left nav unexplored",
+   "decision": "fixate",
+   "x": 120,
+   "y": 185,
+   "belief_present": 40,
+   "fx": 153.6,
+   "fy": 720.2,
+   "in_tok": 2872,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top-left nav and header area still unexplored; no search field seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 175,
+   "belief_present": 35,
+   "fx": 148.1,
+   "fy": 169.3,
+   "in_tok": 2910,
+   "out_tok": 57
+  },
+  {
+   "observation": "Top-left nav explored partly; the search box target may be near top-right header area or unexplored corners.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 321.4,
+   "fy": 154.8,
+   "in_tok": 2943,
+   "out_tok": 66
+  },
+  {
+   "observation": "Search placeholder text is visible in the sharp region at top-right header.",
+   "decision": "found",
+   "x": 990,
+   "y": 37,
+   "belief_present": 95,
+   "fx": 1043.0,
+   "fy": 64.0,
+   "in_tok": 2985,
+   "out_tok": 264
+  }
+ ]
+}

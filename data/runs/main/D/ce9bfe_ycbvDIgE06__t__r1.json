@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "ce9bfe_ycbvDIgE06",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:17:18+00:00",
+ "seconds": 7.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   740.0,
+   440.0
+  ],
+  [
+   755.0,
+   530.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  753,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible, no clear Find a Pro button yet; peripheral layout unclear.",
+   "decision": "fixate",
+   "x": 740,
+   "y": 440,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2449,
+   "out_tok": 64
+  },
+  {
+   "observation": "Central block visible; a 'Find a Pro' heading-like label appears near lower area around y=530.",
+   "decision": "fixate",
+   "x": 755,
+   "y": 530,
+   "belief_present": 40,
+   "fx": 740.0,
+   "fy": 440.0,
+   "in_tok": 2502,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows 'Find a Pro' label in sharp view near center-right block.",
+   "decision": "found",
+   "x": 753,
+   "y": 530,
+   "belief_present": 95,
+   "fx": 755.0,
+   "fy": 530.0,
+   "in_tok": 2544,
+   "out_tok": 60
+  }
+ ]
+}

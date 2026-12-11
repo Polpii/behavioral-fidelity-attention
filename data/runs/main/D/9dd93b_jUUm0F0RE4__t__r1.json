@@ -1,0 +1,119 @@
+{
+ "agent": "D",
+ "task_id": "9dd93b_jUUm0F0RE4",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:24:03+00:00",
+ "seconds": 13.3,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   300.0,
+   80.0
+  ],
+  [
+   700.0,
+   80.0
+  ],
+  [
+   900.0,
+   30.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   180.0,
+   190.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  222,
+  184
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows dark textured bands at top and left; centre is white, no readable text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 80,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1861,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Modify and Delete menu; no Travels label nearby, periphery blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 80,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 80.0,
+   "in_tok": 1914,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dark toolbar band at top; Diary label nearby; no Travels visible yet, check top-right area.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 30,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 80.0,
+   "in_tok": 1955,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at top-right; red circle shows only a plus sign, no Travels label visible.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 30.0,
+   "in_tok": 1999,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at centre-left; white area, no Travels label readable; left side has colourful image patch unexplored.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 190,
+   "belief_present": 55,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 2038,
+   "out_tok": 69
+  },
+  {
+   "observation": "Green Travels label visible inside red circle at upper-left thumbnail.",
+   "decision": "found",
+   "x": 222,
+   "y": 184,
+   "belief_present": 97,
+   "fx": 180.0,
+   "fy": 190.0,
+   "in_tok": 2083,
+   "out_tok": 56
+  }
+ ]
+}

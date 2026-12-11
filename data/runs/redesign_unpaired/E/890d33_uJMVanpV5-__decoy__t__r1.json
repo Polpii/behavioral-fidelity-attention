@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "890d33_uJMVanpV5-__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a83f8f",
+  "patience": 33,
+  "speed": 0.184,
+  "hasty": 0.1,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   230.0
+  ],
+  [
+   560.0,
+   200.0
+  ],
+  [
+   430.0,
+   300.0
+  ],
+  [
+   430.0,
+   345.0
+  ],
+  [
+   430.0,
+   400.0
+  ],
+  [
+   480.0,
+   450.0
+  ],
+  [
+   437.0,
+   452.0
+  ],
+  [
+   472.0,
+   503.0
+  ],
+  [
+   441.0,
+   503.0
+  ],
+  [
+   455.0,
+   448.0
+  ],
+  [
+   470.0,
+   452.0
+  ],
+  [
+   486.0,
+   452.0
+  ],
+  [
+   486.0,
+   451.0
+  ],
+  [
+   505.0,
+   440.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   160.0
+  ],
+  [
+   520.0,
+   440.0
+  ],
+  [
+   283.0,
+   88.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:14+00:00",
+ "seconds": 29.3,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   402.5,
+   227.8
+  ],
+  [
+   562.8,
+   178.9
+  ],
+  [
+   425.1,
+   300.5
+  ],
+  [
+   430.2,
+   344.8
+  ],
+  [
+   428.8,
+   389.9
+  ],
+  [
+   473.9,
+   452.0
+  ],
+  [
+   439.9,
+   448.8
+  ],
+  [
+   473.8,
+   504.6
+  ],
+  [
+   439.3,
+   503.0
+  ],
+  [
+   447.9,
+   453.1
+  ],
+  [
+   475.0,
+   454.1
+  ],
+  [
+   486.0,
+   451.7
+  ],
+  [
+   486.0,
+   451.0
+  ],
+  [
+   504.0,
+   441.1
+  ],
+  [
+   309.8,
+   190.0
+  ],
+  [
+   304.8,
+   163.8
+  ],
+  [
+   480.7,
+   357.8
+  ],
+  [
+   289.1,
+   85.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  289,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Central file cards visible; text unreadable in periphery; no remove label confirmed yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1479,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation shows file card #6 text; no remove label visible yet nearby.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 402.5,
+   "fy": 227.8,
+   "in_tok": 1531,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current fixation shows file #4 title area; no readable 'remove' label here yet.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 562.8,
+   "fy": 178.9,
+   "in_tok": 1567,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current fixation shows #8 front page entry; no remove label visible; check lower entries next.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 345,
+   "belief_present": 40,
+   "fx": 425.1,
+   "fy": 300.5,
+   "in_tok": 1604,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation shows #10 Index.doc entry; no remove label visible; check lower entries next.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 430.2,
+   "fy": 344.8,
+   "in_tok": 1643,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation on #12 54_WiFi.doc entry; no remove label visible; orange highlight nearby at bottom.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 428.8,
+   "fy": 389.9,
+   "in_tok": 1685,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current gaze on #12 entry; orange button with plus sign nearby, no remove label read yet.",
+   "decision": "fixate",
+   "x": 437,
+   "y": 452,
+   "belief_present": 45,
+   "fx": 473.9,
+   "fy": 452.0,
+   "in_tok": 1736,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on bottom entry; orange highlighted button region nearby, label still unreadable; checking the bottom-right buttons.",
+   "decision": "fixate",
+   "x": 472,
+   "y": 503,
+   "belief_present": 45,
+   "fx": 439.9,
+   "fy": 448.8,
+   "in_tok": 1778,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current gaze on bottom buttons; blue-ish button and green icon nearby, label still unreadable; orange button above.",
+   "decision": "fixate",
+   "x": 441,
+   "y": 503,
+   "belief_present": 45,
+   "fx": 473.8,
+   "fy": 504.6,
+   "in_tok": 1831,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at bottom buttons; orange button above still unreadable; remove label not yet seen.",
+   "decision": "fixate",
+   "x": 455,
+   "y": 448,
+   "belief_present": 55,
+   "fx": 439.3,
+   "fy": 503.0,
+   "in_tok": 1880,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on bottom-right area; orange button above still unreadable; remove label not yet seen.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 452,
+   "belief_present": 60,
+   "fx": 447.9,
+   "fy": 453.1,
+   "in_tok": 1921,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange button near bottom right still unreadable; label unclear, need closer look at it",
+   "decision": "fixate",
+   "x": 486,
+   "y": 452,
+   "belief_present": 50,
+   "fx": 475.0,
+   "fy": 454.1,
+   "in_tok": 1962,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange button near bottom-right still unreadable; the red circle area shows buttons, label unclear.",
+   "decision": "fixate",
+   "x": 486,
+   "y": 451,
+   "belief_present": 45,
+   "fx": 486.0,
+   "fy": 451.7,
+   "in_tok": 1998,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange button near bottom-right still unreadable; label unclear, need closer look.",
+   "decision": "fixate",
+   "x": 505,
+   "y": 440,
+   "belief_present": 60,
+   "fx": 486.0,
+   "fy": 451.0,
+   "in_tok": 2040,
+   "out_tok": 60
+  },
+  {
+   "observation": "Orange button near bottom-right still unreadable; remove label unclear, need different area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 504.0,
+   "fy": 441.1,
+   "in_tok": 2076,
+   "out_tok": 61
+  },
+  {
+   "observation": "Top-left file entries with unreadable text; haven't checked the upper-left region closely yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 309.8,
+   "fy": 190.0,
+   "in_tok": 2113,
+   "out_tok": 64
+  },
+  {
+   "observation": "Upper-left file entries still unreadable; the orange bottom button area was checked repeatedly without a readable remove label.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 440,
+   "belief_present": 60,
+   "fx": 304.8,
+   "fy": 163.8,
+   "in_tok": 2153,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top-right blue bar shows a blurred button near (283,88) that may read 'remove'; unexplored so far.",
+   "decision": "fixate",
+   "x": 283,
+   "y": 88,
+   "belief_present": 55,
+   "fx": 480.7,
+   "fy": 357.8,
+   "in_tok": 2201,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on blue top button bar; a 'Remove' button is visible near center-top, label appears readable.",
+   "decision": "found",
+   "x": 289,
+   "y": 87,
+   "belief_present": 92,
+   "fx": 289.1,
+   "fy": 85.0,
+   "in_tok": 2248,
+   "out_tok": 67
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "8b14c2_BCmCEB_74x",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:22+00:00",
+ "seconds": 16.2,
+ "W": 1184,
+ "H": 665,
+ "fixations": [
+  [
+   592.0,
+   332.5
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   300.0,
+   40.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   110.0,
+   75.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  85
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows sky, clouds, dark shapes; no clear text or target visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 592.0,
+   "fy": 332.5,
+   "in_tok": 1886,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue sky, figure with plaid shirt; dark banner text at top-left partly visible but not target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 1942,
+   "out_tok": 69
+  },
+  {
+   "observation": "Dark banner with 'SELECT'-like white text at top-left, partly visible; likely the target area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 70,
+   "fx": 300.0,
+   "fy": 40.0,
+   "in_tok": 1987,
+   "out_tok": 67
+  },
+  {
+   "observation": "Banner with 'CT RIDER' text sharp at gaze; target 'SELECT' likely the banner's left part, just off-left.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 75,
+   "belief_present": 80,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 2030,
+   "out_tok": 78
+  },
+  {
+   "observation": "Banner 'SELECT RIDER' visible at top-left; target text appears to match it.",
+   "decision": "found",
+   "x": 60,
+   "y": 85,
+   "belief_present": 92,
+   "fx": 110.0,
+   "fy": 75.0,
+   "in_tok": 2084,
+   "out_tok": 61
+  }
+ ]
+}

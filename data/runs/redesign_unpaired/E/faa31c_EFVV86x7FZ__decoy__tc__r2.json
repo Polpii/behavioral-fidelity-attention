@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "201918",
+  "patience": 21,
+  "speed": -0.148,
+  "hasty": 0.049,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   900.0,
+   180.0
+  ],
+  [
+   975.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:08+00:00",
+ "seconds": 6.6,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   907.1,
+   128.4
+  ],
+  [
+   971.1,
+   179.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  971,
+  177
+ ],
+ "steps": [
+  {
+   "observation": "Central dielectric diagram visible; no readable target yet, periphery blurred pink and blue regions.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1954,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze near label '105' and a '5' fragment on white strip at right; checking it.",
+   "decision": "fixate",
+   "x": 975,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 907.1,
+   "fy": 128.4,
+   "in_tok": 2010,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows a '5' in the middle input field on a pale pink box.",
+   "decision": "found",
+   "x": 971,
+   "y": 177,
+   "belief_present": 70,
+   "fx": 971.1,
+   "fy": 179.4,
+   "in_tok": 2048,
+   "out_tok": 292
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "agent": "E",
+ "task_id": "d0bb76_2WBAQ0IekJ__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   200.0,
+   520.0
+  ],
+  [
+   900.0,
+   520.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1180.0,
+   150.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   480.0,
+   250.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1150.0,
+   560.0
+  ],
+  [
+   760.0,
+   600.0
+  ],
+  [
+   400.0,
+   580.0
+  ],
+  [
+   330.0,
+   590.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   130.0,
+   200.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   400.0,
+   400.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   60.0,
+   400.0
+  ],
+  [
+   300.0,
+   400.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:46+00:00",
+ "seconds": 52.3,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   308.3,
+   173.1
+  ],
+  [
+   237.4,
+   481.3
+  ],
+  [
+   889.2,
+   606.0
+  ],
+  [
+   1071.0,
+   319.8
+  ],
+  [
+   1200.7,
+   152.5
+  ],
+  [
+   691.3,
+   437.7
+  ],
+  [
+   311.1,
+   471.2
+  ],
+  [
+   508.7,
+   293.5
+  ],
+  [
+   1000.5,
+   478.9
+  ],
+  [
+   1144.3,
+   572.0
+  ],
+  [
+   831.5,
+   593.4
+  ],
+  [
+   492.0,
+   518.3
+  ],
+  [
+   328.9,
+   583.4
+  ],
+  [
+   114.8,
+   572.1
+  ],
+  [
+   197.0,
+   265.7
+  ],
+  [
+   133.7,
+   190.0
+  ],
+  [
+   604.3,
+   169.9
+  ],
+  [
+   458.8,
+   136.4
+  ],
+  [
+   708.6,
+   107.7
+  ],
+  [
+   907.7,
+   429.9
+  ],
+  [
+   501.7,
+   340.3
+  ],
+  [
+   144.0,
+   282.2
+  ],
+  [
+   55.5,
+   394.0
+  ],
+  [
+   267.1,
+   390.9
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  267,
+  390
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with a central dialog; no green Running text visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 2059,
+   "out_tok": 57
+  },
+  {
+   "observation": "Peripheral view shows dialog panels; no green Running text near gaze; checking left-lower area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 308.3,
+   "fy": 173.1,
+   "in_tok": 2105,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred lower-left area; no green Running text visible near gaze; checking lower-right region.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 237.4,
+   "fy": 481.3,
+   "in_tok": 2147,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-right area is blurred; no green Running text visible near gaze.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 889.2,
+   "fy": 606.0,
+   "in_tok": 2187,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current gaze area shows blue highlighted row, no green Running text visible here",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 150,
+   "belief_present": 30,
+   "fx": 1071.0,
+   "fy": 319.8,
+   "in_tok": 2221,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top-right corner; blurred panel, no green Running text visible nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1200.7,
+   "fy": 152.5,
+   "in_tok": 2256,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central dialog items read Wheel, WheelClick, Stay (beta); no green Running text here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 691.3,
+   "fy": 437.7,
+   "in_tok": 2294,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows lower-left dialog area; no green Running text visible nearby.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 311.1,
+   "fy": 471.2,
+   "in_tok": 2336,
+   "out_tok": 66
+  },
+  {
+   "observation": "Central dialog items are blurred; no green Running text seen yet near gaze.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 508.7,
+   "fy": 293.5,
+   "in_tok": 2373,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows blurred empty white area; no green Running text nearby; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1000.5,
+   "fy": 478.9,
+   "in_tok": 2409,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower-right area blurred, no green Running text visible near gaze; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1144.3,
+   "fy": 572.0,
+   "in_tok": 2453,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze in lower-middle area; no green Running text seen; unexplored left-bottom and top-left remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 580,
+   "belief_present": 40,
+   "fx": 831.5,
+   "fy": 593.4,
+   "in_tok": 2494,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-middle panel blurred; no green Running text near gaze; unexplored lower-left area remains.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 590,
+   "belief_present": 35,
+   "fx": 492.0,
+   "fy": 518.3,
+   "in_tok": 2540,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows Wheel VirtualDesktop panel; no green Running text seen; unexplored top-left and bottom-left remain.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 328.9,
+   "fy": 583.4,
+   "in_tok": 2584,
+   "out_tok": 78
+  },
+  {
+   "observation": "Lower-left area blurred; no green Running text near gaze; unexplored top-left remains.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 114.8,
+   "fy": 572.1,
+   "in_tok": 2638,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred top-left panel with VolumeMute; no green Running text visible yet; unexplored top-left and middle remain.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 197.0,
+   "fy": 265.7,
+   "in_tok": 2678,
+   "out_tok": 79
+  },
+  {
+   "observation": "Top-left panel sharp now; no green Running text seen; top-middle area unexplored.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 133.7,
+   "fy": 190.0,
+   "in_tok": 2728,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top-middle; no green Running text seen; top-middle near tabs unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 604.3,
+   "fy": 169.9,
+   "in_tok": 2767,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on tab bar; no green Running text visible; tabs area mostly checked, right tabs unexplored",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 25,
+   "fx": 458.8,
+   "fy": 136.4,
+   "in_tok": 2808,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on right tabs area; no green Running text seen; right side of screen partly unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 708.6,
+   "fy": 107.7,
+   "in_tok": 2854,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on right panel; no green Running text seen; many areas checked, remaining unexplored mid-left.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 907.7,
+   "fy": 429.9,
+   "in_tok": 2895,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many regions checked; no green Running text seen; mid-left area unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 501.7,
+   "fy": 340.3,
+   "in_tok": 2940,
+   "out_tok": 59
+  },
+  {
+   "observation": "Many regions checked; no green Running text found; mid-left area unexplored near gaze.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 144.0,
+   "fy": 282.2,
+   "in_tok": 2975,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze area blurred left-middle panel; no green Running text seen; mid-left unexplored elsewhere",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 55.5,
+   "fy": 394.0,
+   "in_tok": 3013,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp center shows arrow icons only; no green Running text after many fixations.",
+   "decision": "absent",
+   "x": 267,
+   "y": 390,
+   "belief_present": 15,
+   "fx": 267.1,
+   "fy": 390.9,
+   "in_tok": 3060,
+   "out_tok": 288
+  }
+ ]
+}

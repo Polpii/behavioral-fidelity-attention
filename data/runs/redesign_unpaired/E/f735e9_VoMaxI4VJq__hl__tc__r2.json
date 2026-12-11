@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   130.0
+  ],
+  [
+   240.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:19+00:00",
+ "seconds": 4.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   255.3,
+   125.4
+  ],
+  [
+   228.9,
+   41.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  228,
+  41
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; periphery shows blurred brown, grey and black textured bands, no readable text yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows Jonathan Toews text; CSN logo visible at top, appears to be target-like area in periphery",
+   "decision": "fixate",
+   "x": 240,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 255.3,
+   "fy": 125.4,
+   "in_tok": 1400,
+   "out_tok": 73
+  },
+  {
+   "observation": "CSN logo visible at top, gaze currently near it; looks target-like but needs closer check",
+   "decision": "found",
+   "x": 228,
+   "y": 41,
+   "belief_present": 85,
+   "fx": 228.9,
+   "fy": 41.6,
+   "in_tok": 1449,
+   "out_tok": 61
+  }
+ ]
+}

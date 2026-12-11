@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "cd6b02_Jhz3kGciGM",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:09:50+00:00",
+ "seconds": 16.7,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   560.0,
+   470.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   900.0,
+   120.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   240.0,
+   590.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  240,
+  590
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a dark car on road; peripheral view shows no INSTARAM text; scanning elsewhere.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1880,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on red car near road; no INSTARAM text visible in periphery; scanning other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 560.0,
+   "fy": 470.0,
+   "in_tok": 1940,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on a bridge structure; no INSTARAM-style orange banner visible here.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1982,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top-right HUD timer; no INSTARAM banner seen here; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 120.0,
+   "in_tok": 2021,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on orange-red roadside building; no INSTARAM banner visible yet; left-bottom and right areas unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 400.0,
+   "in_tok": 2068,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on orange building corner; no INSTARAM banner seen; left-bottom area unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 560.0,
+   "in_tok": 2121,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on lower-left HUD banner with partial orange text 'AM' visible; target-like banner may be here.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 560.0,
+   "in_tok": 2165,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows lower-left orange banner with partial 'TARAM' text; likely the target banner.",
+   "decision": "found",
+   "x": 240,
+   "y": 590,
+   "belief_present": 90,
+   "fx": 240.0,
+   "fy": 590.0,
+   "in_tok": 2213,
+   "out_tok": 66
+  }
+ ]
+}

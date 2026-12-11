@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "e643f8__-uST7wNPi",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:22+00:00",
+ "seconds": 22.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1150.0,
+   600.0
+  ],
+  [
+   1235.0,
+   580.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1235,
+  578
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on central sample text; target 'more' red link not seen yet, peripheral blur only.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2552,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on free shipping banner; no red 'more' link visible nearby, periphery blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2606,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on blue banner right side; no red 'more' link visible here; periphery blurred.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2649,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on customer service area; small red text near right edge at (1235,580) looks like a possible link.",
+   "decision": "fixate",
+   "x": 1235,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 1150.0,
+   "fy": 600.0,
+   "in_tok": 2690,
+   "out_tok": 67
+  },
+  {
+   "observation": "Red underlined 'more' link is inside the red circle at right, matching target.",
+   "decision": "found",
+   "x": 1235,
+   "y": 578,
+   "belief_present": 95,
+   "fx": 1235.0,
+   "fy": 580.0,
+   "in_tok": 2733,
+   "out_tok": 57
+  }
+ ]
+}

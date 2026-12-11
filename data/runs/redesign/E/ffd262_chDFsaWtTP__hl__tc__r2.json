@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "ffd262_chDFsaWtTP__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   600.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1040.0,
+   400.0
+  ],
+  [
+   1050.0,
+   620.0
+  ],
+  [
+   640.0,
+   640.0
+  ],
+  [
+   610.0,
+   643.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:34:11+00:00",
+ "seconds": 23.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   316.0,
+   585.1
+  ],
+  [
+   1036.3,
+   311.6
+  ],
+  [
+   1002.7,
+   572.3
+  ],
+  [
+   1017.8,
+   400.0
+  ],
+  [
+   1046.2,
+   593.4
+  ],
+  [
+   591.4,
+   679.3
+  ],
+  [
+   613.5,
+   648.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  620,
+  643
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on red notification card with 'Severe storms' text; target brown background not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2365,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows a photo with a red circle; no brown-background honor element visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 316.0,
+   "fy": 585.1,
+   "in_tok": 2418,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows nav links and Search button; no honor element visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 1036.3,
+   "fy": 311.6,
+   "in_tok": 2456,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze on 'Family Vacation Home' ad; text partly readable, not an honor element.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1002.7,
+   "fy": 572.3,
+   "in_tok": 2489,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows AIR NOW black banner with Ken Laird; not the honor element yet.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1017.8,
+   "fy": 400.0,
+   "in_tok": 2531,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on family vacation ad; no honor element seen; brown background areas remain unchecked in lower area.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 1046.2,
+   "fy": 593.4,
+   "in_tok": 2574,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze near 'Battling billboard' item; 'Honor for Pops' item visible just above, orange highlighted, text partly readable.",
+   "decision": "fixate",
+   "x": 610,
+   "y": 643,
+   "belief_present": 70,
+   "fx": 591.4,
+   "fy": 679.3,
+   "in_tok": 2619,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on 'Honor for Pops' item, orange highlighted; text reads Honor for 'Pops'.",
+   "decision": "found",
+   "x": 620,
+   "y": 643,
+   "belief_present": 92,
+   "fx": 613.5,
+   "fy": 648.5,
+   "in_tok": 2674,
+   "out_tok": 70
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "agent": "C",
+ "task_id": "83ba29_Q2qe-SH_Uc",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:39:52+00:00",
+ "seconds": 70.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   290.0,
+   300.0
+  ],
+  [
+   860.0,
+   360.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   1000.0,
+   430.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   1100.0,
+   200.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   600.0,
+   40.0
+  ],
+  [
+   600.0,
+   100.0
+  ],
+  [
+   600.0,
+   780.0
+  ],
+  [
+   300.0,
+   820.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   1100.0,
+   820.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1100,
+  820
+ ],
+ "steps": [
+  {
+   "observation": "Login page blurred; center shows Password or Email text, no clear target yet",
+   "decision": "fixate",
+   "x": 290,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2531,
+   "out_tok": 62
+  },
+  {
+   "observation": "Login page; email field sharp, no target text; social buttons blurred on right",
+   "decision": "fixate",
+   "x": 860,
+   "y": 360,
+   "belief_present": 40,
+   "fx": 290.0,
+   "fy": 300.0,
+   "in_tok": 2577,
+   "out_tok": 57
+  },
+  {
+   "observation": "Facebook login button sharp; text reads Continue with Facebook, not target.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 860.0,
+   "fy": 360.0,
+   "in_tok": 2610,
+   "out_tok": 60
+  },
+  {
+   "observation": "Apple button sharp here reads Continue with Apple, not target; Google blurred, no match yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 520.0,
+   "in_tok": 2646,
+   "out_tok": 67
+  },
+  {
+   "observation": "Google button sharp at center reads Continue with Google, not target; no match seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 430.0,
+   "in_tok": 2689,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on footer text about terms and privacy; no target visible; large unexplored areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 650.0,
+   "in_tok": 2726,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top-left empty area; target not seen yet. Unexplored: header, top right, bottom.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 2767,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-right area is blurred empty space; no target text visible near gaze.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 200.0,
+   "in_tok": 2812,
+   "out_tok": 58
+  },
+  {
+   "observation": "Top-right and top-center explored; header area top-left blurred logo only; target not seen yet, check header center",
+   "decision": "fixate",
+   "x": 600,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 60.0,
+   "in_tok": 2846,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-left logo blurred; top center explored partially; header center and bottom unexplored; target not seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 100,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 40.0,
+   "in_tok": 2889,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top center; header area blurred. Target not seen; bottom area and lower page unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 100.0,
+   "in_tok": 2934,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at bottom-center footer; blurred area, no target text visible; bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 780.0,
+   "in_tok": 2977,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom-left corner; blurred empty area, no target text visible here.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 820.0,
+   "in_tok": 3021,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom-left explored, blurred; remaining unexplored is bottom-right corner area.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 600.0,
+   "in_tok": 3058,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-right corner is blurred empty space; no target text seen across most areas yet.",
+   "decision": "absent",
+   "x": 1100,
+   "y": 820,
+   "belief_present": 15,
+   "fx": 1100.0,
+   "fy": 820.0,
+   "in_tok": 3099,
+   "out_tok": 62
+  }
+ ]
+}

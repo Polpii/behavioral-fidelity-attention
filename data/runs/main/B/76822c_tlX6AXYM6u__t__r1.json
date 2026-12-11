@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "76822c_tlX6AXYM6u",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:43:15+00:00",
+ "seconds": 9.5,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   300.0,
+   262.0
+  ],
+  [
+   290.0,
+   324.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  290,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings list with rows; a sharp row near gaze reads unclear text, not target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 262,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1405,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp text here reads '10 intervals per day'; the 'Work Interval' field below shows 25 minutes.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 324,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 262.0,
+   "in_tok": 1405,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on Work Interval field showing 25 minutes, the target text is sharp here",
+   "decision": "found",
+   "x": 290,
+   "y": 324,
+   "belief_present": 95,
+   "fx": 290.0,
+   "fy": 324.0,
+   "in_tok": 1405,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4e7346",
+  "patience": 24,
+  "speed": 0.063,
+  "hasty": 0.025,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   640.0,
+   300.0
+  ],
+  [
+   880.0,
+   230.0
+  ],
+  [
+   850.0,
+   280.0
+  ],
+  [
+   830.0,
+   268.0
+  ],
+  [
+   820.0,
+   262.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:34:27+00:00",
+ "seconds": 16.0,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   635.8,
+   293.8
+  ],
+  [
+   876.5,
+   232.8
+  ],
+  [
+   850.3,
+   279.7
+  ],
+  [
+   828.8,
+   264.6
+  ],
+  [
+   820.6,
+   262.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  830,
+  265
+ ],
+ "steps": [
+  {
+   "observation": "Center shows blurred menu text; 'Popular' and orange links nearby, target orange background not yet seen.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2278,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange blurred block top-right; likely candidate for orange background target.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 230,
+   "belief_present": 55,
+   "fx": 635.8,
+   "fy": 293.8,
+   "in_tok": 2336,
+   "out_tok": 56
+  },
+  {
+   "observation": "Current gaze shows orange Solutions for Home block; text 'Business' nearby but unreadable yet.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 876.5,
+   "fy": 232.8,
+   "in_tok": 2368,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows 'My Business' orange block; text 'Energy Solutions for' partly visible, needs closer check.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 268,
+   "belief_present": 75,
+   "fx": 850.3,
+   "fy": 279.7,
+   "in_tok": 2413,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on My Business orange block; 'Energy Solutions for' partly visible above, needs closer look",
+   "decision": "fixate",
+   "x": 820,
+   "y": 262,
+   "belief_present": 70,
+   "fx": 828.8,
+   "fy": 264.6,
+   "in_tok": 2463,
+   "out_tok": 68
+  },
+  {
+   "observation": "My Business orange block under gaze shows 'Energy Solutions for' text partly visible above.",
+   "decision": "found",
+   "x": 830,
+   "y": 265,
+   "belief_present": 85,
+   "fx": 820.6,
+   "fy": 262.4,
+   "in_tok": 2507,
+   "out_tok": 62
+  }
+ ]
+}

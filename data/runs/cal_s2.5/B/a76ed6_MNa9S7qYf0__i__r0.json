@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "a76ed6_MNa9S7qYf0",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:23:53+00:00",
+ "seconds": 23.9,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   700.0,
+   458.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  700,
+  458
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; text 'caring in FULL COLOR' area at right, possible target near gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 458,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2102,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows 'caring in FULL COLOR' banner; target text is visible at gaze center.",
+   "decision": "found",
+   "x": 700,
+   "y": 458,
+   "belief_present": 90,
+   "fx": 700.0,
+   "fy": 458.0,
+   "in_tok": 2102,
+   "out_tok": 66
+  }
+ ]
+}

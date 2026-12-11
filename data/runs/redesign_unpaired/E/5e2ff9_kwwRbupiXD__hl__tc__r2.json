@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "5e2ff9_kwwRbupiXD__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "9a3ade",
+  "patience": 33,
+  "speed": 0.006,
+  "hasty": 0.257,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   60.0,
+   220.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:38+00:00",
+ "seconds": 3.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   67.8,
+   219.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  47,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows blobs; no readable Age label near centre, orange blob upper-left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 220,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1335,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on orange-highlighted Age label area; text reads Age with plus sign, matches target",
+   "decision": "found",
+   "x": 47,
+   "y": 225,
+   "belief_present": 92,
+   "fx": 67.8,
+   "fy": 219.9,
+   "in_tok": 1390,
+   "out_tok": 68
+  }
+ ]
+}

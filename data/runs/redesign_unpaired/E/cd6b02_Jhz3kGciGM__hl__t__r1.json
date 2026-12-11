@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b840f",
+  "patience": 38,
+  "speed": 0.539,
+  "hasty": 0.474,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   200.0
+  ],
+  [
+   700.0,
+   150.0
+  ],
+  [
+   900.0,
+   420.0
+  ],
+  [
+   1080.0,
+   560.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   200.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:00:13+00:00",
+ "seconds": 24.4,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   262.3,
+   232.0
+  ],
+  [
+   639.6,
+   127.5
+  ],
+  [
+   988.7,
+   414.0
+  ],
+  [
+   1089.6,
+   564.1
+  ],
+  [
+   676.7,
+   507.0
+  ],
+  [
+   324.7,
+   578.1
+  ],
+  [
+   189.5,
+   621.6
+  ],
+  [
+   191.6,
+   601.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  189,
+  601
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows vehicles on a road; no readable text near gaze yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1969,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows a bridge/structure with no readable text; target text not seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 262.3,
+   "fy": 232.0,
+   "in_tok": 2020,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows yellow structure with no readable INSTARAM text; periphery shows road and bridge.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 639.6,
+   "fy": 127.5,
+   "in_tok": 2058,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows a red-outlined building edge; no readable INSTARAM text here.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 988.7,
+   "fy": 414.0,
+   "in_tok": 2103,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on rooftop building; no readable INSTARAM text, large unexplored areas remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1089.6,
+   "fy": 564.1,
+   "in_tok": 2143,
+   "out_tok": 67
+  },
+  {
+   "observation": "Road and vehicles near gaze; no readable INSTARAM text. Unexplored left-bottom and top-right areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 676.7,
+   "fy": 507.0,
+   "in_tok": 2186,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze shows orange/blue HUD panel with number 9; no INSTARAM text readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 324.7,
+   "fy": 578.1,
+   "in_tok": 2238,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on HUD near bottom-left; text 'STARAM' visible, resembles INSTARAM target, verify closely.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 70,
+   "fx": 189.5,
+   "fy": 621.6,
+   "in_tok": 2283,
+   "out_tok": 76
+  },
+  {
+   "observation": "HUD text near gaze reads 'STARAM' with a nearby 'INSTARAM'-like label; resembles target, verify closely.",
+   "decision": "found",
+   "x": 189,
+   "y": 601,
+   "belief_present": 80,
+   "fx": 191.6,
+   "fy": 601.2,
+   "in_tok": 2335,
+   "out_tok": 77
+  }
+ ]
+}

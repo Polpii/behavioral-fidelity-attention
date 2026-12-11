@@ -1,0 +1,595 @@
+{
+ "agent": "C",
+ "task_id": "53faa2_sHdEvvHsCo",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:47+00:00",
+ "seconds": 204.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1288.0,
+   830.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   400.0,
+   700.0
+  ],
+  [
+   1000.0,
+   700.0
+  ],
+  [
+   1200.0,
+   400.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   150.0,
+   500.0
+  ],
+  [
+   150.0,
+   700.0
+  ],
+  [
+   150.0,
+   880.0
+  ],
+  [
+   700.0,
+   800.0
+  ],
+  [
+   1100.0,
+   560.0
+  ],
+  [
+   1300.0,
+   400.0
+  ],
+  [
+   1100.0,
+   650.0
+  ],
+  [
+   1300.0,
+   600.0
+  ],
+  [
+   1300.0,
+   300.0
+  ],
+  [
+   1100.0,
+   450.0
+  ],
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   600.0,
+   650.0
+  ],
+  [
+   600.0,
+   880.0
+  ],
+  [
+   300.0,
+   830.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   450.0,
+   620.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   400.0,
+   140.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   450.0,
+   500.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   300.0,
+   350.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   900.0,
+   560.0
+  ],
+  [
+   560.0,
+   780.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   450.0,
+   830.0
+  ],
+  [
+   1040.0,
+   600.0
+  ],
+  [
+   250.0,
+   780.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  250,
+  780
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; green button at bottom right may be target-like, needs checking",
+   "decision": "fixate",
+   "x": 1288,
+   "y": 830,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2545,
+   "out_tok": 63
+  },
+  {
+   "observation": "Green button at bottom right is Chrome extension download, not search tickets",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 25,
+   "fx": 1288.0,
+   "fy": 830.0,
+   "in_tok": 2592,
+   "out_tok": 57
+  },
+  {
+   "observation": "Red-circled green Download button here, not Search Tickets; checking other green areas.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 260.0,
+   "in_tok": 2625,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows sendspace and youtube links; no search tickets button here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 700.0,
+   "in_tok": 2661,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current view shows vimeo and nearby links; no search tickets button; large unchecked areas remain",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 700.0,
+   "in_tok": 2695,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at advertising area; no search tickets button visible here, large areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 1200.0,
+   "fy": 400.0,
+   "in_tok": 2737,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred page; no clear search tickets button near gaze; left side unchecked",
+   "decision": "fixate",
+   "x": 150,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 250.0,
+   "in_tok": 2775,
+   "out_tok": 59
+  },
+  {
+   "observation": "Left side mostly blurred; no green search button seen near gaze yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 500.0,
+   "in_tok": 2810,
+   "out_tok": 57
+  },
+  {
+   "observation": "Left lower area blurred; no green search tickets button seen yet here",
+   "decision": "fixate",
+   "x": 150,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 700.0,
+   "in_tok": 2843,
+   "out_tok": 55
+  },
+  {
+   "observation": "Bottom-left region blurred; no green search tickets button seen near gaze yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 800,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 880.0,
+   "in_tok": 2874,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows vk, twitter, hotstar links; no green search tickets button here; unchecked areas remain right-middle.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 800.0,
+   "in_tok": 2911,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows only blurred ad area; no green search tickets button here.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 560.0,
+   "in_tok": 2962,
+   "out_tok": 57
+  },
+  {
+   "observation": "Right-middle and lower-right areas remain unchecked; no search tickets button seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 1300.0,
+   "fy": 400.0,
+   "in_tok": 2995,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows blurred links and ad area; no search tickets button; right-middle unchecked.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 650.0,
+   "in_tok": 3036,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right-middle and lower-right areas remain unchecked; no search tickets button seen yet.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 1300.0,
+   "fy": 600.0,
+   "in_tok": 3077,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right-middle and lower areas unchecked; no search tickets button seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 450,
+   "belief_present": 35,
+   "fx": 1300.0,
+   "fy": 300.0,
+   "in_tok": 3118,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows blurred ad area; no search tickets button; unchecked regions remain elsewhere.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 450.0,
+   "in_tok": 3155,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows blank top-right area; no search tickets button visible; unchecked regions remain lower-left and center-bottom.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 650,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 150.0,
+   "in_tok": 3199,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows sendspace, dailymotion, vimeo links; no search tickets button; unchecked regions remain.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 880,
+   "belief_present": 25,
+   "fx": 600.0,
+   "fy": 650.0,
+   "in_tok": 3249,
+   "out_tok": 77
+  },
+  {
+   "observation": "Bottom-center area blurred; no green search tickets button seen yet; check lower-left links",
+   "decision": "fixate",
+   "x": 300,
+   "y": 830,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 880.0,
+   "in_tok": 3297,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows facebook, soundcloud, bilibili links; no green search tickets button here yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 830.0,
+   "in_tok": 3336,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; remaining unchecked areas include lower-left and center-left blurred zones.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 620,
+   "belief_present": 30,
+   "fx": 700.0,
+   "fy": 470.0,
+   "in_tok": 3378,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows sendspace and youtube links; no green search tickets button visible here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 450.0,
+   "fy": 620.0,
+   "in_tok": 3419,
+   "out_tok": 60
+  },
+  {
+   "observation": "Left-middle area blurred; no green search button seen; checking upper-left region near header.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 140,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 3455,
+   "out_tok": 61
+  },
+  {
+   "observation": "Upper-left header area blurred; no green search tickets button seen here yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 140.0,
+   "in_tok": 3492,
+   "out_tok": 58
+  },
+  {
+   "observation": "Many regions checked; no search tickets button seen; lower-left and center-left still unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 3526,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows sendspace and blurred links; no green search tickets button here.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 3566,
+   "out_tok": 58
+  },
+  {
+   "observation": "Lower-left area blurred; no green search tickets button seen; many regions unchecked",
+   "decision": "fixate",
+   "x": 450,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 780.0,
+   "in_tok": 3600,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows blurred supported resources tab; no search tickets button here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 450.0,
+   "fy": 500.0,
+   "in_tok": 3637,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current view shows dailymotion and vimeo links; no search tickets button; large areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 350,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 700.0,
+   "in_tok": 3670,
+   "out_tok": 66
+  },
+  {
+   "observation": "Upper-left area near header blurred; no search tickets button seen; checking remaining region.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 350.0,
+   "in_tok": 3712,
+   "out_tok": 62
+  },
+  {
+   "observation": "Many regions checked; no search tickets button seen; remaining unchecked areas are sparse.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 600.0,
+   "fy": 300.0,
+   "in_tok": 3750,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on How to use tab; no search tickets button here; remaining unchecked areas lower-left and mid-right.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 560.0,
+   "in_tok": 3790,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at center-bottom; only links and blurred areas visible; no green search tickets button here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 560.0,
+   "fy": 780.0,
+   "in_tok": 3838,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many areas checked; no search tickets button seen; lower-left center unchecked region remains.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 830,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 3880,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows facebook, soundcloud, bilibili links; no green search tickets button visible here.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 450.0,
+   "fy": 830.0,
+   "in_tok": 3919,
+   "out_tok": 67
+  },
+  {
+   "observation": "Most areas checked; no green SEARCH TICKETS button seen; remaining unchecked lower-left center region.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 780,
+   "belief_present": 25,
+   "fx": 1040.0,
+   "fy": 600.0,
+   "in_tok": 3962,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows facebook and soundcloud links; no green search tickets button here.",
+   "decision": "absent",
+   "x": 250,
+   "y": 780,
+   "belief_present": 8,
+   "fx": 250.0,
+   "fy": 780.0,
+   "in_tok": 4009,
+   "out_tok": 58
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "69a953_M5V-x-pAk8__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   110.0
+  ],
+  [
+   120.0,
+   72.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:58+00:00",
+ "seconds": 4.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   144.6,
+   90.9
+  ],
+  [
+   113.5,
+   70.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows ringtone list items; target title 'Choose Ringtone' not yet seen clearly.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1349,
+   "out_tok": 68
+  },
+  {
+   "observation": "Title 'Choose Ringtone' appears at top-left, near current gaze; seems to match target.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 72,
+   "belief_present": 80,
+   "fx": 144.6,
+   "fy": 90.9,
+   "in_tok": 1406,
+   "out_tok": 71
+  },
+  {
+   "observation": "Title 'Choose Ringtone' at top-left appears to match target; verifying with fixation nearby.",
+   "decision": "found",
+   "x": 150,
+   "y": 72,
+   "belief_present": 85,
+   "fx": 113.5,
+   "fy": 70.7,
+   "in_tok": 1448,
+   "out_tok": 66
+  }
+ ]
+}

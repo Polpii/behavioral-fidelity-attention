@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1107.0,
+   315.0
+  ],
+  [
+   1100.0,
+   240.0
+  ],
+  [
+   1180.0,
+   60.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1140.0,
+   115.0
+  ],
+  [
+   300.0,
+   500.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   1150.0,
+   800.0
+  ],
+  [
+   1100.0,
+   870.0
+  ],
+  [
+   1096.0,
+   890.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   300.0,
+   850.0
+  ],
+  [
+   200.0,
+   880.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   1100.0,
+   330.0
+  ],
+  [
+   1180.0,
+   466.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:06:26+00:00",
+ "seconds": 50.0,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1107.1,
+   315.0
+  ],
+  [
+   1107.0,
+   315.0
+  ],
+  [
+   1095.4,
+   235.0
+  ],
+  [
+   1213.8,
+   44.3
+  ],
+  [
+   1025.5,
+   149.1
+  ],
+  [
+   1134.2,
+   126.6
+  ],
+  [
+   259.7,
+   429.9
+  ],
+  [
+   231.4,
+   774.6
+  ],
+  [
+   1096.3,
+   799.5
+  ],
+  [
+   1096.5,
+   863.0
+  ],
+  [
+   1096.7,
+   889.4
+  ],
+  [
+   557.4,
+   585.8
+  ],
+  [
+   350.7,
+   854.6
+  ],
+  [
+   179.5,
+   884.2
+  ],
+  [
+   656.1,
+   784.3
+  ],
+  [
+   1180.3,
+   389.6
+  ],
+  [
+   1188.2,
+   481.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1168,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Central blurred text lines visible, including Rachna College; no clear Search button yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2647,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dark button reads Search Courses at gaze; likely the target, though label is not exactly Search.",
+   "decision": "fixate",
+   "x": 1107,
+   "y": 315,
+   "belief_present": 60,
+   "fx": 1107.1,
+   "fy": 315.0,
+   "in_tok": 2698,
+   "out_tok": 66
+  },
+  {
+   "observation": "Search Courses button seen at gaze; label not exactly Search, looking for plain Search elsewhere.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 1107.0,
+   "fy": 315.0,
+   "in_tok": 2740,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Research & Innovation tab; Search Courses button seen earlier, not plain Search.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 1095.4,
+   "fy": 235.0,
+   "in_tok": 2785,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Apply Now button; no plain Search label visible here, only Search Courses earlier.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 1213.8,
+   "fy": 44.3,
+   "in_tok": 2829,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on nav bar near Alumni; no plain Search label visible, only Search Courses seen earlier.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 115,
+   "belief_present": 35,
+   "fx": 1025.5,
+   "fy": 149.1,
+   "in_tok": 2872,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Portal nav item; no plain Search label seen; unexplored areas remain on the left and bottom.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 1134.2,
+   "fy": 126.6,
+   "in_tok": 2919,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on left text block; no plain Search label visible; bottom area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 259.7,
+   "fy": 429.9,
+   "in_tok": 2966,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at bottom-left Engineering program box; no plain Search label visible, bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 231.4,
+   "fy": 774.6,
+   "in_tok": 3003,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Photo Gallery area; bottom-right links blurred, no plain Search label seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 870,
+   "belief_present": 40,
+   "fx": 1096.3,
+   "fy": 799.5,
+   "in_tok": 3050,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Video Gallery area; bottom links blurred, Print Coverage below, no plain Search seen yet.",
+   "decision": "fixate",
+   "x": 1096,
+   "y": 890,
+   "belief_present": 35,
+   "fx": 1096.5,
+   "fy": 863.0,
+   "in_tok": 3096,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at bottom links; Print Coverage below; no plain Search label seen yet, bottom-left unexplored",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1096.7,
+   "fy": 889.4,
+   "in_tok": 3146,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows central text; bottom-left and left areas unexplored, no plain Search label seen yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 850,
+   "belief_present": 35,
+   "fx": 557.4,
+   "fy": 585.8,
+   "in_tok": 3194,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze at bottom-left program area; no plain Search label seen, bottom-left still blurred",
+   "decision": "fixate",
+   "x": 200,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 350.7,
+   "fy": 854.6,
+   "in_tok": 3238,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom-left Law item; no plain Search label seen; Search Courses only, grey background unexplored near top-left.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 179.5,
+   "fy": 884.2,
+   "in_tok": 3280,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at Applied Sciences box; no plain Search label seen, grey area top-left unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 330,
+   "belief_present": 25,
+   "fx": 656.1,
+   "fy": 784.3,
+   "in_tok": 3332,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Search Courses area; orange Search button just below at left of gaze, looks like target.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 466,
+   "belief_present": 70,
+   "fx": 1180.3,
+   "fy": 389.6,
+   "in_tok": 3377,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows orange Search button at center-right, label Search visible in red circle.",
+   "decision": "found",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 92,
+   "fx": 1188.2,
+   "fy": 481.0,
+   "in_tok": 3419,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "ede16b_mJ6-_VL9MQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:11+00:00",
+ "seconds": 31.1,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   400.0,
+   240.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1100.0,
+   640.0
+  ],
+  [
+   1150.0,
+   703.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1150,
+  703
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows a news page with red header bars; target red text label not yet seen clearly.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2435,
+   "out_tok": 61
+  },
+  {
+   "observation": "Red header bar with menu items; no clear NEWS18 PICKS label yet, text blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 240.0,
+   "in_tok": 2485,
+   "out_tok": 72
+  },
+  {
+   "observation": "Red-outlined dark box with headline; no NEWS18 PICKS label visible in sharp view",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 470.0,
+   "in_tok": 2528,
+   "out_tok": 67
+  },
+  {
+   "observation": "Red 'NEWS18 PICKS' label visible in periphery near lower right sidebar, unclear sharpness.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 703,
+   "belief_present": 70,
+   "fx": 1100.0,
+   "fy": 640.0,
+   "in_tok": 2571,
+   "out_tok": 74
+  },
+  {
+   "observation": "Target NEWS18 PICKS label is sharp inside the red circle at current gaze point.",
+   "decision": "found",
+   "x": 1150,
+   "y": 703,
+   "belief_present": 97,
+   "fx": 1150.0,
+   "fy": 703.0,
+   "in_tok": 2621,
+   "out_tok": 63
+  }
+ ]
+}

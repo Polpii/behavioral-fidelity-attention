@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "e2f692_QMQ9kyAR-V",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:36+00:00",
+ "seconds": 23.4,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1000.0,
+   620.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  620
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows text and photo panels; no bridge-with-Countryside logo visible yet near gaze.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2445,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred page with coastal photos; no bridge visible near gaze, only sea cliff image.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2446,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred page with text and photo thumbnails; right column has landscape photos, none clearly a stone bridge yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 500.0,
+   "in_tok": 2445,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred coastal rocks and hikers in sharp focus area; no bridge or Countryside text visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 2446,
+   "out_tok": 72
+  },
+  {
+   "observation": "Target bridge image with Countryside label is in right column, centered under gaze; matches well.",
+   "decision": "found",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 95,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2446,
+   "out_tok": 61
+  }
+ ]
+}

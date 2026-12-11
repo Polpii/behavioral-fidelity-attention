@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "2c9c76_6ecWykuqSJ__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   700.0,
+   330.0
+  ],
+  [
+   700.0,
+   355.0
+  ],
+  [
+   660.0,
+   430.0
+  ],
+  [
+   640.0,
+   240.0
+  ],
+  [
+   655.0,
+   504.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:37:21+00:00",
+ "seconds": 11.9,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   734.5,
+   332.8
+  ],
+  [
+   696.2,
+   356.8
+  ],
+  [
+   661.9,
+   426.3
+  ],
+  [
+   629.9,
+   221.0
+  ],
+  [
+   665.9,
+   536.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  651,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Google logo visible in center; peripheral layout unclear, no Settings text readable yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1686,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right-side menu items visible but unreadable; text like 'favorites' seen; Settings not yet confirmed.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 355,
+   "belief_present": 50,
+   "fx": 734.5,
+   "fy": 332.8,
+   "in_tok": 1738,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right menu list visible; Themes and Tiles readable, no Settings yet; check lower items.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 430,
+   "belief_present": 55,
+   "fx": 696.2,
+   "fy": 356.8,
+   "in_tok": 1785,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right menu items read: Themes, Tiles, Language, About; no Settings yet, check top and bottom items.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 240,
+   "belief_present": 55,
+   "fx": 661.9,
+   "fy": 426.3,
+   "in_tok": 1826,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top menu items read; no Settings yet. Bottom item Remove ads unchecked.",
+   "decision": "fixate",
+   "x": 655,
+   "y": 504,
+   "belief_present": 40,
+   "fx": 629.9,
+   "fy": 221.0,
+   "in_tok": 1872,
+   "out_tok": 215
+  },
+  {
+   "observation": "Gaze at Remove ads/Settings area; Settings label appears at bottom of menu, sharp in circle.",
+   "decision": "found",
+   "x": 651,
+   "y": 541,
+   "belief_present": 95,
+   "fx": 665.9,
+   "fy": 536.1,
+   "in_tok": 1911,
+   "out_tok": 74
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "61a9f0_btCOPqqP-i__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d3f231",
+  "patience": 21,
+  "speed": 0.078,
+  "hasty": 0.312,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   200.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   160.0,
+   260.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   150.0,
+   420.0
+  ],
+  [
+   80.0,
+   480.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:49:43+00:00",
+ "seconds": 19.3,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   684.4,
+   219.6
+  ],
+  [
+   280.8,
+   99.4
+  ],
+  [
+   181.7,
+   248.8
+  ],
+  [
+   587.9,
+   393.4
+  ],
+  [
+   414.3,
+   224.7
+  ],
+  [
+   140.4,
+   439.9
+  ],
+  [
+   76.3,
+   470.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  491
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows table rows with text like Wind Bikes and Childrens; target 'Opacity' not yet seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1918,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows Order Amount table header and bonus orders rows; no Opacity text seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 684.4,
+   "fy": 219.6,
+   "in_tok": 1979,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-left toolbar visible with icons; no Opacity text seen yet in sharp region.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 260,
+   "belief_present": 35,
+   "fx": 280.8,
+   "fy": 99.4,
+   "in_tok": 2021,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on color picker panel; no Opacity text visible in sharp region yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 181.7,
+   "fy": 248.8,
+   "in_tok": 2061,
+   "out_tok": 61
+  },
+  {
+   "observation": "Central table rows visible; no Opacity text in sharp region yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 587.9,
+   "fy": 393.4,
+   "in_tok": 2098,
+   "out_tok": 56
+  },
+  {
+   "observation": "Current view shows order table rows; no Opacity label seen yet in sharp area",
+   "decision": "fixate",
+   "x": 150,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 414.3,
+   "fy": 224.7,
+   "in_tok": 2130,
+   "out_tok": 64
+  },
+  {
+   "observation": "Color picker panel on left has a slider; no Opacity label seen yet in sharp area.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 480,
+   "belief_present": 55,
+   "fx": 140.4,
+   "fy": 439.9,
+   "in_tok": 2165,
+   "out_tok": 63
+  },
+  {
+   "observation": "Opacity label appears in orange-highlighted box at lower left, near gaze.",
+   "decision": "found",
+   "x": 37,
+   "y": 491,
+   "belief_present": 92,
+   "fx": 76.3,
+   "fy": 470.7,
+   "in_tok": 2204,
+   "out_tok": 58
+  }
+ ]
+}

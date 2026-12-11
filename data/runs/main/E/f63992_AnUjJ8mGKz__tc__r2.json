@@ -1,0 +1,488 @@
+{
+ "agent": "E",
+ "task_id": "f63992_AnUjJ8mGKz",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4eae4d",
+  "patience": 24,
+  "speed": 0.222,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   100.0,
+   150.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   330.0,
+   560.0
+  ],
+  [
+   150.0,
+   620.0
+  ],
+  [
+   300.0,
+   690.0
+  ],
+  [
+   60.0,
+   400.0
+  ],
+  [
+   60.0,
+   560.0
+  ],
+  [
+   30.0,
+   640.0
+  ],
+  [
+   100.0,
+   470.0
+  ],
+  [
+   60.0,
+   80.0
+  ],
+  [
+   200.0,
+   30.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   340.0,
+   90.0
+  ],
+  [
+   346.0,
+   300.0
+  ],
+  [
+   250.0,
+   120.0
+  ],
+  [
+   200.0,
+   30.0
+  ],
+  [
+   150.0,
+   590.0
+  ],
+  [
+   135.0,
+   600.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   350.0,
+   620.0
+  ],
+  [
+   390.0,
+   690.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:44:51+00:00",
+ "seconds": 38.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   124.2,
+   148.9
+  ],
+  [
+   225.4,
+   599.8
+  ],
+  [
+   242.6,
+   286.7
+  ],
+  [
+   343.6,
+   529.9
+  ],
+  [
+   135.6,
+   646.1
+  ],
+  [
+   296.2,
+   695.2
+  ],
+  [
+   49.9,
+   388.8
+  ],
+  [
+   52.6,
+   557.2
+  ],
+  [
+   23.9,
+   640.6
+  ],
+  [
+   86.7,
+   455.9
+  ],
+  [
+   57.5,
+   73.9
+  ],
+  [
+   178.0,
+   2.7
+  ],
+  [
+   307.7,
+   47.8
+  ],
+  [
+   346.1,
+   86.9
+  ],
+  [
+   361.2,
+   301.0
+  ],
+  [
+   239.0,
+   116.6
+  ],
+  [
+   218.2,
+   30.1
+  ],
+  [
+   102.8,
+   552.3
+  ],
+  [
+   142.4,
+   598.1
+  ],
+  [
+   310.4,
+   450.8
+  ],
+  [
+   297.3,
+   469.1
+  ],
+  [
+   360.5,
+   614.1
+  ],
+  [
+   389.0,
+   686.8
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  0,
+  0
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze shows a white script word 'bella' on pink; no blue background visible yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1331,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows a woman's face on the left; no blue background visible yet, need to check other areas",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 124.2,
+   "fy": 148.9,
+   "in_tok": 1383,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows pink background and a dark area; no blue background or 'alabama' visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 225.4,
+   "fy": 599.8,
+   "in_tok": 1422,
+   "out_tok": 64
+  },
+  {
+   "observation": "Central view shows script text 'be yo... beau' on pink; no blue background or alabama yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 242.6,
+   "fy": 286.7,
+   "in_tok": 1462,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows pink background with script text; no blue background or alabama visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 343.6,
+   "fy": 529.9,
+   "in_tok": 1503,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze shows small credit text on dark area; no blue background or alabama label visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 135.6,
+   "fy": 646.1,
+   "in_tok": 1538,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at bottom-right Avon ad; pink background, no blue background visible yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 296.2,
+   "fy": 695.2,
+   "in_tok": 1576,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on left face area; no blue background or alabama label visible; left-bottom unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 49.9,
+   "fy": 388.8,
+   "in_tok": 1615,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on black dress area; no blue background or alabama label visible; lower-left still partly unexplored.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 52.6,
+   "fy": 557.2,
+   "in_tok": 1657,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower-left; QR code and small text visible, no blue background element yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 23.9,
+   "fy": 640.6,
+   "in_tok": 1702,
+   "out_tok": 61
+  },
+  {
+   "observation": "Central area shows woman's face and pink; no blue background seen; top-left and top unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 80,
+   "belief_present": 30,
+   "fx": 86.7,
+   "fy": 455.9,
+   "in_tok": 1739,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-left; red circle text visible but no blue alabama element yet; top area unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 30,
+   "belief_present": 45,
+   "fx": 57.5,
+   "fy": 73.9,
+   "in_tok": 1779,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top area near red circle still unexplored; the top-right region above script text unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 178.0,
+   "fy": 2.7,
+   "in_tok": 1822,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top-right area with red circle and pink background unchecked; no blue element seen there yet.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 90,
+   "belief_present": 45,
+   "fx": 307.7,
+   "fy": 47.8,
+   "in_tok": 1858,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top-right area explored; no blue background element seen; remaining unchecked region near top-center.",
+   "decision": "fixate",
+   "x": 346,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 346.1,
+   "fy": 86.9,
+   "in_tok": 1896,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on script text in right panel; no blue background seen; top-center region unchecked.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 361.2,
+   "fy": 301.0,
+   "in_tok": 1935,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze at top-center inside red circle shows pink script area; no blue alabama element visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 30,
+   "belief_present": 30,
+   "fx": 239.0,
+   "fy": 116.6,
+   "in_tok": 1973,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-right and right panel checked; no blue alabama label yet. Checking lower-center dress area.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 218.2,
+   "fy": 30.1,
+   "in_tok": 2016,
+   "out_tok": 300
+  },
+  {
+   "observation": "Lower-center dress area is dark and white; no blue alabama element visible in periphery yet.",
+   "decision": "fixate",
+   "x": 135,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 102.8,
+   "fy": 552.3,
+   "in_tok": 2058,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-left and dress areas checked; no blue alabama element found yet; remaining unexplored area near center-right bottom.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 142.4,
+   "fy": 598.1,
+   "in_tok": 2098,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on center-right bottom; pink background and Avon text, no blue alabama seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 25,
+   "fx": 310.4,
+   "fy": 450.8,
+   "in_tok": 2148,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on pink right panel; no blue background seen; remaining unchecked area is lower-right near Avon text.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 297.3,
+   "fy": 469.1,
+   "in_tok": 2190,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at lower-right area near Avon text; no blue background element seen, remaining unchecked corner.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 690,
+   "belief_present": 25,
+   "fx": 360.5,
+   "fy": 614.1,
+   "in_tok": 2237,
+   "out_tok": 68
+  },
+  {
+   "observation": "Explored most of the screen; no blue background alabama found; lower-right corner near Avon checked.",
+   "decision": "absent",
+   "x": 0,
+   "y": 0,
+   "belief_present": 8,
+   "fx": 389.0,
+   "fy": 686.8,
+   "in_tok": 2281,
+   "out_tok": 64
+  }
+ ]
+}

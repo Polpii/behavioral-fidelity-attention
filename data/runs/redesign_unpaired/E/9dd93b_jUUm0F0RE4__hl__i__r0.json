@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   150.0
+  ],
+  [
+   150.0,
+   200.0
+  ],
+  [
+   150.0,
+   185.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:51:58+00:00",
+ "seconds": 8.4,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   314.5,
+   107.6
+  ],
+  [
+   150.9,
+   190.8
+  ],
+  [
+   149.6,
+   184.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  183
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; periphery shows blurred dark, orange, and green blobs; no target-like image yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 2001,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows a toolbar with Modify/Delete and an orange-highlighted thumbnail at left; target not clearly seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 314.5,
+   "fy": 107.6,
+   "in_tok": 2059,
+   "out_tok": 84
+  },
+  {
+   "observation": "Thumbnail at left shows a landscape image with green label, looks like target; verify closely.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 185,
+   "belief_present": 60,
+   "fx": 150.9,
+   "fy": 190.8,
+   "in_tok": 2114,
+   "out_tok": 63
+  },
+  {
+   "observation": "Thumbnail at left has landscape image with green Travels label, matching target closely.",
+   "decision": "found",
+   "x": 200,
+   "y": 183,
+   "belief_present": 92,
+   "fx": 149.6,
+   "fy": 184.5,
+   "in_tok": 2153,
+   "out_tok": 58
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "563395_655LWjSa7d",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:11+00:00",
+ "seconds": 12.4,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   595.0,
+   575.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  595,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with nav bar; a 'Welcome' heading appears near left content area.",
+   "decision": "fixate",
+   "x": 595,
+   "y": 575,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2442,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red circle sits on a Welcome heading, text looks like target; confirming sharp match.",
+   "decision": "found",
+   "x": 595,
+   "y": 575,
+   "belief_present": 90,
+   "fx": 595.0,
+   "fy": 575.0,
+   "in_tok": 2493,
+   "out_tok": 66
+  }
+ ]
+}

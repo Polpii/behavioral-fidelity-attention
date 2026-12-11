@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "862bf5_YQDZjKEFs9__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   455.0
+  ],
+  [
+   200.0,
+   456.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:32+00:00",
+ "seconds": 4.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.1,
+   443.8
+  ],
+  [
+   201.0,
+   453.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  208,
+  456
+ ],
+ "steps": [
+  {
+   "observation": "Central dialog shows Tap INSTALL text; orange button below with blurred text, possibly the target.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 455,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange INSTALL button visible in center, text appears to match target; need closer look",
+   "decision": "fixate",
+   "x": 200,
+   "y": 456,
+   "belief_present": 80,
+   "fx": 200.1,
+   "fy": 443.8,
+   "in_tok": 1399,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange INSTALL button in center matches target text; looks identical.",
+   "decision": "found",
+   "x": 208,
+   "y": 456,
+   "belief_present": 92,
+   "fx": 201.0,
+   "fy": 453.0,
+   "in_tok": 1434,
+   "out_tok": 53
+  }
+ ]
+}

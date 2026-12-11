@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "2cb6b4_JagSyhR1-T",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:14+00:00",
+ "seconds": 39.1,
+ "W": 1069,
+ "H": 666,
+ "fixations": [
+  [
+   534.5,
+   333.0
+  ],
+  [
+   880.0,
+   90.0
+  ],
+  [
+   300.0,
+   80.0
+  ],
+  [
+   560.0,
+   30.0
+  ],
+  [
+   524.0,
+   90.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  535,
+  90
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dialog with 'Add clause' and list items; no clear close X visible yet",
+   "decision": "fixate",
+   "x": 880,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 534.5,
+   "fy": 333.0,
+   "in_tok": 1777,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred panels; red circle area near top-right shows a plus icon, not an X close button.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 80,
+   "belief_present": 40,
+   "fx": 880.0,
+   "fy": 90.0,
+   "in_tok": 1828,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top-left; blurred area, no X close icon visible yet nearby.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 30,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 80.0,
+   "in_tok": 1867,
+   "out_tok": 61
+  },
+  {
+   "observation": "Close button with X icon visible near center-top of dialog, at about (535,90).",
+   "decision": "fixate",
+   "x": 524,
+   "y": 90,
+   "belief_present": 70,
+   "fx": 560.0,
+   "fy": 30.0,
+   "in_tok": 1904,
+   "out_tok": 59
+  },
+  {
+   "observation": "Close button with X icon is sharp under gaze at center-top dialog.",
+   "decision": "found",
+   "x": 535,
+   "y": 90,
+   "belief_present": 95,
+   "fx": 524.0,
+   "fy": 90.0,
+   "in_tok": 1939,
+   "out_tok": 55
+  }
+ ]
+}

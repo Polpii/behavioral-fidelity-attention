@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "b2165e_92xbTLliPA",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:00+00:00",
+ "seconds": 6.8,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   180.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  105,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred office scene with a man at desk; no red text visible near gaze.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1783,
+   "out_tok": 58
+  },
+  {
+   "observation": "Red circle sits near a faint Information heading, text at top-left looks like target.",
+   "decision": "found",
+   "x": 105,
+   "y": 60,
+   "belief_present": 85,
+   "fx": 180.0,
+   "fy": 60.0,
+   "in_tok": 1783,
+   "out_tok": 57
+  }
+ ]
+}

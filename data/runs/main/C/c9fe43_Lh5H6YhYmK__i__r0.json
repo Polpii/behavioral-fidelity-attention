@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "c9fe43_Lh5H6YhYmK",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:19+00:00",
+ "seconds": 19.8,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   300.0,
+   100.0
+  ],
+  [
+   240.0,
+   30.0
+  ],
+  [
+   110.0,
+   300.0
+  ],
+  [
+   110.0,
+   430.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  96,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI panels; center shows dropdown 'None' and a blank area, no clear target text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1729,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred UI; top-left shows Activate/Lock preset buttons, target not clearly seen yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 30,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 100.0,
+   "in_tok": 1784,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Activate preset area; target Blender.exe not seen yet; check left list",
+   "decision": "fixate",
+   "x": 110,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 240.0,
+   "fy": 30.0,
+   "in_tok": 1829,
+   "out_tok": 62
+  },
+  {
+   "observation": "Process list visible; sharp list shows Sai2, Resolve, rebelle, but no Blender.exe yet; list continues below.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 430,
+   "belief_present": 55,
+   "fx": 110.0,
+   "fy": 300.0,
+   "in_tok": 1867,
+   "out_tok": 77
+  },
+  {
+   "observation": "Process list sharp near Illustrator and FL64; Blender.exe is visible lower in the list.",
+   "decision": "found",
+   "x": 96,
+   "y": 506,
+   "belief_present": 92,
+   "fx": 110.0,
+   "fy": 430.0,
+   "in_tok": 1920,
+   "out_tok": 64
+  }
+ ]
+}

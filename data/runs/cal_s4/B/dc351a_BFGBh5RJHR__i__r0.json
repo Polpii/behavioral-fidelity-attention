@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "dc351a_BFGBh5RJHR",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:07+00:00",
+ "seconds": 28.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   100.0
+  ],
+  [
+   120.0,
+   66.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  120,
+  66
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen with pink top bar; no clear target text visible yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 100,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1186,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred header bar with faint title text near top; pink bar matches target color, title text is blurred",
+   "decision": "fixate",
+   "x": 120,
+   "y": 66,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 100.0,
+   "in_tok": 1186,
+   "out_tok": 69
+  },
+  {
+   "observation": "Header bar with 'Android Virtuagym Users' text and back arrow, sharp under gaze",
+   "decision": "found",
+   "x": 120,
+   "y": 66,
+   "belief_present": 92,
+   "fx": 120.0,
+   "fy": 66.0,
+   "in_tok": 1186,
+   "out_tok": 69
+  }
+ ]
+}

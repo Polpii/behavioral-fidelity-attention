@@ -1,0 +1,404 @@
+{
+ "agent": "D",
+ "task_id": "49fc6a_0cnrj9RbTt",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:11:55+00:00",
+ "seconds": 50.1,
+ "W": 1024,
+ "H": 769,
+ "fixations": [
+  [
+   512.0,
+   384.5
+  ],
+  [
+   760.0,
+   330.0
+  ],
+  [
+   480.0,
+   230.0
+  ],
+  [
+   448.0,
+   150.0
+  ],
+  [
+   448.0,
+   255.0
+  ],
+  [
+   448.0,
+   311.0
+  ],
+  [
+   300.0,
+   380.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   300.0,
+   450.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   300.0,
+   690.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   700.0,
+   450.0
+  ],
+  [
+   860.0,
+   560.0
+  ],
+  [
+   600.0,
+   650.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   400.0,
+   720.0
+  ],
+  [
+   560.0,
+   600.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   880.0,
+   130.0
+  ],
+  [
+   700.0,
+   90.0
+  ],
+  [
+   300.0,
+   150.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   300.0,
+   150.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  300,
+  150
+ ],
+ "steps": [
+  {
+   "observation": "Central view shows a context menu with Open item; no NFC Tag On visible yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 512.0,
+   "fy": 384.5,
+   "in_tok": 1900,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze shows blurred System settings area; no NFC Tag On visible; context menu seen earlier.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 760.0,
+   "fy": 330.0,
+   "in_tok": 1950,
+   "out_tok": 68
+  },
+  {
+   "observation": "Context menu edge visible with arrow items; no NFC Tag On readable yet, try left list.",
+   "decision": "fixate",
+   "x": 448,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 480.0,
+   "fy": 230.0,
+   "in_tok": 1994,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows a highlighted arrow item; no NFC Tag On text readable here.",
+   "decision": "fixate",
+   "x": 448,
+   "y": 255,
+   "belief_present": 60,
+   "fx": 448.0,
+   "fy": 150.0,
+   "in_tok": 2035,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on arrow item; menu items below still unreadable, try lower list items.",
+   "decision": "fixate",
+   "x": 448,
+   "y": 311,
+   "belief_present": 40,
+   "fx": 448.0,
+   "fy": 255.0,
+   "in_tok": 2075,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows arrow items and blurred menu text; target not readable yet, check lower left list.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 448.0,
+   "fy": 311.0,
+   "in_tok": 2112,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows PowerShell scripts text, not NFC Tag On; lower list item unclear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 380.0,
+   "in_tok": 2154,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows Developer Settings text; no NFC Tag On visible yet, check lower items.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 450,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 240.0,
+   "in_tok": 2198,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows 'Command Prompt' and 'the PC sleeps' text; no NFC Tag On visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 450.0,
+   "in_tok": 2241,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows Command Prompt text; NFC Tag On not seen; lower list items remain unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 2293,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at lower list; 'Web results' text visible but no NFC Tag On seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2340,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at bottom area; lower item 'wifi settings' blurred, no NFC Tag On seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 690.0,
+   "in_tok": 2382,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right panel lower area is unchecked; blurred, no NFC Tag On seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 450,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 560.0,
+   "in_tok": 2430,
+   "out_tok": 170
+  },
+  {
+   "observation": "Searched most of the list; right panel lower area and bottom unchecked; target not seen yet.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 450.0,
+   "in_tok": 2470,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right panel lower area around current gaze is blank; no NFC Tag On visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 860.0,
+   "fy": 560.0,
+   "in_tok": 2510,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze at bottom center is blank white; unchecked area near taskbar and lower panel remains.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 650.0,
+   "in_tok": 2549,
+   "out_tok": 67
+  },
+  {
+   "observation": "Lower-left list and right panel mostly checked; taskbar area near bottom unchecked, target not seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 720,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 2592,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze near taskbar shows icons only; no NFC Tag On text readable in sharp region.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 720.0,
+   "in_tok": 2639,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at center-bottom is blank white; remaining unchecked area is the right panel upper region.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 560.0,
+   "fy": 600.0,
+   "in_tok": 2682,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Power & sleep settings; no NFC Tag On text seen; upper right unchecked.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 130,
+   "belief_present": 30,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 2724,
+   "out_tok": 68
+  },
+  {
+   "observation": "Upper right area around gaze is blank; top region near feedback unchecked",
+   "decision": "fixate",
+   "x": 700,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 880.0,
+   "fy": 130.0,
+   "in_tok": 2768,
+   "out_tok": 62
+  },
+  {
+   "observation": "Upper right area checked; top-left search box region and top edge still unread, no NFC Tag On seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 90.0,
+   "in_tok": 2801,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on top-left search area; still no NFC Tag On text readable, top-left unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 150.0,
+   "in_tok": 2844,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-left tabs area is now near gaze; no NFC Tag On text readable yet, remaining unchecked regions are small.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 60.0,
+   "in_tok": 2886,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on top-left search area; text unreadable; most regions checked, few remain unchecked.",
+   "decision": "absent",
+   "x": 300,
+   "y": 150,
+   "belief_present": 12,
+   "fx": 300.0,
+   "fy": 150.0,
+   "in_tok": 2937,
+   "out_tok": 64
+  }
+ ]
+}

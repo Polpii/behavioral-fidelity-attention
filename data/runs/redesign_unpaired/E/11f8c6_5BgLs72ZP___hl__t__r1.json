@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "11f8c6_5BgLs72ZP___hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0a02de",
+  "patience": 25,
+  "speed": 0.087,
+  "hasty": 0.1,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   120.0,
+   620.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1068.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:01:36+00:00",
+ "seconds": 16.6,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   319.4,
+   80.6
+  ],
+  [
+   98.4,
+   654.3
+  ],
+  [
+   389.5,
+   613.8
+  ],
+  [
+   698.8,
+   502.5
+  ],
+  [
+   982.0,
+   294.0
+  ],
+  [
+   1114.7,
+   433.7
+  ],
+  [
+   1067.1,
+   478.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery with a lip-print mark at centre; no readable text nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1969,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near top-left mountain photo with small caption; no readable Undo label yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 319.4,
+   "fy": 80.6,
+   "in_tok": 2019,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left corner shows piano key labels C2, D2, E2 in sharp circle; no Undo yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 98.4,
+   "fy": 654.3,
+   "in_tok": 2057,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows piano key labels B2, C3, D3; no Undo label visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 389.5,
+   "fy": 613.8,
+   "in_tok": 2105,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze over blurred painting with red-circled area; no Undo label readable here yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 698.8,
+   "fy": 502.5,
+   "in_tok": 2146,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze over a blue-grey painted area; no Undo label readable in periphery yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 982.0,
+   "fy": 294.0,
+   "in_tok": 2184,
+   "out_tok": 65
+  },
+  {
+   "observation": "Radial menu at right; orange-highlighted item near (1068,490) may be Undo.",
+   "decision": "fixate",
+   "x": 1068,
+   "y": 492,
+   "belief_present": 60,
+   "fx": 1114.7,
+   "fy": 433.7,
+   "in_tok": 2225,
+   "out_tok": 205
+  },
+  {
+   "observation": "Orange-highlighted radial menu item under gaze appears labelled Undo, text readable near centre.",
+   "decision": "found",
+   "x": 1066,
+   "y": 492,
+   "belief_present": 92,
+   "fx": 1067.1,
+   "fy": 478.0,
+   "in_tok": 2265,
+   "out_tok": 66
+  }
+ ]
+}

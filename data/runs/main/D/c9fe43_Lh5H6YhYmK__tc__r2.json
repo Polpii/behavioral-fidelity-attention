@@ -1,0 +1,239 @@
+{
+ "agent": "D",
+ "task_id": "c9fe43_Lh5H6YhYmK",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:40:46+00:00",
+ "seconds": 28.8,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   507.0,
+   200.0
+  ],
+  [
+   640.0,
+   110.0
+  ],
+  [
+   480.0,
+   90.0
+  ],
+  [
+   800.0,
+   480.0
+  ],
+  [
+   600.0,
+   540.0
+  ],
+  [
+   250.0,
+   400.0
+  ],
+  [
+   180.0,
+   560.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   100.0,
+   318.0
+  ],
+  [
+   100.0,
+   260.0
+  ],
+  [
+   100.0,
+   186.0
+  ],
+  [
+   100.0,
+   470.0
+  ],
+  [
+   95.0,
+   506.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  95,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows dark area; a partial label 'ope' near a grey bar above-left, not Blender.exe.",
+   "decision": "fixate",
+   "x": 507,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1750,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view shows Shift dropdown and Tap to unlock; no Blender.exe here.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 110,
+   "belief_present": 50,
+   "fx": 507.0,
+   "fy": 200.0,
+   "in_tok": 1811,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows a grey bar with a slider, no Blender.exe label here.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 110.0,
+   "in_tok": 1853,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current sharp view shows pen graphic at top; no Blender.exe label here. Other areas unexplored.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 480.0,
+   "fy": 90.0,
+   "in_tok": 1890,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current sharp view shows Artistpad mapping text; no Blender.exe label visible here.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 800.0,
+   "fy": 480.0,
+   "in_tok": 1935,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows dark area near bottom; no Blender.exe label visible yet, unexplored regions remain.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 540.0,
+   "in_tok": 1975,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Pro.exe label on left; Blender.exe not seen; unexplored areas remain on left and right.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 250.0,
+   "fy": 400.0,
+   "in_tok": 2020,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows Tablet Pro Pen Tool text; Blender.exe not seen yet; left list partially checked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 560.0,
+   "in_tok": 2068,
+   "out_tok": 73
+  },
+  {
+   "observation": "Left list items are blurred; top item highlighted blue, Blender.exe not yet read clearly.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 318,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 400.0,
+   "in_tok": 2117,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left list partially read; items above and below rebelle4 still unclear; Blender.exe not yet seen.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 318.0,
+   "in_tok": 2159,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left list top region still unread; Blender.exe not yet seen, top items above Zbrushcore unclear.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 186,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 260.0,
+   "in_tok": 2203,
+   "out_tok": 69
+  },
+  {
+   "observation": "Left list top items read Zbrushcoremini, Zbrushcore, Zbrush; Blender.exe not among them yet; lower list still unread.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 186.0,
+   "in_tok": 2248,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze is on the left list; Blender.exe is visible at bottom of list, not yet clearly read.",
+   "decision": "fixate",
+   "x": 95,
+   "y": 506,
+   "belief_present": 85,
+   "fx": 100.0,
+   "fy": 470.0,
+   "in_tok": 2307,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on list bottom; Blender.exe text appears at about (95,506) in sharp view, matching target.",
+   "decision": "found",
+   "x": 95,
+   "y": 506,
+   "belief_present": 95,
+   "fx": 95.0,
+   "fy": 506.0,
+   "in_tok": 2351,
+   "out_tok": 73
+  }
+ ]
+}

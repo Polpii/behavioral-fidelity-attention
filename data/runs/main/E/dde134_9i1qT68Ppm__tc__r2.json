@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "55d636",
+  "patience": 18,
+  "speed": 0.49,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   250.0
+  ],
+  [
+   240.0,
+   260.0
+  ],
+  [
+   330.0,
+   262.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:32:00+00:00",
+ "seconds": 12.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   314.2,
+   170.3
+  ],
+  [
+   237.7,
+   254.5
+  ],
+  [
+   333.5,
+   250.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  333,
+  250
+ ],
+ "steps": [
+  {
+   "observation": "Center shows a dim photo and blank white area; no blue background visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2649,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on HEALTH TOPICS nav; blue-tinted banner at left shows blurred text, not yet readable.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 314.2,
+   "fy": 170.3,
+   "in_tok": 2696,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on first banner; text 'CORONAVIRUS 202' partly readable, year cut off.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 262,
+   "belief_present": 60,
+   "fx": 237.7,
+   "fy": 254.5,
+   "in_tok": 2747,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Coronavirus 2021 banner; text readable and matches target label.",
+   "decision": "found",
+   "x": 333,
+   "y": 250,
+   "belief_present": 97,
+   "fx": 333.5,
+   "fy": 250.7,
+   "in_tok": 2791,
+   "out_tok": 59
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   180.0,
+   500.0
+  ],
+  [
+   100.0,
+   620.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   360.0,
+   470.0
+  ],
+  [
+   350.0,
+   200.0
+  ],
+  [
+   100.0,
+   260.0
+  ],
+  [
+   60.0,
+   90.0
+  ],
+  [
+   60.0,
+   81.0
+  ],
+  [
+   360.0,
+   60.0
+  ],
+  [
+   150.0,
+   50.0
+  ],
+  [
+   180.0,
+   60.0
+  ],
+  [
+   240.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:36+00:00",
+ "seconds": 21.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   180.5,
+   154.5
+  ],
+  [
+   257.6,
+   554.9
+  ],
+  [
+   65.7,
+   651.2
+  ],
+  [
+   309.8,
+   310.6
+  ],
+  [
+   345.2,
+   463.0
+  ],
+  [
+   333.8,
+   207.8
+  ],
+  [
+   97.2,
+   270.7
+  ],
+  [
+   60.5,
+   81.9
+  ],
+  [
+   60.2,
+   81.2
+  ],
+  [
+   411.0,
+   102.5
+  ],
+  [
+   157.2,
+   46.1
+  ],
+  [
+   180.9,
+   60.2
+  ],
+  [
+   246.2,
+   62.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  240,
+  55
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; only blurred bands of texture at top and bottom, nothing legible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows a headline and date at top; no CSN visible yet in the sharp region.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 180.5,
+   "fy": 154.5,
+   "in_tok": 1397,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows article body text about Jonathan Toews; no CSN label visible yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 257.6,
+   "fy": 554.9,
+   "in_tok": 1435,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current fixation at bottom-left shows orange button area; no CSN label visible yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 65.7,
+   "fy": 651.2,
+   "in_tok": 1473,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows blank white area; no CSN label visible; unexplored regions remain at right and top.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 309.8,
+   "fy": 310.6,
+   "in_tok": 1511,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on blank right side; no CSN label visible in sharp region; upper-right unexplored.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 345.2,
+   "fy": 463.0,
+   "in_tok": 1554,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on headline area; no CSN label visible; top-left and upper regions still unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 333.8,
+   "fy": 207.8,
+   "in_tok": 1596,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on blank left area; top-left and upper regions unexplored, no CSN visible yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 97.2,
+   "fy": 270.7,
+   "in_tok": 1637,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-left near close X button; red circle shows top-left area, no CSN label legible yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 81,
+   "belief_present": 35,
+   "fx": 60.5,
+   "fy": 81.9,
+   "in_tok": 1679,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at top-left close area; the top-right logo region and header remain unchecked, no CSN seen yet.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 60.2,
+   "fy": 81.2,
+   "in_tok": 1722,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top-right share icon; the NBC/CSN-like logo sits top-center, unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 50,
+   "belief_present": 35,
+   "fx": 411.0,
+   "fy": 102.5,
+   "in_tok": 1768,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-right share icon; NBC/CSN-like logo sits top-center, still unverified up close.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 157.2,
+   "fy": 46.1,
+   "in_tok": 1813,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze is near header logo; the CSN-like logo at top-center is in the red circle but text is not clearly legible yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 180.9,
+   "fy": 60.2,
+   "in_tok": 1859,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze is on the header; the CSN logo sits within the red circle, appearing as stylized white letters on the logo band.",
+   "decision": "found",
+   "x": 240,
+   "y": 55,
+   "belief_present": 90,
+   "fx": 246.2,
+   "fy": 62.2,
+   "in_tok": 1910,
+   "out_tok": 77
+  }
+ ]
+}

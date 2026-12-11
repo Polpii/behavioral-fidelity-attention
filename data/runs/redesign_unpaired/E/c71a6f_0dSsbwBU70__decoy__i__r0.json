@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "c71a6f_0dSsbwBU70__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3b43f3",
+  "patience": 50,
+  "speed": 0.159,
+  "hasty": 0.322,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   520.0
+  ],
+  [
+   600.0,
+   120.0
+  ],
+  [
+   180.0,
+   60.0
+  ],
+  [
+   900.0,
+   40.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   107.0,
+   300.0
+  ],
+  [
+   122.0,
+   100.0
+  ],
+  [
+   600.0,
+   20.0
+  ],
+  [
+   684.0,
+   24.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:47+00:00",
+ "seconds": 29.4,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   294.5,
+   486.3
+  ],
+  [
+   700.2,
+   177.0
+  ],
+  [
+   181.0,
+   35.7
+  ],
+  [
+   954.6,
+   26.5
+  ],
+  [
+   298.3,
+   566.5
+  ],
+  [
+   107.7,
+   620.5
+  ],
+  [
+   122.3,
+   247.7
+  ],
+  [
+   112.3,
+   132.1
+  ],
+  [
+   633.7,
+   0.0
+  ],
+  [
+   688.4,
+   26.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  660,
+  22
+ ],
+ "steps": [
+  {
+   "observation": "Central sharp area shows a person and railing; no search bar visible yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 30,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1975,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze near Familiar hosts heading; no search bar visible in periphery, need to check other areas",
+   "decision": "fixate",
+   "x": 600,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 294.5,
+   "fy": 486.3,
+   "in_tok": 2028,
+   "out_tok": 71
+  },
+  {
+   "observation": "Central video area with person; no search bar seen yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 700.2,
+   "fy": 177.0,
+   "in_tok": 2070,
+   "out_tok": 57
+  },
+  {
+   "observation": "Top-left shows a logo area; no search bar seen yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 181.0,
+   "fy": 35.7,
+   "in_tok": 2103,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-right icons visible; no search bar seen yet; left side and bottom unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 954.6,
+   "fy": 26.5,
+   "in_tok": 2140,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom area shows a post card and partial text; search bar not seen yet, left-bottom unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 298.3,
+   "fy": 566.5,
+   "in_tok": 2179,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left sidebar shows user list; target search bar not yet seen, top-left area unexplored near logo.",
+   "decision": "fixate",
+   "x": 107,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 107.7,
+   "fy": 620.5,
+   "in_tok": 2223,
+   "out_tok": 67
+  },
+  {
+   "observation": "Target is a faint grey Search box; left sidebar and top bar checked, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 122,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 122.3,
+   "fy": 247.7,
+   "in_tok": 2266,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on sidebar; no clear search bar seen yet; top-center area unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 20,
+   "belief_present": 40,
+   "fx": 112.3,
+   "fy": 132.1,
+   "in_tok": 2309,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top center; faint search bar appears near red circle, needs closer check.",
+   "decision": "fixate",
+   "x": 684,
+   "y": 24,
+   "belief_present": 60,
+   "fx": 633.7,
+   "fy": 0.0,
+   "in_tok": 2349,
+   "out_tok": 60
+  },
+  {
+   "observation": "Search bar sits at top center near red circle; gaze is on it, target looks like faint Search box there.",
+   "decision": "found",
+   "x": 660,
+   "y": 22,
+   "belief_present": 85,
+   "fx": 688.4,
+   "fy": 26.4,
+   "in_tok": 2385,
+   "out_tok": 65
+  }
+ ]
+}

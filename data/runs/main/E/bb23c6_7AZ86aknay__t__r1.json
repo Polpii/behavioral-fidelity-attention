@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "bb23c6_7AZ86aknay",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   178.0,
+   576.0
+  ],
+  [
+   200.0,
+   575.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:50+00:00",
+ "seconds": 5.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   178.4,
+   546.8
+  ],
+  [
+   178.3,
+   573.1
+  ],
+  [
+   198.4,
+   572.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  198,
+  572
+ ],
+ "steps": [
+  {
+   "observation": "Blurred movie poster with large title text 'HIDDEN' at center; no GET TICKETS visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1321,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blue button with text 'GET TICKE...' under gaze; label appears to match target.",
+   "decision": "fixate",
+   "x": 178,
+   "y": 576,
+   "belief_present": 85,
+   "fx": 178.4,
+   "fy": 546.8,
+   "in_tok": 1381,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blue button under gaze reads GET TICKE..., matching target; checking full label closely.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 575,
+   "belief_present": 85,
+   "fx": 178.3,
+   "fy": 573.1,
+   "in_tok": 1419,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue button under gaze reads GET TICKETS, matching target label clearly now.",
+   "decision": "found",
+   "x": 198,
+   "y": 572,
+   "belief_present": 95,
+   "fx": 198.4,
+   "fy": 572.7,
+   "in_tok": 1458,
+   "out_tok": 59
+  }
+ ]
+}

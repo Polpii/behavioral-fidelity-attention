@@ -1,0 +1,298 @@
+{
+ "agent": "E",
+ "task_id": "a42ac8_ZzkWbzSmwj__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "e1d506",
+  "patience": 23,
+  "speed": 0.187,
+  "hasty": 0.255,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   185.0
+  ],
+  [
+   340.0,
+   420.0
+  ],
+  [
+   180.0,
+   560.0
+  ],
+  [
+   620.0,
+   470.0
+  ],
+  [
+   880.0,
+   300.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1080.0,
+   230.0
+  ],
+  [
+   1100.0,
+   500.0
+  ],
+  [
+   820.0,
+   600.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   400.0,
+   100.0
+  ],
+  [
+   180.0,
+   80.0
+  ],
+  [
+   85.0,
+   48.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:55+00:00",
+ "seconds": 31.5,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   571.8,
+   175.5
+  ],
+  [
+   280.9,
+   413.2
+  ],
+  [
+   202.0,
+   565.0
+  ],
+  [
+   634.6,
+   520.9
+  ],
+  [
+   878.2,
+   301.6
+  ],
+  [
+   994.6,
+   487.6
+  ],
+  [
+   1068.6,
+   213.6
+  ],
+  [
+   1141.9,
+   487.2
+  ],
+  [
+   808.2,
+   587.5
+  ],
+  [
+   252.6,
+   182.7
+  ],
+  [
+   384.5,
+   104.6
+  ],
+  [
+   185.5,
+   66.4
+  ],
+  [
+   90.2,
+   36.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a district market image with sharp centre; target 'File' text-like button not seen yet, peripheral blurred",
+   "decision": "fixate",
+   "x": 600,
+   "y": 185,
+   "belief_present": 15,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1950,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on PDF folder icon; no File button visible yet, periphery blurred",
+   "decision": "fixate",
+   "x": 340,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 571.8,
+   "fy": 175.5,
+   "in_tok": 2011,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze on Pages folder; no File button visible here, periphery blurred",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 280.9,
+   "fy": 413.2,
+   "in_tok": 2048,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on bottom-left thumbnail; target 'File' label not visible, periphery blurred",
+   "decision": "fixate",
+   "x": 620,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 202.0,
+   "fy": 565.0,
+   "in_tok": 2083,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on Milestone PDF icon; no File button visible, rest blurred",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 634.6,
+   "fy": 520.9,
+   "in_tok": 2125,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Keynote Pages-like icon; no File button visible, periphery blurred",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 878.2,
+   "fy": 301.6,
+   "in_tok": 2162,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp view of empty area near Scre... icon; no File button here, periphery blurred",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 230,
+   "belief_present": 25,
+   "fx": 994.6,
+   "fy": 487.6,
+   "in_tok": 2201,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Numbers folder; no File button seen; remaining unchecked areas are edges and right side.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 1068.6,
+   "fy": 213.6,
+   "in_tok": 2240,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at right edge; no File button seen; unchecked areas remain at upper-left and bottom-middle.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1141.9,
+   "fy": 487.2,
+   "in_tok": 2285,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Yellowstone image; no File button visible; upper-left and blurred regions unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 808.2,
+   "fy": 587.5,
+   "in_tok": 2331,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on Desktop folder; blurred periphery; no File button seen yet, upper-left checked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 252.6,
+   "fy": 182.7,
+   "in_tok": 2375,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top area with faint menu-like strip; unchecked upper-left and top edge remain blurred",
+   "decision": "fixate",
+   "x": 180,
+   "y": 80,
+   "belief_present": 30,
+   "fx": 384.5,
+   "fy": 104.6,
+   "in_tok": 2420,
+   "out_tok": 68
+  },
+  {
+   "observation": "Ribbon tabs Home, Share, View visible; File tab likely just left of Home, unverified.",
+   "decision": "fixate",
+   "x": 85,
+   "y": 48,
+   "belief_present": 50,
+   "fx": 185.5,
+   "fy": 66.4,
+   "in_tok": 2464,
+   "out_tok": 318
+  },
+  {
+   "observation": "Red circle sits on the File tab, highlighted in blue with orange border; looks like target.",
+   "decision": "found",
+   "x": 37,
+   "y": 48,
+   "belief_present": 92,
+   "fx": 90.2,
+   "fy": 36.5,
+   "in_tok": 2507,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,569 @@
+{
+ "agent": "D",
+ "task_id": "cd6b02_Jhz3kGciGM",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:41:01+00:00",
+ "seconds": 87.8,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   640.0,
+   200.0
+  ],
+  [
+   660.0,
+   110.0
+  ],
+  [
+   640.0,
+   60.0
+  ],
+  [
+   620.0,
+   30.0
+  ],
+  [
+   600.0,
+   10.0
+  ],
+  [
+   600.0,
+   120.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   560.0,
+   215.0
+  ],
+  [
+   530.0,
+   225.0
+  ],
+  [
+   520.0,
+   230.0
+  ],
+  [
+   470.0,
+   215.0
+  ],
+  [
+   490.0,
+   200.0
+  ],
+  [
+   515.0,
+   222.0
+  ],
+  [
+   450.0,
+   150.0
+  ],
+  [
+   470.0,
+   150.0
+  ],
+  [
+   497.0,
+   185.0
+  ],
+  [
+   545.0,
+   200.0
+  ],
+  [
+   568.0,
+   208.0
+  ],
+  [
+   565.0,
+   212.0
+  ],
+  [
+   600.0,
+   260.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   560.0,
+   470.0
+  ],
+  [
+   430.0,
+   470.0
+  ],
+  [
+   400.0,
+   510.0
+  ],
+  [
+   375.0,
+   540.0
+  ],
+  [
+   330.0,
+   590.0
+  ],
+  [
+   325.0,
+   595.0
+  ],
+  [
+   250.0,
+   598.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   200.0,
+   598.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   150.0,
+   598.0
+  ],
+  [
+   170.0,
+   600.0
+  ],
+  [
+   170.0,
+   598.0
+  ],
+  [
+   185.0,
+   598.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  185,
+  598
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows a dark car and red car; no readable INSTARAM text yet, orange region unclear.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1870,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange-yellow banner at top-center near gaze; text not yet readable, check it.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 200.0,
+   "in_tok": 1926,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange banner at top-center under gaze is unreadable; text needs checking further up the strip.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 660.0,
+   "fy": 110.0,
+   "in_tok": 1964,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange banner strip near top-center still unreadable; check further up the yellow barrier.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 30,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 60.0,
+   "in_tok": 2004,
+   "out_tok": 62
+  },
+  {
+   "observation": "Yellow barrier strip continues up top; gaze at top unreadable; check orange sign near top of bridge.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 10,
+   "belief_present": 45,
+   "fx": 620.0,
+   "fy": 30.0,
+   "in_tok": 2042,
+   "out_tok": 70
+  },
+  {
+   "observation": "Yellow barrier and dark pillar at top; text still unreadable, orange sign not confirmed.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 10.0,
+   "in_tok": 2088,
+   "out_tok": 67
+  },
+  {
+   "observation": "Yellow barrier strip at top-center; text unreadable so far, nothing confirmed as INSTARAM.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 120.0,
+   "in_tok": 2131,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on dark car and road; no orange INSTARAM sign visible here; yellow barrier checked above.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 215,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 2178,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows a red-outlined orange-trimmed sign at bridge left; text not yet readable, check it.",
+   "decision": "fixate",
+   "x": 530,
+   "y": 225,
+   "belief_present": 55,
+   "fx": 560.0,
+   "fy": 215.0,
+   "in_tok": 2224,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on red-outlined orange-trimmed sign at bridge left; text still unreadable, need closer check.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 530.0,
+   "fy": 225.0,
+   "in_tok": 2272,
+   "out_tok": 72
+  },
+  {
+   "observation": "Orange-trimmed sign at bridge left still unreadable; gaze already on it, need closer check",
+   "decision": "fixate",
+   "x": 470,
+   "y": 215,
+   "belief_present": 40,
+   "fx": 520.0,
+   "fy": 230.0,
+   "in_tok": 2320,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange-trimmed sign at bridge left still blurry; text unreadable, need to check nearby signage.",
+   "decision": "fixate",
+   "x": 490,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 470.0,
+   "fy": 215.0,
+   "in_tok": 2362,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange-trimmed sign at bridge left still blurry; gaze already near it, text unreadable.",
+   "decision": "fixate",
+   "x": 515,
+   "y": 222,
+   "belief_present": 45,
+   "fx": 490.0,
+   "fy": 200.0,
+   "in_tok": 2407,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange-trimmed sign at bridge left still unreadable after many fixations; try the grey block area.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 515.0,
+   "fy": 222.0,
+   "in_tok": 2450,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on grey block and green structure at bridge left; no readable INSTARAM text yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 450.0,
+   "fy": 150.0,
+   "in_tok": 2493,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on grey block at bridge left; text still unreadable; orange-trimmed sign remains unchecked closely.",
+   "decision": "fixate",
+   "x": 497,
+   "y": 185,
+   "belief_present": 45,
+   "fx": 470.0,
+   "fy": 150.0,
+   "in_tok": 2534,
+   "out_tok": 73
+  },
+  {
+   "observation": "Orange-trimmed sign at bridge left still unreadable; gaze was near it repeatedly, try the sign's right side.",
+   "decision": "fixate",
+   "x": 545,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 497.0,
+   "fy": 185.0,
+   "in_tok": 2583,
+   "out_tok": 75
+  },
+  {
+   "observation": "Orange-trimmed sign at bridge left still blurry; right side near gaze unreadable, check its right portion.",
+   "decision": "fixate",
+   "x": 568,
+   "y": 208,
+   "belief_present": 60,
+   "fx": 545.0,
+   "fy": 200.0,
+   "in_tok": 2634,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange-trimmed sign at bridge left still blurry; gaze near it repeatedly, text unreadable.",
+   "decision": "fixate",
+   "x": 565,
+   "y": 212,
+   "belief_present": 45,
+   "fx": 568.0,
+   "fy": 208.0,
+   "in_tok": 2681,
+   "out_tok": 76
+  },
+  {
+   "observation": "Orange-trimmed sign at bridge left still blurry after many fixations; right portion near gaze unreadable, try lower-right part of bridge.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 565.0,
+   "fy": 212.0,
+   "in_tok": 2728,
+   "out_tok": 82
+  },
+  {
+   "observation": "Many orange-trimmed signs checked at bridge left; none read. Try lower-right bridge area near dark car.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 260.0,
+   "in_tok": 2786,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dark car and red car on road; no readable INSTARAM sign near gaze; lower area unchecked.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 330.0,
+   "in_tok": 2833,
+   "out_tok": 68
+  },
+  {
+   "observation": "Red car under gaze; orange sign text unreadable; lower-left road area unchecked.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 560.0,
+   "fy": 470.0,
+   "in_tok": 2877,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze at lower-left bridge sign with orange trim; text still blurry, lower-left area partly checked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 510,
+   "belief_present": 35,
+   "fx": 430.0,
+   "fy": 470.0,
+   "in_tok": 2916,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower-left bridge sign with orange trim still blurry; the gaze is on it, text unreadable.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 510.0,
+   "in_tok": 2963,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange-trimmed sign at lower-left bridge near gaze still blurry; orange object at bottom-left corner unexamined.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 375.0,
+   "fy": 540.0,
+   "in_tok": 3007,
+   "out_tok": 77
+  },
+  {
+   "observation": "Orange sign with number 9 at bottom-left corner is near gaze, text partly visible but unverified.",
+   "decision": "fixate",
+   "x": 325,
+   "y": 595,
+   "belief_present": 45,
+   "fx": 330.0,
+   "fy": 590.0,
+   "in_tok": 3060,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-left orange sign shows partial letters ending in 'AM'; need to fixate its text.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 598,
+   "belief_present": 70,
+   "fx": 325.0,
+   "fy": 595.0,
+   "in_tok": 3104,
+   "out_tok": 205
+  },
+  {
+   "observation": "Bottom-left orange sign shows partial letters ending in AM; gaze near it, need to read full text.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 70,
+   "fx": 250.0,
+   "fy": 598.0,
+   "in_tok": 3147,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-left orange sign shows partial letters ending in AM; gaze at 250,598 near it, need to read full text.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 598,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 3191,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom-left orange sign shows letters ending in AM; text near INSTARAM spelling still unverified.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 598.0,
+   "in_tok": 3241,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left orange sign shows letters ending in AM; need closer look at text start.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 598,
+   "belief_present": 70,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 3287,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-left orange sign with INSTARAM-like letters ending in AM; need to verify full spelling.",
+   "decision": "fixate",
+   "x": 170,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 150.0,
+   "fy": 598.0,
+   "in_tok": 3325,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left orange sign with letters ending in AM; gaze near it, text still not fully verified.",
+   "decision": "fixate",
+   "x": 170,
+   "y": 598,
+   "belief_present": 80,
+   "fx": 170.0,
+   "fy": 600.0,
+   "in_tok": 3371,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left orange sign with INSTARAM-like letters; gaze near it, spelling mostly seen, verifying.",
+   "decision": "fixate",
+   "x": 185,
+   "y": 598,
+   "belief_present": 85,
+   "fx": 170.0,
+   "fy": 598.0,
+   "in_tok": 3414,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom-left orange sign with letters ending in AM; current gaze near spelling, verifying full text.",
+   "decision": "found",
+   "x": 185,
+   "y": 598,
+   "belief_present": 92,
+   "fx": 185.0,
+   "fy": 598.0,
+   "in_tok": 3465,
+   "out_tok": 66
+  }
+ ]
+}

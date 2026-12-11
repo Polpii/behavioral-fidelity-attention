@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "815511_QxA6pHlTVN__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   480.0,
+   360.0
+  ],
+  [
+   330.0,
+   200.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   900.0,
+   130.0
+  ],
+  [
+   140.0,
+   160.0
+  ],
+  [
+   100.0,
+   170.0
+  ],
+  [
+   300.0,
+   180.0
+  ],
+  [
+   220.0,
+   380.0
+  ],
+  [
+   80.0,
+   380.0
+  ],
+  [
+   80.0,
+   560.0
+  ],
+  [
+   55.0,
+   474.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:37:09+00:00",
+ "seconds": 27.7,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   487.3,
+   342.1
+  ],
+  [
+   333.4,
+   203.5
+  ],
+  [
+   643.1,
+   122.6
+  ],
+  [
+   915.2,
+   135.7
+  ],
+  [
+   101.5,
+   0.0
+  ],
+  [
+   120.9,
+   174.7
+  ],
+  [
+   273.6,
+   189.1
+  ],
+  [
+   218.7,
+   371.3
+  ],
+  [
+   66.7,
+   365.3
+  ],
+  [
+   43.8,
+   560.7
+  ],
+  [
+   59.6,
+   495.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  70,
+  475
+ ],
+ "steps": [
+  {
+   "observation": "Central area is dark blue-grey; a faint text label near left-center; need to check it.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 360,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1956,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on a book card reading The Machinery of the Universe, not Studies; other regions blurred.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 487.3,
+   "fy": 342.1,
+   "in_tok": 2006,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sketches card with 11 pages is sharp; no Studies label here. Other cards blurred.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 333.4,
+   "fy": 203.5,
+   "in_tok": 2049,
+   "out_tok": 65
+  },
+  {
+   "observation": "Drafts card sharp at gaze; no Studies label visible. Left and right regions remain unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 130,
+   "belief_present": 60,
+   "fx": 643.1,
+   "fy": 122.6,
+   "in_tok": 2090,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on empty dark area; the red card on the left is unchecked.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 160,
+   "belief_present": 55,
+   "fx": 915.2,
+   "fy": 135.7,
+   "in_tok": 2134,
+   "out_tok": 240
+  },
+  {
+   "observation": "Left red card region unchecked; blurred shapes there, possibly a label. Checking it next.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 170,
+   "belief_present": 50,
+   "fx": 101.5,
+   "fy": 0.0,
+   "in_tok": 2167,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on All pages card; no Studies label visible; remaining blurred areas unchecked, lower-left cards.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 120.9,
+   "fy": 174.7,
+   "in_tok": 2207,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on Quick Notes card; no Studies label here. Lower-left cards still unchecked.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 273.6,
+   "fy": 189.1,
+   "in_tok": 2255,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on Algebra of Logic card; no Studies label here. Lower-left cards still unchecked.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 218.7,
+   "fy": 371.3,
+   "in_tok": 2299,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Philosophiae Principia card; no Studies label. Lower-left cards and bottom area unchecked.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 66.7,
+   "fy": 365.3,
+   "in_tok": 2345,
+   "out_tok": 73
+  },
+  {
+   "observation": "Studies label visible in periphery near lower-left, above Homework card; verifying it.",
+   "decision": "fixate",
+   "x": 55,
+   "y": 474,
+   "belief_present": 85,
+   "fx": 43.8,
+   "fy": 560.7,
+   "in_tok": 2394,
+   "out_tok": 195
+  },
+  {
+   "observation": "Studies label is sharp in the red circle at gaze, near lower-left, orange outline box.",
+   "decision": "found",
+   "x": 70,
+   "y": 475,
+   "belief_present": 97,
+   "fx": 59.6,
+   "fy": 495.0,
+   "in_tok": 2431,
+   "out_tok": 67
+  }
+ ]
+}

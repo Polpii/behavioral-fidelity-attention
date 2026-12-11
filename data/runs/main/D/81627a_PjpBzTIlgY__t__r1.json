@@ -1,0 +1,284 @@
+{
+ "agent": "D",
+ "task_id": "81627a_PjpBzTIlgY",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:15:54+00:00",
+ "seconds": 45.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   300.0,
+   72.0
+  ],
+  [
+   390.0,
+   72.0
+  ],
+  [
+   490.0,
+   72.0
+  ],
+  [
+   490.0,
+   72.0
+  ],
+  [
+   590.0,
+   72.0
+  ],
+  [
+   700.0,
+   72.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   700.0,
+   630.0
+  ],
+  [
+   840.0,
+   620.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   600.0,
+   630.0
+  ],
+  [
+   1200.0,
+   700.0
+  ],
+  [
+   1300.0,
+   670.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1320,
+  670
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue and red regions; no readable text near gaze, layout unclear.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2546,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred dark figure and red blobs near gaze; no readable text; left side is dark blue panel",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2596,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Dell Technologies text block; no Electronics label visible, navigation area unseen",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2638,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top nav near gaze shows Products; Electronics likely in nav bar to the right of Products",
+   "decision": "fixate",
+   "x": 300,
+   "y": 72,
+   "belief_present": 55,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 2679,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Solutions nav item; Electronics likely just right of Solutions, partly visible text.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 72,
+   "belief_present": 70,
+   "fx": 300.0,
+   "fy": 72.0,
+   "in_tok": 2719,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Services; nav items Products, Solutions, Services visible; Electronics not yet read, likely just right of Services.",
+   "decision": "fixate",
+   "x": 490,
+   "y": 72,
+   "belief_present": 70,
+   "fx": 390.0,
+   "fy": 72.0,
+   "in_tok": 2762,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Support; Services seen, Electronics not yet read; nav items continue right of Services",
+   "decision": "fixate",
+   "x": 490,
+   "y": 72,
+   "belief_present": 60,
+   "fx": 490.0,
+   "fy": 72.0,
+   "in_tok": 2813,
+   "out_tok": 65
+  },
+  {
+   "observation": "Nav shows Products, Solutions, Services, Support; Electronics not read yet, likely right of Support.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 72,
+   "belief_present": 70,
+   "fx": 490.0,
+   "fy": 72.0,
+   "in_tok": 2854,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Deals; Electronics not yet read, likely in nav right of Deals.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 72,
+   "belief_present": 70,
+   "fx": 590.0,
+   "fy": 72.0,
+   "in_tok": 2899,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Financing; Electronics not yet read, nav items checked up to Deals, Financing unread text seen",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 72.0,
+   "in_tok": 2938,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Desktop area; nav fully checked up to Financing, no Electronics seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 630,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 700.0,
+   "in_tok": 2985,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on blank area near Laptops tile; Electronics label not readable here, Desktop tile seen.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 630.0,
+   "in_tok": 3028,
+   "out_tok": 69
+  },
+  {
+   "observation": "Monitors tile sharp under gaze; Electronics not seen in nav or tiles yet; check remaining tile area.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 840.0,
+   "fy": 620.0,
+   "in_tok": 3073,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on blurred hero image; nav and tiles checked, Electronics not found yet; Laptops tile area unread.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 630,
+   "belief_present": 55,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 3123,
+   "out_tok": 74
+  },
+  {
+   "observation": "Workstations tile sharp under gaze; Electronics not seen yet, remaining areas unchecked",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 630.0,
+   "in_tok": 3173,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right tile partly visible at edge near x=1300, label cut off; check it.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 670,
+   "belief_present": 60,
+   "fx": 1200.0,
+   "fy": 700.0,
+   "in_tok": 3217,
+   "out_tok": 60
+  },
+  {
+   "observation": "Electronics label is sharp under gaze at bottom right tile, matches target.",
+   "decision": "found",
+   "x": 1320,
+   "y": 670,
+   "belief_present": 97,
+   "fx": 1300.0,
+   "fy": 670.0,
+   "in_tok": 3253,
+   "out_tok": 58
+  }
+ ]
+}

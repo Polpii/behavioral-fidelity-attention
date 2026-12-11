@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "57879f_X-IWiPqTyu",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:33:37+00:00",
+ "seconds": 18.9,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   900.0,
+   300.0
+  ],
+  [
+   150.0,
+   450.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   100.0,
+   795.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  795
+ ],
+ "steps": [
+  {
+   "observation": "Central white panel with skating text; no black background visible near gaze; large grey area on right.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2255,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on grey area right; no black background visible; target likely elsewhere, try left side.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 300.0,
+   "in_tok": 2305,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left sidebar with red text and a yellow news badge; no black background visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 450.0,
+   "in_tok": 2344,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on white text panel bottom; no black background visible; left and bottom unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 700.0,
+   "in_tok": 2380,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at bottom white panel; no black background seen; bottom-left and lower areas unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 880.0,
+   "in_tok": 2419,
+   "out_tok": 67
+  },
+  {
+   "observation": "Black highlighted sidebar item 'ture' near gaze, but text unreadable; need to check it.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 795,
+   "belief_present": 25,
+   "fx": 150.0,
+   "fy": 780.0,
+   "in_tok": 2462,
+   "out_tok": 67
+  },
+  {
+   "observation": "Black highlighted sidebar item near gaze reads 'Shop Secure Online', within red circle.",
+   "decision": "found",
+   "x": 60,
+   "y": 795,
+   "belief_present": 92,
+   "fx": 100.0,
+   "fy": 795.0,
+   "in_tok": 2505,
+   "out_tok": 65
+  }
+ ]
+}

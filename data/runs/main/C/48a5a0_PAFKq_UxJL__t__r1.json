@@ -1,0 +1,580 @@
+{
+ "agent": "C",
+ "task_id": "48a5a0_PAFKq_UxJL",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:46:02+00:00",
+ "seconds": 132.7,
+ "W": 1024,
+ "H": 819,
+ "fixations": [
+  [
+   512.0,
+   409.5
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   240.0,
+   300.0
+  ],
+  [
+   250.0,
+   120.0
+  ],
+  [
+   80.0,
+   137.0
+  ],
+  [
+   80.0,
+   260.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   800.0,
+   300.0
+  ],
+  [
+   940.0,
+   160.0
+  ],
+  [
+   600.0,
+   60.0
+  ],
+  [
+   300.0,
+   790.0
+  ],
+  [
+   150.0,
+   450.0
+  ],
+  [
+   150.0,
+   700.0
+  ],
+  [
+   120.0,
+   790.0
+  ],
+  [
+   500.0,
+   30.0
+  ],
+  [
+   300.0,
+   30.0
+  ],
+  [
+   150.0,
+   30.0
+  ],
+  [
+   400.0,
+   30.0
+  ],
+  [
+   500.0,
+   790.0
+  ],
+  [
+   700.0,
+   790.0
+  ],
+  [
+   880.0,
+   790.0
+  ],
+  [
+   960.0,
+   600.0
+  ],
+  [
+   980.0,
+   700.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   400.0,
+   400.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   640.0,
+   25.0
+  ],
+  [
+   800.0,
+   25.0
+  ],
+  [
+   880.0,
+   25.0
+  ],
+  [
+   960.0,
+   22.0
+  ],
+  [
+   380.0,
+   300.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   360.0,
+   220.0
+  ],
+  [
+   340.0,
+   310.0
+  ],
+  [
+   360.0,
+   320.0
+  ],
+  [
+   385.0,
+   125.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  385,
+  125
+ ],
+ "steps": [
+  {
+   "observation": "Blurred view; gray background with white panel at top-left; no clear text visible.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 512.0,
+   "fy": 409.5,
+   "in_tok": 1920,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows a dialog list with EN/ES/FR/PL entries; no INSTALL label seen yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 1968,
+   "out_tok": 76
+  },
+  {
+   "observation": "Dialog list with EN/ES/FR/PL entries visible; no INSTALL label seen yet; rest blurred.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 240.0,
+   "fy": 300.0,
+   "in_tok": 2015,
+   "out_tok": 79
+  },
+  {
+   "observation": "Sharp view shows Compact and Repair entries; no INSTALL label; left toolbar blurred.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 137,
+   "belief_present": 55,
+   "fx": 250.0,
+   "fy": 120.0,
+   "in_tok": 2065,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left sidebar visible in sharp view with Tables, Queries, Forms, Reports, Pages, Macros; no INSTALL label yet.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 80.0,
+   "fy": 137.0,
+   "in_tok": 2109,
+   "out_tok": 82
+  },
+  {
+   "observation": "Sidebar and dialog checked; no INSTALL label seen. Blurred bottom and right areas unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 80.0,
+   "fy": 260.0,
+   "in_tok": 2167,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom and right areas remain unexplored; dialog checked without INSTALL label.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 600.0,
+   "in_tok": 2215,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right side and top-right regions remain unexplored; gaze in empty gray area, nothing readable.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 800.0,
+   "fy": 300.0,
+   "in_tok": 2253,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-right area is empty gray; unexplored regions remain at top-left toolbar and bottom bar.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 940.0,
+   "fy": 160.0,
+   "in_tok": 2295,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-right and right areas checked; bottom taskbar and toolbar remain unexplored, still no INSTALL label seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 790,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 60.0,
+   "in_tok": 2339,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom taskbar area under current gaze is sharp; no INSTALL label visible yet, toolbar unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 790.0,
+   "in_tok": 2390,
+   "out_tok": 74
+  },
+  {
+   "observation": "Left-bottom area unexplored; gaze in empty gray region, nothing readable yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 450.0,
+   "in_tok": 2440,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-left area is empty gray; unexplored regions remain at lower-left taskbar and toolbar strip.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 790,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 700.0,
+   "in_tok": 2480,
+   "out_tok": 77
+  },
+  {
+   "observation": "Bottom taskbar area near gaze is blurred; unexplored toolbar strip at top remains; no INSTALL seen.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 30,
+   "belief_present": 40,
+   "fx": 120.0,
+   "fy": 790.0,
+   "in_tok": 2528,
+   "out_tok": 76
+  },
+  {
+   "observation": "Top toolbar strip near gaze is blurred; unexplored toolbar regions remain, no INSTALL seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 30,
+   "belief_present": 40,
+   "fx": 500.0,
+   "fy": 30.0,
+   "in_tok": 2580,
+   "out_tok": 75
+  },
+  {
+   "observation": "Top toolbar strip near gaze is blurred; the remaining toolbar icons at top-left are unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 30,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 30.0,
+   "in_tok": 2631,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows top toolbar icons only; no INSTALL label seen; remaining unchecked areas include the toolbar at top-left and the taskbar.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 30,
+   "belief_present": 30,
+   "fx": 150.0,
+   "fy": 30.0,
+   "in_tok": 2678,
+   "out_tok": 86
+  },
+  {
+   "observation": "Current gaze shows top toolbar icons; remaining unchecked areas are the taskbar and right toolbar region.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 30.0,
+   "in_tok": 2740,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom taskbar near gaze is sharp; no INSTALL label visible; right taskbar area unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 790,
+   "belief_present": 45,
+   "fx": 500.0,
+   "fy": 790.0,
+   "in_tok": 2788,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows taskbar; right taskbar area near 700-1000 unchecked, no INSTALL seen yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 790,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 790.0,
+   "in_tok": 2836,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows taskbar right side; no INSTALL label seen; right taskbar area near 880 sharp but unlabeled.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 880.0,
+   "fy": 790.0,
+   "in_tok": 2887,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at bottom-right corner area; right side of taskbar and gray region still unexamined; no INSTALL seen yet.",
+   "decision": "fixate",
+   "x": 980,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 960.0,
+   "fy": 600.0,
+   "in_tok": 2941,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze at bottom-right corner shows gray area; most of screen checked, no INSTALL label seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 30,
+   "fx": 980.0,
+   "fy": 700.0,
+   "in_tok": 2993,
+   "out_tok": 70
+  },
+  {
+   "observation": "Most of screen checked; no INSTALL label seen; remaining unchecked areas are the center-left and top toolbar right side.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 500.0,
+   "in_tok": 3039,
+   "out_tok": 75
+  },
+  {
+   "observation": "Most screen checked; no INSTALL seen; center-left and top-right toolbar remain unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 300.0,
+   "in_tok": 3090,
+   "out_tok": 68
+  },
+  {
+   "observation": "Center-left and top-right toolbar regions remain unexplored; no INSTALL seen so far.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 400.0,
+   "in_tok": 3134,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on dialog top area; remaining unchecked region is top-right toolbar right side near x=600-1000, y=20-40.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 25,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 3176,
+   "out_tok": 77
+  },
+  {
+   "observation": "Top toolbar right side near x=600-1000 still unchecked; gaze at top center, no INSTALL seen yet.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 25,
+   "belief_present": 25,
+   "fx": 640.0,
+   "fy": 25.0,
+   "in_tok": 3229,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at top-right toolbar; area is blurred, no INSTALL label readable yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 25,
+   "belief_present": 25,
+   "fx": 800.0,
+   "fy": 25.0,
+   "in_tok": 3279,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-right toolbar corner at current gaze is blurred; no INSTALL label readable yet.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 22,
+   "belief_present": 35,
+   "fx": 880.0,
+   "fy": 25.0,
+   "in_tok": 3320,
+   "out_tok": 244
+  },
+  {
+   "observation": "Most of the screen is checked; the dialog's lower white panel right side is still unverified.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 960.0,
+   "fy": 22.0,
+   "in_tok": 3362,
+   "out_tok": 586
+  },
+  {
+   "observation": "Gaze in empty white dialog area; most of screen checked, no INSTALL label seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 300.0,
+   "in_tok": 3400,
+   "out_tok": 66
+  },
+  {
+   "observation": "Most screen checked; dialog white panel right-middle area still unverified, no INSTALL seen.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 220,
+   "belief_present": 15,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 3442,
+   "out_tok": 390
+  },
+  {
+   "observation": "Gaze in dialog list area; most screen checked, dialog lower-right panel unverified, no INSTALL seen.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 310,
+   "belief_present": 25,
+   "fx": 360.0,
+   "fy": 220.0,
+   "in_tok": 3484,
+   "out_tok": 73
+  },
+  {
+   "observation": "Most screen checked; dialog lower-right panel near (380,330) still unverified, no INSTALL seen.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 320,
+   "belief_present": 25,
+   "fx": 340.0,
+   "fy": 310.0,
+   "in_tok": 3533,
+   "out_tok": 70
+  },
+  {
+   "observation": "Most screen checked; only a small dialog top-right corner near (385,125) remains unverified.",
+   "decision": "fixate",
+   "x": 385,
+   "y": 125,
+   "belief_present": 25,
+   "fx": 360.0,
+   "fy": 320.0,
+   "in_tok": 3579,
+   "out_tok": 534
+  },
+  {
+   "observation": "Current gaze at dialog top-right corner shows empty white area; no INSTALL label visible; most screen checked.",
+   "decision": "absent",
+   "x": 385,
+   "y": 125,
+   "belief_present": 8,
+   "fx": 385.0,
+   "fy": 125.0,
+   "in_tok": 3619,
+   "out_tok": 75
+  }
+ ]
+}

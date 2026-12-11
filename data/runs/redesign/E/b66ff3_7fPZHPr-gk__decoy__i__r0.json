@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "b66ff3_7fPZHPr-gk__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "85d8f6",
+  "patience": 36,
+  "speed": 0.321,
+  "hasty": 0.587,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   900.0,
+   150.0
+  ],
+  [
+   1000.0,
+   58.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:15:39+00:00",
+ "seconds": 16.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   325.3,
+   285.9
+  ],
+  [
+   215.6,
+   109.2
+  ],
+  [
+   958.1,
+   29.7
+  ],
+  [
+   1001.5,
+   55.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  57
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue interface with text block in center; no clear TUTORIALS button visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2367,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred blue interface; central panel with text; no clear TUTORIALS button seen yet in periphery.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 30,
+   "fx": 325.3,
+   "fy": 285.9,
+   "in_tok": 2420,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-left shows a search bar and logo; no TUTORIALS button visible nearby.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 215.6,
+   "fy": 109.2,
+   "in_tok": 2465,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top-right buttons visible; one labelled TUTORIALS-like at y~58 near gaze, needs checking.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 58,
+   "belief_present": 60,
+   "fx": 958.1,
+   "fy": 29.7,
+   "in_tok": 2504,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right-side menu shows TUTORIALS button under gaze near y~58, looks like target; verifying.",
+   "decision": "found",
+   "x": 1000,
+   "y": 57,
+   "belief_present": 85,
+   "fx": 1001.5,
+   "fy": 55.8,
+   "in_tok": 2553,
+   "out_tok": 67
+  }
+ ]
+}

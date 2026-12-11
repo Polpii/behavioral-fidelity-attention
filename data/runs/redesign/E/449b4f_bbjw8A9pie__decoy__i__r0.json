@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "449b4f_bbjw8A9pie__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d325c0",
+  "patience": 20,
+  "speed": 0.143,
+  "hasty": 0.028,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   110.0,
+   330.0
+  ],
+  [
+   235.0,
+   330.0
+  ],
+  [
+   230.0,
+   272.0
+  ],
+  [
+   262.0,
+   216.0
+  ],
+  [
+   262.0,
+   219.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:02+00:00",
+ "seconds": 10.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   107.8,
+   353.8
+  ],
+  [
+   226.5,
+   334.9
+  ],
+  [
+   225.7,
+   270.3
+  ],
+  [
+   255.1,
+   219.5
+  ],
+  [
+   261.9,
+   219.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  261,
+  218
+ ],
+ "steps": [
+  {
+   "observation": "Center shows blurred tiles with bell and palm icons; no clear Seat map text yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1338,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left tiles read Booking date and Budget hotels; no Seat map text visible yet, check right side tiles.",
+   "decision": "fixate",
+   "x": 235,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 107.8,
+   "fy": 353.8,
+   "in_tok": 1391,
+   "out_tok": 75
+  },
+  {
+   "observation": "Right column tiles near Station and Holiday visible but text blurred; Seat map not seen yet.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 272,
+   "belief_present": 40,
+   "fx": 226.5,
+   "fy": 334.9,
+   "in_tok": 1437,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Local & tr tile; text blurred; upper right tile reads Seat m... maybe, needs closer look",
+   "decision": "fixate",
+   "x": 262,
+   "y": 216,
+   "belief_present": 40,
+   "fx": 225.7,
+   "fy": 270.3,
+   "in_tok": 1479,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze near Seat map tile; text beside icon appears to read Seat map, needs confirmation",
+   "decision": "fixate",
+   "x": 262,
+   "y": 219,
+   "belief_present": 75,
+   "fx": 255.1,
+   "fy": 219.5,
+   "in_tok": 1528,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Seat map tile; text beside seat icon reads Seat map, matching target.",
+   "decision": "found",
+   "x": 261,
+   "y": 218,
+   "belief_present": 92,
+   "fx": 261.9,
+   "fy": 219.0,
+   "in_tok": 1570,
+   "out_tok": 67
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "agent": "C",
+ "task_id": "689a18_isZ_X3GYmC",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:49:29+00:00",
+ "seconds": 86.8,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   800.0,
+   750.0
+  ],
+  [
+   400.0,
+   700.0
+  ],
+  [
+   200.0,
+   850.0
+  ],
+  [
+   1000.0,
+   820.0
+  ],
+  [
+   1100.0,
+   500.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1100.0,
+   100.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   450.0,
+   800.0
+  ],
+  [
+   600.0,
+   700.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   900.0,
+   860.0
+  ],
+  [
+   1000.0,
+   700.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1000,
+  700
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with logo top-left, text blocks; orange button not evident yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2236,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred page; text blocks and logo visible, no orange button evident near center",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 300.0,
+   "in_tok": 2285,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right side blurred; no orange button visible near gaze; check lower-right area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 400.0,
+   "in_tok": 2320,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows jewelry text, no orange button; lower area unexplored.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 750,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2356,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred lower-left and bottom areas unexplored; no orange button visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 800.0,
+   "fy": 750.0,
+   "in_tok": 2390,
+   "out_tok": 67
+  },
+  {
+   "observation": "Lower-left area blurred; no orange button visible yet, unexplored regions remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 850,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 700.0,
+   "in_tok": 2428,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred lower-left area; no orange button visible yet, bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 820,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 850.0,
+   "in_tok": 2466,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-right corner now sharp; no orange Upgrade button visible here, check mid-right area.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 820.0,
+   "in_tok": 2506,
+   "out_tok": 68
+  },
+  {
+   "observation": "Mid-right area sharp now; no orange Upgrade button visible here, top-right unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 500.0,
+   "in_tok": 2550,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current sharp area shows heading text only; no orange Upgrade button here; top-right explored partly.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 2593,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-right sharp area shows no orange button; left-top and far-left regions remain unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 1100.0,
+   "fy": 100.0,
+   "in_tok": 2636,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-left logo sharp now; no orange Upgrade button visible here, left-middle unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 2677,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left-middle area blurred and unexplored; no orange button seen yet near gaze.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 400.0,
+   "in_tok": 2720,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view blurred; left-middle explored, no orange button seen; remaining unexplored areas near center-bottom and left.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 800,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 2758,
+   "out_tok": 78
+  },
+  {
+   "observation": "Lower-center area around the middle-bottom remains unexplored; no orange button seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 450.0,
+   "fy": 800.0,
+   "in_tok": 2807,
+   "out_tok": 64
+  },
+  {
+   "observation": "Center-bottom area around gaze is blurred; no orange button seen; remaining unexplored region.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 700.0,
+   "in_tok": 2847,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-center area at gaze is blank white; remaining unexplored region is bottom-center-right.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 2889,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view blurred near bottom-right; bottom-center-right area around 900-1000 x, 650-750 y unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 860.0,
+   "in_tok": 2932,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view blurred; no orange Upgrade button visible near gaze; many areas explored.",
+   "decision": "absent",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 12,
+   "fx": 1000.0,
+   "fy": 700.0,
+   "in_tok": 2984,
+   "out_tok": 63
+  }
+ ]
+}

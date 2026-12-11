@@ -1,0 +1,179 @@
+{
+ "agent": "D",
+ "task_id": "c9fe43_Lh5H6YhYmK",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:24:22+00:00",
+ "seconds": 23.7,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   510.0,
+   275.0
+  ],
+  [
+   180.0,
+   300.0
+  ],
+  [
+   110.0,
+   318.0
+  ],
+  [
+   80.0,
+   242.0
+  ],
+  [
+   90.0,
+   186.0
+  ],
+  [
+   90.0,
+   186.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   110.0,
+   430.0
+  ],
+  [
+   100.0,
+   500.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  95,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Center sharp area shows dark background; a dropdown labelled 'ope' nearby, not target.",
+   "decision": "fixate",
+   "x": 510,
+   "y": 275,
+   "belief_present": 50,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1744,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp area shows dropdown 'None' and checkbox; no Blender.exe here; peripheral blurry text elsewhere.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 510.0,
+   "fy": 275.0,
+   "in_tok": 1799,
+   "out_tok": 83
+  },
+  {
+   "observation": "List of exe names on left; highlighted item at y~318 is unclear, need to read it.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 318,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 300.0,
+   "in_tok": 1853,
+   "out_tok": 403
+  },
+  {
+   "observation": "List of exe names on left; top item partially hidden, possibly Blender.exe above sublime text.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 242,
+   "belief_present": 60,
+   "fx": 110.0,
+   "fy": 318.0,
+   "in_tok": 1891,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top list item at y~186 is still unread and could be Blender.exe.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 186,
+   "belief_present": 45,
+   "fx": 80.0,
+   "fy": 242.0,
+   "in_tok": 1932,
+   "out_tok": 383
+  },
+  {
+   "observation": "Current sharp area shows Zbrushcoremin.exe at top of list; not Blender yet.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 186,
+   "belief_present": 50,
+   "fx": 90.0,
+   "fy": 186.0,
+   "in_tok": 1965,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp area shows Zbrushcoremin.exe at top; list below unread, Blender not seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 90.0,
+   "fy": 186.0,
+   "in_tok": 2007,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp area shows Painter/MediBang region list items; Blender.exe not yet seen in list below.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 430,
+   "belief_present": 55,
+   "fx": 150.0,
+   "fy": 400.0,
+   "in_tok": 2053,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current sharp area shows Illustrator, FL64, Designer; Blender not here. Bottom item at y~505 unread.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 110.0,
+   "fy": 430.0,
+   "in_tok": 2098,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze is on bottom list; Blender.exe text visible at about y=506 within red circle.",
+   "decision": "found",
+   "x": 95,
+   "y": 506,
+   "belief_present": 95,
+   "fx": 100.0,
+   "fy": 500.0,
+   "in_tok": 2149,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "2c9c76_6ecWykuqSJ__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "56f999",
+  "patience": 16,
+  "speed": -0.318,
+  "hasty": 0.496,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   640.0,
+   120.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   700.0,
+   540.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:51:46+00:00",
+ "seconds": 10.0,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   588.5,
+   119.4
+  ],
+  [
+   680.0,
+   252.2
+  ],
+  [
+   260.0,
+   506.0
+  ],
+  [
+   146.7,
+   256.9
+  ],
+  [
+   654.1,
+   522.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  650,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google logo at center; peripheral layout unclear, no settings icon evident yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1715,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right-side panel has an actions menu and close item; no settings icon visible yet nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 588.5,
+   "fy": 119.4,
+   "in_tok": 1769,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows Downloads, Sync favorites items; no settings gear here yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 680.0,
+   "fy": 252.2,
+   "in_tok": 1808,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view is blurred lower-left area; no settings icon seen yet, scanning remaining regions.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 260.0,
+   "fy": 506.0,
+   "in_tok": 1847,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left upper area blurred; no settings gear visible yet; unexplored regions remain at bottom and right.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 146.7,
+   "fy": 256.9,
+   "in_tok": 1889,
+   "out_tok": 68
+  },
+  {
+   "observation": "Settings item with gear icon appears sharp in red circle near bottom right menu.",
+   "decision": "found",
+   "x": 650,
+   "y": 541,
+   "belief_present": 92,
+   "fx": 654.1,
+   "fy": 522.1,
+   "in_tok": 1933,
+   "out_tok": 58
+  }
+ ]
+}

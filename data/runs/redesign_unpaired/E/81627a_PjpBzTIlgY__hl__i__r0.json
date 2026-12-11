@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "81627a_PjpBzTIlgY__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0a02de",
+  "patience": 25,
+  "speed": 0.087,
+  "hasty": 0.1,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   364.0,
+   633.0
+  ],
+  [
+   520.0,
+   620.0
+  ],
+  [
+   760.0,
+   620.0
+  ],
+  [
+   830.0,
+   620.0
+  ],
+  [
+   1000.0,
+   623.0
+  ],
+  [
+   1081.0,
+   620.0
+  ],
+  [
+   1200.0,
+   620.0
+  ],
+  [
+   1320.0,
+   630.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:46:49+00:00",
+ "seconds": 37.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   299.5,
+   291.8
+  ],
+  [
+   1081.2,
+   347.2
+  ],
+  [
+   280.8,
+   633.9
+  ],
+  [
+   354.5,
+   617.0
+  ],
+  [
+   531.6,
+   610.3
+  ],
+  [
+   741.4,
+   555.2
+  ],
+  [
+   828.0,
+   623.4
+  ],
+  [
+   1007.2,
+   616.6
+  ],
+  [
+   1079.3,
+   617.7
+  ],
+  [
+   1198.1,
+   630.8
+  ],
+  [
+   1321.4,
+   626.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1320,
+  626
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark blue region at center; no clear icon visible yet; large blank areas elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2654,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows Dell text on blue; target headphone icon not visible; check the blue panel edge",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 299.5,
+   "fy": 291.8,
+   "in_tok": 2710,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows a colourful shoe image on right; no headphone icon visible nearby.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1081.2,
+   "fy": 347.2,
+   "in_tok": 2752,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on a faint 'Desktops' label; headphone icon style not seen yet nearby.",
+   "decision": "fixate",
+   "x": 364,
+   "y": 633,
+   "belief_present": 50,
+   "fx": 280.8,
+   "fy": 633.9,
+   "in_tok": 2790,
+   "out_tok": 66
+  },
+  {
+   "observation": "Desktops icon under gaze; headphone icon not seen; check the row of category tiles to the right.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 354.5,
+   "fy": 617.0,
+   "in_tok": 2832,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Workstations icon; category row continues right, headphone icon not yet seen.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 531.6,
+   "fy": 610.3,
+   "in_tok": 2874,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on empty area; category row continues to the right, headphone icon not yet seen.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 741.4,
+   "fy": 555.2,
+   "in_tok": 2913,
+   "out_tok": 62
+  },
+  {
+   "observation": "Monitors icon under gaze; category row continues right, headphone icon not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 623,
+   "belief_present": 60,
+   "fx": 828.0,
+   "fy": 623.4,
+   "in_tok": 2951,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on Servers icon; category row continues right, no headphone icon seen yet.",
+   "decision": "fixate",
+   "x": 1081,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 1007.2,
+   "fy": 616.6,
+   "in_tok": 2990,
+   "out_tok": 64
+  },
+  {
+   "observation": "Servers & Storage tile under gaze; category row ends here, no headphone icon seen; check right tiles.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 1079.3,
+   "fy": 617.7,
+   "in_tok": 3030,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on empty tile; rightmost orange tile at edge is blurred, possibly contains target icon.",
+   "decision": "fixate",
+   "x": 1320,
+   "y": 630,
+   "belief_present": 55,
+   "fx": 1198.1,
+   "fy": 630.8,
+   "in_tok": 3076,
+   "out_tok": 70
+  },
+  {
+   "observation": "Electronics tile with headphone icon under gaze, matches target visually.",
+   "decision": "found",
+   "x": 1320,
+   "y": 626,
+   "belief_present": 95,
+   "fx": 1321.4,
+   "fy": 626.9,
+   "in_tok": 3122,
+   "out_tok": 56
+  }
+ ]
+}

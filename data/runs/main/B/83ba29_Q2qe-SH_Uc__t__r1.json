@@ -1,0 +1,805 @@
+{
+ "agent": "B",
+ "task_id": "83ba29_Q2qe-SH_Uc",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:51+00:00",
+ "seconds": 250.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   700.0,
+   350.0
+  ],
+  [
+   400.0,
+   350.0
+  ],
+  [
+   1020.0,
+   430.0
+  ],
+  [
+   1200.0,
+   600.0
+  ],
+  [
+   400.0,
+   350.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   300.0,
+   410.0
+  ],
+  [
+   560.0,
+   640.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   1000.0,
+   899.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   400.0,
+   410.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   270.0,
+   300.0
+  ],
+  [
+   1020.0,
+   510.0
+  ],
+  [
+   300.0,
+   340.0
+  ],
+  [
+   1000.0,
+   510.0
+  ],
+  [
+   1000.0,
+   360.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   900.0,
+   640.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   1020.0,
+   420.0
+  ],
+  [
+   260.0,
+   340.0
+  ],
+  [
+   900.0,
+   360.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   330.0,
+   350.0
+  ],
+  [
+   1000.0,
+   360.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   290.0,
+   300.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1020.0,
+   420.0
+  ],
+  [
+   290.0,
+   300.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   700.0,
+   400.0
+  ],
+  [
+   300.0,
+   290.0
+  ],
+  [
+   1000.0,
+   360.0
+  ],
+  [
+   700.0,
+   540.0
+  ],
+  [
+   1020.0,
+   510.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1020,
+  510
+ ],
+ "steps": [
+  {
+   "observation": "Login page blurred; sharp area shows 'Password or Email?' text, no target visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2455,
+   "out_tok": 63
+  },
+  {
+   "observation": "Login form visible; Email field sharp, no trip wishes text; blurred periphery.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 350,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred login page; center area shows a field, no readable target yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 350,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 350.0,
+   "in_tok": 2455,
+   "out_tok": 55
+  },
+  {
+   "observation": "Login page blurred; email field and password visible, no trip wishes text here",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 430,
+   "belief_present": 25,
+   "fx": 400.0,
+   "fy": 350.0,
+   "in_tok": 2455,
+   "out_tok": 62
+  },
+  {
+   "observation": "Login page with social buttons; blurred background, no visible wishes text here.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 1020.0,
+   "fy": 430.0,
+   "in_tok": 2456,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred login page; no readable target near gaze, only form-like shapes.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 350,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 600.0,
+   "in_tok": 2456,
+   "out_tok": 58
+  },
+  {
+   "observation": "Login form visible; blurred periphery, no clear trip wishes field here",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 350.0,
+   "in_tok": 2455,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred login page with social buttons; no clear target text near gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2456,
+   "out_tok": 56
+  },
+  {
+   "observation": "Blurred login page; center area shows a faint blue line, no clear target text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 410,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 330.0,
+   "in_tok": 2455,
+   "out_tok": 58
+  },
+  {
+   "observation": "Login page visible; blurred periphery, no clear wishes field near gaze; sample other areas.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 640,
+   "belief_present": 10,
+   "fx": 300.0,
+   "fy": 410.0,
+   "in_tok": 2455,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred login page; text block under gaze, no trip wishes label visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 560.0,
+   "fy": 640.0,
+   "in_tok": 2455,
+   "out_tok": 58
+  },
+  {
+   "observation": "Login form visible; Email field sharp, no trip wishes text here; rest blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 900,
+   "belief_present": 15,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred login page; no readable target near gaze; nothing matching visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 899.0,
+   "in_tok": 2456,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred login form; no readable wishes-trip label near gaze yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred login page; text near gaze is terms paragraph, no clear target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2456,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred login form; only Email field sharp at gaze, no target text visible.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred login page; center shows Forgot password link, no trip wishes text visible",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 8,
+   "fx": 700.0,
+   "fy": 470.0,
+   "in_tok": 2455,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred login page; social login buttons visible, no sharp target text near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2456,
+   "out_tok": 60
+  },
+  {
+   "observation": "Login form visible; blurred periphery, no clear target text seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 2455,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred login page; text near gaze is terms text, not target label.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 410,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2456,
+   "out_tok": 55
+  },
+  {
+   "observation": "Login page blurred; password field and login button visible, no trip wishes text seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 25,
+   "fx": 400.0,
+   "fy": 410.0,
+   "in_tok": 2455,
+   "out_tok": 59
+  },
+  {
+   "observation": "Login page blurred; only title and signup link sharp, no wishes text visible.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 2455,
+   "out_tok": 59
+  },
+  {
+   "observation": "Login form visible but blurred; Email field sharp at gaze, no wishes text here",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 510,
+   "belief_present": 15,
+   "fx": 270.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 67
+  },
+  {
+   "observation": "Login page with social buttons; blurred periphery, no trip wishes text visible here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 340,
+   "belief_present": 25,
+   "fx": 1020.0,
+   "fy": 510.0,
+   "in_tok": 2456,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred login form; only Email field sharp near gaze, no trip wishes text visible.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 510,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 340.0,
+   "in_tok": 2455,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred login page; sharp view shows Continue with Apple, not target.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 360,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 510.0,
+   "in_tok": 2456,
+   "out_tok": 64
+  },
+  {
+   "observation": "Login page with social buttons; Facebook button under gaze, no matching label visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 360.0,
+   "in_tok": 2456,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred login page; nothing resembling a trip wishes element near gaze.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 640,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2455,
+   "out_tok": 59
+  },
+  {
+   "observation": "Login page blurred; sharp text only near gaze about Terms of Use; no target seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 900.0,
+   "fy": 640.0,
+   "in_tok": 2455,
+   "out_tok": 63
+  },
+  {
+   "observation": "Login form visible; blurred periphery, no wishes text seen; target not yet located.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 2455,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred login page; nothing legible near gaze; target not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 2456,
+   "out_tok": 59
+  },
+  {
+   "observation": "Login page with social buttons; blurred background, no trip wishes element visible here",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 420.0,
+   "in_tok": 2456,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred login page; center shows email field area, no clear target text visible yet",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 560.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 58
+  },
+  {
+   "observation": "Login page with social buttons; blurred background, no sign of trip wishes text",
+   "decision": "fixate",
+   "x": 260,
+   "y": 340,
+   "belief_present": 15,
+   "fx": 1020.0,
+   "fy": 420.0,
+   "in_tok": 2456,
+   "out_tok": 63
+  },
+  {
+   "observation": "Login form visible; email field sharp, no target text nearby; blurred elsewhere.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 360,
+   "belief_present": 30,
+   "fx": 260.0,
+   "fy": 340.0,
+   "in_tok": 2455,
+   "out_tok": 62
+  },
+  {
+   "observation": "Login page with social buttons; blurred periphery, no target label visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 360.0,
+   "in_tok": 2455,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred login page; nothing legible near gaze; blurry form fields and buttons elsewhere.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 350,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 2456,
+   "out_tok": 72
+  },
+  {
+   "observation": "Login form visible, blurred elsewhere; no trip wishes text in sharp view",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 360,
+   "belief_present": 8,
+   "fx": 330.0,
+   "fy": 350.0,
+   "in_tok": 2455,
+   "out_tok": 67
+  },
+  {
+   "observation": "Login page with social buttons; Facebook and Google buttons visible, target text not seen yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 360.0,
+   "in_tok": 2456,
+   "out_tok": 69
+  },
+  {
+   "observation": "Login page with social buttons; blurred text, no clear target label visible here.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 540.0,
+   "in_tok": 2456,
+   "out_tok": 62
+  },
+  {
+   "observation": "Login form visible; email field sharp, no trip wishes text here; peripheral blur only",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 290.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred login page; center shows Forgot Password text, no trip wishes visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 420.0,
+   "in_tok": 2455,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred login form; email field and buttons visible, no trip wishes text seen.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 61
+  },
+  {
+   "observation": "Login screen with social buttons; no clear trip wishes element visible here",
+   "decision": "fixate",
+   "x": 290,
+   "y": 300,
+   "belief_present": 15,
+   "fx": 1020.0,
+   "fy": 420.0,
+   "in_tok": 2456,
+   "out_tok": 61
+  },
+  {
+   "observation": "Login page visible; Email field sharp, no trip wishes text here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 25,
+   "fx": 290.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 56
+  },
+  {
+   "observation": "Login page blurred; center shows Password or Email text, no trip wishes element visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 700.0,
+   "fy": 470.0,
+   "in_tok": 2455,
+   "out_tok": 61
+  },
+  {
+   "observation": "Login form visible; Email field sharp, no wishes text here; blurred elsewhere.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 63
+  },
+  {
+   "observation": "Login page visible; blurred periphery, no clear trip wishes text here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 290,
+   "belief_present": 25,
+   "fx": 700.0,
+   "fy": 400.0,
+   "in_tok": 2455,
+   "out_tok": 58
+  },
+  {
+   "observation": "Login form visible; Email field sharp, no target text here; peripheral blur elsewhere.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 360,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 290.0,
+   "in_tok": 2455,
+   "out_tok": 65
+  },
+  {
+   "observation": "Login page with social buttons; blurred text, no visible wishes element nearby",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 360.0,
+   "in_tok": 2456,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred login page; no visible wishes text near gaze, only login form and buttons.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 510,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 540.0,
+   "in_tok": 2455,
+   "out_tok": 62
+  },
+  {
+   "observation": "Login page with social buttons; Continue with Apple sharp, no trip wishes text visible",
+   "decision": "absent",
+   "x": 1020,
+   "y": 510,
+   "belief_present": 3,
+   "fx": 1020.0,
+   "fy": 510.0,
+   "in_tok": 2456,
+   "out_tok": 68
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "a42ac8_ZzkWbzSmwj",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:03+00:00",
+ "seconds": 10.2,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   240.0,
+   60.0
+  ],
+  [
+   80.0,
+   50.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  49
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on District Market thumbnail; blurred periphery shows folders and images, no clear File label yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1820,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top menu area; sees Home, Share, View, no File label clearly; blue sidebar at left",
+   "decision": "fixate",
+   "x": 80,
+   "y": 50,
+   "belief_present": 40,
+   "fx": 240.0,
+   "fy": 60.0,
+   "in_tok": 1878,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blue File tab visible at top left under gaze; label appears to read File.",
+   "decision": "found",
+   "x": 37,
+   "y": 49,
+   "belief_present": 95,
+   "fx": 80.0,
+   "fy": 50.0,
+   "in_tok": 1923,
+   "out_tok": 55
+  }
+ ]
+}

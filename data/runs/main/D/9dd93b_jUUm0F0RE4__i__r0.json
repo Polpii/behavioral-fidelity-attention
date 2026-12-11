@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "9dd93b_jUUm0F0RE4",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:10:14+00:00",
+ "seconds": 4.0,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   200.0,
+   180.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  180
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows dark textured band top and left; center blank white, no clear target.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1896,
+   "out_tok": 62
+  },
+  {
+   "observation": "Target thumbnail with Travels label visible at top-left inside red circle, matching target.",
+   "decision": "found",
+   "x": 200,
+   "y": 180,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 180.0,
+   "in_tok": 1947,
+   "out_tok": 65
+  }
+ ]
+}

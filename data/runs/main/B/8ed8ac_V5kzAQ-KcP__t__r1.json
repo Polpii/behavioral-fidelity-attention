@@ -1,0 +1,115 @@
+{
+ "agent": "B",
+ "task_id": "8ed8ac_V5kzAQ-KcP",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:41:42+00:00",
+ "seconds": 23.2,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   470.0,
+   190.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   830.0,
+   300.0
+  ],
+  [
+   900.0,
+   540.0
+  ],
+  [
+   845.0,
+   603.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  845,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with a dropdown-like list; text near top-left list items unreadable, no clear target yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 190,
+   "belief_present": 60,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1744,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp text visible: Operation, notepad, Win: Toggle Topmost, Opacity Up/Down; no Monitor:Off yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 470.0,
+   "fy": 190.0,
+   "in_tok": 1744,
+   "out_tok": 83
+  },
+  {
+   "observation": "Blurred interface; large white panel and right sidebar, no readable target yet.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 1744,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred list near right edge; sharp items show Send Key, Run Command, Send Text; no Monitor:Off yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 830.0,
+   "fy": 300.0,
+   "in_tok": 1744,
+   "out_tok": 75
+  },
+  {
+   "observation": "Menu list visible; Monitor: Off appears below Win: Toggle Topmost, blurred.",
+   "decision": "fixate",
+   "x": 845,
+   "y": 603,
+   "belief_present": 70,
+   "fx": 900.0,
+   "fy": 540.0,
+   "in_tok": 1744,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp text under gaze reads 'Monitor:Off' in the red-circled menu item.",
+   "decision": "found",
+   "x": 845,
+   "y": 603,
+   "belief_present": 97,
+   "fx": 845.0,
+   "fy": 603.0,
+   "in_tok": 1744,
+   "out_tok": 63
+  }
+ ]
+}

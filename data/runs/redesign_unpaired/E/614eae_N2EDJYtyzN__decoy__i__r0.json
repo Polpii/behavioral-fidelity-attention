@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "614eae_N2EDJYtyzN__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a03819",
+  "patience": 18,
+  "speed": -0.287,
+  "hasty": 0.343,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   200.0
+  ],
+  [
+   330.0,
+   60.0
+  ],
+  [
+   200.0,
+   150.0
+  ],
+  [
+   206.0,
+   460.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:00+00:00",
+ "seconds": 7.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   336.5,
+   208.5
+  ],
+  [
+   339.1,
+   59.0
+  ],
+  [
+   179.4,
+   152.1
+  ],
+  [
+   199.8,
+   453.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  477
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows article title and date; no Share button visible in periphery.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1348,
+   "out_tok": 55
+  },
+  {
+   "observation": "Gaze on dark blue shape area; no Share text visible; header region unclear",
+   "decision": "fixate",
+   "x": 330,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 336.5,
+   "fy": 208.5,
+   "in_tok": 1392,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top-right header icons; a plus-like mark and bookmark icon, no Share text seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 339.1,
+   "fy": 59.0,
+   "in_tok": 1427,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on team bear logo; no Share text visible; lower area and bottom still unexplored.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 460,
+   "belief_present": 35,
+   "fx": 179.4,
+   "fy": 152.1,
+   "in_tok": 1473,
+   "out_tok": 65
+  },
+  {
+   "observation": "Share button text is sharp inside the gaze circle, centered below the plus mark.",
+   "decision": "found",
+   "x": 205,
+   "y": 477,
+   "belief_present": 92,
+   "fx": 199.8,
+   "fy": 453.9,
+   "in_tok": 1514,
+   "out_tok": 223
+  }
+ ]
+}

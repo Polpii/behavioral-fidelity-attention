@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "8b14c2_BCmCEB_74x",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:09+00:00",
+ "seconds": 32.9,
+ "W": 1184,
+ "H": 665,
+ "fixations": [
+  [
+   592.0,
+   332.5
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   120.0,
+   40.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  70
+ ],
+ "steps": [
+  {
+   "observation": "Blue gradient background with mountain and blurred figure; no text visible near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 592.0,
+   "fy": 332.5,
+   "in_tok": 1865,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp view shows 'RIDER' on dark banner; target is a 'SELECT' banner text, likely on a similar diagonal banner at top-left.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1915,
+   "out_tok": 90
+  },
+  {
+   "observation": "Sharp view shows the 'SELECT RIDER' tilted banner matching the target text.",
+   "decision": "found",
+   "x": 110,
+   "y": 70,
+   "belief_present": 95,
+   "fx": 120.0,
+   "fy": 40.0,
+   "in_tok": 1976,
+   "out_tok": 366
+  }
+ ]
+}

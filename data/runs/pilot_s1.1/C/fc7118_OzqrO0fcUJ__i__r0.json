@@ -1,0 +1,52 @@
+{
+ "agent": "C",
+ "task_id": "fc7118_OzqrO0fcUJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:19:54+00:00",
+ "seconds": 29.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   370.0,
+   501.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  370,
+  501
+ ],
+ "steps": [
+  {
+   "observation": "Blurred print screen; Print button visible, Options text at right of Print bar, likely target nearby.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 501,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1223,
+   "out_tok": 66
+  },
+  {
+   "observation": "Options label sits in the sharp red circle at right of Print bar, matching target text",
+   "decision": "found",
+   "x": 370,
+   "y": 501,
+   "belief_present": 92,
+   "fx": 370.0,
+   "fy": 501.0,
+   "in_tok": 1278,
+   "out_tok": 62
+  }
+ ]
+}

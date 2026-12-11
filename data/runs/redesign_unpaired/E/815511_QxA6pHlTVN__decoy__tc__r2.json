@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "815511_QxA6pHlTVN__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   470.0,
+   370.0
+  ],
+  [
+   330.0,
+   420.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   470.0,
+   150.0
+  ],
+  [
+   610.0,
+   150.0
+  ],
+  [
+   300.0,
+   540.0
+  ],
+  [
+   215.0,
+   560.0
+  ],
+  [
+   60.0,
+   400.0
+  ],
+  [
+   55.0,
+   475.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:34+00:00",
+ "seconds": 21.3,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   468.8,
+   374.8
+  ],
+  [
+   345.0,
+   413.9
+  ],
+  [
+   663.7,
+   245.5
+  ],
+  [
+   477.0,
+   178.6
+  ],
+  [
+   617.3,
+   144.7
+  ],
+  [
+   320.2,
+   523.9
+  ],
+  [
+   223.5,
+   562.8
+  ],
+  [
+   88.7,
+   402.0
+  ],
+  [
+   56.5,
+   483.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  56,
+  475
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at centre; dark teal area, no clear label. Partial text near a light box left of gaze.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 370,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1972,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on book card 'The Machinery of the Universe'; not target. Need to check other areas.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 468.8,
+   "fy": 374.8,
+   "in_tok": 2028,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on 'Space, Time and Gravitation' card; not the target. Other areas unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 345.0,
+   "fy": 413.9,
+   "in_tok": 2070,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on dark box top-right; no readable Studies label. Upper-left and bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 663.7,
+   "fy": 245.5,
+   "in_tok": 2114,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Diary card; not Studies. Right card label unreadable; bottom and left areas unchecked.",
+   "decision": "fixate",
+   "x": 610,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 477.0,
+   "fy": 178.6,
+   "in_tok": 2160,
+   "out_tok": 70
+  },
+  {
+   "observation": "Drafts card is at gaze; no Studies label visible. Bottom and left areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 540,
+   "belief_present": 55,
+   "fx": 617.3,
+   "fy": 144.7,
+   "in_tok": 2206,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Research card with blue highlight; label reads Research, not Studies. Left card dark, unread.",
+   "decision": "fixate",
+   "x": 215,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 320.2,
+   "fy": 523.9,
+   "in_tok": 2248,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on Code card; its label reads Code, not Studies. Left side and bottom-left remain unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 223.5,
+   "fy": 562.8,
+   "in_tok": 2293,
+   "out_tok": 72
+  },
+  {
+   "observation": "Faint label reading 'Studies' appears below the Principia card, bottom-left.",
+   "decision": "fixate",
+   "x": 55,
+   "y": 475,
+   "belief_present": 80,
+   "fx": 88.7,
+   "fy": 402.0,
+   "in_tok": 2341,
+   "out_tok": 175
+  },
+  {
+   "observation": "Studies label visible near gaze at bottom-left, under Principia card; card below it is unread.",
+   "decision": "found",
+   "x": 56,
+   "y": 475,
+   "belief_present": 92,
+   "fx": 56.5,
+   "fy": 483.9,
+   "in_tok": 2378,
+   "out_tok": 63
+  }
+ ]
+}

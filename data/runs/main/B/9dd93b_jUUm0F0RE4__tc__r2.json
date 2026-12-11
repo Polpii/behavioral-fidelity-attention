@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "9dd93b_jUUm0F0RE4",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:33+00:00",
+ "seconds": 18.0,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   600.0,
+   540.0
+  ],
+  [
+   420.0,
+   545.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   190.0,
+   185.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  221,
+  184
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; large white area, dark top bar, faint elements at bottom; no clear orange background visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1770,
+   "out_tok": 75
+  },
+  {
+   "observation": "Blurred periphery; gaze on a small faded butterfly icon, no readable label.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 545,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 540.0,
+   "in_tok": 1770,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred periphery; gaze sits on a small faded insect, no readable label or orange background here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 420.0,
+   "fy": 545.0,
+   "in_tok": 1770,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred thumbnail with green label near left edge, possibly Travels; need to check.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 185,
+   "belief_present": 70,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1770,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on image thumbnail; green label reads Travels nearby, right of crosshair.",
+   "decision": "found",
+   "x": 221,
+   "y": 184,
+   "belief_present": 92,
+   "fx": 190.0,
+   "fy": 185.0,
+   "in_tok": 1770,
+   "out_tok": 62
+  }
+ ]
+}

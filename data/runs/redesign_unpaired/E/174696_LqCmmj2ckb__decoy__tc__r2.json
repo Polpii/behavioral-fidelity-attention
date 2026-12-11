@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "174696_LqCmmj2ckb__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7da9c0",
+  "patience": 16,
+  "speed": -0.404,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   200.0,
+   440.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   250.0,
+   45.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:41+00:00",
+ "seconds": 7.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   214.4,
+   201.1
+  ],
+  [
+   195.1,
+   439.7
+  ],
+  [
+   175.9,
+   126.7
+  ],
+  [
+   235.1,
+   52.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  225,
+  47
+ ],
+ "steps": [
+  {
+   "observation": "Central text visible about route planning; no clear Disclaimer of Privacy yet, peripheral blur",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1336,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows privacy-like text at top; target not yet readable, check lower section.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 440,
+   "belief_present": 55,
+   "fx": 214.4,
+   "fy": 201.1,
+   "in_tok": 1392,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current fixation shows anonymous data text; no disclaimer heading readable yet, check upper section.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 195.1,
+   "fy": 439.7,
+   "in_tok": 1428,
+   "out_tok": 66
+  },
+  {
+   "observation": "Header at top reads 'Disclaimer of' in blurred grey bar; need closer check of heading text.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 45,
+   "belief_present": 60,
+   "fx": 175.9,
+   "fy": 126.7,
+   "in_tok": 1470,
+   "out_tok": 68
+  },
+  {
+   "observation": "Header at top reads 'Disclaimer of Privacy' in sharp view, matching target label.",
+   "decision": "found",
+   "x": 225,
+   "y": 47,
+   "belief_present": 95,
+   "fx": 235.1,
+   "fy": 52.5,
+   "in_tok": 1514,
+   "out_tok": 68
+  }
+ ]
+}

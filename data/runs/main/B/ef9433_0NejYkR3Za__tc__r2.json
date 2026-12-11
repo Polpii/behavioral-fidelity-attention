@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "ef9433_0NejYkR3Za",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:49:50+00:00",
+ "seconds": 7.0,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   300.0,
+   330.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  190,
+  340
+ ],
+ "steps": [
+  {
+   "observation": "Blurred red curtain layout with movie posters; no blue dexter element visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1773,
+   "out_tok": 62
+  },
+  {
+   "observation": "Dexter logo on blue banner visible left of gaze point, sharp enough to confirm.",
+   "decision": "found",
+   "x": 190,
+   "y": 340,
+   "belief_present": 92,
+   "fx": 300.0,
+   "fy": 330.0,
+   "in_tok": 1773,
+   "out_tok": 62
+  }
+ ]
+}

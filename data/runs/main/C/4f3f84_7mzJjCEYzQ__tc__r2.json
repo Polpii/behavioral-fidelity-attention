@@ -1,0 +1,130 @@
+{
+ "agent": "C",
+ "task_id": "4f3f84_7mzJjCEYzQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:40+00:00",
+ "seconds": 12.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   206.0,
+   250.0
+  ],
+  [
+   350.0,
+   150.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   40.0,
+   520.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  40,
+  520
+ ],
+ "steps": [
+  {
+   "observation": "Dark screen with centered blurred text 'No phone had been connected'; no yellow visible.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1221,
+   "out_tok": 64
+  },
+  {
+   "observation": "Dark screen, blurred header and centered text; no yellow background visible in periphery.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 120.0,
+   "in_tok": 1274,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view is dark gray with no yellow visible; bottom area unexplored except nav bar.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 600.0,
+   "in_tok": 1311,
+   "out_tok": 64
+  },
+  {
+   "observation": "Dark gray screen, no yellow visible in periphery; corners unexplored.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 250.0,
+   "in_tok": 1351,
+   "out_tok": 60
+  },
+  {
+   "observation": "Dark gray screen everywhere; no yellow visible in periphery; right side already here.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 350.0,
+   "fy": 150.0,
+   "in_tok": 1387,
+   "out_tok": 62
+  },
+  {
+   "observation": "Dark gray screen everywhere; no yellow visible; left-middle area under gaze is unexplored",
+   "decision": "fixate",
+   "x": 40,
+   "y": 520,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 300.0,
+   "in_tok": 1425,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dark gray screen everywhere so far; no yellow background seen in periphery.",
+   "decision": "absent",
+   "x": 40,
+   "y": 520,
+   "belief_present": 8,
+   "fx": 40.0,
+   "fy": 520.0,
+   "in_tok": 1468,
+   "out_tok": 59
+  }
+ ]
+}

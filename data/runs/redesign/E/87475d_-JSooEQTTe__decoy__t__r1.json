@@ -1,0 +1,564 @@
+{
+ "agent": "E",
+ "task_id": "87475d_-JSooEQTTe__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "937c27",
+  "patience": 25,
+  "speed": -0.181,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   620.0,
+   300.0
+  ],
+  [
+   700.0,
+   230.0
+  ],
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   1100.0,
+   180.0
+  ],
+  [
+   1150.0,
+   420.0
+  ],
+  [
+   1000.0,
+   700.0
+  ],
+  [
+   700.0,
+   790.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   180.0,
+   620.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1000.0,
+   480.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1060.0,
+   700.0
+  ],
+  [
+   200.0,
+   500.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   183.0,
+   520.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   150.0,
+   857.0
+  ],
+  [
+   150.0,
+   858.0
+  ],
+  [
+   200.0,
+   858.0
+  ],
+  [
+   205.0,
+   862.0
+  ],
+  [
+   205.0,
+   858.0
+  ],
+  [
+   210.0,
+   856.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:26:01+00:00",
+ "seconds": 96.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   450.0
+  ],
+  [
+   557.1,
+   283.2
+  ],
+  [
+   614.0,
+   301.9
+  ],
+  [
+   709.3,
+   227.5
+  ],
+  [
+   968.9,
+   201.1
+  ],
+  [
+   1109.2,
+   187.3
+  ],
+  [
+   1169.2,
+   413.7
+  ],
+  [
+   978.2,
+   790.6
+  ],
+  [
+   676.2,
+   781.5
+  ],
+  [
+   387.2,
+   637.6
+  ],
+  [
+   196.3,
+   654.5
+  ],
+  [
+   984.9,
+   400.7
+  ],
+  [
+   998.9,
+   477.9
+  ],
+  [
+   986.0,
+   627.6
+  ],
+  [
+   1059.8,
+   695.4
+  ],
+  [
+   288.9,
+   492.3
+  ],
+  [
+   85.3,
+   311.8
+  ],
+  [
+   183.3,
+   415.3
+  ],
+  [
+   184.0,
+   504.6
+  ],
+  [
+   123.6,
+   805.7
+  ],
+  [
+   292.8,
+   873.4
+  ],
+  [
+   146.6,
+   871.3
+  ],
+  [
+   149.5,
+   857.8
+  ],
+  [
+   205.2,
+   862.8
+  ],
+  [
+   205.0,
+   862.0
+  ],
+  [
+   204.6,
+   858.2
+  ],
+  [
+   210.7,
+   855.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  858
+ ],
+ "steps": [
+  {
+   "observation": "Central dark box with white blob; blurred periphery, no readable text yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 450,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2349,
+   "out_tok": 58
+  },
+  {
+   "observation": "Central white blob in dark box, unreadable; a dark area top-left of box unseen; check upper-left area.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2396,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top card reads TODAY'S BEST with a chip icon; text still unclear, need to check nearby button",
+   "decision": "fixate",
+   "x": 620,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 557.1,
+   "fy": 283.2,
+   "in_tok": 2441,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top card has a chip icon and 'Cake' banner; no Search button readable yet nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 230,
+   "belief_present": 30,
+   "fx": 614.0,
+   "fy": 301.9,
+   "in_tok": 2485,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Freerolls tab area; nav bar text partly visible, no Search button seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 709.3,
+   "fy": 227.5,
+   "in_tok": 2526,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar shows Poker Freerolls, Poker News, Poker Tournaments; no Search seen yet",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 968.9,
+   "fy": 201.1,
+   "in_tok": 2569,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on PartyPoker logo area; nav bar text right side unreadable, no Search seen yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1109.2,
+   "fy": 187.3,
+   "in_tok": 2617,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on right edge near offer banner; no Search button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 1169.2,
+   "fy": 413.7,
+   "in_tok": 2663,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows poker sites text in lower right; no Search button readable yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 978.2,
+   "fy": 790.6,
+   "in_tok": 2700,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on bottom-center 'billion' banner; no Search button readable nearby; nav and offer checked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 676.2,
+   "fy": 781.5,
+   "in_tok": 2736,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on lower-left Up Via button; a $1,000 Review link nearby, no Search seen.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 387.2,
+   "fy": 637.6,
+   "in_tok": 2782,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower-left sign-up banner visible but no Search button readable; unexplored areas remain on right and bottom.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 196.3,
+   "fy": 654.5,
+   "in_tok": 2827,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on first deposit bonus text; no Search button visible here, unexplored areas remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 480,
+   "belief_present": 35,
+   "fx": 984.9,
+   "fy": 400.7,
+   "in_tok": 2873,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Download/offer card; no Search button readable here yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 998.9,
+   "fy": 477.9,
+   "in_tok": 2914,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze on Download button area; right-bottom text unreadable; no Search button seen yet.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 986.0,
+   "fy": 627.6,
+   "in_tok": 2946,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right-bottom text block unreadable; no Search button seen yet, unexplored left-middle area remains.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1059.8,
+   "fy": 695.4,
+   "in_tok": 2987,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left-middle poker rows visible but unreadable; no Search button seen yet; check left area",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 288.9,
+   "fy": 492.3,
+   "in_tok": 3031,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left column rows blurred; upper-left list area near gaze unexplored, no Search seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 85.3,
+   "fy": 311.8,
+   "in_tok": 3070,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left list rows blurred; lower-left poker rows unexplored, no Search button seen yet",
+   "decision": "fixate",
+   "x": 183,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 183.3,
+   "fy": 415.3,
+   "in_tok": 3112,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left poker rows visible but unreadable; no Search element seen; lower-left rows unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 184.0,
+   "fy": 504.6,
+   "in_tok": 3152,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower-left corner shows sign-up text and orange news bar; no Search button readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 123.6,
+   "fy": 805.7,
+   "in_tok": 3194,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange highlighted bar at bottom-left may be a Search button; text unreadable.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 857,
+   "belief_present": 40,
+   "fx": 292.8,
+   "fy": 873.4,
+   "in_tok": 3234,
+   "out_tok": 220
+  },
+  {
+   "observation": "Orange bar at bottom-left is highlighted but text still unreadable; gaze now near it.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 858,
+   "belief_present": 40,
+   "fx": 146.6,
+   "fy": 871.3,
+   "in_tok": 3272,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange highlighted bar at bottom-left under gaze; text still too blurry to confirm Search.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 858,
+   "belief_present": 45,
+   "fx": 149.5,
+   "fy": 857.8,
+   "in_tok": 3313,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on orange highlighted bar at bottom-left; its label is still too blurry to confirm.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 862,
+   "belief_present": 55,
+   "fx": 205.2,
+   "fy": 862.8,
+   "in_tok": 3356,
+   "out_tok": 72
+  },
+  {
+   "observation": "Orange highlighted bar at bottom-left still too blurry; looks like a button, need closer look.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 858,
+   "belief_present": 55,
+   "fx": 205.0,
+   "fy": 862.0,
+   "in_tok": 3399,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange highlighted bar still blurry at gaze; button label unclear, need to confirm text.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 856,
+   "belief_present": 60,
+   "fx": 204.6,
+   "fy": 858.2,
+   "in_tok": 3441,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange bar under gaze still blurry; label unreadable, but it looks like a button near bottom-left.",
+   "decision": "found",
+   "x": 205,
+   "y": 858,
+   "belief_present": 60,
+   "fx": 210.7,
+   "fy": 855.9,
+   "in_tok": 3482,
+   "out_tok": 66
+  }
+ ]
+}

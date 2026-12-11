@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "533099_WiEq7b162o",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:38+00:00",
+ "seconds": 8.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   130.0
+  ],
+  [
+   100.0,
+   85.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  85
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; white body with blue header bar at top; nothing legible near center.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1136,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred header reads Printer Options; a row near top-left below it, gaze on Color not selected",
+   "decision": "fixate",
+   "x": 100,
+   "y": 85,
+   "belief_present": 70,
+   "fx": 200.0,
+   "fy": 130.0,
+   "in_tok": 1136,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on grey bar reading Printer Options; target label visible in sharp region",
+   "decision": "found",
+   "x": 100,
+   "y": 85,
+   "belief_present": 95,
+   "fx": 100.0,
+   "fy": 85.0,
+   "in_tok": 1136,
+   "out_tok": 58
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "agent": "B",
+ "task_id": "92c389_MCu4h4JV-5",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:19:49+00:00",
+ "seconds": 30.3,
+ "W": 1187,
+ "H": 667,
+ "fixations": [
+  [
+   593.5,
+   333.5
+  ],
+  [
+   940.0,
+   40.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  940,
+  44
+ ],
+ "steps": [
+  {
+   "observation": "Blurred article cards visible; no back-arrow Keyboard item seen near gaze yet.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.5,
+   "in_tok": 1802,
+   "out_tok": 65
+  },
+  {
+   "observation": "Keyboard panel header with back arrow visible at top right, matching target.",
+   "decision": "found",
+   "x": 940,
+   "y": 44,
+   "belief_present": 92,
+   "fx": 940.0,
+   "fy": 40.0,
+   "in_tok": 1802,
+   "out_tok": 55
+  }
+ ]
+}

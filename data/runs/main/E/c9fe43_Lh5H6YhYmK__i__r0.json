@@ -1,0 +1,336 @@
+{
+ "agent": "E",
+ "task_id": "c9fe43_Lh5H6YhYmK",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   470.0,
+   277.0
+  ],
+  [
+   360.0,
+   200.0
+  ],
+  [
+   160.0,
+   90.0
+  ],
+  [
+   600.0,
+   60.0
+  ],
+  [
+   880.0,
+   40.0
+  ],
+  [
+   200.0,
+   12.0
+  ],
+  [
+   240.0,
+   12.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   780.0,
+   560.0
+  ],
+  [
+   470.0,
+   430.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   110.0,
+   220.0
+  ],
+  [
+   107.0,
+   350.0
+  ],
+  [
+   110.0,
+   415.0
+  ],
+  [
+   100.0,
+   500.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:10:46+00:00",
+ "seconds": 30.7,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   476.4,
+   278.2
+  ],
+  [
+   342.8,
+   199.4
+  ],
+  [
+   131.8,
+   40.3
+  ],
+  [
+   739.3,
+   48.8
+  ],
+  [
+   890.9,
+   32.7
+  ],
+  [
+   61.3,
+   0.0
+  ],
+  [
+   251.4,
+   21.5
+  ],
+  [
+   118.0,
+   655.3
+  ],
+  [
+   808.6,
+   585.8
+  ],
+  [
+   490.0,
+   435.0
+  ],
+  [
+   126.9,
+   302.8
+  ],
+  [
+   107.6,
+   211.4
+  ],
+  [
+   121.2,
+   344.6
+  ],
+  [
+   112.7,
+   423.5
+  ],
+  [
+   102.0,
+   507.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  96,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a dropdown-like element near center-left with text 'ne' visible; need to check it.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 277,
+   "belief_present": 30,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1847,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows checkbox 'Tap to unlock' and dropdown 'None'; target text not seen yet.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 476.4,
+   "fy": 278.2,
+   "in_tok": 1905,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view shows 'Barrel' label and invert text; no Blender.exe text visible yet",
+   "decision": "fixate",
+   "x": 160,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 342.8,
+   "fy": 199.4,
+   "in_tok": 1952,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze at top-left Advanced area; no Blender.exe text readable yet, top bar blurred.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 131.8,
+   "fy": 40.3,
+   "in_tok": 1992,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-right area is blurred dark bar; no Blender.exe text readable yet; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 739.3,
+   "fy": 48.8,
+   "in_tok": 2037,
+   "out_tok": 75
+  },
+  {
+   "observation": "Top bar is blurred; window title area at top-left unreadable, Blender.exe not yet seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 12,
+   "belief_present": 40,
+   "fx": 890.9,
+   "fy": 32.7,
+   "in_tok": 2083,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-left title bar region near gaze is blurred; target text is small, unread so far.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 12,
+   "belief_present": 35,
+   "fx": 61.3,
+   "fy": 0.0,
+   "in_tok": 2126,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-left title bar area is blurred; Blender.exe text not yet seen, remaining unexplored areas lower-left and right.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 251.4,
+   "fy": 21.5,
+   "in_tok": 2163,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at bottom-left logo area; right side and lower-right remain unexplored, target not seen yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 118.0,
+   "fy": 655.3,
+   "in_tok": 2215,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower-right gear; Help and Seal labels nearby, no Blender.exe text seen yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 430,
+   "belief_present": 25,
+   "fx": 808.6,
+   "fy": 585.8,
+   "in_tok": 2260,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view shows Ready Taskbar and Sticky Modifiers; right side and mid-left unexplored, no Blender.exe seen.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 490.0,
+   "fy": 435.0,
+   "in_tok": 2307,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current gaze on app list; list items readable nearby but no Blender.exe yet; list continues above and below.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 220,
+   "belief_present": 35,
+   "fx": 126.9,
+   "fy": 302.8,
+   "in_tok": 2363,
+   "out_tok": 73
+  },
+  {
+   "observation": "App list shows Zbrush, Sai2, Resolve, Photoshop, Painter; list continues below, Blender not seen yet",
+   "decision": "fixate",
+   "x": 107,
+   "y": 350,
+   "belief_present": 40,
+   "fx": 107.6,
+   "fy": 211.4,
+   "in_tok": 2407,
+   "out_tok": 77
+  },
+  {
+   "observation": "App list continues below Krita; lower entries are blurred and unchecked.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 415,
+   "belief_present": 45,
+   "fx": 121.2,
+   "fy": 344.6,
+   "in_tok": 2460,
+   "out_tok": 186
+  },
+  {
+   "observation": "App list lower entries blurred; Blender.exe may be below CLIPStudioPaint, unchecked list end.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 112.7,
+   "fy": 423.5,
+   "in_tok": 2493,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blender.exe appears in the list near bottom, inside the red circle, at gaze area.",
+   "decision": "found",
+   "x": 96,
+   "y": 506,
+   "belief_present": 92,
+   "fx": 102.0,
+   "fy": 507.7,
+   "in_tok": 2540,
+   "out_tok": 61
+  }
+ ]
+}

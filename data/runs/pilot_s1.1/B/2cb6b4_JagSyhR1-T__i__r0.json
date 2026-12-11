@@ -1,0 +1,67 @@
+{
+ "agent": "B",
+ "task_id": "2cb6b4_JagSyhR1-T",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:20:00+00:00",
+ "seconds": 40.0,
+ "W": 1069,
+ "H": 666,
+ "fixations": [
+  [
+   534.5,
+   333.0
+  ],
+  [
+   700.0,
+   90.0
+  ],
+  [
+   537.0,
+   91.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  537,
+  91
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dialog with Add clause and grade cards; no close X visible near gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 534.5,
+   "fy": 333.0,
+   "in_tok": 1701,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red circle sits on plus icon; a Close label with X is nearby at left.",
+   "decision": "fixate",
+   "x": 537,
+   "y": 91,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 90.0,
+   "in_tok": 1701,
+   "out_tok": 59
+  },
+  {
+   "observation": "Red circle covers Close button area; the X and Close text appear sharp here.",
+   "decision": "found",
+   "x": 537,
+   "y": 91,
+   "belief_present": 90,
+   "fx": 537.0,
+   "fy": 91.0,
+   "in_tok": 1701,
+   "out_tok": 56
+  }
+ ]
+}

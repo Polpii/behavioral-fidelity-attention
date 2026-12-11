@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "509783_XbCXTiSw1z__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   247.0,
+   362.0
+  ],
+  [
+   256.0,
+   366.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:19+00:00",
+ "seconds": 5.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   252.1,
+   361.7
+  ],
+  [
+   255.9,
+   366.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  255,
+  366
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on central window pair; right window shows Happy Birthday card, looks like target.",
+   "decision": "fixate",
+   "x": 247,
+   "y": 362,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1355,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right window card shows Happy Birthday with balloons, matching target; gaze currently on it.",
+   "decision": "fixate",
+   "x": 256,
+   "y": 366,
+   "belief_present": 80,
+   "fx": 252.1,
+   "fy": 361.7,
+   "in_tok": 1406,
+   "out_tok": 69
+  },
+  {
+   "observation": "Happy Birthday card with balloons in right window matches target; confirmed earlier.",
+   "decision": "found",
+   "x": 255,
+   "y": 366,
+   "belief_present": 92,
+   "fx": 255.9,
+   "fy": 366.7,
+   "in_tok": 1446,
+   "out_tok": 59
+  }
+ ]
+}

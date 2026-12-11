@@ -1,0 +1,115 @@
+{
+ "agent": "B",
+ "task_id": "c9fe43_Lh5H6YhYmK",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:22+00:00",
+ "seconds": 24.2,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   200.0,
+   90.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   120.0,
+   320.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   95.0,
+   506.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  95,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark UI with dropdown and form fields; no clear taskbar text visible near gaze.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1653,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blurred UI with rocket, lock icons and a list; no Blender.exe text visible yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 90.0,
+   "in_tok": 1653,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred UI with blue selected row and red circle; target text not yet clearly seen.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 1653,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred list of exe names; Blender.exe not visible yet near gaze.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 320.0,
+   "in_tok": 1653,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred list of exe files; Blender.exe likely at bottom of list near y=505.",
+   "decision": "fixate",
+   "x": 95,
+   "y": 506,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 400.0,
+   "in_tok": 1653,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blender.exe visible in sharp focus at gaze point near list bottom.",
+   "decision": "found",
+   "x": 95,
+   "y": 506,
+   "belief_present": 95,
+   "fx": 95.0,
+   "fy": 506.0,
+   "in_tok": 1653,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "bb23c6_7AZ86aknay",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:20+00:00",
+ "seconds": 3.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   575.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Blurred movie poster with title text; blue button near bottom looks like target area.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 575,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1146,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blue button labelled GET TICKETS is sharp under gaze, centered near the red circle.",
+   "decision": "found",
+   "x": 206,
+   "y": 575,
+   "belief_present": 96,
+   "fx": 206.0,
+   "fy": 575.0,
+   "in_tok": 1146,
+   "out_tok": 63
+  }
+ ]
+}

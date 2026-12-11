@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "a76ed6_MNa9S7qYf0",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:53:09+00:00",
+ "seconds": 12.6,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   700.0,
+   380.0
+  ],
+  [
+   680.0,
+   470.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  700,
+  458
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on central photo and 'caring' text; no FULL COLOR label visible nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2186,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Team banner; no FULL COLOR label visible; blurred periphery elsewhere.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 2240,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Automotive/Marine nav; 'caring in FULL COLOR' text partly visible near right bottom.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 380.0,
+   "in_tok": 2284,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on 'caring in FULL COLOR' banner; label reads FULL COLOR in sharp view near center.",
+   "decision": "found",
+   "x": 700,
+   "y": 458,
+   "belief_present": 92,
+   "fx": 680.0,
+   "fy": 470.0,
+   "in_tok": 2334,
+   "out_tok": 71
+  }
+ ]
+}

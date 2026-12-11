@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "08d1eb_eIVxvgIzBd__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a68870",
+  "patience": 18,
+  "speed": 0.101,
+  "hasty": 0.228,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   900.0,
+   330.0
+  ],
+  [
+   900.0,
+   455.0
+  ],
+  [
+   470.0,
+   455.0
+  ],
+  [
+   600.0,
+   510.0
+  ],
+  [
+   500.0,
+   330.0
+  ],
+  [
+   620.0,
+   240.0
+  ],
+  [
+   611.0,
+   110.0
+  ],
+  [
+   900.0,
+   150.0
+  ],
+  [
+   1020.0,
+   175.0
+  ],
+  [
+   1000.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:36:25+00:00",
+ "seconds": 24.3,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   829.5,
+   339.3
+  ],
+  [
+   876.4,
+   456.7
+  ],
+  [
+   436.7,
+   388.5
+  ],
+  [
+   577.4,
+   504.8
+  ],
+  [
+   467.2,
+   311.6
+  ],
+  [
+   611.5,
+   230.4
+  ],
+  [
+   586.8,
+   96.9
+  ],
+  [
+   886.5,
+   175.6
+  ],
+  [
+   999.7,
+   175.9
+  ],
+  [
+   1002.0,
+   318.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1020,
+  319
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on grey horizontal band with white stripe; text too blurry to read here.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1973,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows grey band with blank white area; target text not readable yet, checking grey band elsewhere.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 455,
+   "belief_present": 50,
+   "fx": 829.5,
+   "fy": 339.3,
+   "in_tok": 2023,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on grey band near right end; label unreadable, other grey bands peripheral",
+   "decision": "fixate",
+   "x": 470,
+   "y": 455,
+   "belief_present": 45,
+   "fx": 876.4,
+   "fy": 456.7,
+   "in_tok": 2068,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on blue selected row text; no disconnect label visible; check other grey bands.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 510,
+   "belief_present": 60,
+   "fx": 436.7,
+   "fy": 388.5,
+   "in_tok": 2105,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on empty grey area below the bands; no readable label here yet.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 577.4,
+   "fy": 504.8,
+   "in_tok": 2144,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current gaze on grey band text 'Here's a Windows 8?' unreadable; other grey bands unchecked, top area blurry.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 240,
+   "belief_present": 55,
+   "fx": 467.2,
+   "fy": 311.6,
+   "in_tok": 2177,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on blue band; text blurred. Top blue band and bottom area unchecked; the target is likely on a grey band.",
+   "decision": "fixate",
+   "x": 611,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 611.5,
+   "fy": 230.4,
+   "in_tok": 2231,
+   "out_tok": 79
+  },
+  {
+   "observation": "Top blue band text read partially; no disconnect label seen; grey areas remain unchecked near top-right",
+   "decision": "fixate",
+   "x": 900,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 586.8,
+   "fy": 96.9,
+   "in_tok": 2281,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at top-right empty area; grey panel at right edge unchecked, blurry shapes only.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 175,
+   "belief_present": 45,
+   "fx": 886.5,
+   "fy": 175.6,
+   "in_tok": 2324,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at grey profile panel; the stranger card area is blurry, no disconnect label readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 999.7,
+   "fy": 175.9,
+   "in_tok": 2367,
+   "out_tok": 69
+  },
+  {
+   "observation": "Disconnect button is visible in orange outline near gaze, label readable and matches target.",
+   "decision": "found",
+   "x": 1020,
+   "y": 319,
+   "belief_present": 92,
+   "fx": 1002.0,
+   "fy": 318.7,
+   "in_tok": 2412,
+   "out_tok": 65
+  }
+ ]
+}

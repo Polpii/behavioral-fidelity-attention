@@ -1,0 +1,130 @@
+{
+ "agent": "C",
+ "task_id": "81627a_PjpBzTIlgY",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:46:27+00:00",
+ "seconds": 25.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   400.0,
+   640.0
+  ],
+  [
+   840.0,
+   640.0
+  ],
+  [
+   1080.0,
+   640.0
+  ],
+  [
+   120.0,
+   640.0
+  ],
+  [
+   600.0,
+   800.0
+  ],
+  [
+   1320.0,
+   640.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1320,
+  670
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue banner with hero image; nav bar row below at y~620-680 with items; target unclear.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2531,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar items blurred; Desktops sharp under gaze, not target. Next check nav item to the right.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 640.0,
+   "in_tok": 2588,
+   "out_tok": 69
+  },
+  {
+   "observation": "Monitors nav item sharp under gaze, not Electronics; other nav items blurred at edges.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 840.0,
+   "fy": 640.0,
+   "in_tok": 2633,
+   "out_tok": 67
+  },
+  {
+   "observation": "Servers & Storage sharp under gaze, not target; leftmost and rightmost nav items still blurred.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 640,
+   "belief_present": 55,
+   "fx": 1080.0,
+   "fy": 640.0,
+   "in_tok": 2676,
+   "out_tok": 74
+  },
+  {
+   "observation": "Laptops sharp under gaze, not Electronics; top header and lower content still blurred.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 800,
+   "belief_present": 55,
+   "fx": 120.0,
+   "fy": 640.0,
+   "in_tok": 2721,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at lower content; blurred product cards. Nav items checked except rightmost blurred item near x=1320.",
+   "decision": "fixate",
+   "x": 1320,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 800.0,
+   "in_tok": 2760,
+   "out_tok": 72
+  },
+  {
+   "observation": "Electronics label is sharp under gaze with red circle, matches target text.",
+   "decision": "found",
+   "x": 1320,
+   "y": 670,
+   "belief_present": 97,
+   "fx": 1320.0,
+   "fy": 640.0,
+   "in_tok": 2808,
+   "out_tok": 61
+  }
+ ]
+}

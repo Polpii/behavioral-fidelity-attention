@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "3eb8f9_LhFvLKu0tQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:16+00:00",
+ "seconds": 17.3,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   640.0,
+   180.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  603,
+  174
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Uniform Boots image; text is blurred, no LINKS label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2432,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze near ABOUT nav; blurred periphery, no LINKS label seen yet; nav bar right side unclear.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 2486,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on social icons; nav bar middle items blurred, LINKS label not yet seen.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 180.0,
+   "in_tok": 2538,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze near nav; LINKS label appears sharp at this location, grey nav bar visible.",
+   "decision": "found",
+   "x": 603,
+   "y": 174,
+   "belief_present": 92,
+   "fx": 640.0,
+   "fy": 180.0,
+   "in_tok": 2579,
+   "out_tok": 63
+  }
+ ]
+}

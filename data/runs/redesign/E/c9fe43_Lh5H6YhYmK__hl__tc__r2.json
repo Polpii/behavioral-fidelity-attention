@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "c9fe43_Lh5H6YhYmK__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4df59e",
+  "patience": 23,
+  "speed": 0.052,
+  "hasty": 0.181,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   512.0,
+   275.0
+  ],
+  [
+   380.0,
+   200.0
+  ],
+  [
+   600.0,
+   120.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   200.0,
+   375.0
+  ],
+  [
+   130.0,
+   393.0
+  ],
+  [
+   110.0,
+   318.0
+  ],
+  [
+   100.0,
+   430.0
+  ],
+  [
+   100.0,
+   507.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:38:04+00:00",
+ "seconds": 23.1,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   513.3,
+   272.4
+  ],
+  [
+   376.0,
+   211.4
+  ],
+  [
+   571.5,
+   96.4
+  ],
+  [
+   266.0,
+   413.7
+  ],
+  [
+   194.2,
+   387.0
+  ],
+  [
+   136.5,
+   400.9
+  ],
+  [
+   104.5,
+   306.1
+  ],
+  [
+   103.5,
+   431.4
+  ],
+  [
+   98.6,
+   504.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  96,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at centre; a grey dropdown-like element with partial text near top-centre, unreadable.",
+   "decision": "fixate",
+   "x": 512,
+   "y": 275,
+   "belief_present": 30,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1847,
+   "out_tok": 67
+  },
+  {
+   "observation": "Peripheral view shows dark UI with text near top-centre; target label not readable yet.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 513.3,
+   "fy": 272.4,
+   "in_tok": 1903,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows Barrel label and checkbox area; no Blender.exe text readable yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 376.0,
+   "fy": 211.4,
+   "in_tok": 1941,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows a dark slider-like bar at top; no Blender.exe text readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 571.5,
+   "fy": 96.4,
+   "in_tok": 1981,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows partial label 'exe' at left, likely Blender.exe; verifying nearby text.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 375,
+   "belief_present": 70,
+   "fx": 266.0,
+   "fy": 413.7,
+   "in_tok": 2023,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows list items with partial labels; a '.exe' entry near (125,393) looks like Blender.exe but is unclear.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 393,
+   "belief_present": 70,
+   "fx": 194.2,
+   "fy": 387.0,
+   "in_tok": 2068,
+   "out_tok": 78
+  },
+  {
+   "observation": "Highlighted blue top row in the list looks like a partial .exe label; needs closer check.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 318,
+   "belief_present": 70,
+   "fx": 136.5,
+   "fy": 400.9,
+   "in_tok": 2122,
+   "out_tok": 152
+  },
+  {
+   "observation": "List items near the gaze read rebelle 4, Photoshop, Painter; lower entries still unclear.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 430,
+   "belief_present": 50,
+   "fx": 104.5,
+   "fy": 306.1,
+   "in_tok": 2161,
+   "out_tok": 337
+  },
+  {
+   "observation": "Current gaze shows Illustrator.exe and FL64.exe; Blender.exe is near bottom-left, orange outlined, not yet read clearly.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 507,
+   "belief_present": 85,
+   "fx": 103.5,
+   "fy": 431.4,
+   "in_tok": 2205,
+   "out_tok": 85
+  },
+  {
+   "observation": "Blender.exe label is in orange outline at bottom-left, within the red circle, readable now.",
+   "decision": "found",
+   "x": 96,
+   "y": 506,
+   "belief_present": 97,
+   "fx": 98.6,
+   "fy": 504.6,
+   "in_tok": 2266,
+   "out_tok": 62
+  }
+ ]
+}

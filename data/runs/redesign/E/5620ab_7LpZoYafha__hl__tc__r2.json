@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_7LpZoYafha__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a03819",
+  "patience": 18,
+  "speed": -0.287,
+  "hasty": 0.343,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   120.0,
+   300.0
+  ],
+  [
+   120.0,
+   205.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   150.0,
+   48.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:44+00:00",
+ "seconds": 6.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   108.6,
+   286.1
+  ],
+  [
+   108.8,
+   205.1
+  ],
+  [
+   199.6,
+   109.4
+  ],
+  [
+   147.5,
+   54.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  147,
+  54
+ ],
+ "steps": [
+  {
+   "observation": "Center shows WiFi network text; peripheral list items like Radio, Usernames visible; target not yet seen",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1345,
+   "out_tok": 69
+  },
+  {
+   "observation": "Peripheral view shows list items; top item near y=200 reads 'on Popwifi Network', possibly target area",
+   "decision": "fixate",
+   "x": 120,
+   "y": 205,
+   "belief_present": 55,
+   "fx": 108.6,
+   "fy": 286.1,
+   "in_tok": 1403,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows Usage Stats item, sharp text reads Usage Stats, not target yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 108.8,
+   "fy": 205.1,
+   "in_tok": 1449,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-left shows orange button partly reading 'nect', likely Popwifi Connect; need closer look.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 48,
+   "belief_present": 60,
+   "fx": 199.6,
+   "fy": 109.4,
+   "in_tok": 1489,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange button at top reads 'Popwifi Connect' clearly now in sharp view.",
+   "decision": "found",
+   "x": 147,
+   "y": 54,
+   "belief_present": 95,
+   "fx": 147.5,
+   "fy": 54.4,
+   "in_tok": 1533,
+   "out_tok": 61
+  }
+ ]
+}

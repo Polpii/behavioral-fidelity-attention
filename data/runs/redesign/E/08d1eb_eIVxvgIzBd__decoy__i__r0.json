@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "08d1eb_eIVxvgIzBd__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   180.0,
+   130.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   729.0,
+   300.0
+  ],
+  [
+   900.0,
+   520.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   900.0,
+   640.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1020.0,
+   150.0
+  ],
+  [
+   1020.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:10+00:00",
+ "seconds": 26.1,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   332.0,
+   181.0
+  ],
+  [
+   190.0,
+   146.4
+  ],
+  [
+   729.5,
+   440.0
+  ],
+  [
+   713.0,
+   290.7
+  ],
+  [
+   877.2,
+   555.2
+  ],
+  [
+   625.7,
+   607.5
+  ],
+  [
+   414.0,
+   593.7
+  ],
+  [
+   944.0,
+   667.0
+  ],
+  [
+   1002.2,
+   420.8
+  ],
+  [
+   997.2,
+   110.6
+  ],
+  [
+   1054.6,
+   314.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1020,
+  318
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue and grey horizontal bands; center gaze shows only white and blue stripes, no text readable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1962,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows 'Gimmicky' chat entry; target is a small 'Disconnect' button, not seen yet here.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 332.0,
+   "fy": 181.0,
+   "in_tok": 2021,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current view shows avatar and chat entries; no Disconnect button visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 190.0,
+   "fy": 146.4,
+   "in_tok": 2071,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows grey bar with no readable text; no Disconnect button seen yet.",
+   "decision": "fixate",
+   "x": 729,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 729.5,
+   "fy": 440.0,
+   "in_tok": 2107,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows blue chat bar with 'Looks very niche' text; no Disconnect button visible.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 713.0,
+   "fy": 290.7,
+   "in_tok": 2146,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze over empty white area lower right; no button visible, peripheral bands only.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 877.2,
+   "fy": 555.2,
+   "in_tok": 2191,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze over empty white area; no Disconnect button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 625.7,
+   "fy": 607.5,
+   "in_tok": 2227,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze over empty lower-left white area; no button visible; unexplored top-right and bottom areas remain.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 414.0,
+   "fy": 593.7,
+   "in_tok": 2264,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom right; unexplored areas remain on right side and top right; no Disconnect seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 944.0,
+   "fy": 667.0,
+   "in_tok": 2309,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on empty right area; blurred grey smudges at top right and right side unexplored.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 1002.2,
+   "fy": 420.8,
+   "in_tok": 2356,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on grey avatar top right; no Disconnect text readable yet; bottom-left and middle unexplored.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 997.2,
+   "fy": 110.6,
+   "in_tok": 2396,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze now on grey Disconnect button region; text 'Disconnect' appears readable inside red circle at right.",
+   "decision": "found",
+   "x": 1020,
+   "y": 318,
+   "belief_present": 92,
+   "fx": 1054.6,
+   "fy": 314.1,
+   "in_tok": 2445,
+   "out_tok": 75
+  }
+ ]
+}

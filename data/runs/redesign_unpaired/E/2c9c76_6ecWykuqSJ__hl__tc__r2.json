@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "2c9c76_6ecWykuqSJ__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "12a222",
+  "patience": 27,
+  "speed": 0.114,
+  "hasty": 0.146,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   520.0
+  ],
+  [
+   652.0,
+   541.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:40+00:00",
+ "seconds": 5.4,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   660.0,
+   512.9
+  ],
+  [
+   651.0,
+   544.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  651,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Sharp area shows Google logo letters; no Settings label visible yet; peripheral view unclear.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1707,
+   "out_tok": 67
+  },
+  {
+   "observation": "Menu items visible; Settings label at lower right, inside current gaze circle, appears to match target.",
+   "decision": "fixate",
+   "x": 652,
+   "y": 541,
+   "belief_present": 70,
+   "fx": 660.0,
+   "fy": 512.9,
+   "in_tok": 1763,
+   "out_tok": 65
+  },
+  {
+   "observation": "Settings label with gear icon sits inside current gaze circle, matching target.",
+   "decision": "found",
+   "x": 651,
+   "y": 541,
+   "belief_present": 92,
+   "fx": 651.0,
+   "fy": 544.1,
+   "in_tok": 1804,
+   "out_tok": 56
+  }
+ ]
+}

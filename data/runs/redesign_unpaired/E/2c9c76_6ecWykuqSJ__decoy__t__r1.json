@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "2c9c76_6ecWykuqSJ__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   120.0
+  ],
+  [
+   400.0,
+   60.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   760.0,
+   330.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   700.0,
+   280.0
+  ],
+  [
+   660.0,
+   360.0
+  ],
+  [
+   640.0,
+   430.0
+  ],
+  [
+   640.0,
+   540.0
+  ],
+  [
+   650.0,
+   540.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:01:00+00:00",
+ "seconds": 20.1,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   217.9,
+   109.3
+  ],
+  [
+   399.9,
+   88.0
+  ],
+  [
+   683.9,
+   113.3
+  ],
+  [
+   760.7,
+   342.0
+  ],
+  [
+   697.0,
+   193.1
+  ],
+  [
+   713.3,
+   282.4
+  ],
+  [
+   666.2,
+   358.4
+  ],
+  [
+   637.3,
+   422.6
+  ],
+  [
+   641.5,
+   529.2
+  ],
+  [
+   648.4,
+   539.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  651,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google logo at centre; peripheral text unreadable; need to inspect other areas.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1688,
+   "out_tok": 65
+  },
+  {
+   "observation": "Browser address bar at top; search box area near top-left unreadable; target not yet seen.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 217.9,
+   "fy": 109.3,
+   "in_tok": 1742,
+   "out_tok": 62
+  },
+  {
+   "observation": "Address bar visible but text unreadable; no Settings label seen yet; check right side of page",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 399.9,
+   "fy": 88.0,
+   "in_tok": 1780,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows actions and favorites icons; no Settings label visible yet, checking elsewhere.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 683.9,
+   "fy": 113.3,
+   "in_tok": 1818,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right panel shows blurred list items below actions; text near gaze unreadable, Settings not seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 760.7,
+   "fy": 342.0,
+   "in_tok": 1862,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right panel list items blurred; lower items like Favorites unreadable; Settings not yet seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 280,
+   "belief_present": 50,
+   "fx": 697.0,
+   "fy": 193.1,
+   "in_tok": 1906,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right panel items Close all tabs, Hide tabs, Downloads visible; lower items still blurred",
+   "decision": "fixate",
+   "x": 660,
+   "y": 360,
+   "belief_present": 45,
+   "fx": 713.3,
+   "fy": 282.4,
+   "in_tok": 1948,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on Themes; right panel items still blurred below; Settings not yet seen.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 430,
+   "belief_present": 60,
+   "fx": 666.2,
+   "fy": 358.4,
+   "in_tok": 1991,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on Language/Tiles area; Settings label not seen; lower right items Remove and bottom icons still unread.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 637.3,
+   "fy": 422.6,
+   "in_tok": 2030,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze near Language; Settings label appears in red circle lower right, not yet read clearly.",
+   "decision": "fixate",
+   "x": 650,
+   "y": 540,
+   "belief_present": 70,
+   "fx": 641.5,
+   "fy": 529.2,
+   "in_tok": 2080,
+   "out_tok": 65
+  },
+  {
+   "observation": "Settings label appears in red circle at lower right; text is near gaze point and fairly legible.",
+   "decision": "found",
+   "x": 651,
+   "y": 541,
+   "belief_present": 92,
+   "fx": 648.4,
+   "fy": 539.7,
+   "in_tok": 2121,
+   "out_tok": 66
+  }
+ ]
+}

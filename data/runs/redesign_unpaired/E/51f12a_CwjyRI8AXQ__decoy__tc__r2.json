@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "51f12a_CwjyRI8AXQ__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a68870",
+  "patience": 18,
+  "speed": 0.101,
+  "hasty": 0.228,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   130.0
+  ],
+  [
+   206.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:18+00:00",
+ "seconds": 4.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   258.4,
+   124.7
+  ],
+  [
+   219.5,
+   182.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows grey background with blobs; no readable VIEW label yet; gaze at centre.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1345,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze near top; a VIEW-like label sits just below at lower-left of circle, readable faintly.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 175,
+   "belief_present": 60,
+   "fx": 258.4,
+   "fy": 124.7,
+   "in_tok": 1403,
+   "out_tok": 68
+  },
+  {
+   "observation": "VIEW label is sharp at gaze point on grey bar, matching target.",
+   "decision": "found",
+   "x": 200,
+   "y": 176,
+   "belief_present": 95,
+   "fx": 219.5,
+   "fy": 182.3,
+   "in_tok": 1447,
+   "out_tok": 56
+  }
+ ]
+}

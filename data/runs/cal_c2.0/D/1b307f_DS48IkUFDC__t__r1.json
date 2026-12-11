@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "1b307f_DS48IkUFDC",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:55:20+00:00",
+ "seconds": 6.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   160.0,
+   295.0
+  ],
+  [
+   290.0,
+   298.0
+  ],
+  [
+   277.0,
+   220.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  277,
+  220
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark UI; bright button-like shapes near top at y~295, one labelled text unreadable",
+   "decision": "fixate",
+   "x": 160,
+   "y": 295,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1234,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gray slider bar at center with red crosshair; blurred text around, no readable calibrate label yet",
+   "decision": "fixate",
+   "x": 290,
+   "y": 298,
+   "belief_present": 45,
+   "fx": 160.0,
+   "fy": 295.0,
+   "in_tok": 1290,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Test button; the Calibrate label near top right is blurred, needs fixation",
+   "decision": "fixate",
+   "x": 277,
+   "y": 220,
+   "belief_present": 60,
+   "fx": 290.0,
+   "fy": 298.0,
+   "in_tok": 1332,
+   "out_tok": 68
+  },
+  {
+   "observation": "Calibrate button is inside red circle at gaze point, clearly readable now.",
+   "decision": "found",
+   "x": 277,
+   "y": 220,
+   "belief_present": 97,
+   "fx": 277.0,
+   "fy": 220.0,
+   "in_tok": 1371,
+   "out_tok": 57
+  }
+ ]
+}

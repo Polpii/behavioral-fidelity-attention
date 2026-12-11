@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "8daca7_1_asfWMGA7",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:49:19+00:00",
+ "seconds": 7.8,
+ "W": 1184,
+ "H": 667,
+ "fixations": [
+  [
+   592.0,
+   333.5
+  ],
+  [
+   480.0,
+   318.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  480,
+  318
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grid of components; label near gaze reads Capacitor-like at left tile, check top-left card label",
+   "decision": "fixate",
+   "x": 480,
+   "y": 318,
+   "belief_present": 60,
+   "fx": 592.0,
+   "fy": 333.5,
+   "in_tok": 1847,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows label reading Capacitor on the tile with capacitor symbol; seems matched.",
+   "decision": "found",
+   "x": 480,
+   "y": 318,
+   "belief_present": 92,
+   "fx": 480.0,
+   "fy": 318.0,
+   "in_tok": 1904,
+   "out_tok": 65
+  }
+ ]
+}

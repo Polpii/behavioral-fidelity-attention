@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:09:27+00:00",
+ "seconds": 8.3,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   300.0,
+   380.0
+  ],
+  [
+   340.0,
+   423.0
+  ],
+  [
+   430.0,
+   300.0
+  ],
+  [
+   440.0,
+   225.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  437,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with dropdown-like element near center; target is a small 80% dropdown, not clearly seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1297,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blurred UI; dropdown-like boxes near center-left; target 80% dropdown not yet seen clearly.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 423,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 380.0,
+   "in_tok": 1358,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current fovea shows a plus-button and dropdown edge; no 80% zoom box seen yet.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 340.0,
+   "fy": 423.0,
+   "in_tok": 1406,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fovea shows empty blurred area; the 80% box likely sits near the top-right dropdown",
+   "decision": "fixate",
+   "x": 440,
+   "y": 225,
+   "belief_present": 60,
+   "fx": 430.0,
+   "fy": 300.0,
+   "in_tok": 1449,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near top-right dropdown; red circle shows 80% box just below 20% box.",
+   "decision": "found",
+   "x": 437,
+   "y": 225,
+   "belief_present": 92,
+   "fx": 440.0,
+   "fy": 225.0,
+   "in_tok": 1491,
+   "out_tok": 61
+  }
+ ]
+}

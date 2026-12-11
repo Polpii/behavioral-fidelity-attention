@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de66b5",
+  "patience": 15,
+  "speed": -0.15,
+  "hasty": 0.153,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   215.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   240.0,
+   510.0
+  ],
+  [
+   240.0,
+   555.0
+  ],
+  [
+   240.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:46+00:00",
+ "seconds": 9.2,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   192.2,
+   198.2
+  ],
+  [
+   226.8,
+   403.2
+  ],
+  [
+   244.3,
+   491.5
+  ],
+  [
+   240.3,
+   561.3
+  ],
+  [
+   242.8,
+   621.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  242,
+  621
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text lines visible; sharp text reads 'Windows start' and 'Code' near centre, no Language yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 215,
+   "belief_present": 50,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1414,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp text shows 'play sound' and 'show clock in' but no Language; lower list unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 192.2,
+   "fy": 198.2,
+   "in_tok": 1476,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp text reads 'Code line' near centre; no Language yet. Lower list unexplored.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 510,
+   "belief_present": 60,
+   "fx": 226.8,
+   "fy": 403.2,
+   "in_tok": 1520,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current sharp text reads 'ge by' near centre; no Language yet. Lower list unexplored.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 555,
+   "belief_present": 55,
+   "fx": 244.3,
+   "fy": 491.5,
+   "in_tok": 1562,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current sharp text reads 'on Top' near centre; lower list below still unexplored.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 240.3,
+   "fy": 561.3,
+   "in_tok": 1605,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp text near gaze reads 'guage' at bottom, likely 'Language' label on white background.",
+   "decision": "found",
+   "x": 242,
+   "y": 621,
+   "belief_present": 90,
+   "fx": 242.8,
+   "fy": 621.4,
+   "in_tok": 1643,
+   "out_tok": 65
+  }
+ ]
+}

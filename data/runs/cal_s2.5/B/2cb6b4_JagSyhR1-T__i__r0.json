@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "2cb6b4_JagSyhR1-T",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:03+00:00",
+ "seconds": 28.4,
+ "W": 1069,
+ "H": 666,
+ "fixations": [
+  [
+   534.5,
+   333.0
+  ],
+  [
+   640.0,
+   270.0
+  ],
+  [
+   545.0,
+   92.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  545,
+  91
+ ],
+ "steps": [
+  {
+   "observation": "Blurred phone screen with Add clause and rows; no close X visible near gaze.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 270,
+   "belief_present": 40,
+   "fx": 534.5,
+   "fy": 333.0,
+   "in_tok": 1701,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred screen with a red circle around a plus icon; no clear Close target yet.",
+   "decision": "fixate",
+   "x": 545,
+   "y": 92,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 270.0,
+   "in_tok": 1701,
+   "out_tok": 61
+  },
+  {
+   "observation": "Close button with X icon visible under gaze, matches target text.",
+   "decision": "found",
+   "x": 545,
+   "y": 91,
+   "belief_present": 92,
+   "fx": 545.0,
+   "fy": 92.0,
+   "in_tok": 1701,
+   "out_tok": 51
+  }
+ ]
+}

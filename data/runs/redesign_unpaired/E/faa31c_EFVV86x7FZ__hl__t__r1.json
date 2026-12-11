@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   1040.0,
+   140.0
+  ],
+  [
+   1020.0,
+   177.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:59:50+00:00",
+ "seconds": 8.2,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   1101.7,
+   204.7
+  ],
+  [
+   1047.1,
+   164.7
+  ],
+  [
+   1022.4,
+   177.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  977,
+  177
+ ],
+ "steps": [
+  {
+   "observation": "Central dielectric diagram visible; no legible '5' nearby, periphery blurred. Need to scan other areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1943,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at top-right unit controls; no legible '5' visible yet; check the dropdown area nearby.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 140,
+   "belief_present": 55,
+   "fx": 1101.7,
+   "fy": 204.7,
+   "in_tok": 2005,
+   "out_tok": 70
+  },
+  {
+   "observation": "Input fields at top-right show 105, a highlighted field with cursor, and 1.5; the target '5' is unclear.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 177,
+   "belief_present": 50,
+   "fx": 1047.1,
+   "fy": 164.7,
+   "in_tok": 2051,
+   "out_tok": 74
+  },
+  {
+   "observation": "Highlighted field at gaze shows '5' with cursor, appears to be the target.",
+   "decision": "found",
+   "x": 977,
+   "y": 177,
+   "belief_present": 90,
+   "fx": 1022.4,
+   "fy": 177.0,
+   "in_tok": 2101,
+   "out_tok": 59
+  }
+ ]
+}

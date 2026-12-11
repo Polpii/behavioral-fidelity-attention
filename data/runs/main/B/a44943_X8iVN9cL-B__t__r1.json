@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "a44943_X8iVN9cL-B",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:44+00:00",
+ "seconds": 13.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   1000.0,
+   140.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  140
+ ],
+ "steps": [
+  {
+   "observation": "Blurred streaming page; large hero image and dark banner visible, no readable target yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2462,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred hero banner with Good Omens heading at top; cannot read tile labels yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 140,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 250.0,
+   "in_tok": 2463,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze near AMAZON ORIGINAL Good Omens banner text, label visible in red circle.",
+   "decision": "found",
+   "x": 1000,
+   "y": 140,
+   "belief_present": 95,
+   "fx": 1000.0,
+   "fy": 140.0,
+   "in_tok": 2463,
+   "out_tok": 67
+  }
+ ]
+}

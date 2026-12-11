@@ -1,0 +1,460 @@
+{
+ "agent": "B",
+ "task_id": "dde134_9i1qT68Ppm",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:40:15+00:00",
+ "seconds": 142.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   470.0,
+   690.0
+  ],
+  [
+   1200.0,
+   400.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1215.0,
+   690.0
+  ],
+  [
+   1000.0,
+   690.0
+  ],
+  [
+   1215.0,
+   690.0
+  ],
+  [
+   340.0,
+   690.0
+  ],
+  [
+   600.0,
+   690.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1000.0,
+   680.0
+  ],
+  [
+   1215.0,
+   688.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1200.0,
+   800.0
+  ],
+  [
+   1215.0,
+   690.0
+  ],
+  [
+   1100.0,
+   680.0
+  ],
+  [
+   1150.0,
+   690.0
+  ],
+  [
+   1150.0,
+   690.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   1180.0,
+   260.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   220.0,
+   690.0
+  ],
+  [
+   700.0,
+   690.0
+  ],
+  [
+   350.0,
+   690.0
+  ],
+  [
+   225.0,
+   690.0
+  ],
+  [
+   600.0,
+   690.0
+  ],
+  [
+   300.0,
+   690.0
+  ],
+  [
+   470.0,
+   690.0
+  ],
+  [
+   1090.0,
+   690.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1133,
+  690
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with image cards and text; no readable target yet, only blurry shapes.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 690,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2454,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp text at gaze reads 9 Tips for Meditating; not target. Blurred headers elsewhere.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 470.0,
+   "fy": 690.0,
+   "in_tok": 2454,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred page with cards and thumbnails; no readable label near gaze point.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 1200.0,
+   "fy": 400.0,
+   "in_tok": 2455,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred cards; rightmost card text near top-right reads possibly Coronavirus headline; need to check.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2455,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on card titled Coronavirus Outbreak: Daily Updates; not the target label.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 1215.0,
+   "fy": 690.0,
+   "in_tok": 2455,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp text reads Cottagecore article; target Coronavirus 2021 likely at right card title.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 690,
+   "belief_present": 70,
+   "fx": 1000.0,
+   "fy": 690.0,
+   "in_tok": 2455,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Coronavirus Outbreak: Daily Updates card; target text not matching exactly",
+   "decision": "fixate",
+   "x": 340,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 1215.0,
+   "fy": 690.0,
+   "in_tok": 2455,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp text near gaze reads 'Vaccination' and 'Overdrive', not Coronavirus 2021; blurred elsewhere.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 340.0,
+   "fy": 690.0,
+   "in_tok": 2454,
+   "out_tok": 82
+  },
+  {
+   "observation": "Sharp text near gaze reads Is Dark Mode Better for Your Eyes; no Coronavirus label.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 690.0,
+   "in_tok": 2454,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred layout of cards and headings; no readable target label near gaze yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 680,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 420.0,
+   "in_tok": 2455,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp text here reads Cottagecore article; target Coronavirus 2021 likely at right card, blurred.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 688,
+   "belief_present": 70,
+   "fx": 1000.0,
+   "fy": 680.0,
+   "in_tok": 2455,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on card titled 'Coronavirus Outbreak: Daily Updates'; text is sharp, not 'Coronavirus 2021'.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 1215.0,
+   "fy": 688.0,
+   "in_tok": 2455,
+   "out_tok": 85
+  },
+  {
+   "observation": "Blurred page with image cards; no readable text near gaze; target not yet seen.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 420.0,
+   "in_tok": 2455,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred card near bottom-right reads possibly Coronavirus Outbreak Daily Updates; need closer look.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 800.0,
+   "in_tok": 2455,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Coronavirus Outbreak card; target text not matching exactly, check neighbors.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 680,
+   "belief_present": 35,
+   "fx": 1215.0,
+   "fy": 690.0,
+   "in_tok": 2455,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze near 'Coronavirus Updates' card; text reads 'Coronavirus Updates', not 'Coronavirus 2021' clearly.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 680.0,
+   "in_tok": 2455,
+   "out_tok": 86
+  },
+  {
+   "observation": "Gaze on card reading Coronavirus Outbreak Daily Updates; target text not clearly confirmed yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 1150.0,
+   "fy": 690.0,
+   "in_tok": 2455,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on 'Coronavirus Outbreak: Daily Updates' card; text is not 'Coronavirus 2021'.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 25,
+   "fx": 1150.0,
+   "fy": 690.0,
+   "in_tok": 2455,
+   "out_tok": 79
+  },
+  {
+   "observation": "Blurred cards row; gaze on teal card with red circle, no readable target text here.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 260.0,
+   "in_tok": 2455,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows Women's Wellness card; no Coronavirus 2021 label visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1180.0,
+   "fy": 260.0,
+   "in_tok": 2455,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred page; sharp area shows meditation article card, not target text.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 690,
+   "belief_present": 55,
+   "fx": 400.0,
+   "fy": 560.0,
+   "in_tok": 2454,
+   "out_tok": 56
+  },
+  {
+   "observation": "Sharp text here reads 'How Long Does Immunity from COVID-19 Vaccination Last?' not target; blurred elsewhere.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 220.0,
+   "fy": 690.0,
+   "in_tok": 2454,
+   "out_tok": 81
+  },
+  {
+   "observation": "Sharp text reads Is Dark Mode Better for Your Eyes; not the target.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 690.0,
+   "in_tok": 2454,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp text near gaze reads 'You're an Overthinker'; target not visible here; the top-left card text is blurred.",
+   "decision": "fixate",
+   "x": 225,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 350.0,
+   "fy": 690.0,
+   "in_tok": 2454,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp text here reads 'How Long Does Immunity from COVID-19 Vaccination', not the target.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 225.0,
+   "fy": 690.0,
+   "in_tok": 2454,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred article cards; sharp text reads Dark Mode Better Eyes, not target.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 690.0,
+   "in_tok": 2454,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp text here reads 'Does Immunity After COVID-19 Vaccination', not the target; other cards blurred.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 690.0,
+   "in_tok": 2454,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp text here reads '9 Tips for Meditating'; target not visible, blurred cards elsewhere.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 690.0,
+   "in_tok": 2454,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp text near gaze reads 'Coronavirus Updates' with 'Coronavirus Outbreak' partly visible; target label likely here.",
+   "decision": "found",
+   "x": 1133,
+   "y": 690,
+   "belief_present": 90,
+   "fx": 1090.0,
+   "fy": 690.0,
+   "in_tok": 2455,
+   "out_tok": 87
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "agent": "E",
+ "task_id": "51f12a_CwjyRI8AXQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   350.0,
+   120.0
+  ],
+  [
+   330.0,
+   40.0
+  ],
+  [
+   360.0,
+   130.0
+  ],
+  [
+   359.0,
+   131.0
+  ],
+  [
+   380.0,
+   125.0
+  ],
+  [
+   300.0,
+   260.0
+  ],
+  [
+   300.0,
+   450.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   388.0,
+   658.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   80.0,
+   300.0
+  ],
+  [
+   60.0,
+   560.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   60.0,
+   60.0
+  ],
+  [
+   300.0,
+   230.0
+  ],
+  [
+   380.0,
+   230.0
+  ],
+  [
+   380.0,
+   330.0
+  ],
+  [
+   380.0,
+   560.0
+  ],
+  [
+   390.0,
+   600.0
+  ],
+  [
+   380.0,
+   690.0
+  ],
+  [
+   373.0,
+   660.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   100.0,
+   470.0
+  ],
+  [
+   30.0,
+   620.0
+  ],
+  [
+   30.0,
+   680.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:41+00:00",
+ "seconds": 37.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   309.4,
+   158.7
+  ],
+  [
+   338.8,
+   47.1
+  ],
+  [
+   359.8,
+   131.6
+  ],
+  [
+   359.3,
+   131.1
+  ],
+  [
+   380.0,
+   123.9
+  ],
+  [
+   272.6,
+   284.4
+  ],
+  [
+   318.3,
+   510.4
+  ],
+  [
+   298.4,
+   605.2
+  ],
+  [
+   388.9,
+   666.3
+  ],
+  [
+   207.5,
+   474.5
+  ],
+  [
+   46.6,
+   293.0
+  ],
+  [
+   8.4,
+   585.7
+  ],
+  [
+   9.0,
+   417.3
+  ],
+  [
+   51.1,
+   178.4
+  ],
+  [
+   51.2,
+   51.4
+  ],
+  [
+   236.2,
+   262.8
+  ],
+  [
+   397.7,
+   214.4
+  ],
+  [
+   363.9,
+   349.3
+  ],
+  [
+   363.5,
+   532.9
+  ],
+  [
+   396.6,
+   597.7
+  ],
+  [
+   373.3,
+   695.0
+  ],
+  [
+   383.4,
+   656.8
+  ],
+  [
+   339.6,
+   392.7
+  ],
+  [
+   74.8,
+   441.4
+  ],
+  [
+   55.8,
+   578.2
+  ],
+  [
+   28.0,
+   672.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  28,
+  672
+ ],
+ "steps": [
+  {
+   "observation": "Central area is dark and empty; peripheral textured bands at top and bottom, no readable text yet.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1339,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation shows a bright horizontal band with a faint line; no readable VIEW text yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 309.4,
+   "fy": 158.7,
+   "in_tok": 1394,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top bar shows red plus icon and overflow menu; no VIEW text readable here.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 338.8,
+   "fy": 47.1,
+   "in_tok": 1436,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows a folder icon at right; no readable VIEW label yet, check nearby text.",
+   "decision": "fixate",
+   "x": 359,
+   "y": 131,
+   "belief_present": 50,
+   "fx": 359.8,
+   "fy": 131.6,
+   "in_tok": 1474,
+   "out_tok": 66
+  },
+  {
+   "observation": "Folder icon at right; label beside it not yet readable, check nearby text.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 359.3,
+   "fy": 131.1,
+   "in_tok": 1516,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on folder icon area at right; the red-circled region shows icon but no readable VIEW label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 380.0,
+   "fy": 123.9,
+   "in_tok": 1550,
+   "out_tok": 69
+  },
+  {
+   "observation": "Central area empty dark; top-right icon area checked; remaining unexplored regions lower screen, no VIEW text seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 272.6,
+   "fy": 284.4,
+   "in_tok": 1595,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze shows dark empty area; bottom-right has green-tinted blur, unexplored regions remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 318.3,
+   "fy": 510.4,
+   "in_tok": 1647,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows FILL AND SIGN button; a green-tinted icon at right edge, no VIEW text readable yet.",
+   "decision": "fixate",
+   "x": 388,
+   "y": 658,
+   "belief_present": 35,
+   "fx": 298.4,
+   "fy": 605.2,
+   "in_tok": 1693,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on FILL AND SIGN button; no VIEW label visible yet, unexplored areas remain elsewhere.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 388.9,
+   "fy": 666.3,
+   "in_tok": 1745,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze on central dark area; no VIEW label visible; unexplored regions remain at left and top-left edges.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 207.5,
+   "fy": 474.5,
+   "in_tok": 1796,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows dark empty area at left; unexplored regions remain at top-left and lower-left edges.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 46.6,
+   "fy": 293.0,
+   "in_tok": 1843,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower-left; unexplored regions remain, notably the left-middle and top-left areas; no VIEW label seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 8.4,
+   "fy": 585.7,
+   "in_tok": 1888,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at left edge; unexplored areas remain at left-middle and top-left; no VIEW label seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 9.0,
+   "fy": 417.3,
+   "in_tok": 1942,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze at top-left red circle; no VIEW label readable; unexplored top-left and mid-screen remain.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 51.1,
+   "fy": 178.4,
+   "in_tok": 1990,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top-left; no VIEW label readable; unexplored regions remain at top-right and lower-middle areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 51.2,
+   "fy": 51.4,
+   "in_tok": 2038,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at center; many regions checked, no VIEW label seen; unexplored areas remain at right-middle.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 236.2,
+   "fy": 262.8,
+   "in_tok": 2087,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many regions checked, no VIEW label seen; right-middle area near gaze still unexplored.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 397.7,
+   "fy": 214.4,
+   "in_tok": 2133,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right-middle area near gaze checked; many regions seen, no VIEW label; unexplored right-lower area remains.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 363.9,
+   "fy": 349.3,
+   "in_tok": 2174,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at lower-right; many regions checked, no VIEW label seen; right-lower area near button unexplored.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 363.5,
+   "fy": 532.9,
+   "in_tok": 2222,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at lower-right; many regions checked, no VIEW label seen; right-lower corner near button unexplored.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 396.6,
+   "fy": 597.7,
+   "in_tok": 2269,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom-right near FILL AND SIGN; the VIEW label not yet seen; remaining unexplored areas are mid-right and bottom edge.",
+   "decision": "fixate",
+   "x": 373,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 373.3,
+   "fy": 695.0,
+   "in_tok": 2317,
+   "out_tok": 88
+  },
+  {
+   "observation": "Gaze at bottom-right near FILL AND SIGN; VIEW label not seen; mid-right and bottom edge unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 383.4,
+   "fy": 656.8,
+   "in_tok": 2381,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on dark mid-right area; no VIEW label visible; remaining unexplored areas are sparse, bottom-left and mid-left edges.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 339.6,
+   "fy": 392.7,
+   "in_tok": 2436,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze on dark left-middle area; no VIEW label visible; bottom-left and mid-left edges unexplored.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 74.8,
+   "fy": 441.4,
+   "in_tok": 2495,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-left and mid-left edges unexplored; gaze at lower-left area, no VIEW label seen yet.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 680,
+   "belief_present": 35,
+   "fx": 55.8,
+   "fy": 578.2,
+   "in_tok": 2544,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at bottom-left; most regions checked, no VIEW label seen; remaining unexplored areas are sparse.",
+   "decision": "absent",
+   "x": 28,
+   "y": 672,
+   "belief_present": 15,
+   "fx": 28.0,
+   "fy": 672.0,
+   "in_tok": 2593,
+   "out_tok": 73
+  }
+ ]
+}

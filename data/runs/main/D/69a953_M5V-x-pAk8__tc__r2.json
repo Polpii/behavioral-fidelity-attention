@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "69a953_M5V-x-pAk8",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:43:36+00:00",
+ "seconds": 5.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   206.0,
+   70.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  70
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows Argon and Barium text; no Choose Ringtone yet, check upper area.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1243,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp view shows 02bd2Alarm and None; no Choose Ringtone here; title area blurred above.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 70,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1299,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows title area; text reads 'Choose Ringtone' at top, matching target.",
+   "decision": "found",
+   "x": 206,
+   "y": 70,
+   "belief_present": 95,
+   "fx": 206.0,
+   "fy": 70.0,
+   "in_tok": 1346,
+   "out_tok": 63
+  }
+ ]
+}

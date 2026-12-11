@@ -1,0 +1,526 @@
+{
+ "agent": "E",
+ "task_id": "d0bb76_2WBAQ0IekJ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a7080",
+  "patience": 10,
+  "speed": -0.103,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   700.0,
+   60.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   470.0,
+   410.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   560.0,
+   125.0
+  ],
+  [
+   330.0,
+   120.0
+  ],
+  [
+   180.0,
+   125.0
+  ],
+  [
+   880.0,
+   125.0
+  ],
+  [
+   760.0,
+   300.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   790.0,
+   390.0
+  ],
+  [
+   120.0,
+   330.0
+  ],
+  [
+   120.0,
+   230.0
+  ],
+  [
+   180.0,
+   200.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   120.0,
+   600.0
+  ],
+  [
+   430.0,
+   600.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1150.0,
+   600.0
+  ],
+  [
+   1250.0,
+   620.0
+  ],
+  [
+   1270.0,
+   300.0
+  ],
+  [
+   1270.0,
+   400.0
+  ],
+  [
+   1100.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:41:07+00:00",
+ "seconds": 52.6,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   704.9,
+   99.6
+  ],
+  [
+   668.2,
+   250.9
+  ],
+  [
+   465.6,
+   385.8
+  ],
+  [
+   319.5,
+   508.1
+  ],
+  [
+   660.1,
+   117.6
+  ],
+  [
+   564.0,
+   125.3
+  ],
+  [
+   324.9,
+   150.2
+  ],
+  [
+   207.6,
+   117.4
+  ],
+  [
+   952.0,
+   151.7
+  ],
+  [
+   803.3,
+   306.8
+  ],
+  [
+   997.3,
+   269.0
+  ],
+  [
+   813.1,
+   383.2
+  ],
+  [
+   155.0,
+   355.9
+  ],
+  [
+   136.1,
+   238.1
+  ],
+  [
+   167.2,
+   199.2
+  ],
+  [
+   1100.1,
+   396.9
+  ],
+  [
+   310.5,
+   597.7
+  ],
+  [
+   147.3,
+   589.1
+  ],
+  [
+   345.9,
+   630.6
+  ],
+  [
+   933.0,
+   560.8
+  ],
+  [
+   1159.2,
+   570.9
+  ],
+  [
+   1239.0,
+   624.6
+  ],
+  [
+   1231.5,
+   273.5
+  ],
+  [
+   1270.4,
+   393.0
+  ],
+  [
+   1080.3,
+   591.4
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1080,
+  591
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred labels; blue band at top, no clear Running label yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 2051,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top toolbar shows Buildin Functions tab; no Running label visible yet, blurred menu items below.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 704.9,
+   "fy": 99.6,
+   "in_tok": 2100,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Enable, Wheel, WheelClick, Stay items; no Running label seen yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 410,
+   "belief_present": 40,
+   "fx": 668.2,
+   "fy": 250.9,
+   "in_tok": 2145,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows Wheel, Page, Scroll Up labels; no Running label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 465.6,
+   "fy": 385.8,
+   "in_tok": 2189,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows Wheel, VirtualDesk labels; no Running label seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 319.5,
+   "fy": 508.1,
+   "in_tok": 2230,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top tabs visible; blue band across top edge, but no Running label seen; left tab area blurred",
+   "decision": "fixate",
+   "x": 560,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 660.1,
+   "fy": 117.6,
+   "in_tok": 2269,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Key Mapping tab; blurred tabs to left, 'Running' not seen yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 564.0,
+   "fy": 125.3,
+   "in_tok": 2310,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Phrase Replace tab; left tabs blurred, Running not seen yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 125,
+   "belief_present": 60,
+   "fx": 324.9,
+   "fy": 150.2,
+   "in_tok": 2353,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Copy-Search tab; no Running label visible; right side tabs still unchecked",
+   "decision": "fixate",
+   "x": 880,
+   "y": 125,
+   "belief_present": 45,
+   "fx": 207.6,
+   "fy": 117.4,
+   "in_tok": 2394,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right side area is blank white with blurred blue band; no Running label visible here.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 952.0,
+   "fy": 151.7,
+   "in_tok": 2435,
+   "out_tok": 58
+  },
+  {
+   "observation": "Dropdown open showing Volume, None, Media, Tab; no Running label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 803.3,
+   "fy": 306.8,
+   "in_tok": 2469,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dropdown shows Volume, None, Media, Tab, Window; no Running label seen yet.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 390,
+   "belief_present": 40,
+   "fx": 997.3,
+   "fy": 269.0,
+   "in_tok": 2509,
+   "out_tok": 66
+  },
+  {
+   "observation": "Dropdown items visible; blue-highlighted areas on left and right but no Running label seen yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 813.1,
+   "fy": 383.2,
+   "in_tok": 2551,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows Page Down/Up cell; the blue-highlighted cell at top-left is unexamined.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 155.0,
+   "fy": 355.9,
+   "in_tok": 2592,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-left blue cell shows Volume and VolumeMute; no Running label seen yet, still unexamined regions remain.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 136.1,
+   "fy": 238.1,
+   "in_tok": 2637,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top-left blue cell only shows Volume and VolumeMute; Running not seen, unexplored regions remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 25,
+   "fx": 167.2,
+   "fy": 199.2,
+   "in_tok": 2687,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current view shows dropdown and right panel; no Running label seen; blue band across top, unexplored bottom-left and bottom areas remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1100.1,
+   "fy": 396.9,
+   "in_tok": 2735,
+   "out_tok": 84
+  },
+  {
+   "observation": "Bottom-left and bottom-center areas remain unexamined; no Running label seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 310.5,
+   "fy": 597.7,
+   "in_tok": 2790,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-left area is blurred; no Running label visible near current gaze yet.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 147.3,
+   "fy": 589.1,
+   "in_tok": 2830,
+   "out_tok": 60
+  },
+  {
+   "observation": "Bottom-right area and far-right blue regions remain unexamined; no Running label seen after 19 fixations.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 345.9,
+   "fy": 630.6,
+   "in_tok": 2866,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze area is blank white; no Running label visible; far-right blue regions unexamined",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 933.0,
+   "fy": 560.8,
+   "in_tok": 2912,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-right area is blank white; far-right blue regions unexamined, no Running label seen.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 1159.2,
+   "fy": 570.9,
+   "in_tok": 2952,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-right corner is blurred; far-right blue region still unchecked, no Running label seen yet.",
+   "decision": "fixate",
+   "x": 1270,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1239.0,
+   "fy": 624.6,
+   "in_tok": 2994,
+   "out_tok": 69
+  },
+  {
+   "observation": "Far-right blue region near red circle inspected; no Running label seen; top-right area unexamined",
+   "decision": "fixate",
+   "x": 1270,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 1231.5,
+   "fy": 273.5,
+   "in_tok": 3039,
+   "out_tok": 65
+  },
+  {
+   "observation": "Far-right region inspected, no Running label; remaining unexplored areas are sparse, target not seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1270.4,
+   "fy": 393.0,
+   "in_tok": 3080,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-center and right blank areas explored; no Running label seen; few regions remain unchecked.",
+   "decision": "absent",
+   "x": 1080,
+   "y": 591,
+   "belief_present": 15,
+   "fx": 1080.3,
+   "fy": 591.4,
+   "in_tok": 3126,
+   "out_tok": 66
+  }
+ ]
+}

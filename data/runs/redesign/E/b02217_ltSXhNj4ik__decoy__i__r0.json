@@ -1,0 +1,336 @@
+{
+ "agent": "E",
+ "task_id": "b02217_ltSXhNj4ik__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   590.0,
+   450.0
+  ],
+  [
+   560.0,
+   520.0
+  ],
+  [
+   575.0,
+   600.0
+  ],
+  [
+   600.0,
+   690.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   900.0,
+   780.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   1085.0,
+   700.0
+  ],
+  [
+   1090.0,
+   700.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   250.0,
+   560.0
+  ],
+  [
+   270.0,
+   605.0
+  ],
+  [
+   180.0,
+   620.0
+  ],
+  [
+   130.0,
+   522.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:17:20+00:00",
+ "seconds": 45.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   590.5,
+   452.5
+  ],
+  [
+   576.5,
+   525.1
+  ],
+  [
+   570.4,
+   601.1
+  ],
+  [
+   575.2,
+   690.7
+  ],
+  [
+   326.7,
+   803.9
+  ],
+  [
+   826.0,
+   780.8
+  ],
+  [
+   964.5,
+   805.0
+  ],
+  [
+   1102.3,
+   720.0
+  ],
+  [
+   1091.3,
+   703.5
+  ],
+  [
+   110.3,
+   177.2
+  ],
+  [
+   1062.3,
+   243.8
+  ],
+  [
+   366.9,
+   635.4
+  ],
+  [
+   263.8,
+   591.0
+  ],
+  [
+   174.6,
+   614.9
+  ],
+  [
+   139.1,
+   516.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  139,
+  527
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a red promotional card near center; no clear target yet.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2342,
+   "out_tok": 59
+  },
+  {
+   "observation": "Red promotional card in center; the sharp view shows no Learn More button yet",
+   "decision": "fixate",
+   "x": 560,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 590.5,
+   "fy": 452.5,
+   "in_tok": 2390,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows small red card text; no Learn More button visible nearby; check lower area.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 576.5,
+   "fy": 525.1,
+   "in_tok": 2424,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp view shows Offer Manager button, not Learn More; scanning lower area next.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 570.4,
+   "fy": 601.1,
+   "in_tok": 2461,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows testimonial text, no Learn More button; scanning other areas next.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 50,
+   "fx": 575.2,
+   "fy": 690.7,
+   "in_tok": 2500,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows testimonial photo and quote; no Learn More button here.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 780,
+   "belief_present": 55,
+   "fx": 326.7,
+   "fy": 803.9,
+   "in_tok": 2538,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current sharp view shows Italian Village logo in testimonial area; no Learn More button here",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 826.0,
+   "fy": 780.8,
+   "in_tok": 2573,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on restaurant logos cluster; no Learn More button seen yet, right side unchecked.",
+   "decision": "fixate",
+   "x": 1085,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 964.5,
+   "fy": 805.0,
+   "in_tok": 2612,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on logo cluster; circled logo at right is red, not Learn More button.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1102.3,
+   "fy": 720.0,
+   "in_tok": 2656,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows logo cluster; no Learn More button seen; left side and bottom unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1091.3,
+   "fy": 703.5,
+   "in_tok": 2694,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-left shows a number 40 in a circle; no Learn More button visible nearby; scanning other areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 110.3,
+   "fy": 177.2,
+   "in_tok": 2735,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows the top-right software panel; no Learn More button visible, check the lower-left area.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1062.3,
+   "fy": 243.8,
+   "in_tok": 2781,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on email marketing tab; left nav area partly visible, no Learn More seen yet.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 605,
+   "belief_present": 40,
+   "fx": 366.9,
+   "fy": 635.4,
+   "in_tok": 2821,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on email tab; left nav checked, lower-left and bottom area unchecked; no Learn More seen yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 263.8,
+   "fy": 591.0,
+   "in_tok": 2862,
+   "out_tok": 73
+  },
+  {
+   "observation": "Green blurred blob at upper-left resembles the Learn More button; verifying it up close.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 522,
+   "belief_present": 60,
+   "fx": 174.6,
+   "fy": 614.9,
+   "in_tok": 2911,
+   "out_tok": 192
+  },
+  {
+   "observation": "Gaze on the green Learn More button in left area; text now sharp and matches target.",
+   "decision": "found",
+   "x": 139,
+   "y": 527,
+   "belief_present": 92,
+   "fx": 139.1,
+   "fy": 516.0,
+   "in_tok": 2950,
+   "out_tok": 58
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "agent": "B",
+ "task_id": "e643f8__-uST7wNPi",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:20+00:00",
+ "seconds": 53.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   560.0,
+   240.0
+  ],
+  [
+   600.0,
+   185.0
+  ],
+  [
+   470.0,
+   185.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   1150.0,
+   600.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1232,
+  579
+ ],
+ "steps": [
+  {
+   "observation": "Blurred promotional banner with large text; the red circle area shows QUALITY and sample dozen, no clear target yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2455,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred page with eyewear banner; small red text 'more' not clearly seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 185,
+   "belief_present": 40,
+   "fx": 560.0,
+   "fy": 240.0,
+   "in_tok": 2455,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred page; small red text links visible near top-left, none clearly matching target yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 185,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 185.0,
+   "in_tok": 2455,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp area shows My Cart and Log In links; target small red 'more' text not seen yet",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 470.0,
+   "fy": 185.0,
+   "in_tok": 2455,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp center shows QUALITY banner and sample dozen text; no 'more' link visible yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 420.0,
+   "in_tok": 2455,
+   "out_tok": 73
+  },
+  {
+   "observation": "Small red 'more' link near right panel, partially visible under gaze circle edge.",
+   "decision": "found",
+   "x": 1232,
+   "y": 579,
+   "belief_present": 85,
+   "fx": 1150.0,
+   "fy": 600.0,
+   "in_tok": 2456,
+   "out_tok": 59
+  }
+ ]
+}

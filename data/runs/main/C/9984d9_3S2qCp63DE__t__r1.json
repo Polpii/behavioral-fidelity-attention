@@ -1,0 +1,370 @@
+{
+ "agent": "C",
+ "task_id": "9984d9_3S2qCp63DE",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:13+00:00",
+ "seconds": 65.2,
+ "W": 854,
+ "H": 667,
+ "fixations": [
+  [
+   427.0,
+   333.5
+  ],
+  [
+   300.0,
+   140.0
+  ],
+  [
+   520.0,
+   470.0
+  ],
+  [
+   150.0,
+   560.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   780.0,
+   180.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   250.0,
+   200.0
+  ],
+  [
+   80.0,
+   300.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   430.0,
+   600.0
+  ],
+  [
+   700.0,
+   100.0
+  ],
+  [
+   200.0,
+   90.0
+  ],
+  [
+   110.0,
+   95.0
+  ],
+  [
+   115.0,
+   100.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   430.0,
+   470.0
+  ],
+  [
+   200.0,
+   380.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   640.0,
+   460.0
+  ],
+  [
+   620.0,
+   400.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  620,
+  400
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue Windows dialog centered; background blurred UI with toolbar, no clear target seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 140,
+   "belief_present": 50,
+   "fx": 427.0,
+   "fy": 333.5,
+   "in_tok": 1558,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp view shows PID/Type table header and Packaged row; no Exodus label here",
+   "decision": "fixate",
+   "x": 520,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 140.0,
+   "in_tok": 1617,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on empty blue dialog area; no Exodus label visible nearby, periphery shows blurred dialog and table.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 520.0,
+   "fy": 470.0,
+   "in_tok": 1655,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze at lower-left empty area; unexplored regions remain, e.g. right side and bottom.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 560.0,
+   "in_tok": 1705,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at lower-right empty area; right side and toolbar region unexplored, no target seen yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 560.0,
+   "in_tok": 1749,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at upper-right empty area; table header region blurred, no Exodus label seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 780.0,
+   "fy": 180.0,
+   "in_tok": 1792,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on dialog center; Yes/No buttons visible but no Exodus label; left and top-left unexplored.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 300.0,
+   "in_tok": 1833,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on table header; dialog covers center; left and top-left regions unexplored.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 250.0,
+   "fy": 200.0,
+   "in_tok": 1882,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at left edge; left-side area blurred, dialog center seen; check remaining regions like top-left and bottom-center.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 80.0,
+   "fy": 300.0,
+   "in_tok": 1920,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom-center status bar visible; no Exodus label seen; top-left and bottom-center unexplored.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 1971,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-center status bar seen; no Exodus label; right toolbar area unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 430.0,
+   "fy": 600.0,
+   "in_tok": 2016,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on top-right toolbar; no Exodus label seen; top-left toolbar region unexplored",
+   "decision": "fixate",
+   "x": 200,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 100.0,
+   "in_tok": 2056,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-left toolbar region seen only blurred; unexplored, target label not yet seen anywhere.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 95,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 90.0,
+   "in_tok": 2100,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-left toolbar seen only as blur; Apps and Details icons visible but no Exodus label yet.",
+   "decision": "fixate",
+   "x": 115,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 110.0,
+   "fy": 95.0,
+   "in_tok": 2143,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blurred periphery; dialog and toolbar seen; Exodus label not found in any region yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 115.0,
+   "fy": 100.0,
+   "in_tok": 2188,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dialog center and most regions checked; no Exodus label seen; remaining unexplored area is top-left below toolbar and left-middle.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 300.0,
+   "in_tok": 2230,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze top-left; table row and blurred dialog visible; no Exodus label seen anywhere yet.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 200.0,
+   "in_tok": 2284,
+   "out_tok": 70
+  },
+  {
+   "observation": "Dialog center blurred; many regions checked, no Exodus label seen; try lower-left dialog area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 430.0,
+   "fy": 470.0,
+   "in_tok": 2330,
+   "out_tok": 68
+  },
+  {
+   "observation": "Dialog covers center; lower-left dialog area and left-middle still unchecked, no Exodus label seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 380.0,
+   "in_tok": 2374,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many regions checked; no Exodus label seen; dialog covers center, lower-left dialog area unchecked",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 2420,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many regions checked; no Exodus label seen; remaining unchecked areas are sparse, so the target may be absent.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 460,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 2465,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many regions checked; dialog and toolbar seen, no Exodus label; remaining unchecked area is the lower-right dialog edge.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 640.0,
+   "fy": 460.0,
+   "in_tok": 2513,
+   "out_tok": 79
+  },
+  {
+   "observation": "Many regions checked; dialog covers center; no Exodus label seen anywhere yet.",
+   "decision": "absent",
+   "x": 620,
+   "y": 400,
+   "belief_present": 12,
+   "fx": 620.0,
+   "fy": 400.0,
+   "in_tok": 2568,
+   "out_tok": 67
+  }
+ ]
+}

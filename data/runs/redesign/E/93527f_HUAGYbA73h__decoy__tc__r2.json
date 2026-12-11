@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "93527f_HUAGYbA73h__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "953b55",
+  "patience": 34,
+  "speed": 0.03,
+  "hasty": 0.53,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   320.0,
+   360.0
+  ],
+  [
+   334.0,
+   385.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:37:27+00:00",
+ "seconds": 6.2,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   335.0,
+   348.0
+  ],
+  [
+   333.0,
+   383.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  333,
+  383
+ ],
+ "steps": [
+  {
+   "observation": "Center is empty dark; blurred blue clusters left and right, orange patch upper right.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 360,
+   "belief_present": 35,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1965,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Whois button; Lookup button is just below, need to check it",
+   "decision": "fixate",
+   "x": 334,
+   "y": 385,
+   "belief_present": 60,
+   "fx": 335.0,
+   "fy": 348.0,
+   "in_tok": 2016,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Lookup button region; label appears to read Lookup in sharp view.",
+   "decision": "found",
+   "x": 333,
+   "y": 383,
+   "belief_present": 92,
+   "fx": 333.0,
+   "fy": 383.8,
+   "in_tok": 2051,
+   "out_tok": 59
+  }
+ ]
+}

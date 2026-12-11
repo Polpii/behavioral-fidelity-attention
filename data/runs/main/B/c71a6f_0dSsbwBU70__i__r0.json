@@ -1,0 +1,145 @@
+{
+ "agent": "B",
+ "task_id": "c71a6f_0dSsbwBU70",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:42+00:00",
+ "seconds": 33.1,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   150.0,
+   40.0
+  ],
+  [
+   60.0,
+   12.0
+  ],
+  [
+   200.0,
+   12.0
+  ],
+  [
+   1000.0,
+   15.0
+  ],
+  [
+   400.0,
+   30.0
+  ],
+  [
+   560.0,
+   23.0
+  ],
+  [
+   520.0,
+   23.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  520,
+  23
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen with video thumbnail and Watch Live overlay; no search field visible near gaze.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 40,
+   "belief_present": 30,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1773,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred sidebar and feed; no search field visible near current gaze.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 12,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 40.0,
+   "in_tok": 1773,
+   "out_tok": 57
+  },
+  {
+   "observation": "Blurred top-left shows TikTok logo and nav; no search field visible near gaze yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 12,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 12.0,
+   "in_tok": 1773,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred top-left area; a search-like light grey field may be near top header, unclear",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 15,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 12.0,
+   "in_tok": 1773,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-right area blurred; no search box visible near gaze, icons only",
+   "decision": "fixate",
+   "x": 400,
+   "y": 30,
+   "belief_present": 25,
+   "fx": 1000.0,
+   "fy": 15.0,
+   "in_tok": 1774,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred search field at top right near (580,22); target looks like a search box, need to check it",
+   "decision": "fixate",
+   "x": 560,
+   "y": 23,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 30.0,
+   "in_tok": 1773,
+   "out_tok": 61
+  },
+  {
+   "observation": "Search field at top center is blurred; placeholder text resembles target but not clearly confirmed.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 23,
+   "belief_present": 45,
+   "fx": 560.0,
+   "fy": 23.0,
+   "in_tok": 1773,
+   "out_tok": 64
+  },
+  {
+   "observation": "Search bar at top is sharp inside gaze circle; target search field looks like it, text 'Search' visible under gaze.",
+   "decision": "found",
+   "x": 520,
+   "y": 23,
+   "belief_present": 85,
+   "fx": 520.0,
+   "fy": 23.0,
+   "in_tok": 1773,
+   "out_tok": 71
+  }
+ ]
+}

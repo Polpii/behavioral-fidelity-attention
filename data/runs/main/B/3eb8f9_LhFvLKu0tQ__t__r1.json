@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "3eb8f9_LhFvLKu0tQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:23+00:00",
+ "seconds": 18.0,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   300.0,
+   180.0
+  ],
+  [
+   400.0,
+   175.0
+  ],
+  [
+   600.0,
+   175.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  602,
+  174
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page of boots; center shows Uniform Boots image, no LINKS label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2350,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp nav bar at gaze shows HOME, ABOUT, ARTICLES; LINKS not visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 175,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 180.0,
+   "in_tok": 2350,
+   "out_tok": 75
+  },
+  {
+   "observation": "Nav bar with ABOUT, ARTICLES, METRO EVENTS; LINKS label likely hidden near right, blurred.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 175.0,
+   "in_tok": 2350,
+   "out_tok": 79
+  },
+  {
+   "observation": "Nav bar under gaze shows LINKS label clearly at center.",
+   "decision": "found",
+   "x": 602,
+   "y": 174,
+   "belief_present": 95,
+   "fx": 600.0,
+   "fy": 175.0,
+   "in_tok": 2350,
+   "out_tok": 54
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "3eb8f9_LhFvLKu0tQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:09+00:00",
+ "seconds": 15.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   400.0,
+   170.0
+  ],
+  [
+   600.0,
+   175.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  603,
+  174
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Uniform Boots image; target is a small dark gray LINKS button, not seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 170,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2360,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar with ARTICLES and METRO EVENTS; LINKS not visible yet, dark tab likely in nav row right side.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 170.0,
+   "in_tok": 2360,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on nav bar; LINKS label appears sharp near center, matching target text.",
+   "decision": "found",
+   "x": 603,
+   "y": 174,
+   "belief_present": 92,
+   "fx": 600.0,
+   "fy": 175.0,
+   "in_tok": 2360,
+   "out_tok": 60
+  }
+ ]
+}

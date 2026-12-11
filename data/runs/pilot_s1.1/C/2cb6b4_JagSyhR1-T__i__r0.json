@@ -1,0 +1,52 @@
+{
+ "agent": "C",
+ "task_id": "2cb6b4_JagSyhR1-T",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:19:48+00:00",
+ "seconds": 27.9,
+ "W": 1069,
+ "H": 666,
+ "fixations": [
+  [
+   534.5,
+   333.0
+  ],
+  [
+   534.0,
+   90.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  534,
+  90
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen with modal; center shows Add clause and red circle; no clear Close X visible yet.",
+   "decision": "fixate",
+   "x": 534,
+   "y": 90,
+   "belief_present": 50,
+   "fx": 534.5,
+   "fy": 333.0,
+   "in_tok": 1777,
+   "out_tok": 67
+  },
+  {
+   "observation": "Close button with X icon is at top of modal, under the Grade Predictor header, near gaze point.",
+   "decision": "found",
+   "x": 534,
+   "y": 90,
+   "belief_present": 92,
+   "fx": 534.0,
+   "fy": 90.0,
+   "in_tok": 1833,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "69ba30_R8m1TRzISh",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:12:37+00:00",
+ "seconds": 5.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   180.0
+  ],
+  [
+   206.0,
+   130.0
+  ],
+  [
+   150.0,
+   92.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  130,
+  92
+ ],
+ "steps": [
+  {
+   "observation": "Central pin-pad digits visible; no text field seen yet; periphery shows blurred layout only.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1250,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near faint text field area above pin pad; text 'your initial pin code' blurred, target not clearly seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 130,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 180.0,
+   "in_tok": 1305,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current view shows faded 'Code' text near top; 'Enter Pin Code' likely at top field, need closer look",
+   "decision": "fixate",
+   "x": 150,
+   "y": 92,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 130.0,
+   "in_tok": 1355,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near 'Enter Pin Code' text at top; text appears sharp-ish but target match needs confirmation",
+   "decision": "found",
+   "x": 130,
+   "y": 92,
+   "belief_present": 85,
+   "fx": 150.0,
+   "fy": 92.0,
+   "in_tok": 1402,
+   "out_tok": 70
+  }
+ ]
+}

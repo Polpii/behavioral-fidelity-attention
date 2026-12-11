@@ -1,0 +1,119 @@
+{
+ "agent": "D",
+ "task_id": "449b4f_bbjw8A9pie",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:43:37+00:00",
+ "seconds": 10.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   110.0,
+   330.0
+  ],
+  [
+   240.0,
+   470.0
+  ],
+  [
+   60.0,
+   540.0
+  ],
+  [
+   300.0,
+   280.0
+  ],
+  [
+   290.0,
+   218.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  290,
+  218
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blue bell tile, orange holiday tile, blurred labels; no clear Seat map yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1239,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows Booking date and Budget hotels; no Seat map label visible yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 110.0,
+   "fy": 330.0,
+   "in_tok": 1298,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows confirmed bus ticket and Uber text; no Seat map label visible here.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 240.0,
+   "fy": 470.0,
+   "in_tok": 1336,
+   "out_tok": 69
+  },
+  {
+   "observation": "Uber promo card and blurred bottom area; no Seat map label visible nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 540.0,
+   "in_tok": 1376,
+   "out_tok": 61
+  },
+  {
+   "observation": "Seat map label appears just above Local and Metro, near the gaze point.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 218,
+   "belief_present": 85,
+   "fx": 300.0,
+   "fy": 280.0,
+   "in_tok": 1413,
+   "out_tok": 285
+  },
+  {
+   "observation": "Seat map label is visible within the red circle at current gaze point.",
+   "decision": "found",
+   "x": 290,
+   "y": 218,
+   "belief_present": 97,
+   "fx": 290.0,
+   "fy": 218.0,
+   "in_tok": 1446,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b840f",
+  "patience": 38,
+  "speed": 0.539,
+  "hasty": 0.474,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   271.0,
+   220.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   180.0,
+   560.0
+  ],
+  [
+   140.0,
+   628.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:01:44+00:00",
+ "seconds": 7.8,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   266.7,
+   210.2
+  ],
+  [
+   178.3,
+   377.8
+  ],
+  [
+   182.9,
+   549.0
+  ],
+  [
+   140.0,
+   626.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  140,
+  626
+ ],
+ "steps": [
+  {
+   "observation": "Blurred menu items visible; center shows 'Windows start' and 'Node' text, no Language yet.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 220,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1412,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows 'Lock in floating' and 'Windows start' items; no Language label visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 266.7,
+   "fy": 210.2,
+   "in_tok": 1469,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp view shows 'Night Mode' and 'Single line'; no Language label here yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 178.3,
+   "fy": 377.8,
+   "in_tok": 1512,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred bottom item near y=628 looks like 'Language'; checking it sharply.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 628,
+   "belief_present": 70,
+   "fx": 182.9,
+   "fy": 549.0,
+   "in_tok": 1553,
+   "out_tok": 135
+  },
+  {
+   "observation": "Current gaze shows sharp 'Language' label at bottom of menu, matching target.",
+   "decision": "found",
+   "x": 140,
+   "y": 626,
+   "belief_present": 96,
+   "fx": 140.0,
+   "fy": 626.1,
+   "in_tok": 1592,
+   "out_tok": 60
+  }
+ ]
+}

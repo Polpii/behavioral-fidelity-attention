@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "d7d901_O3bK1uDKzy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:27+00:00",
+ "seconds": 16.6,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   850.0,
+   230.0
+  ],
+  [
+   868.0,
+   284.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  868,
+  284
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with blue background and orange box at top right; no clear target yet.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 230,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2196,
+   "out_tok": 58
+  },
+  {
+   "observation": "Orange banner below My Home looks like Energy Solutions for My Business.",
+   "decision": "fixate",
+   "x": 868,
+   "y": 284,
+   "belief_present": 85,
+   "fx": 850.0,
+   "fy": 230.0,
+   "in_tok": 2243,
+   "out_tok": 201
+  },
+  {
+   "observation": "My Business banner sits under the gaze point, matching target text and arrow.",
+   "decision": "found",
+   "x": 868,
+   "y": 284,
+   "belief_present": 95,
+   "fx": 868.0,
+   "fy": 284.0,
+   "in_tok": 2277,
+   "out_tok": 55
+  }
+ ]
+}

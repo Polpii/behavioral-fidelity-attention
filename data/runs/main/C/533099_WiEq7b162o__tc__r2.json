@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "533099_WiEq7b162o",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:52:54+00:00",
+ "seconds": 11.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   60.0
+  ],
+  [
+   206.0,
+   84.0
+  ],
+  [
+   206.0,
+   84.0
+  ],
+  [
+   60.0,
+   120.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Blurred view; blue header bar at top, white page body, nothing sharp yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1218,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blue header shows 'Printer Options' sharp at top; list item below is grey, unclear text.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 84,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1268,
+   "out_tok": 66
+  },
+  {
+   "observation": "Header shows Printer Options in blue; grey row below at current gaze is blurry, text unclear",
+   "decision": "fixate",
+   "x": 206,
+   "y": 84,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 84.0,
+   "in_tok": 1310,
+   "out_tok": 65
+  },
+  {
+   "observation": "Header shows Printer Options sharp; grey row below at gaze is blurry, likely a list item",
+   "decision": "fixate",
+   "x": 60,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 84.0,
+   "in_tok": 1351,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blue header bar shows 'Printer Options' text, seen sharp in earlier fixations.",
+   "decision": "found",
+   "x": 110,
+   "y": 48,
+   "belief_present": 80,
+   "fx": 60.0,
+   "fy": 120.0,
+   "in_tok": 1392,
+   "out_tok": 406
+  }
+ ]
+}

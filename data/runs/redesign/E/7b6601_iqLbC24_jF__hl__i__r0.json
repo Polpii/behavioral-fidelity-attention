@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "7b6601_iqLbC24_jF__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d3f231",
+  "patience": 21,
+  "speed": 0.078,
+  "hasty": 0.312,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   700.0,
+   170.0
+  ],
+  [
+   745.0,
+   168.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:18:06+00:00",
+ "seconds": 13.9,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   371.3,
+   287.8
+  ],
+  [
+   959.7,
+   225.3
+  ],
+  [
+   643.5,
+   200.2
+  ],
+  [
+   741.2,
+   170.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  741,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Sharp circle shows a textured grey button with dark marks; not the target text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2659,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current sharp area shows dark textured blob at top-left, not text; target is small text label.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 371.3,
+   "fy": 287.8,
+   "in_tok": 2709,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze near nav bar; sees 'STORY' and 'NEWS' labels, small text nearby, not yet readable target.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 170,
+   "belief_present": 40,
+   "fx": 959.7,
+   "fy": 225.3,
+   "in_tok": 2747,
+   "out_tok": 76
+  },
+  {
+   "observation": "Nav bar shows HOME, partially hidden THE CO... label with orange highlight nearby",
+   "decision": "fixate",
+   "x": 745,
+   "y": 168,
+   "belief_present": 60,
+   "fx": 643.5,
+   "fy": 200.2,
+   "in_tok": 2799,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on THE COLLECTION nav label, appears to match target text; answering found.",
+   "decision": "found",
+   "x": 741,
+   "y": 170,
+   "belief_present": 90,
+   "fx": 741.2,
+   "fy": 170.2,
+   "in_tok": 2840,
+   "out_tok": 65
+  }
+ ]
+}

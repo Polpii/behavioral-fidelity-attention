@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "d1e801_0UMQcXvVSD",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:16+00:00",
+ "seconds": 47.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   240.0,
+   300.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   100.0,
+   614.0
+  ],
+  [
+   140.0,
+   614.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  140,
+  614
+ ],
+ "steps": [
+  {
+   "observation": "Blurred game ad in center; no clear BMW text visible in periphery; sidebar and header blurred.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2235,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on silver car ad; no BMW logo visible here, blurred text elsewhere",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 240.0,
+   "fy": 300.0,
+   "in_tok": 2292,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on list of car links; sharp text shows Maruti Suzuki, Nissan; BMW X1 sDrive nearby at y~613",
+   "decision": "fixate",
+   "x": 100,
+   "y": 614,
+   "belief_present": 55,
+   "fx": 100.0,
+   "fy": 600.0,
+   "in_tok": 2332,
+   "out_tok": 88
+  },
+  {
+   "observation": "Sharp list shows BMW X1 sDrive 18i link at y~613, near current gaze; need confirm text.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 614,
+   "belief_present": 70,
+   "fx": 100.0,
+   "fy": 614.0,
+   "in_tok": 2391,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp list shows 'BMW X3 sDrive 18i' link at current gaze; target BMW text likely matches.",
+   "decision": "found",
+   "x": 140,
+   "y": 614,
+   "belief_present": 85,
+   "fx": 140.0,
+   "fy": 614.0,
+   "in_tok": 2439,
+   "out_tok": 72
+  }
+ ]
+}

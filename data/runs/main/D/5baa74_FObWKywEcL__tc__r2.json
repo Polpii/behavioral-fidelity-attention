@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "5baa74_FObWKywEcL",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:32:46+00:00",
+ "seconds": 22.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1180.0,
+   600.0
+  ],
+  [
+   1180.0,
+   300.0
+  ],
+  [
+   1180.0,
+   240.0
+  ],
+  [
+   1140.0,
+   240.0
+  ],
+  [
+   1260.0,
+   238.0
+  ],
+  [
+   1180.0,
+   420.0
+  ],
+  [
+   1168.0,
+   465.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1168,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Central text is blurred academic lines; no Search button visible near gaze.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2550,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on sidebar buttons; 'Upcoming Events' visible, Search not seen yet; check the grey area",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1180.0,
+   "fy": 600.0,
+   "in_tok": 2597,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sidebar buttons visible; 'Courses' button under gaze, no Search label clear yet.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 1180.0,
+   "fy": 300.0,
+   "in_tok": 2647,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on 'Search & Innovation' bar at top right; target 'Search' not yet clearly read.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 1180.0,
+   "fy": 240.0,
+   "in_tok": 2690,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on 'Research & Innovation' bar; a grey search-like bar at top right, unclear label.",
+   "decision": "fixate",
+   "x": 1260,
+   "y": 238,
+   "belief_present": 45,
+   "fx": 1140.0,
+   "fy": 240.0,
+   "in_tok": 2736,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on top-right bar with red plus icon; label unclear, grey area below sidebar unchecked.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1260.0,
+   "fy": 238.0,
+   "in_tok": 2782,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze on sidebar; a grey 'Search' button appears just below, at around y=465, label readable-ish.",
+   "decision": "fixate",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 85,
+   "fx": 1180.0,
+   "fy": 420.0,
+   "in_tok": 2828,
+   "out_tok": 78
+  },
+  {
+   "observation": "Grey Search button directly under current gaze at about (1168,465); label appears readable.",
+   "decision": "found",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 90,
+   "fx": 1168.0,
+   "fy": 465.0,
+   "in_tok": 2877,
+   "out_tok": 65
+  }
+ ]
+}

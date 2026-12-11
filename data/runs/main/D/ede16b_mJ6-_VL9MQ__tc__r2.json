@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "ede16b_mJ6-_VL9MQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:30:39+00:00",
+ "seconds": 15.7,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   760.0,
+   470.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   860.0,
+   600.0
+  ],
+  [
+   1100.0,
+   700.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1148,
+  703
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows dark tile with hand; text 'PI...' and 'aver' partly visible to the right.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2459,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp view shows 'PM Modi's DNA avenge the insult Kejriwal' text; no NEWS18 PICKS label yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 760.0,
+   "fy": 470.0,
+   "in_tok": 2518,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze on right side of dark tile; no NEWS18 PICKS label visible yet; grey areas below unexplored.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 470.0,
+   "in_tok": 2577,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows red headline text on white; no NEWS18 PICKS label seen yet, grey areas below unexplored",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 860.0,
+   "fy": 600.0,
+   "in_tok": 2627,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze near NEWS18 PICKS label; text 'NEWS18 PICK' visible faintly at lower right.",
+   "decision": "found",
+   "x": 1148,
+   "y": 703,
+   "belief_present": 92,
+   "fx": 1100.0,
+   "fy": 700.0,
+   "in_tok": 2676,
+   "out_tok": 73
+  }
+ ]
+}

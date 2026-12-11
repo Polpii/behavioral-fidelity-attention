@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "449b4f_bbjw8A9pie__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   160.0,
+   330.0
+  ],
+  [
+   235.0,
+   275.0
+  ],
+  [
+   290.0,
+   215.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:21+00:00",
+ "seconds": 6.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   154.4,
+   331.8
+  ],
+  [
+   231.9,
+   275.1
+  ],
+  [
+   282.9,
+   218.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  300,
+  218
+ ],
+ "steps": [
+  {
+   "observation": "Central menu tiles visible; blurred labels around, target 'Seat map' not yet read; check upper-left tile.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1344,
+   "out_tok": 72
+  },
+  {
+   "observation": "Central tiles visible; labels blurred. Upper-right tile at top area unread; check it next.",
+   "decision": "fixate",
+   "x": 235,
+   "y": 275,
+   "belief_present": 45,
+   "fx": 154.4,
+   "fy": 331.8,
+   "in_tok": 1405,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on central tiles; 'Local & M' readable nearby, upper tile label blurred; check top-right tile.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 215,
+   "belief_present": 60,
+   "fx": 231.9,
+   "fy": 275.1,
+   "in_tok": 1446,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Seat map tile with orange highlight; label appears to read Seat map.",
+   "decision": "found",
+   "x": 300,
+   "y": 218,
+   "belief_present": 90,
+   "fx": 282.9,
+   "fy": 218.7,
+   "in_tok": 1495,
+   "out_tok": 65
+  }
+ ]
+}

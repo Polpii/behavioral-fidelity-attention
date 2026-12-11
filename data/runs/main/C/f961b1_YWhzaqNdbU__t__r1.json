@@ -1,0 +1,460 @@
+{
+ "agent": "C",
+ "task_id": "f961b1_YWhzaqNdbU",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:42+00:00",
+ "seconds": 152.1,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   400.0,
+   410.0
+  ],
+  [
+   560.0,
+   200.0
+  ],
+  [
+   700.0,
+   620.0
+  ],
+  [
+   600.0,
+   780.0
+  ],
+  [
+   600.0,
+   400.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   920.0,
+   600.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   400.0,
+   850.0
+  ],
+  [
+   700.0,
+   850.0
+  ],
+  [
+   1100.0,
+   850.0
+  ],
+  [
+   900.0,
+   880.0
+  ],
+  [
+   900.0,
+   620.0
+  ],
+  [
+   1150.0,
+   300.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   600.0,
+   40.0
+  ],
+  [
+   420.0,
+   40.0
+  ],
+  [
+   420.0,
+   40.0
+  ],
+  [
+   420.0,
+   580.0
+  ],
+  [
+   400.0,
+   700.0
+  ],
+  [
+   600.0,
+   880.0
+  ],
+  [
+   600.0,
+   500.0
+  ],
+  [
+   760.0,
+   560.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   930.0,
+   420.0
+  ],
+  [
+   1000.0,
+   400.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1000,
+  400
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; links visible near center, text unreadable in periphery; no clear Results label yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 410,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2424,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp area shows Perl Commands link; no Results label here. Need to check other areas.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 410.0,
+   "in_tok": 2478,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows banner and Tips heading; no Results label visible nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 560.0,
+   "fy": 200.0,
+   "in_tok": 2517,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current view shows HTML pages link text; no Results label visible yet, check lower region",
+   "decision": "fixate",
+   "x": 600,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 620.0,
+   "in_tok": 2551,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze region shows list of Perl script links; no Results label visible here.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 780.0,
+   "in_tok": 2587,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on Perl Commands area; no Results label seen; unexplored areas remain at right and top-right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 400.0,
+   "in_tok": 2621,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on right ad panel; no Results label visible; unexplored lower-left and lower-right areas remain",
+   "decision": "fixate",
+   "x": 920,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2667,
+   "out_tok": 74
+  },
+  {
+   "observation": "Right ad panel region sharp; article city and Register Guy visible, no Results label here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 920.0,
+   "fy": 600.0,
+   "in_tok": 2712,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Xero accounting ad; no Results label here, lower-left area unexplored",
+   "decision": "fixate",
+   "x": 400,
+   "y": 850,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 780.0,
+   "in_tok": 2751,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on lower-left link list; no Results label seen; lower-left area explored, check lower-right and bottom",
+   "decision": "fixate",
+   "x": 700,
+   "y": 850,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 850.0,
+   "in_tok": 2790,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower-right area near bottom still unexplored; current gaze shows link list, no Results label seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 850,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 850.0,
+   "in_tok": 2837,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze lower-right area shows empty blurred region; no Results label visible yet, bottom unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 850.0,
+   "in_tok": 2882,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom area near Xero ad and red circle still blurred; Results label not seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 880.0,
+   "in_tok": 2928,
+   "out_tok": 63
+  },
+  {
+   "observation": "Explored most areas; no Results label seen. Unexplored: top-right header and mid-right ad edges.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 620.0,
+   "in_tok": 2967,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on empty blue background right side; no Results label seen; top-right header unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 30,
+   "fx": 1150.0,
+   "fy": 300.0,
+   "in_tok": 3012,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-right header area is blurred; the current gaze shows yellow banner; checking the header area near the logo.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 3052,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top-right header area still blurred; logo region near top-left unexplored, no Results label seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 60.0,
+   "in_tok": 3097,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top header; logo region top-left still unexplored, no Results label seen.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 40.0,
+   "in_tok": 3137,
+   "out_tok": 61
+  },
+  {
+   "observation": "Logo region top-left is blurred; checking it for the Results label.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 40,
+   "belief_present": 25,
+   "fx": 420.0,
+   "fy": 40.0,
+   "in_tok": 3174,
+   "out_tok": 55
+  },
+  {
+   "observation": "Logo area blurred; the left middle content around y=580 is unchecked.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 580,
+   "belief_present": 40,
+   "fx": 420.0,
+   "fy": 40.0,
+   "in_tok": 3205,
+   "out_tok": 238
+  },
+  {
+   "observation": "Left middle content near y=580 is blurred; the red circle area is current gaze, Results label not seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 420.0,
+   "fy": 580.0,
+   "in_tok": 3239,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze at lower-left list; no Results label visible in sharp area yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 700.0,
+   "in_tok": 3284,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom area still blurred; lower content near red circle unread; no Results label seen after many fixations.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 880.0,
+   "in_tok": 3320,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; blank area mid-right between text and sidebar still unexplored.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 600.0,
+   "fy": 500.0,
+   "in_tok": 3362,
+   "out_tok": 334
+  },
+  {
+   "observation": "Gaze on center-right blank area; no Results label visible; sidebar and text checked mostly",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 25,
+   "fx": 760.0,
+   "fy": 560.0,
+   "in_tok": 3399,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on right sidebar; many regions checked, no Results label seen; unexplored mid-right gap.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 3440,
+   "out_tok": 70
+  },
+  {
+   "observation": "Most regions checked; no Results label seen; mid-right gap around y=400 unexplored",
+   "decision": "fixate",
+   "x": 930,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 3486,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows sidebar ad; many regions checked, no Results label seen; mid-right gap unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 30,
+   "fx": 930.0,
+   "fy": 420.0,
+   "in_tok": 3525,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on sidebar ad edge; no Results label seen; most regions checked, few unexplored spots remain",
+   "decision": "absent",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 15,
+   "fx": 1000.0,
+   "fy": 400.0,
+   "in_tok": 3572,
+   "out_tok": 75
+  }
+ ]
+}

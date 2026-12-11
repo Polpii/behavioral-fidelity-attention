@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   660.0,
+   340.0
+  ],
+  [
+   470.0,
+   345.0
+  ],
+  [
+   477.0,
+   361.0
+  ],
+  [
+   476.0,
+   361.0
+  ],
+  [
+   476.0,
+   520.0
+  ],
+  [
+   488.0,
+   470.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   560.0,
+   200.0
+  ],
+  [
+   480.0,
+   200.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   180.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:45+00:00",
+ "seconds": 25.4,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   659.6,
+   336.9
+  ],
+  [
+   477.8,
+   361.5
+  ],
+  [
+   477.0,
+   361.0
+  ],
+  [
+   476.2,
+   360.9
+  ],
+  [
+   496.6,
+   523.9
+  ],
+  [
+   493.2,
+   477.6
+  ],
+  [
+   260.4,
+   465.6
+  ],
+  [
+   587.4,
+   137.5
+  ],
+  [
+   467.9,
+   211.0
+  ],
+  [
+   396.5,
+   197.6
+  ],
+  [
+   212.4,
+   356.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  332,
+  350
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on dark red center; text 'Hota' with small label nearby to the right, possibly target.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 340,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1961,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on movie poster 'Hotel Transylvania'; text not clearly 'dexter dexter' yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 345,
+   "belief_present": 40,
+   "fx": 659.6,
+   "fy": 336.9,
+   "in_tok": 2016,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows a face with eyes, orange highlight; label not readable yet, could be target.",
+   "decision": "fixate",
+   "x": 477,
+   "y": 361,
+   "belief_present": 40,
+   "fx": 477.8,
+   "fy": 361.5,
+   "in_tok": 2065,
+   "out_tok": 65
+  },
+  {
+   "observation": "Face with orange highlight at current gaze; label unreadable, could be target; check nearby elements.",
+   "decision": "fixate",
+   "x": 476,
+   "y": 361,
+   "belief_present": 40,
+   "fx": 477.0,
+   "fy": 361.0,
+   "in_tok": 2106,
+   "out_tok": 65
+  },
+  {
+   "observation": "Face with orange highlight at gaze; label still unreadable, other areas blurred.",
+   "decision": "fixate",
+   "x": 476,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 476.2,
+   "fy": 360.9,
+   "in_tok": 2147,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on a grey face portrait below the orange face; label still unreadable, need to check it.",
+   "decision": "fixate",
+   "x": 488,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 496.6,
+   "fy": 523.9,
+   "in_tok": 2184,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on grey portrait; label still unreadable; other candidates blurred in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 493.2,
+   "fy": 477.6,
+   "in_tok": 2224,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on SUITS poster; text readable is Suits, not dexter; other posters blurred.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 260.4,
+   "fy": 465.6,
+   "in_tok": 2265,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on dark red curtain top; top-left poster area unexamined, possibly target there.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 587.4,
+   "fy": 137.5,
+   "in_tok": 2307,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on Big Bang Theory-style poster; label not readable; top-left poster area unexamined.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 467.9,
+   "fy": 211.0,
+   "in_tok": 2347,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on Big Bang Theory poster; left poster area unexamined, the orange-highlighted poster partly blurred",
+   "decision": "fixate",
+   "x": 180,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 396.5,
+   "fy": 197.6,
+   "in_tok": 2392,
+   "out_tok": 75
+  },
+  {
+   "observation": "Red circle shows the DEXTER poster with a 'Dexter' label; likely the target.",
+   "decision": "found",
+   "x": 332,
+   "y": 350,
+   "belief_present": 80,
+   "fx": 212.4,
+   "fy": 356.2,
+   "in_tok": 2443,
+   "out_tok": 287
+  }
+ ]
+}

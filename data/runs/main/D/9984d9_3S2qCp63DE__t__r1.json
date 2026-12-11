@@ -1,0 +1,524 @@
+{
+ "agent": "D",
+ "task_id": "9984d9_3S2qCp63DE",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:28:03+00:00",
+ "seconds": 72.7,
+ "W": 854,
+ "H": 667,
+ "fixations": [
+  [
+   427.0,
+   333.5
+  ],
+  [
+   427.0,
+   300.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   600.0,
+   140.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   520.0,
+   380.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   620.0,
+   540.0
+  ],
+  [
+   780.0,
+   600.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   100.0,
+   420.0
+  ],
+  [
+   700.0,
+   180.0
+  ],
+  [
+   400.0,
+   100.0
+  ],
+  [
+   500.0,
+   260.0
+  ],
+  [
+   650.0,
+   110.0
+  ],
+  [
+   800.0,
+   300.0
+  ],
+  [
+   800.0,
+   300.0
+  ],
+  [
+   800.0,
+   60.0
+  ],
+  [
+   780.0,
+   420.0
+  ],
+  [
+   820.0,
+   200.0
+  ],
+  [
+   420.0,
+   60.0
+  ],
+  [
+   250.0,
+   200.0
+  ],
+  [
+   250.0,
+   320.0
+  ],
+  [
+   240.0,
+   290.0
+  ],
+  [
+   400.0,
+   400.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   640.0,
+   330.0
+  ],
+  [
+   700.0,
+   400.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   420.0,
+   560.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   120.0,
+   630.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  120,
+  630
+ ],
+ "steps": [
+  {
+   "observation": "Blue blurred banner with partial text 'cess diagnostic' near center; target not yet readable.",
+   "decision": "fixate",
+   "x": 427,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 427.0,
+   "fy": 333.5,
+   "in_tok": 1579,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue banner with partial text 'access diagnostic' near center; target not readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 427.0,
+   "fy": 300.0,
+   "in_tok": 1634,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred blue banner with partial text; no 'Exodus' label readable yet near gaze.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 140,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 240.0,
+   "in_tok": 1672,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows CPU Time and Help area; target not readable here; blue banner unexplored elsewhere.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 140.0,
+   "in_tok": 1713,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred grey area lower-left; no readable target text here, banner text unexplored elsewhere.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 470.0,
+   "in_tok": 1760,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue dialog with TaskManager text; Yes button under gaze; target not readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 520.0,
+   "fy": 380.0,
+   "in_tok": 1802,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred grey lower area and right side unexplored; target not seen yet, check lower-right region.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 1842,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower-right region unexplored; blurred grey background, no readable Exodus label yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 620.0,
+   "fy": 540.0,
+   "in_tok": 1883,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze sits on red-circled icons bottom-right; no Exodus label readable nearby; left and top areas unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 780.0,
+   "fy": 600.0,
+   "in_tok": 1922,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on top-left title; blurred text, no Exodus label readable; left and lower-left unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 60.0,
+   "in_tok": 1973,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on left edge; blurred grey area, no readable Exodus label; unexplored regions remain mid-left and lower-left.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 60.0,
+   "fy": 300.0,
+   "in_tok": 2018,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze at left edge shows blurred grey area; unexplored regions remain in upper-middle and right side.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 420.0,
+   "in_tok": 2071,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows red-circled area near CPU Time; no Exodus label readable; upper-middle unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 180.0,
+   "in_tok": 2117,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blurred UI; unexplored upper-middle and right areas remain, no readable Exodus label yet.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 100.0,
+   "in_tok": 2165,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred dialog and toolbar; no readable Exodus label; upper-middle and right areas remain unchecked.",
+   "decision": "fixate",
+   "x": 650,
+   "y": 110,
+   "belief_present": 45,
+   "fx": 500.0,
+   "fy": 260.0,
+   "in_tok": 2209,
+   "out_tok": 72
+  },
+  {
+   "observation": "Most areas checked; remaining unexplored regions include upper-right and mid-right edges.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 650.0,
+   "fy": 110.0,
+   "in_tok": 2257,
+   "out_tok": 63
+  },
+  {
+   "observation": "Most areas checked; gaze on right edge, no Exodus label readable yet; upper-right remains.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 800.0,
+   "fy": 300.0,
+   "in_tok": 2296,
+   "out_tok": 67
+  },
+  {
+   "observation": "Most regions checked; upper-right corner and right edge still unexplored, no readable Exodus label yet.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 800.0,
+   "fy": 300.0,
+   "in_tok": 2339,
+   "out_tok": 68
+  },
+  {
+   "observation": "Most regions checked; gaze at top-right corner; no Exodus label readable yet, try mid-right area.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 800.0,
+   "fy": 60.0,
+   "in_tok": 2383,
+   "out_tok": 69
+  },
+  {
+   "observation": "Most regions checked; mid-right area near gaze still unread, no Exodus label seen yet.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 780.0,
+   "fy": 420.0,
+   "in_tok": 2428,
+   "out_tok": 65
+  },
+  {
+   "observation": "Most regions checked; no readable Exodus label; remaining unchecked area is center-left and top-middle.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 820.0,
+   "fy": 200.0,
+   "in_tok": 2469,
+   "out_tok": 68
+  },
+  {
+   "observation": "Most regions checked; center-left and top-middle remain; gaze at top area, blurred UI",
+   "decision": "fixate",
+   "x": 250,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 420.0,
+   "fy": 60.0,
+   "in_tok": 2513,
+   "out_tok": 64
+  },
+  {
+   "observation": "Most regions checked; dialog center and left edge still blurred; remaining unread area is center-left dialog text.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 320,
+   "belief_present": 60,
+   "fx": 250.0,
+   "fy": 200.0,
+   "in_tok": 2553,
+   "out_tok": 69
+  },
+  {
+   "observation": "Center dialog text is blurred; remaining unread area is the dialog body, check center-left dialog text.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 290,
+   "belief_present": 45,
+   "fx": 250.0,
+   "fy": 320.0,
+   "in_tok": 2598,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on dialog title area; text still blurred, no Exodus label seen anywhere yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 240.0,
+   "fy": 290.0,
+   "in_tok": 2641,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on dialog center; all regions scanned, no Exodus label seen; check dialog body right side.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 400.0,
+   "in_tok": 2683,
+   "out_tok": 68
+  },
+  {
+   "observation": "Dialog body right side and button area still blurred; no Exodus label seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 300.0,
+   "in_tok": 2727,
+   "out_tok": 60
+  },
+  {
+   "observation": "Most regions scanned; dialog body and buttons still blurred; no Exodus label seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 330.0,
+   "in_tok": 2763,
+   "out_tok": 66
+  },
+  {
+   "observation": "Dialog buttons and right side still blurred; no Exodus label seen after many fixations.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 400.0,
+   "in_tok": 2805,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions scanned; no Exodus label seen; unchecked area remains around lower-middle and bottom-left text.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 560.0,
+   "fy": 300.0,
+   "in_tok": 2844,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-middle area under gaze is blurred; bottom-left text region still unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 420.0,
+   "fy": 560.0,
+   "in_tok": 2892,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom-left text region still unchecked; gaze at bottom-left area needed.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 630,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 2931,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom-left status bar text is blurred; gaze is already there, nothing readable nearby.",
+   "decision": "absent",
+   "x": 120,
+   "y": 630,
+   "belief_present": 10,
+   "fx": 120.0,
+   "fy": 630.0,
+   "in_tok": 2968,
+   "out_tok": 64
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "ffd262_chDFsaWtTP",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:30+00:00",
+ "seconds": 11.2,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   628.0,
+   643.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  628,
+  643
+ ],
+ "steps": [
+  {
+   "observation": "Central red popup about severe storms; target text not visible yet, need to check sidebar links.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2233,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on list; 'Honor for Pops' text appears just below, readable only when fixated nearby",
+   "decision": "fixate",
+   "x": 628,
+   "y": 643,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 600.0,
+   "in_tok": 2284,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze lands on 'Honor for Pops' list item, text near center, readable now.",
+   "decision": "found",
+   "x": 628,
+   "y": 643,
+   "belief_present": 95,
+   "fx": 628.0,
+   "fy": 643.0,
+   "in_tok": 2327,
+   "out_tok": 61
+  }
+ ]
+}

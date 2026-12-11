@@ -1,0 +1,475 @@
+{
+ "agent": "B",
+ "task_id": "d1e801_0UMQcXvVSD",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:25:33+00:00",
+ "seconds": 125.0,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   850.0,
+   230.0
+  ],
+  [
+   930.0,
+   278.0
+  ],
+  [
+   200.0,
+   290.0
+  ],
+  [
+   300.0,
+   180.0
+  ],
+  [
+   850.0,
+   230.0
+  ],
+  [
+   960.0,
+   278.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   180.0,
+   300.0
+  ],
+  [
+   850.0,
+   230.0
+  ],
+  [
+   930.0,
+   277.0
+  ],
+  [
+   600.0,
+   450.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   880.0,
+   240.0
+  ],
+  [
+   960.0,
+   300.0
+  ],
+  [
+   640.0,
+   470.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   880.0,
+   520.0
+  ],
+  [
+   880.0,
+   640.0
+  ],
+  [
+   860.0,
+   700.0
+  ],
+  [
+   920.0,
+   420.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   300.0,
+   320.0
+  ],
+  [
+   180.0,
+   560.0
+  ],
+  [
+   120.0,
+   600.0
+  ],
+  [
+   90.0,
+   614.0
+  ],
+  [
+   70.0,
+   614.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  70,
+  614
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with game ad image; no clear BMW text visible in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2159,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred screen; a silver car image in left panel, no clear BMW logo visible yet.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2159,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred page; a small blue-bulleted BMW-like text link may be near right column, unclear.",
+   "decision": "fixate",
+   "x": 930,
+   "y": 278,
+   "belief_present": 40,
+   "fx": 850.0,
+   "fy": 230.0,
+   "in_tok": 2159,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp area shows Nokia C2-06 link; target BMW text not seen yet, likely elsewhere.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 290,
+   "belief_present": 40,
+   "fx": 930.0,
+   "fy": 278.0,
+   "in_tok": 2159,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred page; only a silver car image is near gaze, no BMW logo visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 290.0,
+   "in_tok": 2159,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp area shows a plus sign and grey bar; target BMW text not seen yet, likely a small link elsewhere.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 180.0,
+   "in_tok": 2159,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blurred page; small BMW-like text link not clearly visible near gaze; sidebar phone images.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 278,
+   "belief_present": 40,
+   "fx": 850.0,
+   "fy": 230.0,
+   "in_tok": 2159,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp text near gaze shows Nokia N8 and C2-06 links; no BMW text visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 960.0,
+   "fy": 278.0,
+   "in_tok": 2159,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred page with text links; red-circled area shows Sony Ericsson text, no BMW visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 420.0,
+   "in_tok": 2160,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred page; sharp area shows Nexus S text, no BMW visible; car image left may be unrelated.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2160,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred page; car image in sharp circle but no BMW logo visible; text unreadable",
+   "decision": "fixate",
+   "x": 850,
+   "y": 230,
+   "belief_present": 25,
+   "fx": 180.0,
+   "fy": 300.0,
+   "in_tok": 2159,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on phone image in sidebar; target is small BMW text link, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 930,
+   "y": 277,
+   "belief_present": 35,
+   "fx": 850.0,
+   "fy": 230.0,
+   "in_tok": 2159,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred page with phone listings; red circle area shows Nokia C2-06 text, no BMW visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 930.0,
+   "fy": 277.0,
+   "in_tok": 2159,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred page with game ad image; no clear BMW text visible in periphery",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2159,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred page with a car image and sidebar; no clear BMW logo visible near gaze.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 240,
+   "belief_present": 30,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 2159,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred page; a small blue-ish bullet link near right column, no clear BMW text seen yet.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 880.0,
+   "fy": 240.0,
+   "in_tok": 2159,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred page; sharp area shows Nokia text and links, no BMW visible yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 960.0,
+   "fy": 300.0,
+   "in_tok": 2159,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred page with game ad; no clear BMW text near gaze, only blurred shapes.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 470.0,
+   "in_tok": 2159,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred sidebar text; red-circled area shows Samsung/Nexus links, no BMW visible yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2160,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp area shows Motorola phone ad, not BMW text; target is small BMW link, not seen yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 640,
+   "belief_present": 50,
+   "fx": 880.0,
+   "fy": 520.0,
+   "in_tok": 2159,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred sidebar ads; small blue-ish text links, no clear BMW text visible yet.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 880.0,
+   "fy": 640.0,
+   "in_tok": 2159,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on phone image in sidebar; target is small BMW text link, not seen yet.",
+   "decision": "fixate",
+   "x": 920,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 860.0,
+   "fy": 700.0,
+   "in_tok": 2159,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred page; ads on right, no clear BMW text visible near gaze; a small link area lower right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 920.0,
+   "fy": 420.0,
+   "in_tok": 2159,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp area shows Nexus S text; no BMW link visible here, target is small grey BMW text",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 560.0,
+   "in_tok": 2160,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred ad with orange button and ants; no BMW text visible near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 320,
+   "belief_present": 25,
+   "fx": 560.0,
+   "fy": 300.0,
+   "in_tok": 2159,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred car image on left; no clear BMW logo visible near gaze, needs checking elsewhere.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 320.0,
+   "in_tok": 2159,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred list of car links in left column; target BMW text not clearly visible yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 180.0,
+   "fy": 560.0,
+   "in_tok": 2159,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Maruti Suzuki Kizashi list area; blurred link list, no clear BMW bullet here yet",
+   "decision": "fixate",
+   "x": 90,
+   "y": 614,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 600.0,
+   "in_tok": 2159,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on BMW X1 sDrive link; the BMW item in list is near target, but looks like BMW X1 text, not clearly the bullet BMW target yet.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 614,
+   "belief_present": 45,
+   "fx": 90.0,
+   "fy": 614.0,
+   "in_tok": 2159,
+   "out_tok": 89
+  },
+  {
+   "observation": "Red circle shows list of car links; BMW X1 sDrive 18i appears near gaze, target likely BMW item",
+   "decision": "found",
+   "x": 70,
+   "y": 614,
+   "belief_present": 85,
+   "fx": 70.0,
+   "fy": 614.0,
+   "in_tok": 2159,
+   "out_tok": 70
+  }
+ ]
+}

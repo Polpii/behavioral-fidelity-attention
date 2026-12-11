@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "ffd262_chDFsaWtTP__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   250.0,
+   250.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   680.0,
+   645.0
+  ],
+  [
+   680.0,
+   640.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:34:04+00:00",
+ "seconds": 15.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   269.2,
+   232.1
+  ],
+  [
+   728.6,
+   698.6
+  ],
+  [
+   680.7,
+   638.1
+  ],
+  [
+   679.7,
+   640.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  679,
+  642
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows a red popup card with 'Severe storms' text; not the target. Brown background needed.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2365,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on logo area; 'Home' header visible but target label not yet read; check the brown region.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 50,
+   "fx": 269.2,
+   "fy": 232.1,
+   "in_tok": 2420,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze near 'Billboards' button; 'Pops' label partially visible above it, not clearly read yet.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 645,
+   "belief_present": 60,
+   "fx": 728.6,
+   "fy": 698.6,
+   "in_tok": 2461,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on 'for Pops' button; text partly readable but label unclear, needs closer check",
+   "decision": "fixate",
+   "x": 680,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 680.7,
+   "fy": 638.1,
+   "in_tok": 2507,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on 'for Pops' button; label partly readable, looks like Honor for 'Pops' item.",
+   "decision": "found",
+   "x": 679,
+   "y": 642,
+   "belief_present": 80,
+   "fx": 679.7,
+   "fy": 640.0,
+   "in_tok": 2547,
+   "out_tok": 67
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "87475d_-JSooEQTTe__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f34813",
+  "patience": 28,
+  "speed": 0.152,
+  "hasty": 0.013,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   880.0,
+   300.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   294.0,
+   560.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   250.0,
+   180.0
+  ],
+  [
+   400.0,
+   180.0
+  ],
+  [
+   600.0,
+   178.0
+  ],
+  [
+   1010.0,
+   620.0
+  ],
+  [
+   1100.0,
+   200.0
+  ],
+  [
+   1150.0,
+   130.0
+  ],
+  [
+   1040.0,
+   40.0
+  ],
+  [
+   1030.0,
+   38.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:33:45+00:00",
+ "seconds": 59.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   450.0
+  ],
+  [
+   603.2,
+   310.4
+  ],
+  [
+   916.8,
+   348.0
+  ],
+  [
+   990.2,
+   524.0
+  ],
+  [
+   300.4,
+   652.7
+  ],
+  [
+   127.0,
+   774.5
+  ],
+  [
+   300.3,
+   265.1
+  ],
+  [
+   294.6,
+   428.5
+  ],
+  [
+   314.9,
+   565.3
+  ],
+  [
+   946.0,
+   207.7
+  ],
+  [
+   241.5,
+   83.6
+  ],
+  [
+   401.5,
+   165.2
+  ],
+  [
+   618.8,
+   173.9
+  ],
+  [
+   1002.4,
+   658.6
+  ],
+  [
+   1096.8,
+   168.4
+  ],
+  [
+   1150.8,
+   128.6
+  ],
+  [
+   1029.0,
+   28.0
+  ],
+  [
+   1031.6,
+   39.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1030,
+  38
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows white blob with dark elements; no readable Search label yet, peripheral blur only.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 450,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2344,
+   "out_tok": 65
+  },
+  {
+   "observation": "Central white blob with dark elements; no readable label yet. Check the white area's neighbors.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2398,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gold banner with logo and partial text at top; no readable Search label yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 603.2,
+   "fy": 310.4,
+   "in_tok": 2437,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gold banner and promo text visible; no Search button seen yet in periphery.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 916.8,
+   "fy": 348.0,
+   "in_tok": 2471,
+   "out_tok": 60
+  },
+  {
+   "observation": "Download button under gaze; promo text visible, no Search label readable yet; left and bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 990.2,
+   "fy": 524.0,
+   "in_tok": 2506,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sign Up button under gaze; target Search not readable here, left-bottom area unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 300.4,
+   "fy": 652.7,
+   "in_tok": 2551,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows sign-up body text; no Search label readable; top-left and right areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 127.0,
+   "fy": 774.5,
+   "in_tok": 2591,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Editors' Picks header; list items blurred, no readable Search label nearby yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 300.3,
+   "fy": 265.1,
+   "in_tok": 2634,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on editors' picks list; rows show dollar amounts and flags, no readable Search label yet.",
+   "decision": "fixate",
+   "x": 294,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 294.6,
+   "fy": 428.5,
+   "in_tok": 2676,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on editors' pick rows; list items show amounts, no readable Search label; top-right and top-left unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 314.9,
+   "fy": 565.3,
+   "in_tok": 2720,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top-right nav shows Reviews and Poker Tour; top-left logo area unchecked, no Search label readable yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 946.0,
+   "fy": 207.7,
+   "in_tok": 2769,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top-left logo area and nav bar remain unchecked; current gaze near Poker Rules link, no Search seen.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 241.5,
+   "fy": 83.6,
+   "in_tok": 2819,
+   "out_tok": 72
+  },
+  {
+   "observation": "Nav bar near gaze shows Best Poker Sites and Reviews; no Search label readable yet in periphery.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 178,
+   "belief_present": 45,
+   "fx": 401.5,
+   "fy": 165.2,
+   "in_tok": 2867,
+   "out_tok": 72
+  },
+  {
+   "observation": "Nav bar current gaze shows Best Poker Freerolls; no Search label seen yet; unchecked areas remain.",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 618.8,
+   "fy": 173.9,
+   "in_tok": 2915,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on Download area; bottom-right disclaimer text blurred, no Search label seen; top-right unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 1002.4,
+   "fy": 658.6,
+   "in_tok": 2966,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on top-right sponsor area; nav bar and PartyPoker badge visible, no Search label readable yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 130,
+   "belief_present": 30,
+   "fx": 1096.8,
+   "fy": 168.4,
+   "in_tok": 3016,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on sponsor badge; top-right area read, no Search label; left-top and bottom-right remain unchecked.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 1150.8,
+   "fy": 128.6,
+   "in_tok": 3066,
+   "out_tok": 74
+  },
+  {
+   "observation": "Search input box at top right is under the red circle, appears to be the search field with placeholder text.",
+   "decision": "fixate",
+   "x": 1030,
+   "y": 38,
+   "belief_present": 85,
+   "fx": 1029.0,
+   "fy": 28.0,
+   "in_tok": 3116,
+   "out_tok": 63
+  },
+  {
+   "observation": "Search input box with 'Search...' placeholder sits under current gaze at top right.",
+   "decision": "found",
+   "x": 1030,
+   "y": 38,
+   "belief_present": 90,
+   "fx": 1031.6,
+   "fy": 39.6,
+   "in_tok": 3155,
+   "out_tok": 292
+  }
+ ]
+}

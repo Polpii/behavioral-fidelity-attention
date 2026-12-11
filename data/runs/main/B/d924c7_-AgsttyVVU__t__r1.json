@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "d924c7_-AgsttyVVU",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:51+00:00",
+ "seconds": 14.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   560.0,
+   500.0
+  ],
+  [
+   1210.0,
+   500.0
+  ],
+  [
+   1210.0,
+   630.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1210,
+  630
+ ],
+ "steps": [
+  {
+   "observation": "Blurred movie poster cards and header; no readable Vault label near center yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2449,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred movie posters and header; the central poster is The Dissident, not The Vault.",
+   "decision": "fixate",
+   "x": 1210,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 560.0,
+   "fy": 500.0,
+   "in_tok": 2449,
+   "out_tok": 63
+  },
+  {
+   "observation": "Movie poster with text 'THE VAULT' visible at bottom, likely the target.",
+   "decision": "fixate",
+   "x": 1210,
+   "y": 630,
+   "belief_present": 70,
+   "fx": 1210.0,
+   "fy": 500.0,
+   "in_tok": 2450,
+   "out_tok": 63
+  },
+  {
+   "observation": "Movie poster with red circle at gaze reads THE VAULT clearly.",
+   "decision": "found",
+   "x": 1210,
+   "y": 630,
+   "belief_present": 97,
+   "fx": 1210.0,
+   "fy": 630.0,
+   "in_tok": 2450,
+   "out_tok": 63
+  }
+ ]
+}

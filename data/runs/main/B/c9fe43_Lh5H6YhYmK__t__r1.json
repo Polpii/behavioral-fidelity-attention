@@ -1,0 +1,160 @@
+{
+ "agent": "B",
+ "task_id": "c9fe43_Lh5H6YhYmK",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:43:13+00:00",
+ "seconds": 32.6,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   150.0,
+   318.0
+  ],
+  [
+   150.0,
+   200.0
+  ],
+  [
+   150.0,
+   317.0
+  ],
+  [
+   150.0,
+   190.0
+  ],
+  [
+   150.0,
+   317.0
+  ],
+  [
+   150.0,
+   224.0
+  ],
+  [
+   110.0,
+   340.0
+  ],
+  [
+   95.0,
+   480.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  95,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI panels; no readable Blender.exe label near gaze; left list has blue selected row.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 318,
+   "belief_present": 50,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1647,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp list near gaze shows rebelle 4.exe, Photoshop, Painter; no Blender yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 318.0,
+   "in_tok": 1647,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp list shows Zbrushcoremini, Zbrushcore, Zbrush, x, sublime; Blender not visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 317,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 200.0,
+   "in_tok": 1647,
+   "out_tok": 80
+  },
+  {
+   "observation": "Sharp list around gaze shows rebelle 4, Photoshop, Painter; no Blender.exe nearby.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 190,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 317.0,
+   "in_tok": 1647,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp list shows Zbrushcoremini, Zbrushcore, Zbrush, x, sublime_text; Blender not yet seen; highlighted row is blurred.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 317,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 190.0,
+   "in_tok": 1647,
+   "out_tok": 92
+  },
+  {
+   "observation": "Sharp list items near gaze; highlighted item reads rebelle 4.exe, not Blender. Blender likely lower or higher in list.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 224,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 317.0,
+   "in_tok": 1647,
+   "out_tok": 80
+  },
+  {
+   "observation": "Sharp list shows Zbrush, x.exe, sublime_text, Sai2, Resolve; no Blender.exe visible yet",
+   "decision": "fixate",
+   "x": 110,
+   "y": 340,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 224.0,
+   "in_tok": 1647,
+   "out_tok": 84
+  },
+  {
+   "observation": "List of exe names; blurred at edges. Bottom items near y=505 unclear, possibly Blender.exe.",
+   "decision": "fixate",
+   "x": 95,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 110.0,
+   "fy": 340.0,
+   "in_tok": 1647,
+   "out_tok": 77
+  },
+  {
+   "observation": "Sharp list item near gaze reads Blender.exe at bottom of list.",
+   "decision": "found",
+   "x": 95,
+   "y": 506,
+   "belief_present": 95,
+   "fx": 95.0,
+   "fy": 480.0,
+   "in_tok": 1647,
+   "out_tok": 57
+  }
+ ]
+}

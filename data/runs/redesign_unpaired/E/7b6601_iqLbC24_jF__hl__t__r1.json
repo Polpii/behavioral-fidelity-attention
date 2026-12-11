@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "7b6601_iqLbC24_jF__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   719.0,
+   450.0
+  ],
+  [
+   719.0,
+   450.0
+  ],
+  [
+   726.0,
+   478.0
+  ],
+  [
+   760.0,
+   420.0
+  ],
+  [
+   690.0,
+   480.0
+  ],
+  [
+   640.0,
+   520.0
+  ],
+  [
+   560.0,
+   330.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   640.0,
+   240.0
+  ],
+  [
+   750.0,
+   165.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:57:25+00:00",
+ "seconds": 31.5,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   719.0,
+   450.0
+  ],
+  [
+   719.0,
+   450.0
+  ],
+  [
+   724.1,
+   478.8
+  ],
+  [
+   761.8,
+   412.0
+  ],
+  [
+   680.1,
+   494.4
+  ],
+  [
+   643.7,
+   531.3
+  ],
+  [
+   583.7,
+   332.0
+  ],
+  [
+   386.2,
+   125.1
+  ],
+  [
+   577.9,
+   261.1
+  ],
+  [
+   730.2,
+   157.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  730,
+  167
+ ],
+ "steps": [
+  {
+   "observation": "Sharp circle shows text fragments with dark glyphs, possibly the target label; reading unclear.",
+   "decision": "fixate",
+   "x": 719,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2642,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current sharp view shows dark glyph-like fragments, not clearly readable; need closer look",
+   "decision": "fixate",
+   "x": 719,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 719.0,
+   "fy": 450.0,
+   "in_tok": 2698,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp view shows dark glyph fragments still unreadable; a blue dot mark nearby.",
+   "decision": "fixate",
+   "x": 726,
+   "y": 478,
+   "belief_present": 50,
+   "fx": 719.0,
+   "fy": 450.0,
+   "in_tok": 2738,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows dark glyph fragments near center, still unreadable; not clearly the target label.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 724.1,
+   "fy": 478.8,
+   "in_tok": 2780,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp circle shows dark glyph fragments on a grey label, still not clearly readable as 'the collection'.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 761.8,
+   "fy": 412.0,
+   "in_tok": 2822,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp view shows garbled dark glyphs on grey label, still not readable as target text.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 680.1,
+   "fy": 494.4,
+   "in_tok": 2869,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows garbled label text on grey object, still unreadable; the text looks like it could be the target.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 643.7,
+   "fy": 531.3,
+   "in_tok": 2908,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows an eye and dark shadow; no readable target text here; label text earlier unclear.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 583.7,
+   "fy": 332.0,
+   "in_tok": 2952,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current sharp view shows FRM vintage ivy text, not the target label.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 386.2,
+   "fy": 125.1,
+   "in_tok": 2995,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current view shows dark eye shadow; no readable target text here; orange blob at top right unexplored.",
+   "decision": "fixate",
+   "x": 750,
+   "y": 165,
+   "belief_present": 40,
+   "fx": 577.9,
+   "fy": 261.1,
+   "in_tok": 3029,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows THE COLLECTION button label in orange highlight, matching target text.",
+   "decision": "found",
+   "x": 730,
+   "y": 167,
+   "belief_present": 95,
+   "fx": 730.2,
+   "fy": 157.9,
+   "in_tok": 3071,
+   "out_tok": 61
+  }
+ ]
+}

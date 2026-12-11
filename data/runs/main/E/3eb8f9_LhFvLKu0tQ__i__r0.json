@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "3eb8f9_LhFvLKu0tQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   560.0,
+   400.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   280.0,
+   300.0
+  ],
+  [
+   240.0,
+   600.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   470.0,
+   173.0
+  ],
+  [
+   1000.0,
+   177.0
+  ],
+  [
+   600.0,
+   175.0
+  ],
+  [
+   603.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:03:53+00:00",
+ "seconds": 31.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   562.9,
+   401.4
+  ],
+  [
+   338.5,
+   767.1
+  ],
+  [
+   217.2,
+   329.8
+  ],
+  [
+   219.9,
+   593.0
+  ],
+  [
+   361.6,
+   227.1
+  ],
+  [
+   480.6,
+   177.3
+  ],
+  [
+   992.6,
+   197.9
+  ],
+  [
+   665.4,
+   120.0
+  ],
+  [
+   596.9,
+   182.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  603,
+  174
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on boots/uniform area; text 'Uniform' visible, target 'LINKS' not seen yet; check nearby labels.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2541,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on Work Boots label; no LINKS button visible yet, text blurred in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 562.9,
+   "fy": 401.4,
+   "in_tok": 2609,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near orange and yellow logos on left; no LINKS button seen yet, check left column text.",
+   "decision": "fixate",
+   "x": 280,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 338.5,
+   "fy": 767.1,
+   "in_tok": 2651,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left menu items visible but none read as LINKS; gaze on menu area now.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 217.2,
+   "fy": 329.8,
+   "in_tok": 2693,
+   "out_tok": 59
+  },
+  {
+   "observation": "Left menu items read as Accessories, Hats, Skirts; no LINKS seen yet nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 219.9,
+   "fy": 593.0,
+   "in_tok": 2728,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on ARTICLES tab area; LINKS-style dark button not seen yet, check top nav.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 173,
+   "belief_present": 55,
+   "fx": 361.6,
+   "fy": 227.1,
+   "in_tok": 2772,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top nav bar visible with ARTICLES and METRO EVENTS; no LINKS label seen yet, right side unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 177,
+   "belief_present": 45,
+   "fx": 480.6,
+   "fy": 177.3,
+   "in_tok": 2817,
+   "out_tok": 76
+  },
+  {
+   "observation": "Top nav bar right side has social icons; LINKS button may be in unread nav area left of search.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 175,
+   "belief_present": 45,
+   "fx": 992.6,
+   "fy": 197.9,
+   "in_tok": 2868,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on top nav; LINKS label appears near x=603 in nav bar, partially obscured by circle edge.",
+   "decision": "fixate",
+   "x": 603,
+   "y": 175,
+   "belief_present": 70,
+   "fx": 665.4,
+   "fy": 120.0,
+   "in_tok": 2908,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows LINKS label clearly in nav bar at center-right within circle.",
+   "decision": "found",
+   "x": 603,
+   "y": 174,
+   "belief_present": 95,
+   "fx": 596.9,
+   "fy": 182.7,
+   "in_tok": 2956,
+   "out_tok": 60
+  }
+ ]
+}

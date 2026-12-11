@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "72cfd2_AX5CV1bwsW__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   470.0,
+   335.0
+  ],
+  [
+   375.0,
+   435.0
+  ],
+  [
+   390.0,
+   200.0
+  ],
+  [
+   375.0,
+   545.0
+  ],
+  [
+   380.0,
+   540.0
+  ],
+  [
+   640.0,
+   320.0
+  ],
+  [
+   640.0,
+   560.0
+  ],
+  [
+   880.0,
+   420.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1100.0,
+   200.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   150.0,
+   200.0
+  ],
+  [
+   210.0,
+   215.0
+  ],
+  [
+   140.0,
+   330.0
+  ],
+  [
+   210.0,
+   325.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:00:19+00:00",
+ "seconds": 44.0,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   462.8,
+   331.0
+  ],
+  [
+   391.2,
+   427.7
+  ],
+  [
+   397.5,
+   236.4
+  ],
+  [
+   372.4,
+   545.9
+  ],
+  [
+   379.8,
+   541.0
+  ],
+  [
+   641.5,
+   341.3
+  ],
+  [
+   667.1,
+   524.4
+  ],
+  [
+   898.7,
+   458.7
+  ],
+  [
+   988.9,
+   354.3
+  ],
+  [
+   1015.4,
+   549.6
+  ],
+  [
+   1108.9,
+   223.6
+  ],
+  [
+   667.9,
+   255.9
+  ],
+  [
+   395.3,
+   635.6
+  ],
+  [
+   199.9,
+   616.0
+  ],
+  [
+   136.1,
+   246.0
+  ],
+  [
+   223.5,
+   208.7
+  ],
+  [
+   142.4,
+   333.3
+  ],
+  [
+   218.7,
+   325.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  233,
+  335
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; periphery shows a text-like label near left panel and a TUTITU English box right.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 335,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1950,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Kids Pedia label; target 'appu series' not yet seen, check left panel tiles.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 435,
+   "belief_present": 60,
+   "fx": 462.8,
+   "fy": 331.0,
+   "in_tok": 2005,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows eLearn Box tile in focus; no 'appu series' label visible yet.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 391.2,
+   "fy": 427.7,
+   "in_tok": 2050,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Kids TV 123 tile; no appu series label visible yet, check lower tiles.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 545,
+   "belief_present": 60,
+   "fx": 397.5,
+   "fy": 236.4,
+   "in_tok": 2090,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current tile at gaze is partly hidden label; the lower left tile text unreadable, check its label.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 372.4,
+   "fy": 545.9,
+   "in_tok": 2133,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on Hoopla Kids tile; label partly hidden; TuTiTu English box on right unread.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 379.8,
+   "fy": 541.0,
+   "in_tok": 2175,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on TuTiTu English box; left tiles checked, no appu series label seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 641.5,
+   "fy": 341.3,
+   "in_tok": 2222,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on TuTiTu Songs tile; right column tiles checked, no appu series label seen yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 667.1,
+   "fy": 524.4,
+   "in_tok": 2263,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on TuTiTu Songs tile; right side shows a partly visible 10 min tile, no appu label seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 898.7,
+   "fy": 458.7,
+   "in_tok": 2308,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze on TuTiTu Language Spanish tile; no appu series label seen yet, unexplored areas remain on right",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 988.9,
+   "fy": 354.3,
+   "in_tok": 2358,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze shows TuTiTu Specials Sweets; no appu series label seen; left and right tiles checked, unexplored top-right and bottom-left remain.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 1015.4,
+   "fy": 549.6,
+   "in_tok": 2410,
+   "out_tok": 89
+  },
+  {
+   "observation": "Top-right tile with TuTiTu logo checked by gaze area; no appu series label visible; unexplored left-bottom and top regions remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 1108.9,
+   "fy": 223.6,
+   "in_tok": 2475,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze at center-left tile area; no appu series label visible; unexplored left-bottom and top regions remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 667.9,
+   "fy": 255.9,
+   "in_tok": 2532,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-left; lower-left area near Hoopla tile unexplored, no appu label seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 395.3,
+   "fy": 635.6,
+   "in_tok": 2578,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-left Nursery Day tile; no appu series label readable yet, top-left unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 199.9,
+   "fy": 616.0,
+   "in_tok": 2624,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top-left TuTiTu tile; label near it unreadable, top-left region unexplored, no appu series seen yet.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 215,
+   "belief_present": 35,
+   "fx": 136.1,
+   "fy": 246.0,
+   "in_tok": 2671,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze on Tutitu TV tile; left tiles mostly checked, no appu series label readable yet.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 223.5,
+   "fy": 208.7,
+   "in_tok": 2724,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Appu Series-like tile at left; label partly obscured, needs closer check.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 325,
+   "belief_present": 55,
+   "fx": 142.4,
+   "fy": 333.3,
+   "in_tok": 2769,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze is on the Appu Series tile now; label reads Appu Series clearly within red circle.",
+   "decision": "found",
+   "x": 233,
+   "y": 335,
+   "belief_present": 95,
+   "fx": 218.7,
+   "fy": 325.6,
+   "in_tok": 2809,
+   "out_tok": 64
+  }
+ ]
+}

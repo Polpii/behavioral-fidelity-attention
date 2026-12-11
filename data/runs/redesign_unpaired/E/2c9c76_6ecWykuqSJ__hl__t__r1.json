@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "2c9c76_6ecWykuqSJ__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a83f8f",
+  "patience": 33,
+  "speed": 0.184,
+  "hasty": 0.1,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   150.0
+  ],
+  [
+   800.0,
+   60.0
+  ],
+  [
+   655.0,
+   95.0
+  ],
+  [
+   700.0,
+   230.0
+  ],
+  [
+   760.0,
+   420.0
+  ],
+  [
+   700.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:00:42+00:00",
+ "seconds": 11.8,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   230.9,
+   164.5
+  ],
+  [
+   680.6,
+   4.8
+  ],
+  [
+   643.7,
+   103.9
+  ],
+  [
+   694.7,
+   228.7
+  ],
+  [
+   740.4,
+   410.2
+  ],
+  [
+   691.3,
+   487.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  651,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google logo at center; peripheral layout shows no readable Settings label yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1688,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top-left area is blank white; no readable Settings label in periphery yet",
+   "decision": "fixate",
+   "x": 800,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 230.9,
+   "fy": 164.5,
+   "in_tok": 1740,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top-right area has a red circle and small blurry elements; no readable Settings label yet.",
+   "decision": "fixate",
+   "x": 655,
+   "y": 95,
+   "belief_present": 60,
+   "fx": 680.6,
+   "fy": 4.8,
+   "in_tok": 1773,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on actions panel; no Settings label readable nearby; lower-right area unexplored",
+   "decision": "fixate",
+   "x": 700,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 643.7,
+   "fy": 103.9,
+   "in_tok": 1811,
+   "out_tok": 69
+  },
+  {
+   "observation": "Actions panel items readable; no Settings label; lower-right area unexplored",
+   "decision": "fixate",
+   "x": 760,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 694.7,
+   "fy": 228.7,
+   "in_tok": 1851,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current gaze shows blurred panel items; lower menu area around Usage still unreadable.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 740.4,
+   "fy": 410.2,
+   "in_tok": 1885,
+   "out_tok": 63
+  },
+  {
+   "observation": "Settings label with orange highlight visible at lower right of menu, near current gaze.",
+   "decision": "found",
+   "x": 651,
+   "y": 541,
+   "belief_present": 95,
+   "fx": 691.3,
+   "fy": 487.1,
+   "in_tok": 1924,
+   "out_tok": 63
+  }
+ ]
+}

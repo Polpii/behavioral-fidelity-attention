@@ -1,0 +1,67 @@
+{
+ "agent": "C",
+ "task_id": "a76ed6_MNa9S7qYf0",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:19:58+00:00",
+ "seconds": 43.1,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   700.0,
+   455.0
+  ],
+  [
+   718.0,
+   470.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  742,
+  456
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; a banner reading 'caring in FULL COLOR' appears at right of gaze, likely the target.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 455,
+   "belief_present": 70,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2178,
+   "out_tok": 72
+  },
+  {
+   "observation": "Banner 'caring in FULL COLOR' sits under gaze; target text FULL COLOR seems present but needs sharper check",
+   "decision": "fixate",
+   "x": 718,
+   "y": 470,
+   "belief_present": 80,
+   "fx": 700.0,
+   "fy": 455.0,
+   "in_tok": 2239,
+   "out_tok": 76
+  },
+  {
+   "observation": "Banner 'caring in FULL COLOR' under gaze; FULL COLOR text visible in sharp view",
+   "decision": "found",
+   "x": 742,
+   "y": 456,
+   "belief_present": 92,
+   "fx": 718.0,
+   "fy": 470.0,
+   "in_tok": 2291,
+   "out_tok": 68
+  }
+ ]
+}

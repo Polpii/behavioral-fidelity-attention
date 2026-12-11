@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:49:28+00:00",
+ "seconds": 7.6,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   440.0,
+   180.0
+  ],
+  [
+   432.0,
+   226.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  432,
+  226
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings dialog; right-side grey percentage fields near top-right, unclear which reads 80 %.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 180,
+   "belief_present": 55,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1269,
+   "out_tok": 75
+  },
+  {
+   "observation": "Red circle covers 10%, 20%, 80% dropdowns; 80% visible at right but blurred, need sharp check",
+   "decision": "fixate",
+   "x": 432,
+   "y": 226,
+   "belief_present": 45,
+   "fx": 440.0,
+   "fy": 180.0,
+   "in_tok": 1328,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on the 80% dropdown inside red circle; text appears to read 80%, verifying sharply.",
+   "decision": "found",
+   "x": 432,
+   "y": 226,
+   "belief_present": 92,
+   "fx": 432.0,
+   "fy": 226.0,
+   "in_tok": 1378,
+   "out_tok": 67
+  }
+ ]
+}

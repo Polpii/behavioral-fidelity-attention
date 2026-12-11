@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_7LpZoYafha__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8af58",
+  "patience": 17,
+  "speed": -0.36,
+  "hasty": 0.413,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   100.0,
+   290.0
+  ],
+  [
+   110.0,
+   215.0
+  ],
+  [
+   250.0,
+   130.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   160.0,
+   490.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:45+00:00",
+ "seconds": 9.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   110.3,
+   294.8
+  ],
+  [
+   118.8,
+   208.3
+  ],
+  [
+   273.1,
+   128.9
+  ],
+  [
+   216.3,
+   436.5
+  ],
+  [
+   163.1,
+   498.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  130,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Center shows 'seen WiFi networks' text; peripheral blurred labels, nothing readable as Popwifi Connect yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 290,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 78
+  },
+  {
+   "observation": "Top blurred label near y=215 resembles 'Popwifi Net...' text, not yet clearly read.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 215,
+   "belief_present": 45,
+   "fx": 110.3,
+   "fy": 294.8,
+   "in_tok": 1407,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows 'Usage Stats' with 'Popwifi Network' subtitle; target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 118.8,
+   "fy": 208.3,
+   "in_tok": 1452,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows Message and Usage Stats rows; no Popwifi Connect label read yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 273.1,
+   "fy": 128.9,
+   "in_tok": 1502,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred 'nnect' label near bottom-center of the list, possibly the target button.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 490,
+   "belief_present": 60,
+   "fx": 216.3,
+   "fy": 436.5,
+   "in_tok": 1543,
+   "out_tok": 171
+  },
+  {
+   "observation": "Current gaze shows 'opwifi Connect' with subtitle 'disable the app' clearly in the red circle.",
+   "decision": "found",
+   "x": 130,
+   "y": 492,
+   "belief_present": 95,
+   "fx": 163.1,
+   "fy": 498.2,
+   "in_tok": 1581,
+   "out_tok": 70
+  }
+ ]
+}

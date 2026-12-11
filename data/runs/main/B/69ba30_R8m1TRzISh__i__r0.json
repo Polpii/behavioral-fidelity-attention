@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "69ba30_R8m1TRzISh",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:35:43+00:00",
+ "seconds": 8.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   240.0
+  ],
+  [
+   170.0,
+   236.0
+  ],
+  [
+   170.0,
+   95.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  92
+ ],
+ "steps": [
+  {
+   "observation": "Blurred keypad with digits; the gaze area shows digit 5 but no text field reading Enter Pin Code is sharp yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1153,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on pin entry field; blurred text inside, not yet clearly read as target.",
+   "decision": "fixate",
+   "x": 170,
+   "y": 236,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 240.0,
+   "in_tok": 1153,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on blurred pin entry box; no clear target text visible yet",
+   "decision": "fixate",
+   "x": 170,
+   "y": 95,
+   "belief_present": 40,
+   "fx": 170.0,
+   "fy": 236.0,
+   "in_tok": 1153,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red circle sits on text 'Enter Pin Code' near the target; it matches the target text.",
+   "decision": "found",
+   "x": 150,
+   "y": 92,
+   "belief_present": 90,
+   "fx": 170.0,
+   "fy": 95.0,
+   "in_tok": 1153,
+   "out_tok": 62
+  }
+ ]
+}

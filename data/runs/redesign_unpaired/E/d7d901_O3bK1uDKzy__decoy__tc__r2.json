@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "916ea3",
+  "patience": 38,
+  "speed": 0.032,
+  "hasty": 0.115,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   850.0,
+   200.0
+  ],
+  [
+   845.0,
+   280.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:06:28+00:00",
+ "seconds": 7.0,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   875.9,
+   220.1
+  ],
+  [
+   839.9,
+   273.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  839,
+  273
+ ],
+ "steps": [
+  {
+   "observation": "Center shows white area with partial text; orange background region at upper right may hold target.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2278,
+   "out_tok": 58
+  },
+  {
+   "observation": "Orange box upper right shows 'Solutions for business' below 'home'; text partly blurred, needs closer look.",
+   "decision": "fixate",
+   "x": 845,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 875.9,
+   "fy": 220.1,
+   "in_tok": 2325,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on 'Energy Solutions for My Business' orange box; text appears to match target, verifying.",
+   "decision": "found",
+   "x": 839,
+   "y": 273,
+   "belief_present": 85,
+   "fx": 839.9,
+   "fy": 273.3,
+   "in_tok": 2372,
+   "out_tok": 72
+  }
+ ]
+}

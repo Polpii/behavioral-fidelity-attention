@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "55d636",
+  "patience": 18,
+  "speed": 0.49,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   60.0
+  ],
+  [
+   110.0,
+   52.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:24+00:00",
+ "seconds": 4.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   202.8,
+   39.6
+  ],
+  [
+   121.2,
+   32.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  50
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; yellow region at top, dark jumbled region at bottom.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1336,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze at top yellow bar; text reads 'flight searches' partially, left part obscured by blur",
+   "decision": "fixate",
+   "x": 110,
+   "y": 52,
+   "belief_present": 55,
+   "fx": 202.8,
+   "fy": 39.6,
+   "in_tok": 1385,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on top yellow bar; text 'Recent flight searches' is visible in red circle area near left edge of text.",
+   "decision": "found",
+   "x": 150,
+   "y": 50,
+   "belief_present": 92,
+   "fx": 121.2,
+   "fy": 32.8,
+   "in_tok": 1428,
+   "out_tok": 70
+  }
+ ]
+}

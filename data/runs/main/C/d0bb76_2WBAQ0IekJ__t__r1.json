@@ -1,0 +1,385 @@
+{
+ "agent": "C",
+ "task_id": "d0bb76_2WBAQ0IekJ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:16+00:00",
+ "seconds": 100.5,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   330.0,
+   420.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1000.0,
+   580.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   480.0
+  ],
+  [
+   900.0,
+   460.0
+  ],
+  [
+   900.0,
+   290.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   1000.0,
+   380.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1000.0,
+   580.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   900.0,
+   290.0
+  ],
+  [
+   880.0,
+   285.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   820.0,
+   280.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   125.0,
+   240.0
+  ],
+  [
+   57.0,
+   88.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; sharp area shows Wheel, WheelClick, Stay (beta) options; no Running seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 1935,
+   "out_tok": 80
+  },
+  {
+   "observation": "Center cell shows arrows; peripheral text blurred; Running not seen yet in list area",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 420.0,
+   "in_tok": 1999,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current sharp area shows a list with Media, Tab, Window items; no Running visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 420.0,
+   "in_tok": 2039,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current sharp area shows list items near Website and Ntwork; no Running visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2080,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current sharp area shows list items near Media, Tab, Window; no Running visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 580,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 2119,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp area shows blurred list items; no Running seen; list bottom remains unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 580.0,
+   "in_tok": 2159,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current sharp area shows list items Media, Tab, Window; no Running visible; unchecked areas remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 2200,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp area shows list items near Website and Network; Running not visible; list bottom unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2246,
+   "out_tok": 67
+  },
+  {
+   "observation": "List bottom near y=495 blurred; Running may be among unchecked list items below Process.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 460,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 480.0,
+   "in_tok": 2289,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current sharp area shows Page Down/Up, Home/End, Custom; Running not visible; check list items above.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 290,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 460.0,
+   "in_tok": 2327,
+   "out_tok": 70
+  },
+  {
+   "observation": "Dropdown list items visible blurred; Running not seen in sharp areas yet; check upper list items.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 290.0,
+   "in_tok": 2373,
+   "out_tok": 68
+  },
+  {
+   "observation": "Dropdown list visible; Running not seen; upper items above Volume unchecked, list bottom checked partially.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 260.0,
+   "in_tok": 2417,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dropdown list items remain blurred; Running not visible in current sharp area; list items above Volume unchecked",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 380.0,
+   "in_tok": 2464,
+   "out_tok": 70
+  },
+  {
+   "observation": "Dropdown list items remain blurred; Running not seen; bottom item Custom checked, nothing else nearby",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 580,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 2510,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current sharp area shows empty space below Custom; Running not visible; dropdown items above Volume unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 580.0,
+   "in_tok": 2557,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dropdown list items above Volume remain unchecked; the top area near None is still blurred.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 290,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 260.0,
+   "in_tok": 2604,
+   "out_tok": 63
+  },
+  {
+   "observation": "Dropdown items None, Volume, Media, Tab, Window seen; Running not visible yet; upper area near None blurred.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 285,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 290.0,
+   "in_tok": 2643,
+   "out_tok": 80
+  },
+  {
+   "observation": "Dropdown items None, Volume, Media, Tab, Window, VirtualDesktop, Custom seen; Running not found yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 880.0,
+   "fy": 285.0,
+   "in_tok": 2694,
+   "out_tok": 78
+  },
+  {
+   "observation": "Dropdown list fully sampled around Volume to Custom; no Running seen; upper items near None still blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2748,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dropdown list sampled from Volume to Custom; Running not seen; top area near None still blurred.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2795,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dropdown fully sampled except top near Volume header; Running not seen yet; check upper list area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 820.0,
+   "fy": 280.0,
+   "in_tok": 2838,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dropdown items sampled with no Running; left cells still blurred and unchecked.",
+   "decision": "fixate",
+   "x": 125,
+   "y": 240,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 250.0,
+   "in_tok": 2881,
+   "out_tok": 382
+  },
+  {
+   "observation": "Blurred green tab at top-left resembles Running label; unchecked region.",
+   "decision": "fixate",
+   "x": 57,
+   "y": 88,
+   "belief_present": 60,
+   "fx": 125.0,
+   "fy": 240.0,
+   "in_tok": 2918,
+   "out_tok": 145
+  },
+  {
+   "observation": "Green Running label is sharp now at top-left, matches target text.",
+   "decision": "found",
+   "x": 55,
+   "y": 88,
+   "belief_present": 97,
+   "fx": 57.0,
+   "fy": 88.0,
+   "in_tok": 2952,
+   "out_tok": 52
+  }
+ ]
+}

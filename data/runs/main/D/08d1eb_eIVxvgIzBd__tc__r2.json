@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "08d1eb_eIVxvgIzBd",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:39:24+00:00",
+ "seconds": 13.8,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   420.0,
+   450.0
+  ],
+  [
+   540.0,
+   560.0
+  ],
+  [
+   900.0,
+   560.0
+  ],
+  [
+   1000.0,
+   300.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1007,
+  319
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on grey bar with white stripe; text not readable, blurred periphery shows blue and grey bands.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1868,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on blue notification list; text reads Gimmicky and Looks very... no disconnect yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1927,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Haha, yep message; grey bar below unread, need check it",
+   "decision": "fixate",
+   "x": 420,
+   "y": 450,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 1971,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on grey message 'Hm, guess I'll see what it's'; no disconnect visible yet, check other areas.",
+   "decision": "fixate",
+   "x": 540,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 420.0,
+   "fy": 450.0,
+   "in_tok": 2005,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze in empty white area below grey message; no text readable here; right side unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 540.0,
+   "fy": 560.0,
+   "in_tok": 2055,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze in empty white area bottom right; right side blurred, no grey button visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 560.0,
+   "in_tok": 2092,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze now on Stranger 2 panel; Disconnect button is sharp and readable at its center.",
+   "decision": "found",
+   "x": 1007,
+   "y": 319,
+   "belief_present": 95,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2132,
+   "out_tok": 71
+  }
+ ]
+}

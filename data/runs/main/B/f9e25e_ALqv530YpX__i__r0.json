@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:27+00:00",
+ "seconds": 12.2,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   300.0,
+   380.0
+  ],
+  [
+   445.0,
+   380.0
+  ],
+  [
+   420.0,
+   225.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  425,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with dropdowns; gaze at center, no clear 80% dropdown visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1200,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred dropdowns visible; the sharp region shows Microsoft Sans Serif dropdown, not 80%.",
+   "decision": "fixate",
+   "x": 445,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 380.0,
+   "in_tok": 1200,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp view shows '11 point' dropdown; target is an '80%' dropdown, not here.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 225,
+   "belief_present": 40,
+   "fx": 445.0,
+   "fy": 380.0,
+   "in_tok": 1200,
+   "out_tok": 66
+  },
+  {
+   "observation": "Dropdown at Normal row reads 80%, near gaze; matches target pattern.",
+   "decision": "found",
+   "x": 425,
+   "y": 225,
+   "belief_present": 92,
+   "fx": 420.0,
+   "fy": 225.0,
+   "in_tok": 1200,
+   "out_tok": 60
+  }
+ ]
+}

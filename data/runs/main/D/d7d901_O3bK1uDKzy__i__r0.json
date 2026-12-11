@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "d7d901_O3bK1uDKzy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:05:00+00:00",
+ "seconds": 8.5,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   860.0,
+   250.0
+  ],
+  [
+   843.0,
+   283.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  843,
+  283
+ ],
+ "steps": [
+  {
+   "observation": "Center shows faint menu text; target is white text on orange banner, likely orange area to upper right.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2217,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange banner at upper right reads Energy Solutions for Home; My Business item below is the candidate.",
+   "decision": "fixate",
+   "x": 843,
+   "y": 283,
+   "belief_present": 60,
+   "fx": 860.0,
+   "fy": 250.0,
+   "in_tok": 2270,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on My Business orange banner; text reads Energy Solutions for My Business, matching target.",
+   "decision": "found",
+   "x": 843,
+   "y": 283,
+   "belief_present": 95,
+   "fx": 843.0,
+   "fy": 283.0,
+   "in_tok": 2313,
+   "out_tok": 64
+  }
+ ]
+}

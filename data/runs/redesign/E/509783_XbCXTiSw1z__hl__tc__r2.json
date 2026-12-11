@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "509783_XbCXTiSw1z__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "85d8f6",
+  "patience": 36,
+  "speed": 0.321,
+  "hasty": 0.587,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   250.0,
+   375.0
+  ],
+  [
+   258.0,
+   370.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:49+00:00",
+ "seconds": 4.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   258.6,
+   375.1
+  ],
+  [
+   259.1,
+   370.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  259,
+  369
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on central cluster; left card is a Pooh birthday image, right card reads Happy Birthday on white.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 375,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1346,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows the Happy Birthday card, text appears to read Happy Birthday; checking closely",
+   "decision": "fixate",
+   "x": 258,
+   "y": 370,
+   "belief_present": 80,
+   "fx": 258.6,
+   "fy": 375.1,
+   "in_tok": 1406,
+   "out_tok": 73
+  },
+  {
+   "observation": "Happy Birthday card at gaze reads clearly; blue dots mark earlier looks, target seems present",
+   "decision": "found",
+   "x": 259,
+   "y": 369,
+   "belief_present": 90,
+   "fx": 259.1,
+   "fy": 370.0,
+   "in_tok": 1450,
+   "out_tok": 71
+  }
+ ]
+}

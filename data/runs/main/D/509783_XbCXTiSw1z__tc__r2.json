@@ -1,0 +1,284 @@
+{
+ "agent": "D",
+ "task_id": "509783_XbCXTiSw1z",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:44:33+00:00",
+ "seconds": 27.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   250.0,
+   370.0
+  ],
+  [
+   255.0,
+   255.0
+  ],
+  [
+   150.0,
+   250.0
+  ],
+  [
+   260.0,
+   370.0
+  ],
+  [
+   60.0,
+   370.0
+  ],
+  [
+   50.0,
+   250.0
+  ],
+  [
+   50.0,
+   180.0
+  ],
+  [
+   50.0,
+   100.0
+  ],
+  [
+   310.0,
+   140.0
+  ],
+  [
+   360.0,
+   140.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   260.0,
+   600.0
+  ],
+  [
+   365.0,
+   600.0
+  ],
+  [
+   365.0,
+   600.0
+  ],
+  [
+   360.0,
+   480.0
+  ],
+  [
+   360.0,
+   485.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  360,
+  485
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on centre; right card shows Happy Birthday text on white, not blue background",
+   "decision": "fixate",
+   "x": 250,
+   "y": 370,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1241,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows Happy Birthday card on white, not blue; need check other cards",
+   "decision": "fixate",
+   "x": 255,
+   "y": 255,
+   "belief_present": 30,
+   "fx": 250.0,
+   "fy": 370.0,
+   "in_tok": 1291,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows a birthday card on white; blue-background card not yet seen, check left-top card",
+   "decision": "fixate",
+   "x": 150,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 255.0,
+   "fy": 255.0,
+   "in_tok": 1328,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current card shows pink birthday design, not blue background; other cards still unchecked",
+   "decision": "fixate",
+   "x": 260,
+   "y": 370,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 250.0,
+   "in_tok": 1367,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current card shows Happy Birthday on white; blue-background card not found yet, check others",
+   "decision": "fixate",
+   "x": 60,
+   "y": 370,
+   "belief_present": 45,
+   "fx": 260.0,
+   "fy": 370.0,
+   "in_tok": 1402,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left card at gaze shows pink Happy Birthday cupcake; blue background not seen; check top-left dark card",
+   "decision": "fixate",
+   "x": 50,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 370.0,
+   "in_tok": 1439,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on dark top-left card with Happy Birthday text; not blue background; check top-left partly visible card",
+   "decision": "fixate",
+   "x": 50,
+   "y": 180,
+   "belief_present": 30,
+   "fx": 50.0,
+   "fy": 250.0,
+   "in_tok": 1486,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top-left balloon card shows Happy Birthday text, but background is white; blue-background card not yet checked",
+   "decision": "fixate",
+   "x": 50,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 50.0,
+   "fy": 180.0,
+   "in_tok": 1531,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many birthday cards seen; none with blue background yet. Top-right and bottom rows unchecked.",
+   "decision": "fixate",
+   "x": 310,
+   "y": 140,
+   "belief_present": 55,
+   "fx": 50.0,
+   "fy": 100.0,
+   "in_tok": 1575,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on top-right pink birthday card; text reads HAPPY, not blue background; check other unchecked cards",
+   "decision": "fixate",
+   "x": 360,
+   "y": 140,
+   "belief_present": 45,
+   "fx": 310.0,
+   "fy": 140.0,
+   "in_tok": 1618,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on top-right birthday card with HAPPY text; still no blue background seen; bottom row unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 360.0,
+   "fy": 140.0,
+   "in_tok": 1665,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on bottom card with Happy Birthday balloons on white; the blue-background card may be the bottom-right one",
+   "decision": "fixate",
+   "x": 260,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 1712,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-right partially visible card at edge shows pinkish birthday design, not clearly blue; check it",
+   "decision": "fixate",
+   "x": 365,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 260.0,
+   "fy": 600.0,
+   "in_tok": 1760,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on bottom-right card with colorful birthday text; background looks light, not clearly blue; blue-background cards unverified",
+   "decision": "fixate",
+   "x": 365,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 365.0,
+   "fy": 600.0,
+   "in_tok": 1804,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom-right card is light, not blue; blue-background area visible at mid-right edge",
+   "decision": "fixate",
+   "x": 360,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 365.0,
+   "fy": 600.0,
+   "in_tok": 1855,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on blue card with birthday text at mid-right; appears to match target background",
+   "decision": "fixate",
+   "x": 360,
+   "y": 485,
+   "belief_present": 80,
+   "fx": 360.0,
+   "fy": 480.0,
+   "in_tok": 1893,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze on blue card with happy birthday text at mid-right, matches target background",
+   "decision": "found",
+   "x": 360,
+   "y": 485,
+   "belief_present": 95,
+   "fx": 360.0,
+   "fy": 485.0,
+   "in_tok": 1929,
+   "out_tok": 58
+  }
+ ]
+}

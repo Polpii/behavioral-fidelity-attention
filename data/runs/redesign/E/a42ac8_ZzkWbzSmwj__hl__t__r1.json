@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "a42ac8_ZzkWbzSmwj__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de66b5",
+  "patience": 15,
+  "speed": -0.15,
+  "hasty": 0.153,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   180.0
+  ],
+  [
+   300.0,
+   360.0
+  ],
+  [
+   430.0,
+   250.0
+  ],
+  [
+   452.0,
+   475.0
+  ],
+  [
+   283.0,
+   300.0
+  ],
+  [
+   530.0,
+   530.0
+  ],
+  [
+   447.0,
+   565.0
+  ],
+  [
+   600.0,
+   540.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:46+00:00",
+ "seconds": 22.6,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   596.1,
+   187.7
+  ],
+  [
+   304.0,
+   348.1
+  ],
+  [
+   451.3,
+   236.8
+  ],
+  [
+   448.7,
+   418.1
+  ],
+  [
+   274.0,
+   294.0
+  ],
+  [
+   493.6,
+   451.4
+  ],
+  [
+   472.2,
+   584.7
+  ],
+  [
+   585.2,
+   534.3
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  585,
+  534
+ ],
+ "steps": [
+  {
+   "observation": "Centre shows a District Market image; text unreadable. Need to check nearby labels.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1937,
+   "out_tok": 61
+  },
+  {
+   "observation": "Centre shows a folder icon labelled Downloads; text unreadable, no File label seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 360,
+   "belief_present": 40,
+   "fx": 596.1,
+   "fy": 187.7,
+   "in_tok": 1987,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Pages folder; label reads Pages, not File. Other folders blurred in periphery.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 304.0,
+   "fy": 348.1,
+   "in_tok": 2029,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Documents folder; label reads Documents, not File. Remaining areas blurred.",
+   "decision": "fixate",
+   "x": 452,
+   "y": 475,
+   "belief_present": 55,
+   "fx": 451.3,
+   "fy": 236.8,
+   "in_tok": 2072,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Bangkok Street Food; label is not File. Top-left and bottom row remain blurred.",
+   "decision": "fixate",
+   "x": 283,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 448.7,
+   "fy": 418.1,
+   "in_tok": 2113,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Desktop folder area; label reads Desktop, not File. Bottom row blurred.",
+   "decision": "fixate",
+   "x": 530,
+   "y": 530,
+   "belief_present": 45,
+   "fx": 274.0,
+   "fy": 294.0,
+   "in_tok": 2158,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom row thumbnails blurred; no File label seen yet; check bottom row.",
+   "decision": "fixate",
+   "x": 447,
+   "y": 565,
+   "belief_present": 40,
+   "fx": 493.6,
+   "fy": 451.4,
+   "in_tok": 2201,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Volcanoes; label reads Volcanoes, not File. Bottom-right items blurred.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 472.2,
+   "fy": 584.7,
+   "in_tok": 2239,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Whitestone PDF; label under it reads Whitestone, not File; no File label seen.",
+   "decision": "absent",
+   "x": 585,
+   "y": 534,
+   "belief_present": 10,
+   "fx": 585.2,
+   "fy": 534.3,
+   "in_tok": 2285,
+   "out_tok": 67
+  }
+ ]
+}

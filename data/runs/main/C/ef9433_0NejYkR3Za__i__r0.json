@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "ef9433_0NejYkR3Za",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:43+00:00",
+ "seconds": 11.9,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   455.0,
+   330.0
+  ],
+  [
+   400.0,
+   350.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  400,
+  350
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grid of posters; a face with blue eyes appears left-center, possibly target.",
+   "decision": "fixate",
+   "x": 455,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1925,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on a face with blood spatter, likely the Dexter banner; text label needs checking.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 455.0,
+   "fy": 330.0,
+   "in_tok": 1977,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on Dexter banner with blood-spattered face; logo partly visible at left, matching target.",
+   "decision": "found",
+   "x": 400,
+   "y": 350,
+   "belief_present": 95,
+   "fx": 400.0,
+   "fy": 350.0,
+   "in_tok": 2019,
+   "out_tok": 66
+  }
+ ]
+}

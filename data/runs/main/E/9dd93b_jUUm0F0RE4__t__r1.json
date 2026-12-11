@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d325c0",
+  "patience": 20,
+  "speed": 0.143,
+  "hasty": 0.028,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   80.0
+  ],
+  [
+   180.0,
+   150.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:23:58+00:00",
+ "seconds": 5.6,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   300.5,
+   66.4
+  ],
+  [
+   173.2,
+   173.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  221,
+  184
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; dark jumbled text clusters at top and left periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 80,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1953,
+   "out_tok": 59
+  },
+  {
+   "observation": "Toolbar with Modify and Delete visible at top; no Travels label readable yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 300.5,
+   "fy": 66.4,
+   "in_tok": 2001,
+   "out_tok": 62
+  },
+  {
+   "observation": "Green label reading Travels is visible at right of the thumbnail under gaze.",
+   "decision": "found",
+   "x": 221,
+   "y": 184,
+   "belief_present": 95,
+   "fx": 173.2,
+   "fy": 173.8,
+   "in_tok": 2039,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "614eae_N2EDJYtyzN",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "916ea3",
+  "patience": 38,
+  "speed": 0.032,
+  "hasty": 0.115,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   600.0
+  ],
+  [
+   330.0,
+   660.0
+  ],
+  [
+   200.0,
+   520.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:43:23+00:00",
+ "seconds": 6.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   220.4,
+   605.2
+  ],
+  [
+   346.5,
+   655.8
+  ],
+  [
+   172.1,
+   487.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  477
+ ],
+ "steps": [
+  {
+   "observation": "Central blurred title text visible; no readable Share button in view; large blue blob top, dark bottom.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near article text; blue button at bottom right may be a share-like control.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 220.4,
+   "fy": 605.2,
+   "in_tok": 1377,
+   "out_tok": 58
+  },
+  {
+   "observation": "Ad banner at bottom right with Learn More button; no Share label visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 346.5,
+   "fy": 655.8,
+   "in_tok": 1411,
+   "out_tok": 60
+  },
+  {
+   "observation": "Share button visible inside red circle at center-left, gaze on it now",
+   "decision": "found",
+   "x": 205,
+   "y": 477,
+   "belief_present": 97,
+   "fx": 172.1,
+   "fy": 487.6,
+   "in_tok": 1447,
+   "out_tok": 53
+  }
+ ]
+}

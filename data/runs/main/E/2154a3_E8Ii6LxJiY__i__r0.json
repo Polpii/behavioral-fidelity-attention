@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d8c8aa",
+  "patience": 61,
+  "speed": -0.246,
+  "hasty": 0.087,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   250.0
+  ],
+  [
+   620.0,
+   170.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:01:53+00:00",
+ "seconds": 9.3,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   407.1,
+   260.4
+  ],
+  [
+   599.2,
+   168.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Center shows text lines; target is a small blue 'Reviews' button, not seen yet in periphery.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2346,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue header bar with Links text; target Reviews button not visible yet, check other bars nearby.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 170,
+   "belief_present": 45,
+   "fx": 407.1,
+   "fy": 260.4,
+   "in_tok": 2402,
+   "out_tok": 65
+  },
+  {
+   "observation": "Reviews button visible in blue header bar under gaze, matches target text",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 599.2,
+   "fy": 168.9,
+   "in_tok": 2443,
+   "out_tok": 59
+  }
+ ]
+}

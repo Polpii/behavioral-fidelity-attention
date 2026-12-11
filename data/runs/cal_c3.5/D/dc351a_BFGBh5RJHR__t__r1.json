@@ -1,0 +1,119 @@
+{
+ "agent": "D",
+ "task_id": "dc351a_BFGBh5RJHR",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:55:49+00:00",
+ "seconds": 13.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   60.0,
+   540.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   200.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; faint text fragments near center, nothing legible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1237,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred periphery shows avatars and text blocks; target label not yet legible here.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 1285,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation shows a post by phil-200 with French text; not the target.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 60.0,
+   "fy": 540.0,
+   "in_tok": 1322,
+   "out_tok": 57
+  },
+  {
+   "observation": "Blurred periphery; no legible match yet. Unexamined areas remain at top and bottom.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 1355,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows phil-2001 post with French text; target not here. Top area unexamined.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 1396,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp header text reads '...oid Virtuagym Users', matching the target label at the fixation.",
+   "decision": "found",
+   "x": 200,
+   "y": 60,
+   "belief_present": 90,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1434,
+   "out_tok": 336
+  }
+ ]
+}

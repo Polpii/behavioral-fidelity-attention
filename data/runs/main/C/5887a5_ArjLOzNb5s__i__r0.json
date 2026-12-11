@@ -1,0 +1,160 @@
+{
+ "agent": "C",
+ "task_id": "5887a5_ArjLOzNb5s",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:31:20+00:00",
+ "seconds": 53.3,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   900.0,
+   300.0
+  ],
+  [
+   300.0,
+   100.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   420.0,
+   760.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   1000.0,
+   120.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1000,
+  120
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with text blocks and images; target has a Truckee header with a photo of a creek, not visible yet in periphery.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2355,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows a Unimog truck photo; target with Truckee header and creek not seen here",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 200.0,
+   "in_tok": 2418,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on empty right area; page content is on the left, blurred; no creek header seen",
+   "decision": "fixate",
+   "x": 300,
+   "y": 100,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 300.0,
+   "in_tok": 2457,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows Classic Unimog header; no Truckee creek banner visible; right side empty.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 100.0,
+   "in_tok": 2494,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on left sidebar menu; blurred page, no Truckee creek banner visible; right side blank.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 400.0,
+   "in_tok": 2535,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on blank lower-right area; page content is left-centered, lower region blurred with logos",
+   "decision": "fixate",
+   "x": 420,
+   "y": 760,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 650.0,
+   "in_tok": 2580,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower area shows club logos and footer links; no Truckee creek banner visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 420.0,
+   "fy": 760.0,
+   "in_tok": 2620,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right side of screen blank white; target banner not seen in periphery; unexplored upper-right region remains.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 2658,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right side of screen is blank white; page content occupies left-center; target banner not seen yet.",
+   "decision": "absent",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 15,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 2702,
+   "out_tok": 68
+  }
+ ]
+}

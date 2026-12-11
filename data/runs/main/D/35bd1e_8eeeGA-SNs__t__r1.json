@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "35bd1e_8eeeGA-SNs",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:17:48+00:00",
+ "seconds": 5.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   515.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  600,
+  515
+ ],
+ "steps": [
+  {
+   "observation": "Central widget shows blurred text; a 'select language' dropdown appears just below 'Translate this page'.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 515,
+   "belief_present": 70,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2247,
+   "out_tok": 68
+  },
+  {
+   "observation": "Dropdown reading 'Select Language' sits under 'Translate this page' at gaze point, appears to be the target.",
+   "decision": "found",
+   "x": 600,
+   "y": 515,
+   "belief_present": 90,
+   "fx": 600.0,
+   "fy": 515.0,
+   "in_tok": 2304,
+   "out_tok": 75
+  }
+ ]
+}

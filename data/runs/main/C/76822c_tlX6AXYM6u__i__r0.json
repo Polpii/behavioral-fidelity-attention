@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "76822c_tlX6AXYM6u",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:37+00:00",
+ "seconds": 10.5,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   260.0,
+   262.0
+  ],
+  [
+   260.0,
+   322.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  260,
+  322
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list rows with blue buttons; center region shows text row with no clear target yet",
+   "decision": "fixate",
+   "x": 260,
+   "y": 262,
+   "belief_present": 40,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1488,
+   "out_tok": 66
+  },
+  {
+   "observation": "Target text '25 minutes' visible in blurred Work Interval field below current gaze",
+   "decision": "fixate",
+   "x": 260,
+   "y": 322,
+   "belief_present": 60,
+   "fx": 260.0,
+   "fy": 262.0,
+   "in_tok": 1538,
+   "out_tok": 61
+  },
+  {
+   "observation": "Work Interval field shows '25 minutes' within the red circle, matching target text.",
+   "decision": "found",
+   "x": 260,
+   "y": 322,
+   "belief_present": 95,
+   "fx": 260.0,
+   "fy": 322.0,
+   "in_tok": 1575,
+   "out_tok": 58
+  }
+ ]
+}

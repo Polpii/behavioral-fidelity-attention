@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "69ba30_R8m1TRzISh",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:43:03+00:00",
+ "seconds": 5.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   206.0,
+   140.0
+  ],
+  [
+   200.0,
+   90.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  92
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows number 5 in a circle; the target text not seen yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1244,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at input box area; text above it is blurred, pin field visible but label unclear",
+   "decision": "fixate",
+   "x": 206,
+   "y": 140,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1291,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows blurred text near top; label above input still unclear, likely heading area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 140.0,
+   "in_tok": 1328,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on top heading area; 'Code' and plus sign visible but full label unclear.",
+   "decision": "found",
+   "x": 150,
+   "y": 92,
+   "belief_present": 85,
+   "fx": 200.0,
+   "fy": 90.0,
+   "in_tok": 1366,
+   "out_tok": 61
+  }
+ ]
+}

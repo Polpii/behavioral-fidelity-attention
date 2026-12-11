@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "0be8eb_pmCwX1NKna__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   210.0,
+   655.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:23+00:00",
+ "seconds": 4.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   188.6,
+   541.1
+  ],
+  [
+   209.9,
+   652.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dialog with text lines; center shows analytics library, JSON, support text; no OK visible yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1316,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange blurred button at bottom center, possibly OK; need closer look",
+   "decision": "fixate",
+   "x": 210,
+   "y": 655,
+   "belief_present": 55,
+   "fx": 188.6,
+   "fy": 541.1,
+   "in_tok": 1373,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange button at bottom center labelled OK is within current gaze circle, appears to read OK",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 95,
+   "fx": 209.9,
+   "fy": 652.7,
+   "in_tok": 1406,
+   "out_tok": 61
+  }
+ ]
+}

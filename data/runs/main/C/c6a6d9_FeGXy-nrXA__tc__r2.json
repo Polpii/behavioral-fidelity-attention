@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "c6a6d9_FeGXy-nrXA",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:46:58+00:00",
+ "seconds": 9.9,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   150.0,
+   810.0
+  ],
+  [
+   70.0,
+   871.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  73,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; blue block bottom-left may hold target text; pink blocks visible; need to check blue area.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 810,
+   "belief_present": 40,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1772,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blue panel bottom-left lists Research links; small text near y=872 looks like How Do I?",
+   "decision": "fixate",
+   "x": 70,
+   "y": 871,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 810.0,
+   "in_tok": 1830,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze near How Do I? link in blue panel; text looks like How Do I? at current fixation.",
+   "decision": "found",
+   "x": 73,
+   "y": 871,
+   "belief_present": 92,
+   "fx": 70.0,
+   "fy": 871.0,
+   "in_tok": 1871,
+   "out_tok": 64
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "87475d_-JSooEQTTe",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:19+00:00",
+ "seconds": 10.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   1000.0,
+   130.0
+  ],
+  [
+   1050.0,
+   40.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  42
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with blue list on left, food image center; no clear Search button yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2150,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred search box at top right; text 'Search...' visible near (1050,40), likely the target field",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 40,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 130.0,
+   "in_tok": 2151,
+   "out_tok": 66
+  },
+  {
+   "observation": "Search input box with placeholder text near top right, under red circle",
+   "decision": "found",
+   "x": 1000,
+   "y": 42,
+   "belief_present": 85,
+   "fx": 1050.0,
+   "fy": 40.0,
+   "in_tok": 2151,
+   "out_tok": 51
+  }
+ ]
+}

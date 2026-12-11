@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "d1ef30_h7WTI0GjZc",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4eae4d",
+  "patience": 24,
+  "speed": 0.222,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   140.0,
+   358.0
+  ],
+  [
+   100.0,
+   358.0
+  ],
+  [
+   60.0,
+   360.0
+  ],
+  [
+   40.0,
+   358.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:33+00:00",
+ "seconds": 7.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   134.0,
+   361.0
+  ],
+  [
+   98.3,
+   363.3
+  ],
+  [
+   58.4,
+   365.5
+  ],
+  [
+   38.9,
+   357.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  38,
+  357
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows partial text 'hen one by one' and faint '1212' at left; target phone number likely nearby.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1346,
+   "out_tok": 70
+  },
+  {
+   "observation": "Phone number field at left shows faint text resembling target; need closer look at its exact digits.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 134.0,
+   "fy": 361.0,
+   "in_tok": 1405,
+   "out_tok": 62
+  },
+  {
+   "observation": "Phone field shows faded text similar to target; current gaze near its left digits, still unclear.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 360,
+   "belief_present": 80,
+   "fx": 98.3,
+   "fy": 363.3,
+   "in_tok": 1443,
+   "out_tok": 68
+  },
+  {
+   "observation": "Phone field at left shows faded placeholder text, digits still unclear; current gaze near left edge.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 58.4,
+   "fy": 365.5,
+   "in_tok": 1482,
+   "out_tok": 66
+  },
+  {
+   "observation": "Phone field at left shows faded digits; current gaze near first digits, still unclear.",
+   "decision": "found",
+   "x": 38,
+   "y": 357,
+   "belief_present": 85,
+   "fx": 38.9,
+   "fy": 357.2,
+   "in_tok": 1524,
+   "out_tok": 59
+  }
+ ]
+}

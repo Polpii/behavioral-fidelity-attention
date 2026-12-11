@@ -1,0 +1,115 @@
+{
+ "agent": "B",
+ "task_id": "7b6601_iqLbC24_jF",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:41+00:00",
+ "seconds": 27.8,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1190.0,
+   165.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   630.0,
+   165.0
+  ],
+  [
+   745.0,
+   168.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  745,
+  168
+ ],
+ "steps": [
+  {
+   "observation": "Blurred product photo with stamped text; no clear grey-background target label visible yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2454,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred page with hero image; nav items at top right, no clear target yet.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 165,
+   "belief_present": 50,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred page with header nav; VIEW CART button under gaze; no clear 'the collection' label yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 1190.0,
+   "fy": 165.0,
+   "in_tok": 2455,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred page; nav bar at top has a link near x=630,y=165 maybe; target not clearly seen yet.",
+   "decision": "fixate",
+   "x": 630,
+   "y": 165,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 780.0,
+   "in_tok": 2454,
+   "out_tok": 77
+  },
+  {
+   "observation": "Sharp nav shows HOME and THE COLLECTION; the collection label is adjacent, right of gaze.",
+   "decision": "fixate",
+   "x": 745,
+   "y": 168,
+   "belief_present": 70,
+   "fx": 630.0,
+   "fy": 165.0,
+   "in_tok": 2454,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp text reads THE COLLECTION in nav bar under gaze; matches target label.",
+   "decision": "found",
+   "x": 745,
+   "y": 168,
+   "belief_present": 95,
+   "fx": 745.0,
+   "fy": 168.0,
+   "in_tok": 2454,
+   "out_tok": 62
+  }
+ ]
+}

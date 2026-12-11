@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "0be8eb_pmCwX1NKna__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   560.0
+  ],
+  [
+   205.0,
+   650.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:51+00:00",
+ "seconds": 5.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   194.3,
+   571.5
+  ],
+  [
+   196.8,
+   666.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral text list; top dark bar and bottom dark area; no OK button visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1333,
+   "out_tok": 67
+  },
+  {
+   "observation": "Peripheral view shows text list; bottom area has grey button-like region near y=650, no clear OK yet.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 650,
+   "belief_present": 35,
+   "fx": 194.3,
+   "fy": 571.5,
+   "in_tok": 1389,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze sits on the grey bottom bar; the OK button label is sharp inside the red circle.",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 95,
+   "fx": 196.8,
+   "fy": 666.2,
+   "in_tok": 1434,
+   "out_tok": 172
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a3b27",
+  "patience": 30,
+  "speed": -0.062,
+  "hasty": 0.077,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   200.0
+  ],
+  [
+   340.0,
+   150.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   470.0,
+   240.0
+  ],
+  [
+   760.0,
+   120.0
+  ],
+  [
+   300.0,
+   40.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   1060.0,
+   330.0
+  ],
+  [
+   900.0,
+   480.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   620.0,
+   600.0
+  ],
+  [
+   470.0,
+   420.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   200.0,
+   150.0
+  ],
+  [
+   60.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:36:13+00:00",
+ "seconds": 42.1,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   395.0,
+   198.0
+  ],
+  [
+   339.0,
+   143.2
+  ],
+  [
+   312.7,
+   321.7
+  ],
+  [
+   235.6,
+   487.0
+  ],
+  [
+   148.4,
+   331.2
+  ],
+  [
+   459.9,
+   245.3
+  ],
+  [
+   768.5,
+   115.3
+  ],
+  [
+   328.6,
+   21.0
+  ],
+  [
+   930.7,
+   6.4
+  ],
+  [
+   1080.4,
+   361.7
+  ],
+  [
+   925.3,
+   497.6
+  ],
+  [
+   675.5,
+   564.0
+  ],
+  [
+   307.2,
+   546.0
+  ],
+  [
+   633.1,
+   609.0
+  ],
+  [
+   448.2,
+   432.4
+  ],
+  [
+   671.2,
+   315.1
+  ],
+  [
+   181.8,
+   145.7
+  ],
+  [
+   54.2,
+   67.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  111,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred multi-background; center shows a window-like frame, no readable text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1950,
+   "out_tok": 60
+  },
+  {
+   "observation": "Peripheral text near upper-left reads partially 'sels'; need to check nearby labels.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 150,
+   "belief_present": 60,
+   "fx": 395.0,
+   "fy": 198.0,
+   "in_tok": 1999,
+   "out_tok": 64
+  },
+  {
+   "observation": "Partial text 'during a a' and 'other sets' visible; target 'Information' not yet seen; check left-area labels.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 339.0,
+   "fy": 143.2,
+   "in_tok": 2039,
+   "out_tok": 78
+  },
+  {
+   "observation": "Partial text fragments visible at upper left; target 'Information' not yet seen, check lower-left area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 312.7,
+   "fy": 321.7,
+   "in_tok": 2088,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows blurred window frame and small red object; no Information label readable here.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 235.6,
+   "fy": 487.0,
+   "in_tok": 2131,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows blurred left panel; no Information label readable; text fragments only at upper left.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 148.4,
+   "fy": 331.2,
+   "in_tok": 2167,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows window and chair; no Information label readable; unexplored areas remain on right and top.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 120,
+   "belief_present": 55,
+   "fx": 459.9,
+   "fy": 245.3,
+   "in_tok": 2208,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows 'Heist' text near top center; no 'Information' label seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 768.5,
+   "fy": 115.3,
+   "in_tok": 2248,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at top; 'Heist' text seen; unexplored top-right and right areas remain unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 328.6,
+   "fy": 21.0,
+   "in_tok": 2286,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at top right; red circle shows dark object, no Information label seen yet; right side unexplored.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 930.7,
+   "fy": 6.4,
+   "in_tok": 2331,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right side and lower areas remain unchecked; no Information label seen yet in sharp regions.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 1080.4,
+   "fy": 361.7,
+   "in_tok": 2375,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right-lower area blurred; no Information label visible; unexplored lower-middle and bottom regions remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 925.3,
+   "fy": 497.6,
+   "in_tok": 2415,
+   "out_tok": 69
+  },
+  {
+   "observation": "Playback controls visible at bottom; no Information label seen; lower-left and bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 675.5,
+   "fy": 564.0,
+   "in_tok": 2460,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-left area is blurred; no Information label seen; unexplored regions remain near bottom-center and left.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 307.2,
+   "fy": 546.0,
+   "in_tok": 2504,
+   "out_tok": 70
+  },
+  {
+   "observation": "Playback controls at bottom; no Information label seen; unexplored bottom-center and left remain.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 633.1,
+   "fy": 609.0,
+   "in_tok": 2550,
+   "out_tok": 65
+  },
+  {
+   "observation": "Center-left area is blurred white frame; no Information label visible; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 448.2,
+   "fy": 432.4,
+   "in_tok": 2591,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; no Information label seen; top-left and center-right still partly unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 671.2,
+   "fy": 315.1,
+   "in_tok": 2630,
+   "out_tok": 63
+  },
+  {
+   "observation": "Upper-left orange label area shows partial text; the red circle covers a text block, not yet read clearly.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 181.8,
+   "fy": 145.7,
+   "in_tok": 2669,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze now at upper-left; orange 'Information' label visible clearly in red circle at top-left.",
+   "decision": "found",
+   "x": 111,
+   "y": 60,
+   "belief_present": 97,
+   "fx": 54.2,
+   "fy": 67.6,
+   "in_tok": 2712,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "2154a3_E8Ii6LxJiY",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:29:52+00:00",
+ "seconds": 12.0,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   170.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  600,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; center shows list of text lines, no clear Reviews button yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 170,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2236,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows a sharp Reviews tab in the nav bar matching the target.",
+   "decision": "found",
+   "x": 600,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 600.0,
+   "fy": 170.0,
+   "in_tok": 2285,
+   "out_tok": 65
+  }
+ ]
+}

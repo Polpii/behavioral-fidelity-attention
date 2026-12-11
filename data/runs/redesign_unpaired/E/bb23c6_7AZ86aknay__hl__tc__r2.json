@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "bb23c6_7AZ86aknay__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c93c52",
+  "patience": 24,
+  "speed": -0.213,
+  "hasty": 0.068,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:43+00:00",
+ "seconds": 3.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   194.9,
+   600.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  194,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Central blurred image of a girl in plaid dress with partial text 'IDDEN'; no blue GET TICKETS button visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1332,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze shows 'GET TICKET' text on blue-orange banner, sharp; likely the target button.",
+   "decision": "found",
+   "x": 194,
+   "y": 575,
+   "belief_present": 90,
+   "fx": 194.9,
+   "fy": 600.9,
+   "in_tok": 1400,
+   "out_tok": 72
+  }
+ ]
+}

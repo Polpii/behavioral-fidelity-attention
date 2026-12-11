@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "5620ab_QpDeJUlboz",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:29:51+00:00",
+ "seconds": 9.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   180.0,
+   600.0
+  ],
+  [
+   180.0,
+   300.0
+  ],
+  [
+   180.0,
+   480.0
+  ],
+  [
+   180.0,
+   230.0
+  ],
+  [
+   180.0,
+   120.0
+  ],
+  [
+   180.0,
+   660.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  180,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Center shows WiFi networks text; peripheral blur shows list items, no clear target yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1234,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows a hash-like string list item; no Color picker label visible yet",
+   "decision": "fixate",
+   "x": 180,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 180.0,
+   "fy": 600.0,
+   "in_tok": 1287,
+   "out_tok": 58
+  },
+  {
+   "observation": "Center shows WiFi radio text; list items above and below, no Color picker visible yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 480,
+   "belief_present": 50,
+   "fx": 180.0,
+   "fy": 300.0,
+   "in_tok": 1321,
+   "out_tok": 62
+  },
+  {
+   "observation": "Center shows Wifi Connect item; no Color picker visible; unexplored areas remain at top and bottom.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 480.0,
+   "in_tok": 1359,
+   "out_tok": 70
+  },
+  {
+   "observation": "Center shows Wifi Network usage item; no Color picker visible; top area unexplored.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 180.0,
+   "fy": 230.0,
+   "in_tok": 1405,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows Messages item with plus sign; no Color picker visible yet, top area unexplored.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 180.0,
+   "fy": 120.0,
+   "in_tok": 1444,
+   "out_tok": 73
+  },
+  {
+   "observation": "Center shows bottom bar with plus sign; list items checked, no Color picker visible yet.",
+   "decision": "absent",
+   "x": 180,
+   "y": 660,
+   "belief_present": 10,
+   "fx": 180.0,
+   "fy": 660.0,
+   "in_tok": 1488,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "agent": "D",
+ "task_id": "1a2fc7_QIF1xwViF6",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:51+00:00",
+ "seconds": 19.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   240.0
+  ],
+  [
+   150.0,
+   200.0
+  ],
+  [
+   150.0,
+   105.0
+  ],
+  [
+   150.0,
+   105.0
+  ],
+  [
+   150.0,
+   40.0
+  ],
+  [
+   150.0,
+   250.0
+  ],
+  [
+   40.0,
+   247.0
+  ],
+  [
+   30.0,
+   247.0
+  ],
+  [
+   68.0,
+   247.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  247
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral text rows; visible 'Policy' and 'king' nearby, likely a link list. Need to check upper rows.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1250,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current view shows blurred list rows; 'Policy' and 'king' visible; upper rows unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 240.0,
+   "in_tok": 1317,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows 'Policy' text, not 'User Agreement'; upper rows still unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 105,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 200.0,
+   "in_tok": 1362,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows 'feedback' row, not User Agreement; upper rows still unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 105,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 105.0,
+   "in_tok": 1407,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp view shows feedback row; rows above at top unchecked, list has gap above feedback",
+   "decision": "fixate",
+   "x": 150,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 105.0,
+   "in_tok": 1449,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows Settings header and feedback row; User Agreement not seen yet, rows below unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 40.0,
+   "in_tok": 1489,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp view shows 'greement' on the row at center; 'User' is just outside the circle.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 247,
+   "belief_present": 80,
+   "fx": 150.0,
+   "fy": 250.0,
+   "in_tok": 1535,
+   "out_tok": 546
+  },
+  {
+   "observation": "Sharp view shows 'greement' on the User Agreement row; the word 'User' is just left of center.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 247,
+   "belief_present": 85,
+   "fx": 40.0,
+   "fy": 247.0,
+   "in_tok": 1575,
+   "out_tok": 67
+  },
+  {
+   "observation": "User Agreement row seen partially; 'User' word just left of gaze, needs confirmation.",
+   "decision": "fixate",
+   "x": 68,
+   "y": 247,
+   "belief_present": 85,
+   "fx": 30.0,
+   "fy": 247.0,
+   "in_tok": 1618,
+   "out_tok": 256
+  },
+  {
+   "observation": "User Agreement row is at center-left; 'User' word still just outside sharp region",
+   "decision": "found",
+   "x": 60,
+   "y": 247,
+   "belief_present": 95,
+   "fx": 68.0,
+   "fy": 247.0,
+   "in_tok": 1658,
+   "out_tok": 62
+  }
+ ]
+}

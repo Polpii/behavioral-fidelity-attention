@@ -1,0 +1,314 @@
+{
+ "agent": "D",
+ "task_id": "5e2ff9_kwwRbupiXD",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:29:04+00:00",
+ "seconds": 28.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   140.0,
+   138.0
+  ],
+  [
+   200.0,
+   30.0
+  ],
+  [
+   60.0,
+   88.0
+  ],
+  [
+   300.0,
+   280.0
+  ],
+  [
+   200.0,
+   450.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   200.0,
+   520.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   100.0,
+   560.0
+  ],
+  [
+   330.0,
+   560.0
+  ],
+  [
+   330.0,
+   560.0
+  ],
+  [
+   350.0,
+   120.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   360.0,
+   420.0
+  ],
+  [
+   360.0,
+   420.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   60.0,
+   250.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  47,
+  232
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view shows only texture and bands; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1232,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred text near upper-left at gaze shows partial word resembling 'ssion'; not target yet.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 138,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1282,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp text here reads 'Custom Location'; no 'Age' label visible yet in this area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 30,
+   "belief_present": 60,
+   "fx": 140.0,
+   "fy": 138.0,
+   "in_tok": 1326,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top area shows blurred 'acebook' and a partial 'ON' row; no readable Age label yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 88,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 30.0,
+   "in_tok": 1368,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows 'LOCATION' header sharp; no 'Age' label visible nearby; lower screen unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 88.0,
+   "in_tok": 1412,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current gaze shows empty area; lower screen mostly unexplored, blurred texture only.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 450,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 280.0,
+   "in_tok": 1463,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at center shows blank area; lower screen unexplored, blurred texture only.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 450.0,
+   "in_tok": 1503,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on blank area; lower screen mostly unexplored, only blurred texture; no Age label seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 1541,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on blank area; lower screen unexplored, only blurred texture visible; no Age label seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 520.0,
+   "in_tok": 1588,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on bottom blue bar; surrounding screen blurred, lower-left and right areas unexplored",
+   "decision": "fixate",
+   "x": 100,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 640.0,
+   "in_tok": 1634,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on lower-left empty area; no Age label visible; upper and middle explored, right-lower unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 560.0,
+   "in_tok": 1679,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows empty area; right-lower region still unexplored, no Age label seen.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 560.0,
+   "in_tok": 1726,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right-middle and upper-right regions remain unexplored; no Age label seen yet.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 120,
+   "belief_present": 55,
+   "fx": 330.0,
+   "fy": 560.0,
+   "in_tok": 1765,
+   "out_tok": 199
+  },
+  {
+   "observation": "Upper-right region near gaze is blank; right-middle and upper-right still unexplored, no Age label seen.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 350.0,
+   "fy": 120.0,
+   "in_tok": 1803,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on empty right-middle area; right and middle regions still unexplored, no Age label seen.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 330.0,
+   "fy": 300.0,
+   "in_tok": 1849,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows blank right-middle area; no Age label visible; right-middle region still partly unexplored.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 360.0,
+   "fy": 420.0,
+   "in_tok": 1891,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze shows blank right-middle area; left-middle region still unchecked, no Age label seen.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 360.0,
+   "fy": 420.0,
+   "in_tok": 1936,
+   "out_tok": 253
+  },
+  {
+   "observation": "Gaze on left-middle area; blank region, no Age label visible; most areas explored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 400.0,
+   "in_tok": 1978,
+   "out_tok": 62
+  },
+  {
+   "observation": "Age label sits under my current gaze, sharp within the red circle, with the date May 09 2017 beneath it.",
+   "decision": "found",
+   "x": 47,
+   "y": 232,
+   "belief_present": 97,
+   "fx": 60.0,
+   "fy": 250.0,
+   "in_tok": 2016,
+   "out_tok": 73
+  }
+ ]
+}

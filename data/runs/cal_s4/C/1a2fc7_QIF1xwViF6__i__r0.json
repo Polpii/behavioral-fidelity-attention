@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "1a2fc7_QIF1xwViF6",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:17+00:00",
+ "seconds": 37.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   246.0
+  ],
+  [
+   120.0,
+   182.0
+  ],
+  [
+   120.0,
+   60.0
+  ],
+  [
+   66.0,
+   247.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  66,
+  247
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list of settings rows; Privacy Policy and Tracking visible, no clear User Agreement yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 246,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1229,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred settings rows; middle row near gaze looks like Agreement text, not clearly User Agreement yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 182,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 246.0,
+   "in_tok": 1289,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows Privacy Policy row; User Agreement row was already checked at fixation 2 and appears similar but unclear.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 182.0,
+   "in_tok": 1336,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current gaze shows Settings header; User Agreement row at y~246 was seen blurred earlier, needs confirmation.",
+   "decision": "fixate",
+   "x": 66,
+   "y": 247,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 60.0,
+   "in_tok": 1389,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on User Agreement row; text appears to read User Agreement, matching target.",
+   "decision": "found",
+   "x": 66,
+   "y": 247,
+   "belief_present": 90,
+   "fx": 66.0,
+   "fy": 247.0,
+   "in_tok": 1439,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "agent": "D",
+ "task_id": "8ed8ac_V5kzAQ-KcP",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:09:09+00:00",
+ "seconds": 20.5,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   480.0,
+   520.0
+  ],
+  [
+   880.0,
+   300.0
+  ],
+  [
+   830.0,
+   130.0
+  ],
+  [
+   880.0,
+   362.0
+  ],
+  [
+   840.0,
+   440.0
+  ],
+  [
+   840.0,
+   520.0
+  ],
+  [
+   850.0,
+   603.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  850,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows large white panels and blue header; no clear target text visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1846,
+   "out_tok": 62
+  },
+  {
+   "observation": "Peripheral view shows white panels and blue header; target text not yet seen; check the lower-left panel area",
+   "decision": "fixate",
+   "x": 480,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 420.0,
+   "in_tok": 1897,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current fixation shows white panel with no target text; blue header dominates top edge.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 480.0,
+   "fy": 520.0,
+   "in_tok": 1940,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current fixation shows a menu with Send Key, Run Command, Send Text; no Monitor Off yet.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 880.0,
+   "fy": 300.0,
+   "in_tok": 1975,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current fixation shows About, Enable, Win Opacity menu; Monitor Off not seen yet, check lower menu items",
+   "decision": "fixate",
+   "x": 880,
+   "y": 362,
+   "belief_present": 45,
+   "fx": 830.0,
+   "fy": 130.0,
+   "in_tok": 2021,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current fixation shows Volume Down/Up/Mute items; Monitor Off not seen; lower menu items blurred.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 440,
+   "belief_present": 45,
+   "fx": 880.0,
+   "fy": 362.0,
+   "in_tok": 2071,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current fixation shows Media Next/Prev/Play-Pause; Monitor Off not seen; check bottom menu items.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 840.0,
+   "fy": 440.0,
+   "in_tok": 2121,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current fixation covers Win Opacity menu items; Monitor: Off appears blurred at bottom near y=603.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 603,
+   "belief_present": 70,
+   "fx": 840.0,
+   "fy": 520.0,
+   "in_tok": 2172,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze sits on Monitor: Off region; target text appears sharp near gaze, verify.",
+   "decision": "found",
+   "x": 850,
+   "y": 603,
+   "belief_present": 92,
+   "fx": 850.0,
+   "fy": 603.0,
+   "in_tok": 2220,
+   "out_tok": 64
+  }
+ ]
+}

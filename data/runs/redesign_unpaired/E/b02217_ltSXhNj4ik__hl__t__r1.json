@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "b02217_ltSXhNj4ik__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a03819",
+  "patience": 18,
+  "speed": -0.287,
+  "hasty": 0.343,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   580.0,
+   490.0
+  ],
+  [
+   590.0,
+   500.0
+  ],
+  [
+   600.0,
+   512.0
+  ],
+  [
+   590.0,
+   600.0
+  ],
+  [
+   600.0,
+   668.0
+  ],
+  [
+   640.0,
+   740.0
+  ],
+  [
+   400.0,
+   760.0
+  ],
+  [
+   700.0,
+   800.0
+  ],
+  [
+   760.0,
+   830.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   331.0,
+   345.0
+  ],
+  [
+   300.0,
+   390.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   500.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   165.0,
+   528.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:21+00:00",
+ "seconds": 48.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   450.0
+  ],
+  [
+   579.3,
+   488.0
+  ],
+  [
+   593.1,
+   500.9
+  ],
+  [
+   602.7,
+   513.6
+  ],
+  [
+   584.3,
+   592.3
+  ],
+  [
+   594.9,
+   678.7
+  ],
+  [
+   638.2,
+   747.4
+  ],
+  [
+   410.1,
+   770.3
+  ],
+  [
+   716.5,
+   788.0
+  ],
+  [
+   750.8,
+   830.5
+  ],
+  [
+   331.9,
+   292.0
+  ],
+  [
+   324.9,
+   338.0
+  ],
+  [
+   300.9,
+   391.9
+  ],
+  [
+   300.7,
+   469.7
+  ],
+  [
+   298.2,
+   497.3
+  ],
+  [
+   195.3,
+   589.0
+  ],
+  [
+   166.4,
+   529.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  529
+ ],
+ "steps": [
+  {
+   "observation": "Red flyer-like card in center with small text; target text not readable yet, check its lower area.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2352,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red flyer card in center; lower area has small text, possible Learn More link near bottom.",
+   "decision": "fixate",
+   "x": 580,
+   "y": 490,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2403,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red flyer card with small text at bottom; link text not yet readable, check lower area.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 579.3,
+   "fy": 488.0,
+   "in_tok": 2441,
+   "out_tok": 61
+  },
+  {
+   "observation": "Red flyer card center; small text at bottom, link text still unreadable.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 512,
+   "belief_present": 45,
+   "fx": 593.1,
+   "fy": 500.9,
+   "in_tok": 2478,
+   "out_tok": 57
+  },
+  {
+   "observation": "Still only red card text near center; a blurry label sits below the card at bottom.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 602.7,
+   "fy": 513.6,
+   "in_tok": 2511,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current gaze shows Offer Manager button; text is not Learn More; check the blurry text strip below.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 668,
+   "belief_present": 40,
+   "fx": 584.3,
+   "fy": 592.3,
+   "in_tok": 2545,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on red 'Clients have to say' banner; text unclear; Fishbowl testimonial below right unread.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 740,
+   "belief_present": 45,
+   "fx": 594.9,
+   "fy": 678.7,
+   "in_tok": 2588,
+   "out_tok": 72
+  },
+  {
+   "observation": "Testimonial text read at gaze; no Learn More link visible here yet, check left image area.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 760,
+   "belief_present": 40,
+   "fx": 638.2,
+   "fy": 747.4,
+   "in_tok": 2636,
+   "out_tok": 68
+  },
+  {
+   "observation": "Testimonial photo on left is sharp; no Learn More link visible here, check testimonial lower text area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 410.1,
+   "fy": 770.3,
+   "in_tok": 2675,
+   "out_tok": 73
+  },
+  {
+   "observation": "Testimonial text read; signature and title visible, no Learn More link here yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 830,
+   "belief_present": 40,
+   "fx": 716.5,
+   "fy": 788.0,
+   "in_tok": 2719,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze at testimonial bottom right; no Learn More visible; unexplored areas remain elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 750.8,
+   "fy": 830.5,
+   "in_tok": 2754,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top-left logo area sharp now; no Learn More here, text strip below logo unread.",
+   "decision": "fixate",
+   "x": 331,
+   "y": 345,
+   "belief_present": 45,
+   "fx": 331.9,
+   "fy": 292.0,
+   "in_tok": 2801,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top-left logo sharp; tagline text below is still partly unreadable, check it",
+   "decision": "fixate",
+   "x": 300,
+   "y": 390,
+   "belief_present": 45,
+   "fx": 324.9,
+   "fy": 338.0,
+   "in_tok": 2839,
+   "out_tok": 60
+  },
+  {
+   "observation": "Tagline text under logo still partly unreadable; Learn More may be below the paragraph.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 300.9,
+   "fy": 391.9,
+   "in_tok": 2875,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at tagline; paragraph text below is blurred, Learn More may be further down-left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 300.7,
+   "fy": 469.7,
+   "in_tok": 2914,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on tagline paragraph; no Learn More visible yet, unexplored bottom-left area remains.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 298.2,
+   "fy": 497.3,
+   "in_tok": 2955,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange button at left reads 'More...', likely the Learn More link; confirming it.",
+   "decision": "fixate",
+   "x": 165,
+   "y": 528,
+   "belief_present": 80,
+   "fx": 195.3,
+   "fy": 589.0,
+   "in_tok": 3001,
+   "out_tok": 316
+  },
+  {
+   "observation": "Orange Learn More button is under gaze, text reads Learn More... clearly now.",
+   "decision": "found",
+   "x": 150,
+   "y": 529,
+   "belief_present": 95,
+   "fx": 166.4,
+   "fy": 529.6,
+   "in_tok": 3038,
+   "out_tok": 59
+  }
+ ]
+}

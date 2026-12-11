@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "1b307f_DS48IkUFDC",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:08+00:00",
+ "seconds": 28.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   289.0,
+   297.0
+  ],
+  [
+   277.0,
+   219.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  277,
+  219
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark UI; a button labeled Test near upper-middle right, no clear Calibrate yet",
+   "decision": "fixate",
+   "x": 289,
+   "y": 297,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1144,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Test button; a Calibrate button sits above it, blurred",
+   "decision": "fixate",
+   "x": 277,
+   "y": 219,
+   "belief_present": 60,
+   "fx": 289.0,
+   "fy": 297.0,
+   "in_tok": 1144,
+   "out_tok": 63
+  },
+  {
+   "observation": "Calibrate button sharp under gaze, matches target text and style.",
+   "decision": "found",
+   "x": 277,
+   "y": 219,
+   "belief_present": 95,
+   "fx": 277.0,
+   "fy": 219.0,
+   "in_tok": 1144,
+   "out_tok": 53
+  }
+ ]
+}

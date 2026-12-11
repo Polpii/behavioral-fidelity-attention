@@ -1,0 +1,507 @@
+{
+ "agent": "E",
+ "task_id": "a42ac8_ZzkWbzSmwj__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d7085c",
+  "patience": 18,
+  "speed": 0.177,
+  "hasty": 0.091,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   185.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   420.0,
+   270.0
+  ],
+  [
+   419.0,
+   330.0
+  ],
+  [
+   300.0,
+   380.0
+  ],
+  [
+   640.0,
+   180.0
+  ],
+  [
+   760.0,
+   250.0
+  ],
+  [
+   740.0,
+   360.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   905.0,
+   350.0
+  ],
+  [
+   900.0,
+   255.0
+  ],
+  [
+   1040.0,
+   430.0
+  ],
+  [
+   1050.0,
+   256.0
+  ],
+  [
+   440.0,
+   428.0
+  ],
+  [
+   600.0,
+   520.0
+  ],
+  [
+   600.0,
+   603.0
+  ],
+  [
+   400.0,
+   540.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   755.0,
+   540.0
+  ],
+  [
+   446.0,
+   556.0
+  ],
+  [
+   750.0,
+   430.0
+  ],
+  [
+   1085.0,
+   610.0
+  ],
+  [
+   1110.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:01:32+00:00",
+ "seconds": 65.0,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   588.4,
+   178.4
+  ],
+  [
+   311.0,
+   226.8
+  ],
+  [
+   419.3,
+   256.2
+  ],
+  [
+   408.7,
+   330.7
+  ],
+  [
+   305.9,
+   387.7
+  ],
+  [
+   613.6,
+   167.3
+  ],
+  [
+   758.6,
+   245.5
+  ],
+  [
+   715.9,
+   337.1
+  ],
+  [
+   1011.3,
+   301.3
+  ],
+  [
+   998.0,
+   323.3
+  ],
+  [
+   905.9,
+   359.7
+  ],
+  [
+   907.8,
+   266.8
+  ],
+  [
+   1043.3,
+   386.0
+  ],
+  [
+   1036.8,
+   271.6
+  ],
+  [
+   476.2,
+   448.2
+  ],
+  [
+   599.9,
+   504.4
+  ],
+  [
+   600.9,
+   600.6
+  ],
+  [
+   431.5,
+   509.4
+  ],
+  [
+   295.4,
+   574.9
+  ],
+  [
+   804.2,
+   537.5
+  ],
+  [
+   469.4,
+   555.6
+  ],
+  [
+   770.1,
+   376.9
+  ],
+  [
+   1151.7,
+   582.8
+  ],
+  [
+   1109.9,
+   617.9
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1109,
+  617
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows District Market image; no File label here, periphery unreadable.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 185,
+   "belief_present": 40,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1927,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows a PDF folder icon with a label beneath; text unreadable in periphery, need to check other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 588.4,
+   "fy": 178.4,
+   "in_tok": 1975,
+   "out_tok": 71
+  },
+  {
+   "observation": "Desktop folder under gaze; label reads Desktop, not File. Checking other icons.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 270,
+   "belief_present": 45,
+   "fx": 311.0,
+   "fy": 226.8,
+   "in_tok": 2022,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows Documents folder label, not File; other icons unread.",
+   "decision": "fixate",
+   "x": 419,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 419.3,
+   "fy": 256.2,
+   "in_tok": 2061,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze on market image; no File label visible; remaining icons in periphery unread.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 408.7,
+   "fy": 330.7,
+   "in_tok": 2094,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp view shows Pages folder label, not File; other icons still unread in periphery.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 305.9,
+   "fy": 387.7,
+   "in_tok": 2130,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on PDF folder; label reads Downloads. Remaining icons on right unread.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 613.6,
+   "fy": 167.3,
+   "in_tok": 2168,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on GarageBand; the item below it near (745,340) is unread.",
+   "decision": "fixate",
+   "x": 740,
+   "y": 360,
+   "belief_present": 50,
+   "fx": 758.6,
+   "fy": 245.5,
+   "in_tok": 2208,
+   "out_tok": 202
+  },
+  {
+   "observation": "Current gaze on magazine-style thumbnail; its label text is unreadable; remaining icons unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 715.9,
+   "fy": 337.1,
+   "in_tok": 2243,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on empty area near Numbers folder; right-side icons unread, File label not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 1011.3,
+   "fy": 301.3,
+   "in_tok": 2290,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on empty area near Numbers; right-side icons still unread, File label not seen yet.",
+   "decision": "fixate",
+   "x": 905,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 998.0,
+   "fy": 323.3,
+   "in_tok": 2333,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Novel; top-right folder label near (900,255) still unread.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 255,
+   "belief_present": 45,
+   "fx": 905.9,
+   "fy": 359.7,
+   "in_tok": 2374,
+   "out_tok": 237
+  },
+  {
+   "observation": "Keynote label sharp under gaze; File not among read labels; bottom-right item label unread.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 430,
+   "belief_present": 60,
+   "fx": 907.8,
+   "fy": 266.8,
+   "in_tok": 2409,
+   "out_tok": 376
+  },
+  {
+   "observation": "Gaze on Screen Printing; Numbers folder label near top-right still unread.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 256,
+   "belief_present": 40,
+   "fx": 1043.3,
+   "fy": 386.0,
+   "in_tok": 2450,
+   "out_tok": 332
+  },
+  {
+   "observation": "Most visible labels read as other app names; the lower-middle captions are still unread.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 428,
+   "belief_present": 30,
+   "fx": 1036.8,
+   "fy": 271.6,
+   "in_tok": 2488,
+   "out_tok": 359
+  },
+  {
+   "observation": "Gaze on Bangkok Street Food; no File label visible; bottom row icons still unread.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 476.2,
+   "fy": 448.2,
+   "in_tok": 2523,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on red-circled PDF icon; its label below is still unreadable.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 603,
+   "belief_present": 45,
+   "fx": 599.9,
+   "fy": 504.4,
+   "in_tok": 2564,
+   "out_tok": 146
+  },
+  {
+   "observation": "Gaze on Whitestone Farms PDF; label reads Whitestone Farms, not File. Bottom-left and bottom-middle items unread.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 600.9,
+   "fy": 600.6,
+   "in_tok": 2599,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze on Whitestone Farms area; bottom-left thumbnail under red circle still unread, file label unknown.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 431.5,
+   "fy": 509.4,
+   "in_tok": 2658,
+   "out_tok": 73
+  },
+  {
+   "observation": "Skateboard Deck label sharp under gaze, not File; bottom-right blurred item unread.",
+   "decision": "fixate",
+   "x": 755,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 295.4,
+   "fy": 574.9,
+   "in_tok": 2707,
+   "out_tok": 288
+  },
+  {
+   "observation": "Gaze on Yellowstone thumbnail; File label not seen. Checking the unread bottom-left thumbnail next.",
+   "decision": "fixate",
+   "x": 446,
+   "y": 556,
+   "belief_present": 45,
+   "fx": 804.2,
+   "fy": 537.5,
+   "in_tok": 2749,
+   "out_tok": 363
+  },
+  {
+   "observation": "Most labels read as other names; the magazine thumbnail caption near (750,430) is still unread.",
+   "decision": "fixate",
+   "x": 750,
+   "y": 430,
+   "belief_present": 35,
+   "fx": 469.4,
+   "fy": 555.6,
+   "in_tok": 2800,
+   "out_tok": 438
+  },
+  {
+   "observation": "Gaze on Kitchen stories; label unreadable; all visible labels read as other names, no File found yet.",
+   "decision": "fixate",
+   "x": 1085,
+   "y": 610,
+   "belief_present": 25,
+   "fx": 770.1,
+   "fy": 376.9,
+   "in_tok": 2841,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at bottom-right corner; small orange-outlined control there is unread, no File label seen yet.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 1151.7,
+   "fy": 582.8,
+   "in_tok": 2887,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on bottom-right orange control shows a plus button, no File label anywhere seen.",
+   "decision": "absent",
+   "x": 1109,
+   "y": 617,
+   "belief_present": 12,
+   "fx": 1109.9,
+   "fy": 617.9,
+   "in_tok": 2932,
+   "out_tok": 352
+  }
+ ]
+}

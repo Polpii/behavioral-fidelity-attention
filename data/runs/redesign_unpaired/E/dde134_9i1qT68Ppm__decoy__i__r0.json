@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de66b5",
+  "patience": 15,
+  "speed": -0.15,
+  "hasty": 0.153,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1200.0,
+   260.0
+  ],
+  [
+   400.0,
+   260.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:42+00:00",
+ "seconds": 8.0,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1121.2,
+   166.9
+  ],
+  [
+   320.9,
+   239.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  320,
+  239
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on blank area; a brown photo below centre; target is a teal banner with white text, likely a banner-like region",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 260,
+   "belief_present": 30,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2692,
+   "out_tok": 72
+  },
+  {
+   "observation": "Peripheral teal banners visible at top-left and centre; right top has beige box with figure, not target.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 1121.2,
+   "fy": 166.9,
+   "in_tok": 2753,
+   "out_tok": 66
+  },
+  {
+   "observation": "Teal banner at top-left under my gaze shows partial text resembling target; text partly obscured, needs check.",
+   "decision": "found",
+   "x": 320,
+   "y": 239,
+   "belief_present": 80,
+   "fx": 320.9,
+   "fy": 239.7,
+   "in_tok": 2795,
+   "out_tok": 67
+  }
+ ]
+}

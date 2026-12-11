@@ -1,0 +1,775 @@
+{
+ "agent": "B",
+ "task_id": "ef9433_0NejYkR3Za",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:07+00:00",
+ "seconds": 170.8,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   190.0,
+   340.0
+  ],
+  [
+   430.0,
+   340.0
+  ],
+  [
+   700.0,
+   230.0
+  ],
+  [
+   880.0,
+   240.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   880.0,
+   250.0
+  ],
+  [
+   1100.0,
+   260.0
+  ],
+  [
+   800.0,
+   300.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   640.0,
+   330.0
+  ],
+  [
+   870.0,
+   250.0
+  ],
+  [
+   470.0,
+   230.0
+  ],
+  [
+   780.0,
+   220.0
+  ],
+  [
+   900.0,
+   230.0
+  ],
+  [
+   700.0,
+   230.0
+  ],
+  [
+   880.0,
+   240.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   880.0,
+   240.0
+  ],
+  [
+   710.0,
+   230.0
+  ],
+  [
+   880.0,
+   240.0
+  ],
+  [
+   1000.0,
+   240.0
+  ],
+  [
+   860.0,
+   380.0
+  ],
+  [
+   560.0,
+   330.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   1000.0,
+   240.0
+  ],
+  [
+   880.0,
+   230.0
+  ],
+  [
+   710.0,
+   240.0
+  ],
+  [
+   900.0,
+   240.0
+  ],
+  [
+   700.0,
+   240.0
+  ],
+  [
+   880.0,
+   240.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   870.0,
+   240.0
+  ],
+  [
+   1110.0,
+   260.0
+  ],
+  [
+   640.0,
+   330.0
+  ],
+  [
+   870.0,
+   250.0
+  ],
+  [
+   400.0,
+   230.0
+  ],
+  [
+   640.0,
+   210.0
+  ],
+  [
+   900.0,
+   230.0
+  ],
+  [
+   700.0,
+   230.0
+  ],
+  [
+   1000.0,
+   240.0
+  ],
+  [
+   700.0,
+   260.0
+  ],
+  [
+   880.0,
+   240.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   240.0,
+   340.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  240,
+  340
+ ],
+ "steps": [
+  {
+   "observation": "Blurred movie posters on red background; no readable target near center yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1767,
+   "out_tok": 55
+  },
+  {
+   "observation": "Dexter show thumbnail visible at left, but text not clearly readable; check it",
+   "decision": "fixate",
+   "x": 190,
+   "y": 340,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 330.0,
+   "in_tok": 1767,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp view shows Dexter poster, not labelled dexter dexter; target may be adjacent tile.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 340,
+   "belief_present": 40,
+   "fx": 190.0,
+   "fy": 340.0,
+   "in_tok": 1767,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows a dexter-like face image; no readable label, need other areas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 230,
+   "belief_present": 50,
+   "fx": 430.0,
+   "fy": 340.0,
+   "in_tok": 1767,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp view shows Hotel Transylvania poster with monsters; no dexter label visible here.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 230.0,
+   "in_tok": 1767,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows movie poster with two men, caption 'The Campaign', not target",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 880.0,
+   "fy": 240.0,
+   "in_tok": 1767,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp poster is Hotel Transylvania; no dexter label visible, blurred periphery elsewhere",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 1767,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred peripheral view; central panel shows Dexter-like poster, label unclear; check other tiles.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 330.0,
+   "in_tok": 1767,
+   "out_tok": 69
+  },
+  {
+   "observation": "Red-circled movie poster 'The Campaign' with two men; not labelled dexter dexter.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 260,
+   "belief_present": 30,
+   "fx": 880.0,
+   "fy": 250.0,
+   "in_tok": 1767,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred peripheral layout; sharp view shows Paranormal Activity 4 card, no dexter label visible",
+   "decision": "fixate",
+   "x": 800,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 260.0,
+   "in_tok": 1768,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp view shows Hotel Transylvania poster and The Campaign; no dexter label visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 800.0,
+   "fy": 300.0,
+   "in_tok": 1767,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred posters; right edge shows Fun Size poster; no clear dexter label nearby yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 560.0,
+   "in_tok": 1768,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp view shows Hotel Transylvania poster; no dexter label visible here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 1767,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred peripheral view; sharp region shows Dexter-like face image, not labelled text yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 330.0,
+   "in_tok": 1767,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred movie posters; Hotel Transylvania sharp under gaze, no dexter label visible",
+   "decision": "fixate",
+   "x": 870,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 640.0,
+   "fy": 330.0,
+   "in_tok": 1767,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on The Campaign poster; text unclear, no dexter label visible yet",
+   "decision": "fixate",
+   "x": 470,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 870.0,
+   "fy": 250.0,
+   "in_tok": 1767,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows two men in a yellow banner; no visible dexter label here.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 220,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 230.0,
+   "in_tok": 1767,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred movie posters; sharp area shows Despicable Me poster, no clear target text yet",
+   "decision": "fixate",
+   "x": 900,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 780.0,
+   "fy": 220.0,
+   "in_tok": 1767,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp movie poster with two men at center; not labelled dexter dexter clearly.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 230.0,
+   "in_tok": 1767,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows Hotel Transylvania poster with monsters; not the dexter target.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 230.0,
+   "in_tok": 1767,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp view shows movie poster with two men faces, not labelled dexter dexter.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 880.0,
+   "fy": 240.0,
+   "in_tok": 1767,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp poster shows Hotel Transylvania, not dexter; peripheral layout unclear, keep searching.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 1767,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view shows movie poster with two men, not labelled dexter dexter",
+   "decision": "fixate",
+   "x": 710,
+   "y": 230,
+   "belief_present": 25,
+   "fx": 880.0,
+   "fy": 240.0,
+   "in_tok": 1767,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp poster is Hotel Transylvania, not dexter; surrounding posters blurred.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 710.0,
+   "fy": 230.0,
+   "in_tok": 1767,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp region shows movie poster with two men, 'The Campaign', not labelled dexter",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 240,
+   "belief_present": 25,
+   "fx": 880.0,
+   "fy": 240.0,
+   "in_tok": 1767,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred tiles; right-edge area shows dark red curtain, no readable label near gaze.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 240.0,
+   "in_tok": 1768,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp view shows The Campaign movie poster; not the target label.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 860.0,
+   "fy": 380.0,
+   "in_tok": 1767,
+   "out_tok": 56
+  },
+  {
+   "observation": "Blurred posters; central sharp region shows curtain only, no readable target text.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 560.0,
+   "fy": 330.0,
+   "in_tok": 1767,
+   "out_tok": 59
+  },
+  {
+   "observation": "Sharp view shows Hotel Transylvania poster; no dexter label visible here",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 240,
+   "belief_present": 30,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 1767,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred view of streaming UI; right side has a dark panel and posters, no clear text target yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 240.0,
+   "in_tok": 1768,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp movie poster with two men faces; not labelled dexter dexter; check other posters.",
+   "decision": "fixate",
+   "x": 710,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 880.0,
+   "fy": 230.0,
+   "in_tok": 1767,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp poster of Hotel Transylvania in Movies Watchlist; not the target label",
+   "decision": "fixate",
+   "x": 900,
+   "y": 240,
+   "belief_present": 30,
+   "fx": 710.0,
+   "fy": 240.0,
+   "in_tok": 1767,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp view shows movie poster with two men, no clear 'dexter' label visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 240.0,
+   "in_tok": 1767,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp view shows Hotel Transylvania poster; no dexter label visible here.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 240.0,
+   "in_tok": 1767,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows movie poster with two men, caption 'The Campaign'; not the target label.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 35,
+   "fx": 880.0,
+   "fy": 240.0,
+   "in_tok": 1767,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred tile area with a man's face near gaze; no clear text label visible yet.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 260.0,
+   "in_tok": 1768,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on movie poster 'The Campaign' with two men; no legible 'dexter' label visible yet.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 260,
+   "belief_present": 25,
+   "fx": 870.0,
+   "fy": 240.0,
+   "in_tok": 1767,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blurred screen; sharp region shows Paranormal Activity 4 tile, not target; no clear text match.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 330,
+   "belief_present": 30,
+   "fx": 1110.0,
+   "fy": 260.0,
+   "in_tok": 1768,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp view shows Hotel Transylvania poster; no dexter label visible here.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 330.0,
+   "in_tok": 1767,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows The Campaign poster, not dexter; target not under gaze yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 230,
+   "belief_present": 55,
+   "fx": 870.0,
+   "fy": 250.0,
+   "in_tok": 1767,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred peripheral view shows show posters; no clear text label readable at gaze.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 210,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 230.0,
+   "in_tok": 1767,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred movie posters; sharp area shows Movies Watched poster, no readable dexter label yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 210.0,
+   "in_tok": 1767,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows movie poster with two men, not labelled dexter dexter; blurred elsewhere.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 230.0,
+   "in_tok": 1767,
+   "out_tok": 69
+  },
+  {
+   "observation": "Movie poster with Hotel Transylvania cluster; no clear dexter label visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 240,
+   "belief_present": 30,
+   "fx": 700.0,
+   "fy": 230.0,
+   "in_tok": 1767,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred movie posters and curtain; no legible target text visible near gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 240.0,
+   "in_tok": 1768,
+   "out_tok": 59
+  },
+  {
+   "observation": "Hotel Transylvania poster in sharp focus; not the target. Other posters blurred.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 260.0,
+   "in_tok": 1767,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp view shows movie poster 'The Campaign', not labelled dexter dexter.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 880.0,
+   "fy": 240.0,
+   "in_tok": 1767,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp poster is Hotel Transylvania; no dexter label visible, peripheral tiles blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 1767,
+   "out_tok": 70
+  },
+  {
+   "observation": "Big Bang Theory poster in sharp focus; no dexter label here, Dexter row is below-left",
+   "decision": "fixate",
+   "x": 240,
+   "y": 340,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 240.0,
+   "in_tok": 1767,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dexter poster is under gaze, label text unclear; circle shows Dexter title.",
+   "decision": "found",
+   "x": 240,
+   "y": 340,
+   "belief_present": 85,
+   "fx": 240.0,
+   "fy": 340.0,
+   "in_tok": 1767,
+   "out_tok": 60
+  }
+ ]
+}

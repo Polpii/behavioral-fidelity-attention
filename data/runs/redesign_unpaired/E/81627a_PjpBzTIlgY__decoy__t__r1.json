@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "81627a_PjpBzTIlgY__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "015f21",
+  "patience": 30,
+  "speed": -0.008,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   120.0,
+   245.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1140.0,
+   37.0
+  ],
+  [
+   1000.0,
+   38.0
+  ],
+  [
+   860.0,
+   40.0
+  ],
+  [
+   600.0,
+   45.0
+  ],
+  [
+   380.0,
+   70.0
+  ],
+  [
+   290.0,
+   72.0
+  ],
+  [
+   200.0,
+   72.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:54:16+00:00",
+ "seconds": 35.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   263.7,
+   205.2
+  ],
+  [
+   117.3,
+   244.5
+  ],
+  [
+   300.1,
+   304.9
+  ],
+  [
+   1065.2,
+   119.5
+  ],
+  [
+   1137.8,
+   37.1
+  ],
+  [
+   994.3,
+   69.0
+  ],
+  [
+   863.5,
+   51.4
+  ],
+  [
+   565.5,
+   55.6
+  ],
+  [
+   376.5,
+   66.9
+  ],
+  [
+   284.4,
+   56.3
+  ],
+  [
+   211.6,
+   68.6
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  211,
+  68
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows large colour blobs; no readable text near gaze centre yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2630,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows DELL TECH label in a red circle; no Electronics text here; left-side nav block is blurred.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 245,
+   "belief_present": 50,
+   "fx": 263.7,
+   "fy": 205.2,
+   "in_tok": 2682,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp view shows dark tile labelled Performance; no Electronics text here, keep searching nearby menu items.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 117.3,
+   "fy": 244.5,
+   "in_tok": 2731,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near Sign Up and headline; no Electronics text readable; nav area blurred, check top-right menu area",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 300.1,
+   "fy": 304.9,
+   "in_tok": 2778,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top nav near search box is blurred; Electronics label may be in the top menu row to the right.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 37,
+   "belief_present": 55,
+   "fx": 1065.2,
+   "fy": 119.5,
+   "in_tok": 2826,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top nav row near gaze shows Sign In; Electronics not readable yet, check the menu to the left.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 38,
+   "belief_present": 60,
+   "fx": 1137.8,
+   "fy": 37.1,
+   "in_tok": 2866,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top nav row near search shows search box; Electronics not seen; check left of search bar.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 40,
+   "belief_present": 55,
+   "fx": 994.3,
+   "fy": 69.0,
+   "in_tok": 2910,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at search box; top nav row left of search is blurred. Electronics may be in the header menu to the left of the search bar or a category row below.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 45,
+   "belief_present": 45,
+   "fx": 863.5,
+   "fy": 51.4,
+   "in_tok": 2947,
+   "out_tok": 79
+  },
+  {
+   "observation": "Top nav row shows Support and Deals; Electronics likely in menu left of Support.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 70,
+   "belief_present": 55,
+   "fx": 565.5,
+   "fy": 55.6,
+   "in_tok": 3002,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top nav shows Solutions, Services, Support, Deals; Electronics not seen yet, check left of Solutions.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 72,
+   "belief_present": 45,
+   "fx": 376.5,
+   "fy": 66.9,
+   "in_tok": 3040,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze shows Solutions; partially visible word left of it looks like 'ucts' - Electronics likely just left of Solutions.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 72,
+   "belief_present": 70,
+   "fx": 284.4,
+   "fy": 56.3,
+   "in_tok": 3089,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Products nav item; Electronics not readable here, all other nav items inspected without finding it.",
+   "decision": "absent",
+   "x": 211,
+   "y": 68,
+   "belief_present": 15,
+   "fx": 211.6,
+   "fy": 68.6,
+   "in_tok": 3143,
+   "out_tok": 71
+  }
+ ]
+}

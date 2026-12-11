@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "4f3f84_7mzJjCEYzQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:28+00:00",
+ "seconds": 9.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   230.0
+  ],
+  [
+   206.0,
+   560.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  206,
+  560
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark screen with centered message; no visible text block matching target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1229,
+   "out_tok": 58
+  },
+  {
+   "observation": "Dark screen with header and centered message; no matching text block visible in periphery.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 120.0,
+   "in_tok": 1276,
+   "out_tok": 63
+  },
+  {
+   "observation": "Dark screen with blurred header and centered message; no matching text block visible.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 206.0,
+   "fy": 230.0,
+   "in_tok": 1310,
+   "out_tok": 57
+  },
+  {
+   "observation": "Dark screen with bottom nav icons; no text block resembling target visible",
+   "decision": "absent",
+   "x": 206,
+   "y": 560,
+   "belief_present": 8,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1343,
+   "out_tok": 56
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "93527f_HUAGYbA73h__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de66b5",
+  "patience": 15,
+  "speed": -0.15,
+  "hasty": 0.153,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   380.0
+  ],
+  [
+   316.0,
+   385.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:43+00:00",
+ "seconds": 6.0,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   301.4,
+   317.8
+  ],
+  [
+   318.2,
+   374.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  384
+ ],
+ "steps": [
+  {
+   "observation": "Center is empty; blue blobs left and right, no button visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1973,
+   "out_tok": 56
+  },
+  {
+   "observation": "Left cluster shows Information, Password Gen, Whois buttons; Lookup button at bottom appears orange-outlined, likely target.",
+   "decision": "fixate",
+   "x": 316,
+   "y": 385,
+   "belief_present": 70,
+   "fx": 301.4,
+   "fy": 317.8,
+   "in_tok": 2018,
+   "out_tok": 79
+  },
+  {
+   "observation": "Lookup button with orange outline is directly under gaze, matches target text.",
+   "decision": "found",
+   "x": 316,
+   "y": 384,
+   "belief_present": 92,
+   "fx": 318.2,
+   "fy": 374.4,
+   "in_tok": 2073,
+   "out_tok": 55
+  }
+ ]
+}

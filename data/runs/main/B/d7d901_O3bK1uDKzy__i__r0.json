@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "d7d901_O3bK1uDKzy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:26+00:00",
+ "seconds": 16.0,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   860.0,
+   230.0
+  ],
+  [
+   830.0,
+   283.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  830,
+  283
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue page with orange banner top right; no clear target yet.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2120,
+   "out_tok": 56
+  },
+  {
+   "observation": "Orange banners visible; My Home sharp at gaze, My Business just below, not yet clear.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 283,
+   "belief_present": 60,
+   "fx": 860.0,
+   "fy": 230.0,
+   "in_tok": 2120,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze lands on My Business orange button, target text clearly visible inside red circle.",
+   "decision": "found",
+   "x": 830,
+   "y": 283,
+   "belief_present": 95,
+   "fx": 830.0,
+   "fy": 283.0,
+   "in_tok": 2120,
+   "out_tok": 64
+  }
+ ]
+}

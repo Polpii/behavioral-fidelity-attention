@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "0bdd56_b1aPacorot",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:35:42+00:00",
+ "seconds": 3.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   210.0,
+   228.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  210,
+  228
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list shows Measurements row with giraffe icon near upper area; not yet sharp.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 228,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1253,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on Measurements row with giraffe icon; looks like target, sharp text visible",
+   "decision": "found",
+   "x": 210,
+   "y": 228,
+   "belief_present": 92,
+   "fx": 210.0,
+   "fy": 228.0,
+   "in_tok": 1307,
+   "out_tok": 67
+  }
+ ]
+}

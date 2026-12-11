@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "13f898_cFqWQxTbD-",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:43:48+00:00",
+ "seconds": 5.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   120.0,
+   370.0
+  ],
+  [
+   120.0,
+   260.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  85,
+  262
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; text fragments 'y' and 'y S' visible near left of gaze, nothing clear.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 370,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1243,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows Sunday February 4, 5, 6 labels; Thursday February 2 not yet seen, likely above near February 3.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 370.0,
+   "in_tok": 1303,
+   "out_tok": 83
+  },
+  {
+   "observation": "Sharp text at gaze reads 'sday, February 2', matching the target row.",
+   "decision": "found",
+   "x": 85,
+   "y": 262,
+   "belief_present": 92,
+   "fx": 120.0,
+   "fy": 260.0,
+   "in_tok": 1357,
+   "out_tok": 233
+  }
+ ]
+}

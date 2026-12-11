@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "f63992_AnUjJ8mGKz",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:44:23+00:00",
+ "seconds": 12.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   500.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   60.0,
+   650.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   100.0,
+   300.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  100,
+  300
+ ],
+ "steps": [
+  {
+   "observation": "Center shows pink background with partial word 'bella' text; no blue background visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1239,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze shows pink background with blurred 'Alabama'-like script; no blue background seen yet near it.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 1289,
+   "out_tok": 69
+  },
+  {
+   "observation": "Pink background everywhere; no blue background visible. Left side has portrait; need to check other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1334,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on pink text 'self' area; no blue background seen; left portrait region unchecked",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 500.0,
+   "in_tok": 1375,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows small text at bottom-left on white area; no blue background seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 600.0,
+   "in_tok": 1415,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-left shows small text on white area; no blue background visible; pink and dark regions elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 650.0,
+   "in_tok": 1453,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom-right AVON area; pink background, no blue background element seen yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 660.0,
+   "in_tok": 1497,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows portrait face; no blue background element visible, most areas checked.",
+   "decision": "absent",
+   "x": 100,
+   "y": 300,
+   "belief_present": 10,
+   "fx": 100.0,
+   "fy": 300.0,
+   "in_tok": 1536,
+   "out_tok": 59
+  }
+ ]
+}

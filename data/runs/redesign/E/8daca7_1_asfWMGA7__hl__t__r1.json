@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "8daca7_1_asfWMGA7__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2b0a5b",
+  "patience": 16,
+  "speed": -0.248,
+  "hasty": 0.102,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   270.0,
+   318.0
+  ],
+  [
+   478.0,
+   200.0
+  ],
+  [
+   451.0,
+   200.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:27:36+00:00",
+ "seconds": 12.5,
+ "W": 1184,
+ "H": 667,
+ "fixations": [
+  [
+   592.0,
+   333.5
+  ],
+  [
+   329.6,
+   268.4
+  ],
+  [
+   259.5,
+   313.0
+  ],
+  [
+   452.0,
+   169.5
+  ],
+  [
+   455.9,
+   204.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  455,
+  204
+ ],
+ "steps": [
+  {
+   "observation": "Central view shows blurred blobs and panels; no readable label near gaze yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 592.0,
+   "fy": 333.5,
+   "in_tok": 1952,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows a red zigzag and a faint label near left panel; text unreadable, need to check label near blue bar.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 318,
+   "belief_present": 40,
+   "fx": 329.6,
+   "fy": 268.4,
+   "in_tok": 2001,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows Resistor label on blue bar; target Capacitor not yet seen.",
+   "decision": "fixate",
+   "x": 478,
+   "y": 200,
+   "belief_present": 70,
+   "fx": 259.5,
+   "fy": 313.0,
+   "in_tok": 2048,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows a capacitor symbol inside orange-highlighted box, likely labelled Capacitor.",
+   "decision": "fixate",
+   "x": 451,
+   "y": 200,
+   "belief_present": 70,
+   "fx": 452.0,
+   "fy": 169.5,
+   "in_tok": 2086,
+   "out_tok": 69
+  },
+  {
+   "observation": "Capacitor symbol inside orange highlighted box at top center, under current gaze.",
+   "decision": "found",
+   "x": 455,
+   "y": 204,
+   "belief_present": 92,
+   "fx": 455.9,
+   "fy": 204.1,
+   "in_tok": 2131,
+   "out_tok": 59
+  }
+ ]
+}

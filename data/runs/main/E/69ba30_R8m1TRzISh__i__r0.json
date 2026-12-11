@@ -1,0 +1,412 @@
+{
+ "agent": "E",
+ "task_id": "69ba30_R8m1TRzISh",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "916ea3",
+  "patience": 38,
+  "speed": 0.032,
+  "hasty": 0.115,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   215.0
+  ],
+  [
+   170.0,
+   216.0
+  ],
+  [
+   200.0,
+   228.0
+  ],
+  [
+   202.0,
+   231.0
+  ],
+  [
+   205.0,
+   222.0
+  ],
+  [
+   150.0,
+   236.0
+  ],
+  [
+   150.0,
+   236.0
+  ],
+  [
+   120.0,
+   228.0
+  ],
+  [
+   110.0,
+   225.0
+  ],
+  [
+   80.0,
+   225.0
+  ],
+  [
+   60.0,
+   222.0
+  ],
+  [
+   240.0,
+   232.0
+  ],
+  [
+   245.0,
+   232.0
+  ],
+  [
+   250.0,
+   228.0
+  ],
+  [
+   240.0,
+   160.0
+  ],
+  [
+   240.0,
+   140.0
+  ],
+  [
+   120.0,
+   95.0
+  ],
+  [
+   50.0,
+   92.0
+  ],
+  [
+   60.0,
+   92.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:03+00:00",
+ "seconds": 29.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   170.9,
+   216.5
+  ],
+  [
+   169.9,
+   215.9
+  ],
+  [
+   202.7,
+   231.1
+  ],
+  [
+   202.0,
+   231.0
+  ],
+  [
+   204.9,
+   224.3
+  ],
+  [
+   159.6,
+   233.4
+  ],
+  [
+   148.1,
+   235.9
+  ],
+  [
+   126.3,
+   224.5
+  ],
+  [
+   107.7,
+   225.6
+  ],
+  [
+   77.2,
+   223.6
+  ],
+  [
+   62.7,
+   220.5
+  ],
+  [
+   217.6,
+   226.5
+  ],
+  [
+   243.5,
+   232.4
+  ],
+  [
+   250.8,
+   227.5
+  ],
+  [
+   240.2,
+   164.3
+  ],
+  [
+   240.3,
+   138.8
+  ],
+  [
+   122.3,
+   109.1
+  ],
+  [
+   56.4,
+   81.8
+  ],
+  [
+   59.9,
+   92.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  92
+ ],
+ "steps": [
+  {
+   "observation": "Central keypad with digits 2, 5, 8 visible; no pin code text seen yet; top area is blurred title box.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 215,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1334,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on blurred input box area; placeholder text not yet legible, check the field itself.",
+   "decision": "fixate",
+   "x": 170,
+   "y": 216,
+   "belief_present": 50,
+   "fx": 170.9,
+   "fy": 216.5,
+   "in_tok": 1396,
+   "out_tok": 63
+  },
+  {
+   "observation": "Input box near gaze is blurred; placeholder text not legible yet, need closer look.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 228,
+   "belief_present": 60,
+   "fx": 169.9,
+   "fy": 215.9,
+   "in_tok": 1435,
+   "out_tok": 62
+  },
+  {
+   "observation": "Input box under gaze is still blurry; placeholder text not legible yet.",
+   "decision": "fixate",
+   "x": 202,
+   "y": 231,
+   "belief_present": 60,
+   "fx": 202.7,
+   "fy": 231.1,
+   "in_tok": 1473,
+   "out_tok": 58
+  },
+  {
+   "observation": "Input box under gaze still blurry; placeholder text not legible, need to check field edges",
+   "decision": "fixate",
+   "x": 205,
+   "y": 222,
+   "belief_present": 60,
+   "fx": 202.0,
+   "fy": 231.0,
+   "in_tok": 1507,
+   "out_tok": 61
+  },
+  {
+   "observation": "Input box under gaze still blurry; placeholder text not legible yet, need to check left edge of field",
+   "decision": "fixate",
+   "x": 150,
+   "y": 236,
+   "belief_present": 60,
+   "fx": 204.9,
+   "fy": 224.3,
+   "in_tok": 1544,
+   "out_tok": 65
+  },
+  {
+   "observation": "Input box at top-middle; I've fixated its center repeatedly, placeholder still unreadable; check left part of field.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 236,
+   "belief_present": 55,
+   "fx": 159.6,
+   "fy": 233.4,
+   "in_tok": 1585,
+   "out_tok": 77
+  },
+  {
+   "observation": "Input box area still blurry; left part of field near gaze unread, placeholder not legible yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 228,
+   "belief_present": 55,
+   "fx": 148.1,
+   "fy": 235.9,
+   "in_tok": 1633,
+   "out_tok": 69
+  },
+  {
+   "observation": "Input box area still blurry near gaze; placeholder text not legible yet, left edge unread.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 225,
+   "belief_present": 60,
+   "fx": 126.3,
+   "fy": 224.5,
+   "in_tok": 1673,
+   "out_tok": 64
+  },
+  {
+   "observation": "Input box left part still blurry; placeholder text unreadable, left edge near gaze unread.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 225,
+   "belief_present": 45,
+   "fx": 107.7,
+   "fy": 225.6,
+   "in_tok": 1713,
+   "out_tok": 69
+  },
+  {
+   "observation": "Input box left edge near gaze still unreadable; target placeholder likely at left of field, check further left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 222,
+   "belief_present": 60,
+   "fx": 77.2,
+   "fy": 223.6,
+   "in_tok": 1753,
+   "out_tok": 66
+  },
+  {
+   "observation": "Input box at top-left still unreadable; placeholder likely inside field, check its right portion.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 232,
+   "belief_present": 60,
+   "fx": 62.7,
+   "fy": 220.5,
+   "in_tok": 1795,
+   "out_tok": 63
+  },
+  {
+   "observation": "Input box at top middle still blurry; placeholder unreadable; right portion of field unchecked.",
+   "decision": "fixate",
+   "x": 245,
+   "y": 232,
+   "belief_present": 60,
+   "fx": 217.6,
+   "fy": 226.5,
+   "in_tok": 1834,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on input box right side, still unreadable; the field's right portion remains unchecked.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 228,
+   "belief_present": 60,
+   "fx": 243.5,
+   "fy": 232.4,
+   "in_tok": 1875,
+   "out_tok": 63
+  },
+  {
+   "observation": "Input box explored many times; placeholder still unreadable; the field is mostly checked, need other areas",
+   "decision": "fixate",
+   "x": 240,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 250.8,
+   "fy": 227.5,
+   "in_tok": 1914,
+   "out_tok": 65
+  },
+  {
+   "observation": "Input box explored repeatedly; placeholder still unreadable. Need to check the other areas, such as the title text above.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 140,
+   "belief_present": 60,
+   "fx": 240.2,
+   "fy": 164.3,
+   "in_tok": 1955,
+   "out_tok": 71
+  },
+  {
+   "observation": "Title area above input box is blurred; the 'Enter Pin Code' hint may sit at top-left of field.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 95,
+   "belief_present": 55,
+   "fx": 240.3,
+   "fy": 138.8,
+   "in_tok": 2002,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on title area; 'Enter Pin Code' text is visible at top-left of red circle, matching target style.",
+   "decision": "fixate",
+   "x": 50,
+   "y": 92,
+   "belief_present": 80,
+   "fx": 122.3,
+   "fy": 109.1,
+   "in_tok": 2047,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at title area; 'Enter Pin Code' text visible at top-left, matching target style, but gaze must confirm exact location.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 92,
+   "belief_present": 85,
+   "fx": 56.4,
+   "fy": 81.8,
+   "in_tok": 2095,
+   "out_tok": 78
+  },
+  {
+   "observation": "Sharp 'Enter Pin Code' text under gaze near top-left, matching the target style.",
+   "decision": "found",
+   "x": 100,
+   "y": 92,
+   "belief_present": 92,
+   "fx": 59.9,
+   "fy": 92.7,
+   "in_tok": 2149,
+   "out_tok": 272
+  }
+ ]
+}

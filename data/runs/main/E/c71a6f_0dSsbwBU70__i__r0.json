@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "c71a6f_0dSsbwBU70",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c20c91",
+  "patience": 22,
+  "speed": -0.289,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   250.0,
+   120.0
+  ],
+  [
+   100.0,
+   60.0
+  ],
+  [
+   120.0,
+   240.0
+  ],
+  [
+   120.0,
+   88.0
+  ],
+  [
+   100.0,
+   185.0
+  ],
+  [
+   60.0,
+   20.0
+  ],
+  [
+   100.0,
+   40.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1100.0,
+   20.0
+  ],
+  [
+   860.0,
+   22.0
+  ],
+  [
+   400.0,
+   25.0
+  ],
+  [
+   500.0,
+   25.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:11:05+00:00",
+ "seconds": 26.1,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   214.0,
+   159.4
+  ],
+  [
+   87.0,
+   34.0
+  ],
+  [
+   154.3,
+   261.0
+  ],
+  [
+   127.2,
+   70.6
+  ],
+  [
+   99.2,
+   182.5
+  ],
+  [
+   58.2,
+   60.5
+  ],
+  [
+   95.5,
+   35.6
+  ],
+  [
+   1040.8,
+   72.7
+  ],
+  [
+   1092.3,
+   17.0
+  ],
+  [
+   826.4,
+   40.4
+  ],
+  [
+   356.1,
+   11.7
+  ],
+  [
+   506.0,
+   41.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  505,
+  23
+ ],
+ "steps": [
+  {
+   "observation": "Blurred photo scene with a person and railing; no search field visible in periphery.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1959,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left edge shows white panel with small faint text near gaze; no search field evident yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 214.0,
+   "fy": 159.4,
+   "in_tok": 2007,
+   "out_tok": 61
+  },
+  {
+   "observation": "Top-left TikTok logo and sidebar; search field not seen yet, check sidebar area below.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 87.0,
+   "fy": 34.0,
+   "in_tok": 2044,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sidebar shows user list items; no search field visible near gaze, need to check top area of sidebar.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 88,
+   "belief_present": 40,
+   "fx": 154.3,
+   "fy": 261.0,
+   "in_tok": 2086,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sidebar top shows For You, Following; search field not yet seen near header area.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 185,
+   "belief_present": 40,
+   "fx": 127.2,
+   "fy": 70.6,
+   "in_tok": 2128,
+   "out_tok": 59
+  },
+  {
+   "observation": "Sidebar shows For You, Following, LIVE and user list; no search field seen yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 20,
+   "belief_present": 50,
+   "fx": 99.2,
+   "fy": 182.5,
+   "in_tok": 2163,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sidebar header shows logo, For You, Following; no search field seen yet near top.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 58.2,
+   "fy": 60.5,
+   "in_tok": 2201,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sidebar and logo inspected; no search field seen yet; right side unexplored",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 95.5,
+   "fy": 35.6,
+   "in_tok": 2238,
+   "out_tok": 61
+  },
+  {
+   "observation": "Top-right icons inspected; no search field visible here, search bar likely elsewhere on header.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 20,
+   "belief_present": 60,
+   "fx": 1040.8,
+   "fy": 72.7,
+   "in_tok": 2275,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-right icons inspected; search field not visible; the middle header area between logo and icons is unexplored",
+   "decision": "fixate",
+   "x": 860,
+   "y": 22,
+   "belief_present": 35,
+   "fx": 1092.3,
+   "fy": 17.0,
+   "in_tok": 2316,
+   "out_tok": 71
+  },
+  {
+   "observation": "Header middle area between logo and icons still unexplored; no search field seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 25,
+   "belief_present": 60,
+   "fx": 826.4,
+   "fy": 40.4,
+   "in_tok": 2358,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at top header center; middle header area appears empty, search field not visible yet.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 25,
+   "belief_present": 40,
+   "fx": 356.1,
+   "fy": 11.7,
+   "in_tok": 2393,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze at header center; a search field appears as a light pill near (500,23), inside red circle, looks like Search placeholder.",
+   "decision": "found",
+   "x": 505,
+   "y": 23,
+   "belief_present": 92,
+   "fx": 506.0,
+   "fy": 41.6,
+   "in_tok": 2429,
+   "out_tok": 73
+  }
+ ]
+}

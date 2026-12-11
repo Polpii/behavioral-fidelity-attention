@@ -1,0 +1,67 @@
+{
+ "agent": "C",
+ "task_id": "e643f8__-uST7wNPi",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:19:57+00:00",
+ "seconds": 44.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1100.0,
+   590.0
+  ],
+  [
+   1235.0,
+   580.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1235,
+  579
+ ],
+ "steps": [
+  {
+   "observation": "Blurred banner with sample dozen text; target small red 'more' link not clearly visible yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 590,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2531,
+   "out_tok": 66
+  },
+  {
+   "observation": "Red 'more' link appears near right edge beside customer service block, at gaze area",
+   "decision": "fixate",
+   "x": 1235,
+   "y": 580,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 590.0,
+   "in_tok": 2586,
+   "out_tok": 65
+  },
+  {
+   "observation": "Red underlined 'more' link visible inside gaze circle near customer service block.",
+   "decision": "found",
+   "x": 1235,
+   "y": 579,
+   "belief_present": 95,
+   "fx": 1235.0,
+   "fy": 580.0,
+   "in_tok": 2622,
+   "out_tok": 58
+  }
+ ]
+}

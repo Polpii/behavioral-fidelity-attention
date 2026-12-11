@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "72cfd2_AX5CV1bwsW",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:28+00:00",
+ "seconds": 26.5,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   380.0,
+   320.0
+  ],
+  [
+   180.0,
+   500.0
+  ],
+  [
+   380.0,
+   545.0
+  ],
+  [
+   240.0,
+   220.0
+  ],
+  [
+   250.0,
+   320.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  250,
+  320
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; center shows Tutitu language tile; left column has Cass Pedia tile, no clear text",
+   "decision": "fixate",
+   "x": 380,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1840,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on Kids Pedia tile; left column tiles blurred, need to check other rows",
+   "decision": "fixate",
+   "x": 180,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 380.0,
+   "fy": 320.0,
+   "in_tok": 1900,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Nursery Day tile; sharp text reads Nursery Day, not appu series; check lower-middle tile",
+   "decision": "fixate",
+   "x": 380,
+   "y": 545,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 500.0,
+   "in_tok": 1940,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Hoopla Kidz tile; sharp text reads Hoopla Kids, not appu series.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 220,
+   "belief_present": 55,
+   "fx": 380.0,
+   "fy": 545.0,
+   "in_tok": 1990,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on Tutitu TV tile; Appu Series tile is just below, text blurred but visible",
+   "decision": "fixate",
+   "x": 250,
+   "y": 320,
+   "belief_present": 70,
+   "fx": 240.0,
+   "fy": 220.0,
+   "in_tok": 2037,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze now on Appu Series tile, text sharp and readable under red circle",
+   "decision": "found",
+   "x": 250,
+   "y": 320,
+   "belief_present": 95,
+   "fx": 250.0,
+   "fy": 320.0,
+   "in_tok": 2081,
+   "out_tok": 57
+  }
+ ]
+}

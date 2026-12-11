@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "192583",
+  "patience": 45,
+  "speed": 0.303,
+  "hasty": 0.132,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   110.0
+  ],
+  [
+   120.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:25+00:00",
+ "seconds": 4.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   191.9,
+   94.0
+  ],
+  [
+   134.1,
+   62.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  157,
+  53
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows yellow texture at top and dark texture at bottom; center blank.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 110,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1342,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red circle shows header area with partial text 'flight searches' near top; need to read the header text.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 191.9,
+   "fy": 94.0,
+   "in_tok": 1395,
+   "out_tok": 63
+  },
+  {
+   "observation": "Header text 'Recent flight searches' is sharp inside the red circle.",
+   "decision": "found",
+   "x": 157,
+   "y": 53,
+   "belief_present": 95,
+   "fx": 134.1,
+   "fy": 62.9,
+   "in_tok": 1434,
+   "out_tok": 149
+  }
+ ]
+}

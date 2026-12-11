@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "a9793b_9TtatvQxSA__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   700.0
+  ],
+  [
+   1260.0,
+   700.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1140.0,
+   470.0
+  ],
+  [
+   1060.0,
+   540.0
+  ],
+  [
+   1069.0,
+   548.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:23:36+00:00",
+ "seconds": 21.0,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   441.8,
+   621.9
+  ],
+  [
+   1241.3,
+   597.4
+  ],
+  [
+   1018.3,
+   309.7
+  ],
+  [
+   1164.7,
+   459.7
+  ],
+  [
+   1069.6,
+   546.5
+  ],
+  [
+   1068.9,
+   548.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1068,
+  547
+ ],
+ "steps": [
+  {
+   "observation": "Dark blurred central blob; peripheral layout shows dark banner and white bottom area with buttons, text unreadable",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2642,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view shows 'OPMENTS' text and dark trousers; not the target. Bottom row has other tiles.",
+   "decision": "fixate",
+   "x": 1260,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 441.8,
+   "fy": 621.9,
+   "in_tok": 2703,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows social share buttons Tweet, Pin it, and 616 count; no shop now label here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 1241.3,
+   "fy": 597.4,
+   "in_tok": 2753,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp view shows a hand over a white patterned object; no shop now label seen.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 1018.3,
+   "fy": 309.7,
+   "in_tok": 2797,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp view shows dark shirt on model; no shop now label here; orange blurred patch at bottom right.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 1164.7,
+   "fy": 459.7,
+   "in_tok": 2834,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange-outlined button near gaze looks like a shop now label, blurred; checking it closely",
+   "decision": "fixate",
+   "x": 1069,
+   "y": 548,
+   "belief_present": 60,
+   "fx": 1069.6,
+   "fy": 546.5,
+   "in_tok": 2880,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange-outlined button under gaze looks like shop now, but text is still blurred; looks plausible.",
+   "decision": "found",
+   "x": 1068,
+   "y": 547,
+   "belief_present": 70,
+   "fx": 1068.9,
+   "fy": 548.0,
+   "in_tok": 2921,
+   "out_tok": 66
+  }
+ ]
+}

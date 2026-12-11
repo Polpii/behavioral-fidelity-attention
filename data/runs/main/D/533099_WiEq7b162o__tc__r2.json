@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "533099_WiEq7b162o",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:43:23+00:00",
+ "seconds": 5.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   60.0
+  ],
+  [
+   140.0,
+   48.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  140,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; blue blurred band at top, dark texture at bottom.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1239,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blue band at top with grey strip; text 'cted' near gaze, not target; blue area above.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 120.0,
+   "in_tok": 1287,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows 'options' text on blue band; partially visible, need to confirm full label.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 48,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1328,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on 'Printer Options' text in blue band; label appears to match target.",
+   "decision": "found",
+   "x": 140,
+   "y": 48,
+   "belief_present": 90,
+   "fx": 140.0,
+   "fy": 48.0,
+   "in_tok": 1368,
+   "out_tok": 58
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "dc351a_BFGBh5RJHR",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:57:14+00:00",
+ "seconds": 8.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   280.0,
+   215.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   200.0,
+   66.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  180,
+  66
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; pink band at top, text row near center, nothing readable yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1243,
+   "out_tok": 60
+  },
+  {
+   "observation": "Text block about Android App users visible near center-right, not yet confirmed as target label",
+   "decision": "fixate",
+   "x": 280,
+   "y": 215,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1292,
+   "out_tok": 64
+  },
+  {
+   "observation": "Text about Android App users is readable but target label not confirmed; pink band at top unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 280.0,
+   "fy": 215.0,
+   "in_tok": 1327,
+   "out_tok": 62
+  },
+  {
+   "observation": "Pink header band at top; title text 'Gym Users' partly visible under gaze, target not confirmed.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 66,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1365,
+   "out_tok": 68
+  },
+  {
+   "observation": "Header title reads 'Virtuagym Users' under current gaze; 'android' prefix partly visible left, not clearly confirmed.",
+   "decision": "found",
+   "x": 180,
+   "y": 66,
+   "belief_present": 80,
+   "fx": 200.0,
+   "fy": 66.0,
+   "in_tok": 1409,
+   "out_tok": 81
+  }
+ ]
+}

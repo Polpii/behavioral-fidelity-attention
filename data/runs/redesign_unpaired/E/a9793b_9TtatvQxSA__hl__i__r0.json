@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "a9793b_9TtatvQxSA__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "80e5dd",
+  "patience": 27,
+  "speed": 0.108,
+  "hasty": 0.36,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1250.0,
+   720.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   360.0,
+   350.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:06+00:00",
+ "seconds": 10.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1189.1,
+   721.5
+  ],
+  [
+   442.9,
+   283.7
+  ],
+  [
+   347.2,
+   339.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  360,
+  352
+ ],
+ "steps": [
+  {
+   "observation": "Dark blurred blob in center; peripheral view shows no clear button; bottom row has blurred shapes",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 720,
+   "belief_present": 35,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2663,
+   "out_tok": 74
+  },
+  {
+   "observation": "Red pants figure in bottom right; no button-like shape nearby; checking the dark banner area left-center.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 10,
+   "fx": 1189.1,
+   "fy": 721.5,
+   "in_tok": 2721,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left banner shows orange-outlined button-like shape near SHOP NOW area, partly blurred.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 442.9,
+   "fy": 283.7,
+   "in_tok": 2765,
+   "out_tok": 72
+  },
+  {
+   "observation": "Orange-outlined SHOP NOW button visible in left banner under my gaze, matches target text.",
+   "decision": "found",
+   "x": 360,
+   "y": 352,
+   "belief_present": 92,
+   "fx": 347.2,
+   "fy": 339.4,
+   "in_tok": 2808,
+   "out_tok": 64
+  }
+ ]
+}

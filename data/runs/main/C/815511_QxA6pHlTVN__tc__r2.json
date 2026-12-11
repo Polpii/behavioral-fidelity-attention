@@ -1,0 +1,160 @@
+{
+ "agent": "C",
+ "task_id": "815511_QxA6pHlTVN",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:13+00:00",
+ "seconds": 34.5,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   350.0,
+   160.0
+  ],
+  [
+   350.0,
+   520.0
+  ],
+  [
+   470.0,
+   370.0
+  ],
+  [
+   210.0,
+   370.0
+  ],
+  [
+   346.0,
+   372.0
+  ],
+  [
+   600.0,
+   570.0
+  ],
+  [
+   90.0,
+   570.0
+  ],
+  [
+   55.0,
+   475.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  475
+ ],
+ "steps": [
+  {
+   "observation": "Blurry periphery; blue-tinted layout with cards in rows; no clear label yet.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 160,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1846,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows Sketches card sharp; target Studies not seen yet; check other cards.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 350.0,
+   "fy": 160.0,
+   "in_tok": 1899,
+   "out_tok": 68
+  },
+  {
+   "observation": "Research card sharp at gaze; no Studies label here; check other cards.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 370,
+   "belief_present": 50,
+   "fx": 350.0,
+   "fy": 520.0,
+   "in_tok": 1938,
+   "out_tok": 57
+  },
+  {
+   "observation": "Sharp view shows Machinery of the Universe card; no Studies label, check remaining cards.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 370,
+   "belief_present": 60,
+   "fx": 470.0,
+   "fy": 370.0,
+   "in_tok": 1971,
+   "out_tok": 65
+  },
+  {
+   "observation": "Algebra of Logic card sharp, no Studies label; blue card nearby unchecked.",
+   "decision": "fixate",
+   "x": 346,
+   "y": 372,
+   "belief_present": 55,
+   "fx": 210.0,
+   "fy": 370.0,
+   "in_tok": 2012,
+   "out_tok": 208
+  },
+  {
+   "observation": "Gaze on Space Time card; no Studies label here. Remaining unchecked cards are top-right and bottom-left.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 570,
+   "belief_present": 55,
+   "fx": 346.0,
+   "fy": 372.0,
+   "in_tok": 2052,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on empty dark area; Studies not visible here; bottom-left card unchecked.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 570,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 570.0,
+   "in_tok": 2101,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Homeworks card; the Studies section header sits just above, unverified.",
+   "decision": "fixate",
+   "x": 55,
+   "y": 475,
+   "belief_present": 70,
+   "fx": 90.0,
+   "fy": 570.0,
+   "in_tok": 2141,
+   "out_tok": 324
+  },
+  {
+   "observation": "Studies section header is clearly readable at the gaze point on the blue background.",
+   "decision": "found",
+   "x": 55,
+   "y": 475,
+   "belief_present": 92,
+   "fx": 55.0,
+   "fy": 475.0,
+   "in_tok": 2178,
+   "out_tok": 234
+  }
+ ]
+}

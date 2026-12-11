@@ -1,0 +1,507 @@
+{
+ "agent": "E",
+ "task_id": "83ba29_Q2qe-SH_Uc",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "578bc6",
+  "patience": 26,
+  "speed": 0.279,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   640.0,
+   470.0
+  ],
+  [
+   860.0,
+   300.0
+  ],
+  [
+   600.0,
+   180.0
+  ],
+  [
+   620.0,
+   690.0
+  ],
+  [
+   1000.0,
+   650.0
+  ],
+  [
+   1150.0,
+   600.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   1000.0,
+   440.0
+  ],
+  [
+   1100.0,
+   330.0
+  ],
+  [
+   400.0,
+   420.0
+  ],
+  [
+   330.0,
+   400.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   360.0,
+   540.0
+  ],
+  [
+   100.0,
+   60.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   700.0,
+   80.0
+  ],
+  [
+   1100.0,
+   80.0
+  ],
+  [
+   560.0,
+   60.0
+  ],
+  [
+   700.0,
+   40.0
+  ],
+  [
+   1250.0,
+   120.0
+  ],
+  [
+   1300.0,
+   300.0
+  ],
+  [
+   1100.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:34:46+00:00",
+ "seconds": 69.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   414.8,
+   328.9
+  ],
+  [
+   621.6,
+   521.1
+  ],
+  [
+   816.1,
+   315.2
+  ],
+  [
+   627.1,
+   177.2
+  ],
+  [
+   619.7,
+   684.0
+  ],
+  [
+   987.4,
+   668.9
+  ],
+  [
+   1143.4,
+   575.5
+  ],
+  [
+   988.6,
+   489.5
+  ],
+  [
+   997.2,
+   438.0
+  ],
+  [
+   1098.7,
+   345.1
+  ],
+  [
+   568.2,
+   478.4
+  ],
+  [
+   336.0,
+   386.1
+  ],
+  [
+   195.8,
+   306.2
+  ],
+  [
+   147.2,
+   583.0
+  ],
+  [
+   356.4,
+   542.3
+  ],
+  [
+   13.1,
+   17.0
+  ],
+  [
+   147.1,
+   80.9
+  ],
+  [
+   718.0,
+   178.8
+  ],
+  [
+   1093.9,
+   57.3
+  ],
+  [
+   529.5,
+   0.0
+  ],
+  [
+   681.9,
+   8.3
+  ],
+  [
+   1202.9,
+   127.7
+  ],
+  [
+   1271.3,
+   304.8
+  ],
+  [
+   1031.1,
+   588.7
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1031,
+  588
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text near center-left reads 'mail?'; need to check other text areas.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2662,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blue line and blurred shapes at left; no readable target text near gaze yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 414.8,
+   "fy": 328.9,
+   "in_tok": 2711,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze shows 'Password or Email?' text; not the target. Other text areas remain unchecked.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 621.6,
+   "fy": 521.1,
+   "in_tok": 2747,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Sign Up link and blurred Facebook button; no target text readable yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 816.1,
+   "fy": 315.2,
+   "in_tok": 2790,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on 'Log in' heading; target 'Wishes concerning the trip' not visible; unexplored areas remain, lower region and bottom blur.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 627.1,
+   "fy": 177.2,
+   "in_tok": 2831,
+   "out_tok": 85
+  },
+  {
+   "observation": "Current gaze shows privacy policy text; no target visible; unexplored areas remain on right and bottom.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 619.7,
+   "fy": 684.0,
+   "in_tok": 2892,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on lower-right blurred area; no readable target text nearby; unexplored regions remain on right and bottom.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 987.4,
+   "fy": 668.9,
+   "in_tok": 2936,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on lower-right area; a blurred box near Google button region, no readable target yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1143.4,
+   "fy": 575.5,
+   "in_tok": 2985,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Continue with Apple button; blurred Google button nearby, no target text seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 440,
+   "belief_present": 35,
+   "fx": 988.6,
+   "fy": 489.5,
+   "in_tok": 3024,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Google button; text reads Continue with Google, not target. Unchecked areas remain, e.g. upper-right and left-middle.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 997.2,
+   "fy": 438.0,
+   "in_tok": 3066,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on Facebook button; text reads Continue with Facebook, not target. Left-middle and upper-left unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 1098.7,
+   "fy": 345.1,
+   "in_tok": 3123,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Forgot Password link; target text not here. Left-middle and upper-left still unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 568.2,
+   "fy": 478.4,
+   "in_tok": 3174,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on password field; left-middle and upper-left areas remain unchecked; no target text seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 336.0,
+   "fy": 386.1,
+   "in_tok": 3218,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on left-middle area; upper-left and left-middle regions remain unchecked, no target text seen.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 195.8,
+   "fy": 306.2,
+   "in_tok": 3262,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower-left empty area; upper-left and left regions checked, nothing readable; remaining unchecked areas are sparse.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 147.2,
+   "fy": 583.0,
+   "in_tok": 3307,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Log In button; no target text visible; remaining unchecked areas are upper-left corner and top.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 356.4,
+   "fy": 542.3,
+   "in_tok": 3361,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze in top-left corner near Wix logo; upper-left corner unchecked, nothing readable yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 13.1,
+   "fy": 17.0,
+   "in_tok": 3406,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-left corner checked; Wix logo visible, nothing readable. Top-center and top-right remain unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 80,
+   "belief_present": 30,
+   "fx": 147.1,
+   "fy": 80.9,
+   "in_tok": 3452,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Log In heading; top-right and top-center remain unchecked, target not seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 80,
+   "belief_present": 25,
+   "fx": 718.0,
+   "fy": 178.8,
+   "in_tok": 3500,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top-right circle shows blank white; top-center still unchecked, nothing readable yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 1093.9,
+   "fy": 57.3,
+   "in_tok": 3543,
+   "out_tok": 179
+  },
+  {
+   "observation": "Gaze at top-center; top-center region still unchecked, nothing readable near gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 529.5,
+   "fy": 0.0,
+   "in_tok": 3582,
+   "out_tok": 63
+  },
+  {
+   "observation": "Login page checked widely; top-right corner remains unchecked, target not seen.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 120,
+   "belief_present": 15,
+   "fx": 681.9,
+   "fy": 8.3,
+   "in_tok": 3621,
+   "out_tok": 227
+  },
+  {
+   "observation": "Login page; no target text seen; right-middle area still unchecked.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 1202.9,
+   "fy": 127.7,
+   "in_tok": 3657,
+   "out_tok": 242
+  },
+  {
+   "observation": "Right-middle area is blank white; no target text visible near gaze yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 1271.3,
+   "fy": 304.8,
+   "in_tok": 3689,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on Continue with Apple area; no target text readable; right-middle checked, bottom-right blank-ish.",
+   "decision": "absent",
+   "x": 1031,
+   "y": 588,
+   "belief_present": 12,
+   "fx": 1031.1,
+   "fy": 588.7,
+   "in_tok": 3723,
+   "out_tok": 72
+  }
+ ]
+}

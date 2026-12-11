@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a68870",
+  "patience": 18,
+  "speed": 0.101,
+  "hasty": 0.228,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   860.0,
+   230.0
+  ],
+  [
+   860.0,
+   240.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:18:15+00:00",
+ "seconds": 9.6,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   282.4,
+   173.9
+  ],
+  [
+   885.8,
+   264.7
+  ],
+  [
+   857.5,
+   242.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  885,
+  264
+ ],
+ "steps": [
+  {
+   "observation": "Center shows faint text fragments and a blurred menu; target is a blue-orange banner, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2322,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows a text headline about energy meters, not the target banner; orange regions on right.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 282.4,
+   "fy": 173.9,
+   "in_tok": 2383,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange Business banner at right is visible; its text reads Solutions for Business, possibly target.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 885.8,
+   "fy": 264.7,
+   "in_tok": 2421,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange Business banner under gaze reads Energy Solutions for My Business, matching target.",
+   "decision": "found",
+   "x": 885,
+   "y": 264,
+   "belief_present": 92,
+   "fx": 857.5,
+   "fy": 242.0,
+   "in_tok": 2461,
+   "out_tok": 61
+  }
+ ]
+}

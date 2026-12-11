@@ -1,0 +1,370 @@
+{
+ "agent": "C",
+ "task_id": "f63992_AnUjJ8mGKz",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:54:22+00:00",
+ "seconds": 52.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   330.0,
+   660.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   330.0,
+   120.0
+  ],
+  [
+   40.0,
+   60.0
+  ],
+  [
+   40.0,
+   680.0
+  ],
+  [
+   40.0,
+   680.0
+  ],
+  [
+   200.0,
+   500.0
+  ],
+  [
+   150.0,
+   520.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   30.0,
+   560.0
+  ],
+  [
+   250.0,
+   600.0
+  ],
+  [
+   250.0,
+   450.0
+  ],
+  [
+   350.0,
+   430.0
+  ],
+  [
+   330.0,
+   600.0
+  ],
+  [
+   250.0,
+   600.0
+  ],
+  [
+   380.0,
+   470.0
+  ],
+  [
+   300.0,
+   300.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  0,
+  0
+ ],
+ "steps": [
+  {
+   "observation": "Blurred pink and magenta layout; text 'be you beautiful' visible, no clear blue background element yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1218,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred magenta layout with text; no blue background element visible near gaze.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 560.0,
+   "in_tok": 1277,
+   "out_tok": 58
+  },
+  {
+   "observation": "Face on left with pink background; no blue element visible in periphery yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 300.0,
+   "in_tok": 1311,
+   "out_tok": 56
+  },
+  {
+   "observation": "Gaze at bottom-right AVON logo area; magenta background, no blue element seen yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 660.0,
+   "in_tok": 1343,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on face center; no blue background element seen yet in periphery.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 100.0,
+   "fy": 400.0,
+   "in_tok": 1384,
+   "out_tok": 56
+  },
+  {
+   "observation": "Gaze at left model's collar area; no blue background element seen; large unexplored regions remain on right and top.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 600.0,
+   "in_tok": 1416,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on headline text; pink and magenta layout, no blue background element visible nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1460,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top area; pink left, magenta right, no blue element seen yet; unexplored top-right.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1499,
+   "out_tok": 68
+  },
+  {
+   "observation": "Explored most areas; magenta and pink backgrounds only; top-left and bottom-left corners unchecked",
+   "decision": "fixate",
+   "x": 40,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 120.0,
+   "in_tok": 1543,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-left corner has red-circled text; bottom-left corner unchecked, may hold small blue element.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 680,
+   "belief_present": 30,
+   "fx": 40.0,
+   "fy": 60.0,
+   "in_tok": 1588,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left corner shows red-circled QR code area; no blue element seen yet there, nearby text unclear.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 680,
+   "belief_present": 35,
+   "fx": 40.0,
+   "fy": 680.0,
+   "in_tok": 1631,
+   "out_tok": 71
+  },
+  {
+   "observation": "Explored most regions; no blue-background alabama element seen; unchecked areas remain mid-left and lower-middle.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 40.0,
+   "fy": 680.0,
+   "in_tok": 1678,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on collar area; no blue background element visible; mid-left and lower-middle unchecked",
+   "decision": "fixate",
+   "x": 150,
+   "y": 520,
+   "belief_present": 30,
+   "fx": 200.0,
+   "fy": 500.0,
+   "in_tok": 1726,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many regions checked; no blue-background alabama element seen; mid-left unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 520.0,
+   "in_tok": 1767,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on left face area; mid-left region still blurred, no blue-background element seen yet.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 60.0,
+   "fy": 420.0,
+   "in_tok": 1805,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many regions checked; lower-middle area near collar and bottom-right unexplored, blue elements unseen",
+   "decision": "fixate",
+   "x": 250,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 30.0,
+   "fy": 560.0,
+   "in_tok": 1845,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at center-right; magenta background blurred, lower-middle right area unchecked",
+   "decision": "fixate",
+   "x": 250,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 600.0,
+   "in_tok": 1889,
+   "out_tok": 62
+  },
+  {
+   "observation": "Most regions checked; right-middle and lower-right edge remain unexamined, blurred magenta only.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 450.0,
+   "in_tok": 1927,
+   "out_tok": 215
+  },
+  {
+   "observation": "Gaze on right-middle magenta area; no blue alabama element seen yet nearby.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 350.0,
+   "fy": 430.0,
+   "in_tok": 1970,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at lower-right magenta area; blue dot at 330,660 already checked; no blue element seen yet",
+   "decision": "fixate",
+   "x": 250,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 600.0,
+   "in_tok": 2009,
+   "out_tok": 70
+  },
+  {
+   "observation": "Most regions checked; no blue alabama element seen; right-lower edge near 330,660 explored, mid-right unchecked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 600.0,
+   "in_tok": 2055,
+   "out_tok": 75
+  },
+  {
+   "observation": "Most regions checked; no blue alabama element seen; right-middle near gaze still blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 470.0,
+   "in_tok": 2106,
+   "out_tok": 64
+  },
+  {
+   "observation": "Extensive search finds only pink and magenta backgrounds; no blue alabama element.",
+   "decision": "absent",
+   "x": 0,
+   "y": 0,
+   "belief_present": 10,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2146,
+   "out_tok": 348
+  }
+ ]
+}

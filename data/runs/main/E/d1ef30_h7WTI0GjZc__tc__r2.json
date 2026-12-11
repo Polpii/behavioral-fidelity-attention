@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "d1ef30_h7WTI0GjZc",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   140.0,
+   358.0
+  ],
+  [
+   120.0,
+   358.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:43:52+00:00",
+ "seconds": 3.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   143.1,
+   352.3
+  ],
+  [
+   116.7,
+   357.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  116,
+  357
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; blurred text around, faint '1212' visible left of center.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 358,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on faint phone-number-like text near center; target text partly visible at left.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 358,
+   "belief_present": 70,
+   "fx": 143.1,
+   "fy": 352.3,
+   "in_tok": 1375,
+   "out_tok": 60
+  },
+  {
+   "observation": "Faint phone-number text under gaze, partly readable as 212 555-1212 field.",
+   "decision": "found",
+   "x": 116,
+   "y": 357,
+   "belief_present": 92,
+   "fx": 116.7,
+   "fy": 357.8,
+   "in_tok": 1411,
+   "out_tok": 60
+  }
+ ]
+}

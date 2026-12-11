@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "69a953_M5V-x-pAk8",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:03+00:00",
+ "seconds": 7.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   100.0
+  ],
+  [
+   120.0,
+   70.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  120,
+  71
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dialog listing ringtones; title at top is blurred, not clearly readable yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1147,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dialog titled Choose Ringtone visible at top-left, blurred; need to verify its location",
+   "decision": "fixate",
+   "x": 120,
+   "y": 70,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 100.0,
+   "in_tok": 1147,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dialog title 'Choose Ringtone' is sharp under gaze, matching target text.",
+   "decision": "found",
+   "x": 120,
+   "y": 71,
+   "belief_present": 92,
+   "fx": 120.0,
+   "fy": 70.0,
+   "in_tok": 1147,
+   "out_tok": 62
+  }
+ ]
+}

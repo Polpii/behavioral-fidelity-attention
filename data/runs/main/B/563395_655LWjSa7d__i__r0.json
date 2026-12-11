@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "563395_655LWjSa7d",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:09+00:00",
+ "seconds": 12.0,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   595.0,
+   573.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  595,
+  573
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; a heading near center-left at (595,573) resembles target text.",
+   "decision": "fixate",
+   "x": 595,
+   "y": 573,
+   "belief_present": 55,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2366,
+   "out_tok": 59
+  },
+  {
+   "observation": "Target 'Welcome' text is sharp in the gaze circle, matching the heading.",
+   "decision": "found",
+   "x": 595,
+   "y": 573,
+   "belief_present": 95,
+   "fx": 595.0,
+   "fy": 573.0,
+   "in_tok": 2366,
+   "out_tok": 60
+  }
+ ]
+}

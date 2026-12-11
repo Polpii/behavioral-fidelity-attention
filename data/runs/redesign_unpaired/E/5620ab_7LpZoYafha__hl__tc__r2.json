@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_7LpZoYafha__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "104fea",
+  "patience": 12,
+  "speed": -0.212,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   180.0,
+   436.0
+  ],
+  [
+   150.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:42+00:00",
+ "seconds": 5.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   209.1,
+   240.9
+  ],
+  [
+   191.5,
+   472.1
+  ],
+  [
+   152.9,
+   488.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  128,
+  491
+ ],
+ "steps": [
+  {
+   "observation": "Central text reads 'seen WiFi networks'; no Popwifi Connect visible yet, check other areas.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1332,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze centre shows Network usage text; no Popwifi Connect nearby, check lower list items.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 436,
+   "belief_present": 45,
+   "fx": 209.1,
+   "fy": 240.9,
+   "in_tok": 1391,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze shows 'Connect' text near a 'wifi' fragment; need to confirm 'Popwifi' prefix.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 492,
+   "belief_present": 70,
+   "fx": 191.5,
+   "fy": 472.1,
+   "in_tok": 1434,
+   "out_tok": 284
+  },
+  {
+   "observation": "Gaze on 'Popwifi Connect' label with 'to disable the app' beneath; text reads clearly.",
+   "decision": "found",
+   "x": 128,
+   "y": 491,
+   "belief_present": 95,
+   "fx": 152.9,
+   "fy": 488.6,
+   "in_tok": 1486,
+   "out_tok": 69
+  }
+ ]
+}

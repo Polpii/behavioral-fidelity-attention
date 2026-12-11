@@ -1,0 +1,794 @@
+{
+ "agent": "D",
+ "task_id": "f8d172_kFanpBzo5g",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:54:29+00:00",
+ "seconds": 105.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   100.0,
+   200.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   100.0,
+   500.0
+  ],
+  [
+   100.0,
+   680.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   100.0,
+   330.0
+  ],
+  [
+   380.0,
+   120.0
+  ],
+  [
+   390.0,
+   50.0
+  ],
+  [
+   60.0,
+   45.0
+  ],
+  [
+   330.0,
+   640.0
+  ],
+  [
+   380.0,
+   500.0
+  ],
+  [
+   360.0,
+   640.0
+  ],
+  [
+   360.0,
+   640.0
+  ],
+  [
+   352.0,
+   628.0
+  ],
+  [
+   352.0,
+   630.0
+  ],
+  [
+   352.0,
+   628.0
+  ],
+  [
+   340.0,
+   640.0
+  ],
+  [
+   352.0,
+   628.0
+  ],
+  [
+   352.0,
+   628.0
+  ],
+  [
+   340.0,
+   650.0
+  ],
+  [
+   345.0,
+   600.0
+  ],
+  [
+   345.0,
+   600.0
+  ],
+  [
+   350.0,
+   640.0
+  ],
+  [
+   352.0,
+   628.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   375.0,
+   650.0
+  ],
+  [
+   375.0,
+   650.0
+  ],
+  [
+   380.0,
+   620.0
+  ],
+  [
+   368.0,
+   612.0
+  ],
+  [
+   368.0,
+   612.0
+  ],
+  [
+   330.0,
+   660.0
+  ],
+  [
+   330.0,
+   655.0
+  ],
+  [
+   380.0,
+   600.0
+  ],
+  [
+   340.0,
+   420.0
+  ],
+  [
+   395.0,
+   55.0
+  ],
+  [
+   300.0,
+   20.0
+  ],
+  [
+   300.0,
+   20.0
+  ],
+  [
+   340.0,
+   620.0
+  ],
+  [
+   345.0,
+   640.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   100.0,
+   640.0
+  ],
+  [
+   365.0,
+   600.0
+  ],
+  [
+   365.0,
+   598.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   240.0,
+   470.0
+  ],
+  [
+   130.0,
+   600.0
+  ],
+  [
+   345.0,
+   620.0
+  ],
+  [
+   400.0,
+   670.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  400,
+  670
+ ],
+ "steps": [
+  {
+   "observation": "Gaze centre shows blurred white card area with cards around; no clear target yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1268,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze shows Mobile Phones card; no add-cycle button seen; periphery blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 200.0,
+   "in_tok": 1317,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Card Swipe Machine card; no add-new-cycle button visible here; lower area still blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1359,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on suitcase card with red circle; no add-new-cycle button clearly visible here.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 1406,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Multivitamin Drops card; no add-new-cycle button seen; bottom area unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 680,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 500.0,
+   "in_tok": 1447,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom-left shows phone card and red circle; no add-cycle button seen yet, right-bottom unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 680.0,
+   "in_tok": 1494,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Turmeric card; no add-cycle button; remaining areas unexplored at top-left and right edges.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 1545,
+   "out_tok": 72
+  },
+  {
+   "observation": "Explored most cards; top-left header and right edges unexplored; no add-cycle button seen.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 330.0,
+   "in_tok": 1593,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top-right search area; header and right edges still unexplored, no add-cycle button seen yet.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 50,
+   "belief_present": 25,
+   "fx": 380.0,
+   "fy": 120.0,
+   "in_tok": 1633,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze at top-right shows document icon; the red circle region has no add-cycle button; header-left unexplored",
+   "decision": "fixate",
+   "x": 60,
+   "y": 45,
+   "belief_present": 25,
+   "fx": 390.0,
+   "fy": 50.0,
+   "in_tok": 1677,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top-left header; menu icon visible, no add-cycle button seen; bottom-right area unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 45.0,
+   "in_tok": 1723,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze at suitcase card; bottom-right area and right edge remain unexplored; no add-cycle button seen.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 640.0,
+   "in_tok": 1771,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Men Jeans card; no add-cycle button visible; bottom-right corner still unexplored.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 500.0,
+   "in_tok": 1820,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on suitcase card; red circle shows a plus sign nearby, target may be there",
+   "decision": "fixate",
+   "x": 360,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 360.0,
+   "fy": 640.0,
+   "in_tok": 1866,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red circle near bottom-right shows a plus sign; target may be nearby but unclear.",
+   "decision": "fixate",
+   "x": 352,
+   "y": 628,
+   "belief_present": 40,
+   "fx": 360.0,
+   "fy": 640.0,
+   "in_tok": 1905,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red plus sign near suitcase card at bottom-right; target may be there, need closer look",
+   "decision": "fixate",
+   "x": 352,
+   "y": 630,
+   "belief_present": 60,
+   "fx": 352.0,
+   "fy": 628.0,
+   "in_tok": 1944,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red plus sign near suitcase card at bottom-right; need closer look to confirm target.",
+   "decision": "fixate",
+   "x": 352,
+   "y": 628,
+   "belief_present": 60,
+   "fx": 352.0,
+   "fy": 630.0,
+   "in_tok": 1982,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red plus sign near suitcase card is still unclear; need to check it closer.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 352.0,
+   "fy": 628.0,
+   "in_tok": 2021,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unclear; target likely there, need closer look.",
+   "decision": "fixate",
+   "x": 352,
+   "y": 628,
+   "belief_present": 60,
+   "fx": 340.0,
+   "fy": 640.0,
+   "in_tok": 2056,
+   "out_tok": 61
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unclear; need closer look at the bottom-right.",
+   "decision": "fixate",
+   "x": 352,
+   "y": 628,
+   "belief_present": 60,
+   "fx": 352.0,
+   "fy": 628.0,
+   "in_tok": 2093,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unclear; need closer look at the bottom-right.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 352.0,
+   "fy": 628.0,
+   "in_tok": 2132,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unclear; need closer look at bottom-right.",
+   "decision": "fixate",
+   "x": 345,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 340.0,
+   "fy": 650.0,
+   "in_tok": 2171,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unclear; target text not readable yet, need closer look.",
+   "decision": "fixate",
+   "x": 345,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 345.0,
+   "fy": 600.0,
+   "in_tok": 2209,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unreadable; need to fixate closer on it.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 345.0,
+   "fy": 600.0,
+   "in_tok": 2249,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red plus sign near suitcase card at bottom-right still unreadable; gaze has been circling there.",
+   "decision": "fixate",
+   "x": 352,
+   "y": 628,
+   "belief_present": 60,
+   "fx": 350.0,
+   "fy": 640.0,
+   "in_tok": 2287,
+   "out_tok": 67
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unreadable; gaze keeps circling same spot, need different angle",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 352.0,
+   "fy": 628.0,
+   "in_tok": 2330,
+   "out_tok": 73
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unreadable; gaze circling same spot, try different location.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 2374,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze circling suitcase card; red plus area unreadable; need to check bottom-right elsewhere.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 660.0,
+   "in_tok": 2415,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at plus sign near suitcase card still unreadable; the red circle marks the spot, need a sharper look",
+   "decision": "fixate",
+   "x": 375,
+   "y": 650,
+   "belief_present": 70,
+   "fx": 375.0,
+   "fy": 650.0,
+   "in_tok": 2460,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red plus near suitcase card still unreadable after many fixations; gaze circling same spot, need new angle.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 375.0,
+   "fy": 650.0,
+   "in_tok": 2507,
+   "out_tok": 69
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unreadable; try a slightly higher angle.",
+   "decision": "fixate",
+   "x": 368,
+   "y": 612,
+   "belief_present": 60,
+   "fx": 380.0,
+   "fy": 620.0,
+   "in_tok": 2552,
+   "out_tok": 336
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unreadable; need a different angle.",
+   "decision": "fixate",
+   "x": 368,
+   "y": 612,
+   "belief_present": 45,
+   "fx": 368.0,
+   "fy": 612.0,
+   "in_tok": 2590,
+   "out_tok": 58
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unreadable; repeated fixations there without clarity",
+   "decision": "fixate",
+   "x": 330,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 368.0,
+   "fy": 612.0,
+   "in_tok": 2624,
+   "out_tok": 68
+  },
+  {
+   "observation": "Red plus sign on suitcase card still unreadable; try a different spot nearby.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 655,
+   "belief_present": 45,
+   "fx": 330.0,
+   "fy": 660.0,
+   "in_tok": 2663,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze keeps circling the suitcase card; plus sign still unreadable; try a new spot at top-right.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 655.0,
+   "in_tok": 2700,
+   "out_tok": 70
+  },
+  {
+   "observation": "Red plus sign near suitcase card still unreadable; gaze circling there, need new spot.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 600.0,
+   "in_tok": 2746,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze still circling suitcase card; the red plus area remains unreadable. Check the unexplored top-right header area.",
+   "decision": "fixate",
+   "x": 395,
+   "y": 55,
+   "belief_present": 40,
+   "fx": 340.0,
+   "fy": 420.0,
+   "in_tok": 2786,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top-right header shows document icon; no add-cycle button visible; suitcase area still unreadable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 20,
+   "belief_present": 35,
+   "fx": 395.0,
+   "fy": 55.0,
+   "in_tok": 2834,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top header shows document icon; suitcase area still unreadable; try top-left header area near red plus.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 20,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 20.0,
+   "in_tok": 2880,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top header explored; suitcase card area near bottom-right still unreadable; need sharper look there.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 20.0,
+   "in_tok": 2925,
+   "out_tok": 65
+  },
+  {
+   "observation": "Suitcase card near bottom-right has red plus-like icon but unreadable; many fixations there already.",
+   "decision": "fixate",
+   "x": 345,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 340.0,
+   "fy": 620.0,
+   "in_tok": 2966,
+   "out_tok": 67
+  },
+  {
+   "observation": "Suitcase card bottom-right still unreadable; plus icon likely there, try a fresh spot nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 345.0,
+   "fy": 640.0,
+   "in_tok": 3009,
+   "out_tok": 70
+  },
+  {
+   "observation": "Suitcase card bottom-right still unreadable after many fixations; try unexplored bottom-left phone card area.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 3055,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom-left phone card; suitcase area still unreadable; target not confirmed anywhere yet.",
+   "decision": "fixate",
+   "x": 365,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 100.0,
+   "fy": 640.0,
+   "in_tok": 3102,
+   "out_tok": 72
+  },
+  {
+   "observation": "Suitcase card bottom-right still blurred; the red plus icon remains unreadable after many fixations.",
+   "decision": "fixate",
+   "x": 365,
+   "y": 598,
+   "belief_present": 40,
+   "fx": 365.0,
+   "fy": 600.0,
+   "in_tok": 3150,
+   "out_tok": 68
+  },
+  {
+   "observation": "Suitcase card bottom-right still blurred; plus icon unreadable after many fixations, try a new spot.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 365.0,
+   "fy": 598.0,
+   "in_tok": 3194,
+   "out_tok": 70
+  },
+  {
+   "observation": "Suitcase card bottom-right still blurred; many fixations there without readable add-cycle button.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 560.0,
+   "in_tok": 3240,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at Men Jeans; suitcase card region repeatedly unreadable; try the unexplored left-middle area near LED Bulb.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 240.0,
+   "fy": 470.0,
+   "in_tok": 3281,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze still on bottom-left phone card area; suitcase plus icon unreadable, many fixations spent there.",
+   "decision": "fixate",
+   "x": 345,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 130.0,
+   "fy": 600.0,
+   "in_tok": 3338,
+   "out_tok": 71
+  },
+  {
+   "observation": "Suitcase card bottom-right still blurred; many fixations there; try unexplored bottom-right edge near phone card",
+   "decision": "fixate",
+   "x": 400,
+   "y": 670,
+   "belief_present": 35,
+   "fx": 345.0,
+   "fy": 620.0,
+   "in_tok": 3385,
+   "out_tok": 72
+  },
+  {
+   "observation": "Red plus icon at right edge matches target icon; text likely cut off.",
+   "decision": "found",
+   "x": 400,
+   "y": 670,
+   "belief_present": 70,
+   "fx": 400.0,
+   "fy": 670.0,
+   "in_tok": 3433,
+   "out_tok": 527
+  }
+ ]
+}

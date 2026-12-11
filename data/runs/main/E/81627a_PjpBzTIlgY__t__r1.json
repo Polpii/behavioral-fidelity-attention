@@ -1,0 +1,564 @@
+{
+ "agent": "E",
+ "task_id": "81627a_PjpBzTIlgY",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4df59e",
+  "patience": 23,
+  "speed": 0.052,
+  "hasty": 0.181,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1200.0,
+   120.0
+  ],
+  [
+   1040.0,
+   40.0
+  ],
+  [
+   1200.0,
+   40.0
+  ],
+  [
+   1270.0,
+   40.0
+  ],
+  [
+   300.0,
+   30.0
+  ],
+  [
+   300.0,
+   70.0
+  ],
+  [
+   180.0,
+   72.0
+  ],
+  [
+   510.0,
+   72.0
+  ],
+  [
+   620.0,
+   75.0
+  ],
+  [
+   690.0,
+   72.0
+  ],
+  [
+   800.0,
+   300.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   620.0,
+   670.0
+  ],
+  [
+   400.0,
+   700.0
+  ],
+  [
+   1000.0,
+   720.0
+  ],
+  [
+   1100.0,
+   800.0
+  ],
+  [
+   500.0,
+   800.0
+  ],
+  [
+   200.0,
+   800.0
+  ],
+  [
+   560.0,
+   820.0
+  ],
+  [
+   900.0,
+   850.0
+  ],
+  [
+   600.0,
+   780.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   1200.0,
+   860.0
+  ],
+  [
+   1300.0,
+   780.0
+  ],
+  [
+   1320.0,
+   672.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:16:35+00:00",
+ "seconds": 77.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   221.3,
+   403.9
+  ],
+  [
+   941.3,
+   187.2
+  ],
+  [
+   1169.4,
+   132.8
+  ],
+  [
+   1046.9,
+   54.5
+  ],
+  [
+   1172.4,
+   27.6
+  ],
+  [
+   1276.7,
+   60.3
+  ],
+  [
+   399.8,
+   59.5
+  ],
+  [
+   296.2,
+   82.1
+  ],
+  [
+   209.4,
+   79.9
+  ],
+  [
+   496.8,
+   18.7
+  ],
+  [
+   621.5,
+   73.6
+  ],
+  [
+   679.4,
+   72.0
+  ],
+  [
+   835.4,
+   338.7
+  ],
+  [
+   685.3,
+   704.5
+  ],
+  [
+   623.2,
+   673.6
+  ],
+  [
+   403.5,
+   707.4
+  ],
+  [
+   1023.6,
+   726.5
+  ],
+  [
+   1103.8,
+   800.1
+  ],
+  [
+   458.8,
+   673.5
+  ],
+  [
+   148.8,
+   775.3
+  ],
+  [
+   682.7,
+   745.9
+  ],
+  [
+   883.0,
+   864.1
+  ],
+  [
+   564.7,
+   757.9
+  ],
+  [
+   309.7,
+   791.9
+  ],
+  [
+   1118.6,
+   899.0
+  ],
+  [
+   1331.0,
+   749.7
+  ],
+  [
+   1315.2,
+   670.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1320,
+  670
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue and red regions; no readable text in periphery; need to inspect elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2643,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fixation shows Sign Up button and blurred text; no Electronics label visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 221.3,
+   "fy": 403.9,
+   "in_tok": 2697,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fixation shows dark blurred graphic area; no readable Electronics label nearby; top-right region unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 941.3,
+   "fy": 187.2,
+   "in_tok": 2737,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top-right shows a sports image; top navigation row at top edge unexplored, text blurred.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 1169.4,
+   "fy": 132.8,
+   "in_tok": 2786,
+   "out_tok": 65
+  },
+  {
+   "observation": "Search box and nav icons at top right; nav labels blurred, no Electronics readable yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 1046.9,
+   "fy": 54.5,
+   "in_tok": 2827,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top nav row partly blurred; cart and search visible, no readable Electronics label yet.",
+   "decision": "fixate",
+   "x": 1270,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 1172.4,
+   "fy": 27.6,
+   "in_tok": 2868,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top nav shows search, Sign In, Cart, USA; no Electronics label readable yet; left nav area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 30,
+   "belief_present": 55,
+   "fx": 1276.7,
+   "fy": 60.3,
+   "in_tok": 2908,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current fixation shows Services nav item; left nav labels blurred, unexplored area remains to the left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 70,
+   "belief_present": 60,
+   "fx": 399.8,
+   "fy": 59.5,
+   "in_tok": 2958,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows Solutions nav item; left nav labels like Electronics may be at x~180 region, blurred.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 72,
+   "belief_present": 60,
+   "fx": 296.2,
+   "fy": 82.1,
+   "in_tok": 3001,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current fixation shows Products nav; Solutions, Services seen; the Electronics nav item is likely at the partly hidden nav slot near x~500.",
+   "decision": "fixate",
+   "x": 510,
+   "y": 72,
+   "belief_present": 60,
+   "fx": 209.4,
+   "fy": 79.9,
+   "in_tok": 3049,
+   "out_tok": 83
+  },
+  {
+   "observation": "Current gaze at Support nav; Products, Solutions, Services seen; Electronics not readable yet, body content unexplored below.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 75,
+   "belief_present": 35,
+   "fx": 496.8,
+   "fy": 18.7,
+   "in_tok": 3108,
+   "out_tok": 81
+  },
+  {
+   "observation": "Deals and Finance nav items are near gaze; Support at x~509 seen; Electronics not yet readable, check nav slot near Deals/Finance.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 72,
+   "belief_present": 55,
+   "fx": 621.5,
+   "fy": 73.6,
+   "in_tok": 3160,
+   "out_tok": 84
+  },
+  {
+   "observation": "Nav row fully inspected except Financing area; Electronics not readable yet; body content unexplored below",
+   "decision": "fixate",
+   "x": 800,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 679.4,
+   "fy": 72.0,
+   "in_tok": 3220,
+   "out_tok": 71
+  },
+  {
+   "observation": "Nav row checked; Electronics not seen. Body content below the hero remains unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 835.4,
+   "fy": 338.7,
+   "in_tok": 3262,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on blurred text 'ations' below hero; body content area still unexplored, possibly Electronics label nearby.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 670,
+   "belief_present": 55,
+   "fx": 685.3,
+   "fy": 704.5,
+   "in_tok": 3301,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current fixation shows Workstations tile; Electronics not seen; lower body content unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 623.2,
+   "fy": 673.6,
+   "in_tok": 3350,
+   "out_tok": 70
+  },
+  {
+   "observation": "Desktops and Workstations tiles seen; Electronics not visible; lower-right body area unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 720,
+   "belief_present": 45,
+   "fx": 403.5,
+   "fy": 707.4,
+   "in_tok": 3391,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current fixation shows Servers tile; Electronics not visible; lower body area below tiles unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 1023.6,
+   "fy": 726.5,
+   "in_tok": 3436,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current fixation on empty lower-right area; no readable Electronics label; lower-left and center-bottom unexplored.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 1103.8,
+   "fy": 800.1,
+   "in_tok": 3481,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on Desktops tile; no Electronics label readable; lower-left area unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 800,
+   "belief_present": 35,
+   "fx": 458.8,
+   "fy": 673.5,
+   "in_tok": 3529,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower-left area near gaze shows blurred image; no readable Electronics label yet, bottom-center unexplored.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 148.8,
+   "fy": 775.3,
+   "in_tok": 3571,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-center region near gaze still blurred; unexplored, no Electronics label readable yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 850,
+   "belief_present": 45,
+   "fx": 682.7,
+   "fy": 745.9,
+   "in_tok": 3619,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-center near gaze shows blurred promo text; Electronics label not readable yet, unexplored area remains.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 780,
+   "belief_present": 55,
+   "fx": 883.0,
+   "fy": 864.1,
+   "in_tok": 3661,
+   "out_tok": 72
+  },
+  {
+   "observation": "Center-bottom region near gaze still blurred; no readable Electronics label; remaining unexplored areas below tiles.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 564.7,
+   "fy": 757.9,
+   "in_tok": 3709,
+   "out_tok": 73
+  },
+  {
+   "observation": "Lower-left promo area blurred; no readable Electronics label yet, moving to unexplored lower-right region.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 860,
+   "belief_present": 60,
+   "fx": 309.7,
+   "fy": 791.9,
+   "in_tok": 3758,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom edge near gaze shows red circle and promo text; Electronics still unreadable, lower-right body unexplored.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 1118.6,
+   "fy": 899.0,
+   "in_tok": 3805,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze at lower-right; the Electronics tile label at top-right of tile row is visible near (1320,670).",
+   "decision": "fixate",
+   "x": 1320,
+   "y": 672,
+   "belief_present": 85,
+   "fx": 1331.0,
+   "fy": 749.7,
+   "in_tok": 3856,
+   "out_tok": 72
+  },
+  {
+   "observation": "Electronics label is sharp inside red circle at current gaze, matching target text.",
+   "decision": "found",
+   "x": 1320,
+   "y": 670,
+   "belief_present": 97,
+   "fx": 1315.2,
+   "fy": 670.3,
+   "in_tok": 3904,
+   "out_tok": 63
+  }
+ ]
+}

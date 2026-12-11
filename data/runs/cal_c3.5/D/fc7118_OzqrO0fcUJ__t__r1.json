@@ -1,0 +1,119 @@
+{
+ "agent": "D",
+ "task_id": "fc7118_OzqrO0fcUJ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:55:54+00:00",
+ "seconds": 9.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   150.0,
+   270.0
+  ],
+  [
+   270.0,
+   405.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   330.0,
+   640.0
+  ],
+  [
+   360.0,
+   560.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  370,
+  501
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a green and blue icon-like element near top-left of center, unclear text.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 270,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1231,
+   "out_tok": 64
+  },
+  {
+   "observation": "Central image with small text label; periphery shows checkmark button and bottom blue bar, no options seen",
+   "decision": "fixate",
+   "x": 270,
+   "y": 405,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 270.0,
+   "in_tok": 1284,
+   "out_tok": 70
+  },
+  {
+   "observation": "Checkmark button in center-right is sharp but unlabelled; no options text visible yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 270.0,
+   "fy": 405.0,
+   "in_tok": 1325,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right-side text shows print settings like No Margins, Top Left; options not yet seen clearly.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 640,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 1363,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at print settings; Color, Top Left visible, no options label seen yet.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 640.0,
+   "in_tok": 1404,
+   "out_tok": 61
+  },
+  {
+   "observation": "Options header visible at top right of the print settings panel, sharp in gaze circle",
+   "decision": "found",
+   "x": 370,
+   "y": 501,
+   "belief_present": 95,
+   "fx": 360.0,
+   "fy": 560.0,
+   "in_tok": 1441,
+   "out_tok": 57
+  }
+ ]
+}

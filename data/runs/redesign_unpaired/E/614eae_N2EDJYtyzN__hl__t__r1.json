@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "614eae_N2EDJYtyzN__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "782607",
+  "patience": 21,
+  "speed": -0.051,
+  "hasty": 0.551,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:18+00:00",
+ "seconds": 3.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   208.9,
+   471.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  208,
+  477
+ ],
+ "steps": [
+  {
+   "observation": "Blurred article title and byline visible; orange button-like shape lower center; no readable Share label yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1329,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange-bordered button at center reads Share, within current gaze circle",
+   "decision": "found",
+   "x": 208,
+   "y": 477,
+   "belief_present": 92,
+   "fx": 208.9,
+   "fy": 471.9,
+   "in_tok": 1384,
+   "out_tok": 59
+  }
+ ]
+}

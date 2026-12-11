@@ -1,0 +1,564 @@
+{
+ "agent": "E",
+ "task_id": "a42b4e_6gdMoA549Q__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c82cbb",
+  "patience": 17,
+  "speed": 0.413,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   120.0
+  ],
+  [
+   206.0,
+   452.0
+  ],
+  [
+   238.0,
+   250.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   120.0,
+   620.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   60.0,
+   540.0
+  ],
+  [
+   60.0,
+   650.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   340.0,
+   500.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   60.0,
+   480.0
+  ],
+  [
+   40.0,
+   478.0
+  ],
+  [
+   40.0,
+   540.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   330.0,
+   470.0
+  ],
+  [
+   350.0,
+   420.0
+  ],
+  [
+   360.0,
+   390.0
+  ],
+  [
+   360.0,
+   355.0
+  ],
+  [
+   300.0,
+   355.0
+  ],
+  [
+   210.0,
+   470.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   60.0,
+   357.0
+  ],
+  [
+   38.0,
+   293.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:46+00:00",
+ "seconds": 43.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   223.2,
+   147.1
+  ],
+  [
+   238.5,
+   471.6
+  ],
+  [
+   244.4,
+   233.7
+  ],
+  [
+   311.0,
+   539.8
+  ],
+  [
+   105.9,
+   634.4
+  ],
+  [
+   60.9,
+   590.9
+  ],
+  [
+   65.5,
+   545.2
+  ],
+  [
+   58.1,
+   648.7
+  ],
+  [
+   198.2,
+   610.4
+  ],
+  [
+   285.5,
+   599.9
+  ],
+  [
+   346.7,
+   505.9
+  ],
+  [
+   286.1,
+   430.3
+  ],
+  [
+   91.7,
+   417.5
+  ],
+  [
+   56.7,
+   486.3
+  ],
+  [
+   38.3,
+   477.9
+  ],
+  [
+   38.1,
+   529.6
+  ],
+  [
+   49.4,
+   597.9
+  ],
+  [
+   206.4,
+   596.5
+  ],
+  [
+   372.7,
+   463.1
+  ],
+  [
+   348.2,
+   420.6
+  ],
+  [
+   360.9,
+   390.9
+  ],
+  [
+   355.7,
+   358.6
+  ],
+  [
+   292.2,
+   362.4
+  ],
+  [
+   198.5,
+   458.8
+  ],
+  [
+   292.8,
+   313.9
+  ],
+  [
+   61.9,
+   372.0
+  ],
+  [
+   46.2,
+   302.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  33,
+  294
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows blue field with white and green bands; text unreadable, need to move gaze.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1338,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred text line in middle-blue area; need to read it closely",
+   "decision": "fixate",
+   "x": 206,
+   "y": 452,
+   "belief_present": 40,
+   "fx": 223.2,
+   "fy": 147.1,
+   "in_tok": 1393,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows text fragments 'ems to your shoo' and 'ms that don't belong'; target Beans not seen yet.",
+   "decision": "fixate",
+   "x": 238,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 238.5,
+   "fy": 471.6,
+   "in_tok": 1423,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows blue field with white and green bands; no Beans text readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 244.4,
+   "fy": 233.7,
+   "in_tok": 1474,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows text fragments about shopping list; no Beans readable yet, lower-left unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 311.0,
+   "fy": 539.8,
+   "in_tok": 1509,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-left shows blurred text 'Brown breasts' and 'Ginseng fun bread' near gaze; Beans not readable yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 105.9,
+   "fy": 634.4,
+   "in_tok": 1552,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on Chicken Breast list item; lower-left text unreadable except nearby items; Beans not yet seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 540,
+   "belief_present": 55,
+   "fx": 60.9,
+   "fy": 590.9,
+   "in_tok": 1609,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze shows Chicken text; list items below and beside unexplored, Beans not yet readable",
+   "decision": "fixate",
+   "x": 60,
+   "y": 650,
+   "belief_present": 55,
+   "fx": 65.5,
+   "fy": 545.2,
+   "in_tok": 1658,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower list items visible near gaze but Beans not readable; list continues below and right side unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 58.1,
+   "fy": 648.7,
+   "in_tok": 1700,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on list near Chicken breast and bottom area; Beans not readable, right list items unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 198.2,
+   "fy": 610.4,
+   "in_tok": 1741,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on list near Chicken breasts; right side list items still unreadable, Beans not seen yet.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 285.5,
+   "fy": 599.9,
+   "in_tok": 1784,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right side list items near gaze still unreadable; upper list area around y=400-480 unexplored on left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 346.7,
+   "fy": 505.9,
+   "in_tok": 1828,
+   "out_tok": 67
+  },
+  {
+   "observation": "Center shows shoplist overlay; list items on left at y 400-480 still unreadable, unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 286.1,
+   "fy": 430.3,
+   "in_tok": 1871,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on left list near Down sum... item; Beans not readable yet, left list y 470-480 unexplored",
+   "decision": "fixate",
+   "x": 60,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 91.7,
+   "fy": 417.5,
+   "in_tok": 1915,
+   "out_tok": 71
+  },
+  {
+   "observation": "Left list at y 470-480 partly visible near 'Bun' text; Beans not yet readable, unexplored area remains.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 478,
+   "belief_present": 45,
+   "fx": 56.7,
+   "fy": 486.3,
+   "in_tok": 1962,
+   "out_tok": 74
+  },
+  {
+   "observation": "Left list near gaze shows 'Bun' and 'Brown' items; Beans not yet readable, lower-left area near y=540 unchecked",
+   "decision": "fixate",
+   "x": 40,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 38.3,
+   "fy": 477.9,
+   "in_tok": 2012,
+   "out_tok": 86
+  },
+  {
+   "observation": "Gaze on Chicken area; lower-left list near y=540 still unreadable, Beans not seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 38.1,
+   "fy": 529.6,
+   "in_tok": 2069,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower-left list near Chicken breasts still blurry; right list items and upper list unread, Beans not seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 49.4,
+   "fy": 597.9,
+   "in_tok": 2113,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right side list items near Chicken breast still blurred; Beans not readable yet, right-middle unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 206.4,
+   "fy": 596.5,
+   "in_tok": 2161,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right-middle list items still blurred; upper-right list near y=410 unexplored, Beans not yet seen.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 372.7,
+   "fy": 463.1,
+   "in_tok": 2206,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right-middle list near gaze still blurred; upper-right list around y=410 unread, Beans not seen.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 390,
+   "belief_present": 45,
+   "fx": 348.2,
+   "fy": 420.6,
+   "in_tok": 2252,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on right list near 'Brown' area; upper-right items at y~355 partly visible but unreadable; Beans still not seen.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 355,
+   "belief_present": 40,
+   "fx": 360.9,
+   "fy": 390.9,
+   "in_tok": 2297,
+   "out_tok": 78
+  },
+  {
+   "observation": "Right list near gaze still blurred; upper items around y=355 unreadable; Beans not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 355,
+   "belief_present": 40,
+   "fx": 355.7,
+   "fy": 358.6,
+   "in_tok": 2351,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right list near gaze still blurred; upper items unreadable; Beans not seen after many fixations.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 292.2,
+   "fy": 362.4,
+   "in_tok": 2395,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right list items near gaze still blurred; Beans not readable yet, upper list unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 198.5,
+   "fy": 458.8,
+   "in_tok": 2437,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on blank blue overlay area; list items still unreadable, upper list near y=355 unexplored on left side.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 357,
+   "belief_present": 40,
+   "fx": 292.8,
+   "fy": 313.9,
+   "in_tok": 2477,
+   "out_tok": 72
+  },
+  {
+   "observation": "Orange-highlighted item near top-left looks like Beans; verifying with gaze.",
+   "decision": "fixate",
+   "x": 38,
+   "y": 293,
+   "belief_present": 80,
+   "fx": 61.9,
+   "fy": 372.0,
+   "in_tok": 2525,
+   "out_tok": 241
+  },
+  {
+   "observation": "Orange-highlighted item at left reads Beans, gaze near it; verifying text.",
+   "decision": "found",
+   "x": 33,
+   "y": 294,
+   "belief_present": 92,
+   "fx": 46.2,
+   "fy": 302.9,
+   "in_tok": 2563,
+   "out_tok": 60
+  }
+ ]
+}

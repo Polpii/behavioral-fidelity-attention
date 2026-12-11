@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "8daca7_1_asfWMGA7",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2b0a5b",
+  "patience": 16,
+  "speed": -0.248,
+  "hasty": 0.102,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   200.0
+  ],
+  [
+   490.0,
+   318.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:22:46+00:00",
+ "seconds": 6.4,
+ "W": 1184,
+ "H": 667,
+ "fixations": [
+  [
+   592.0,
+   333.5
+  ],
+  [
+   421.6,
+   249.8
+  ],
+  [
+   476.9,
+   311.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  482,
+  318
+ ],
+ "steps": [
+  {
+   "observation": "Central area blurred; blue bar and white blobs, no readable labels yet; checking upper-left region.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 592.0,
+   "fy": 333.5,
+   "in_tok": 1952,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp circle shows a schematic symbol, not a readable Capacitor label; label text at bottom-center is blurred.",
+   "decision": "fixate",
+   "x": 490,
+   "y": 318,
+   "belief_present": 40,
+   "fx": 421.6,
+   "fy": 249.8,
+   "in_tok": 2008,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows the blue bar with label Capacitor sharp inside circle, looks like target.",
+   "decision": "found",
+   "x": 482,
+   "y": 318,
+   "belief_present": 92,
+   "fx": 476.9,
+   "fy": 311.7,
+   "in_tok": 2058,
+   "out_tok": 64
+  }
+ ]
+}

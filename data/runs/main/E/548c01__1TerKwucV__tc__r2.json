@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "548c01__1TerKwucV",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8af58",
+  "patience": 17,
+  "speed": -0.36,
+  "hasty": 0.413,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   180.0,
+   406.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:43:47+00:00",
+ "seconds": 2.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   175.3,
+   412.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  175,
+  406
+ ],
+ "steps": [
+  {
+   "observation": "Menu items visible; text below center reads 'nt and structure', likely target.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 406,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1342,
+   "out_tok": 58
+  },
+  {
+   "observation": "Text at gaze reads 'ontent and structure', matching target label closely.",
+   "decision": "found",
+   "x": 175,
+   "y": 406,
+   "belief_present": 92,
+   "fx": 175.3,
+   "fy": 412.8,
+   "in_tok": 1389,
+   "out_tok": 56
+  }
+ ]
+}

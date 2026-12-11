@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "8ed8ac_V5kzAQ-KcP",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:49:12+00:00",
+ "seconds": 16.5,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   470.0,
+   190.0
+  ],
+  [
+   780.0,
+   330.0
+  ],
+  [
+   900.0,
+   540.0
+  ],
+  [
+   860.0,
+   603.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  860,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with list items near top; blank white area at gaze; no clear target yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 190,
+   "belief_present": 60,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1749,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred list shows Operation, notepad, Toggle Topmost, Opacity Up/Down; no Monitor:Off visible yet",
+   "decision": "fixate",
+   "x": 780,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 190.0,
+   "in_tok": 1749,
+   "out_tok": 85
+  },
+  {
+   "observation": "Dropdown list with Default, Block, Send Key, Volume items; Monitor:Off not visible yet",
+   "decision": "fixate",
+   "x": 900,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 780.0,
+   "fy": 330.0,
+   "in_tok": 1749,
+   "out_tok": 69
+  },
+  {
+   "observation": "Menu list visible; Monitor: Off appears near bottom right, blurred but located.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 603,
+   "belief_present": 80,
+   "fx": 900.0,
+   "fy": 540.0,
+   "in_tok": 1749,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Monitor: Off text in red circle, label reads Monitor: Off clearly.",
+   "decision": "found",
+   "x": 860,
+   "y": 603,
+   "belief_present": 95,
+   "fx": 860.0,
+   "fy": 603.0,
+   "in_tok": 1749,
+   "out_tok": 64
+  }
+ ]
+}

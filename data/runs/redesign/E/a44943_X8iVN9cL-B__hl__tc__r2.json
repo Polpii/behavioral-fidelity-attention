@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3ddd24",
+  "patience": 31,
+  "speed": -0.244,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   460.0
+  ],
+  [
+   300.0,
+   478.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   900.0,
+   250.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1150.0,
+   300.0
+  ],
+  [
+   1116.0,
+   302.0
+  ],
+  [
+   1300.0,
+   330.0
+  ],
+  [
+   1100.0,
+   560.0
+  ],
+  [
+   1133.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:34:51+00:00",
+ "seconds": 33.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   384.5,
+   463.3
+  ],
+  [
+   309.8,
+   483.2
+  ],
+  [
+   586.3,
+   232.4
+  ],
+  [
+   909.2,
+   307.2
+  ],
+  [
+   1012.8,
+   323.0
+  ],
+  [
+   1116.3,
+   302.6
+  ],
+  [
+   1116.2,
+   302.0
+  ],
+  [
+   1293.1,
+   306.1
+  ],
+  [
+   1133.9,
+   576.2
+  ],
+  [
+   1133.4,
+   560.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1133,
+  560
+ ],
+ "steps": [
+  {
+   "observation": "Sharp region shows a person sitting with legs, no readable text; periphery is blurred colour blobs.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 460,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2667,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blue button at gaze shows partial text 'Ja...' not Good Omens; checking the nearby blue bar text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 478,
+   "belief_present": 30,
+   "fx": 384.5,
+   "fy": 463.3,
+   "in_tok": 2724,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view shows blue 'free trial' button and price text; no Good Omens label visible nearby.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 309.8,
+   "fy": 483.2,
+   "in_tok": 2773,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp region shows 'shows' and 'popular' text; no Good Omens label here yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 586.3,
+   "fy": 232.4,
+   "in_tok": 2814,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows a man in sunglasses beside a 'THE WALL' poster; no Good Omens label readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 909.2,
+   "fy": 307.2,
+   "in_tok": 2855,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on posters: THE WALL, Prime, Leaky, American Gods; no Good Omens label yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1012.8,
+   "fy": 323.0,
+   "in_tok": 2907,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze on poster showing two men on bench, Prime Original; text not readable yet.",
+   "decision": "fixate",
+   "x": 1116,
+   "y": 302,
+   "belief_present": 50,
+   "fx": 1116.3,
+   "fy": 302.6,
+   "in_tok": 2956,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current poster shows two men on bench, Prime Original; not Good Omens. Other posters unread, check the Leaky/American Gods row or the right side.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 1116.2,
+   "fy": 302.0,
+   "in_tok": 2996,
+   "out_tok": 84
+  },
+  {
+   "observation": "Current gaze on Tom Clancy's Jack Ryan poster; Good Omens not visible yet, other posters unread.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1293.1,
+   "fy": 306.1,
+   "in_tok": 3056,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze on Good Omens-like poster partly visible at bottom right; 'AMAZON ORIGINAL' text appears nearby, label needs confirmation.",
+   "decision": "fixate",
+   "x": 1133,
+   "y": 560,
+   "belief_present": 70,
+   "fx": 1133.9,
+   "fy": 576.2,
+   "in_tok": 3108,
+   "out_tok": 90
+  },
+  {
+   "observation": "Good Omens poster is under gaze; title and AMAZON ORIGINAL text look matching.",
+   "decision": "found",
+   "x": 1133,
+   "y": 560,
+   "belief_present": 92,
+   "fx": 1133.4,
+   "fy": 560.8,
+   "in_tok": 3174,
+   "out_tok": 65
+  }
+ ]
+}

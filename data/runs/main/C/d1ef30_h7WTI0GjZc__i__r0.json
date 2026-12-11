@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "d1ef30_h7WTI0GjZc",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:12+00:00",
+ "seconds": 5.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   100.0,
+   358.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  358
+ ],
+ "steps": [
+  {
+   "observation": "Phone number field blurred near gaze; target text likely at this faint gray line below title",
+   "decision": "fixate",
+   "x": 100,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1233,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze sits on faint gray phone placeholder text, matching target digits; verifying",
+   "decision": "found",
+   "x": 100,
+   "y": 358,
+   "belief_present": 85,
+   "fx": 100.0,
+   "fy": 358.0,
+   "in_tok": 1282,
+   "out_tok": 65
+  }
+ ]
+}

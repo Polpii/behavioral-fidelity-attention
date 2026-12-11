@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c711f0",
+  "patience": 20,
+  "speed": 0.039,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   150.0,
+   120.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:19:33+00:00",
+ "seconds": 5.5,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   309.7,
+   272.0
+  ],
+  [
+   107.6,
+   87.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  107,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark scene with a white cross-shaped window frame; no text visible near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1977,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows a blurred grey door frame; no text readable here yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 309.7,
+   "fy": 272.0,
+   "in_tok": 2030,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze shows the orange-outlined Information label with red text, matching the target.",
+   "decision": "found",
+   "x": 107,
+   "y": 60,
+   "belief_present": 92,
+   "fx": 107.6,
+   "fy": 87.6,
+   "in_tok": 2065,
+   "out_tok": 58
+  }
+ ]
+}

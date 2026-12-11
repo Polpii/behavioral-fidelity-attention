@@ -1,0 +1,460 @@
+{
+ "agent": "C",
+ "task_id": "5620ab_QpDeJUlboz",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:51+00:00",
+ "seconds": 76.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   200.0,
+   290.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   200.0,
+   580.0
+  ],
+  [
+   200.0,
+   500.0
+  ],
+  [
+   200.0,
+   660.0
+  ],
+  [
+   100.0,
+   620.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   350.0,
+   60.0
+  ],
+  [
+   380.0,
+   280.0
+  ],
+  [
+   200.0,
+   350.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   60.0,
+   130.0
+  ],
+  [
+   200.0,
+   500.0
+  ],
+  [
+   300.0,
+   580.0
+  ],
+  [
+   360.0,
+   450.0
+  ],
+  [
+   360.0,
+   520.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   360.0,
+   660.0
+  ],
+  [
+   250.0,
+   300.0
+  ],
+  [
+   100.0,
+   200.0
+  ],
+  [
+   60.0,
+   350.0
+  ],
+  [
+   60.0,
+   280.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   60.0,
+   500.0
+  ],
+  [
+   60.0,
+   620.0
+  ],
+  [
+   60.0,
+   660.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  60,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings list with toggles; target text is small, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1220,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred settings list; header and rows visible but text unreadable in periphery; target is small text",
+   "decision": "fixate",
+   "x": 200,
+   "y": 290,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 120.0,
+   "in_tok": 1269,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred settings list; rows with toggles; no clear Color picker text visible yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 290.0,
+   "in_tok": 1308,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred settings list; rows unreadable; lower area near bottom still unchecked",
+   "decision": "fixate",
+   "x": 200,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 1345,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows blurred list; lower rows unchecked, target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 580.0,
+   "in_tok": 1382,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view blurred; list rows unreadable; lower-right and top rows unchecked, target not seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 500.0,
+   "in_tok": 1421,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom area near nav bar is blurred; no clear Color picker text yet; check unexplored lower-left region",
+   "decision": "fixate",
+   "x": 100,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 660.0,
+   "in_tok": 1466,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred settings list; no clear Color picker text seen; upper rows and right toggles unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 620.0,
+   "in_tok": 1512,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred list; upper rows and right-side toggles still unchecked; target not seen clearly.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 1555,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze at top-right; upper rows and right toggles still unchecked, target not seen.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 350.0,
+   "fy": 60.0,
+   "in_tok": 1596,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred list; right-side toggles visible but text unreadable; no Color picker seen yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 350,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 280.0,
+   "in_tok": 1636,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred list; right-side toggles checked; no Color picker text seen yet; unexplored middle-left rows remain.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 350.0,
+   "in_tok": 1676,
+   "out_tok": 78
+  },
+  {
+   "observation": "Hotspot Accounts row sharp; no Color picker text seen; remaining unchecked areas include upper-left and bottom rows",
+   "decision": "fixate",
+   "x": 60,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 420.0,
+   "in_tok": 1725,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze at top-left row; no Color picker text seen; remaining unchecked areas are middle-right and lower rows",
+   "decision": "fixate",
+   "x": 200,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 130.0,
+   "in_tok": 1778,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many rows inspected; no Color picker text seen; unchecked areas remain at right-middle and lower rows.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 500.0,
+   "in_tok": 1826,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many rows checked; right-middle and lower rows remain unexamined, no Color picker seen.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 580.0,
+   "in_tok": 1872,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right-middle area and lower rows still unexamined; no Color picker text seen yet.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 360.0,
+   "fy": 450.0,
+   "in_tok": 1913,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on Enable Popwifi row; no Color picker text seen; lower area unexplored",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 360.0,
+   "fy": 520.0,
+   "in_tok": 1951,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom nav bar area blurred; no Color picker text seen; right-lower region near UUID row unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 700.0,
+   "in_tok": 1993,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows lower-right area blank; no Color picker text visible yet; unexplored region remains.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 2040,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower-right area near gaze is blank; no Color picker text seen yet; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 360.0,
+   "fy": 660.0,
+   "in_tok": 2082,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many rows inspected, no Color picker text seen; unexplored area remains in the middle-left and upper rows.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 250.0,
+   "fy": 300.0,
+   "in_tok": 2126,
+   "out_tok": 75
+  },
+  {
+   "observation": "Many rows inspected; no Color picker seen; the top-right and mid-right areas are mostly checked, so I'll look at the unexplored middle-left rows.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 350,
+   "belief_present": 45,
+   "fx": 100.0,
+   "fy": 200.0,
+   "in_tok": 2172,
+   "out_tok": 86
+  },
+  {
+   "observation": "Many rows inspected; Color picker not seen; unexplored middle-left area near Network Finder remains.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 350.0,
+   "in_tok": 2234,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many rows inspected; Battery Saver area blurred, no Color picker text seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 280.0,
+   "in_tok": 2278,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many rows inspected; no Color picker seen; unexplored area remains near Usage Stats and top-left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 200.0,
+   "in_tok": 2318,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many rows checked, no Color picker seen; blurred list remains, lower-left and middle-right unexamined.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 500.0,
+   "in_tok": 2363,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many rows inspected; lower-left and middle-right remain; target not seen yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 620.0,
+   "in_tok": 2409,
+   "out_tok": 65
+  },
+  {
+   "observation": "All list rows inspected; no Color picker text anywhere on the screen.",
+   "decision": "absent",
+   "x": 60,
+   "y": 660,
+   "belief_present": 8,
+   "fx": 60.0,
+   "fy": 660.0,
+   "in_tok": 2445,
+   "out_tok": 279
+  }
+ ]
+}

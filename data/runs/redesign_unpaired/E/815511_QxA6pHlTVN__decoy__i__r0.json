@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "815511_QxA6pHlTVN__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   470.0,
+   355.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   1090.0,
+   170.0
+  ],
+  [
+   400.0,
+   110.0
+  ],
+  [
+   240.0,
+   150.0
+  ],
+  [
+   470.0,
+   520.0
+  ],
+  [
+   330.0,
+   390.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   80.0,
+   400.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:51:29+00:00",
+ "seconds": 21.7,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   474.7,
+   354.3
+  ],
+  [
+   326.8,
+   169.7
+  ],
+  [
+   1078.8,
+   199.4
+  ],
+  [
+   377.9,
+   124.3
+  ],
+  [
+   238.7,
+   154.1
+  ],
+  [
+   429.0,
+   491.6
+  ],
+  [
+   337.7,
+   392.9
+  ],
+  [
+   196.4,
+   575.6
+  ],
+  [
+   41.9,
+   419.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  475
+ ],
+ "steps": [
+  {
+   "observation": "Gaze in empty dark area; a small grey label box with text sits left of gaze.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 355,
+   "belief_present": 30,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1958,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows a book card 'The Machinery of the Universe'; target 'Studies' not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 474.7,
+   "fy": 354.3,
+   "in_tok": 2008,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Sketches card under gaze; no Studies text visible yet, other cards blurred.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 170,
+   "belief_present": 45,
+   "fx": 326.8,
+   "fy": 169.7,
+   "in_tok": 2053,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on orange-outlined empty slot at right; no Studies text visible here yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 110,
+   "belief_present": 50,
+   "fx": 1078.8,
+   "fy": 199.4,
+   "in_tok": 2096,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sketches card under gaze; neighboring blurred cards and left Notes card unread; target Studies not seen yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 150,
+   "belief_present": 60,
+   "fx": 377.9,
+   "fy": 124.3,
+   "in_tok": 2135,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Quick Notes card; target Studies not seen yet, other cards blurred.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 238.7,
+   "fy": 154.1,
+   "in_tok": 2183,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze in dark area near book card; unexplored lower-left and left blurred regions remain, target text unseen.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 390,
+   "belief_present": 45,
+   "fx": 429.0,
+   "fy": 491.6,
+   "in_tok": 2223,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current card 'Space, Time and Gravitation' under gaze; target 'Studies' not seen; lower-left unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 337.7,
+   "fy": 392.9,
+   "in_tok": 2269,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on Code card; lower-left blurred area unexplored, left cards still unread",
+   "decision": "fixate",
+   "x": 80,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 196.4,
+   "fy": 575.6,
+   "in_tok": 2321,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows 'Studies' label under the Principia book card, inside red circle.",
+   "decision": "found",
+   "x": 55,
+   "y": 475,
+   "belief_present": 95,
+   "fx": 41.9,
+   "fy": 419.3,
+   "in_tok": 2359,
+   "out_tok": 279
+  }
+ ]
+}

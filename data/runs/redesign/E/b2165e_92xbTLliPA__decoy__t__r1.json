@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   150.0,
+   130.0
+  ],
+  [
+   120.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:27:29+00:00",
+ "seconds": 8.4,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   313.6,
+   157.0
+  ],
+  [
+   172.7,
+   145.8
+  ],
+  [
+   127.5,
+   56.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark scene with white cross-shaped window frame; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1965,
+   "out_tok": 63
+  },
+  {
+   "observation": "Peripheral text on left shows fragments like 'during a a' and 'mother sets'; no Information yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 313.6,
+   "fy": 157.0,
+   "in_tok": 2017,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current sharp region shows text fragments 'nager is kidnapped during a robbery'; red heading blurred at top-left, possibly 'Information'.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 172.7,
+   "fy": 145.8,
+   "in_tok": 2062,
+   "out_tok": 88
+  },
+  {
+   "observation": "Red heading at top-left appears to read 'nformation' within the circle; likely the target.",
+   "decision": "found",
+   "x": 110,
+   "y": 60,
+   "belief_present": 90,
+   "fx": 127.5,
+   "fy": 56.7,
+   "in_tok": 2121,
+   "out_tok": 65
+  }
+ ]
+}

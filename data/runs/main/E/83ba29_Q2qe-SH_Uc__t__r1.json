@@ -1,0 +1,450 @@
+{
+ "agent": "E",
+ "task_id": "83ba29_Q2qe-SH_Uc",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "e1d506",
+  "patience": 23,
+  "speed": 0.187,
+  "hasty": 0.255,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   620.0,
+   460.0
+  ],
+  [
+   1000.0,
+   530.0
+  ],
+  [
+   930.0,
+   430.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   400.0,
+   540.0
+  ],
+  [
+   600.0,
+   420.0
+  ],
+  [
+   780.0,
+   300.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   600.0,
+   700.0
+  ],
+  [
+   628.0,
+   725.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1150.0,
+   620.0
+  ],
+  [
+   1150.0,
+   260.0
+  ],
+  [
+   1100.0,
+   260.0
+  ],
+  [
+   700.0,
+   800.0
+  ],
+  [
+   400.0,
+   800.0
+  ],
+  [
+   300.0,
+   800.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:20:35+00:00",
+ "seconds": 61.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   991.7,
+   340.9
+  ],
+  [
+   572.0,
+   504.8
+  ],
+  [
+   928.3,
+   531.3
+  ],
+  [
+   930.1,
+   429.0
+  ],
+  [
+   439.2,
+   311.5
+  ],
+  [
+   263.5,
+   582.6
+  ],
+  [
+   410.7,
+   548.7
+  ],
+  [
+   639.8,
+   429.6
+  ],
+  [
+   770.5,
+   287.6
+  ],
+  [
+   344.3,
+   363.7
+  ],
+  [
+   628.4,
+   725.7
+  ],
+  [
+   627.9,
+   725.0
+  ],
+  [
+   416.1,
+   105.6
+  ],
+  [
+   158.0,
+   67.4
+  ],
+  [
+   1007.9,
+   552.3
+  ],
+  [
+   1119.0,
+   609.1
+  ],
+  [
+   1194.1,
+   222.4
+  ],
+  [
+   1087.1,
+   267.1
+  ],
+  [
+   818.8,
+   741.4
+  ],
+  [
+   435.3,
+   795.9
+  ],
+  [
+   281.1,
+   803.4
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  281,
+  803
+ ],
+ "steps": [
+  {
+   "observation": "Center shows fragment 'mail?' text at left; blurred blobs elsewhere, nothing readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2657,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current fixation shows Continue with Facebook button; target text not visible; peripheral blobs suggest other elements left and below.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 460,
+   "belief_present": 60,
+   "fx": 991.7,
+   "fy": 340.9,
+   "in_tok": 2717,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows Forgot Password text; target not visible. Blue button below Facebook unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 530,
+   "belief_present": 60,
+   "fx": 572.0,
+   "fy": 504.8,
+   "in_tok": 2767,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Continue button; target text not matching; blue button below Facebook still unread.",
+   "decision": "fixate",
+   "x": 930,
+   "y": 430,
+   "belief_present": 60,
+   "fx": 928.3,
+   "fy": 531.3,
+   "in_tok": 2807,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Google Continue button; target text not matching, other areas unexplored like left blobs.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 930.1,
+   "fy": 429.0,
+   "in_tok": 2847,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on blurred left area; the password field region above is unexplored, text not readable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 439.2,
+   "fy": 311.5,
+   "in_tok": 2888,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at left login button area; 'Login' button partly visible, target not yet seen; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 540,
+   "belief_present": 55,
+   "fx": 263.5,
+   "fy": 582.6,
+   "in_tok": 2925,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Log In button; text reads Log In, not target. Unexplored areas remain, e.g. the upper password field region.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 410.7,
+   "fy": 548.7,
+   "in_tok": 2972,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows Forgot Password text; target not seen; unexplored areas remain, like upper right and password field.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 639.8,
+   "fy": 429.6,
+   "in_tok": 3023,
+   "out_tok": 71
+  },
+  {
+   "observation": "Center shows Sign-up text; target label not visible; unexplored regions remain on left and top.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 770.5,
+   "fy": 287.6,
+   "in_tok": 3070,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on email field; no readable target text; top-left and bottom areas unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 344.3,
+   "fy": 363.7,
+   "in_tok": 3110,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on cookie notice text; target label not matching; bottom and center unexplored.",
+   "decision": "fixate",
+   "x": 628,
+   "y": 725,
+   "belief_present": 40,
+   "fx": 628.4,
+   "fy": 725.7,
+   "in_tok": 3148,
+   "out_tok": 62
+  },
+  {
+   "observation": "Cookie notice text checked; target not matching. Top-left and upper areas still unexplored, blurred blobs only.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 627.9,
+   "fy": 725.0,
+   "in_tok": 3186,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top-left and upper areas remain unexplored; only blurred blobs visible there.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 416.1,
+   "fy": 105.6,
+   "in_tok": 3234,
+   "out_tok": 61
+  },
+  {
+   "observation": "Top-left area checked; nothing readable; center-right and lower areas still unexplored",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 30,
+   "fx": 158.0,
+   "fy": 67.4,
+   "in_tok": 3271,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Continue with Apple; text not matching. Right-side and lower-right areas unexplored, small blurred elements remain.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 1007.9,
+   "fy": 552.3,
+   "in_tok": 3309,
+   "out_tok": 78
+  },
+  {
+   "observation": "Lower-right area around gaze is empty; target label not yet seen, right-side regions unexplored.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 1119.0,
+   "fy": 609.1,
+   "in_tok": 3363,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze in empty upper-right area; surrounding regions are blank, target label not readable here.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 1194.1,
+   "fy": 222.4,
+   "in_tok": 3406,
+   "out_tok": 65
+  },
+  {
+   "observation": "Upper-right area blank; no target seen yet; remaining unexplored spots are center-bottom and lower-left.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 800,
+   "belief_present": 35,
+   "fx": 1087.1,
+   "fy": 267.1,
+   "in_tok": 3447,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at cookie text bottom-center; target not readable; center-bottom and lower-left remain, little visible.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 818.8,
+   "fy": 741.4,
+   "in_tok": 3494,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower-left area around gaze is empty; target not seen; remaining unexplored spots are lower-left and center-bottom.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 800,
+   "belief_present": 35,
+   "fx": 435.3,
+   "fy": 795.9,
+   "in_tok": 3541,
+   "out_tok": 74
+  },
+  {
+   "observation": "Scanned most regions; no readable 'Wishes concerning the trip' label seen anywhere.",
+   "decision": "absent",
+   "x": 281,
+   "y": 803,
+   "belief_present": 12,
+   "fx": 281.1,
+   "fy": 803.4,
+   "in_tok": 3591,
+   "out_tok": 192
+  }
+ ]
+}

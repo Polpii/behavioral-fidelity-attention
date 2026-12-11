@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "dde134_9i1qT68Ppm",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:16+00:00",
+ "seconds": 24.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1215.0,
+   560.0
+  ],
+  [
+   1215.0,
+   560.0
+  ],
+  [
+   1190.0,
+   560.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1190,
+  560
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with cards; target teal banner with yellow figure not visible yet; check lower-right area.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2493,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on illustrated card with walking figures; text not clearly readable, could be target thumbnail.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1215.0,
+   "fy": 560.0,
+   "in_tok": 2494,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on a thumbnail with a man and a cartoon scene; the target title text is not clearly legible yet.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1215.0,
+   "fy": 560.0,
+   "in_tok": 2494,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp card at gaze shows figure walking stairs with CORONAVIRUS 2021 text, matching target.",
+   "decision": "found",
+   "x": 1190,
+   "y": 560,
+   "belief_present": 95,
+   "fx": 1190.0,
+   "fy": 560.0,
+   "in_tok": 2494,
+   "out_tok": 71
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "8daca7_1_asfWMGA7__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a78aeb",
+  "patience": 40,
+  "speed": 0.363,
+  "hasty": 0.263,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   480.0,
+   220.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:50:24+00:00",
+ "seconds": 5.8,
+ "W": 1184,
+ "H": 667,
+ "fixations": [
+  [
+   592.0,
+   333.5
+  ],
+  [
+   274.2,
+   225.2
+  ],
+  [
+   488.2,
+   196.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  488,
+  196
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze shows blue bar and dark vertical line; a capacitor-like shape not yet clear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 592.0,
+   "fy": 333.5,
+   "in_tok": 2035,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows a resistor symbol in red circle, not capacitor; checking other cells",
+   "decision": "fixate",
+   "x": 480,
+   "y": 220,
+   "belief_present": 40,
+   "fx": 274.2,
+   "fy": 225.2,
+   "in_tok": 2092,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on capacitor-like symbol in top-middle cell, matching target shape; confirming.",
+   "decision": "found",
+   "x": 488,
+   "y": 196,
+   "belief_present": 92,
+   "fx": 488.2,
+   "fy": 196.1,
+   "in_tok": 2132,
+   "out_tok": 64
+  }
+ ]
+}

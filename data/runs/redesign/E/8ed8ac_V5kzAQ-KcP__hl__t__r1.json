@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c82cbb",
+  "patience": 17,
+  "speed": 0.413,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   830.0,
+   590.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:26:59+00:00",
+ "seconds": 11.0,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   238.1,
+   214.8
+  ],
+  [
+   690.1,
+   427.9
+  ],
+  [
+   806.1,
+   595.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  829,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows large white panel and blue header; no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1946,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on Up/Down spinner area; text unreadable beyond circle; no target seen yet",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 238.1,
+   "fy": 214.8,
+   "in_tok": 1994,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows blank white panel; no readable Monitor:Off label nearby yet.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 590,
+   "belief_present": 50,
+   "fx": 690.1,
+   "fy": 427.9,
+   "in_tok": 2036,
+   "out_tok": 64
+  },
+  {
+   "observation": "Target-like label 'Monitor: Off' is visible inside gaze circle near the orange highlight.",
+   "decision": "found",
+   "x": 829,
+   "y": 603,
+   "belief_present": 92,
+   "fx": 806.1,
+   "fy": 595.8,
+   "in_tok": 2076,
+   "out_tok": 65
+  }
+ ]
+}

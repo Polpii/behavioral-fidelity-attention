@@ -1,0 +1,194 @@
+{
+ "agent": "D",
+ "task_id": "81627a_PjpBzTIlgY",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:30:32+00:00",
+ "seconds": 29.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1100.0,
+   200.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   470.0,
+   620.0
+  ],
+  [
+   720.0,
+   620.0
+  ],
+  [
+   840.0,
+   620.0
+  ],
+  [
+   600.0,
+   640.0
+  ],
+  [
+   1000.0,
+   640.0
+  ],
+  [
+   1080.0,
+   630.0
+  ],
+  [
+   1260.0,
+   630.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1300,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark blue band left, reddish blob right; no readable label near gaze.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2552,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows a person in purple jacket; no Electronics label nearby; try elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 1100.0,
+   "fy": 200.0,
+   "in_tok": 2603,
+   "out_tok": 67
+  },
+  {
+   "observation": "Central text reads Dell Technologies and 'formance by', no Electronics label visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2646,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows Desktop icon and label; no Electronics label here, check nearby tiles.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 2684,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on blank tile between Desktop and a blurred item; label unreadable here, check right nav tiles.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 470.0,
+   "fy": 620.0,
+   "in_tok": 2726,
+   "out_tok": 75
+  },
+  {
+   "observation": "Blank tile at gaze; blurred icons nearby to the right, label unreadable; check right nav tiles.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 720.0,
+   "fy": 620.0,
+   "in_tok": 2772,
+   "out_tok": 75
+  },
+  {
+   "observation": "Monitors label sharp; Electronics likely the blurred tile between Desktops and Monitors",
+   "decision": "fixate",
+   "x": 600,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 840.0,
+   "fy": 620.0,
+   "in_tok": 2818,
+   "out_tok": 65
+  },
+  {
+   "observation": "Workstations label sharp at center; Electronics not seen yet, likely beyond nav tiles.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 640.0,
+   "in_tok": 2859,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on blank area near Servers tile; rightmost nav tile partially visible at edge.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 630,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 640.0,
+   "in_tok": 2902,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Servers & Storage tile; Electronics not seen in nav row yet, check beyond right edge.",
+   "decision": "fixate",
+   "x": 1260,
+   "y": 630,
+   "belief_present": 45,
+   "fx": 1080.0,
+   "fy": 630.0,
+   "in_tok": 2945,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze now on the Electronics headphone tile; label reads Electronics but is partly blurred.",
+   "decision": "found",
+   "x": 1300,
+   "y": 660,
+   "belief_present": 95,
+   "fx": 1260.0,
+   "fy": 630.0,
+   "in_tok": 2993,
+   "out_tok": 70
+  }
+ ]
+}

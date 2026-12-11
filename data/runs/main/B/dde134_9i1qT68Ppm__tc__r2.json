@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "dde134_9i1qT68Ppm",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:17+00:00",
+ "seconds": 22.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   340.0,
+   560.0
+  ],
+  [
+   200.0,
+   690.0
+  ],
+  [
+   720.0,
+   560.0
+  ],
+  [
+   220.0,
+   300.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  220,
+  265
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with card grid; center shows a portrait photo, no readable target yet.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2460,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred cards; first card caption may read Coronavirus, but unclear; need to check text nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 340.0,
+   "fy": 560.0,
+   "in_tok": 2460,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred cards; sharp text only near gaze, shows COVID vaccination headline, not target",
+   "decision": "fixate",
+   "x": 720,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 690.0,
+   "in_tok": 2460,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred page with article cards; center card is sharp portrait photo, no readable target yet.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 560.0,
+   "in_tok": 2460,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on first featured card showing CORONAVIRUS 2021 text, sharp and readable.",
+   "decision": "found",
+   "x": 220,
+   "y": 265,
+   "belief_present": 95,
+   "fx": 220.0,
+   "fy": 300.0,
+   "in_tok": 2460,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "174696_LqCmmj2ckb",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:28:44+00:00",
+ "seconds": 12.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   180.0
+  ],
+  [
+   206.0,
+   440.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   206.0,
+   540.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   206.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  46
+ ],
+ "steps": [
+  {
+   "observation": "Central text about route planning and traffic info; no clear target seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1241,
+   "out_tok": 56
+  },
+  {
+   "observation": "Current view shows blurred paragraph text about user experience; no readable target yet, peripheral text unclear.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 440,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 180.0,
+   "in_tok": 1286,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows text about anonymous data and consent; no target readable yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 440.0,
+   "in_tok": 1330,
+   "out_tok": 57
+  },
+  {
+   "observation": "Central text about route planning; no Disclaimer of Privacy heading visible yet; lower paragraphs unexplored.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 300.0,
+   "in_tok": 1363,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view shows paragraph text about consent and data; no Disclaimer heading readable yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 540.0,
+   "in_tok": 1412,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred paragraphs throughout; no heading readable; top region above text unexplored.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 300.0,
+   "in_tok": 1452,
+   "out_tok": 62
+  },
+  {
+   "observation": "Heading 'Disclaimer of Privacy' is sharp inside the red circle at the top.",
+   "decision": "found",
+   "x": 206,
+   "y": 46,
+   "belief_present": 97,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1490,
+   "out_tok": 157
+  }
+ ]
+}

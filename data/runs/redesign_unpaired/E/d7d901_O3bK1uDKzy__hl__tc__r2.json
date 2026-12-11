@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7da9c0",
+  "patience": 16,
+  "speed": -0.404,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   700.0,
+   250.0
+  ],
+  [
+   780.0,
+   250.0
+  ],
+  [
+   790.0,
+   268.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:06:29+00:00",
+ "seconds": 9.5,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   692.0,
+   239.7
+  ],
+  [
+   778.9,
+   257.4
+  ],
+  [
+   789.8,
+   269.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  789,
+  269
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred text; orange blob top right, nothing readable yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2283,
+   "out_tok": 59
+  },
+  {
+   "observation": "Orange panel top right has text like 'My' and 'Ener...' partially visible; checking it.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 692.0,
+   "fy": 239.7,
+   "in_tok": 2331,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange panel shows 'Energy Solutions for My Business' text partially under gaze; verify closely.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 268,
+   "belief_present": 85,
+   "fx": 778.9,
+   "fy": 257.4,
+   "in_tok": 2372,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange panel reads 'Energy Solutions for My Business' under gaze, text is clear now.",
+   "decision": "found",
+   "x": 789,
+   "y": 269,
+   "belief_present": 95,
+   "fx": 789.8,
+   "fy": 269.8,
+   "in_tok": 2416,
+   "out_tok": 64
+  }
+ ]
+}

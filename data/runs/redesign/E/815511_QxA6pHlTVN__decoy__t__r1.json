@@ -1,0 +1,412 @@
+{
+ "agent": "E",
+ "task_id": "815511_QxA6pHlTVN__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "aa5b0c",
+  "patience": 34,
+  "speed": 0.148,
+  "hasty": 0.044,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   480.0,
+   360.0
+  ],
+  [
+   330.0,
+   90.0
+  ],
+  [
+   470.0,
+   160.0
+  ],
+  [
+   180.0,
+   165.0
+  ],
+  [
+   110.0,
+   170.0
+  ],
+  [
+   620.0,
+   90.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   380.0,
+   560.0
+  ],
+  [
+   355.0,
+   572.0
+  ],
+  [
+   90.0,
+   380.0
+  ],
+  [
+   220.0,
+   560.0
+  ],
+  [
+   330.0,
+   380.0
+  ],
+  [
+   220.0,
+   380.0
+  ],
+  [
+   220.0,
+   375.0
+  ],
+  [
+   480.0,
+   100.0
+  ],
+  [
+   1110.0,
+   185.0
+  ],
+  [
+   1110.0,
+   190.0
+  ],
+  [
+   1000.0,
+   580.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:29:00+00:00",
+ "seconds": 46.5,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   498.5,
+   343.9
+  ],
+  [
+   334.1,
+   154.0
+  ],
+  [
+   481.7,
+   175.3
+  ],
+  [
+   160.0,
+   204.4
+  ],
+  [
+   116.0,
+   170.8
+  ],
+  [
+   615.6,
+   147.7
+  ],
+  [
+   1039.6,
+   388.8
+  ],
+  [
+   698.0,
+   575.5
+  ],
+  [
+   417.2,
+   623.5
+  ],
+  [
+   339.6,
+   577.6
+  ],
+  [
+   70.8,
+   380.8
+  ],
+  [
+   218.0,
+   524.9
+  ],
+  [
+   339.4,
+   382.8
+  ],
+  [
+   211.9,
+   375.6
+  ],
+  [
+   220.7,
+   375.9
+  ],
+  [
+   546.7,
+   139.3
+  ],
+  [
+   1177.3,
+   223.1
+  ],
+  [
+   1105.7,
+   184.6
+  ],
+  [
+   998.1,
+   605.9
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  998,
+  605
+ ],
+ "steps": [
+  {
+   "observation": "Central area blank dark; a small text-like element sits left of gaze near a panel.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 360,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1953,
+   "out_tok": 60
+  },
+  {
+   "observation": "Central book card reads 'The Machinery of the Universe', not Studies; other areas blurred",
+   "decision": "fixate",
+   "x": 330,
+   "y": 90,
+   "belief_present": 55,
+   "fx": 498.5,
+   "fy": 343.9,
+   "in_tok": 2002,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current fixation shows 'Sketches' card, not Studies; peripheral cards blurred, need to check others.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 334.1,
+   "fy": 154.0,
+   "in_tok": 2042,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current fixation shows Diary card, not Studies; left and right regions still unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 165,
+   "belief_present": 60,
+   "fx": 481.7,
+   "fy": 175.3,
+   "in_tok": 2088,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current fixation shows red cards with blurred labels; left-side 'All pages' and 'Quick notes' unread.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 170,
+   "belief_present": 45,
+   "fx": 160.0,
+   "fy": 204.4,
+   "in_tok": 2126,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on red cards; 'All pages' and 'Quick notes' labels not Studies; right side and bottom-left unchecked.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 90,
+   "belief_present": 55,
+   "fx": 116.0,
+   "fy": 170.8,
+   "in_tok": 2174,
+   "out_tok": 78
+  },
+  {
+   "observation": "Drafts card under gaze, not Studies; right side and bottom unchecked",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 615.6,
+   "fy": 147.7,
+   "in_tok": 2228,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on empty dark area right side; no Studies label seen; bottom and right unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 1039.6,
+   "fy": 388.8,
+   "in_tok": 2264,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on empty bottom-center area; no Studies label visible; remaining unchecked regions are bottom-left and lower right.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 698.0,
+   "fy": 575.5,
+   "in_tok": 2305,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze at bottom-left card area; a label near (355,572) looks like it may be Studies, needs closer check.",
+   "decision": "fixate",
+   "x": 355,
+   "y": 572,
+   "belief_present": 55,
+   "fx": 417.2,
+   "fy": 623.5,
+   "in_tok": 2357,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on 'Research' card, not Studies; left-middle and lower-left still unchecked.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 339.6,
+   "fy": 577.6,
+   "in_tok": 2404,
+   "out_tok": 230
+  },
+  {
+   "observation": "Gaze on Philosophiae Naturalis card; label reads Principia, not Studies. Left-middle checked; lower-left region blurred.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 70.8,
+   "fy": 380.8,
+   "in_tok": 2446,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on Code card; Studies not found yet. Middle dark card unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 218.0,
+   "fy": 524.9,
+   "in_tok": 2503,
+   "out_tok": 185
+  },
+  {
+   "observation": "Gaze on Space, Time and Gravity card; label not Studies. Middle dark card left of it unchecked.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 339.4,
+   "fy": 382.8,
+   "in_tok": 2541,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Philosophiae card; Algebra of Logic card centre-left still unread, could hold Studies",
+   "decision": "fixate",
+   "x": 220,
+   "y": 375,
+   "belief_present": 30,
+   "fx": 211.9,
+   "fy": 375.6,
+   "in_tok": 2588,
+   "out_tok": 75
+  },
+  {
+   "observation": "Algebra of Logic card under gaze reads clearly; not Studies. Remaining unchecked areas are sparse.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 100,
+   "belief_present": 25,
+   "fx": 220.7,
+   "fy": 375.9,
+   "in_tok": 2634,
+   "out_tok": 78
+  },
+  {
+   "observation": "All visible cards checked except the orange blob at top right, which is unread.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 185,
+   "belief_present": 35,
+   "fx": 546.7,
+   "fy": 139.3,
+   "in_tok": 2683,
+   "out_tok": 213
+  },
+  {
+   "observation": "Gaze near orange blob at right edge; its label is unread, the last unchecked element.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 190,
+   "belief_present": 35,
+   "fx": 1177.3,
+   "fy": 223.1,
+   "in_tok": 2716,
+   "out_tok": 63
+  },
+  {
+   "observation": "Orange button at gaze shows only a plus sign; no Studies label seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 580,
+   "belief_present": 25,
+   "fx": 1105.7,
+   "fy": 184.6,
+   "in_tok": 2755,
+   "out_tok": 336
+  },
+  {
+   "observation": "Gaze on orange button shows plus sign; all cards checked, no Studies label seen.",
+   "decision": "absent",
+   "x": 998,
+   "y": 605,
+   "belief_present": 12,
+   "fx": 998.1,
+   "fy": 605.9,
+   "in_tok": 2790,
+   "out_tok": 62
+  }
+ ]
+}

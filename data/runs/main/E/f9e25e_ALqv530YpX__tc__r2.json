@@ -1,0 +1,336 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b65a82",
+  "patience": 30,
+  "speed": -0.107,
+  "hasty": 0.112,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   420.0
+  ],
+  [
+   300.0,
+   215.0
+  ],
+  [
+   400.0,
+   380.0
+  ],
+  [
+   480.0,
+   520.0
+  ],
+  [
+   420.0,
+   600.0
+  ],
+  [
+   200.0,
+   100.0
+  ],
+  [
+   300.0,
+   80.0
+  ],
+  [
+   100.0,
+   40.0
+  ],
+  [
+   60.0,
+   130.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   110.0,
+   500.0
+  ],
+  [
+   60.0,
+   560.0
+  ],
+  [
+   70.0,
+   620.0
+  ],
+  [
+   150.0,
+   330.0
+  ],
+  [
+   440.0,
+   240.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:39:43+00:00",
+ "seconds": 23.7,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   296.3,
+   423.0
+  ],
+  [
+   284.3,
+   193.1
+  ],
+  [
+   393.9,
+   409.0
+  ],
+  [
+   477.6,
+   515.9
+  ],
+  [
+   421.0,
+   595.7
+  ],
+  [
+   124.0,
+   209.6
+  ],
+  [
+   313.4,
+   60.6
+  ],
+  [
+   95.3,
+   26.9
+  ],
+  [
+   71.9,
+   134.7
+  ],
+  [
+   201.3,
+   302.3
+  ],
+  [
+   127.3,
+   517.9
+  ],
+  [
+   56.5,
+   570.2
+  ],
+  [
+   66.2,
+   619.2
+  ],
+  [
+   200.0,
+   304.5
+  ],
+  [
+   465.8,
+   251.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  416,
+  224
+ ],
+ "steps": [
+  {
+   "observation": "Central area blurred; grey dropdown labelled Microsoft Sans Serif nearby, no clear 80 % seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1379,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on dropdown area; text reads 'Seconds' not 80 %. Nearby grey controls unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 215,
+   "belief_present": 60,
+   "fx": 296.3,
+   "fy": 423.0,
+   "in_tok": 1445,
+   "out_tok": 74
+  },
+  {
+   "observation": "Checkbox list visible around gaze; no 80 % label seen; right side and top unchecked yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 284.3,
+   "fy": 193.1,
+   "in_tok": 1495,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on size dropdown showing 11 point; no 80 % seen. Right and lower areas unchecked.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 393.9,
+   "fy": 409.0,
+   "in_tok": 1538,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at lower right; blurred periphery, no 80 % label visible yet; top area unchecked.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 477.6,
+   "fy": 515.9,
+   "in_tok": 1585,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower right inspected, no 80 % seen; top area and left edge still unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 100,
+   "belief_present": 45,
+   "fx": 421.0,
+   "fy": 595.7,
+   "in_tok": 1629,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on left color legend; top area and upper-left still unchecked, no 80 % seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 80,
+   "belief_present": 35,
+   "fx": 124.0,
+   "fy": 209.6,
+   "in_tok": 1667,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top area near title visible but no 80 % label seen; upper-left still unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 313.4,
+   "fy": 60.6,
+   "in_tok": 1708,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at upper-left; title area blurred, no 80 % label seen yet; left column partly unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 95.3,
+   "fy": 26.9,
+   "in_tok": 1745,
+   "out_tok": 70
+  },
+  {
+   "observation": "Upper-left legend area inspected; no 80 % label seen; remaining unchecked areas include center-left and lower-left.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 71.9,
+   "fy": 134.7,
+   "in_tok": 1791,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on System button area; center-left and lower-left still unchecked, no 80 % seen.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 201.3,
+   "fy": 302.3,
+   "in_tok": 1841,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on hyperlink area; lower-left region still unchecked, no 80 % seen",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 127.3,
+   "fy": 517.9,
+   "in_tok": 1883,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower-left region near Reset all settings and feedback link inspected only partially; no 80 % seen yet, unchecked areas remain.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 56.5,
+   "fy": 570.2,
+   "in_tok": 1924,
+   "out_tok": 78
+  },
+  {
+   "observation": "Lower-left inspected; no 80 % seen; remaining unchecked areas include center-right and mid-left near Settings label.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 66.2,
+   "fy": 619.2,
+   "in_tok": 1978,
+   "out_tok": 75
+  },
+  {
+   "observation": "Center-left and lower-left inspected; no 80 % seen; mid-right area near Battery Notifications unchecked.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 304.5,
+   "in_tok": 2029,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on 80% dropdown in red circle; text reads 80% clearly.",
+   "decision": "found",
+   "x": 416,
+   "y": 224,
+   "belief_present": 97,
+   "fx": 465.8,
+   "fy": 251.2,
+   "in_tok": 2078,
+   "out_tok": 59
+  }
+ ]
+}

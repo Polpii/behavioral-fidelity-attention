@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "f735e9_VoMaxI4VJq",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:43+00:00",
+ "seconds": 4.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   300.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  300,
+  55
+ ],
+ "steps": [
+  {
+   "observation": "Blurred article page; top header has logo and nav, no clear CSN label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1136,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on CSN logo header; logo clearly reads CSN at top center",
+   "decision": "found",
+   "x": 300,
+   "y": 55,
+   "belief_present": 95,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1136,
+   "out_tok": 57
+  }
+ ]
+}

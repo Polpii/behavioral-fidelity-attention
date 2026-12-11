@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "b2165e_92xbTLliPA",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:03+00:00",
+ "seconds": 7.4,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   110.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred office scene; a red-tinted text target is not visible in the periphery yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1859,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp red text 'Information' under current gaze matches target exactly at top-left.",
+   "decision": "found",
+   "x": 110,
+   "y": 60,
+   "belief_present": 97,
+   "fx": 110.0,
+   "fy": 60.0,
+   "in_tok": 1910,
+   "out_tok": 59
+  }
+ ]
+}

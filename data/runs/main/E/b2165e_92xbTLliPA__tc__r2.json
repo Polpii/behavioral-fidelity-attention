@@ -1,0 +1,298 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a3b27",
+  "patience": 30,
+  "speed": -0.062,
+  "hasty": 0.077,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   330.0,
+   130.0
+  ],
+  [
+   300.0,
+   260.0
+  ],
+  [
+   420.0,
+   120.0
+  ],
+  [
+   700.0,
+   90.0
+  ],
+  [
+   400.0,
+   540.0
+  ],
+  [
+   700.0,
+   590.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1080.0,
+   180.0
+  ],
+  [
+   1040.0,
+   60.0
+  ],
+  [
+   1140.0,
+   38.0
+  ],
+  [
+   1140.0,
+   103.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:39:30+00:00",
+ "seconds": 33.4,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   293.1,
+   197.3
+  ],
+  [
+   328.9,
+   122.8
+  ],
+  [
+   311.0,
+   278.8
+  ],
+  [
+   456.8,
+   137.6
+  ],
+  [
+   732.0,
+   125.2
+  ],
+  [
+   384.0,
+   548.4
+  ],
+  [
+   708.3,
+   585.4
+  ],
+  [
+   1017.6,
+   588.3
+  ],
+  [
+   970.3,
+   277.0
+  ],
+  [
+   1088.6,
+   193.3
+  ],
+  [
+   1056.6,
+   71.6
+  ],
+  [
+   1130.6,
+   39.5
+  ],
+  [
+   1141.2,
+   93.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1140,
+  104
+ ],
+ "steps": [
+  {
+   "observation": "Blurred multi-coloured background with a white cross-shaped window; no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1950,
+   "out_tok": 63
+  },
+  {
+   "observation": "Text near top-left reads 'mother sets' and 'during a'; no Information label seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 293.1,
+   "fy": 197.3,
+   "in_tok": 2002,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on text 'during a' and 'mother sets'; no Information label yet, scrollbar nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 328.9,
+   "fy": 122.8,
+   "in_tok": 2043,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on blurred photo area left; text at top-left partly readable, no Information label yet.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 311.0,
+   "fy": 278.8,
+   "in_tok": 2089,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on a photo with 'Teena' text above; no Information label visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 456.8,
+   "fy": 137.6,
+   "in_tok": 2129,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on woman's photo near Heist title; no Information label seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 732.0,
+   "fy": 125.2,
+   "in_tok": 2166,
+   "out_tok": 59
+  },
+  {
+   "observation": "Scrollbar and lower-left area visible; no Information label seen yet in periphery.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 590,
+   "belief_present": 60,
+   "fx": 384.0,
+   "fy": 548.4,
+   "in_tok": 2201,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows media playback controls; no Information label visible yet; bottom-right area unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 708.3,
+   "fy": 585.4,
+   "in_tok": 2239,
+   "out_tok": 68
+  },
+  {
+   "observation": "Playback controls seen earlier; bottom-right area unexplored, dark blurred region with no label visible.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1017.6,
+   "fy": 588.3,
+   "in_tok": 2283,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on dark region near picture frame; no Information label visible; unexplored right-top area remains.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 970.3,
+   "fy": 277.0,
+   "in_tok": 2327,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on dark jacket area top-right; no Information label visible; unexplored regions remain at top-left and bottom-right.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 1088.6,
+   "fy": 193.3,
+   "in_tok": 2370,
+   "out_tok": 76
+  },
+  {
+   "observation": "Right-top area near jacket and icons; no Information label visible; bottom-left and top-right icons unexplored.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 38,
+   "belief_present": 45,
+   "fx": 1056.6,
+   "fy": 71.6,
+   "in_tok": 2422,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red circular info button with 'i' icon sits just below the close button, top-right.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 103,
+   "belief_present": 70,
+   "fx": 1130.6,
+   "fy": 39.5,
+   "in_tok": 2469,
+   "out_tok": 146
+  },
+  {
+   "observation": "Red circular info button with 'i' icon is sharp under gaze, top-right.",
+   "decision": "found",
+   "x": 1140,
+   "y": 104,
+   "belief_present": 80,
+   "fx": 1141.2,
+   "fy": 93.8,
+   "in_tok": 2505,
+   "out_tok": 259
+  }
+ ]
+}

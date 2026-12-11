@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "56f999",
+  "patience": 16,
+  "speed": -0.318,
+  "hasty": 0.496,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   470.0,
+   200.0
+  ],
+  [
+   640.0,
+   230.0
+  ],
+  [
+   760.0,
+   120.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   880.0,
+   420.0
+  ],
+  [
+   1050.0,
+   450.0
+  ],
+  [
+   1060.0,
+   470.0
+  ],
+  [
+   1040.0,
+   300.0
+  ],
+  [
+   1100.0,
+   120.0
+  ],
+  [
+   1085.0,
+   70.0
+  ],
+  [
+   1040.0,
+   60.0
+  ],
+  [
+   1000.0,
+   45.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1040.0,
+   560.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   150.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:53+00:00",
+ "seconds": 46.9,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   448.5,
+   201.0
+  ],
+  [
+   626.0,
+   269.6
+  ],
+  [
+   740.2,
+   109.6
+  ],
+  [
+   212.6,
+   335.8
+  ],
+  [
+   882.6,
+   460.4
+  ],
+  [
+   1043.1,
+   449.0
+  ],
+  [
+   1061.4,
+   473.8
+  ],
+  [
+   1038.6,
+   302.6
+  ],
+  [
+   1096.7,
+   114.9
+  ],
+  [
+   1079.1,
+   74.7
+  ],
+  [
+   1044.4,
+   59.6
+  ],
+  [
+   998.9,
+   43.8
+  ],
+  [
+   1014.6,
+   192.1
+  ],
+  [
+   1042.6,
+   592.9
+  ],
+  [
+   991.2,
+   613.0
+  ],
+  [
+   1009.0,
+   520.9
+  ],
+  [
+   230.4,
+   439.9
+  ],
+  [
+   133.8,
+   571.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  590
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows vehicles and orange-ish patches; no readable text yet near gaze.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1972,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on a building with orange-striped barrier; text unreadable, no INSTARAM label visible yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 448.5,
+   "fy": 201.0,
+   "in_tok": 2028,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on dark vehicle near road; no readable INSTARAM label; orange patches in periphery top-right yellow area.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 626.0,
+   "fy": 269.6,
+   "in_tok": 2074,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows road and yellow median; no readable INSTARAM label nearby; periphery shows large dark and orange areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 740.2,
+   "fy": 109.6,
+   "in_tok": 2125,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on green-tinted structure; no readable INSTARAM label; orange areas unclear in periphery.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 212.6,
+   "fy": 335.8,
+   "in_tok": 2177,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on dark striped road patch; no readable INSTARAM label; orange patches periphery right side.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 882.6,
+   "fy": 460.4,
+   "in_tok": 2223,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on orange building at right edge; no readable INSTARAM label visible yet, checking nearby orange areas.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 1043.1,
+   "fy": 449.0,
+   "in_tok": 2268,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on orange building at right; no readable INSTARAM label; other orange patches remain in periphery",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1061.4,
+   "fy": 473.8,
+   "in_tok": 2318,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on orange building at right; no INSTARAM label visible; orange patches top-right unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1038.6,
+   "fy": 302.6,
+   "in_tok": 2362,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on top-right HUD area; orange-framed element near top right unclear, checking it.",
+   "decision": "fixate",
+   "x": 1085,
+   "y": 70,
+   "belief_present": 40,
+   "fx": 1096.7,
+   "fy": 114.9,
+   "in_tok": 2407,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on top-right HUD; orange-framed element near top right still unclear, text blurred.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1079.1,
+   "fy": 74.7,
+   "in_tok": 2448,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-right HUD shows red LIVE banner with orange frame; text still partly unreadable nearby.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 45,
+   "belief_present": 35,
+   "fx": 1044.4,
+   "fy": 59.6,
+   "in_tok": 2490,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-right HUD shows LIVE banner with orange frame; text partly unreadable; other orange areas unchecked on left.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 998.9,
+   "fy": 43.8,
+   "in_tok": 2534,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on road at right; LIVE banner area checked; no INSTARAM label seen, orange areas on lower-right unchecked",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1014.6,
+   "fy": 192.1,
+   "in_tok": 2586,
+   "out_tok": 78
+  },
+  {
+   "observation": "Lower-right orange building under gaze; no readable INSTARAM label; orange areas bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1042.6,
+   "fy": 592.9,
+   "in_tok": 2640,
+   "out_tok": 73
+  },
+  {
+   "observation": "Lower-right orange building under gaze checked; no INSTARAM label. Other orange areas unchecked on left-bottom.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 991.2,
+   "fy": 613.0,
+   "in_tok": 2688,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on lower-right orange building checked; no INSTARAM label seen; bottom-left orange areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1009.0,
+   "fy": 520.9,
+   "in_tok": 2740,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on green structure; bottom-left blue and orange patches unchecked, possible orange background sign.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 230.4,
+   "fy": 439.9,
+   "in_tok": 2790,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze now on bottom-left RAM/INSTARAM sign; text visible at gaze, looks like target label on orange.",
+   "decision": "found",
+   "x": 150,
+   "y": 590,
+   "belief_present": 92,
+   "fx": 133.8,
+   "fy": 571.1,
+   "in_tok": 2835,
+   "out_tok": 73
+  }
+ ]
+}

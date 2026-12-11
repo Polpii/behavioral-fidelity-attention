@@ -1,0 +1,336 @@
+{
+ "agent": "E",
+ "task_id": "c71a6f_0dSsbwBU70__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   250.0
+  ],
+  [
+   300.0,
+   130.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   1080.0,
+   520.0
+  ],
+  [
+   700.0,
+   540.0
+  ],
+  [
+   649.0,
+   645.0
+  ],
+  [
+   650.0,
+   630.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   160.0,
+   650.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   130.0,
+   120.0
+  ],
+  [
+   600.0,
+   60.0
+  ],
+  [
+   540.0,
+   22.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:07+00:00",
+ "seconds": 36.5,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   600.7,
+   237.5
+  ],
+  [
+   317.6,
+   186.1
+  ],
+  [
+   946.2,
+   373.6
+  ],
+  [
+   1083.5,
+   543.2
+  ],
+  [
+   649.7,
+   560.7
+  ],
+  [
+   645.3,
+   645.7
+  ],
+  [
+   650.8,
+   630.6
+  ],
+  [
+   358.8,
+   618.1
+  ],
+  [
+   296.1,
+   559.9
+  ],
+  [
+   165.7,
+   665.0
+  ],
+  [
+   114.7,
+   560.1
+  ],
+  [
+   181.7,
+   288.5
+  ],
+  [
+   124.3,
+   126.4
+  ],
+  [
+   554.2,
+   52.2
+  ],
+  [
+   541.3,
+   21.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  510,
+  23
+ ],
+ "steps": [
+  {
+   "observation": "Central sharp area shows a person's shirt and a white rail; no clear Search button yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1963,
+   "out_tok": 63
+  },
+  {
+   "observation": "Central sharp area shows a Watch LIVE button, not Search; peripheral layout unclear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 130,
+   "belief_present": 60,
+   "fx": 600.7,
+   "fy": 237.5,
+   "in_tok": 2015,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows a small rooftop scene; no Search label visible here, left edge dark.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 317.6,
+   "fy": 186.1,
+   "in_tok": 2057,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on video controls at right; no Search label visible nearby, periphery shows thumbnails.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 946.2,
+   "fy": 373.6,
+   "in_tok": 2097,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on bottom-right thumbnail with LIVE badge; no Search label visible, unexplored areas remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 1083.5,
+   "fy": 543.2,
+   "in_tok": 2140,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on bottom thumbnail; orange-outlined button at bottom looks like it may be Search.",
+   "decision": "fixate",
+   "x": 649,
+   "y": 645,
+   "belief_present": 60,
+   "fx": 649.7,
+   "fy": 560.7,
+   "in_tok": 2189,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange-outlined button at bottom reads 'fun with this', not clearly Search; checking it closely.",
+   "decision": "fixate",
+   "x": 650,
+   "y": 630,
+   "belief_present": 35,
+   "fx": 645.3,
+   "fy": 645.7,
+   "in_tok": 2234,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange-outlined bottom button reads 'fun with this', not Search; other areas unexplored on left and bottom.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 650.8,
+   "fy": 630.6,
+   "in_tok": 2278,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on bottom-left cupcake card; left area and bottom-left unexplored, no Search label seen yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 358.8,
+   "fy": 618.1,
+   "in_tok": 2326,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-left cupcake card checked; no Search label seen. Left and bottom edge unexplored.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 296.1,
+   "fy": 559.9,
+   "in_tok": 2374,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom-left edge; left sidebar area partially unexplored, no Search label seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 165.7,
+   "fy": 665.0,
+   "in_tok": 2418,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sidebar names visible; no Search label seen yet near left edge; check top-left sidebar area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 114.7,
+   "fy": 560.1,
+   "in_tok": 2463,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left sidebar top area partially visible; no Search label seen yet, check top-left region.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 181.7,
+   "fy": 288.5,
+   "in_tok": 2505,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at top-left sidebar; red-circled area shows For You, Following, LIVE, no Search label seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 124.3,
+   "fy": 126.4,
+   "in_tok": 2543,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top center; a search field at top is visible but its label is blurred, needs closer check.",
+   "decision": "fixate",
+   "x": 540,
+   "y": 22,
+   "belief_present": 60,
+   "fx": 554.2,
+   "fy": 52.2,
+   "in_tok": 2591,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze at top search bar; the Search field label is visible in the red circle near top center.",
+   "decision": "found",
+   "x": 510,
+   "y": 23,
+   "belief_present": 85,
+   "fx": 541.3,
+   "fy": 21.6,
+   "in_tok": 2631,
+   "out_tok": 60
+  }
+ ]
+}

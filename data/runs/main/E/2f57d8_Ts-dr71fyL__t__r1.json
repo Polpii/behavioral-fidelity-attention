@@ -1,0 +1,773 @@
+{
+ "agent": "E",
+ "task_id": "2f57d8_Ts-dr71fyL",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   600.0
+  ],
+  [
+   260.0,
+   600.0
+  ],
+  [
+   360.0,
+   600.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   230.0,
+   612.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   370.0,
+   612.0
+  ],
+  [
+   375.0,
+   614.0
+  ],
+  [
+   340.0,
+   618.0
+  ],
+  [
+   390.0,
+   620.0
+  ],
+  [
+   384.0,
+   650.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   120.0,
+   600.0
+  ],
+  [
+   200.0,
+   150.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   60.0,
+   470.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   340.0,
+   280.0
+  ],
+  [
+   376.0,
+   286.0
+  ],
+  [
+   330.0,
+   520.0
+  ],
+  [
+   60.0,
+   620.0
+  ],
+  [
+   60.0,
+   610.0
+  ],
+  [
+   270.0,
+   600.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   240.0,
+   600.0
+  ],
+  [
+   60.0,
+   603.0
+  ],
+  [
+   180.0,
+   600.0
+  ],
+  [
+   160.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   270.0,
+   605.0
+  ],
+  [
+   240.0,
+   600.0
+  ],
+  [
+   200.0,
+   612.0
+  ],
+  [
+   150.0,
+   598.0
+  ],
+  [
+   110.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:30:15+00:00",
+ "seconds": 57.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   213.5,
+   569.9
+  ],
+  [
+   251.1,
+   594.8
+  ],
+  [
+   351.9,
+   605.3
+  ],
+  [
+   298.6,
+   613.6
+  ],
+  [
+   232.5,
+   607.3
+  ],
+  [
+   302.1,
+   622.9
+  ],
+  [
+   367.1,
+   602.5
+  ],
+  [
+   378.7,
+   612.6
+  ],
+  [
+   342.1,
+   614.1
+  ],
+  [
+   385.0,
+   627.3
+  ],
+  [
+   386.0,
+   653.0
+  ],
+  [
+   207.4,
+   612.9
+  ],
+  [
+   113.6,
+   618.4
+  ],
+  [
+   193.5,
+   161.1
+  ],
+  [
+   209.1,
+   55.5
+  ],
+  [
+   65.4,
+   282.9
+  ],
+  [
+   82.8,
+   445.9
+  ],
+  [
+   218.6,
+   470.1
+  ],
+  [
+   376.2,
+   286.8
+  ],
+  [
+   376.0,
+   286.0
+  ],
+  [
+   325.7,
+   492.8
+  ],
+  [
+   26.3,
+   586.3
+  ],
+  [
+   57.5,
+   619.3
+  ],
+  [
+   286.8,
+   622.7
+  ],
+  [
+   125.9,
+   601.4
+  ],
+  [
+   196.4,
+   597.6
+  ],
+  [
+   200.3,
+   600.0
+  ],
+  [
+   290.8,
+   594.2
+  ],
+  [
+   236.9,
+   599.9
+  ],
+  [
+   72.4,
+   604.5
+  ],
+  [
+   176.9,
+   595.8
+  ],
+  [
+   160.2,
+   601.0
+  ],
+  [
+   286.1,
+   601.5
+  ],
+  [
+   272.2,
+   603.4
+  ],
+  [
+   237.3,
+   604.8
+  ],
+  [
+   202.2,
+   605.9
+  ],
+  [
+   149.0,
+   592.3
+  ],
+  [
+   107.2,
+   597.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  107,
+  596
+ ],
+ "steps": [
+  {
+   "observation": "Central red timer button visible; no readable Learn More text in periphery.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1318,
+   "out_tok": 56
+  },
+  {
+   "observation": "Bottom area shows Yahoo Search ad with arrow button; text unreadable in periphery",
+   "decision": "fixate",
+   "x": 260,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 213.5,
+   "fy": 569.9,
+   "in_tok": 1363,
+   "out_tok": 70
+  },
+  {
+   "observation": "Yahoo Search ad visible near bottom; no Learn More text readable yet, check lower-right ad area",
+   "decision": "fixate",
+   "x": 360,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 251.1,
+   "fy": 594.8,
+   "in_tok": 1404,
+   "out_tok": 71
+  },
+  {
+   "observation": "Cancel button and ad close area visible; no Learn More text readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 351.9,
+   "fy": 605.3,
+   "in_tok": 1449,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current gaze on ad area; Learn More text not readable yet; check ad lower-left region near arrow button",
+   "decision": "fixate",
+   "x": 230,
+   "y": 612,
+   "belief_present": 45,
+   "fx": 298.6,
+   "fy": 613.6,
+   "in_tok": 1483,
+   "out_tok": 73
+  },
+  {
+   "observation": "Ad banner near bottom has small text; Learn More may be in its lower-right corner, unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 232.5,
+   "fy": 607.3,
+   "in_tok": 1527,
+   "out_tok": 67
+  },
+  {
+   "observation": "Ad banner near bottom has small text; lower-right corner of ad unchecked, Learn More possibly there.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 612,
+   "belief_present": 45,
+   "fx": 302.1,
+   "fy": 622.9,
+   "in_tok": 1570,
+   "out_tok": 75
+  },
+  {
+   "observation": "Ad banner lower-right corner near 'Tax-Attorneys' URL unchecked; Learn More possibly there.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 614,
+   "belief_present": 45,
+   "fx": 367.1,
+   "fy": 602.5,
+   "in_tok": 1616,
+   "out_tok": 74
+  },
+  {
+   "observation": "Ad banner text remains unreadable; Learn More may be in ad's lower corner near URL.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 618,
+   "belief_present": 45,
+   "fx": 378.7,
+   "fy": 612.6,
+   "in_tok": 1666,
+   "out_tok": 65
+  },
+  {
+   "observation": "Ad banner lower-right corner still unreadable; Learn More may be near URL.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 342.1,
+   "fy": 614.1,
+   "in_tok": 1707,
+   "out_tok": 61
+  },
+  {
+   "observation": "Ad banner lower corner still unreadable; Learn More not yet seen; Yahoo ad text small",
+   "decision": "fixate",
+   "x": 384,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 385.0,
+   "fy": 627.3,
+   "in_tok": 1744,
+   "out_tok": 68
+  },
+  {
+   "observation": "Ad banner lower corner still unreadable; Learn More not seen yet, cannot confirm",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 386.0,
+   "fy": 653.0,
+   "in_tok": 1788,
+   "out_tok": 65
+  },
+  {
+   "observation": "Ad banner text still unreadable; Learn More not seen in ad corners yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 207.4,
+   "fy": 612.9,
+   "in_tok": 1829,
+   "out_tok": 65
+  },
+  {
+   "observation": "Ad banner text still unreadable; Learn More not seen; check top area of screen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 113.6,
+   "fy": 618.4,
+   "in_tok": 1865,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on dark central area; ad at bottom already checked many times; top region unchecked",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 193.5,
+   "fy": 161.1,
+   "in_tok": 1902,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top area around gaze is dark and empty; ad at bottom checked many times without Learn More.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 209.1,
+   "fy": 55.5,
+   "in_tok": 1940,
+   "out_tok": 69
+  },
+  {
+   "observation": "Ad banner corners checked repeatedly without Learn More; left and middle regions still unchecked",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 65.4,
+   "fy": 282.9,
+   "in_tok": 1980,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left-middle area inspected; dark empty region, ad corners checked repeatedly without Learn More",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 82.8,
+   "fy": 445.9,
+   "in_tok": 2021,
+   "out_tok": 66
+  },
+  {
+   "observation": "Central and left areas checked; ad corners repeatedly unreadable; upper-right region unchecked",
+   "decision": "fixate",
+   "x": 340,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 218.6,
+   "fy": 470.1,
+   "in_tok": 2063,
+   "out_tok": 66
+  },
+  {
+   "observation": "Upper-right region unchecked; ad corners checked repeatedly without Learn More text seen.",
+   "decision": "fixate",
+   "x": 376,
+   "y": 286,
+   "belief_present": 35,
+   "fx": 376.2,
+   "fy": 286.8,
+   "in_tok": 2105,
+   "out_tok": 65
+  },
+  {
+   "observation": "Upper-right region checked; no Learn More seen; ad corners repeatedly unreadable, lower-left and right edges remain.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 376.0,
+   "fy": 286.0,
+   "in_tok": 2146,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze on empty right-middle area; ad corners checked repeatedly, no Learn More seen; lower-left edge unchecked",
+   "decision": "fixate",
+   "x": 60,
+   "y": 620,
+   "belief_present": 30,
+   "fx": 325.7,
+   "fy": 492.8,
+   "in_tok": 2198,
+   "out_tok": 83
+  },
+  {
+   "observation": "Ad banner corners checked repeatedly; lower-left edge near ad arrow unchecked, Learn More not seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 610,
+   "belief_present": 35,
+   "fx": 26.3,
+   "fy": 586.3,
+   "in_tok": 2252,
+   "out_tok": 79
+  },
+  {
+   "observation": "Ad banner corners checked repeatedly; Learn More still not seen; ad body center unchecked",
+   "decision": "fixate",
+   "x": 270,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 57.5,
+   "fy": 619.3,
+   "in_tok": 2302,
+   "out_tok": 66
+  },
+  {
+   "observation": "Ad banner text still unreadable; ad body center near Affordable Tax Attorneys unchecked",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 286.8,
+   "fy": 622.7,
+   "in_tok": 2344,
+   "out_tok": 72
+  },
+  {
+   "observation": "Ad banner text still unreadable; remaining unchecked areas are ad body center and right edge; no Learn More seen after many fixations.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 125.9,
+   "fy": 601.4,
+   "in_tok": 2387,
+   "out_tok": 78
+  },
+  {
+   "observation": "Ad banner text remains unreadable; many corners checked; ad body center near Affordable Tax Attorneys unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 196.4,
+   "fy": 597.6,
+   "in_tok": 2441,
+   "out_tok": 75
+  },
+  {
+   "observation": "Ad banner text still unreadable at bottom; many regions checked, Learn More not seen; ad body center unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 200.3,
+   "fy": 600.0,
+   "in_tok": 2492,
+   "out_tok": 73
+  },
+  {
+   "observation": "Ad banner text still unreadable; many regions checked, Learn More not seen; ad body center near Affordable Tax Attorneys remains unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 290.8,
+   "fy": 594.2,
+   "in_tok": 2541,
+   "out_tok": 84
+  },
+  {
+   "observation": "Ad banner text still unreadable; ad body center near Affordable Tax Attorneys unchecked, many corners checked",
+   "decision": "fixate",
+   "x": 60,
+   "y": 603,
+   "belief_present": 35,
+   "fx": 236.9,
+   "fy": 599.9,
+   "in_tok": 2601,
+   "out_tok": 78
+  },
+  {
+   "observation": "Ad banner text still unreadable; many corners checked, ad body center unchecked near Affordable Tax Attorneys",
+   "decision": "fixate",
+   "x": 180,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 72.4,
+   "fy": 604.5,
+   "in_tok": 2650,
+   "out_tok": 73
+  },
+  {
+   "observation": "Ad banner text still unreadable at bottom; many regions checked, Learn More not seen",
+   "decision": "fixate",
+   "x": 160,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 176.9,
+   "fy": 595.8,
+   "in_tok": 2699,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; ad body and top-left text still unreadable; Learn More not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 160.2,
+   "fy": 601.0,
+   "in_tok": 2738,
+   "out_tok": 65
+  },
+  {
+   "observation": "Ad banner text still unreadable; many corners checked, Learn More not seen; try ad body center left",
+   "decision": "fixate",
+   "x": 270,
+   "y": 605,
+   "belief_present": 35,
+   "fx": 286.1,
+   "fy": 601.5,
+   "in_tok": 2779,
+   "out_tok": 71
+  },
+  {
+   "observation": "Ad banner text still unreadable; many corners checked, ad body center-left unchecked near title",
+   "decision": "fixate",
+   "x": 240,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 272.2,
+   "fy": 603.4,
+   "in_tok": 2821,
+   "out_tok": 64
+  },
+  {
+   "observation": "Ad banner text still unreadable; many corners checked, title area near Affordable Tax Attorneys unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 612,
+   "belief_present": 35,
+   "fx": 237.3,
+   "fy": 604.8,
+   "in_tok": 2861,
+   "out_tok": 72
+  },
+  {
+   "observation": "Ad banner text still unreadable at bottom; many corners checked, Learn More not seen; title area unchecked",
+   "decision": "fixate",
+   "x": 150,
+   "y": 598,
+   "belief_present": 35,
+   "fx": 202.2,
+   "fy": 605.9,
+   "in_tok": 2909,
+   "out_tok": 70
+  },
+  {
+   "observation": "Ad banner text still unreadable; many corners checked, title area near Affordable Tax Attorneys unchecked.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 149.0,
+   "fy": 592.3,
+   "in_tok": 2955,
+   "out_tok": 72
+  },
+  {
+   "observation": "Ad banner text still unreadable after many fixations; Learn More not seen anywhere, many regions checked",
+   "decision": "absent",
+   "x": 107,
+   "y": 596,
+   "belief_present": 15,
+   "fx": 107.2,
+   "fy": 597.0,
+   "in_tok": 3003,
+   "out_tok": 72
+  }
+ ]
+}

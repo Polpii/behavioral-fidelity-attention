@@ -1,0 +1,914 @@
+{
+ "agent": "D",
+ "task_id": "02622b_de5Xiu1CK1",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:56:18+00:00",
+ "seconds": 257.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1040.0,
+   470.0
+  ],
+  [
+   1130.0,
+   500.0
+  ],
+  [
+   1150.0,
+   680.0
+  ],
+  [
+   1000.0,
+   790.0
+  ],
+  [
+   620.0,
+   120.0
+  ],
+  [
+   1200.0,
+   420.0
+  ],
+  [
+   1250.0,
+   40.0
+  ],
+  [
+   1380.0,
+   35.0
+  ],
+  [
+   1130.0,
+   35.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   400.0,
+   700.0
+  ],
+  [
+   300.0,
+   850.0
+  ],
+  [
+   600.0,
+   820.0
+  ],
+  [
+   820.0,
+   860.0
+  ],
+  [
+   1100.0,
+   850.0
+  ],
+  [
+   1300.0,
+   780.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   100.0,
+   780.0
+  ],
+  [
+   450.0,
+   860.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   1100.0,
+   700.0
+  ],
+  [
+   1200.0,
+   600.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1200.0,
+   220.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   100.0,
+   40.0
+  ],
+  [
+   200.0,
+   35.0
+  ],
+  [
+   160.0,
+   600.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   100.0,
+   780.0
+  ],
+  [
+   600.0,
+   870.0
+  ],
+  [
+   900.0,
+   860.0
+  ],
+  [
+   1100.0,
+   640.0
+  ],
+  [
+   500.0,
+   560.0
+  ],
+  [
+   220.0,
+   700.0
+  ],
+  [
+   100.0,
+   560.0
+  ],
+  [
+   180.0,
+   620.0
+  ],
+  [
+   150.0,
+   760.0
+  ],
+  [
+   260.0,
+   850.0
+  ],
+  [
+   560.0,
+   700.0
+  ],
+  [
+   1300.0,
+   120.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   240.0,
+   590.0
+  ],
+  [
+   260.0,
+   720.0
+  ],
+  [
+   60.0,
+   870.0
+  ],
+  [
+   130.0,
+   40.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   160.0,
+   35.0
+  ],
+  [
+   150.0,
+   50.0
+  ],
+  [
+   120.0,
+   32.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   200.0,
+   35.0
+  ],
+  [
+   1100.0,
+   560.0
+  ],
+  [
+   1200.0,
+   700.0
+  ],
+  [
+   1300.0,
+   700.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1300,
+  700
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view; center shows dark blobs, no readable text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2558,
+   "out_tok": 60
+  },
+  {
+   "observation": "Dark blurred face-like image; no readable text near gaze; peripheral layout unclear.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 2607,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on a movie list item; nearby text is blurred, no Templates label visible yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2648,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on movie poster list; text beside posters is blurred, no Templates label visible.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1040.0,
+   "fy": 470.0,
+   "in_tok": 2689,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows movie list items; no Templates label readable yet, lower area unexplored.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 680,
+   "belief_present": 50,
+   "fx": 1130.0,
+   "fy": 500.0,
+   "in_tok": 2729,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze near 'Watch trailers' button; lower-left area and top-left unexplored, no Templates label readable.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 790,
+   "belief_present": 35,
+   "fx": 1150.0,
+   "fy": 680.0,
+   "in_tok": 2768,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze in empty black area lower right; no readable text here, unexplored regions remain left and top",
+   "decision": "fixate",
+   "x": 620,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 790.0,
+   "in_tok": 2817,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on face image top; right panel and lower-left unexplored, no Templates label seen yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 620.0,
+   "fy": 120.0,
+   "in_tok": 2857,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows movie list; Templates label not readable; left-bottom and top-right unexplored.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 420.0,
+   "in_tok": 2900,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top navigation has Watchlist; top-left and top-right text blurred, lower-left unexplored.",
+   "decision": "fixate",
+   "x": 1380,
+   "y": 35,
+   "belief_present": 35,
+   "fx": 1250.0,
+   "fy": 40.0,
+   "in_tok": 2942,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top nav near Sign In is blurred; Templates label not readable yet, top-left unexplored.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 35,
+   "belief_present": 50,
+   "fx": 1380.0,
+   "fy": 35.0,
+   "in_tok": 2986,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top nav checked; Templates label not seen. Unexplored: left-bottom and mid-left areas remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1130.0,
+   "fy": 35.0,
+   "in_tok": 3029,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-left area blurred; a dark thumbnail and play button, no Templates label readable.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 700.0,
+   "in_tok": 3075,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-left and bottom-center areas still unchecked; no Templates label readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 850,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 700.0,
+   "in_tok": 3115,
+   "out_tok": 63
+  },
+  {
+   "observation": "Lower-center thumbnails blurred; unexplored bottom-right and bottom-center regions remain, no Templates label readable.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 850.0,
+   "in_tok": 3154,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom-center thumbnails blurred; bottom-right area unexplored, no Templates label readable yet.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 820.0,
+   "in_tok": 3206,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right thumbnails visible but blurred; no Templates label readable; bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 850,
+   "belief_present": 45,
+   "fx": 820.0,
+   "fy": 860.0,
+   "in_tok": 3252,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-right area still unexplored; right side near gaze is empty black, no label readable.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 850.0,
+   "in_tok": 3299,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze in empty black lower-right; Templates label not seen; unexplored areas remain, mainly left-middle.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1300.0,
+   "fy": 780.0,
+   "in_tok": 3339,
+   "out_tok": 72
+  },
+  {
+   "observation": "Left-middle area near poster still unexplored; target text not yet seen anywhere.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 420.0,
+   "in_tok": 3387,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at left poster; left-middle explored, no Templates label readable; remaining unexplored area is mid-left below banner.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 600.0,
+   "in_tok": 3424,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Featured today heading; no Templates label visible; bottom-left and lower-middle remain unexplored.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 780.0,
+   "in_tok": 3475,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Featured row thumbnails; Templates label not seen; remaining unexplored area is bottom-center and right-bottom edge.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 450.0,
+   "fy": 860.0,
+   "in_tok": 3523,
+   "out_tok": 80
+  },
+  {
+   "observation": "Lower-right thumbnails and bottom edge remain unchecked; no Templates label seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 780.0,
+   "in_tok": 3579,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many areas checked; no Templates label seen; remaining unexplored mid-right and lower-middle areas",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 700.0,
+   "in_tok": 3623,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows empty black area near Watch trailers; Templates label not readable; many areas checked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 600.0,
+   "in_tok": 3668,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on right panel near poster; many areas checked, no Templates label readable yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 220,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 3710,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many areas checked; no Templates label seen; top-left region still unexplored near search bar.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 1200.0,
+   "fy": 220.0,
+   "in_tok": 3749,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top search bar; top-left area blurred, unexplored region near logo remains.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 3788,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at logo area top-left; menu region blurred, Templates label not readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 35,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 40.0,
+   "in_tok": 3827,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at menu area near top-left; Menu label readable but no Templates label seen yet.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 35.0,
+   "in_tok": 3866,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at left poster; Templates label not readable; mid-left below banner unexplored, most areas checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 160.0,
+   "fy": 600.0,
+   "in_tok": 3906,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many areas checked; mid-left below banner and lower-left remain; no Templates label seen yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 3951,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Featured heading; thumbnails below blurred; no Templates label seen after many fixations.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 870,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 780.0,
+   "in_tok": 3993,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many areas checked; bottom-center thumbnails and right-bottom edge still blurred; no Templates label seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 870.0,
+   "in_tok": 4037,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many areas checked; bottom-right thumbnails still blurred; Templates label not seen anywhere yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 860.0,
+   "in_tok": 4085,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at Browse trailers area; many regions checked, no Templates label readable; try unexplored mid-left below banner.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 640.0,
+   "in_tok": 4132,
+   "out_tok": 74
+  },
+  {
+   "observation": "Many regions checked; no Templates label seen; mid-left area below banner unexplored, try there.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 500.0,
+   "fy": 560.0,
+   "in_tok": 4182,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze in lower-left blurred area; no Templates label readable; mid-left below banner still unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 220.0,
+   "fy": 700.0,
+   "in_tok": 4223,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many regions checked; no Templates label seen; mid-left below banner remains, try fixating there next.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 100.0,
+   "fy": 560.0,
+   "in_tok": 4268,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many areas checked; no Templates label seen; trying unexplored region below banner left-middle.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 760,
+   "belief_present": 25,
+   "fx": 180.0,
+   "fy": 620.0,
+   "in_tok": 4310,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at featured heading; lower-left thumbnails blurred; many regions checked, no Templates label seen.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 850,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 760.0,
+   "in_tok": 4350,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at Featured thumbnails; lower-middle and bottom-right still blurred, no Templates label readable.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 260.0,
+   "fy": 850.0,
+   "in_tok": 4397,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many regions checked; no Templates label seen; trying unexplored area near top-right nav and middle-right.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 120,
+   "belief_present": 25,
+   "fx": 560.0,
+   "fy": 700.0,
+   "in_tok": 4445,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-right empty area; no Templates label visible; many regions checked, top-left nav partly unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 25,
+   "fx": 1300.0,
+   "fy": 120.0,
+   "in_tok": 4490,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many regions checked; Templates label not seen; try the unexplored mid-left area below banner near Jupiter's Legacy poster.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 590,
+   "belief_present": 25,
+   "fx": 700.0,
+   "fy": 120.0,
+   "in_tok": 4538,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze on Jupiter's Legacy banner area; mid-left below banner still unseen, no Templates label readable.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 720,
+   "belief_present": 35,
+   "fx": 240.0,
+   "fy": 590.0,
+   "in_tok": 4591,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at Featured heading area; bottom-left thumbnails blurred, no Templates label readable; try unexplored bottom-left corner.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 870,
+   "belief_present": 35,
+   "fx": 260.0,
+   "fy": 720.0,
+   "in_tok": 4641,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze at bottom-left thumbnail edge; Templates text not readable, many areas checked, try nav area near Menu.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 40,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 870.0,
+   "in_tok": 4698,
+   "out_tok": 75
+  },
+  {
+   "observation": "Menu dropdown region near top-left still unclear; Templates label may be hidden in menu.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 130.0,
+   "fy": 40.0,
+   "in_tok": 4749,
+   "out_tok": 64
+  },
+  {
+   "observation": "Menu dropdown region near top-left still unclear; Templates may be in menu; fixating Menu area again.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 35,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 60.0,
+   "in_tok": 4789,
+   "out_tok": 69
+  },
+  {
+   "observation": "Menu dropdown near top-left still unclear; Templates may be in menu; checking menu items.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 50,
+   "belief_present": 45,
+   "fx": 160.0,
+   "fy": 35.0,
+   "in_tok": 4834,
+   "out_tok": 65
+  },
+  {
+   "observation": "Menu dropdown still blurred near top-left; Templates may be hidden in menu, checking again.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 32,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 50.0,
+   "in_tok": 4875,
+   "out_tok": 66
+  },
+  {
+   "observation": "Menu dropdown still blurred; Templates may be in menu, but needs a different spot to check.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 32.0,
+   "in_tok": 4917,
+   "out_tok": 65
+  },
+  {
+   "observation": "Menu dropdown still blurred; many regions checked, Templates may be under the Menu dropdown.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 35,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 4958,
+   "out_tok": 67
+  },
+  {
+   "observation": "Menu dropdown still blurred after many fixations; target may be elsewhere unexplored, such as mid-right area.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 35.0,
+   "in_tok": 5001,
+   "out_tok": 73
+  },
+  {
+   "observation": "Many regions checked; Templates label not seen; mid-right area near Browse trailers still unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 1100.0,
+   "fy": 560.0,
+   "in_tok": 5050,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; Templates label still not seen; try mid-right area near Browse trailers.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 1200.0,
+   "fy": 700.0,
+   "in_tok": 5094,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze in empty black mid-right area; no Templates label readable after many fixations.",
+   "decision": "absent",
+   "x": 1300,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 1300.0,
+   "fy": 700.0,
+   "in_tok": 5135,
+   "out_tok": 61
+  }
+ ]
+}

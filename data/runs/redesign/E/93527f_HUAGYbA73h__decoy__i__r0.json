@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "93527f_HUAGYbA73h__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de66b5",
+  "patience": 15,
+  "speed": -0.15,
+  "hasty": 0.153,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   360.0
+  ],
+  [
+   300.0,
+   385.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:46+00:00",
+ "seconds": 5.9,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   301.4,
+   298.3
+  ],
+  [
+   302.8,
+   371.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Center is empty dark; blurred blue clusters left and right, orange patch upper right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 360,
+   "belief_present": 30,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1973,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows menu buttons left; Lookup-like button at bottom of left stack, unclear text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 385,
+   "belief_present": 45,
+   "fx": 301.4,
+   "fy": 298.3,
+   "in_tok": 2024,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on left button stack; Lookup button appears under gaze, text reads Lookup-like",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 85,
+   "fx": 302.8,
+   "fy": 371.7,
+   "in_tok": 2067,
+   "out_tok": 63
+  }
+ ]
+}

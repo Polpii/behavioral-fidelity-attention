@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f34813",
+  "patience": 28,
+  "speed": 0.152,
+  "hasty": 0.013,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   200.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   100.0,
+   830.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:16:33+00:00",
+ "seconds": 13.1,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   215.2,
+   201.2
+  ],
+  [
+   731.2,
+   104.5
+  ],
+  [
+   334.9,
+   625.5
+  ],
+  [
+   159.6,
+   785.9
+  ],
+  [
+   96.4,
+   827.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  68,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Blurred scene with people in center; target is a small dark-blue pill-shaped button with white text, not yet seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1886,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred scene with a certificate photo near gaze; target is a small blue-ish chevron button, not seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 215.2,
+   "fy": 201.2,
+   "in_tok": 1946,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze near top-right photo; no target-like chevron button visible yet in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 731.2,
+   "fy": 104.5,
+   "in_tok": 1994,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Today text area; target 'How Do I?' not seen yet, check lower-left and right regions.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 334.9,
+   "fy": 625.5,
+   "in_tok": 2032,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower-left blue menu area visible but text blurred; target not yet confirmed there.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 830,
+   "belief_present": 55,
+   "fx": 159.6,
+   "fy": 785.9,
+   "in_tok": 2077,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-outlined 'How Do I?' button sits inside the sharp gaze circle, lower-left.",
+   "decision": "found",
+   "x": 68,
+   "y": 871,
+   "belief_present": 95,
+   "fx": 96.4,
+   "fy": 827.7,
+   "in_tok": 2115,
+   "out_tok": 256
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "agent": "C",
+ "task_id": "61a9f0_btCOPqqP-i",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:31:50+00:00",
+ "seconds": 35.0,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   300.0,
+   90.0
+  ],
+  [
+   180.0,
+   260.0
+  ],
+  [
+   180.0,
+   340.0
+  ],
+  [
+   198.0,
+   473.0
+  ],
+  [
+   198.0,
+   515.0
+  ],
+  [
+   40.0,
+   492.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  40,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Blurred financial-style list with green and red bars; no clear Opacity label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1800,
+   "out_tok": 68
+  },
+  {
+   "observation": "Toolbar with icons visible; no Opacity label seen near gaze; panel on left may contain opacity slider.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 90.0,
+   "in_tok": 1852,
+   "out_tok": 71
+  },
+  {
+   "observation": "Color picker panel on left; opacity slider likely near its bottom, not yet clear",
+   "decision": "fixate",
+   "x": 180,
+   "y": 340,
+   "belief_present": 45,
+   "fx": 180.0,
+   "fy": 260.0,
+   "in_tok": 1899,
+   "out_tok": 66
+  },
+  {
+   "observation": "Color picker panel; slider near bottom at left may be opacity control, unclear",
+   "decision": "fixate",
+   "x": 198,
+   "y": 473,
+   "belief_present": 50,
+   "fx": 180.0,
+   "fy": 340.0,
+   "in_tok": 1936,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze on slider in color panel; label near it unclear, not yet confirmed Opacity.",
+   "decision": "fixate",
+   "x": 198,
+   "y": 515,
+   "belief_present": 45,
+   "fx": 198.0,
+   "fy": 473.0,
+   "in_tok": 1971,
+   "out_tok": 66
+  },
+  {
+   "observation": "Faint gray label near left end of lower slider, around x=40, y=492, unconfirmed.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 492,
+   "belief_present": 60,
+   "fx": 198.0,
+   "fy": 515.0,
+   "in_tok": 2013,
+   "out_tok": 179
+  },
+  {
+   "observation": "Current gaze lands on Opacity label area; text appears to read Opacity, matching target.",
+   "decision": "found",
+   "x": 40,
+   "y": 492,
+   "belief_present": 92,
+   "fx": 40.0,
+   "fy": 492.0,
+   "in_tok": 2054,
+   "out_tok": 66
+  }
+ ]
+}

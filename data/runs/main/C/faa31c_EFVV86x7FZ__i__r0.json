@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "faa31c_EFVV86x7FZ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:29+00:00",
+ "seconds": 7.0,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   1050.0,
+   170.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1062,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows diagram and orange panel; no clear target yet, gaze at diagram.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 170,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1849,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at input field; target-like X and cursor visible near 5 field, but need confirm.",
+   "decision": "found",
+   "x": 1062,
+   "y": 176,
+   "belief_present": 80,
+   "fx": 1050.0,
+   "fy": 170.0,
+   "in_tok": 1906,
+   "out_tok": 68
+  }
+ ]
+}

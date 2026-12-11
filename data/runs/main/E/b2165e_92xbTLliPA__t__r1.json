@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   150.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   150.0,
+   250.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   380.0,
+   90.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1040.0,
+   300.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   100.0,
+   620.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   1100.0,
+   120.0
+  ],
+  [
+   1140.0,
+   104.0
+  ],
+  [
+   1140.0,
+   104.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:23:07+00:00",
+ "seconds": 42.1,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   314.6,
+   103.9
+  ],
+  [
+   243.5,
+   430.2
+  ],
+  [
+   165.2,
+   243.3
+  ],
+  [
+   714.9,
+   86.2
+  ],
+  [
+   355.9,
+   89.5
+  ],
+  [
+   145.9,
+   321.2
+  ],
+  [
+   1163.2,
+   359.8
+  ],
+  [
+   1022.0,
+   516.8
+  ],
+  [
+   1044.2,
+   278.1
+  ],
+  [
+   1007.7,
+   667.0
+  ],
+  [
+   616.3,
+   566.2
+  ],
+  [
+   165.4,
+   489.8
+  ],
+  [
+   118.9,
+   596.3
+  ],
+  [
+   320.6,
+   629.7
+  ],
+  [
+   1028.3,
+   261.7
+  ],
+  [
+   1083.4,
+   132.2
+  ],
+  [
+   1141.5,
+   110.4
+  ],
+  [
+   1140.1,
+   103.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1141,
+  110
+ ],
+ "steps": [
+  {
+   "observation": "Blurred central scene with a white cross-shaped window; no readable text in view yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1965,
+   "out_tok": 61
+  },
+  {
+   "observation": "Text fragments near top-left read 'during a a' and 'sets'; no 'Information' visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 314.6,
+   "fy": 103.9,
+   "in_tok": 2015,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows a door-like panel at left; no readable Information label here.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 243.5,
+   "fy": 430.2,
+   "in_tok": 2059,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current sharp area shows a door panel and text fragment 'find her'; no Information label visible.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 165.2,
+   "fy": 243.3,
+   "in_tok": 2093,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp area shows 'Heist' title text; no Information label yet, rest blurred.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 714.9,
+   "fy": 86.2,
+   "in_tok": 2133,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp area shows scrollbar near top-left; title 'Heist' seen; no Information label yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 355.9,
+   "fy": 89.5,
+   "in_tok": 2172,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp area shows door panel; no Information label; much of screen unexplored at right and bottom.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 145.9,
+   "fy": 321.2,
+   "in_tok": 2216,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right edge is blurred dark area; no readable label near gaze; unexplored bottom-right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 55,
+   "fx": 1163.2,
+   "fy": 359.8,
+   "in_tok": 2258,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows a grey chair at bottom-right; no Information label readable yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1022.0,
+   "fy": 516.8,
+   "in_tok": 2300,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current sharp area shows shelves and papers at right; no Information label visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1044.2,
+   "fy": 278.1,
+   "in_tok": 2339,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom-right area near gaze shows a grey chair and blurred bottom edge; no Information label seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1007.7,
+   "fy": 667.0,
+   "in_tok": 2376,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze at playback controls; no Information label visible; unexplored areas remain at bottom-left and top-right.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 616.3,
+   "fy": 566.2,
+   "in_tok": 2423,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp area shows a door panel; no Information label; bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 165.4,
+   "fy": 489.8,
+   "in_tok": 2470,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom-left corner shows blurred door panel; no Information label visible yet; unexplored areas remain top-right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 118.9,
+   "fy": 596.3,
+   "in_tok": 2507,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-left and most areas checked; no Information label seen yet; top-right unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 320.6,
+   "fy": 629.7,
+   "in_tok": 2555,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right-side shelves seen; top-right corner region unexplored, no Information label yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1028.3,
+   "fy": 261.7,
+   "in_tok": 2596,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top-right; red info icon nearby at top-right corner, likely the Information button.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 104,
+   "belief_present": 70,
+   "fx": 1083.4,
+   "fy": 132.2,
+   "in_tok": 2635,
+   "out_tok": 65
+  },
+  {
+   "observation": "Red info icon at top-right inside circle looks like the Information button; checking it closely.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 104,
+   "belief_present": 70,
+   "fx": 1141.5,
+   "fy": 110.4,
+   "in_tok": 2676,
+   "out_tok": 67
+  },
+  {
+   "observation": "Red info icon at top-right inside circle looks like the Information button; it is sharp now.",
+   "decision": "found",
+   "x": 1141,
+   "y": 110,
+   "belief_present": 85,
+   "fx": 1140.1,
+   "fy": 103.4,
+   "in_tok": 2714,
+   "out_tok": 61
+  }
+ ]
+}

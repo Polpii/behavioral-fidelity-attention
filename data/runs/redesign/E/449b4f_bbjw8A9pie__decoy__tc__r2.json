@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "449b4f_bbjw8A9pie__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   120.0,
+   200.0
+  ],
+  [
+   230.0,
+   105.0
+  ],
+  [
+   300.0,
+   270.0
+  ],
+  [
+   284.0,
+   225.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:23+00:00",
+ "seconds": 7.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   102.0,
+   205.8
+  ],
+  [
+   224.9,
+   105.2
+  ],
+  [
+   284.5,
+   278.1
+  ],
+  [
+   285.3,
+   223.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  285,
+  220
+ ],
+ "steps": [
+  {
+   "observation": "Central blurred grid of tiles with icons; text unreadable in periphery; target not yet identified.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1344,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left column items read Trains by no., Station status; no Seat map seen yet nearby.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 105,
+   "belief_present": 40,
+   "fx": 102.0,
+   "fy": 205.8,
+   "in_tok": 1399,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-right area shows Search tiles; no Seat map readable yet; unexplored lower and right regions remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 270,
+   "belief_present": 55,
+   "fx": 224.9,
+   "fy": 105.2,
+   "in_tok": 1437,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze near Local & Metro; Seat map label seen at right, row above, still unclear.",
+   "decision": "fixate",
+   "x": 284,
+   "y": 225,
+   "belief_present": 60,
+   "fx": 284.5,
+   "fy": 278.1,
+   "in_tok": 1483,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze near Seat map label; text appears to read Seat map at right row, looks like target.",
+   "decision": "found",
+   "x": 285,
+   "y": 220,
+   "belief_present": 85,
+   "fx": 285.3,
+   "fy": 223.3,
+   "in_tok": 1523,
+   "out_tok": 61
+  }
+ ]
+}

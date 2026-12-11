@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "5e2ff9_kwwRbupiXD__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   276.0,
+   480.0
+  ],
+  [
+   365.0,
+   510.0
+  ],
+  [
+   200.0,
+   260.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   50.0,
+   226.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:52+00:00",
+ "seconds": 16.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.7,
+   124.9
+  ],
+  [
+   210.2,
+   214.4
+  ],
+  [
+   220.5,
+   62.2
+  ],
+  [
+   276.1,
+   305.0
+  ],
+  [
+   267.9,
+   492.1
+  ],
+  [
+   361.6,
+   501.7
+  ],
+  [
+   221.2,
+   232.0
+  ],
+  [
+   85.7,
+   399.7
+  ],
+  [
+   114.6,
+   186.4
+  ],
+  [
+   55.6,
+   237.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  46,
+  226
+ ],
+ "steps": [
+  {
+   "observation": "Center area is plain light grey; mostly blurred textured blobs at top and bottom edges.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze near top shows partial text 'cation' and 'ok' blurred; target 'Age' not yet seen.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 206.7,
+   "fy": 124.9,
+   "in_tok": 1375,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows plain grey band; text 'cation' seen earlier but no 'Age' yet; check upper area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 210.2,
+   "fy": 214.4,
+   "in_tok": 1423,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at top; sees partial text 'book' nearby but no 'Age' yet; large unexplored areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 220.5,
+   "fy": 62.2,
+   "in_tok": 1472,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows plain light grey area; no Age label visible; lower and middle regions unexplored.",
+   "decision": "fixate",
+   "x": 276,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 276.1,
+   "fy": 305.0,
+   "in_tok": 1521,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange highlighted element at right edge near gaze; possibly a grey-background button, needs checking",
+   "decision": "fixate",
+   "x": 365,
+   "y": 510,
+   "belief_present": 40,
+   "fx": 267.9,
+   "fy": 492.1,
+   "in_tok": 1564,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on orange highlighted element at right; surrounding area plain, no Age label readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 361.6,
+   "fy": 501.7,
+   "in_tok": 1605,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows blank grey area; no Age label readable; unexplored regions remain on left and lower middle.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 221.2,
+   "fy": 232.0,
+   "in_tok": 1648,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at left-middle; plain grey area, no Age label visible; left side unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 85.7,
+   "fy": 399.7,
+   "in_tok": 1694,
+   "out_tok": 69
+  },
+  {
+   "observation": "Age label visible just below BASIC, near left edge; checking it closely.",
+   "decision": "fixate",
+   "x": 50,
+   "y": 226,
+   "belief_present": 80,
+   "fx": 114.6,
+   "fy": 186.4,
+   "in_tok": 1734,
+   "out_tok": 192
+  },
+  {
+   "observation": "Gaze is on the Age label region; 'Age' and 'May 09 2017' are visible under BASIC, matching the target.",
+   "decision": "found",
+   "x": 46,
+   "y": 226,
+   "belief_present": 95,
+   "fx": 55.6,
+   "fy": 237.2,
+   "in_tok": 1767,
+   "out_tok": 78
+  }
+ ]
+}

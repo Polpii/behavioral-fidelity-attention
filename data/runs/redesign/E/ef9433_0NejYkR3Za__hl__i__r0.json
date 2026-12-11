@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "578bc6",
+  "patience": 26,
+  "speed": 0.279,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   470.0,
+   330.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   200.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:23+00:00",
+ "seconds": 13.0,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   474.5,
+   341.9
+  ],
+  [
+   291.5,
+   311.2
+  ],
+  [
+   193.8,
+   323.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  193,
+  323
+ ],
+ "steps": [
+  {
+   "observation": "Center is dark red; an orange face-like patch sits left of gaze, possibly target face.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 2051,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp face with eyes and red-speckled forehead under gaze, looks like target's face area; verifying Dexter logo nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 70,
+   "fx": 474.5,
+   "fy": 341.9,
+   "in_tok": 2103,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze shows teal background left of face; Dexter logo partly visible at left edge of banner.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 80,
+   "fx": 291.5,
+   "fy": 311.2,
+   "in_tok": 2157,
+   "out_tok": 66
+  },
+  {
+   "observation": "Dexter logo sharp inside red circle at left of the highlighted banner, matches target.",
+   "decision": "found",
+   "x": 193,
+   "y": 323,
+   "belief_present": 95,
+   "fx": 193.8,
+   "fy": 323.1,
+   "in_tok": 2199,
+   "out_tok": 61
+  }
+ ]
+}

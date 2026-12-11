@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   720.0,
+   260.0
+  ],
+  [
+   1000.0,
+   240.0
+  ],
+  [
+   870.0,
+   265.0
+  ],
+  [
+   1190.0,
+   265.0
+  ],
+  [
+   620.0,
+   265.0
+  ],
+  [
+   480.0,
+   260.0
+  ],
+  [
+   240.0,
+   265.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:21+00:00",
+ "seconds": 22.9,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   699.2,
+   240.1
+  ],
+  [
+   1004.5,
+   288.0
+  ],
+  [
+   864.0,
+   249.1
+  ],
+  [
+   1137.9,
+   332.8
+  ],
+  [
+   616.2,
+   223.0
+  ],
+  [
+   488.3,
+   238.0
+  ],
+  [
+   238.4,
+   285.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  238,
+  285
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral layout; center shows a dark image block, no readable text yet.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2635,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on yellow button in top nav; text not readable yet; other nav items peripheral.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 699.2,
+   "fy": 240.1,
+   "in_tok": 2685,
+   "out_tok": 65
+  },
+  {
+   "observation": "Teal nav button under gaze shows text 'COVID' partially; need to check neighbors for 'Coronavirus 2021'.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 265,
+   "belief_present": 45,
+   "fx": 1004.5,
+   "fy": 288.0,
+   "in_tok": 2726,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows Parenthood button; not the target. Other nav items peripheral, need checking.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 265,
+   "belief_present": 60,
+   "fx": 864.0,
+   "fy": 249.1,
+   "in_tok": 2779,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Women's button; text partly hidden. Left nav item blurred; need to check left buttons for Coronavirus 2021.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 265,
+   "belief_present": 55,
+   "fx": 1137.9,
+   "fy": 332.8,
+   "in_tok": 2822,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Nutrition button; left nav item blurred and unreadable; need to check left side.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 616.2,
+   "fy": 223.0,
+   "in_tok": 2876,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left nav button is blurred and unreadable; need to check it for Coronavirus 2021.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 265,
+   "belief_present": 55,
+   "fx": 488.3,
+   "fy": 238.0,
+   "in_tok": 2917,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Coronavirus button; text reads 'CORONAVIRUS 202' partly cut off, matches target.",
+   "decision": "found",
+   "x": 238,
+   "y": 285,
+   "belief_present": 92,
+   "fx": 238.4,
+   "fy": 285.2,
+   "in_tok": 2957,
+   "out_tok": 72
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "agent": "D",
+ "task_id": "9984d9_3S2qCp63DE",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:42:54+00:00",
+ "seconds": 28.3,
+ "W": 854,
+ "H": 667,
+ "fixations": [
+  [
+   427.0,
+   333.5
+  ],
+  [
+   427.0,
+   230.0
+  ],
+  [
+   427.0,
+   130.0
+  ],
+  [
+   330.0,
+   100.0
+  ],
+  [
+   600.0,
+   520.0
+  ],
+  [
+   250.0,
+   560.0
+  ],
+  [
+   430.0,
+   600.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   620.0,
+   150.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   150.0,
+   470.0
+  ],
+  [
+   60.0,
+   250.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   330.0,
+   590.0
+  ],
+  [
+   470.0,
+   480.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  470,
+  480
+ ],
+ "steps": [
+  {
+   "observation": "Blue panel with text 'cess diagnostic' and 'ics app.'; target text not visible yet nearby.",
+   "decision": "fixate",
+   "x": 427,
+   "y": 230,
+   "belief_present": 55,
+   "fx": 427.0,
+   "fy": 333.5,
+   "in_tok": 1584,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view shows a white box with small text 'about your apps?' and blurred surroundings; target not yet readable.",
+   "decision": "fixate",
+   "x": 427,
+   "y": 130,
+   "belief_present": 60,
+   "fx": 427.0,
+   "fy": 230.0,
+   "in_tok": 1644,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Private Commit header and blurred tabs; target label not readable yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 100,
+   "belief_present": 55,
+   "fx": 427.0,
+   "fy": 130.0,
+   "in_tok": 1689,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows tabs and header row; no readable 'Exodus 20:3-17' label yet; lower area unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 100.0,
+   "in_tok": 1726,
+   "out_tok": 74
+  },
+  {
+   "observation": "Lower-right area is blank white; no readable target nearby, lower-left unexplored.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 520.0,
+   "in_tok": 1776,
+   "out_tok": 62
+  },
+  {
+   "observation": "Lower-left area under gaze is blank white; no readable target nearby yet.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 250.0,
+   "fy": 560.0,
+   "in_tok": 1814,
+   "out_tok": 59
+  },
+  {
+   "observation": "Lower-center area under gaze shows blank white and a grey bar; target not readable yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 430.0,
+   "fy": 600.0,
+   "in_tok": 1849,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows only blurred blue panel; left side and upper-left unexplored, target not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 300.0,
+   "in_tok": 1888,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows table header and Packaged row; target not readable. Upper-left and right side unexplored.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 150,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1933,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on CPU Time column; blurred periphery; unexplored areas remain on left and far right.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 620.0,
+   "fy": 150.0,
+   "in_tok": 1977,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right side of blue panel visible; unexplored areas remain on far left and bottom-right edge.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 300.0,
+   "in_tok": 2020,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on empty left area; upper-left and far-left regions remain unexplored, nothing readable here.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 470.0,
+   "in_tok": 2061,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on empty left area; left-upper region near tabs still unclear, no target readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 250.0,
+   "in_tok": 2105,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on empty left area; most regions explored, no readable Exodus label seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 2146,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on bottom status bar area; blank white regions explored; target label not readable yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 330.0,
+   "fy": 590.0,
+   "in_tok": 2185,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on empty white area; most regions explored, no Exodus label seen yet.",
+   "decision": "absent",
+   "x": 470,
+   "y": 480,
+   "belief_present": 15,
+   "fx": 470.0,
+   "fy": 480.0,
+   "in_tok": 2224,
+   "out_tok": 60
+  }
+ ]
+}

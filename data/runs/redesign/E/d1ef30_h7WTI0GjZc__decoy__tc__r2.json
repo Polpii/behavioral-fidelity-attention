@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "d1ef30_h7WTI0GjZc__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   160.0,
+   362.0
+  ],
+  [
+   120.0,
+   358.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:38+00:00",
+ "seconds": 4.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   162.2,
+   358.0
+  ],
+  [
+   114.1,
+   357.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  114,
+  357
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on orange-highlighted field near '212' text, partially blurred; text '(212) 555-1212' possibly here.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 362,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze near orange field; partially visible '-1212' text, likely target; verifying left side text.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 358,
+   "belief_present": 70,
+   "fx": 162.2,
+   "fy": 358.0,
+   "in_tok": 1391,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on phone field; partial '555-1212' visible, text seems to match target, verifying left side.",
+   "decision": "found",
+   "x": 114,
+   "y": 357,
+   "belief_present": 85,
+   "fx": 114.1,
+   "fy": 357.7,
+   "in_tok": 1432,
+   "out_tok": 65
+  }
+ ]
+}

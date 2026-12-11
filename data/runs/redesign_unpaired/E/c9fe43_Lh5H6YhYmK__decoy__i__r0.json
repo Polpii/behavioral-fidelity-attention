@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "c9fe43_Lh5H6YhYmK__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   520.0,
+   200.0
+  ],
+  [
+   180.0,
+   80.0
+  ],
+  [
+   120.0,
+   185.0
+  ],
+  [
+   120.0,
+   230.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   110.0,
+   355.0
+  ],
+  [
+   100.0,
+   430.0
+  ],
+  [
+   95.0,
+   505.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:17+00:00",
+ "seconds": 17.8,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   521.6,
+   206.9
+  ],
+  [
+   193.2,
+   133.2
+  ],
+  [
+   113.9,
+   165.3
+  ],
+  [
+   121.5,
+   224.7
+  ],
+  [
+   146.8,
+   304.2
+  ],
+  [
+   105.7,
+   357.4
+  ],
+  [
+   105.6,
+   431.4
+  ],
+  [
+   105.3,
+   504.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  96,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; a dropdown-like element with text 'ope' nearby, peripheral blur elsewhere.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1847,
+   "out_tok": 72
+  },
+  {
+   "observation": "Central dropdown shows 'Shift' and checkbox 'Tap to unlock'; no Blender.exe text seen yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 80,
+   "belief_present": 15,
+   "fx": 521.6,
+   "fy": 206.9,
+   "in_tok": 1908,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze at top-left; lock icon and 'Lock pre' text visible, file list shows 'gemini.exe' below, no Blender.exe yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 185,
+   "belief_present": 50,
+   "fx": 193.2,
+   "fy": 133.2,
+   "in_tok": 1961,
+   "out_tok": 85
+  },
+  {
+   "observation": "File list shows Zbrush entries; no Blender.exe seen yet, lower list area unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 113.9,
+   "fy": 165.3,
+   "in_tok": 2022,
+   "out_tok": 68
+  },
+  {
+   "observation": "File list visible; current gaze shows Zbrush entries, Blender.exe not yet seen; lower list unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 121.5,
+   "fy": 224.7,
+   "in_tok": 2065,
+   "out_tok": 74
+  },
+  {
+   "observation": "File list visible; lower entries like Photoshop and Inter unexplored, Blender not seen yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 355,
+   "belief_present": 40,
+   "fx": 146.8,
+   "fy": 304.2,
+   "in_tok": 2114,
+   "out_tok": 67
+  },
+  {
+   "observation": "File list visible; lower entries like Photoshop read, Blender not seen; bottom entries still unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 105.7,
+   "fy": 357.4,
+   "in_tok": 2157,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower file list visible; Blender.exe appears at bottom of list, partly obscured by blur.",
+   "decision": "fixate",
+   "x": 95,
+   "y": 505,
+   "belief_present": 70,
+   "fx": 105.6,
+   "fy": 431.4,
+   "in_tok": 2202,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blender.exe text visible at bottom of file list, matching target, near current gaze.",
+   "decision": "found",
+   "x": 96,
+   "y": 506,
+   "belief_present": 90,
+   "fx": 105.3,
+   "fy": 504.5,
+   "in_tok": 2244,
+   "out_tok": 59
+  }
+ ]
+}

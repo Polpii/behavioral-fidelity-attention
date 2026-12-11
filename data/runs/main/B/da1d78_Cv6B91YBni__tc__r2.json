@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "da1d78_Cv6B91YBni",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:51:03+00:00",
+ "seconds": 6.0,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   330.0,
+   490.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  330,
+  490
+ ],
+ "steps": [
+  {
+   "observation": "Central mascot image in blurred card; no clear Continue button seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 490,
+   "belief_present": 55,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1313,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze lands on grey Continue button, label partly visible; target appears here.",
+   "decision": "found",
+   "x": 330,
+   "y": 490,
+   "belief_present": 90,
+   "fx": 330.0,
+   "fy": 490.0,
+   "in_tok": 1313,
+   "out_tok": 62
+  }
+ ]
+}

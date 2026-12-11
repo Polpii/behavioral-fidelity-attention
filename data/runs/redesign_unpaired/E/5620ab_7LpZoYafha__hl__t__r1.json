@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_7LpZoYafha__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "8f7885",
+  "patience": 35,
+  "speed": 0.025,
+  "hasty": 0.12,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   150.0,
+   300.0
+  ],
+  [
+   150.0,
+   425.0
+  ],
+  [
+   130.0,
+   490.0
+  ],
+  [
+   135.0,
+   491.0
+  ],
+  [
+   150.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:04+00:00",
+ "seconds": 8.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   147.5,
+   313.9
+  ],
+  [
+   133.6,
+   422.3
+  ],
+  [
+   135.3,
+   481.2
+  ],
+  [
+   134.0,
+   492.9
+  ],
+  [
+   149.2,
+   491.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  133,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on centre text reading 'seen WiFi networks'; list of items around, target not yet seen.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1335,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on WiFi Saver text; other list items blurred, target not seen yet",
+   "decision": "fixate",
+   "x": 150,
+   "y": 425,
+   "belief_present": 45,
+   "fx": 147.5,
+   "fy": 313.9,
+   "in_tok": 1392,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on 'Hotspot Accounts' row; 'Popwifi Connect' text visible at bottom, partially blurred",
+   "decision": "fixate",
+   "x": 130,
+   "y": 490,
+   "belief_present": 70,
+   "fx": 133.6,
+   "fy": 422.3,
+   "in_tok": 1429,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on Hotspot row; Popwifi Connect text partly visible at bottom, looks like target",
+   "decision": "fixate",
+   "x": 135,
+   "y": 491,
+   "belief_present": 80,
+   "fx": 135.3,
+   "fy": 481.2,
+   "in_tok": 1482,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows 'Popwifi Connect' row partly legible; text looks like the target label.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 492,
+   "belief_present": 85,
+   "fx": 134.0,
+   "fy": 492.9,
+   "in_tok": 1526,
+   "out_tok": 66
+  },
+  {
+   "observation": "Popwifi Connect row is at gaze, text partly legible and matches target label",
+   "decision": "found",
+   "x": 133,
+   "y": 492,
+   "belief_present": 88,
+   "fx": 149.2,
+   "fy": 491.9,
+   "in_tok": 1568,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "0bdd56_b1aPacorot__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   300.0
+  ],
+  [
+   210.0,
+   228.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:03+00:00",
+ "seconds": 5.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   210.7,
+   291.1
+  ],
+  [
+   202.9,
+   236.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  210,
+  228
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows 'Nursing' and 'Pumping' labels; Measurements not seen yet, check nearby below.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1328,
+   "out_tok": 75
+  },
+  {
+   "observation": "Measurements label sits in orange-highlighted band above gaze point, blurred but readable as Measurements.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 228,
+   "belief_present": 85,
+   "fx": 210.7,
+   "fy": 291.1,
+   "in_tok": 1392,
+   "out_tok": 68
+  },
+  {
+   "observation": "Measurements label is sharp under gaze in orange band; matches target text.",
+   "decision": "found",
+   "x": 210,
+   "y": 228,
+   "belief_present": 95,
+   "fx": 202.9,
+   "fy": 236.4,
+   "in_tok": 1436,
+   "out_tok": 55
+  }
+ ]
+}

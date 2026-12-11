@@ -1,0 +1,220 @@
+{
+ "agent": "C",
+ "task_id": "5baa74_FObWKywEcL",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:39:19+00:00",
+ "seconds": 60.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1240.0,
+   42.0
+  ],
+  [
+   1080.0,
+   115.0
+  ],
+  [
+   1000.0,
+   115.0
+  ],
+  [
+   800.0,
+   115.0
+  ],
+  [
+   718.0,
+   45.0
+  ],
+  [
+   560.0,
+   40.0
+  ],
+  [
+   360.0,
+   115.0
+  ],
+  [
+   240.0,
+   115.0
+  ],
+  [
+   160.0,
+   115.0
+  ],
+  [
+   1200.0,
+   240.0
+  ],
+  [
+   1120.0,
+   325.0
+  ],
+  [
+   1168.0,
+   465.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1168,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text around center is body copy about Manav Rachna; no Search button visible yet.",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 42,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2523,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-right shows red Apply Now button; search control not yet seen, likely in header nav bar.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 115,
+   "belief_present": 60,
+   "fx": 1240.0,
+   "fy": 42.0,
+   "in_tok": 2576,
+   "out_tok": 66
+  },
+  {
+   "observation": "Header nav shows Alumni and Portal; no Search label sharp yet nearby",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 115,
+   "belief_present": 45,
+   "fx": 1080.0,
+   "fy": 115.0,
+   "in_tok": 2618,
+   "out_tok": 67
+  },
+  {
+   "observation": "Header nav shows Examination, Alumni, Portal; no Search label seen; left nav area blurred.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 115,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 115.0,
+   "in_tok": 2656,
+   "out_tok": 68
+  },
+  {
+   "observation": "Research is sharp here, not Search; an empty input box sits top-center.",
+   "decision": "fixate",
+   "x": 718,
+   "y": 45,
+   "belief_present": 40,
+   "fx": 800.0,
+   "fy": 115.0,
+   "in_tok": 2700,
+   "out_tok": 175
+  },
+  {
+   "observation": "Empty input box at top-center appears sharp; no Search label visible; left nav area still unchecked.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 718.0,
+   "fy": 45.0,
+   "in_tok": 2733,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows top-left logo area blank; search icon not seen yet; left nav blurred.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 115,
+   "belief_present": 60,
+   "fx": 560.0,
+   "fy": 40.0,
+   "in_tok": 2775,
+   "out_tok": 66
+  },
+  {
+   "observation": "Institutions nav item sharp here; no Search label. Left nav area and top-left still unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 115,
+   "belief_present": 40,
+   "fx": 360.0,
+   "fy": 115.0,
+   "in_tok": 2817,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on About nav item; Home and nav left area sharp, no Search label seen yet",
+   "decision": "fixate",
+   "x": 160,
+   "y": 115,
+   "belief_present": 45,
+   "fx": 240.0,
+   "fy": 115.0,
+   "in_tok": 2859,
+   "out_tok": 63
+  },
+  {
+   "observation": "Home nav item sharp; no Search label seen; top-right and nav checked except blurred right edge area",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 160.0,
+   "fy": 115.0,
+   "in_tok": 2898,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right sidebar has a blurred 'Search Courses' header; target Search label not yet sharp there.",
+   "decision": "fixate",
+   "x": 1120,
+   "y": 325,
+   "belief_present": 60,
+   "fx": 1200.0,
+   "fy": 240.0,
+   "in_tok": 2941,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sidebar Search Courses header sharp; a blurred Search button sits below dropdowns at y~465, not yet verified.",
+   "decision": "fixate",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 70,
+   "fx": 1120.0,
+   "fy": 325.0,
+   "in_tok": 2985,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on sidebar Search button, label reads Search in sharp view",
+   "decision": "found",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 95,
+   "fx": 1168.0,
+   "fy": 465.0,
+   "in_tok": 3037,
+   "out_tok": 56
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   850.0,
+   420.0
+  ],
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   600.0,
+   560.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   200.0,
+   575.0
+  ],
+  [
+   240.0,
+   590.0
+  ],
+  [
+   268.0,
+   597.0
+  ],
+  [
+   255.0,
+   597.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   180.0,
+   600.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   150.0,
+   603.0
+  ],
+  [
+   130.0,
+   605.0
+  ],
+  [
+   118.0,
+   602.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   92.0,
+   605.0
+  ],
+  [
+   84.0,
+   600.0
+  ],
+  [
+   80.0,
+   600.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   195.0,
+   612.0
+  ],
+  [
+   225.0,
+   598.0
+  ],
+  [
+   240.0,
+   606.0
+  ],
+  [
+   268.0,
+   600.0
+  ],
+  [
+   290.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:51:56+00:00",
+ "seconds": 68.3,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   355.7,
+   201.7
+  ],
+  [
+   852.6,
+   425.8
+  ],
+  [
+   986.2,
+   171.9
+  ],
+  [
+   565.8,
+   533.5
+  ],
+  [
+   303.4,
+   594.6
+  ],
+  [
+   206.3,
+   554.6
+  ],
+  [
+   242.8,
+   580.3
+  ],
+  [
+   269.0,
+   589.4
+  ],
+  [
+   254.3,
+   597.0
+  ],
+  [
+   201.5,
+   599.7
+  ],
+  [
+   180.7,
+   600.7
+  ],
+  [
+   156.4,
+   599.8
+  ],
+  [
+   148.6,
+   603.1
+  ],
+  [
+   133.6,
+   605.4
+  ],
+  [
+   116.2,
+   600.1
+  ],
+  [
+   101.8,
+   600.5
+  ],
+  [
+   93.0,
+   605.9
+  ],
+  [
+   85.0,
+   600.3
+  ],
+  [
+   79.6,
+   600.2
+  ],
+  [
+   158.4,
+   608.1
+  ],
+  [
+   151.2,
+   600.2
+  ],
+  [
+   194.1,
+   605.0
+  ],
+  [
+   223.5,
+   597.4
+  ],
+  [
+   239.0,
+   606.6
+  ],
+  [
+   268.9,
+   603.4
+  ],
+  [
+   287.8,
+   601.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a dark car near road; periphery shows colorful blurred texture, no obvious text banner.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1964,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on green bridge structure; no orange INSTARAM banner visible in periphery yet.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 355.7,
+   "fy": 201.7,
+   "in_tok": 2021,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on striped crosswalk at right; no orange INSTARAM banner visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 852.6,
+   "fy": 425.8,
+   "in_tok": 2063,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on road at top right; no orange INSTARAM banner visible in periphery.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 986.2,
+   "fy": 171.9,
+   "in_tok": 2103,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on road center; no orange INSTARAM banner visible yet, unexplored areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 565.8,
+   "fy": 533.5,
+   "in_tok": 2141,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange banner with partial text lies left of the gaze point; needs closer reading.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 575,
+   "belief_present": 55,
+   "fx": 303.4,
+   "fy": 594.6,
+   "in_tok": 2184,
+   "out_tok": 299
+  },
+  {
+   "observation": "Current gaze shows orange banner with partial text near lower left; likely INSTARAM label; verifying.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 590,
+   "belief_present": 60,
+   "fx": 206.3,
+   "fy": 554.6,
+   "in_tok": 2220,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange banner at lower left shows STARAM text; the INSTARAM label appears to be there, partially covered.",
+   "decision": "fixate",
+   "x": 268,
+   "y": 597,
+   "belief_present": 70,
+   "fx": 242.8,
+   "fy": 580.3,
+   "in_tok": 2264,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange banner at lower left reads STARAM, partially covered by blue bar; target may be this one",
+   "decision": "fixate",
+   "x": 255,
+   "y": 597,
+   "belief_present": 70,
+   "fx": 269.0,
+   "fy": 589.4,
+   "in_tok": 2310,
+   "out_tok": 65
+  },
+  {
+   "observation": "Banner at lower left reads STARAM with blue bar overlapping; need closer look at the letters.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 254.3,
+   "fy": 597.0,
+   "in_tok": 2351,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange banner at lower left shows STARAM with first letters covered by blue bar; need closer look",
+   "decision": "fixate",
+   "x": 180,
+   "y": 600,
+   "belief_present": 70,
+   "fx": 201.5,
+   "fy": 599.7,
+   "in_tok": 2393,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange banner at lower left reads STARAM with blue bar overlapping; still unclear whether INSTARAM.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 180.7,
+   "fy": 600.7,
+   "in_tok": 2434,
+   "out_tok": 72
+  },
+  {
+   "observation": "Banner at lower left still reads STARAM with blue bar overlapping; need a closer look at first letters.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 603,
+   "belief_present": 70,
+   "fx": 156.4,
+   "fy": 599.8,
+   "in_tok": 2482,
+   "out_tok": 68
+  },
+  {
+   "observation": "Banner at lower left still reads STARAM; first letters near gaze unclear, need closer look.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 605,
+   "belief_present": 70,
+   "fx": 148.6,
+   "fy": 603.1,
+   "in_tok": 2526,
+   "out_tok": 65
+  },
+  {
+   "observation": "Banner at lower left still ambiguous; first letters near gaze unclear, need to check INSTARAM start",
+   "decision": "fixate",
+   "x": 118,
+   "y": 602,
+   "belief_present": 70,
+   "fx": 133.6,
+   "fy": 605.4,
+   "in_tok": 2567,
+   "out_tok": 74
+  },
+  {
+   "observation": "Banner at lower left still ambiguous; first letters hidden by blue bar, need closer look at start",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 70,
+   "fx": 116.2,
+   "fy": 600.1,
+   "in_tok": 2612,
+   "out_tok": 66
+  },
+  {
+   "observation": "Banner at lower left still ambiguous; first letters hidden by blue bar, need closer look at start",
+   "decision": "fixate",
+   "x": 92,
+   "y": 605,
+   "belief_present": 60,
+   "fx": 101.8,
+   "fy": 600.5,
+   "in_tok": 2654,
+   "out_tok": 66
+  },
+  {
+   "observation": "Banner at lower left still ambiguous; first letters hidden by blue bar near gaze.",
+   "decision": "fixate",
+   "x": 84,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 93.0,
+   "fy": 605.9,
+   "in_tok": 2696,
+   "out_tok": 64
+  },
+  {
+   "observation": "Banner at lower left still ambiguous; blue bar covers its first letters; need to check start.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 85.0,
+   "fy": 600.3,
+   "in_tok": 2736,
+   "out_tok": 64
+  },
+  {
+   "observation": "Banner at lower left still ambiguous; blue bar covers its first letters, text unreadable.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 79.6,
+   "fy": 600.2,
+   "in_tok": 2776,
+   "out_tok": 65
+  },
+  {
+   "observation": "Banner at lower left still ambiguous; blue bar covers first letters, need a closer look.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 158.4,
+   "fy": 608.1,
+   "in_tok": 2817,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange banner at lower left still partly covered by blue RAM bar; text ambiguous, need to check its start further right.",
+   "decision": "fixate",
+   "x": 195,
+   "y": 612,
+   "belief_present": 60,
+   "fx": 151.2,
+   "fy": 600.2,
+   "in_tok": 2857,
+   "out_tok": 72
+  },
+  {
+   "observation": "Orange banner lower left still ambiguous; blue bar covers letters, need to check right side.",
+   "decision": "fixate",
+   "x": 225,
+   "y": 598,
+   "belief_present": 55,
+   "fx": 194.1,
+   "fy": 605.0,
+   "in_tok": 2905,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange banner lower left still ambiguous; need to check its right end near the 9.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 606,
+   "belief_present": 60,
+   "fx": 223.5,
+   "fy": 597.4,
+   "in_tok": 2945,
+   "out_tok": 60
+  },
+  {
+   "observation": "Banner at lower left still ambiguous; blue dots cover letters, need clearer check of its center.",
+   "decision": "fixate",
+   "x": 268,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 239.0,
+   "fy": 606.6,
+   "in_tok": 2981,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange banner lower left keeps showing STARAM with blue dots covering its start; still unclear.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 268.9,
+   "fy": 603.4,
+   "in_tok": 3023,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange banner lower left reads STARAM, matching target's orange style; first letter obscured.",
+   "decision": "found",
+   "x": 200,
+   "y": 600,
+   "belief_present": 80,
+   "fx": 287.8,
+   "fy": 601.9,
+   "in_tok": 3065,
+   "out_tok": 436
+  }
+ ]
+}

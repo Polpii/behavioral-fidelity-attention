@@ -1,0 +1,52 @@
+{
+ "agent": "C",
+ "task_id": "1b307f_DS48IkUFDC",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:19:53+00:00",
+ "seconds": 28.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   277.0,
+   220.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  277,
+  220
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings screen; a Calibrate-like button visible near top right of gain row.",
+   "decision": "fixate",
+   "x": 277,
+   "y": 220,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1220,
+   "out_tok": 62
+  },
+  {
+   "observation": "Calibrate button sits in sharp view under the gaze point, matching target text.",
+   "decision": "found",
+   "x": 277,
+   "y": 220,
+   "belief_present": 92,
+   "fx": 277.0,
+   "fy": 220.0,
+   "in_tok": 1271,
+   "out_tok": 62
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "2511d9_8rTBgzRIVi",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:16:41+00:00",
+ "seconds": 20.4,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   900.0,
+   180.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1140.0,
+   310.0
+  ],
+  [
+   1200.0,
+   330.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1200,
+  325
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; sharp circle shows a red and white structure, not a text label.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 2461,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp view shows a building with red roof and a BUENA sign; no Disney label here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 330.0,
+   "in_tok": 2511,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows dark hours menu options; no Disney California Adventure label here.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 250.0,
+   "in_tok": 2550,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp view shows Visual Passports link and Children dropdown; no Disney California Adventure label here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 180.0,
+   "in_tok": 2587,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows Tickets & Packages tab; not the Disney California Adventure label.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 2632,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp view shows Disney logo sign with lamp post, partially legible; not yet clear text.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 310,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2673,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sign at gaze shows Disney CALIFORNIA lettering partially; need closer look at text.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 330,
+   "belief_present": 70,
+   "fx": 1140.0,
+   "fy": 310.0,
+   "in_tok": 2716,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sign at gaze shows Disney CALIFORNIA ADVENTURE lettering, matching target; confirming centre.",
+   "decision": "found",
+   "x": 1200,
+   "y": 325,
+   "belief_present": 92,
+   "fx": 1200.0,
+   "fy": 330.0,
+   "in_tok": 2760,
+   "out_tok": 74
+  }
+ ]
+}

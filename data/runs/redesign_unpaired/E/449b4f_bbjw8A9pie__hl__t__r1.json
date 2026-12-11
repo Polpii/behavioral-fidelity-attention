@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "449b4f_bbjw8A9pie__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f34813",
+  "patience": 28,
+  "speed": 0.152,
+  "hasty": 0.013,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   330.0
+  ],
+  [
+   110.0,
+   200.0
+  ],
+  [
+   60.0,
+   500.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   100.0,
+   260.0
+  ],
+  [
+   60.0,
+   330.0
+  ],
+  [
+   120.0,
+   110.0
+  ],
+  [
+   240.0,
+   160.0
+  ],
+  [
+   290.0,
+   216.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:45+00:00",
+ "seconds": 15.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   278.8,
+   325.2
+  ],
+  [
+   85.2,
+   206.3
+  ],
+  [
+   64.8,
+   509.5
+  ],
+  [
+   213.2,
+   596.8
+  ],
+  [
+   156.3,
+   249.0
+  ],
+  [
+   76.1,
+   314.3
+  ],
+  [
+   136.5,
+   131.2
+  ],
+  [
+   244.5,
+   151.3
+  ],
+  [
+   286.2,
+   214.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  290,
+  218
+ ],
+ "steps": [
+  {
+   "observation": "Central cluster of tiles with partial labels; text 'Stat...' visible at right edge, unclear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1326,
+   "out_tok": 68
+  },
+  {
+   "observation": "Central menu tiles visible; Station Alarm and Holiday packages read, no Seat map yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 278.8,
+   "fy": 325.2,
+   "in_tok": 1383,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows Trains by no., Station status, Local & Metro; no Seat map yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 85.2,
+   "fy": 206.3,
+   "in_tok": 1426,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-left shows bus booking and Uber-style tile; no Seat map text readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 64.8,
+   "fy": 509.5,
+   "in_tok": 1466,
+   "out_tok": 66
+  },
+  {
+   "observation": "Center shows a red-circled plus area near Credit Karma; no Seat map text visible yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 213.2,
+   "fy": 596.8,
+   "in_tok": 1508,
+   "out_tok": 65
+  },
+  {
+   "observation": "Visited center, right, bottom; no Seat map seen; left-middle tiles partially blurred",
+   "decision": "fixate",
+   "x": 60,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 156.3,
+   "fy": 249.0,
+   "in_tok": 1549,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left-middle tiles blurred; Offline routes and Booking date read, no Seat map seen yet; check top area.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 110,
+   "belief_present": 45,
+   "fx": 76.1,
+   "fy": 314.3,
+   "in_tok": 1590,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current view shows PNR status and Trains by no.; right-column top tiles remain unread.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 136.5,
+   "fy": 131.2,
+   "in_tok": 1638,
+   "out_tok": 229
+  },
+  {
+   "observation": "Right column third row shows a tile starting 'Seat m...', likely the target; checking it closely.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 216,
+   "belief_present": 70,
+   "fx": 244.5,
+   "fy": 151.3,
+   "in_tok": 1677,
+   "out_tok": 181
+  },
+  {
+   "observation": "Current gaze is on the Seat map tile, label visible under red circle, appears to read Seat map.",
+   "decision": "found",
+   "x": 290,
+   "y": 218,
+   "belief_present": 95,
+   "fx": 286.2,
+   "fy": 214.6,
+   "in_tok": 1718,
+   "out_tok": 64
+  }
+ ]
+}

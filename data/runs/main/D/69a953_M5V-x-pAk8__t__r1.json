@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "69a953_M5V-x-pAk8",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:28:20+00:00",
+ "seconds": 4.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   210.0
+  ],
+  [
+   206.0,
+   90.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  190,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows Argon and Barium labels; no Choose Ringtone yet, peripheral text blurred",
+   "decision": "fixate",
+   "x": 206,
+   "y": 210,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1238,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp view shows 02bd2Alarm; header text at top is blurred and unreadable.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 210.0,
+   "in_tok": 1298,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows header area near top; 'Choose Ringtone' header looks like the bold title at top-left, sharp view shows 'se Ringtone' partially.",
+   "decision": "found",
+   "x": 190,
+   "y": 72,
+   "belief_present": 85,
+   "fx": 206.0,
+   "fy": 90.0,
+   "in_tok": 1339,
+   "out_tok": 84
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "449b4f_bbjw8A9pie__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb1eec",
+  "patience": 31,
+  "speed": -0.033,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   150.0,
+   330.0
+  ],
+  [
+   139.0,
+   500.0
+  ],
+  [
+   240.0,
+   276.0
+  ],
+  [
+   230.0,
+   140.0
+  ],
+  [
+   280.0,
+   218.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:10+00:00",
+ "seconds": 8.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   139.2,
+   328.4
+  ],
+  [
+   129.8,
+   521.8
+  ],
+  [
+   252.6,
+   320.7
+  ],
+  [
+   249.3,
+   151.4
+  ],
+  [
+   291.1,
+   213.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  291,
+  218
+ ],
+ "steps": [
+  {
+   "observation": "Central blurred grid of tiles; text 'Seat map' not yet readable; peripheral tiles show Hotels, Holiday, Stat.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1330,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current view shows Booking date and nearby tiles; Seat map text not readable here.",
+   "decision": "fixate",
+   "x": 139,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 139.2,
+   "fy": 328.4,
+   "in_tok": 1401,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current fovea shows an offer banner text; no Seat map text here, need other tiles.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 276,
+   "belief_present": 60,
+   "fx": 129.8,
+   "fy": 521.8,
+   "in_tok": 1438,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Station Alarm tile; no Seat map text visible; top and lower areas unexamined.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 140,
+   "belief_present": 45,
+   "fx": 252.6,
+   "fy": 320.7,
+   "in_tok": 1476,
+   "out_tok": 73
+  },
+  {
+   "observation": "Peripheral text near y=218 looks like 'Seat map' tile; need to confirm.",
+   "decision": "fixate",
+   "x": 280,
+   "y": 218,
+   "belief_present": 70,
+   "fx": 249.3,
+   "fy": 151.4,
+   "in_tok": 1520,
+   "out_tok": 201
+  },
+  {
+   "observation": "Red circle covers Seat map tile text; text appears to read Seat map, needs confirmation.",
+   "decision": "found",
+   "x": 291,
+   "y": 218,
+   "belief_present": 92,
+   "fx": 291.1,
+   "fy": 213.9,
+   "in_tok": 1560,
+   "out_tok": 63
+  }
+ ]
+}

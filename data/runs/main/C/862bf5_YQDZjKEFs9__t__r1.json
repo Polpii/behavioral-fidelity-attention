@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "862bf5_YQDZjKEFs9",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:09+00:00",
+ "seconds": 4.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   455.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  456
+ ],
+ "steps": [
+  {
+   "observation": "Central dialog with sticker image and orange INSTALL button below text; button likely target.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 455,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1211,
+   "out_tok": 61
+  },
+  {
+   "observation": "Orange INSTALL button is centered under the dialog text, currently in gaze circle, text legible",
+   "decision": "found",
+   "x": 206,
+   "y": 456,
+   "belief_present": 95,
+   "fx": 206.0,
+   "fy": 455.0,
+   "in_tok": 1261,
+   "out_tok": 68
+  }
+ ]
+}

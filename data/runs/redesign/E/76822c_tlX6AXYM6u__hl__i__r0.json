@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   150.0
+  ],
+  [
+   300.0,
+   390.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   265.0,
+   388.0
+  ],
+  [
+   268.0,
+   322.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:41+00:00",
+ "seconds": 12.3,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   319.8,
+   167.9
+  ],
+  [
+   325.5,
+   422.0
+  ],
+  [
+   402.7,
+   304.8
+  ],
+  [
+   269.6,
+   393.9
+  ],
+  [
+   270.7,
+   328.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  270,
+  325
+ ],
+ "steps": [
+  {
+   "observation": "Center region shows horizontal gray lines; no text visible; periphery blurred with orange blob left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1593,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Off toggles and 'Daily Notification' text; target '25 minutes' not visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 390,
+   "belief_present": 50,
+   "fx": 319.8,
+   "fy": 167.9,
+   "in_tok": 1648,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows 'minutes' fields under Break labels; no '25 minutes' readable yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 325.5,
+   "fy": 422.0,
+   "in_tok": 1694,
+   "out_tok": 66
+  },
+  {
+   "observation": "Center shows gray lines; 'minutes' fields below at y\u2248388 unread, possible match.",
+   "decision": "fixate",
+   "x": 265,
+   "y": 388,
+   "belief_present": 60,
+   "fx": 402.7,
+   "fy": 304.8,
+   "in_tok": 1736,
+   "out_tok": 227
+  },
+  {
+   "observation": "Orange-highlighted field above Short Break looks like '25 minutes' but is unread; checking it.",
+   "decision": "fixate",
+   "x": 268,
+   "y": 322,
+   "belief_present": 60,
+   "fx": 269.6,
+   "fy": 393.9,
+   "in_tok": 1777,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange-highlighted field at left reads '25 minutes' in sharp view inside circle",
+   "decision": "found",
+   "x": 270,
+   "y": 325,
+   "belief_present": 90,
+   "fx": 270.7,
+   "fy": 328.0,
+   "in_tok": 1820,
+   "out_tok": 66
+  }
+ ]
+}

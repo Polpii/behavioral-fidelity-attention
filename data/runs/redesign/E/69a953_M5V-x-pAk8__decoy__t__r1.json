@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "69a953_M5V-x-pAk8__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "782607",
+  "patience": 21,
+  "speed": -0.051,
+  "hasty": 0.551,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   200.0,
+   110.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:21+00:00",
+ "seconds": 5.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   194.3,
+   204.6
+  ],
+  [
+   180.4,
+   97.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  165,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Central circle shows Argon and Barium ringtone entries; no Choose Ringtone label yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1335,
+   "out_tok": 67
+  },
+  {
+   "observation": "Ringtone list visible; current circle shows 02bd2Alarm, not Choose Ringtone; title area blurred",
+   "decision": "fixate",
+   "x": 200,
+   "y": 110,
+   "belief_present": 60,
+   "fx": 194.3,
+   "fy": 204.6,
+   "in_tok": 1391,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current circle shows Default alarm sound entry; title Choose Ringtone sits just above-left, appears to be the dialog title.",
+   "decision": "found",
+   "x": 165,
+   "y": 72,
+   "belief_present": 85,
+   "fx": 180.4,
+   "fy": 97.4,
+   "in_tok": 1440,
+   "out_tok": 74
+  }
+ ]
+}

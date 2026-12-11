@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "c9fe43_Lh5H6YhYmK",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:41+00:00",
+ "seconds": 13.3,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   175.0,
+   320.0
+  ],
+  [
+   175.0,
+   420.0
+  ],
+  [
+   100.0,
+   500.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  95,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; central dialog visible, no clear Blender.exe label in sharp region.",
+   "decision": "fixate",
+   "x": 175,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1729,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp region shows Rebelle 4.exe selected; no Blender.exe here. List continues below.",
+   "decision": "fixate",
+   "x": 175,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 175.0,
+   "fy": 320.0,
+   "in_tok": 1782,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp region shows Illustrator, FL64, Designer, CLIPStudioPaint; list bottom still unread near Blender.exe.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 500,
+   "belief_present": 70,
+   "fx": 175.0,
+   "fy": 420.0,
+   "in_tok": 1826,
+   "out_tok": 81
+  },
+  {
+   "observation": "Blender.exe appears sharp at bottom of list near current gaze point.",
+   "decision": "found",
+   "x": 95,
+   "y": 506,
+   "belief_present": 95,
+   "fx": 100.0,
+   "fy": 500.0,
+   "in_tok": 1883,
+   "out_tok": 56
+  }
+ ]
+}

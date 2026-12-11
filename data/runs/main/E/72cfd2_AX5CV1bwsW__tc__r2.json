@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "72cfd2_AX5CV1bwsW",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   330.0
+  ],
+  [
+   230.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:39:19+00:00",
+ "seconds": 7.2,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   321.3,
+   302.0
+  ],
+  [
+   236.3,
+   341.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  236,
+  330
+ ],
+ "steps": [
+  {
+   "observation": "Center shows a dark blurred panel edge and a flag/English button; no readable target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1956,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows KIDS PEDIA tile; text reads differently. Left-middle tile has faint 'appu series'-like text near x 230,y 330 but unclear.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 321.3,
+   "fy": 302.0,
+   "in_tok": 2008,
+   "out_tok": 92
+  },
+  {
+   "observation": "Current gaze shows Appu Series label clearly on left-middle tile, matches target text.",
+   "decision": "found",
+   "x": 236,
+   "y": 330,
+   "belief_present": 95,
+   "fx": 236.3,
+   "fy": 341.0,
+   "in_tok": 2076,
+   "out_tok": 61
+  }
+ ]
+}

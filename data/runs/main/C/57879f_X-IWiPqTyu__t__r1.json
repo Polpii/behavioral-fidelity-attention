@@ -1,0 +1,205 @@
+{
+ "agent": "C",
+ "task_id": "57879f_X-IWiPqTyu",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:39:32+00:00",
+ "seconds": 52.9,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   400.0,
+   700.0
+  ],
+  [
+   400.0,
+   899.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   900.0,
+   300.0
+  ],
+  [
+   960.0,
+   110.0
+  ],
+  [
+   1100.0,
+   20.0
+  ],
+  [
+   800.0,
+   40.0
+  ],
+  [
+   400.0,
+   30.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   80.0,
+   760.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  52,
+  795
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with red sidebars; central text area, no clear target text yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2229,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred page; wap.PROBLADER.com header sharp, no 'shop secure online' seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 300.0,
+   "in_tok": 2276,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp area shows body text about skating; no 'shop secure online' visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 900,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 700.0,
+   "in_tok": 2322,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows skating body text and a red arc at bottom; no target label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 899.0,
+   "in_tok": 2360,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on empty grey area at right; no text visible, target not yet seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 2398,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on empty grey right panel; target not seen, check top bar and bottom areas.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 110,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 300.0,
+   "in_tok": 2433,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp area shows domain names link and web hosting text; no shop secure online label here.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 20,
+   "belief_present": 45,
+   "fx": 960.0,
+   "fy": 110.0,
+   "in_tok": 2472,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current sharp area shows yellow top banner text about online accounts; no target label seen yet.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 20.0,
+   "in_tok": 2510,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current sharp area shows Build your Web site banner; no shop secure online label yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 30,
+   "belief_present": 40,
+   "fx": 800.0,
+   "fy": 40.0,
+   "in_tok": 2549,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on GoDaddy banner corner; text unreadable, no target seen yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 400.0,
+   "fy": 30.0,
+   "in_tok": 2586,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sidebar text blurred; left red menu area unexplored, lower page unseen near bottom.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 760,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 700.0,
+   "in_tok": 2634,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sidebar shows Shop Secure Online label in black box near gaze; confirming it.",
+   "decision": "found",
+   "x": 52,
+   "y": 795,
+   "belief_present": 95,
+   "fx": 80.0,
+   "fy": 760.0,
+   "in_tok": 2675,
+   "out_tok": 61
+  }
+ ]
+}

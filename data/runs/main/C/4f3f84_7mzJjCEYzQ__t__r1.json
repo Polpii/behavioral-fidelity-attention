@@ -1,0 +1,190 @@
+{
+ "agent": "C",
+ "task_id": "4f3f84_7mzJjCEYzQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:32+00:00",
+ "seconds": 21.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   100.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   360.0,
+   450.0
+  ],
+  [
+   360.0,
+   300.0
+  ],
+  [
+   80.0,
+   560.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   30.0,
+   450.0
+  ],
+  [
+   30.0,
+   450.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  30,
+  450
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark screen with centered message; top bar faint, no target visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1214,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred dark screen; top title bar and centered message visible, no target text seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 100.0,
+   "in_tok": 1263,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom area blurred; nothing resembling target text seen; large empty dark region remains unchecked at top-left and sides.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 600.0,
+   "in_tok": 1301,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze top-left; area appears empty dark, no target text visible in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 200.0,
+   "in_tok": 1351,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze center-right; area empty dark, no target text visible; right side unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 450,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 250.0,
+   "in_tok": 1388,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right side area around gaze is empty dark; remaining unchecked regions on right and lower-left.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 360.0,
+   "fy": 450.0,
+   "in_tok": 1426,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze right-side empty; remaining unchecked areas include lower-left and right edge.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 360.0,
+   "fy": 300.0,
+   "in_tok": 1467,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze lower-left; area appears empty dark, no target text visible yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 80.0,
+   "fy": 560.0,
+   "in_tok": 1507,
+   "out_tok": 60
+  },
+  {
+   "observation": "Most regions checked; no target text seen. Left-middle edge near current gaze still unverified.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 450,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 300.0,
+   "in_tok": 1543,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze at left edge; most regions checked, no target text seen yet.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 450,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 450.0,
+   "in_tok": 1583,
+   "out_tok": 58
+  },
+  {
+   "observation": "Most regions checked; no target text seen; mostly blurred dark screen remains.",
+   "decision": "absent",
+   "x": 30,
+   "y": 450,
+   "belief_present": 12,
+   "fx": 30.0,
+   "fy": 450.0,
+   "in_tok": 1617,
+   "out_tok": 59
+  }
+ ]
+}

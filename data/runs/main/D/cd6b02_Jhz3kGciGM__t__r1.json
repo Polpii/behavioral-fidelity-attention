@@ -1,0 +1,164 @@
+{
+ "agent": "D",
+ "task_id": "cd6b02_Jhz3kGciGM",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:23:26+00:00",
+ "seconds": 19.1,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   380.0,
+   420.0
+  ],
+  [
+   700.0,
+   150.0
+  ],
+  [
+   900.0,
+   420.0
+  ],
+  [
+   620.0,
+   180.0
+  ],
+  [
+   1000.0,
+   530.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   180.0,
+   120.0
+  ],
+  [
+   150.0,
+   560.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  160,
+  590
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows cars and colored blobs; no readable text near gaze point.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1864,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on bridge area; no readable text here, periphery shows road and cars",
+   "decision": "fixate",
+   "x": 700,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 420.0,
+   "in_tok": 1915,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on yellow-lane road top; no readable text nearby, periphery shows only blurred colors.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 150.0,
+   "in_tok": 1950,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on dark striped crosswalk; no readable text nearby, periphery shows blurred colors only.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 900.0,
+   "fy": 420.0,
+   "in_tok": 1994,
+   "out_tok": 69
+  },
+  {
+   "observation": "Four fixations so far show only road, cars, and blurred periphery; no readable target text yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 530,
+   "belief_present": 55,
+   "fx": 620.0,
+   "fy": 180.0,
+   "in_tok": 2039,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on building corner at right; no readable text nearby, periphery shows blurred colors only.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 530.0,
+   "in_tok": 2080,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right-side building corner inspected; no target text. Upper-left and bottom-left areas remain unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2122,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at upper-left bridge sign; text nearby unreadable; bottom-left area still unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 180.0,
+   "fy": 120.0,
+   "in_tok": 2167,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-left; the INSTARAM logo sits here, text partly readable, looks like target",
+   "decision": "found",
+   "x": 160,
+   "y": 590,
+   "belief_present": 85,
+   "fx": 150.0,
+   "fy": 560.0,
+   "in_tok": 2213,
+   "out_tok": 66
+  }
+ ]
+}

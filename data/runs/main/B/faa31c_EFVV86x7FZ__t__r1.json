@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "faa31c_EFVV86x7FZ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:18+00:00",
+ "seconds": 12.4,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   1040.0,
+   170.0
+  ],
+  [
+   975.0,
+   177.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  976,
+  177
+ ],
+ "steps": [
+  {
+   "observation": "Blurred diagram with dielectric label; sidebar on left; no clear digit 5 visible yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 170,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1762,
+   "out_tok": 69
+  },
+  {
+   "observation": "Input fields show 105, 5 with cursor, and 15; target 5 unclear in blur",
+   "decision": "fixate",
+   "x": 975,
+   "y": 177,
+   "belief_present": 60,
+   "fx": 1040.0,
+   "fy": 170.0,
+   "in_tok": 1763,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on input field containing a small '5' text; likely the target is this field's value.",
+   "decision": "found",
+   "x": 976,
+   "y": 177,
+   "belief_present": 85,
+   "fx": 975.0,
+   "fy": 177.0,
+   "in_tok": 1762,
+   "out_tok": 58
+  }
+ ]
+}

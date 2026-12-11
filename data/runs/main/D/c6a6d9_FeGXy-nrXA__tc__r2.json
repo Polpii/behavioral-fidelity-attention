@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "c6a6d9_FeGXy-nrXA",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:31:46+00:00",
+ "seconds": 16.8,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   150.0,
+   150.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   200.0,
+   800.0
+  ],
+  [
+   120.0,
+   830.0
+  ],
+  [
+   60.0,
+   871.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  67,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Central photo of people in red circle; blurred periphery shows large colour blobs, no clear target yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1793,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows a cheque photo with a man; text unreadable in periphery; no blue button seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 150.0,
+   "in_tok": 1849,
+   "out_tok": 68
+  },
+  {
+   "observation": "Cheque photo area sharp in circle; no 'How Do I?' blue element visible yet; periphery shows blobs.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 120.0,
+   "in_tok": 1893,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on pink-ish button area with 'ay' text; target blue 'How Do I?' not yet seen; large blue area bottom-left periphery.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 800,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 620.0,
+   "in_tok": 1943,
+   "out_tok": 84
+  },
+  {
+   "observation": "Gaze on bottom-left blue panel with links; text partly readable, not yet 'How Do I?'",
+   "decision": "fixate",
+   "x": 120,
+   "y": 830,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 800.0,
+   "in_tok": 2003,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows bottom-left blue panel; 'How Do I?' appears just below, at lower text line.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 871,
+   "belief_present": 70,
+   "fx": 120.0,
+   "fy": 830.0,
+   "in_tok": 2047,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on bottom-left blue panel; 'How Do I?' text visible near gaze, slightly left-below.",
+   "decision": "found",
+   "x": 67,
+   "y": 871,
+   "belief_present": 92,
+   "fx": 60.0,
+   "fy": 871.0,
+   "in_tok": 2093,
+   "out_tok": 70
+  }
+ ]
+}

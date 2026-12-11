@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "d1e801_0UMQcXvVSD",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:53:53+00:00",
+ "seconds": 32.2,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   110.0,
+   140.0
+  ],
+  [
+   280.0,
+   140.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   560.0,
+   535.0
+  ],
+  [
+   180.0,
+   300.0
+  ],
+  [
+   180.0,
+   300.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  180,
+  300
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows a sci-fi game scene with a spaceship; no readable BMW label nearby, peripheral text unreadable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2248,
+   "out_tok": 78
+  },
+  {
+   "observation": "Sharp view at top-left shows blank white area; nav items 'Mobiles' and 'Lap' visible nearby, no BMW.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 140,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 2315,
+   "out_tok": 79
+  },
+  {
+   "observation": "Nav bar shows News, Bikes, Cars partly, Mobiles, Laptops; BMW not yet seen.",
+   "decision": "fixate",
+   "x": 280,
+   "y": 140,
+   "belief_present": 55,
+   "fx": 110.0,
+   "fy": 140.0,
+   "in_tok": 2370,
+   "out_tok": 79
+  },
+  {
+   "observation": "Nav bar seen; News, Bikes, Cars, Mobiles, Laptops checked; no BMW yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 280.0,
+   "fy": 140.0,
+   "in_tok": 2420,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp text here is Mahindra Diablo article; no BMW. Small label near top of text block at left unread.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 535,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 600.0,
+   "in_tok": 2469,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows Mahindra Diablo article text; no BMW label visible. Car image top-left unexplored.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 560.0,
+   "fy": 535.0,
+   "in_tok": 2515,
+   "out_tok": 75
+  },
+  {
+   "observation": "Car image top-left is in the periphery; unexplored, could hold BMW label.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 180.0,
+   "fy": 300.0,
+   "in_tok": 2561,
+   "out_tok": 65
+  },
+  {
+   "observation": "Currently viewing the car image; no BMW label readable yet; other nav and article areas checked.",
+   "decision": "absent",
+   "x": 180,
+   "y": 300,
+   "belief_present": 15,
+   "fx": 180.0,
+   "fy": 300.0,
+   "in_tok": 2597,
+   "out_tok": 68
+  }
+ ]
+}

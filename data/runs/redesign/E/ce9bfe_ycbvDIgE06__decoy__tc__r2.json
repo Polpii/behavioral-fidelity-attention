@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "ce9bfe_ycbvDIgE06__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "56f999",
+  "patience": 16,
+  "speed": -0.318,
+  "hasty": 0.496,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   745.0,
+   240.0
+  ],
+  [
+   760.0,
+   600.0
+  ],
+  [
+   700.0,
+   790.0
+  ],
+  [
+   400.0,
+   400.0
+  ],
+  [
+   1100.0,
+   450.0
+  ],
+  [
+   300.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:32:46+00:00",
+ "seconds": 18.6,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   761.2,
+   230.3
+  ],
+  [
+   831.9,
+   627.9
+  ],
+  [
+   702.9,
+   845.5
+  ],
+  [
+   446.3,
+   404.5
+  ],
+  [
+   1017.1,
+   495.6
+  ],
+  [
+   291.3,
+   630.7
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  291,
+  630
+ ],
+ "steps": [
+  {
+   "observation": "Center shows text fragments in a white card; no readable Find a Pro yet; check the right side.",
+   "decision": "fixate",
+   "x": 745,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2556,
+   "out_tok": 64
+  },
+  {
+   "observation": "Central card shows Do-it-Yourself and other text; no Find a Pro visible yet; check lower area.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 761.2,
+   "fy": 230.3,
+   "in_tok": 2609,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on lower card text 'Cost less than...'; not clearly Find a Pro; check other areas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 790,
+   "belief_present": 45,
+   "fx": 831.9,
+   "fy": 627.9,
+   "in_tok": 2654,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on lower card with FREE 7 Part Course text; no Find a Pro visible; blurred periphery.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 702.9,
+   "fy": 845.5,
+   "in_tok": 2699,
+   "out_tok": 72
+  },
+  {
+   "observation": "Center card text unreadable at gaze; no Find a Pro seen yet; large white area on right unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 446.3,
+   "fy": 404.5,
+   "in_tok": 2747,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right side is blank white; no Find a Pro visible; check left-middle area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1017.1,
+   "fy": 495.6,
+   "in_tok": 2793,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on Option 2 Use an Online heading; no Find a Pro visible, left-middle checked",
+   "decision": "absent",
+   "x": 291,
+   "y": 630,
+   "belief_present": 15,
+   "fx": 291.3,
+   "fy": 630.7,
+   "in_tok": 2828,
+   "out_tok": 72
+  }
+ ]
+}

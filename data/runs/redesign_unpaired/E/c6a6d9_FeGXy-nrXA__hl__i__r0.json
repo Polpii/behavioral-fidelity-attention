@@ -1,0 +1,317 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0a02de",
+  "patience": 25,
+  "speed": 0.087,
+  "hasty": 0.1,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   140.0,
+   600.0
+  ],
+  [
+   60.0,
+   400.0
+  ],
+  [
+   600.0,
+   200.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   200.0,
+   180.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   740.0,
+   470.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   400.0,
+   800.0
+  ],
+  [
+   200.0,
+   820.0
+  ],
+  [
+   120.0,
+   860.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:54+00:00",
+ "seconds": 32.5,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   405.0,
+   450.0
+  ],
+  [
+   140.6,
+   385.1
+  ],
+  [
+   124.7,
+   595.0
+  ],
+  [
+   56.4,
+   390.0
+  ],
+  [
+   672.0,
+   284.7
+  ],
+  [
+   341.0,
+   695.6
+  ],
+  [
+   165.4,
+   232.5
+  ],
+  [
+   351.8,
+   667.8
+  ],
+  [
+   583.5,
+   386.2
+  ],
+  [
+   761.9,
+   504.3
+  ],
+  [
+   618.4,
+   686.5
+  ],
+  [
+   425.9,
+   824.3
+  ],
+  [
+   187.7,
+   825.0
+  ],
+  [
+   126.7,
+   865.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  65,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows people photo; target is small 'How Do I?' button-like text, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 405,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1878,
+   "out_tok": 68
+  },
+  {
+   "observation": "Central photo of people; no 'How Do I?' button visible yet; periphery shows pink and dark blobs",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1935,
+   "out_tok": 69
+  },
+  {
+   "observation": "Pink panel with white menu text on left; current gaze shows list items, no How Do I visible yet",
+   "decision": "fixate",
+   "x": 140,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 140.6,
+   "fy": 385.1,
+   "in_tok": 1980,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows a grey area with partial photo; pink panel above has menu text, no How Do I seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 124.7,
+   "fy": 595.0,
+   "in_tok": 2021,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Education pink panel list; no How Do I? seen yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 56.4,
+   "fy": 390.0,
+   "in_tok": 2068,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dark blurred blob under gaze; no How Do I button visible; unexplored areas remain on right and bottom",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 672.0,
+   "fy": 284.7,
+   "in_tok": 2111,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows a pink arrow button near Apply today; target 'How Do I?' not yet seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 341.0,
+   "fy": 695.6,
+   "in_tok": 2157,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on blurred top banner; no How Do I? button visible in periphery yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 165.4,
+   "fy": 232.5,
+   "in_tok": 2202,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on pink arrow near Apply today; no How Do I button seen yet; right side unexplored",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 351.8,
+   "fy": 667.8,
+   "in_tok": 2240,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right side and upper right remain unexplored; blurred shapes, no How Do I visible yet.",
+   "decision": "fixate",
+   "x": 740,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 583.5,
+   "fy": 386.2,
+   "in_tok": 2283,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right side remains unexplored; faces and blurred shapes, no How Do I visible yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 761.9,
+   "fy": 504.3,
+   "in_tok": 2324,
+   "out_tok": 64
+  },
+  {
+   "observation": "Laptop photo bottom right explored only peripherally; no How Do I button seen yet; bottom area unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 618.4,
+   "fy": 686.5,
+   "in_tok": 2364,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom area with lab tubes visible; no How Do I button seen; unexplored bottom-left and bottom-right remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 425.9,
+   "fy": 824.3,
+   "in_tok": 2412,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom-left area with dark blue panel and red circle; unexplored text links remain there",
+   "decision": "fixate",
+   "x": 120,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 187.7,
+   "fy": 825.0,
+   "in_tok": 2463,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-outlined 'How Do I?' button sits inside the sharp red circle at bottom-left.",
+   "decision": "found",
+   "x": 65,
+   "y": 871,
+   "belief_present": 92,
+   "fx": 126.7,
+   "fy": 865.2,
+   "in_tok": 2501,
+   "out_tok": 315
+  }
+ ]
+}

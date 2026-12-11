@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "94b1bc_o2b8K6e2Cj",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   458.0
+  ],
+  [
+   200.0,
+   540.0
+  ],
+  [
+   200.0,
+   537.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:22+00:00",
+ "seconds": 5.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   196.0,
+   476.0
+  ],
+  [
+   198.7,
+   539.0
+  ],
+  [
+   200.1,
+   536.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  536
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on purple ad block with Download Vice City text; target likely a faint title in the white band below.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 458,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1363,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Cheats GTA VC Play text in white band; lower band has faint similar text",
+   "decision": "fixate",
+   "x": 200,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 196.0,
+   "fy": 476.0,
+   "in_tok": 1418,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows Cheats GTA VC Characters-like text in middle white band; looks similar to target.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 537,
+   "belief_present": 70,
+   "fx": 198.7,
+   "fy": 539.0,
+   "in_tok": 1458,
+   "out_tok": 69
+  },
+  {
+   "observation": "Middle white band text reads Cheats GTA VC Characters, matching target closely.",
+   "decision": "found",
+   "x": 200,
+   "y": 536,
+   "belief_present": 90,
+   "fx": 200.1,
+   "fy": 536.9,
+   "in_tok": 1503,
+   "out_tok": 59
+  }
+ ]
+}

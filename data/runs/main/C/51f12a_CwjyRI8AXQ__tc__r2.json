@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "51f12a_CwjyRI8AXQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:52:56+00:00",
+ "seconds": 8.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   380.0,
+   655.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   205.0,
+   175.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  175
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen; bottom-right shows a greenish button near y=655, possibly VIEW",
+   "decision": "fixate",
+   "x": 380,
+   "y": 655,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1219,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right grey button reads FILL AND SIGN with green icon, not VIEW; check top area",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 380.0,
+   "fy": 655.0,
+   "in_tok": 1273,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred top bar and grey VIEW-like button at y~175 center; need to check it closely",
+   "decision": "fixate",
+   "x": 205,
+   "y": 175,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1317,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows VIEW button clearly centered at y~175 on grey bar.",
+   "decision": "found",
+   "x": 205,
+   "y": 175,
+   "belief_present": 97,
+   "fx": 205.0,
+   "fy": 175.0,
+   "in_tok": 1357,
+   "out_tok": 60
+  }
+ ]
+}

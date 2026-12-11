@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "a42b4e_6gdMoA549Q",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "85d8f6",
+  "patience": 36,
+  "speed": 0.321,
+  "hasty": 0.587,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   450.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   120.0,
+   480.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   60.0,
+   560.0
+  ],
+  [
+   100.0,
+   660.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   60.0,
+   470.0
+  ],
+  [
+   40.0,
+   478.0
+  ],
+  [
+   40.0,
+   420.0
+  ],
+  [
+   30.0,
+   350.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:44:24+00:00",
+ "seconds": 19.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   211.5,
+   461.7
+  ],
+  [
+   225.6,
+   145.3
+  ],
+  [
+   210.2,
+   293.7
+  ],
+  [
+   118.1,
+   528.6
+  ],
+  [
+   96.3,
+   616.6
+  ],
+  [
+   52.0,
+   559.6
+  ],
+  [
+   99.5,
+   655.5
+  ],
+  [
+   66.3,
+   614.7
+  ],
+  [
+   53.8,
+   459.0
+  ],
+  [
+   39.7,
+   477.8
+  ],
+  [
+   36.9,
+   425.7
+  ],
+  [
+   38.2,
+   345.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  33,
+  294
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue scene with white and green regions; text near center is unreadable at this distance.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 450,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows blurred text fragments mid-screen; target Beans not visible yet, scan upper area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 211.5,
+   "fy": 461.7,
+   "in_tok": 1394,
+   "out_tok": 68
+  },
+  {
+   "observation": "Upper area is white and blank near gaze; text appears mid-screen and lower; scan elsewhere",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 225.6,
+   "fy": 145.3,
+   "in_tok": 1438,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue scene with white text fragments mid-screen; no Beans label visible yet in periphery.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 480,
+   "belief_present": 55,
+   "fx": 210.2,
+   "fy": 293.7,
+   "in_tok": 1481,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows blurred blue area; faint text fragment near lower left, possibly a label",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 118.1,
+   "fy": 528.6,
+   "in_tok": 1522,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows faint list text lower left, Chicken breasts region; Beans not yet seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 96.3,
+   "fy": 616.6,
+   "in_tok": 1562,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Chicken and Chicken breasts list; Beans not yet visible, list continues below",
+   "decision": "fixate",
+   "x": 100,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 52.0,
+   "fy": 559.6,
+   "in_tok": 1603,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom-left list; Chicken breasts visible, Beans not yet seen; list continues near bottom behind nav bar.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 99.5,
+   "fy": 655.5,
+   "in_tok": 1647,
+   "out_tok": 84
+  },
+  {
+   "observation": "Gaze on Chicken breasts list at bottom left; list continues below, Beans not yet seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 66.3,
+   "fy": 614.7,
+   "in_tok": 1702,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on left list; faint labels 'Brown sugar', 'Bun' above and below. Beans may be just above Brown sugar or near Bun row.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 478,
+   "belief_present": 45,
+   "fx": 53.8,
+   "fy": 459.0,
+   "in_tok": 1745,
+   "out_tok": 85
+  },
+  {
+   "observation": "Left list shows Brown sugar, Bun, Chicken labels; Beans not yet seen. Check Bun row above area.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 39.7,
+   "fy": 477.8,
+   "in_tok": 1806,
+   "out_tok": 75
+  },
+  {
+   "observation": "Left list shows Brown sugar, Bun, Chicken; Beans not seen yet, check row near Bun.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 36.9,
+   "fy": 425.7,
+   "in_tok": 1857,
+   "out_tok": 71
+  },
+  {
+   "observation": "Beans label visible in red circle at upper left, appears to match target text.",
+   "decision": "found",
+   "x": 33,
+   "y": 294,
+   "belief_present": 90,
+   "fx": 38.2,
+   "fy": 345.4,
+   "in_tok": 1904,
+   "out_tok": 54
+  }
+ ]
+}

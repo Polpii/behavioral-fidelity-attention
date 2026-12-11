@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "449b4f_bbjw8A9pie",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:53+00:00",
+ "seconds": 8.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   110.0,
+   110.0
+  ],
+  [
+   200.0,
+   270.0
+  ],
+  [
+   290.0,
+   219.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  290,
+  219
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grid of app icons; target label not visible in sharp region yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 110,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1137,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp area shows PNR status and Trains by no.; no Seat map visible yet, rest blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 270,
+   "belief_present": 60,
+   "fx": 110.0,
+   "fy": 110.0,
+   "in_tok": 1137,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred list; 'Seat map' label visible at right of row near y=219, with teal icon.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 219,
+   "belief_present": 70,
+   "fx": 200.0,
+   "fy": 270.0,
+   "in_tok": 1137,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze lands on Seat map label inside red circle, text legible.",
+   "decision": "found",
+   "x": 290,
+   "y": 219,
+   "belief_present": 97,
+   "fx": 290.0,
+   "fy": 219.0,
+   "in_tok": 1137,
+   "out_tok": 59
+  }
+ ]
+}

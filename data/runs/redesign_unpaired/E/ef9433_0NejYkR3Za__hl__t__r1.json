@@ -1,0 +1,431 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3ddd24",
+  "patience": 31,
+  "speed": -0.244,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   680.0,
+   330.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   490.0,
+   470.0
+  ],
+  [
+   780.0,
+   470.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1085.0,
+   330.0
+  ],
+  [
+   1100.0,
+   500.0
+  ],
+  [
+   1092.0,
+   473.0
+  ],
+  [
+   1100.0,
+   540.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   680.0,
+   500.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   700.0,
+   630.0
+  ],
+  [
+   710.0,
+   600.0
+  ],
+  [
+   1020.0,
+   300.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   300.0,
+   230.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:01:01+00:00",
+ "seconds": 46.4,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   669.8,
+   345.8
+  ],
+  [
+   425.5,
+   383.4
+  ],
+  [
+   300.2,
+   466.2
+  ],
+  [
+   483.0,
+   432.5
+  ],
+  [
+   819.9,
+   416.1
+  ],
+  [
+   1003.9,
+   336.2
+  ],
+  [
+   1065.7,
+   333.6
+  ],
+  [
+   1092.8,
+   473.4
+  ],
+  [
+   1092.0,
+   473.0
+  ],
+  [
+   1099.3,
+   538.9
+  ],
+  [
+   657.9,
+   407.0
+  ],
+  [
+   677.9,
+   490.2
+  ],
+  [
+   684.1,
+   597.9
+  ],
+  [
+   697.8,
+   637.0
+  ],
+  [
+   711.0,
+   598.0
+  ],
+  [
+   960.8,
+   315.1
+  ],
+  [
+   991.9,
+   509.5
+  ],
+  [
+   993.8,
+   423.7
+  ],
+  [
+   980.8,
+   205.2
+  ],
+  [
+   296.8,
+   344.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  330,
+  345
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze on dark red gap; text at right near (660,335) shows 'Hota' partial label, not target.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1966,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows Hotel Transylvania poster, not target; other cards blurred to the left and right.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 669.8,
+   "fy": 345.8,
+   "in_tok": 2025,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on eye-image card with orange border; label not readable, not clearly dexter.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 425.5,
+   "fy": 383.4,
+   "in_tok": 2069,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on Suits card; label reads Suits, not dexter. Other cards blurred.",
+   "decision": "fixate",
+   "x": 490,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 300.2,
+   "fy": 466.2,
+   "in_tok": 2108,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on a Suits-like card with man's face; label not readable, not dexter.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 483.0,
+   "fy": 432.5,
+   "in_tok": 2149,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on dark card with figure; not readable as dexter; other cards blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 819.9,
+   "fy": 416.1,
+   "in_tok": 2187,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on red-circled empty gap; right edge shows Paranoia card, unchecked text.",
+   "decision": "fixate",
+   "x": 1085,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 1003.9,
+   "fy": 336.2,
+   "in_tok": 2226,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Paranormal Activity card; title readable, not dexter. Right-bottom card and lower-right poster unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 500,
+   "belief_present": 55,
+   "fx": 1065.7,
+   "fy": 333.6,
+   "in_tok": 2269,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on right-bottom poster card; its label is unreadable, cards mostly checked, need closer look",
+   "decision": "fixate",
+   "x": 1092,
+   "y": 473,
+   "belief_present": 40,
+   "fx": 1092.8,
+   "fy": 473.4,
+   "in_tok": 2323,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right-bottom poster card checked; label still unreadable, lower-left cards seen, need check elsewhere",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 1092.0,
+   "fy": 473.0,
+   "in_tok": 2368,
+   "out_tok": 70
+  },
+  {
+   "observation": "Fun Size poster checked; label not dexter. Remaining unchecked: lower-left cards and bottom-center area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 1099.3,
+   "fy": 538.9,
+   "in_tok": 2414,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on dark card with figure; lower-left and bottom-center cards unchecked, nothing readable as dexter.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 657.9,
+   "fy": 407.0,
+   "in_tok": 2463,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze on Cloud Atlas poster; remaining unchecked area is bottom-center below Cloud Atlas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 677.9,
+   "fy": 490.2,
+   "in_tok": 2513,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Cloud Atlas poster; bottom-center area below it still unchecked, no dexter label seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 630,
+   "belief_present": 40,
+   "fx": 684.1,
+   "fy": 597.9,
+   "in_tok": 2564,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-center area under Cloud Atlas poster still unchecked; gaze near red circle",
+   "decision": "fixate",
+   "x": 710,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 697.8,
+   "fy": 637.0,
+   "in_tok": 2612,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze near Cloud Atlas lower area; remaining unchecked regions are sparse, no dexter label seen yet.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 711.0,
+   "fy": 598.0,
+   "in_tok": 2653,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze near The Campaign card; most areas checked, no dexter label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 960.8,
+   "fy": 315.1,
+   "in_tok": 2704,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on right side empty gap; most cards checked, no dexter label found yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 991.9,
+   "fy": 509.5,
+   "in_tok": 2742,
+   "out_tok": 62
+  },
+  {
+   "observation": "Most cards checked; no dexter label seen; unchecked area near top-left card edges remains.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 993.8,
+   "fy": 423.7,
+   "in_tok": 2779,
+   "out_tok": 65
+  },
+  {
+   "observation": "Most cards checked; no dexter label seen; top-left area still unchecked",
+   "decision": "fixate",
+   "x": 300,
+   "y": 230,
+   "belief_present": 25,
+   "fx": 980.8,
+   "fy": 205.2,
+   "in_tok": 2819,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left orange-bordered card shows red 'TER' title text, likely the Dexter poster.",
+   "decision": "found",
+   "x": 330,
+   "y": 345,
+   "belief_present": 80,
+   "fx": 296.8,
+   "fy": 344.0,
+   "in_tok": 2853,
+   "out_tok": 299
+  }
+ ]
+}

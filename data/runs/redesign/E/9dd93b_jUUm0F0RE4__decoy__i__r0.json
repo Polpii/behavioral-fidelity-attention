@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "201918",
+  "patience": 21,
+  "speed": -0.148,
+  "hasty": 0.049,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   480.0
+  ],
+  [
+   1010.0,
+   470.0
+  ],
+  [
+   300.0,
+   200.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:52+00:00",
+ "seconds": 9.1,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   929.7,
+   434.2
+  ],
+  [
+   1007.9,
+   479.4
+  ],
+  [
+   243.4,
+   204.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  221,
+  184
+ ],
+ "steps": [
+  {
+   "observation": "Blurry periphery; large white center, dark clusters top and left, orange blob right, nothing target-like yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1985,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange blob beside gaze; sharp view shows no landscape thumbnail yet, need closer check",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 929.7,
+   "fy": 434.2,
+   "in_tok": 2044,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view of orange-highlighted tile shows grass, not the travel landscape thumbnail; target not here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1007.9,
+   "fy": 479.4,
+   "in_tok": 2088,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp view shows the Travels thumbnail under gaze; matches target with green label.",
+   "decision": "found",
+   "x": 221,
+   "y": 184,
+   "belief_present": 97,
+   "fx": 243.4,
+   "fy": 204.0,
+   "in_tok": 2135,
+   "out_tok": 60
+  }
+ ]
+}

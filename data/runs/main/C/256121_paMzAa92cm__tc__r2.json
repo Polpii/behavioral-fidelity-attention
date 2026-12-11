@@ -1,0 +1,160 @@
+{
+ "agent": "C",
+ "task_id": "256121_paMzAa92cm",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:51:29+00:00",
+ "seconds": 29.6,
+ "W": 950,
+ "H": 665,
+ "fixations": [
+  [
+   475.0,
+   332.5
+  ],
+  [
+   200.0,
+   620.0
+  ],
+  [
+   590.0,
+   630.0
+  ],
+  [
+   860.0,
+   40.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   850.0,
+   560.0
+  ],
+  [
+   700.0,
+   160.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   700.0,
+   420.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  700,
+  420
+ ],
+ "steps": [
+  {
+   "observation": "Blurred centre shows Open File dialog; no clear target text here yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 475.0,
+   "fy": 332.5,
+   "in_tok": 1638,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred periphery shows bottom toolbar icons and search bar; target text not legible yet.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 630,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 620.0,
+   "in_tok": 1685,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom toolbar and save icons sharp; no target text. Green top-right button and left sidebar unexplored.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 590.0,
+   "fy": 630.0,
+   "in_tok": 1726,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top-right gaze shows window controls; no target text legible; left sidebar unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 860.0,
+   "fy": 40.0,
+   "in_tok": 1773,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left sidebar icons visible but no legible target text; bottom-right area unexplored.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 200.0,
+   "in_tok": 1812,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-right explored area shows Batch Converter; no target text. Remaining unexplored: upper-left and centre-right areas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 160,
+   "belief_present": 50,
+   "fx": 850.0,
+   "fy": 560.0,
+   "in_tok": 1850,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows empty grey area top-right; no target text visible; upper-left unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 160.0,
+   "in_tok": 1903,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows empty grey area upper-left; no target text visible; centre-right unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 120.0,
+   "in_tok": 1944,
+   "out_tok": 66
+  },
+  {
+   "observation": "Centre-right area around gaze is empty grey; no target text legible yet.",
+   "decision": "absent",
+   "x": 700,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 700.0,
+   "fy": 420.0,
+   "in_tok": 1986,
+   "out_tok": 57
+  }
+ ]
+}

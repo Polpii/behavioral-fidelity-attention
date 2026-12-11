@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "2154a3_E8Ii6LxJiY",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:01:58+00:00",
+ "seconds": 14.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   700.0,
+   180.0
+  ],
+  [
+   470.0,
+   180.0
+  ],
+  [
+   572.0,
+   170.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Center shows text fragments of body copy; no blue Reviews button visible nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2257,
+   "out_tok": 61
+  },
+  {
+   "observation": "Navigation bar at top-left shows BBlog and BBshop; a Reviews button not yet seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 2307,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar right side shows 'Sear' button; Reviews not seen yet, check remaining nav items.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 180.0,
+   "in_tok": 2351,
+   "out_tok": 69
+  },
+  {
+   "observation": "Nav bar item between Archives and Search looks like partially visible Reviews text.",
+   "decision": "fixate",
+   "x": 572,
+   "y": 170,
+   "belief_present": 85,
+   "fx": 470.0,
+   "fy": 180.0,
+   "in_tok": 2396,
+   "out_tok": 161
+  },
+  {
+   "observation": "Reviews nav button is now inside the red circle, centered at the gaze point.",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 572.0,
+   "fy": 170.0,
+   "in_tok": 2432,
+   "out_tok": 62
+  }
+ ]
+}

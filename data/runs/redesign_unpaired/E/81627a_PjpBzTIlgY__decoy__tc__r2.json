@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "81627a_PjpBzTIlgY__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "cc4b02",
+  "patience": 32,
+  "speed": -0.455,
+  "hasty": 0.348,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   120.0,
+   250.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   900.0,
+   700.0
+  ],
+  [
+   1200.0,
+   400.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1240.0,
+   680.0
+  ],
+  [
+   1300.0,
+   670.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:34+00:00",
+ "seconds": 24.1,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   289.6,
+   207.0
+  ],
+  [
+   106.1,
+   274.2
+  ],
+  [
+   335.3,
+   624.3
+  ],
+  [
+   963.5,
+   767.9
+  ],
+  [
+   1238.3,
+   382.8
+  ],
+  [
+   1017.6,
+   607.5
+  ],
+  [
+   1217.3,
+   667.7
+  ],
+  [
+   1307.0,
+   692.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1306,
+  670
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue blob at centre; peripheral layout shows no clear grey label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2654,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on a dark blue label reading DELL TECHNOL; target grey Electronics not seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 289.6,
+   "fy": 207.0,
+   "in_tok": 2706,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on grey box with Performance and Chris Martin; not Electronics. Other areas unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 106.1,
+   "fy": 274.2,
+   "in_tok": 2752,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Desktops icon; not Electronics. Right side and bottom unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 335.3,
+   "fy": 624.3,
+   "in_tok": 2797,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on white bottom-right area; no grey Electronics label visible, right side unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 963.5,
+   "fy": 767.9,
+   "in_tok": 2837,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on red blurred patterned area at right; no readable grey Electronics label here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1238.3,
+   "fy": 382.8,
+   "in_tok": 2879,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Servers icon area; label partly visible but not Electronics; check remaining right side.",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 680,
+   "belief_present": 35,
+   "fx": 1017.6,
+   "fy": 607.5,
+   "in_tok": 2918,
+   "out_tok": 71
+  },
+  {
+   "observation": "Partial label reading 'Elec' sits right of gaze; needs closer check.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 670,
+   "belief_present": 70,
+   "fx": 1217.3,
+   "fy": 667.7,
+   "in_tok": 2960,
+   "out_tok": 175
+  },
+  {
+   "observation": "Gaze on Electronics label with red circle; label reads Electronics, matches target.",
+   "decision": "found",
+   "x": 1306,
+   "y": 670,
+   "belief_present": 92,
+   "fx": 1307.0,
+   "fy": 692.8,
+   "in_tok": 2997,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "b66ff3_7fPZHPr-gk__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "85d8f6",
+  "patience": 36,
+  "speed": 0.321,
+  "hasty": 0.587,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   760.0,
+   280.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   230.0
+  ],
+  [
+   1000.0,
+   170.0
+  ],
+  [
+   1000.0,
+   95.0
+  ],
+  [
+   1000.0,
+   57.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:15:47+00:00",
+ "seconds": 24.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   325.3,
+   285.9
+  ],
+  [
+   792.7,
+   257.4
+  ],
+  [
+   1035.4,
+   546.7
+  ],
+  [
+   1007.6,
+   289.3
+  ],
+  [
+   991.9,
+   237.6
+  ],
+  [
+   997.8,
+   168.3
+  ],
+  [
+   991.2,
+   103.0
+  ],
+  [
+   999.9,
+   53.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  999,
+  57
+ ],
+ "steps": [
+  {
+   "observation": "Central menu text visible but target TUTORIALS not seen; periphery shows blurred blue panels",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2367,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation shows blank blue panel; no TUTORIALS label visible nearby; text right side is partial menu.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 325.3,
+   "fy": 285.9,
+   "in_tok": 2422,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current fixation shows a software screenshot thumbnail; no TUTORIALS label visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 792.7,
+   "fy": 257.4,
+   "in_tok": 2470,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right menu shows Games, Graphics, Internet, Office items; no TUTORIALS visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1035.4,
+   "fy": 546.7,
+   "in_tok": 2513,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right menu shows BEST SUBMIT CATEGORIES; a blurred bar near top may be a tutorials-like label.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 1007.6,
+   "fy": 289.3,
+   "in_tok": 2559,
+   "out_tok": 77
+  },
+  {
+   "observation": "Right-side menu buttons blurred; top button near gaze unclear, need check top-right area",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 170,
+   "belief_present": 35,
+   "fx": 991.9,
+   "fy": 237.6,
+   "in_tok": 2611,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right menu buttons blurred; top-right area near SCRIPTS unchecked, target bar may be there",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 95,
+   "belief_present": 40,
+   "fx": 997.8,
+   "fy": 168.3,
+   "in_tok": 2650,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-right button near y=57 looks like a TUTORIALS bar; need a closer look.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 57,
+   "belief_present": 70,
+   "fx": 991.2,
+   "fy": 103.0,
+   "in_tok": 2694,
+   "out_tok": 240
+  },
+  {
+   "observation": "Current gaze on orange-highlighted TUTORIALS button near top right, looks like target bar",
+   "decision": "found",
+   "x": 999,
+   "y": 57,
+   "belief_present": 85,
+   "fx": 999.9,
+   "fy": 53.4,
+   "in_tok": 2734,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "93527f_HUAGYbA73h",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "916ea3",
+  "patience": 38,
+  "speed": 0.032,
+  "hasty": 0.115,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   318.0,
+   255.0
+  ],
+  [
+   315.0,
+   343.0
+  ],
+  [
+   316.0,
+   385.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:23:55+00:00",
+ "seconds": 9.3,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   283.9,
+   162.0
+  ],
+  [
+   302.0,
+   246.5
+  ],
+  [
+   312.3,
+   335.7
+  ],
+  [
+   316.5,
+   379.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Center view shows only dark background and blue blobs; no readable text nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1946,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze at top-left; blue bar below circle may hold text; blurred blobs elsewhere, no readable label yet.",
+   "decision": "fixate",
+   "x": 318,
+   "y": 255,
+   "belief_present": 45,
+   "fx": 283.9,
+   "fy": 162.0,
+   "in_tok": 1993,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current view shows Information and Password Gen buttons; Lookup not visible yet, check blue bar below.",
+   "decision": "fixate",
+   "x": 315,
+   "y": 343,
+   "belief_present": 55,
+   "fx": 302.0,
+   "fy": 246.5,
+   "in_tok": 2043,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Whois button; Lookup button visible just below, label readable in periphery.",
+   "decision": "fixate",
+   "x": 316,
+   "y": 385,
+   "belief_present": 80,
+   "fx": 312.3,
+   "fy": 335.7,
+   "in_tok": 2087,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze now on Lookup button; label readable and matches target text.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 97,
+   "fx": 316.5,
+   "fy": 379.8,
+   "in_tok": 2125,
+   "out_tok": 58
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "563395_655LWjSa7d",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   490.0
+  ],
+  [
+   596.0,
+   575.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:32:25+00:00",
+ "seconds": 8.9,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   604.5,
+   487.5
+  ],
+  [
+   597.8,
+   553.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  597,
+  570
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on central area showing partial nav bar with Calendar and News; Welcome label not yet seen clearly.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 490,
+   "belief_present": 55,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2536,
+   "out_tok": 76
+  },
+  {
+   "observation": "Nav bar with Get Involved, Calendar, News visible; Welcome label below appears blurry, possibly target",
+   "decision": "fixate",
+   "x": 596,
+   "y": 575,
+   "belief_present": 55,
+   "fx": 604.5,
+   "fy": 487.5,
+   "in_tok": 2596,
+   "out_tok": 76
+  },
+  {
+   "observation": "Welcome label is sharp under gaze on green background; matches target.",
+   "decision": "found",
+   "x": 597,
+   "y": 570,
+   "belief_present": 95,
+   "fx": 597.8,
+   "fy": 553.5,
+   "in_tok": 2643,
+   "out_tok": 53
+  }
+ ]
+}

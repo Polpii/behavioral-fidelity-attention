@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb40c6",
+  "patience": 72,
+  "speed": 0.329,
+  "hasty": 0.167,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   271.0,
+   220.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   200.0,
+   150.0
+  ],
+  [
+   110.0,
+   90.0
+  ],
+  [
+   175.0,
+   25.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:34+00:00",
+ "seconds": 8.6,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   264.5,
+   221.2
+  ],
+  [
+   293.8,
+   466.4
+  ],
+  [
+   193.4,
+   177.7
+  ],
+  [
+   131.6,
+   94.6
+  ],
+  [
+   165.7,
+   32.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  183,
+  26
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with menu-like text rows; center shows 'Windows start' and 'Node' text, no Help visible yet.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1424,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows menu rows like 'lock in floating' and 'Windows start'; no Help seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 264.5,
+   "fy": 221.2,
+   "in_tok": 1488,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred menu rows visible; no Help text readable near current gaze.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 293.8,
+   "fy": 466.4,
+   "in_tok": 1533,
+   "out_tok": 57
+  },
+  {
+   "observation": "Blurred menu rows; top-left area shows a menu item, no Help visible yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 193.4,
+   "fy": 177.7,
+   "in_tok": 1566,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top bar shows faded 'Help' text near top-right of menu bar, partially visible.",
+   "decision": "fixate",
+   "x": 175,
+   "y": 25,
+   "belief_present": 70,
+   "fx": 131.6,
+   "fy": 94.6,
+   "in_tok": 1604,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at Help in top menu bar, text appears sharp inside circle matching target.",
+   "decision": "found",
+   "x": 183,
+   "y": 26,
+   "belief_present": 92,
+   "fx": 165.7,
+   "fy": 32.0,
+   "in_tok": 1643,
+   "out_tok": 65
+  }
+ ]
+}

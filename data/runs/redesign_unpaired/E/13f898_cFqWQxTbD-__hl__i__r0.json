@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   120.0,
+   380.0
+  ],
+  [
+   130.0,
+   342.0
+  ],
+  [
+   120.0,
+   265.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:14+00:00",
+ "seconds": 5.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   130.3,
+   392.0
+  ],
+  [
+   128.1,
+   337.6
+  ],
+  [
+   109.0,
+   261.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  109,
+  262
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on blurred list area; faint text fragments 'ay' and 'y S' visible at left, possibly date rows.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1357,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows 'February 5' row, not target; target is 'Thursday, February 2' elsewhere.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 342,
+   "belief_present": 60,
+   "fx": 130.3,
+   "fy": 392.0,
+   "in_tok": 1420,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows February 4 row, not target; February 2 row is blurred above, near top orange band",
+   "decision": "fixate",
+   "x": 120,
+   "y": 265,
+   "belief_present": 55,
+   "fx": 128.1,
+   "fy": 337.6,
+   "in_tok": 1467,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze is on the Thursday, February 2 row, text partly readable but matches target.",
+   "decision": "found",
+   "x": 109,
+   "y": 262,
+   "belief_present": 85,
+   "fx": 109.0,
+   "fy": 261.3,
+   "in_tok": 1507,
+   "out_tok": 61
+  }
+ ]
+}

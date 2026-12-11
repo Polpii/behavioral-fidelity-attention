@@ -1,0 +1,52 @@
+{
+ "agent": "B",
+ "task_id": "8b14c2_BCmCEB_74x",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:19:51+00:00",
+ "seconds": 30.7,
+ "W": 1184,
+ "H": 665,
+ "fixations": [
+  [
+   592.0,
+   332.5
+  ],
+  [
+   300.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  260,
+  55
+ ],
+ "steps": [
+  {
+   "observation": "Blurred snowy mountain scene; no text target visible near gaze; peripheral blue and dark panels.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 592.0,
+   "fy": 332.5,
+   "in_tok": 1789,
+   "out_tok": 69
+  },
+  {
+   "observation": "Banner text 'SELECT RIDER' visible at top-left, matching target; gaze near it.",
+   "decision": "found",
+   "x": 260,
+   "y": 55,
+   "belief_present": 92,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1789,
+   "out_tok": 64
+  }
+ ]
+}

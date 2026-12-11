@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d325c0",
+  "patience": 20,
+  "speed": 0.143,
+  "hasty": 0.028,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   120.0
+  ],
+  [
+   230.0,
+   185.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:53+00:00",
+ "seconds": 6.1,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   200.6,
+   104.4
+  ],
+  [
+   226.0,
+   198.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  222,
+  184
+ ],
+ "steps": [
+  {
+   "observation": "Center area is blank white; blurred dark clusters at top and left edges, nothing readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1953,
+   "out_tok": 65
+  },
+  {
+   "observation": "Toolbar at top-left with Add, Modify; a card below with small green label, text unreadable",
+   "decision": "fixate",
+   "x": 230,
+   "y": 185,
+   "belief_present": 50,
+   "fx": 200.6,
+   "fy": 104.4,
+   "in_tok": 2007,
+   "out_tok": 69
+  },
+  {
+   "observation": "Green label reads Travels on the card under my gaze, now sharp.",
+   "decision": "found",
+   "x": 222,
+   "y": 184,
+   "belief_present": 97,
+   "fx": 226.0,
+   "fy": 198.9,
+   "in_tok": 2047,
+   "out_tok": 54
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "a9793b_9TtatvQxSA",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:49+00:00",
+ "seconds": 7.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   400.0,
+   330.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  360,
+  352
+ ],
+ "steps": [
+  {
+   "observation": "Blurred hero banner with a blue text panel on left; button-like area unclear.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2524,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows SHOP NOW button clearly inside red circle at center-left.",
+   "decision": "found",
+   "x": 360,
+   "y": 352,
+   "belief_present": 95,
+   "fx": 400.0,
+   "fy": 330.0,
+   "in_tok": 2573,
+   "out_tok": 60
+  }
+ ]
+}

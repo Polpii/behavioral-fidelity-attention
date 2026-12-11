@@ -1,0 +1,220 @@
+{
+ "agent": "B",
+ "task_id": "d1e801_0UMQcXvVSD",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:47+00:00",
+ "seconds": 79.7,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   130.0
+  ],
+  [
+   620.0,
+   330.0
+  ],
+  [
+   840.0,
+   240.0
+  ],
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   380.0,
+   630.0
+  ],
+  [
+   240.0,
+   420.0
+  ],
+  [
+   110.0,
+   500.0
+  ],
+  [
+   120.0,
+   620.0
+  ],
+  [
+   90.0,
+   540.0
+  ],
+  [
+   110.0,
+   614.0
+  ],
+  [
+   80.0,
+   614.0
+  ],
+  [
+   62.0,
+   614.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  62,
+  614
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with car image, game ad, sidebar; no clear BMW text visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2159,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred nav bar with Cars, Mobiles, Laptops; no clear BMW logo seen yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 130.0,
+   "in_tok": 2159,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred game ad with spaceships; no clear BMW text visible near gaze.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 240,
+   "belief_present": 30,
+   "fx": 620.0,
+   "fy": 330.0,
+   "in_tok": 2159,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows a Nokia phone image; target is a small BMW text logo, not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 840.0,
+   "fy": 240.0,
+   "in_tok": 2159,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred sidebar with phone list; target is small BMW text link, not yet seen clearly",
+   "decision": "fixate",
+   "x": 380,
+   "y": 630,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 180.0,
+   "in_tok": 2160,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred page; sharp area shows motorcycle image and Mahindra list, no BMW text seen yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 380.0,
+   "fy": 630.0,
+   "in_tok": 2159,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred page; text links in left column, target BMW small link not clearly seen yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 240.0,
+   "fy": 420.0,
+   "in_tok": 2159,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred page; sharp area shows Tata Indica link list, no BMW bullet visible yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 110.0,
+   "fy": 500.0,
+   "in_tok": 2159,
+   "out_tok": 67
+  },
+  {
+   "observation": "Circled area shows list of car links; BMW X1 sPrive 18i text near gaze, not a BMW bullet match clearly",
+   "decision": "fixate",
+   "x": 90,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 620.0,
+   "in_tok": 2159,
+   "out_tok": 81
+  },
+  {
+   "observation": "Blurred link list near gaze; BMW X1 sDrive item at left list, not yet clear.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 614,
+   "belief_present": 45,
+   "fx": 90.0,
+   "fy": 540.0,
+   "in_tok": 2159,
+   "out_tok": 66
+  },
+  {
+   "observation": "Red circle shows BMW X1 sDrive 18i link; target BMW text small, not confirmed clearly yet.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 614,
+   "belief_present": 45,
+   "fx": 110.0,
+   "fy": 614.0,
+   "in_tok": 2159,
+   "out_tok": 73
+  },
+  {
+   "observation": "Red circle shows BMW X1 sDrive18i link nearby; target is a small BMW bullet item, not yet clearly confirmed.",
+   "decision": "fixate",
+   "x": 62,
+   "y": 614,
+   "belief_present": 60,
+   "fx": 80.0,
+   "fy": 614.0,
+   "in_tok": 2159,
+   "out_tok": 80
+  },
+  {
+   "observation": "Red circle area shows list items; BMW X1 sDrive 18i link near gaze, target looks like BMW text",
+   "decision": "found",
+   "x": 62,
+   "y": 614,
+   "belief_present": 80,
+   "fx": 62.0,
+   "fy": 614.0,
+   "in_tok": 2159,
+   "out_tok": 74
+  }
+ ]
+}

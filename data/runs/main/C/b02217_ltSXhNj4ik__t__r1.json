@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "b02217_ltSXhNj4ik",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:10+00:00",
+ "seconds": 18.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   500.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   135.0,
+   527.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  135,
+  527
+ ],
+ "steps": [
+  {
+   "observation": "Blurred web page; central red flyer with small text, target not yet identifiable.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2229,
+   "out_tok": 64
+  },
+  {
+   "observation": "Central red flyer with small text; blurred page elsewhere, no clear Learn More button yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 500.0,
+   "in_tok": 2277,
+   "out_tok": 65
+  },
+  {
+   "observation": "Green button at left looks like Learn More, text blurred; need to fixate to confirm.",
+   "decision": "fixate",
+   "x": 135,
+   "y": 527,
+   "belief_present": 70,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 2318,
+   "out_tok": 62
+  },
+  {
+   "observation": "Green button at left under text, gaze now on it; label reads Learn More... sharply",
+   "decision": "found",
+   "x": 135,
+   "y": 527,
+   "belief_present": 96,
+   "fx": 135.0,
+   "fy": 527.0,
+   "in_tok": 2356,
+   "out_tok": 58
+  }
+ ]
+}

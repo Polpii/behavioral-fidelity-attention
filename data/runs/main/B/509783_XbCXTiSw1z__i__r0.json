@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "509783_XbCXTiSw1z",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:22+00:00",
+ "seconds": 5.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   350.0,
+   485.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  358,
+  490
+ ],
+ "steps": [
+  {
+   "observation": "Sharp centre shows Winnie the Pooh card and a Happy Birthday balloon card; target is blue with white flowers, not visible yet.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 485,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1153,
+   "out_tok": 82
+  },
+  {
+   "observation": "Blue Happy Birthday card with white flowers at gaze point, matches target.",
+   "decision": "found",
+   "x": 358,
+   "y": 490,
+   "belief_present": 95,
+   "fx": 350.0,
+   "fy": 485.0,
+   "in_tok": 1153,
+   "out_tok": 58
+  }
+ ]
+}

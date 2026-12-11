@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "c9fe43_Lh5H6YhYmK__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   510.0,
+   200.0
+  ],
+  [
+   180.0,
+   90.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   240.0,
+   20.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   100.0,
+   185.0
+  ],
+  [
+   90.0,
+   340.0
+  ],
+  [
+   89.0,
+   185.0
+  ],
+  [
+   96.0,
+   150.0
+  ],
+  [
+   60.0,
+   184.0
+  ],
+  [
+   60.0,
+   170.0
+  ],
+  [
+   60.0,
+   182.0
+  ],
+  [
+   50.0,
+   150.0
+  ],
+  [
+   60.0,
+   185.0
+  ],
+  [
+   60.0,
+   160.0
+  ],
+  [
+   90.0,
+   452.0
+  ],
+  [
+   80.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:32+00:00",
+ "seconds": 39.6,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   521.3,
+   202.2
+  ],
+  [
+   136.0,
+   88.5
+  ],
+  [
+   573.1,
+   2.2
+  ],
+  [
+   339.1,
+   12.1
+  ],
+  [
+   691.1,
+   565.8
+  ],
+  [
+   87.9,
+   280.7
+  ],
+  [
+   106.1,
+   190.1
+  ],
+  [
+   89.4,
+   365.9
+  ],
+  [
+   96.7,
+   192.0
+  ],
+  [
+   98.3,
+   150.6
+  ],
+  [
+   56.8,
+   184.4
+  ],
+  [
+   59.6,
+   168.5
+  ],
+  [
+   61.4,
+   181.5
+  ],
+  [
+   51.3,
+   154.0
+  ],
+  [
+   60.8,
+   188.2
+  ],
+  [
+   57.9,
+   157.0
+  ],
+  [
+   145.9,
+   410.8
+  ],
+  [
+   78.0,
+   474.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  95,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; a dropdown-like element with text 'ape' nearby, small bar above it; need to check.",
+   "decision": "fixate",
+   "x": 510,
+   "y": 200,
+   "belief_present": 30,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1847,
+   "out_tok": 70
+  },
+  {
+   "observation": "Dropdown with 'Shift' and checkbox 'Tap to unlock'; no Blender.exe text visible yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 521.3,
+   "fy": 202.2,
+   "in_tok": 1906,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows Advanced and Layout editor items; no Blender.exe text seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 136.0,
+   "fy": 88.5,
+   "in_tok": 1957,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top bar is bright white with faint text; no Blender.exe visible yet in sharp region.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 20,
+   "belief_present": 40,
+   "fx": 573.1,
+   "fy": 2.2,
+   "in_tok": 1997,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top bar shows faint text 'Tablet Pro' near left; no Blender.exe seen yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 339.1,
+   "fy": 12.1,
+   "in_tok": 2037,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows help button and red-circled area; no Blender.exe text visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 691.1,
+   "fy": 565.8,
+   "in_tok": 2090,
+   "out_tok": 63
+  },
+  {
+   "observation": "Process list visible in red circle lacks Blender.exe; list continues above Zbrush, unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 185,
+   "belief_present": 40,
+   "fx": 87.9,
+   "fy": 280.7,
+   "in_tok": 2129,
+   "out_tok": 68
+  },
+  {
+   "observation": "Process list visible; Blender.exe not seen yet; list may continue above or below Zbrush entries.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 340,
+   "belief_present": 45,
+   "fx": 106.1,
+   "fy": 190.1,
+   "in_tok": 2173,
+   "out_tok": 72
+  },
+  {
+   "observation": "Process list continues; Blender.exe not yet seen, list top above Zbrushcomini unexplored",
+   "decision": "fixate",
+   "x": 89,
+   "y": 185,
+   "belief_present": 45,
+   "fx": 89.4,
+   "fy": 365.9,
+   "in_tok": 2216,
+   "out_tok": 67
+  },
+  {
+   "observation": "Process list continues above Zbrushcoremini; top entries unexplored, Blender.exe not yet seen.",
+   "decision": "fixate",
+   "x": 96,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 96.7,
+   "fy": 192.0,
+   "in_tok": 2259,
+   "out_tok": 70
+  },
+  {
+   "observation": "Process list top entries above Zbrushcoremini still unchecked; Blender.exe may be there.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 184,
+   "belief_present": 45,
+   "fx": 98.3,
+   "fy": 150.6,
+   "in_tok": 2305,
+   "out_tok": 66
+  },
+  {
+   "observation": "Process list top entries above Zbrushcoremini are still unchecked; list may continue upward.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 170,
+   "belief_present": 45,
+   "fx": 56.8,
+   "fy": 184.4,
+   "in_tok": 2347,
+   "out_tok": 64
+  },
+  {
+   "observation": "Process list top entries above Zbrushcoremini still unchecked; list may extend upward past visible area.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 182,
+   "belief_present": 45,
+   "fx": 59.6,
+   "fy": 168.5,
+   "in_tok": 2387,
+   "out_tok": 67
+  },
+  {
+   "observation": "Process list top entries above Zbrushcoremini still unchecked; list may extend upward past visible area.",
+   "decision": "fixate",
+   "x": 50,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 61.4,
+   "fy": 181.5,
+   "in_tok": 2430,
+   "out_tok": 67
+  },
+  {
+   "observation": "Process list top entries above Zbrushcoremini still unchecked; list may extend upward.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 185,
+   "belief_present": 40,
+   "fx": 51.3,
+   "fy": 154.0,
+   "in_tok": 2473,
+   "out_tok": 63
+  },
+  {
+   "observation": "Process list top entries above Zbrushcoremini still unchecked; list may extend upward past visible area.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 60.8,
+   "fy": 188.2,
+   "in_tok": 2512,
+   "out_tok": 67
+  },
+  {
+   "observation": "Process list ends near x64.exe at bottom; top entries already checked, bottom unexplored.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 452,
+   "belief_present": 40,
+   "fx": 57.9,
+   "fy": 157.0,
+   "in_tok": 2555,
+   "out_tok": 438
+  },
+  {
+   "observation": "Process list bottom entries near Signer and StudioPaint are unchecked; Blender.exe not seen yet.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 145.9,
+   "fy": 410.8,
+   "in_tok": 2596,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blender.exe is visible near bottom of process list inside red circle, at left edge.",
+   "decision": "found",
+   "x": 95,
+   "y": 506,
+   "belief_present": 92,
+   "fx": 78.0,
+   "fy": 474.2,
+   "in_tok": 2643,
+   "out_tok": 59
+  }
+ ]
+}

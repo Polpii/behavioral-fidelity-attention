@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   130.0,
+   345.0
+  ],
+  [
+   120.0,
+   263.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:48+00:00",
+ "seconds": 4.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   120.2,
+   352.5
+  ],
+  [
+   117.7,
+   251.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  117,
+  262
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; sees faint text fragments left near y=343 and y=381, unreadable.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 345,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows Feb 3, 4, 5, 6 rows; Feb 2 row is above, blurred in orange band",
+   "decision": "fixate",
+   "x": 120,
+   "y": 263,
+   "belief_present": 70,
+   "fx": 120.2,
+   "fy": 352.5,
+   "in_tok": 1381,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze is on Feb 2 row which appears to read Thursday, February 2 in the red circle.",
+   "decision": "found",
+   "x": 117,
+   "y": 262,
+   "belief_present": 92,
+   "fx": 117.7,
+   "fy": 251.9,
+   "in_tok": 1431,
+   "out_tok": 65
+  }
+ ]
+}

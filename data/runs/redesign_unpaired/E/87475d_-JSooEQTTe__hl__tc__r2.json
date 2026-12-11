@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "87475d_-JSooEQTTe__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   250.0
+  ],
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   380.0,
+   620.0
+  ],
+  [
+   200.0,
+   330.0
+  ],
+  [
+   900.0,
+   180.0
+  ],
+  [
+   1000.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:05:14+00:00",
+ "seconds": 28.2,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   261.9,
+   252.3
+  ],
+  [
+   948.8,
+   129.6
+  ],
+  [
+   1008.8,
+   240.8
+  ],
+  [
+   373.6,
+   608.5
+  ],
+  [
+   191.9,
+   340.9
+  ],
+  [
+   894.7,
+   295.4
+  ],
+  [
+   980.2,
+   19.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1005,
+  40
+ ],
+ "steps": [
+  {
+   "observation": "Central sharp region shows bright white strip with dark pattern; no readable Search label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2357,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation shows dark bar with partial text, not Search; periphery has no clear search box.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 60,
+   "fx": 261.9,
+   "fy": 252.3,
+   "in_tok": 2409,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-right shows Poker Tour nav text; no Search label visible yet, need to check other areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 948.8,
+   "fy": 129.6,
+   "in_tok": 2449,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows nav bar with Poker Tournaments text; no Search label seen yet.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 1008.8,
+   "fy": 240.8,
+   "in_tok": 2492,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current fixation shows $1,000 and Review text; no Search label here yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 373.6,
+   "fy": 608.5,
+   "in_tok": 2533,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current fixation shows Cash Poker rows; no Search label visible, periphery unclear.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 191.9,
+   "fy": 340.9,
+   "in_tok": 2568,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fixation shows a tan button with blurred text; not clearly Search yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 894.7,
+   "fy": 295.4,
+   "in_tok": 2608,
+   "out_tok": 66
+  },
+  {
+   "observation": "Search box with 'Search..' placeholder visible at top right, under current gaze, looks like target.",
+   "decision": "found",
+   "x": 1005,
+   "y": 40,
+   "belief_present": 85,
+   "fx": 980.2,
+   "fy": 19.6,
+   "in_tok": 2644,
+   "out_tok": 64
+  }
+ ]
+}

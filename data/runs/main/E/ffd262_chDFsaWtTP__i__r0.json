@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "ffd262_chDFsaWtTP",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4df59e",
+  "patience": 23,
+  "speed": 0.052,
+  "hasty": 0.181,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   900.0,
+   130.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   700.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:04:55+00:00",
+ "seconds": 15.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   277.4,
+   220.8
+  ],
+  [
+   996.2,
+   241.6
+  ],
+  [
+   484.9,
+   590.5
+  ],
+  [
+   709.8,
+   610.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  660,
+  642
+ ],
+ "steps": [
+  {
+   "observation": "Red popup 'Severe storms' near center; target is a gray-bar header, not seen yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2368,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze near top-left logo area; 'Become a Member' and faint header text, no Honor for Pops visible",
+   "decision": "fixate",
+   "x": 900,
+   "y": 130,
+   "belief_present": 35,
+   "fx": 277.4,
+   "fy": 220.8,
+   "in_tok": 2421,
+   "out_tok": 75
+  },
+  {
+   "observation": "Search box area sharp; no 'Honor for Pops' text here, only search terms and web search.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 996.2,
+   "fy": 241.6,
+   "in_tok": 2467,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on photo thumbnail; no target text visible; faint gray bars below popup",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 484.9,
+   "fy": 590.5,
+   "in_tok": 2507,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze near list; row reads 'Honor for Pops' partially visible at y~642, appears to match target.",
+   "decision": "found",
+   "x": 660,
+   "y": 642,
+   "belief_present": 80,
+   "fx": 709.8,
+   "fy": 610.6,
+   "in_tok": 2545,
+   "out_tok": 72
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "agent": "E",
+ "task_id": "174696_LqCmmj2ckb__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "aa5b0c",
+  "patience": 34,
+  "speed": 0.148,
+  "hasty": 0.044,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   150.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   200.0,
+   660.0
+  ],
+  [
+   209.0,
+   300.0
+  ],
+  [
+   180.0,
+   270.0
+  ],
+  [
+   180.0,
+   281.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   200.0,
+   100.0
+  ],
+  [
+   260.0,
+   45.0
+  ],
+  [
+   200.0,
+   46.0
+  ],
+  [
+   160.0,
+   45.0
+  ],
+  [
+   200.0,
+   46.0
+  ],
+  [
+   250.0,
+   45.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:53+00:00",
+ "seconds": 23.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   204.9,
+   156.9
+  ],
+  [
+   229.8,
+   558.7
+  ],
+  [
+   209.5,
+   664.6
+  ],
+  [
+   173.3,
+   362.2
+  ],
+  [
+   180.3,
+   281.2
+  ],
+  [
+   180.0,
+   281.1
+  ],
+  [
+   215.5,
+   415.4
+  ],
+  [
+   234.6,
+   119.7
+  ],
+  [
+   259.9,
+   39.4
+  ],
+  [
+   199.1,
+   45.3
+  ],
+  [
+   159.4,
+   42.1
+  ],
+  [
+   192.7,
+   48.8
+  ],
+  [
+   256.6,
+   48.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  256,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text block in centre; no readable target yet, peripheral text visible above and below.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1333,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows privacy-policy-like text blocks; no readable 'Disclaimer of Privacy' heading yet, need to check upper or lower areas.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 204.9,
+   "fy": 156.9,
+   "in_tok": 1384,
+   "out_tok": 90
+  },
+  {
+   "observation": "Current gaze shows body text; no readable heading yet; check lower block near bottom heading",
+   "decision": "fixate",
+   "x": 200,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 229.8,
+   "fy": 558.7,
+   "in_tok": 1445,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Agree button; text blocks above unreadable; top area not yet checked closely",
+   "decision": "fixate",
+   "x": 209,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 209.5,
+   "fy": 664.6,
+   "in_tok": 1483,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on central blurred text; no readable heading; upper-middle block near y=280 unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 270,
+   "belief_present": 60,
+   "fx": 173.3,
+   "fy": 362.2,
+   "in_tok": 1522,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on central text block; no readable heading; upper-middle area near y=280 still to check closely",
+   "decision": "fixate",
+   "x": 180,
+   "y": 281,
+   "belief_present": 45,
+   "fx": 180.3,
+   "fy": 281.2,
+   "in_tok": 1565,
+   "out_tok": 65
+  },
+  {
+   "observation": "Central text block still unreadable; heading candidates not yet checked in upper area near top.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 281.1,
+   "in_tok": 1606,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on central text; upper blocks checked, top area near y=100 still unchecked closely.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 215.5,
+   "fy": 415.4,
+   "in_tok": 1643,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange header at top shows partial text 'er of Privacy', likely the target; need closer look.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 45,
+   "belief_present": 70,
+   "fx": 234.6,
+   "fy": 119.7,
+   "in_tok": 1684,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange header at top shows partial text 'mer of Privacy' under gaze; likely the target, needs confirmation of full label.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 46,
+   "belief_present": 80,
+   "fx": 259.9,
+   "fy": 39.4,
+   "in_tok": 1724,
+   "out_tok": 75
+  },
+  {
+   "observation": "Orange header at top shows partial text, likely the target; gaze is near it but label not fully confirmed.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 45,
+   "belief_present": 70,
+   "fx": 199.1,
+   "fy": 45.3,
+   "in_tok": 1775,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange header at top reads partially 'Disclaimer of Privacy'; still needs clear confirmation at higher acuity.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 46,
+   "belief_present": 80,
+   "fx": 159.4,
+   "fy": 42.1,
+   "in_tok": 1818,
+   "out_tok": 75
+  },
+  {
+   "observation": "Orange header at top appears to read 'Disclaimer of Privacy' but full label still needs confirmation at higher acuity.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 45,
+   "belief_present": 85,
+   "fx": 192.7,
+   "fy": 48.8,
+   "in_tok": 1869,
+   "out_tok": 75
+  },
+  {
+   "observation": "Orange header label appears to read Disclaimer of Privacy; still want clearer confirmation at higher acuity.",
+   "decision": "found",
+   "x": 256,
+   "y": 48,
+   "belief_present": 92,
+   "fx": 256.6,
+   "fy": 48.8,
+   "in_tok": 1920,
+   "out_tok": 69
+  }
+ ]
+}

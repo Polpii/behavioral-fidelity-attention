@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "174696_LqCmmj2ckb__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a021c0",
+  "patience": 17,
+  "speed": -0.026,
+  "hasty": 0.065,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   200.0
+  ],
+  [
+   180.0,
+   90.0
+  ],
+  [
+   180.0,
+   40.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:23+00:00",
+ "seconds": 6.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   191.1,
+   196.7
+  ],
+  [
+   174.5,
+   103.3
+  ],
+  [
+   183.4,
+   47.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  183,
+  47
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text paragraphs visible; gaze on central text block, no clear target heading yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1336,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred text blocks; current gaze shows 'a better experience' text, not the target heading.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 191.1,
+   "fy": 196.7,
+   "in_tok": 1389,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows body text; target heading 'Disclaimer of Privacy' is likely the top bar title, partly visible.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 174.5,
+   "fy": 103.3,
+   "in_tok": 1429,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on top bar; title reads 'Disclaimer of Priva...' partly visible, matching target heading.",
+   "decision": "found",
+   "x": 183,
+   "y": 47,
+   "belief_present": 92,
+   "fx": 183.4,
+   "fy": 47.7,
+   "in_tok": 1480,
+   "out_tok": 69
+  }
+ ]
+}

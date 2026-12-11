@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "bb23c6_7AZ86aknay",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:44:04+00:00",
+ "seconds": 5.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   610.0
+  ],
+  [
+   206.0,
+   575.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Central poster with blurred title 'HIDDEN' and figure; no button visible yet, blue areas at bottom",
+   "decision": "fixate",
+   "x": 206,
+   "y": 610,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1243,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blue banner with blurred 'GET TICKETS' text visible near gaze; text is readable in the sharp region",
+   "decision": "fixate",
+   "x": 206,
+   "y": 575,
+   "belief_present": 85,
+   "fx": 206.0,
+   "fy": 610.0,
+   "in_tok": 1303,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blue banner with GET TICKETS text is sharp at current gaze, matching target.",
+   "decision": "found",
+   "x": 206,
+   "y": 575,
+   "belief_present": 97,
+   "fx": 206.0,
+   "fy": 575.0,
+   "in_tok": 1350,
+   "out_tok": 65
+  }
+ ]
+}

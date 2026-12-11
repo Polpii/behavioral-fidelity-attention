@@ -1,0 +1,674 @@
+{
+ "agent": "D",
+ "task_id": "95ce3a_nw5iboy4nC",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:18:06+00:00",
+ "seconds": 135.0,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   820.0,
+   345.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   400.0,
+   690.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   1100.0,
+   800.0
+  ],
+  [
+   1300.0,
+   800.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1200.0,
+   500.0
+  ],
+  [
+   1075.0,
+   595.0
+  ],
+  [
+   1200.0,
+   500.0
+  ],
+  [
+   1200.0,
+   800.0
+  ],
+  [
+   150.0,
+   800.0
+  ],
+  [
+   400.0,
+   880.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   150.0,
+   470.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   700.0,
+   870.0
+  ],
+  [
+   900.0,
+   700.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1100.0,
+   700.0
+  ],
+  [
+   1300.0,
+   600.0
+  ],
+  [
+   1300.0,
+   780.0
+  ],
+  [
+   1000.0,
+   860.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1100.0,
+   860.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1000.0,
+   700.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   700.0,
+   820.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  700,
+  820
+ ],
+ "steps": [
+  {
+   "observation": "Dark blurred page area with orange bar; no readable text in periphery yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2545,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows dark area with hand and orange bar; no readable text; try upper region.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 2594,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze shows 'loud Go+' text, not 'learn more'; need to search elsewhere.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 180.0,
+   "in_tok": 2634,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze shows 'Discov' text on left; 'learn more' not seen yet; orange button at center-right unread.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 345,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 200.0,
+   "in_tok": 2677,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on orange 'Try it free for 30 days' button; not target. Other areas unread; check lower-left and bottom text.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 820.0,
+   "fy": 345.0,
+   "in_tok": 2725,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on search field and 'Hear wha' text; no 'learn more' readable yet nearby.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 620.0,
+   "in_tok": 2777,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on 'Hear what' heading; bottom row of cards unread, possible link text there.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 55,
+   "fx": 400.0,
+   "fy": 690.0,
+   "in_tok": 2820,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on bottom card artwork; no readable learn more yet; check lower right area.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 800,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 780.0,
+   "in_tok": 2861,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on dark purple card at bottom right; text unreadable; lower right cards unread.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 800,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 800.0,
+   "in_tok": 2900,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on bottom-right card with jet ski artwork; no readable text; remaining areas unread below fold.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 1300.0,
+   "fy": 800.0,
+   "in_tok": 2941,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom cards visible but text unreadable; lower area below fold unexplored; no learn more seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 2988,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on dark card with unreadable art; no learn more visible; check middle card region",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 780.0,
+   "in_tok": 3033,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom cards visible; no readable learn more yet; lower area below fold unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3072,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on dark area near hero; the orange blob at right of search bar might hold a link.",
+   "decision": "fixate",
+   "x": 1075,
+   "y": 595,
+   "belief_present": 35,
+   "fx": 1200.0,
+   "fy": 500.0,
+   "in_tok": 3112,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Upload your own button; text readable but not target; check remaining unread areas.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 1075.0,
+   "fy": 595.0,
+   "in_tok": 3153,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on dark hero area near right; no readable learn more yet; unread regions remain at bottom-left and lower cards.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 500.0,
+   "in_tok": 3192,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on bottom-right jet ski card already checked; bottom-left card region unread, possible learn more link there.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 800,
+   "belief_present": 35,
+   "fx": 1200.0,
+   "fy": 800.0,
+   "in_tok": 3243,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Silk Sonic card; bottom-left area unread, no learn more seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 800.0,
+   "in_tok": 3290,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Silk Sonic card; remaining unread areas are bottom-middle and lower cards below fold.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 880.0,
+   "in_tok": 3332,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom card region near current gaze is blurred; the lower-middle area below fold unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 3379,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on dark purple card; text unreadable; much of page inspected, no learn more seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 780.0,
+   "in_tok": 3421,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many areas inspected; no learn more seen; unread area is hero left side near bottom-left text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 3463,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on hand area in hero; left side text unread; unread regions remain near bottom-left hero text.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 3504,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on hero hand area; left hero text and lower-left regions still unread.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 3548,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on hero left area; lower-left and hero text regions still unread; no learn more seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 470.0,
+   "in_tok": 3585,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on empty left area near search; no readable learn more; lower-left cards unread.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 3626,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on bottom-left card with red circle; text still unreadable, lower area below fold unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 880.0,
+   "in_tok": 3664,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-left card region still unreadable; lower area below fold unexplored, no learn more seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 880.0,
+   "in_tok": 3708,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many areas inspected; no learn more seen; bottom cards below fold unexplored, try middle-bottom card text area.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 870.0,
+   "in_tok": 3750,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on middle card area; no readable learn more; lower region still unread",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 700.0,
+   "in_tok": 3799,
+   "out_tok": 63
+  },
+  {
+   "observation": "Hero, search, and visible cards checked; lower area below fold still unexplored, no learn more seen.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 3833,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on empty white area right of Hear what heading; no readable learn more; lower cards unread.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 700.0,
+   "in_tok": 3877,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on empty white area near red circle; no readable learn more; bottom area below fold unexplored",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 1300.0,
+   "fy": 600.0,
+   "in_tok": 3920,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-right jet ski card checked; lower area below fold unexplored, no learn more seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 1300.0,
+   "fy": 780.0,
+   "in_tok": 3963,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on purple card; remaining unread area is below fold, lower page unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 860.0,
+   "in_tok": 4008,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many areas checked; bottom cards below fold unexplored; no learn more seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 4047,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom cards checked; lower page below fold unexplored; no learn more seen after many fixations.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 4087,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many areas checked; bottom cards below fold unexplored; no learn more seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 4130,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on purple card; many areas checked, lower page below fold unexplored, no learn more seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 860.0,
+   "in_tok": 4170,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Upload button region again; many areas checked, lower page below fold unexplored, no learn more seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 4214,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many areas checked; lower page below fold unexplored; no learn more seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 700.0,
+   "in_tok": 4261,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on hero area; many regions checked, no learn more seen; lower page unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 820,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 4299,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom cards checked repeatedly; lower page below fold unexplored, no learn more seen.",
+   "decision": "absent",
+   "x": 700,
+   "y": 820,
+   "belief_present": 15,
+   "fx": 700.0,
+   "fy": 820.0,
+   "in_tok": 4339,
+   "out_tok": 65
+  }
+ ]
+}

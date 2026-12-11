@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   700.0,
+   300.0
+  ],
+  [
+   820.0,
+   240.0
+  ],
+  [
+   822.0,
+   283.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:49:01+00:00",
+ "seconds": 9.9,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   685.5,
+   318.9
+  ],
+  [
+   816.3,
+   241.5
+  ],
+  [
+   821.2,
+   280.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  821,
+  283
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows partial menu text; blue-orange banner target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2301,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange box at upper right resembles target banner, text blurred; need to check closely.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 685.5,
+   "fy": 318.9,
+   "in_tok": 2352,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange banner with My Home and My Business is right at gaze; target's My Business banner likely here.",
+   "decision": "fixate",
+   "x": 822,
+   "y": 283,
+   "belief_present": 70,
+   "fx": 816.3,
+   "fy": 241.5,
+   "in_tok": 2388,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on orange banner showing My Business; target text appears sharp here, matching layout.",
+   "decision": "found",
+   "x": 821,
+   "y": 283,
+   "belief_present": 85,
+   "fx": 821.2,
+   "fy": 280.7,
+   "in_tok": 2429,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "1b307f_DS48IkUFDC",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:44+00:00",
+ "seconds": 7.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   290.0,
+   298.0
+  ],
+  [
+   285.0,
+   220.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  277,
+  220
+ ],
+ "steps": [
+  {
+   "observation": "Dark textured background with grey smoky blobs; no button-like text visible near gaze",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1241,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on grey slider bar; a blurry button-like element at upper right near 'Calib' area",
+   "decision": "fixate",
+   "x": 290,
+   "y": 298,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 300.0,
+   "in_tok": 1291,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on a 'Test' button; a 'Calibrate' button is visible at upper right, not yet read clearly",
+   "decision": "fixate",
+   "x": 285,
+   "y": 220,
+   "belief_present": 60,
+   "fx": 290.0,
+   "fy": 298.0,
+   "in_tok": 1333,
+   "out_tok": 72
+  },
+  {
+   "observation": "Calibrate button at upper right is within gaze circle; text reads Calibrate clearly.",
+   "decision": "found",
+   "x": 277,
+   "y": 220,
+   "belief_present": 95,
+   "fx": 285.0,
+   "fy": 220.0,
+   "in_tok": 1381,
+   "out_tok": 62
+  }
+ ]
+}

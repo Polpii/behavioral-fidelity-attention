@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "533099_WiEq7b162o__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   181.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:08+00:00",
+ "seconds": 4.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   181.6,
+   115.7
+  ],
+  [
+   171.0,
+   58.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  170,
+  58
+ ],
+ "steps": [
+  {
+   "observation": "Blank white center; blurred blue header at top and brown footer at bottom, no readable elements yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1330,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows a grey row reading 'selected' near header; target text not confirmed yet.",
+   "decision": "fixate",
+   "x": 181,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 181.6,
+   "fy": 115.7,
+   "in_tok": 1385,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows 'Printer Options' text in blue header, partially legible; looks like target.",
+   "decision": "found",
+   "x": 170,
+   "y": 58,
+   "belief_present": 85,
+   "fx": 171.0,
+   "fy": 58.7,
+   "in_tok": 1426,
+   "out_tok": 63
+  }
+ ]
+}

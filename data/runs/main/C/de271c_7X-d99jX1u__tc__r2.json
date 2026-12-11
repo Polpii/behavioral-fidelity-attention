@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "de271c_7X-d99jX1u",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:52:41+00:00",
+ "seconds": 4.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   275.0,
+   630.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  275,
+  632
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen; orange logo at top, green button bottom-right near y=630 likely target area",
+   "decision": "fixate",
+   "x": 275,
+   "y": 630,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1215,
+   "out_tok": 64
+  },
+  {
+   "observation": "Green button labelled play is visible at bottom right, within current gaze area, looks like target",
+   "decision": "found",
+   "x": 275,
+   "y": 632,
+   "belief_present": 92,
+   "fx": 275.0,
+   "fy": 630.0,
+   "in_tok": 1268,
+   "out_tok": 64
+  }
+ ]
+}

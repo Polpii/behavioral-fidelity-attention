@@ -1,0 +1,145 @@
+{
+ "agent": "C",
+ "task_id": "c71a6f_0dSsbwBU70",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:43:24+00:00",
+ "seconds": 29.9,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   1110.0,
+   22.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   60.0,
+   25.0
+  ],
+  [
+   640.0,
+   25.0
+  ],
+  [
+   600.0,
+   24.0
+  ],
+  [
+   510.0,
+   24.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  510,
+  24
+ ],
+ "steps": [
+  {
+   "observation": "Blurred video page with Watch Live overlay; no legible Search label visible yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1839,
+   "out_tok": 61
+  },
+  {
+   "observation": "Top bar icons visible: home, upload, notifications; no Search label seen clearly yet",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 22,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 60.0,
+   "in_tok": 1889,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-right icons visible; no Search label seen; left sidebar and bottom thumbnails unexplored",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 1110.0,
+   "fy": 22.0,
+   "in_tok": 1929,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left sidebar shows user list with names; no Search label visible yet; search bar likely near top-left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 25,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 300.0,
+   "in_tok": 1973,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-left logo area sharp; no Search bar visible there; search field likely near top center.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 25,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 25.0,
+   "in_tok": 2015,
+   "out_tok": 62
+  },
+  {
+   "observation": "Search bar at top center is near gaze; placeholder text 'Search' is blurred but field is there, need to read it sharply.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 24,
+   "belief_present": 70,
+   "fx": 640.0,
+   "fy": 25.0,
+   "in_tok": 2053,
+   "out_tok": 74
+  },
+  {
+   "observation": "Search bar at top center; placeholder text 'Search' sits left of the plus icon, needs sharp view.",
+   "decision": "fixate",
+   "x": 510,
+   "y": 24,
+   "belief_present": 85,
+   "fx": 600.0,
+   "fy": 24.0,
+   "in_tok": 2103,
+   "out_tok": 219
+  },
+  {
+   "observation": "Gaze now on search bar placeholder; the 'Search' text is sharp and matches the target label.",
+   "decision": "found",
+   "x": 510,
+   "y": 24,
+   "belief_present": 95,
+   "fx": 510.0,
+   "fy": 24.0,
+   "in_tok": 2148,
+   "out_tok": 69
+  }
+ ]
+}

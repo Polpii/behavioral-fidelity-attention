@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "5e2ff9_kwwRbupiXD",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:07+00:00",
+ "seconds": 7.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   80.0,
+   180.0
+  ],
+  [
+   46.0,
+   226.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  46,
+  226
+ ],
+ "steps": [
+  {
+   "observation": "Blurred form screen; labels near top-left, unclear which is Age; need to check upper-left area.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1211,
+   "out_tok": 66
+  },
+  {
+   "observation": "Red circle shows BASIC header and Age label clearly visible near left middle",
+   "decision": "fixate",
+   "x": 46,
+   "y": 226,
+   "belief_present": 70,
+   "fx": 80.0,
+   "fy": 180.0,
+   "in_tok": 1266,
+   "out_tok": 58
+  },
+  {
+   "observation": "Age label and May 09 2017 value are sharp inside the red circle.",
+   "decision": "found",
+   "x": 46,
+   "y": 226,
+   "belief_present": 97,
+   "fx": 46.0,
+   "fy": 226.0,
+   "in_tok": 1300,
+   "out_tok": 55
+  }
+ ]
+}

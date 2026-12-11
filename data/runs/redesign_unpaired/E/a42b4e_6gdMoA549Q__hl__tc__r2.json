@@ -1,0 +1,659 @@
+{
+ "agent": "E",
+ "task_id": "a42b4e_6gdMoA549Q__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8af58",
+  "patience": 17,
+  "speed": -0.36,
+  "hasty": 0.413,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   450.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   110.0,
+   560.0
+  ],
+  [
+   60.0,
+   540.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   44.0,
+   650.0
+  ],
+  [
+   200.0,
+   650.0
+  ],
+  [
+   340.0,
+   420.0
+  ],
+  [
+   330.0,
+   470.0
+  ],
+  [
+   355.0,
+   355.0
+  ],
+  [
+   60.0,
+   480.0
+  ],
+  [
+   30.0,
+   480.0
+  ],
+  [
+   20.0,
+   478.0
+  ],
+  [
+   30.0,
+   478.0
+  ],
+  [
+   22.0,
+   479.0
+  ],
+  [
+   22.0,
+   480.0
+  ],
+  [
+   40.0,
+   470.0
+  ],
+  [
+   30.0,
+   520.0
+  ],
+  [
+   30.0,
+   600.0
+  ],
+  [
+   40.0,
+   420.0
+  ],
+  [
+   40.0,
+   540.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   354.0,
+   300.0
+  ],
+  [
+   300.0,
+   380.0
+  ],
+  [
+   60.0,
+   480.0
+  ],
+  [
+   60.0,
+   415.0
+  ],
+  [
+   40.0,
+   540.0
+  ],
+  [
+   30.0,
+   600.0
+  ],
+  [
+   30.0,
+   355.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:12:34+00:00",
+ "seconds": 50.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   213.0,
+   443.6
+  ],
+  [
+   305.9,
+   304.1
+  ],
+  [
+   120.0,
+   536.7
+  ],
+  [
+   63.4,
+   555.0
+  ],
+  [
+   300.1,
+   597.8
+  ],
+  [
+   44.6,
+   603.8
+  ],
+  [
+   42.7,
+   659.9
+  ],
+  [
+   209.4,
+   630.9
+  ],
+  [
+   365.3,
+   416.4
+  ],
+  [
+   330.8,
+   462.7
+  ],
+  [
+   354.3,
+   356.1
+  ],
+  [
+   52.7,
+   471.4
+  ],
+  [
+   27.5,
+   479.1
+  ],
+  [
+   20.9,
+   478.5
+  ],
+  [
+   29.7,
+   478.6
+  ],
+  [
+   23.2,
+   479.6
+  ],
+  [
+   22.1,
+   480.1
+  ],
+  [
+   39.5,
+   469.0
+  ],
+  [
+   30.8,
+   511.9
+  ],
+  [
+   30.3,
+   602.2
+  ],
+  [
+   41.0,
+   424.4
+  ],
+  [
+   49.4,
+   549.8
+  ],
+  [
+   354.6,
+   427.2
+  ],
+  [
+   298.4,
+   467.4
+  ],
+  [
+   323.0,
+   607.1
+  ],
+  [
+   350.8,
+   316.7
+  ],
+  [
+   303.4,
+   387.7
+  ],
+  [
+   94.6,
+   457.8
+  ],
+  [
+   51.9,
+   412.6
+  ],
+  [
+   55.7,
+   536.9
+  ],
+  [
+   33.3,
+   601.3
+  ],
+  [
+   11.6,
+   322.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  38,
+  294
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue field with green top, white band; text in centre-ish reads unclear, not Beans yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 450,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 68
+  },
+  {
+   "observation": "Centre shows text fragments 'items to your s' and 'ems that don't hel', no Beans visible yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 213.0,
+   "fy": 443.6,
+   "in_tok": 1397,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blue field with text fragments in centre; no Beans label visible yet; periphery shows green, white, orange blobs.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 305.9,
+   "fy": 304.1,
+   "in_tok": 1442,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows blurred text near 'Tap to add items'; a faint label at left edge around y=540 may be relevant.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 536.7,
+   "in_tok": 1490,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows 'Chicken' and 'Chicken breast' labels on left; no Beans yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 63.4,
+   "fy": 555.0,
+   "in_tok": 1541,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows Chicken breasts label; faint list items on left and right, no Beans yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 300.1,
+   "fy": 597.8,
+   "in_tok": 1586,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Chicken breast label; left list items blurred, no Beans visible yet.",
+   "decision": "fixate",
+   "x": 44,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 44.6,
+   "fy": 603.8,
+   "in_tok": 1627,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows 'Lebanese Fur...' label at bottom left; no Beans visible yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 42.7,
+   "fy": 659.9,
+   "in_tok": 1668,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom list shows Lebanese item and blurred labels; no Beans seen yet, check upper list area.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 209.4,
+   "fy": 630.9,
+   "in_tok": 1712,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows red circle over blue area; list items on right faint, no Beans readable yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 365.3,
+   "fy": 416.4,
+   "in_tok": 1757,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right-side list items near y=290-360 are faint; Beans label not yet readable, check upper right list.",
+   "decision": "fixate",
+   "x": 355,
+   "y": 355,
+   "belief_present": 45,
+   "fx": 330.8,
+   "fy": 462.7,
+   "in_tok": 1797,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blue overlay with faint list items on left and right; no Beans label readable yet, check left list around y=480.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 354.3,
+   "fy": 356.1,
+   "in_tok": 1840,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left list around y=480 shows blurred label near 'Bu...' partially visible, possibly Beans.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 52.7,
+   "fy": 471.4,
+   "in_tok": 1884,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left list near y=480 shows partial label 'Bu...' possibly Beans; need closer look.",
+   "decision": "fixate",
+   "x": 20,
+   "y": 478,
+   "belief_present": 60,
+   "fx": 27.5,
+   "fy": 479.1,
+   "in_tok": 1928,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left list near y=480 shows partial label possibly Beans; gaze is right on it now but still blurred",
+   "decision": "fixate",
+   "x": 30,
+   "y": 478,
+   "belief_present": 45,
+   "fx": 20.9,
+   "fy": 478.5,
+   "in_tok": 1970,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left list near y=480 still blurred; partial label possibly Beans, gaze on it but unreadable.",
+   "decision": "fixate",
+   "x": 22,
+   "y": 479,
+   "belief_present": 55,
+   "fx": 29.7,
+   "fy": 478.6,
+   "in_tok": 2013,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left list label near y=480 still blurry, possibly 'Beans'; gaze has not resolved it.",
+   "decision": "fixate",
+   "x": 22,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 23.2,
+   "fy": 479.6,
+   "in_tok": 2057,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left list label near y=480 still blurry under gaze; unresolved, possibly Beans, but the overlay covers it.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 22.1,
+   "fy": 480.1,
+   "in_tok": 2101,
+   "out_tok": 78
+  },
+  {
+   "observation": "Left list label near y=480 still blurry under gaze; overlay covers it, unresolved.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 39.5,
+   "fy": 469.0,
+   "in_tok": 2150,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left list label near y=480 still unreadable under overlay; many fixations spent there.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 30.8,
+   "fy": 511.9,
+   "in_tok": 2190,
+   "out_tok": 61
+  },
+  {
+   "observation": "Left list label near y=480 still unreadable under overlay; many fixations spent, try elsewhere on left list.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 30.3,
+   "fy": 602.2,
+   "in_tok": 2227,
+   "out_tok": 70
+  },
+  {
+   "observation": "Left list label near y=480 still blurred under overlay; many fixations spent, try elsewhere.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 41.0,
+   "fy": 424.4,
+   "in_tok": 2273,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left list label near y=480 still unreadable under overlay; try the right list area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 49.4,
+   "fy": 549.8,
+   "in_tok": 2315,
+   "out_tok": 59
+  },
+  {
+   "observation": "Right list under overlay near y=410 faint; left list still unreadable; checking right list lower area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 354.6,
+   "fy": 427.2,
+   "in_tok": 2350,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on overlay center; left list label still blurred; right list lower area faint, no Beans readable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 298.4,
+   "fy": 467.4,
+   "in_tok": 2391,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right list items near y=290-360 faint; overlay hides left labels; still no readable Beans.",
+   "decision": "fixate",
+   "x": 354,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 323.0,
+   "fy": 607.1,
+   "in_tok": 2434,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right list near y=290-360 still faint; top-right item unreadable, many fixations spent.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 350.8,
+   "fy": 316.7,
+   "in_tok": 2475,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on overlay center; left list labels still blurred under overlay, no readable Beans yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 303.4,
+   "fy": 387.7,
+   "in_tok": 2515,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left list label near y=480 still blurred under overlay; many fixations spent, try the list area lower left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 415,
+   "belief_present": 45,
+   "fx": 94.6,
+   "fy": 457.8,
+   "in_tok": 2557,
+   "out_tok": 72
+  },
+  {
+   "observation": "Left list label near y=480 still blurred under overlay; many fixations spent, try lower left list.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 51.9,
+   "fy": 412.6,
+   "in_tok": 2600,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left list label near y=480 still blurred under overlay; many fixations spent, try lower left list.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 55.7,
+   "fy": 536.9,
+   "in_tok": 2641,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left list labels remain blurred under overlay; many fixations spent, no readable Beans yet.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 355,
+   "belief_present": 40,
+   "fx": 33.3,
+   "fy": 601.3,
+   "in_tok": 2682,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp 'Beans' label inside the red circle, at upper left of list, highlighted.",
+   "decision": "found",
+   "x": 38,
+   "y": 294,
+   "belief_present": 85,
+   "fx": 11.6,
+   "fy": 322.3,
+   "in_tok": 2723,
+   "out_tok": 346
+  }
+ ]
+}

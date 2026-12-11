@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "76822c_tlX6AXYM6u",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:41:09+00:00",
+ "seconds": 4.8,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   330.0,
+   260.0
+  ],
+  [
+   300.0,
+   300.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  262,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Gaze centre shows horizontal grey lines, no readable text; peripheral layout unclear.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1507,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows 'intervals per day' list; target '25 minutes' not seen yet, likely in lower or other list rows.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 330.0,
+   "fy": 260.0,
+   "in_tok": 1562,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze shows 'Work Interval 25 minutes' text clearly in sharp circle.",
+   "decision": "found",
+   "x": 262,
+   "y": 324,
+   "belief_present": 97,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 1614,
+   "out_tok": 69
+  }
+ ]
+}

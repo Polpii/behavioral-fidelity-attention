@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "b02217_ltSXhNj4ik__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "55d636",
+  "patience": 18,
+  "speed": 0.49,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   350.0,
+   620.0
+  ],
+  [
+   200.0,
+   610.0
+  ],
+  [
+   130.0,
+   528.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:04:35+00:00",
+ "seconds": 19.9,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   450.0
+  ],
+  [
+   600.0,
+   450.0
+  ],
+  [
+   290.8,
+   674.9
+  ],
+  [
+   342.9,
+   623.3
+  ],
+  [
+   194.8,
+   591.6
+  ],
+  [
+   124.0,
+   516.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  124,
+  516
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a red poster-like object near center; no clear green background visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2347,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red poster with text near center; target green background not seen yet; check poster text.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2399,
+   "out_tok": 57
+  },
+  {
+   "observation": "Red poster near center; no green background visible yet; check other regions.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2432,
+   "out_tok": 54
+  },
+  {
+   "observation": "Current gaze shows 'Learn...' area partly visible near bottom-left; text 'Here' and 'Market' nearby, green not yet confirmed.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 290.8,
+   "fy": 674.9,
+   "in_tok": 2462,
+   "out_tok": 85
+  },
+  {
+   "observation": "Email Marketing button sharp at gaze; not Learn More; green background not seen yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 610,
+   "belief_present": 50,
+   "fx": 342.9,
+   "fy": 623.3,
+   "in_tok": 2523,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-green button partly visible at left, 'More...' text blurred; need to check it closely.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 528,
+   "belief_present": 60,
+   "fx": 194.8,
+   "fy": 591.6,
+   "in_tok": 2561,
+   "out_tok": 64
+  },
+  {
+   "observation": "Learn More button is sharp at gaze, orange-gold with text, background looks olive-green-ish.",
+   "decision": "found",
+   "x": 124,
+   "y": 516,
+   "belief_present": 92,
+   "fx": 124.0,
+   "fy": 516.4,
+   "in_tok": 2601,
+   "out_tok": 65
+  }
+ ]
+}

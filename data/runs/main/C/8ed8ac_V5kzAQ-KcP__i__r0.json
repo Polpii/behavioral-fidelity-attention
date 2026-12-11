@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "8ed8ac_V5kzAQ-KcP",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:13+00:00",
+ "seconds": 23.0,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   470.0,
+   200.0
+  ],
+  [
+   880.0,
+   300.0
+  ],
+  [
+   880.0,
+   540.0
+  ],
+  [
+   830.0,
+   604.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  830,
+  604
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; center shows empty white area; menu items nearby with text like Opacity Down; target text unclear",
+   "decision": "fixate",
+   "x": 470,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1825,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred list of hotkey items; target 'Monitor: Off' not seen yet, check right panel",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 470.0,
+   "fy": 200.0,
+   "in_tok": 1884,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right panel shows Send Key, Run Command, Send Text; target not clearly seen yet",
+   "decision": "fixate",
+   "x": 880,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 880.0,
+   "fy": 300.0,
+   "in_tok": 1927,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right panel shows Monitor: Off text around y=603 in periphery, unsharp",
+   "decision": "fixate",
+   "x": 830,
+   "y": 604,
+   "belief_present": 70,
+   "fx": 880.0,
+   "fy": 540.0,
+   "in_tok": 1967,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Monitor: Off text region; matches target text in red circle",
+   "decision": "found",
+   "x": 830,
+   "y": 604,
+   "belief_present": 95,
+   "fx": 830.0,
+   "fy": 604.0,
+   "in_tok": 2005,
+   "out_tok": 55
+  }
+ ]
+}

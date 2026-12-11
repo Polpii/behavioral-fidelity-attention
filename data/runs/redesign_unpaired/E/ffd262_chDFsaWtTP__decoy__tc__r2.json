@@ -1,0 +1,754 @@
+{
+ "agent": "E",
+ "task_id": "ffd262_chDFsaWtTP__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0a02de",
+  "patience": 25,
+  "speed": 0.087,
+  "hasty": 0.1,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   250.0,
+   300.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1040.0,
+   340.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1040.0,
+   470.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   430.0,
+   860.0
+  ],
+  [
+   700.0,
+   850.0
+  ],
+  [
+   700.0,
+   850.0
+  ],
+  [
+   830.0,
+   870.0
+  ],
+  [
+   200.0,
+   860.0
+  ],
+  [
+   300.0,
+   860.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   100.0,
+   860.0
+  ],
+  [
+   400.0,
+   880.0
+  ],
+  [
+   520.0,
+   860.0
+  ],
+  [
+   900.0,
+   880.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1000.0,
+   700.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   560.0,
+   820.0
+  ],
+  [
+   600.0,
+   780.0
+  ],
+  [
+   780.0,
+   880.0
+  ],
+  [
+   780.0,
+   880.0
+  ],
+  [
+   900.0,
+   860.0
+  ],
+  [
+   600.0,
+   890.0
+  ],
+  [
+   640.0,
+   880.0
+  ],
+  [
+   640.0,
+   890.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   700.0,
+   895.0
+  ],
+  [
+   760.0,
+   895.0
+  ],
+  [
+   717.0,
+   870.0
+  ],
+  [
+   717.0,
+   862.0
+  ],
+  [
+   600.0,
+   890.0
+  ],
+  [
+   596.0,
+   880.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:07:48+00:00",
+ "seconds": 115.9,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   259.6,
+   290.5
+  ],
+  [
+   961.1,
+   238.0
+  ],
+  [
+   1047.2,
+   340.6
+  ],
+  [
+   1046.2,
+   593.6
+  ],
+  [
+   1046.2,
+   474.6
+  ],
+  [
+   282.7,
+   637.8
+  ],
+  [
+   179.5,
+   784.5
+  ],
+  [
+   416.4,
+   791.0
+  ],
+  [
+   431.0,
+   849.3
+  ],
+  [
+   640.9,
+   850.1
+  ],
+  [
+   696.9,
+   853.4
+  ],
+  [
+   818.3,
+   871.9
+  ],
+  [
+   158.8,
+   898.4
+  ],
+  [
+   302.5,
+   844.7
+  ],
+  [
+   203.4,
+   716.8
+  ],
+  [
+   89.0,
+   845.9
+  ],
+  [
+   372.5,
+   876.2
+  ],
+  [
+   484.7,
+   864.9
+  ],
+  [
+   875.3,
+   879.0
+  ],
+  [
+   1004.5,
+   883.4
+  ],
+  [
+   957.9,
+   700.4
+  ],
+  [
+   688.0,
+   841.5
+  ],
+  [
+   563.4,
+   811.7
+  ],
+  [
+   601.7,
+   774.3
+  ],
+  [
+   756.4,
+   843.9
+  ],
+  [
+   778.8,
+   881.7
+  ],
+  [
+   900.0,
+   867.0
+  ],
+  [
+   582.6,
+   869.8
+  ],
+  [
+   652.4,
+   868.2
+  ],
+  [
+   644.0,
+   891.2
+  ],
+  [
+   697.5,
+   875.3
+  ],
+  [
+   704.3,
+   894.6
+  ],
+  [
+   755.3,
+   891.6
+  ],
+  [
+   718.0,
+   872.8
+  ],
+  [
+   714.7,
+   861.8
+  ],
+  [
+   596.7,
+   899.0
+  ],
+  [
+   597.1,
+   880.1
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  597,
+  880
+ ],
+ "steps": [
+  {
+   "observation": "Red popup with 'Severe storms' text; brown background not seen here; checking elsewhere.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2344,
+   "out_tok": 65
+  },
+  {
+   "observation": "Masthead with nav links visible; no brown-background element like 'Honor for pops' seen yet here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 259.6,
+   "fy": 290.5,
+   "in_tok": 2398,
+   "out_tok": 68
+  },
+  {
+   "observation": "Search box and Web search radio at top right; no brown-background element visible here.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 340,
+   "belief_present": 40,
+   "fx": 961.1,
+   "fy": 238.0,
+   "in_tok": 2441,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze near Subscribe NOW button; dark button, not the target; peripheral blur elsewhere.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 1047.2,
+   "fy": 340.6,
+   "in_tok": 2475,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows vacation home ad with red circle; no Honor for pops text readable here.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 1046.2,
+   "fy": 593.6,
+   "in_tok": 2521,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows Listen Now ad; no Honor for pops text readable; unexplored areas remain left and bottom.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 1046.2,
+   "fy": 474.6,
+   "in_tok": 2560,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows a swing set in a park photo; no brown-background Honor element readable.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 282.7,
+   "fy": 637.8,
+   "in_tok": 2608,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows Local News headlines; text readable but no Honor for pops yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 179.5,
+   "fy": 784.5,
+   "in_tok": 2645,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on Local News area; the What's New thumbnail below is sharp but not the target",
+   "decision": "fixate",
+   "x": 430,
+   "y": 860,
+   "belief_present": 55,
+   "fx": 416.4,
+   "fy": 791.0,
+   "in_tok": 2681,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows Beauty of place painting caption; no Honor for pops text here yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 850,
+   "belief_present": 60,
+   "fx": 431.0,
+   "fy": 849.3,
+   "in_tok": 2719,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on What's New area; thumbnails and captions visible, no Honor for pops yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 850,
+   "belief_present": 45,
+   "fx": 640.9,
+   "fy": 850.1,
+   "in_tok": 2759,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on Idiot brothers caption; no Honor for pops visible, remaining unexplored lower-left and bottom areas.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 696.9,
+   "fy": 853.4,
+   "in_tok": 2800,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at bottom-right Most Recent area; unexplored lower-left and bottom remain, no target seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 818.3,
+   "fy": 871.9,
+   "in_tok": 2854,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at lower-left Local News; bottom edge text unreadable; need to check bottom-left area further.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 158.8,
+   "fy": 898.4,
+   "in_tok": 2903,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on Local News bottom; no Honor for pops text readable yet, bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 302.5,
+   "fy": 844.7,
+   "in_tok": 2948,
+   "out_tok": 70
+  },
+  {
+   "observation": "Local News area checked; bottom-left corner and bottom edge still unexplored, no target seen.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 203.4,
+   "fy": 716.8,
+   "in_tok": 2994,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on lower-left Local News; bottom edge still unexplored, no Honor for pops seen.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 89.0,
+   "fy": 845.9,
+   "in_tok": 3035,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom-left area; still no Honor for pops visible; bottom edge unexplored toward the right.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 372.5,
+   "fy": 876.2,
+   "in_tok": 3080,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at Beauty of place caption; bottom edge text unreadable; bottom-right area beyond Most Recent unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 484.7,
+   "fy": 864.9,
+   "in_tok": 3127,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at Most Recent Video area; bottom edge still unreadable; no Honor for pops seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 60,
+   "fx": 875.3,
+   "fy": 879.0,
+   "in_tok": 3181,
+   "out_tok": 72
+  },
+  {
+   "observation": "Most Recent Video area at bottom right; bottom edge still unreadable; brown background unexplored near bottom center.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1004.5,
+   "fy": 883.4,
+   "in_tok": 3229,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at bottom-right video area; bottom center brown region still unexplored, no target seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 957.9,
+   "fy": 700.4,
+   "in_tok": 3277,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom center region around Idiot brothers and What's New still unclear; brown area unexplored near bottom center.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 688.0,
+   "fy": 841.5,
+   "in_tok": 3318,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sommore thumbnail and caption visible; no Honor for pops text readable yet; bottom center unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 563.4,
+   "fy": 811.7,
+   "in_tok": 3364,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom center below What's New still blurred; brown background area unexplored near bottom center.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 601.7,
+   "fy": 774.3,
+   "in_tok": 3411,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Idiot brothers area; bottom center still blurred; no Honor for pops seen yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 880,
+   "belief_present": 55,
+   "fx": 756.4,
+   "fy": 843.9,
+   "in_tok": 3449,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at Idiot brothers area; bottom center still blurred, no target seen; unexplored bottom center.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 778.8,
+   "fy": 881.7,
+   "in_tok": 3494,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom edge near current gaze still unreadable; bottom-center brown area unexplored, nothing identified yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 890,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 867.0,
+   "in_tok": 3541,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at Sommore caption; bottom edge text still unreadable; bottom center unexplored.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 582.6,
+   "fy": 869.8,
+   "in_tok": 3589,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom edge below What's New still unreadable; bottom-center area remains unexplored, need closer look.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 890,
+   "belief_present": 45,
+   "fx": 652.4,
+   "fy": 868.2,
+   "in_tok": 3632,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom edge below What's New still unreadable; bottom-center area unexplored, need closer look.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 644.0,
+   "fy": 891.2,
+   "in_tok": 3676,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom edge below What's New still unreadable; bottom-center area unexplored, nothing identified yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 895,
+   "belief_present": 40,
+   "fx": 697.5,
+   "fy": 875.3,
+   "in_tok": 3718,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom edge still unreadable near Idiot brothers; bottom-center brown area unexplored, need closer look at bottom.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 895,
+   "belief_present": 45,
+   "fx": 704.3,
+   "fy": 894.6,
+   "in_tok": 3763,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom edge near gaze still unreadable; bottom-center area blurred, target not yet seen.",
+   "decision": "fixate",
+   "x": 717,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 755.3,
+   "fy": 891.6,
+   "in_tok": 3815,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom edge near gaze still unreadable; bottom-center brown area unexplored, target not seen.",
+   "decision": "fixate",
+   "x": 717,
+   "y": 862,
+   "belief_present": 55,
+   "fx": 718.0,
+   "fy": 872.8,
+   "in_tok": 3858,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom edge still unreadable near gaze; bottom-left and bottom-center remain unclear, target not seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 890,
+   "belief_present": 45,
+   "fx": 714.7,
+   "fy": 861.8,
+   "in_tok": 3902,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom edge still unreadable; bottom-center brown area unexplored, target not seen.",
+   "decision": "fixate",
+   "x": 596,
+   "y": 880,
+   "belief_present": 55,
+   "fx": 596.7,
+   "fy": 899.0,
+   "in_tok": 3950,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom edge stays unreadable after many fixations; no Honor for pops seen.",
+   "decision": "absent",
+   "x": 597,
+   "y": 880,
+   "belief_present": 25,
+   "fx": 597.1,
+   "fy": 880.1,
+   "in_tok": 3994,
+   "out_tok": 300
+  }
+ ]
+}

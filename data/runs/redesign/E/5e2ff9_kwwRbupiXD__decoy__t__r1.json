@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "5e2ff9_kwwRbupiXD__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a3b27",
+  "patience": 30,
+  "speed": -0.062,
+  "hasty": 0.077,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   157.0,
+   200.0
+  ],
+  [
+   60.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:41+00:00",
+ "seconds": 8.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   196.5,
+   76.9
+  ],
+  [
+   157.0,
+   120.8
+  ],
+  [
+   150.4,
+   205.5
+  ],
+  [
+   49.8,
+   289.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  46,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Blurred center view shows only blank background; no readable text nearby.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1316,
+   "out_tok": 55
+  },
+  {
+   "observation": "Top list shows partial text 'acebook' and 'ation' in red circle; no Age visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 196.5,
+   "fy": 76.9,
+   "in_tok": 1360,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows 'Location' and partial text near top; no Age visible yet.",
+   "decision": "fixate",
+   "x": 157,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 157.0,
+   "fy": 120.8,
+   "in_tok": 1403,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows 'om Location' and '2017' text; no Age label visible yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 150.4,
+   "fy": 205.5,
+   "in_tok": 1438,
+   "out_tok": 61
+  },
+  {
+   "observation": "Age label visible in red circle at upper left, near gaze point.",
+   "decision": "found",
+   "x": 46,
+   "y": 225,
+   "belief_present": 95,
+   "fx": 49.8,
+   "fy": 289.2,
+   "in_tok": 1475,
+   "out_tok": 52
+  }
+ ]
+}

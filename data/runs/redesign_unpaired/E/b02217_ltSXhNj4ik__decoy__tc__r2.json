@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "b02217_ltSXhNj4ik__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a7080",
+  "patience": 10,
+  "speed": -0.103,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   150.0,
+   530.0
+  ],
+  [
+   133.0,
+   529.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:04:26+00:00",
+ "seconds": 8.8,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   159.4,
+   567.8
+  ],
+  [
+   138.9,
+   534.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  135,
+  528
+ ],
+ "steps": [
+  {
+   "observation": "Central red poster with small text; green area at left-lower periphery, possibly target region.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 530,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2344,
+   "out_tok": 60
+  },
+  {
+   "observation": "Green button labelled 'Learn More...' visible at left, under the red circle area.",
+   "decision": "fixate",
+   "x": 133,
+   "y": 529,
+   "belief_present": 70,
+   "fx": 159.4,
+   "fy": 567.8,
+   "in_tok": 2393,
+   "out_tok": 60
+  },
+  {
+   "observation": "Green button labelled Learn More... is visible under current gaze, matching target text.",
+   "decision": "found",
+   "x": 135,
+   "y": 528,
+   "belief_present": 95,
+   "fx": 138.9,
+   "fy": 534.8,
+   "in_tok": 2429,
+   "out_tok": 57
+  }
+ ]
+}

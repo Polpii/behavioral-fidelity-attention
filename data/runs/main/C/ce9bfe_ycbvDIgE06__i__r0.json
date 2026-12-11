@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "ce9bfe_ycbvDIgE06",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:05+00:00",
+ "seconds": 12.2,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   752.0,
+   530.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  752,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Sharp region shows body text; a 'Find a Pro' link-like heading appears in right sidebar lower.",
+   "decision": "fixate",
+   "x": 752,
+   "y": 530,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2434,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sidebar heading 'Find a Pro' under gaze appears to match target text in blue.",
+   "decision": "found",
+   "x": 752,
+   "y": 530,
+   "belief_present": 92,
+   "fx": 752.0,
+   "fy": 530.0,
+   "in_tok": 2493,
+   "out_tok": 62
+  }
+ ]
+}

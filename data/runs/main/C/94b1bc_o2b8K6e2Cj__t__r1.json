@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "94b1bc_o2b8K6e2Cj",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:56+00:00",
+ "seconds": 4.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   457.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  457
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on purple ad; white button below reads Cheats GTA VC - Player, blurred but plausible target.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 457,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1221,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on white button reading Cheats GTA VC - Player, looks like the target.",
+   "decision": "found",
+   "x": 206,
+   "y": 457,
+   "belief_present": 92,
+   "fx": 206.0,
+   "fy": 457.0,
+   "in_tok": 1281,
+   "out_tok": 65
+  }
+ ]
+}

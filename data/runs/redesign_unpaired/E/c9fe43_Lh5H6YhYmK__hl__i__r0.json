@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "c9fe43_Lh5H6YhYmK__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "104fea",
+  "patience": 12,
+  "speed": -0.212,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   512.0,
+   277.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   620.0,
+   430.0
+  ],
+  [
+   200.0,
+   320.0
+  ],
+  [
+   97.0,
+   318.0
+  ],
+  [
+   97.0,
+   200.0
+  ],
+  [
+   97.0,
+   395.0
+  ],
+  [
+   95.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:15+00:00",
+ "seconds": 17.1,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   511.6,
+   287.0
+  ],
+  [
+   129.6,
+   83.3
+  ],
+  [
+   592.8,
+   415.1
+  ],
+  [
+   113.4,
+   260.5
+  ],
+  [
+   97.1,
+   322.9
+  ],
+  [
+   81.1,
+   208.9
+  ],
+  [
+   91.3,
+   410.7
+  ],
+  [
+   90.7,
+   462.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  95,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; a small dropdown-like element near center-left shows partial text, possibly candidate.",
+   "decision": "fixate",
+   "x": 512,
+   "y": 277,
+   "belief_present": 30,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1839,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred dark UI; bright top bar and left blue/orange blobs, no clear Blender.exe text yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 511.6,
+   "fy": 287.0,
+   "in_tok": 1895,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top-left shows Advanced and Layout editor items; no Blender.exe text visible yet, periphery unclear.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 129.6,
+   "fy": 83.3,
+   "in_tok": 1943,
+   "out_tok": 77
+  },
+  {
+   "observation": "Central area shows red circle and blurred panels; no Blender.exe text visible here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 592.8,
+   "fy": 415.1,
+   "in_tok": 1991,
+   "out_tok": 61
+  },
+  {
+   "observation": "Process list visible in red circle; no Blender.exe seen yet, list continues below.",
+   "decision": "fixate",
+   "x": 97,
+   "y": 318,
+   "belief_present": 45,
+   "fx": 113.4,
+   "fy": 260.5,
+   "in_tok": 2028,
+   "out_tok": 61
+  },
+  {
+   "observation": "Process list in red circle shows rebelle, Photoshop, Painter; no Blender yet, list continues.",
+   "decision": "fixate",
+   "x": 97,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 97.1,
+   "fy": 322.9,
+   "in_tok": 2065,
+   "out_tok": 69
+  },
+  {
+   "observation": "Process list continues below; Blender.exe not yet seen, check lower entries.",
+   "decision": "fixate",
+   "x": 97,
+   "y": 395,
+   "belief_present": 60,
+   "fx": 81.1,
+   "fy": 208.9,
+   "in_tok": 2110,
+   "out_tok": 59
+  },
+  {
+   "observation": "Process list continues below; Blender.exe not seen yet, check lower entries near bottom.",
+   "decision": "fixate",
+   "x": 95,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 91.3,
+   "fy": 410.7,
+   "in_tok": 2145,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blender.exe appears in orange box at bottom of process list, near gaze",
+   "decision": "found",
+   "x": 95,
+   "y": 506,
+   "belief_present": 92,
+   "fx": 90.7,
+   "fy": 462.3,
+   "in_tok": 2184,
+   "out_tok": 56
+  }
+ ]
+}

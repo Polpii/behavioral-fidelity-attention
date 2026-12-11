@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1200.0,
+   600.0
+  ],
+  [
+   1150.0,
+   540.0
+  ],
+  [
+   1168.0,
+   465.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:25:00+00:00",
+ "seconds": 10.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1193.7,
+   651.4
+  ],
+  [
+   1170.3,
+   543.1
+  ],
+  [
+   1169.2,
+   463.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1169,
+  463
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible but unreadable; blurred periphery, no clear Search button yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2633,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right-side dark buttons visible; one reads 'Events', another 'Links'; need to check for Search nearby.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1193.7,
+   "fy": 651.4,
+   "in_tok": 2685,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right-side buttons: Admission Notification, Upcoming Events, Links; a faint label above at top may be Search.",
+   "decision": "fixate",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 60,
+   "fx": 1170.3,
+   "fy": 543.1,
+   "in_tok": 2733,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on a light button reading 'Search' inside red circle; label appears to match target.",
+   "decision": "found",
+   "x": 1169,
+   "y": 463,
+   "belief_present": 92,
+   "fx": 1169.2,
+   "fy": 463.6,
+   "in_tok": 2782,
+   "out_tok": 66
+  }
+ ]
+}

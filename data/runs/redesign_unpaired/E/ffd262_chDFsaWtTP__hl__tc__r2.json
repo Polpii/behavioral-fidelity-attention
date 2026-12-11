@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "ffd262_chDFsaWtTP__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7e94a5",
+  "patience": 34,
+  "speed": 0.114,
+  "hasty": 0.308,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   700.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:05:50+00:00",
+ "seconds": 10.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   291.1,
+   262.0
+  ],
+  [
+   985.0,
+   331.8
+  ],
+  [
+   636.1,
+   621.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  636,
+  643
+ ],
+ "steps": [
+  {
+   "observation": "Red popup with 'Severe storm' text at center; target brown background not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2365,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze on A&E Home logo area; no brown background element visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 291.1,
+   "fy": 262.0,
+   "in_tok": 2415,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Marcellus Shale area; no brown-background Honor element clearly visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 985.0,
+   "fy": 331.8,
+   "in_tok": 2449,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near 'Honor for Pops' item; text readable at center, appears to match target label.",
+   "decision": "found",
+   "x": 636,
+   "y": 643,
+   "belief_present": 90,
+   "fx": 636.1,
+   "fy": 621.5,
+   "in_tok": 2491,
+   "out_tok": 62
+  }
+ ]
+}

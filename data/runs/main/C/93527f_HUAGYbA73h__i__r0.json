@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "93527f_HUAGYbA73h",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:00+00:00",
+ "seconds": 12.0,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   320.0,
+   300.0
+  ],
+  [
+   316.0,
+   385.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue button columns left and right; center is empty dark area; no clear target yet.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1850,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows Information, Password Gen, Whois; Lookup target is below, blurred",
+   "decision": "fixate",
+   "x": 316,
+   "y": 385,
+   "belief_present": 55,
+   "fx": 320.0,
+   "fy": 300.0,
+   "in_tok": 1901,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp view shows Lookup button at gaze point, matching target text.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 97,
+   "fx": 316.0,
+   "fy": 385.0,
+   "in_tok": 1942,
+   "out_tok": 55
+  }
+ ]
+}

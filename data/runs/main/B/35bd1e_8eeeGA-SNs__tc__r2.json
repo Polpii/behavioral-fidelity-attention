@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "35bd1e_8eeeGA-SNs",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:20+00:00",
+ "seconds": 14.2,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   595.0,
+   515.0
+  ],
+  [
+   595.0,
+   515.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  600,
+  516
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; dropdown labelled Select Language visible near center below Translate this page.",
+   "decision": "fixate",
+   "x": 595,
+   "y": 515,
+   "belief_present": 70,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2155,
+   "out_tok": 62
+  },
+  {
+   "observation": "Dropdown reading Select Language sits under gaze, likely the target.",
+   "decision": "fixate",
+   "x": 595,
+   "y": 515,
+   "belief_present": 70,
+   "fx": 595.0,
+   "fy": 515.0,
+   "in_tok": 2155,
+   "out_tok": 57
+  },
+  {
+   "observation": "Dropdown reading Select Language is sharp under gaze, likely the target.",
+   "decision": "found",
+   "x": 600,
+   "y": 516,
+   "belief_present": 90,
+   "fx": 595.0,
+   "fy": 515.0,
+   "in_tok": 2155,
+   "out_tok": 62
+  }
+ ]
+}

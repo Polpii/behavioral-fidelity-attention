@@ -1,0 +1,355 @@
+{
+ "agent": "E",
+ "task_id": "72cfd2_AX5CV1bwsW",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   470.0,
+   335.0
+  ],
+  [
+   375.0,
+   430.0
+  ],
+  [
+   376.0,
+   550.0
+  ],
+  [
+   470.0,
+   555.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   760.0,
+   200.0
+  ],
+  [
+   900.0,
+   200.0
+  ],
+  [
+   1050.0,
+   220.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1113.0,
+   440.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   150.0,
+   210.0
+  ],
+  [
+   150.0,
+   320.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:23:36+00:00",
+ "seconds": 40.2,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   469.5,
+   337.0
+  ],
+  [
+   376.6,
+   438.7
+  ],
+  [
+   360.1,
+   545.2
+  ],
+  [
+   492.7,
+   550.4
+  ],
+  [
+   689.2,
+   321.5
+  ],
+  [
+   768.8,
+   192.3
+  ],
+  [
+   885.4,
+   223.1
+  ],
+  [
+   1063.8,
+   205.2
+  ],
+  [
+   1113.6,
+   440.3
+  ],
+  [
+   1113.2,
+   439.9
+  ],
+  [
+   406.6,
+   664.5
+  ],
+  [
+   277.8,
+   502.8
+  ],
+  [
+   171.3,
+   430.4
+  ],
+  [
+   306.9,
+   249.8
+  ],
+  [
+   159.4,
+   213.8
+  ],
+  [
+   155.9,
+   321.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  155,
+  321
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; blurred UI. Text near left edge at x~470 y~335 looks like a label; checking it.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 335,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1966,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows Kids Pedia label; not target. Need to check other panels, e.g. TuTiTu on right or left thumbnails.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 469.5,
+   "fy": 337.0,
+   "in_tok": 2027,
+   "out_tok": 84
+  },
+  {
+   "observation": "Current view shows Ella Box label; not target. Checking the thumbnail below.",
+   "decision": "fixate",
+   "x": 376,
+   "y": 550,
+   "belief_present": 50,
+   "fx": 376.6,
+   "fy": 438.7,
+   "in_tok": 2082,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows Hop-like thumbnail label at bottom; not yet read clearly; TuTiTu panel seen blurred.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 555,
+   "belief_present": 40,
+   "fx": 360.1,
+   "fy": 545.2,
+   "in_tok": 2118,
+   "out_tok": 77
+  },
+  {
+   "observation": "Hoopla Kidz tile read; not target. Right panel TuTiTu English seen blurred; check upper-right tiles.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 492.7,
+   "fy": 550.4,
+   "in_tok": 2171,
+   "out_tok": 76
+  },
+  {
+   "observation": "Right panel shows TuTiTu Language tile; target not readable yet; check upper-right tiles.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 689.2,
+   "fy": 321.5,
+   "in_tok": 2223,
+   "out_tok": 67
+  },
+  {
+   "observation": "TuTiTu tile is sharp under gaze; not 'appu series'. Need to check upper-right tiles and right column.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 768.8,
+   "fy": 192.3,
+   "in_tok": 2266,
+   "out_tok": 74
+  },
+  {
+   "observation": "Right panel tiles blurred; upper-right and right column unchecked; target not yet seen.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 220,
+   "belief_present": 60,
+   "fx": 885.4,
+   "fy": 223.1,
+   "in_tok": 2316,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on TuTiTu tile at upper right; no readable 'appu series' label nearby; right column unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1063.8,
+   "fy": 205.2,
+   "in_tok": 2357,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze on colorful cartoon tile at lower right; label not readable; left column lower area unchecked",
+   "decision": "fixate",
+   "x": 1113,
+   "y": 440,
+   "belief_present": 45,
+   "fx": 1113.6,
+   "fy": 440.3,
+   "in_tok": 2407,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower-right tile is colorful cartoon, label unreadable; left lower area and tiles unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1113.2,
+   "fy": 439.9,
+   "in_tok": 2452,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom edge; left lower area and bottom-left tiles unchecked; target not yet seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 406.6,
+   "fy": 664.5,
+   "in_tok": 2497,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Nursery Day tile label area; left column tiles partly readable, no appu series yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 277.8,
+   "fy": 502.8,
+   "in_tok": 2543,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on Vidz 4 Kids tile; no appu series label here; upper-left tiles unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 171.3,
+   "fy": 430.4,
+   "in_tok": 2586,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on TuTiTu TV tile top-left; upper-left tiles blurred, appu series label not visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 210,
+   "belief_present": 40,
+   "fx": 306.9,
+   "fy": 249.8,
+   "in_tok": 2634,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on TuTiTu TV tile; upper-left checked. Left-middle tile with orange animal thumbnail unread, label near it unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 320,
+   "belief_present": 45,
+   "fx": 159.4,
+   "fy": 213.8,
+   "in_tok": 2684,
+   "out_tok": 90
+  },
+  {
+   "observation": "Gaze now on the orange Appu Series thumbnail with its label visible under the red circle.",
+   "decision": "found",
+   "x": 155,
+   "y": 321,
+   "belief_present": 92,
+   "fx": 155.9,
+   "fy": 321.5,
+   "in_tok": 2745,
+   "out_tok": 67
+  }
+ ]
+}

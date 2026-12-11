@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c20c91",
+  "patience": 22,
+  "speed": -0.289,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   720.0,
+   620.0
+  ],
+  [
+   1150.0,
+   150.0
+  ],
+  [
+   1150.0,
+   420.0
+  ],
+  [
+   1168.0,
+   464.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:48:40+00:00",
+ "seconds": 14.0,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   735.4,
+   642.3
+  ],
+  [
+   1169.4,
+   188.6
+  ],
+  [
+   1156.6,
+   394.2
+  ],
+  [
+   1170.1,
+   467.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1170,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Center shows blurred text list; no search button visible in periphery; need to scan elsewhere.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2659,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fixation shows blank white area with dark blue bar below; no search button clear.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 735.4,
+   "fy": 642.3,
+   "in_tok": 2712,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows blurred text near top-right; no clear Search button visible in periphery.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1169.4,
+   "fy": 188.6,
+   "in_tok": 2749,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-highlighted button near center-right reads Search, below Degrees; likely target.",
+   "decision": "fixate",
+   "x": 1168,
+   "y": 464,
+   "belief_present": 80,
+   "fx": 1156.6,
+   "fy": 394.2,
+   "in_tok": 2787,
+   "out_tok": 63
+  },
+  {
+   "observation": "Orange-highlighted button labeled Search under Degrees, currently under gaze; looks like target.",
+   "decision": "found",
+   "x": 1170,
+   "y": 465,
+   "belief_present": 85,
+   "fx": 1170.1,
+   "fy": 467.8,
+   "in_tok": 2826,
+   "out_tok": 65
+  }
+ ]
+}

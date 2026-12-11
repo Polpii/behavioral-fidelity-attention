@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "69ba30_R8m1TRzISh__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b022c1",
+  "patience": 36,
+  "speed": 0.119,
+  "hasty": 0.137,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   170.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   200.0,
+   150.0
+  ],
+  [
+   150.0,
+   92.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:29:58+00:00",
+ "seconds": 12.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   190.2,
+   188.6
+  ],
+  [
+   214.9,
+   319.6
+  ],
+  [
+   208.6,
+   147.0
+  ],
+  [
+   153.6,
+   77.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  125,
+  92
+ ],
+ "steps": [
+  {
+   "observation": "Center shows PIN keypad digits 2, 5, 8; target label not yet seen clearly.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 170,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top area shows faded instruction text about initial pin code; target label not yet read.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 190.2,
+   "fy": 188.6,
+   "in_tok": 1398,
+   "out_tok": 63
+  },
+  {
+   "observation": "Keypad digits visible at center; top instruction text faded; target label not yet confirmed.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 214.9,
+   "fy": 319.6,
+   "in_tok": 1437,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows faded header text ending in 'ode'; likely the target label area, not yet clear.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 92,
+   "belief_present": 55,
+   "fx": 208.6,
+   "fy": 147.0,
+   "in_tok": 1476,
+   "out_tok": 67
+  },
+  {
+   "observation": "Header text reads 'Pin Code' with 'Enter' partly visible at left.",
+   "decision": "found",
+   "x": 125,
+   "y": 92,
+   "belief_present": 85,
+   "fx": 153.6,
+   "fy": 77.5,
+   "in_tok": 1519,
+   "out_tok": 317
+  }
+ ]
+}

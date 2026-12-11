@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "da1d78_Cv6B91YBni",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:43:20+00:00",
+ "seconds": 6.3,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   330.0,
+   487.0
+  ],
+  [
+   330.0,
+   490.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  330,
+  490
+ ],
+ "steps": [
+  {
+   "observation": "Blurred login-like card with mascot; email field and button below mascot, no clear Continue yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 487,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1383,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gray Continue button sits under the email field, blurred but its label is near gaze point.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 490,
+   "belief_present": 70,
+   "fx": 330.0,
+   "fy": 487.0,
+   "in_tok": 1437,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gray Continue button under email field, label sharp near gaze point.",
+   "decision": "found",
+   "x": 330,
+   "y": 490,
+   "belief_present": 95,
+   "fx": 330.0,
+   "fy": 490.0,
+   "in_tok": 1474,
+   "out_tok": 53
+  }
+ ]
+}

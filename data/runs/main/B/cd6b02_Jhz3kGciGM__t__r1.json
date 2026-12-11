@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "cd6b02_Jhz3kGciGM",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:21+00:00",
+ "seconds": 12.9,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   200.0,
+   600.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Blurred urban racing scene; cars on road, no readable text near gaze.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1767,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred UI with LIVE badge and timer; no readable INSTARAM label near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 1768,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred orange HUD bar at bottom-left shows partial word, likely INSTARAM label under gaze",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 70,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 1767,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze lands on an orange-blue label reading INSTARAM, text appears to match target",
+   "decision": "found",
+   "x": 200,
+   "y": 600,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 1767,
+   "out_tok": 61
+  }
+ ]
+}

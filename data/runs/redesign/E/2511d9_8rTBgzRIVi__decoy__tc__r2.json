@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "2511d9_8rTBgzRIVi__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a68870",
+  "patience": 18,
+  "speed": 0.101,
+  "hasty": 0.228,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   677.0,
+   450.0
+  ],
+  [
+   470.0,
+   330.0
+  ],
+  [
+   430.0,
+   215.0
+  ],
+  [
+   900.0,
+   120.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1200.0,
+   420.0
+  ],
+  [
+   1216.0,
+   380.0
+  ],
+  [
+   1200.0,
+   340.0
+  ],
+  [
+   1200.0,
+   342.0
+  ],
+  [
+   1200.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:32:27+00:00",
+ "seconds": 31.7,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   677.0,
+   450.0
+  ],
+  [
+   440.1,
+   286.3
+  ],
+  [
+   430.5,
+   219.6
+  ],
+  [
+   886.7,
+   98.0
+  ],
+  [
+   1032.5,
+   284.9
+  ],
+  [
+   1216.1,
+   411.3
+  ],
+  [
+   1214.0,
+   378.8
+  ],
+  [
+   1200.2,
+   342.6
+  ],
+  [
+   1200.1,
+   341.9
+  ],
+  [
+   1199.3,
+   329.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1200,
+  330
+ ],
+ "steps": [
+  {
+   "observation": "Red circled sign with white top at center, text unreadable; need closer look.",
+   "decision": "fixate",
+   "x": 677,
+   "y": 450,
+   "belief_present": 30,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 2572,
+   "out_tok": 57
+  },
+  {
+   "observation": "Torii gate with white sign at center; text unreadable; peripheral shows other scenery, no clear text.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 330,
+   "belief_present": 30,
+   "fx": 677.0,
+   "fy": 450.0,
+   "in_tok": 2618,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-left shows a date box and a teal header bar; text there is unreadable, need closer look.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 215,
+   "belief_present": 30,
+   "fx": 440.1,
+   "fy": 286.3,
+   "in_tok": 2662,
+   "out_tok": 64
+  },
+  {
+   "observation": "Teal Special Offers panel with Check In date box; no matching label seen yet, rest is blurred scenery.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 430.5,
+   "fy": 219.6,
+   "in_tok": 2702,
+   "out_tok": 70
+  },
+  {
+   "observation": "Nav bar with Tickets and Annual Passports; no Disney California Adventure label visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 886.7,
+   "fy": 98.0,
+   "in_tok": 2748,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on pole and sky area; no target text visible, still blurred periphery elsewhere.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 1032.5,
+   "fy": 284.9,
+   "in_tok": 2792,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on right sign area; partial 'ADVENTURE' sign text visible at right edge, needs closer look.",
+   "decision": "fixate",
+   "x": 1216,
+   "y": 380,
+   "belief_present": 70,
+   "fx": 1216.1,
+   "fy": 411.3,
+   "in_tok": 2834,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on sign showing 'CALIFORNIA ADVENTURE' partially; text at upper sign is readable-ish, needs closer look",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 340,
+   "belief_present": 85,
+   "fx": 1214.0,
+   "fy": 378.8,
+   "in_tok": 2883,
+   "out_tok": 83
+  },
+  {
+   "observation": "Sign at right shows 'CALIFORNIA ADVENTURE' partially; likely the target, needs closer check.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 342,
+   "belief_present": 70,
+   "fx": 1200.2,
+   "fy": 342.6,
+   "in_tok": 2942,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sign at right reads CALIFORNIA ADVENTURE with Disney logo; looks like the target, verify closely.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 330,
+   "belief_present": 85,
+   "fx": 1200.1,
+   "fy": 341.9,
+   "in_tok": 2992,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sign at right shows Disney CALIFORNIA ADVENTURE logo, matching target text clearly.",
+   "decision": "found",
+   "x": 1200,
+   "y": 330,
+   "belief_present": 92,
+   "fx": 1199.3,
+   "fy": 329.0,
+   "in_tok": 3043,
+   "out_tok": 74
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "94b1bc_o2b8K6e2Cj__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   458.0
+  ],
+  [
+   205.0,
+   537.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:13+00:00",
+ "seconds": 6.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   217.4,
+   457.6
+  ],
+  [
+   217.9,
+   537.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  215,
+  537
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows download vice city zombie mod ad; target text is faint purple above white band lower center.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 458,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1342,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on white band showing 'Cheats GTA VC - Player'; target 'Cheats GTA VC - Characters' likely in orange band below.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 537,
+   "belief_present": 60,
+   "fx": 217.4,
+   "fy": 457.6,
+   "in_tok": 1396,
+   "out_tok": 90
+  },
+  {
+   "observation": "Orange band in sharp view reads 'Cheats GTA: VC - Characters', matching target.",
+   "decision": "found",
+   "x": 215,
+   "y": 537,
+   "belief_present": 92,
+   "fx": 217.9,
+   "fy": 537.3,
+   "in_tok": 1457,
+   "out_tok": 298
+  }
+ ]
+}

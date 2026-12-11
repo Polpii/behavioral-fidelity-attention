@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "62f428_RvzdxjJqrK",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:13:20+00:00",
+ "seconds": 4.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   40.0
+  ],
+  [
+   110.0,
+   30.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  27,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; yellow header band at top, dark noisy area at bottom.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1268,
+   "out_tok": 60
+  },
+  {
+   "observation": "Yellow header at top shows 'flight searches' text; the target title may be just left of it",
+   "decision": "fixate",
+   "x": 110,
+   "y": 30,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 40.0,
+   "in_tok": 1317,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on header; hamburger-like icon at left of header title visible, matches target's menu icon",
+   "decision": "found",
+   "x": 27,
+   "y": 52,
+   "belief_present": 85,
+   "fx": 110.0,
+   "fy": 30.0,
+   "in_tok": 1354,
+   "out_tok": 68
+  }
+ ]
+}

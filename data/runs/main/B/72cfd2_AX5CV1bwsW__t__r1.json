@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "72cfd2_AX5CV1bwsW",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:17+00:00",
+ "seconds": 16.7,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   380.0,
+   320.0
+  ],
+  [
+   380.0,
+   440.0
+  ],
+  [
+   205.0,
+   320.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  232,
+  333
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view; tiles show Tututu Languages and Class Pedia; no clear text yet.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1764,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Kids Pedia tile; text readable is Kids Pedia, not appu series. Other tiles blurred.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 440,
+   "belief_present": 60,
+   "fx": 380.0,
+   "fy": 320.0,
+   "in_tok": 1764,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sharp view shows ELEARN Box tile; target 'appu series' not here, blurred tiles elsewhere",
+   "decision": "fixate",
+   "x": 205,
+   "y": 320,
+   "belief_present": 55,
+   "fx": 380.0,
+   "fy": 440.0,
+   "in_tok": 1764,
+   "out_tok": 77
+  },
+  {
+   "observation": "Appu Series label visible inside red circle at gaze point",
+   "decision": "found",
+   "x": 232,
+   "y": 333,
+   "belief_present": 97,
+   "fx": 205.0,
+   "fy": 320.0,
+   "in_tok": 1764,
+   "out_tok": 55
+  }
+ ]
+}

@@ -1,0 +1,914 @@
+{
+ "agent": "D",
+ "task_id": "1680c9_74MoWD5BwV",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:15:09+00:00",
+ "seconds": 84.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   180.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   206.0,
+   100.0
+  ],
+  [
+   206.0,
+   40.0
+  ],
+  [
+   60.0,
+   260.0
+  ],
+  [
+   206.0,
+   660.0
+  ],
+  [
+   360.0,
+   120.0
+  ],
+  [
+   60.0,
+   400.0
+  ],
+  [
+   360.0,
+   300.0
+  ],
+  [
+   380.0,
+   600.0
+  ],
+  [
+   370.0,
+   60.0
+  ],
+  [
+   60.0,
+   700.0
+  ],
+  [
+   30.0,
+   300.0
+  ],
+  [
+   30.0,
+   120.0
+  ],
+  [
+   100.0,
+   300.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   200.0,
+   620.0
+  ],
+  [
+   100.0,
+   470.0
+  ],
+  [
+   60.0,
+   400.0
+  ],
+  [
+   120.0,
+   540.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   60.0,
+   100.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   350.0,
+   420.0
+  ],
+  [
+   380.0,
+   500.0
+  ],
+  [
+   360.0,
+   640.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   130.0,
+   450.0
+  ],
+  [
+   60.0,
+   400.0
+  ],
+  [
+   40.0,
+   520.0
+  ],
+  [
+   200.0,
+   380.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   100.0,
+   640.0
+  ],
+  [
+   380.0,
+   600.0
+  ],
+  [
+   250.0,
+   60.0
+  ],
+  [
+   250.0,
+   60.0
+  ],
+  [
+   30.0,
+   60.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   340.0,
+   40.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   360.0,
+   700.0
+  ],
+  [
+   110.0,
+   640.0
+  ],
+  [
+   206.0,
+   700.0
+  ],
+  [
+   300.0,
+   690.0
+  ],
+  [
+   206.0,
+   700.0
+  ],
+  [
+   100.0,
+   700.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   250.0,
+   690.0
+  ],
+  [
+   340.0,
+   560.0
+  ],
+  [
+   60.0,
+   40.0
+  ],
+  [
+   130.0,
+   40.0
+  ],
+  [
+   206.0,
+   300.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  206,
+  400
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with address-like text; center shows 'San Francisco - Showpla', not the target.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 30,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1250,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows Map view button and search results; target text not seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 180.0,
+   "in_tok": 1304,
+   "out_tok": 55
+  },
+  {
+   "observation": "Current fixation shows San Francisco - Soma, not the UK Weather forecast target.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 100,
+   "belief_present": 30,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1335,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation shows address text and Map view button; no weather target seen; top area unexplored.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 100.0,
+   "in_tok": 1374,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top area near status bar is blurred; no weather heading visible yet; lower list checked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 260,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 40.0,
+   "in_tok": 1413,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation on Mid-Market listing; no UK Weather forecast text visible, rest of screen blurred.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 260.0,
+   "in_tok": 1451,
+   "out_tok": 71
+  },
+  {
+   "observation": "Six areas checked; no UK Weather forecast text seen. Right side and upper-right unexplored.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 660.0,
+   "in_tok": 1498,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation on address bar; no weather heading seen; left and lower-left unexplored",
+   "decision": "fixate",
+   "x": 60,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 360.0,
+   "fy": 120.0,
+   "in_tok": 1541,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right side and upper-right unexplored; no weather heading seen yet in blurred periphery.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 400.0,
+   "in_tok": 1579,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right side listing checked; upper-right and right edge still blurred, no weather heading seen.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 360.0,
+   "fy": 300.0,
+   "in_tok": 1619,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right edge and upper-right still blurred; no weather heading seen; checking top-right area.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 600.0,
+   "in_tok": 1658,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top-right menu area checked; no weather heading visible; left side and bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 370.0,
+   "fy": 60.0,
+   "in_tok": 1697,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-left and left edge remain unexplored; no weather heading seen yet.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 700.0,
+   "in_tok": 1738,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current fixation on Mid-Market listing; no weather heading; left edge and bottom-left unchecked",
+   "decision": "fixate",
+   "x": 30,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 30.0,
+   "fy": 300.0,
+   "in_tok": 1775,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many areas checked; no UK Weather forecast heading seen; remaining unexplored middle-left region.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 120.0,
+   "in_tok": 1819,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; middle-left region remains unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 300.0,
+   "in_tok": 1863,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows listings and map controls; no UK Weather forecast heading visible; middle-left unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 470.0,
+   "in_tok": 1906,
+   "out_tok": 69
+  },
+  {
+   "observation": "Mid-Market listing at gaze; no weather heading visible; many regions checked, remaining unexplored areas.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 620,
+   "belief_present": 30,
+   "fx": 60.0,
+   "fy": 300.0,
+   "in_tok": 1951,
+   "out_tok": 71
+  },
+  {
+   "observation": "Soma listing at gaze; no weather heading. Many regions checked; left-middle and lower-middle remain.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 470,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 620.0,
+   "in_tok": 1998,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current fixation on Showplace Square listing; no UK Weather heading; middle-left region still unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 100.0,
+   "fy": 470.0,
+   "in_tok": 2044,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many regions checked; no UK Weather heading seen; upper-left area near search bar unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 400.0,
+   "in_tok": 2089,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Soma listing; target heading not seen; upper-left near search bar unexplored, many regions checked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 25,
+   "fx": 120.0,
+   "fy": 540.0,
+   "in_tok": 2131,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; no weather heading seen; upper-left near search bar still unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 100,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 200.0,
+   "in_tok": 2178,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; no UK Weather heading; upper-left near search bar already at gaze, remaining unseen areas mostly blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 100.0,
+   "in_tok": 2217,
+   "out_tok": 79
+  },
+  {
+   "observation": "Center still shows Mid-Market listing; no weather heading visible; unexplored areas remain on right-middle.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 2272,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many regions checked; right-middle unexplored; no weather heading seen yet.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 2318,
+   "out_tok": 60
+  },
+  {
+   "observation": "Right-middle area near Showplace listing still unchecked; no weather heading seen anywhere yet.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 350.0,
+   "fy": 420.0,
+   "in_tok": 2354,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at right-middle Showplace area; no weather heading visible; right edge and lower-right unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 640,
+   "belief_present": 30,
+   "fx": 380.0,
+   "fy": 500.0,
+   "in_tok": 2397,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at lower-right Soma area; no weather heading seen; many regions checked, lower-right corner blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 360.0,
+   "fy": 640.0,
+   "in_tok": 2443,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many regions checked; no UK Weather heading seen; middle-left area near result cards still unchecked.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 450,
+   "belief_present": 30,
+   "fx": 200.0,
+   "fy": 700.0,
+   "in_tok": 2491,
+   "out_tok": 353
+  },
+  {
+   "observation": "Many regions checked, no UK Weather forecast heading seen; middle-left near result cards unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 130.0,
+   "fy": 450.0,
+   "in_tok": 2534,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; left-middle near result cards still unchecked.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 520,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 400.0,
+   "in_tok": 2578,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Showplace listing left area; no UK Weather heading seen; many regions checked, target not found yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 40.0,
+   "fy": 520.0,
+   "in_tok": 2623,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; center-right listing area blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 200.0,
+   "fy": 380.0,
+   "in_tok": 2670,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Showplace listing center; no weather heading seen; many regions checked, few remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 2711,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Showplace listing center; no weather heading seen; many regions checked, few remain.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 640,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 2752,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Soma listing bottom-left; no UK Weather heading seen; many regions checked, few remain.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 100.0,
+   "fy": 640.0,
+   "in_tok": 2793,
+   "out_tok": 76
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; few areas remain unexplored.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 380.0,
+   "fy": 600.0,
+   "in_tok": 2840,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; few areas remain unexplored near top-left menu.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 250.0,
+   "fy": 60.0,
+   "in_tok": 2881,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; few areas remain near top-left menu.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 250.0,
+   "fy": 60.0,
+   "in_tok": 2928,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; few areas remain near top-left.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 25,
+   "fx": 30.0,
+   "fy": 60.0,
+   "in_tok": 2971,
+   "out_tok": 65
+  },
+  {
+   "observation": "Soma listing at gaze; no weather heading. Many regions checked, few remain unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 640.0,
+   "in_tok": 3012,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; few areas remain near right-top and bottom-right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 3053,
+   "out_tok": 71
+  },
+  {
+   "observation": "Soma listing at gaze; no weather heading; many regions checked, few remain near top-right.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 40,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 3100,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many regions checked; top-right filter icon area at gaze; no weather heading seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 340.0,
+   "fy": 40.0,
+   "in_tok": 3140,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Showplace listing; no UK Weather heading seen; few regions remain unchecked near bottom-right.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 3180,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current fixation at bottom-right plus sign; no weather heading; bottom-center and lower-left remain partly unchecked.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 640,
+   "belief_present": 25,
+   "fx": 360.0,
+   "fy": 700.0,
+   "in_tok": 3229,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current fixation on Soma listing bottom-left; no weather heading. Bottom-center remains partly unchecked.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 110.0,
+   "fy": 640.0,
+   "in_tok": 3280,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-center and bottom nav area still partly unchecked; no weather heading seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 690,
+   "belief_present": 25,
+   "fx": 206.0,
+   "fy": 700.0,
+   "in_tok": 3328,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom nav and plus sign area blurred; no weather heading seen; bottom-center partly unchecked.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 700,
+   "belief_present": 15,
+   "fx": 300.0,
+   "fy": 690.0,
+   "in_tok": 3369,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom nav area blurred; no UK Weather heading seen; bottom-center partly unchecked, many regions checked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 206.0,
+   "fy": 700.0,
+   "in_tok": 3415,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom-center nav area still blurred; target heading not seen; few regions remain unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 100.0,
+   "fy": 700.0,
+   "in_tok": 3465,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-center nav area still blurred; no UK Weather heading seen after many fixations.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 700.0,
+   "in_tok": 3506,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; bottom-center nav partly unchecked.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 690,
+   "belief_present": 25,
+   "fx": 206.0,
+   "fy": 600.0,
+   "in_tok": 3546,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom nav and plus sign area blurred again; no weather heading; remaining unchecked areas are sparse.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 250.0,
+   "fy": 690.0,
+   "in_tok": 3591,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; few areas remain unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 40,
+   "belief_present": 25,
+   "fx": 340.0,
+   "fy": 560.0,
+   "in_tok": 3638,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; top-left near logo still sharp-free.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 40,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 40.0,
+   "in_tok": 3679,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; few areas remain unexplored.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 130.0,
+   "fy": 40.0,
+   "in_tok": 3723,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many regions checked; no UK Weather forecast heading seen; few areas remain unexplored near bottom nav.",
+   "decision": "absent",
+   "x": 206,
+   "y": 400,
+   "belief_present": 8,
+   "fx": 206.0,
+   "fy": 300.0,
+   "in_tok": 3764,
+   "out_tok": 70
+  }
+ ]
+}

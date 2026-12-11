@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "244dfc_hffj5_kDTC",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:22:19+00:00",
+ "seconds": 18.5,
+ "W": 1185,
+ "H": 669,
+ "fixations": [
+  [
+   592.5,
+   334.5
+  ],
+  [
+   592.0,
+   180.0
+  ],
+  [
+   1040.0,
+   200.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   600.0,
+   540.0
+  ],
+  [
+   560.0,
+   610.0
+  ],
+  [
+   480.0,
+   595.0
+  ],
+  [
+   478.0,
+   591.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  474,
+  590
+ ],
+ "steps": [
+  {
+   "observation": "Center shows a man in suit; no readable Spy label in sharp view yet.",
+   "decision": "fixate",
+   "x": 592,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 334.5,
+   "in_tok": 1861,
+   "out_tok": 59
+  },
+  {
+   "observation": "Man in fedora and suit at center; no readable Spy label nearby yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 592.0,
+   "fy": 180.0,
+   "in_tok": 1909,
+   "out_tok": 60
+  },
+  {
+   "observation": "Woman in purple dress at right; no readable Spy label in sharp view; left side unexplored",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 1040.0,
+   "fy": 200.0,
+   "in_tok": 1945,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left woman with tablet in sharp view; no Spy label visible; unexplored left-bottom area remains",
+   "decision": "fixate",
+   "x": 600,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 400.0,
+   "in_tok": 1985,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on man's jacket bottom; small text near bottom reads unclear; right and bottom areas unexplored.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 610,
+   "belief_present": 55,
+   "fx": 600.0,
+   "fy": 540.0,
+   "in_tok": 2029,
+   "out_tok": 72
+  },
+  {
+   "observation": "Small text at bottom-left of center panel near gaze; label area around 475,590 unclear, possibly Spy caption.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 595,
+   "belief_present": 45,
+   "fx": 560.0,
+   "fy": 610.0,
+   "in_tok": 2077,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze near caption; 'Spy' label appears at top-left of caption text, sharp view needed.",
+   "decision": "fixate",
+   "x": 478,
+   "y": 591,
+   "belief_present": 70,
+   "fx": 480.0,
+   "fy": 595.0,
+   "in_tok": 2126,
+   "out_tok": 68
+  },
+  {
+   "observation": "Spy label sits at top-left of caption, near current gaze; text now partly visible",
+   "decision": "found",
+   "x": 474,
+   "y": 590,
+   "belief_present": 85,
+   "fx": 478.0,
+   "fy": 591.0,
+   "in_tok": 2170,
+   "out_tok": 63
+  }
+ ]
+}

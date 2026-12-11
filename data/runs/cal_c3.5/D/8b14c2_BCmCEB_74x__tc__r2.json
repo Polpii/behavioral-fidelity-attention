@@ -1,0 +1,449 @@
+{
+ "agent": "D",
+ "task_id": "8b14c2_BCmCEB_74x",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:58:15+00:00",
+ "seconds": 89.0,
+ "W": 1184,
+ "H": 665,
+ "fixations": [
+  [
+   592.0,
+   332.5
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   880.0,
+   220.0
+  ],
+  [
+   880.0,
+   330.0
+  ],
+  [
+   880.0,
+   370.0
+  ],
+  [
+   880.0,
+   400.0
+  ],
+  [
+   900.0,
+   470.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   940.0,
+   618.0
+  ],
+  [
+   900.0,
+   620.0
+  ],
+  [
+   860.0,
+   618.0
+  ],
+  [
+   1050.0,
+   60.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   450.0,
+   100.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   500.0,
+   250.0
+  ],
+  [
+   700.0,
+   320.0
+  ],
+  [
+   640.0,
+   470.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1080.0,
+   560.0
+  ],
+  [
+   1130.0,
+   600.0
+  ],
+  [
+   120.0,
+   150.0
+  ],
+  [
+   215.0,
+   75.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  215,
+  75
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; centre is plain blue sky, no readable text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 592.0,
+   "fy": 332.5,
+   "in_tok": 1872,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on jacket figure; sharp area shows vest, no 'SELECT RIDER' text here",
+   "decision": "fixate",
+   "x": 880,
+   "y": 220,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 200.0,
+   "in_tok": 1920,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on MAVERICK text panel; no SELECT RIDER visible yet, likely a button below text.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 880.0,
+   "fy": 220.0,
+   "in_tok": 1964,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on MAVERICK panel; sharp area shows description, no button yet; check lower panel area.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 370,
+   "belief_present": 60,
+   "fx": 880.0,
+   "fy": 330.0,
+   "in_tok": 2010,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on lower MAVERICK panel; dark panel area, no button text visible yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 880.0,
+   "fy": 370.0,
+   "in_tok": 2054,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower panel near SPEED label is partly hidden; SELECT RIDER button not yet read.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 880.0,
+   "fy": 400.0,
+   "in_tok": 2094,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on stats bars; SPEED, BALANCE, AIR labels visible, SELECT RIDER not read yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 470.0,
+   "in_tok": 2136,
+   "out_tok": 82
+  },
+  {
+   "observation": "Stats bars visible at gaze; SELECT RIDER label not yet read; check lower-left of panel area below text.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 520.0,
+   "in_tok": 2189,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on stats bars; bottom panel with crosshair and button icon at lower-left, label unread.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 618,
+   "belief_present": 70,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2238,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at EXP button with crosshair icon; SELECT RIDER label not readable yet, check the button area left of it.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 940.0,
+   "fy": 618.0,
+   "in_tok": 2282,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze at EXP button; text left of crosshair partly visible as '250 EXP', SELECT RIDER still unread.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 618,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 620.0,
+   "in_tok": 2332,
+   "out_tok": 75
+  },
+  {
+   "observation": "Peripheral blue sky top-right is unexplored; no button seen yet there.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 860.0,
+   "fy": 618.0,
+   "in_tok": 2383,
+   "out_tok": 236
+  },
+  {
+   "observation": "Top-right icons visible; SELECT RIDER label not yet read, blue sky unexplored there.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 1050.0,
+   "fy": 60.0,
+   "in_tok": 2420,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-right icons read; no SELECT RIDER label. Blue sky region near left-center unexplored; try lower-left panel area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 2464,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on stats bars; SELECT RIDER still unread; unexplored blue sky left-centre remains.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 520.0,
+   "in_tok": 2518,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blue sky upper-middle region unexplored; large blank area, no button seen there yet.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 100,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 2565,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on blue sky upper-left; large blank region unexplored, no button seen yet near left-center.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 450.0,
+   "fy": 100.0,
+   "in_tok": 2604,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on snowy left area; no SELECT RIDER text visible; blue sky left-centre still unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 2648,
+   "out_tok": 72
+  },
+  {
+   "observation": "Still no SELECT RIDER label; large blue sky mid-left area and centre-top unexplored.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 250.0,
+   "in_tok": 2696,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on blue sky centre; large unexplored regions remain, no SELECT RIDER seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 320,
+   "belief_present": 45,
+   "fx": 500.0,
+   "fy": 250.0,
+   "in_tok": 2739,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on blue sky centre-right; unexplored regions remain, the lower-middle snow and right side unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 700.0,
+   "fy": 320.0,
+   "in_tok": 2785,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on snowy mountain lower-middle; no readable label here, lower-right area unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 640.0,
+   "fy": 470.0,
+   "in_tok": 2835,
+   "out_tok": 67
+  },
+  {
+   "observation": "Lower-right area and bottom panel unchecked; SELECT RIDER not yet seen, check lower-right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 900.0,
+   "fy": 600.0,
+   "in_tok": 2878,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-right area near red circle shows no readable SELECT RIDER; lower-right unexplored, check there.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2926,
+   "out_tok": 77
+  },
+  {
+   "observation": "Bottom-right play arrow area and lower-right snow unchecked; no SELECT RIDER read yet.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1080.0,
+   "fy": 560.0,
+   "in_tok": 2974,
+   "out_tok": 71
+  },
+  {
+   "observation": "Play arrow at bottom right shows no label; upper-left blue sky still unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 150,
+   "belief_present": 60,
+   "fx": 1130.0,
+   "fy": 600.0,
+   "in_tok": 3021,
+   "out_tok": 263
+  },
+  {
+   "observation": "Top-left banner reads SELECT; the RIDER part is blurred, so check it.",
+   "decision": "fixate",
+   "x": 215,
+   "y": 75,
+   "belief_present": 80,
+   "fx": 120.0,
+   "fy": 150.0,
+   "in_tok": 3060,
+   "out_tok": 307
+  },
+  {
+   "observation": "Gaze now on the SELECT RIDER banner at top-left, reading the label.",
+   "decision": "found",
+   "x": 215,
+   "y": 75,
+   "belief_present": 97,
+   "fx": 215.0,
+   "fy": 75.0,
+   "in_tok": 3098,
+   "out_tok": 64
+  }
+ ]
+}

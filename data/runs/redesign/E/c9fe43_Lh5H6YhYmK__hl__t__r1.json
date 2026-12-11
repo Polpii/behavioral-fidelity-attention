@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "c9fe43_Lh5H6YhYmK__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d8c8aa",
+  "patience": 61,
+  "speed": -0.246,
+  "hasty": 0.087,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   505.0,
+   277.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   180.0,
+   375.0
+  ],
+  [
+   130.0,
+   318.0
+  ],
+  [
+   100.0,
+   412.0
+  ],
+  [
+   97.0,
+   520.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:29:12+00:00",
+ "seconds": 16.9,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   502.4,
+   273.2
+  ],
+  [
+   276.3,
+   324.4
+  ],
+  [
+   188.5,
+   375.1
+  ],
+  [
+   116.3,
+   302.1
+  ],
+  [
+   97.5,
+   411.0
+  ],
+  [
+   98.8,
+   519.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  96,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; blurred periphery; a dropdown-like element near top-center at left of circle",
+   "decision": "fixate",
+   "x": 505,
+   "y": 277,
+   "belief_present": 30,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1833,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows a dropdown labelled None and a Tap to unlock checkbox; no Blender.exe visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 502.4,
+   "fy": 273.2,
+   "in_tok": 1887,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blue bar at left near gaze; partial text 're' beneath, possibly Blender label nearby",
+   "decision": "fixate",
+   "x": 180,
+   "y": 375,
+   "belief_present": 45,
+   "fx": 276.3,
+   "fy": 324.4,
+   "in_tok": 1937,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on list items; text reads like .exe names but Blender not yet clear; list continues above.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 318,
+   "belief_present": 60,
+   "fx": 188.5,
+   "fy": 375.1,
+   "in_tok": 1979,
+   "out_tok": 65
+  },
+  {
+   "observation": "List of exe names; lower items near y=412 are unreadable in periphery.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 412,
+   "belief_present": 55,
+   "fx": 116.3,
+   "fy": 302.1,
+   "in_tok": 2020,
+   "out_tok": 269
+  },
+  {
+   "observation": "Current list items in red circle read leonardo, krita, Illustrator, FL64; no Blender yet.",
+   "decision": "fixate",
+   "x": 97,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 97.5,
+   "fy": 411.0,
+   "in_tok": 2054,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blender.exe is clearly visible in the orange box at bottom-left of the list.",
+   "decision": "found",
+   "x": 96,
+   "y": 506,
+   "belief_present": 97,
+   "fx": 98.8,
+   "fy": 519.9,
+   "in_tok": 2098,
+   "out_tok": 59
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "1a2fc7_QIF1xwViF6",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:04+00:00",
+ "seconds": 23.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   90.0,
+   180.0
+  ],
+  [
+   70.0,
+   247.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  70,
+  247
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings list; sharp text only near gaze, no User Agreement visible yet.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1153,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Privacy Policy; User Agreement text visible just below, blurred",
+   "decision": "fixate",
+   "x": 70,
+   "y": 247,
+   "belief_present": 60,
+   "fx": 90.0,
+   "fy": 180.0,
+   "in_tok": 1153,
+   "out_tok": 63
+  },
+  {
+   "observation": "User Agreement text sharp inside red circle at gaze point, matching target.",
+   "decision": "found",
+   "x": 70,
+   "y": 247,
+   "belief_present": 95,
+   "fx": 70.0,
+   "fy": 247.0,
+   "in_tok": 1153,
+   "out_tok": 56
+  }
+ ]
+}

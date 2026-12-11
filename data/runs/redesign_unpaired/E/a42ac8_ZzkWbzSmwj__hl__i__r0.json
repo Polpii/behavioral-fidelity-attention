@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "a42ac8_ZzkWbzSmwj__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7da9c0",
+  "patience": 16,
+  "speed": -0.404,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   200.0
+  ],
+  [
+   360.0,
+   370.0
+  ],
+  [
+   300.0,
+   390.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   880.0,
+   200.0
+  ],
+  [
+   1040.0,
+   400.0
+  ],
+  [
+   640.0,
+   560.0
+  ],
+  [
+   545.0,
+   540.0
+  ],
+  [
+   420.0,
+   540.0
+  ],
+  [
+   270.0,
+   560.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   1040.0,
+   260.0
+  ],
+  [
+   300.0,
+   190.0
+  ],
+  [
+   300.0,
+   258.0
+  ],
+  [
+   780.0,
+   340.0
+  ],
+  [
+   908.0,
+   340.0
+  ],
+  [
+   1040.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:07+00:00",
+ "seconds": 37.2,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   616.7,
+   199.2
+  ],
+  [
+   392.1,
+   372.6
+  ],
+  [
+   296.0,
+   387.4
+  ],
+  [
+   646.6,
+   236.5
+  ],
+  [
+   861.6,
+   172.7
+  ],
+  [
+   1026.0,
+   392.0
+  ],
+  [
+   701.8,
+   580.7
+  ],
+  [
+   533.2,
+   540.8
+  ],
+  [
+   423.0,
+   528.1
+  ],
+  [
+   272.1,
+   576.8
+  ],
+  [
+   377.9,
+   261.6
+  ],
+  [
+   744.0,
+   171.4
+  ],
+  [
+   1094.3,
+   198.7
+  ],
+  [
+   291.0,
+   159.3
+  ],
+  [
+   282.8,
+   252.9
+  ],
+  [
+   790.7,
+   322.1
+  ],
+  [
+   905.6,
+   335.8
+  ],
+  [
+   1017.1,
+   611.9
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1017,
+  611
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on district market image; target is a File label, not seen yet; check the Download-like items nearby.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1934,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Downloads folder icon; no File label visible yet, checking other icons.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 370,
+   "belief_present": 40,
+   "fx": 616.7,
+   "fy": 199.2,
+   "in_tok": 1989,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Bangkok image; no File label visible here; the peripheral icons are blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 390,
+   "belief_present": 40,
+   "fx": 392.1,
+   "fy": 372.6,
+   "in_tok": 2027,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Pages folder; no File label here, remaining icons blurred in periphery",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 296.0,
+   "fy": 387.4,
+   "in_tok": 2068,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Downloads area; top-right folder label blurred, no File label seen yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 646.6,
+   "fy": 236.5,
+   "in_tok": 2106,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on top-right folder; label blurred. Remaining unchecked areas include right side and bottom row.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 861.6,
+   "fy": 172.7,
+   "in_tok": 2145,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Screen Printing thumbnail; no File label visible, bottom row unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1026.0,
+   "fy": 392.0,
+   "in_tok": 2191,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Yellowstone folder; bottom row checked partly, no File label seen yet.",
+   "decision": "fixate",
+   "x": 545,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 701.8,
+   "fy": 580.7,
+   "in_tok": 2233,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on bottom row near Whitestone PDF; label unreadable; bottom-left items unchecked.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 533.2,
+   "fy": 540.8,
+   "in_tok": 2274,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Volcanoes thumbnail; bottom-left items and top-left labels still unchecked, blurred.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 423.0,
+   "fy": 528.1,
+   "in_tok": 2321,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on Skateboard Deck area; labels blurred, top-left and middle unchecked",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 272.1,
+   "fy": 576.8,
+   "in_tok": 2370,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on Documents area; top-left and middle regions still blurred and unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 377.9,
+   "fy": 261.6,
+   "in_tok": 2412,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many labels still blurred; top-left Desktop and middle-right regions unchecked, no File label confirmed.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 744.0,
+   "fy": 171.4,
+   "in_tok": 2451,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Numbers icon; no File label here; top-left and middle regions still unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 190,
+   "belief_present": 60,
+   "fx": 1094.3,
+   "fy": 198.7,
+   "in_tok": 2498,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Desktop folder; label blurred, top-left region unchecked but Desktop label partly visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 258,
+   "belief_present": 35,
+   "fx": 291.0,
+   "fy": 159.3,
+   "in_tok": 2539,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Desktop folder; no File label readable; middle-right and middle regions still unchecked",
+   "decision": "fixate",
+   "x": 780,
+   "y": 340,
+   "belief_present": 35,
+   "fx": 282.8,
+   "fy": 252.9,
+   "in_tok": 2585,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on middle-right magazine thumbnail; no File label readable; middle-left and right regions unchecked.",
+   "decision": "fixate",
+   "x": 908,
+   "y": 340,
+   "belief_present": 35,
+   "fx": 790.7,
+   "fy": 322.1,
+   "in_tok": 2627,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Pages-like Nuvo card; all areas sampled, no File label seen; bottom-right unchecked",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 905.6,
+   "fy": 335.8,
+   "in_tok": 2674,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom-right area is empty canvas; all other items sampled with no File label seen.",
+   "decision": "absent",
+   "x": 1017,
+   "y": 611,
+   "belief_present": 25,
+   "fx": 1017.1,
+   "fy": 611.9,
+   "in_tok": 2724,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "agent": "D",
+ "task_id": "5fb771_Lyiwb7RPms",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:31:24+00:00",
+ "seconds": 42.1,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   900.0,
+   207.0
+  ],
+  [
+   800.0,
+   208.0
+  ],
+  [
+   700.0,
+   208.0
+  ],
+  [
+   1075.0,
+   208.0
+  ],
+  [
+   1200.0,
+   208.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1080.0,
+   760.0
+  ],
+  [
+   960.0,
+   760.0
+  ],
+  [
+   660.0,
+   110.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   300.0,
+   208.0
+  ],
+  [
+   228.0,
+   208.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  228,
+  208
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows article title 'Capito visits Logan Co', not sports; need to check other items.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2450,
+   "out_tok": 67
+  },
+  {
+   "observation": "Nav bar shows FINANCE and partially hidden items; SPORTS likely in cut-off nav item left of FINANCE.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 207,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 2506,
+   "out_tok": 77
+  },
+  {
+   "observation": "Nav bar shows BUSINESSES, FINANCE, SUBS; partially hidden item left of BUSINESSES",
+   "decision": "fixate",
+   "x": 800,
+   "y": 208,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 207.0,
+   "in_tok": 2559,
+   "out_tok": 80
+  },
+  {
+   "observation": "Nav bar shows CLASSIFIEDS, BUSINESSES, FINANCE; partially hidden item left of CLASSIFIEDS not yet read.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 208,
+   "belief_present": 70,
+   "fx": 800.0,
+   "fy": 208.0,
+   "in_tok": 2610,
+   "out_tok": 89
+  },
+  {
+   "observation": "Nav bar items visible: ENTERTAINMENT, CLASSIFIEDS, BUSINESSES, FINANCE, SUBS; no sports seen yet.",
+   "decision": "fixate",
+   "x": 1075,
+   "y": 208,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 208.0,
+   "in_tok": 2675,
+   "out_tok": 93
+  },
+  {
+   "observation": "Nav bar items checked; no SPORTS seen yet; other nav areas remain unread",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 208,
+   "belief_present": 45,
+   "fx": 1075.0,
+   "fy": 208.0,
+   "in_tok": 2744,
+   "out_tok": 64
+  },
+  {
+   "observation": "Nav bar items all read; no SPORTS seen; right-side nav area and red banner region unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 208.0,
+   "in_tok": 2784,
+   "out_tok": 69
+  },
+  {
+   "observation": "Nav bar read fully, no sports; red block bottom-right unchecked, large red area.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 760,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2829,
+   "out_tok": 64
+  },
+  {
+   "observation": "Nav bar fully read without sports; red StateFarm block bottom-right is unchecked but still blurred.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 760,
+   "belief_present": 40,
+   "fx": 1080.0,
+   "fy": 760.0,
+   "in_tok": 2869,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows StateFarm ad, not sports; top-left red banner unchecked.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 110,
+   "belief_present": 45,
+   "fx": 960.0,
+   "fy": 760.0,
+   "in_tok": 2914,
+   "out_tok": 316
+  },
+  {
+   "observation": "Top-left red banner region still unchecked; current view shows food ad, no sports text readable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 660.0,
+   "fy": 110.0,
+   "in_tok": 2954,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on top-left red banner; left nav items partly visible but unread near x=300.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 208,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 2993,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on nav bar; OBITS sharp, SPORTS partly hidden left of it at x~228.",
+   "decision": "fixate",
+   "x": 228,
+   "y": 208,
+   "belief_present": 80,
+   "fx": 300.0,
+   "fy": 208.0,
+   "in_tok": 3032,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze on nav bar; SPORTS label appears sharp within red circle at left of OBITS.",
+   "decision": "found",
+   "x": 228,
+   "y": 208,
+   "belief_present": 95,
+   "fx": 228.0,
+   "fy": 208.0,
+   "in_tok": 3079,
+   "out_tok": 66
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "agent": "B",
+ "task_id": "c9fe43_Lh5H6YhYmK",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:46+00:00",
+ "seconds": 18.8,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   150.0,
+   320.0
+  ],
+  [
+   150.0,
+   190.0
+  ],
+  [
+   110.0,
+   317.0
+  ],
+  [
+   98.0,
+   390.0
+  ],
+  [
+   95.0,
+   506.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  95,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI panels; no readable Blender.exe label near gaze; left list has items.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 320,
+   "belief_present": 60,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1653,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp list near gaze shows rebelle 4.exe, Photoshop.exe; no Blender visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 190,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 320.0,
+   "in_tok": 1653,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp list shows Zbrushcoremini, Zbrushcore, Zbrush, x.exe; no Blender visible yet",
+   "decision": "fixate",
+   "x": 110,
+   "y": 317,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 190.0,
+   "in_tok": 1653,
+   "out_tok": 83
+  },
+  {
+   "observation": "Blurred list of exe names; rebelle 4.exe highlighted; Blender not seen yet in visible area",
+   "decision": "fixate",
+   "x": 98,
+   "y": 390,
+   "belief_present": 60,
+   "fx": 110.0,
+   "fy": 317.0,
+   "in_tok": 1653,
+   "out_tok": 75
+  },
+  {
+   "observation": "List of process names; Blender.exe near bottom, currently blurred at lower list.",
+   "decision": "fixate",
+   "x": 95,
+   "y": 506,
+   "belief_present": 70,
+   "fx": 98.0,
+   "fy": 390.0,
+   "in_tok": 1653,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp text at gaze reads Blender.exe in the list bottom.",
+   "decision": "found",
+   "x": 95,
+   "y": 506,
+   "belief_present": 97,
+   "fx": 95.0,
+   "fy": 506.0,
+   "in_tok": 1653,
+   "out_tok": 56
+  }
+ ]
+}

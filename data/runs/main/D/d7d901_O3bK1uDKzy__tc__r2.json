@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "d7d901_O3bK1uDKzy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:32:57+00:00",
+ "seconds": 10.9,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   830.0,
+   230.0
+  ],
+  [
+   822.0,
+   283.0
+  ],
+  [
+   880.0,
+   280.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  822,
+  283
+ ],
+ "steps": [
+  {
+   "observation": "Center shows Popular and Understand/Trouble text; orange block top-right is blurred, possibly target area.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 230,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2194,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on orange block reads Energy Solutions for My Home; Business label is just below, needs check.",
+   "decision": "fixate",
+   "x": 822,
+   "y": 283,
+   "belief_present": 60,
+   "fx": 830.0,
+   "fy": 230.0,
+   "in_tok": 2252,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze reads My Business label in orange block; it says Energy Solutions for My Business, not a match yet",
+   "decision": "fixate",
+   "x": 880,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 822.0,
+   "fy": 283.0,
+   "in_tok": 2295,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on My Business block reads Energy Solutions for My Business; not the target wording clearly.",
+   "decision": "found",
+   "x": 822,
+   "y": 283,
+   "belief_present": 85,
+   "fx": 880.0,
+   "fy": 280.0,
+   "in_tok": 2340,
+   "out_tok": 64
+  }
+ ]
+}

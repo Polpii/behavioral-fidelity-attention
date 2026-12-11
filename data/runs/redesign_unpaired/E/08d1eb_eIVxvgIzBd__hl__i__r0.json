@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "08d1eb_eIVxvgIzBd__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f34813",
+  "patience": 28,
+  "speed": 0.152,
+  "hasty": 0.013,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   600.0,
+   620.0
+  ],
+  [
+   591.0,
+   560.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   1020.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:50:34+00:00",
+ "seconds": 13.7,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   269.8,
+   233.8
+  ],
+  [
+   591.2,
+   667.0
+  ],
+  [
+   586.7,
+   549.4
+  ],
+  [
+   842.6,
+   589.2
+  ],
+  [
+   1020.1,
+   75.8
+  ],
+  [
+   1009.3,
+   320.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1009,
+  320
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on grey-white bar with blue stripes; no readable text yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1962,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue chat bubbles visible near gaze; no Disconnect button readable yet; check lower areas.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 269.8,
+   "fy": 233.8,
+   "in_tok": 2017,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at bottom edge; red circle shows only blank area, no readable button yet.",
+   "decision": "fixate",
+   "x": 591,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 591.2,
+   "fy": 667.0,
+   "in_tok": 2061,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on blank white area near bottom; no readable button here yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 586.7,
+   "fy": 549.4,
+   "in_tok": 2099,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on blank area bottom right; no readable button here; upper right unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 842.6,
+   "fy": 589.2,
+   "in_tok": 2138,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on blank grey panel upper right; no readable button here yet.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1020.1,
+   "fy": 75.8,
+   "in_tok": 2176,
+   "out_tok": 58
+  },
+  {
+   "observation": "Disconnect button sits under gaze at right, matching target text and orange outline.",
+   "decision": "found",
+   "x": 1009,
+   "y": 320,
+   "belief_present": 97,
+   "fx": 1009.3,
+   "fy": 320.7,
+   "in_tok": 2210,
+   "out_tok": 58
+  }
+ ]
+}

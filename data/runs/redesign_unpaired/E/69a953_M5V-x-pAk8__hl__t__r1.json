@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "69a953_M5V-x-pAk8__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "201918",
+  "patience": 21,
+  "speed": -0.148,
+  "hasty": 0.049,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   150.0
+  ],
+  [
+   180.0,
+   70.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:36+00:00",
+ "seconds": 4.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   180.8,
+   166.8
+  ],
+  [
+   194.8,
+   73.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  190,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Ringtone list visible; center shows Argon and Barium, no Choose Ringtone title seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 69
+  },
+  {
+   "observation": "Ringtone list visible; title at top is blurred orange highlight, likely the Choose Ringtone heading.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 70,
+   "belief_present": 70,
+   "fx": 180.8,
+   "fy": 166.8,
+   "in_tok": 1385,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on top title area; orange highlighted heading reads Choose Ringtone, seen sharply now.",
+   "decision": "found",
+   "x": 190,
+   "y": 72,
+   "belief_present": 95,
+   "fx": 194.8,
+   "fy": 73.2,
+   "in_tok": 1431,
+   "out_tok": 67
+  }
+ ]
+}

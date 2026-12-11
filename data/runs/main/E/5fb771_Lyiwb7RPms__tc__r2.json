@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "5fb771_Lyiwb7RPms",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4eae4d",
+  "patience": 24,
+  "speed": 0.222,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   900.0,
+   208.0
+  ],
+  [
+   800.0,
+   208.0
+  ],
+  [
+   1060.0,
+   208.0
+  ],
+  [
+   700.0,
+   208.0
+  ],
+  [
+   680.0,
+   208.0
+  ],
+  [
+   682.0,
+   195.0
+  ],
+  [
+   585.0,
+   207.0
+  ],
+  [
+   470.0,
+   210.0
+  ],
+  [
+   300.0,
+   210.0
+  ],
+  [
+   225.0,
+   205.0
+  ],
+  [
+   227.0,
+   208.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:31:29+00:00",
+ "seconds": 40.1,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   987.4,
+   262.5
+  ],
+  [
+   906.9,
+   209.2
+  ],
+  [
+   803.0,
+   201.2
+  ],
+  [
+   1088.7,
+   211.3
+  ],
+  [
+   735.0,
+   300.6
+  ],
+  [
+   682.2,
+   195.6
+  ],
+  [
+   681.9,
+   194.9
+  ],
+  [
+   588.9,
+   210.7
+  ],
+  [
+   478.3,
+   237.9
+  ],
+  [
+   299.1,
+   186.8
+  ],
+  [
+   217.7,
+   213.6
+  ],
+  [
+   224.1,
+   206.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  227,
+  208
+ ],
+ "steps": [
+  {
+   "observation": "Blurred headlines around center; sharp text reads 'Capito visits Logan Co', not sports. Need to check other items.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2542,
+   "out_tok": 80
+  },
+  {
+   "observation": "Red nav bar shows FINANCE and partly hidden items; sports label not yet seen, check left nav items.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 208,
+   "belief_present": 50,
+   "fx": 987.4,
+   "fy": 262.5,
+   "in_tok": 2605,
+   "out_tok": 70
+  },
+  {
+   "observation": "Red nav bar shows BUSINESSES and FINANCE; partly hidden item left of BUSINESSES, check it.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 208,
+   "belief_present": 50,
+   "fx": 906.9,
+   "fy": 209.2,
+   "in_tok": 2651,
+   "out_tok": 75
+  },
+  {
+   "observation": "Nav bar shows CLASSIFIEDS, BUSINESSES, FINANCE; partly hidden item right of FINANCE unread.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 208,
+   "belief_present": 60,
+   "fx": 803.0,
+   "fy": 201.2,
+   "in_tok": 2702,
+   "out_tok": 83
+  },
+  {
+   "observation": "Nav bar shows SUBSCRIPTION here; the item left of CLASSIFIEDS is still partly hidden, so check it.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 208,
+   "belief_present": 60,
+   "fx": 1088.7,
+   "fy": 211.3,
+   "in_tok": 2761,
+   "out_tok": 79
+  },
+  {
+   "observation": "Nav bar items left of CLASSIFIEDS still hidden; checking the partly hidden item there.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 208,
+   "belief_present": 45,
+   "fx": 735.0,
+   "fy": 300.6,
+   "in_tok": 2816,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current sharp item reads ENTERTAINMENT in red nav; sports not seen yet, other nav items checked.",
+   "decision": "fixate",
+   "x": 682,
+   "y": 195,
+   "belief_present": 45,
+   "fx": 682.2,
+   "fy": 195.6,
+   "in_tok": 2860,
+   "out_tok": 72
+  },
+  {
+   "observation": "Nav bar items seen: Entertainment, Classifieds, Businesses, Finance, Subscription; item left of Entertainment unread.",
+   "decision": "fixate",
+   "x": 585,
+   "y": 207,
+   "belief_present": 60,
+   "fx": 681.9,
+   "fy": 194.9,
+   "in_tok": 2908,
+   "out_tok": 200
+  },
+  {
+   "observation": "Current sharp item reads CALENDAR; no sports label yet, left nav checked, red background elsewhere unread.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 210,
+   "belief_present": 45,
+   "fx": 588.9,
+   "fy": 210.7,
+   "in_tok": 2964,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows FEATURES in red nav; sports not seen. Left nav items beyond FEATURES unread; check further left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 210,
+   "belief_present": 55,
+   "fx": 478.3,
+   "fy": 237.9,
+   "in_tok": 3012,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows OBITS in red nav; partly hidden item left of it appears as SPORTS, needs closer look.",
+   "decision": "fixate",
+   "x": 225,
+   "y": 205,
+   "belief_present": 70,
+   "fx": 299.1,
+   "fy": 186.8,
+   "in_tok": 3065,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows NEWS and SPORTS in red nav; SPORTS label appears inside red circle, needs confirmation.",
+   "decision": "fixate",
+   "x": 227,
+   "y": 208,
+   "belief_present": 85,
+   "fx": 217.7,
+   "fy": 213.6,
+   "in_tok": 3115,
+   "out_tok": 77
+  },
+  {
+   "observation": "Sports label sits inside red circle in red nav bar, between NEWS and OBITS; appears to match target.",
+   "decision": "found",
+   "x": 227,
+   "y": 208,
+   "belief_present": 92,
+   "fx": 224.1,
+   "fy": 206.4,
+   "in_tok": 3168,
+   "out_tok": 67
+  }
+ ]
+}

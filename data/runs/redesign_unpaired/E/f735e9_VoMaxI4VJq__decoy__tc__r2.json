@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "015f21",
+  "patience": 30,
+  "speed": -0.008,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   260.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:21+00:00",
+ "seconds": 4.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   225.6,
+   130.5
+  ],
+  [
+   265.0,
+   52.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  265,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows light and dark bands; no readable text near center; need to scan elsewhere.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze near top; CSN logo visible at top right of header, partially readable in periphery.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 225.6,
+   "fy": 130.5,
+   "in_tok": 1378,
+   "out_tok": 68
+  },
+  {
+   "observation": "CSN logo is clearly visible in the header under the current gaze point.",
+   "decision": "found",
+   "x": 265,
+   "y": 52,
+   "belief_present": 95,
+   "fx": 265.0,
+   "fy": 52.4,
+   "in_tok": 1417,
+   "out_tok": 54
+  }
+ ]
+}

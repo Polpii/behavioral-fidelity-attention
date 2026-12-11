@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "51f12a_CwjyRI8AXQ__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   560.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   120.0,
+   450.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   200.0,
+   240.0
+  ],
+  [
+   205.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:08+00:00",
+ "seconds": 9.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   178.8,
+   559.8
+  ],
+  [
+   310.1,
+   609.9
+  ],
+  [
+   120.8,
+   418.8
+  ],
+  [
+   322.6,
+   139.8
+  ],
+  [
+   186.7,
+   232.7
+  ],
+  [
+   196.1,
+   189.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  196,
+  177
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows textured bands; no clear VIEW button visible yet, gaze at center.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1349,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange-outlined dark button with brown fill near gaze; text not readable, looks like not VIEW yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 30,
+   "fx": 178.8,
+   "fy": 559.8,
+   "in_tok": 1405,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows dark area near FILL AND SIGN bar; no VIEW button visible yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 310.1,
+   "fy": 609.9,
+   "in_tok": 1451,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows dark area; no VIEW button visible in periphery yet; unexplored top region remains.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 30,
+   "fx": 120.8,
+   "fy": 418.8,
+   "in_tok": 1495,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at top-right; white icon and grey bands visible, no VIEW button seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 240,
+   "belief_present": 30,
+   "fx": 322.6,
+   "fy": 139.8,
+   "in_tok": 1540,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at center; a grey VIEW-like bar is visible at top, possibly the target, needs closer look.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 175,
+   "belief_present": 60,
+   "fx": 186.7,
+   "fy": 232.7,
+   "in_tok": 1581,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at center; grey VIEW-like bar at top, appears to match target text.",
+   "decision": "found",
+   "x": 196,
+   "y": 177,
+   "belief_present": 85,
+   "fx": 196.1,
+   "fy": 189.1,
+   "in_tok": 1627,
+   "out_tok": 59
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "8ed8ac_V5kzAQ-KcP",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:05+00:00",
+ "seconds": 18.2,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   470.0,
+   160.0
+  ],
+  [
+   780.0,
+   300.0
+  ],
+  [
+   830.0,
+   470.0
+  ],
+  [
+   828.0,
+   603.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  828,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with menu items; no clear Monitor: Off text yet in view.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 160,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1749,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred UI; red circle shows Hotkey Map table, no Monitor: Off visible yet",
+   "decision": "fixate",
+   "x": 780,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 470.0,
+   "fy": 160.0,
+   "in_tok": 1749,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blurred menu list on right; text items like Send Key, Run Command visible but not target yet",
+   "decision": "fixate",
+   "x": 830,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 780.0,
+   "fy": 300.0,
+   "in_tok": 1749,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp text around gaze shows Media items; target Monitor: Off is blurred near bottom right",
+   "decision": "fixate",
+   "x": 828,
+   "y": 603,
+   "belief_present": 60,
+   "fx": 830.0,
+   "fy": 470.0,
+   "in_tok": 1749,
+   "out_tok": 71
+  },
+  {
+   "observation": "Target text 'Monitor: Off' is sharp inside gaze circle at center-right menu.",
+   "decision": "found",
+   "x": 828,
+   "y": 603,
+   "belief_present": 95,
+   "fx": 828.0,
+   "fy": 603.0,
+   "in_tok": 1749,
+   "out_tok": 63
+  }
+ ]
+}

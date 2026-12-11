@@ -1,0 +1,595 @@
+{
+ "agent": "C",
+ "task_id": "2511d9_8rTBgzRIVi",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:41:16+00:00",
+ "seconds": 210.4,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   300.0,
+   125.0
+  ],
+  [
+   440.0,
+   60.0
+  ],
+  [
+   780.0,
+   120.0
+  ],
+  [
+   160.0,
+   120.0
+  ],
+  [
+   160.0,
+   120.0
+  ],
+  [
+   160.0,
+   120.0
+  ],
+  [
+   160.0,
+   120.0
+  ],
+  [
+   175.0,
+   115.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   180.0,
+   100.0
+  ],
+  [
+   1010.0,
+   14.0
+  ],
+  [
+   860.0,
+   14.0
+  ],
+  [
+   1180.0,
+   118.0
+  ],
+  [
+   190.0,
+   110.0
+  ],
+  [
+   120.0,
+   110.0
+  ],
+  [
+   100.0,
+   130.0
+  ],
+  [
+   150.0,
+   200.0
+  ],
+  [
+   60.0,
+   180.0
+  ],
+  [
+   90.0,
+   150.0
+  ],
+  [
+   110.0,
+   60.0
+  ],
+  [
+   110.0,
+   200.0
+  ],
+  [
+   60.0,
+   320.0
+  ],
+  [
+   90.0,
+   600.0
+  ],
+  [
+   400.0,
+   800.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1180.0,
+   885.0
+  ],
+  [
+   500.0,
+   885.0
+  ],
+  [
+   500.0,
+   885.0
+  ],
+  [
+   620.0,
+   885.0
+  ],
+  [
+   620.0,
+   885.0
+  ],
+  [
+   470.0,
+   820.0
+  ],
+  [
+   380.0,
+   880.0
+  ],
+  [
+   700.0,
+   60.0
+  ],
+  [
+   1180.0,
+   880.0
+  ],
+  [
+   1180.0,
+   300.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1200,
+  315
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with red tram image; navigation bar at top, no clear text read yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 125,
+   "belief_present": 50,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 2440,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze on Parks nav item; blurred top bar shows other nav labels, none readable as target yet.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 125.0,
+   "in_tok": 2490,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Characters & Stars; top nav blurred, Disney California Adventure not visible yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 440.0,
+   "fy": 60.0,
+   "in_tok": 2535,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Where to Eat; nav bar blurred, target not readable; Disney logo at left is blurred.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 780.0,
+   "fy": 120.0,
+   "in_tok": 2579,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on blurred Disney logo at left; target text not readable, sharp only near gaze.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 160.0,
+   "fy": 120.0,
+   "in_tok": 2626,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred Disney logo at left under current gaze; text not legible, likely the target logo area.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 120,
+   "belief_present": 55,
+   "fx": 160.0,
+   "fy": 120.0,
+   "in_tok": 2667,
+   "out_tok": 64
+  },
+  {
+   "observation": "Logo at left is blurred under gaze; text unreadable, still uncertain whether it says Disney California Adventure.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 160.0,
+   "fy": 120.0,
+   "in_tok": 2707,
+   "out_tok": 72
+  },
+  {
+   "observation": "Logo at left still blurred under gaze; text unreadable, likely a Disney logo with possible subtitle.",
+   "decision": "fixate",
+   "x": 175,
+   "y": 115,
+   "belief_present": 55,
+   "fx": 160.0,
+   "fy": 120.0,
+   "in_tok": 2755,
+   "out_tok": 70
+  },
+  {
+   "observation": "Logo at left remains blurred under gaze; still cannot read text clearly, need closer look at other areas",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 175.0,
+   "fy": 115.0,
+   "in_tok": 2801,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Tickets nav; logo area at top-left still blurred, target text unreadable; try the logo region again at other point.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 2845,
+   "out_tok": 75
+  },
+  {
+   "observation": "Logo at top-left still blurred; the target text is unreadable from periphery, need a different look.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 100,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 120.0,
+   "in_tok": 2896,
+   "out_tok": 64
+  },
+  {
+   "observation": "Logo at top-left remains blurred; repeated fixations there failed to read text. Try the Parks & Travel tab area or the right header.",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 14,
+   "belief_present": 45,
+   "fx": 180.0,
+   "fy": 100.0,
+   "in_tok": 2936,
+   "out_tok": 79
+  },
+  {
+   "observation": "Top-left logo still blurred after many fixations; Parks & Travel tab area unchecked, try there.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 14,
+   "belief_present": 60,
+   "fx": 1010.0,
+   "fy": 14.0,
+   "in_tok": 2991,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze now on Parks & Travel tab; still no readable Disney California Adventure label; check the logo-area or right header next",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 118,
+   "belief_present": 45,
+   "fx": 860.0,
+   "fy": 14.0,
+   "in_tok": 3035,
+   "out_tok": 80
+  },
+  {
+   "observation": "Logo at top-left still blurred; target label likely in the Disney logo area, needs a closer look.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 110,
+   "belief_present": 60,
+   "fx": 1180.0,
+   "fy": 118.0,
+   "in_tok": 3086,
+   "out_tok": 66
+  },
+  {
+   "observation": "Logo at top-left still blurred after many fixations; try a slightly different spot on the logo.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 110,
+   "belief_present": 60,
+   "fx": 190.0,
+   "fy": 110.0,
+   "in_tok": 3128,
+   "out_tok": 64
+  },
+  {
+   "observation": "Logo area still blurred after many fixations; try the lower-left logo sub-label area.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 130,
+   "belief_present": 55,
+   "fx": 120.0,
+   "fy": 110.0,
+   "in_tok": 3168,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top-left logo still blurry; pink Disney logo region unread, try lower logo text area below.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 100.0,
+   "fy": 130.0,
+   "in_tok": 3206,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-left pink Disney logo still blurred; the lower-left area below the logo is unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 200.0,
+   "in_tok": 3247,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-left pink Disney logo still blurred; lower-left area below logo unexplored, try there.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 150,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 180.0,
+   "in_tok": 3289,
+   "out_tok": 66
+  },
+  {
+   "observation": "Pink Disney logo at top-left still blurred; the lower-left area below it is unexplored.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 90.0,
+   "fy": 150.0,
+   "in_tok": 3331,
+   "out_tok": 65
+  },
+  {
+   "observation": "Pink Disney logo top-left still blurred; lower-left area below logo unexplored, need check there",
+   "decision": "fixate",
+   "x": 110,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 110.0,
+   "fy": 60.0,
+   "in_tok": 3372,
+   "out_tok": 66
+  },
+  {
+   "observation": "Pink Disney logo top-left still blurred; the lower-left area below it is unexplored, so check there.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 320,
+   "belief_present": 55,
+   "fx": 110.0,
+   "fy": 200.0,
+   "in_tok": 3414,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on black left sidebar; blurred content below, lower-left area unexplored, target text not readable yet.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 320.0,
+   "in_tok": 3458,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sidebar logo under gaze reads Disneyland, not the target; lower page area still unexamined.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 90.0,
+   "fy": 600.0,
+   "in_tok": 3504,
+   "out_tok": 242
+  },
+  {
+   "observation": "Current gaze shows Buena Vista Street sign area; lower page area near bottom still unexamined, check bottom banner",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 800.0,
+   "in_tok": 3547,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom banner buttons near gaze are blurred; lower-right area unexamined, check bottom buttons",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 3596,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right banner button under gaze is blurred; a button near x=1000 shows partial text, unreadable.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 885,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3642,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-right banner under gaze is blurred; remaining unexamined area is bottom-center banner near x=500, y=880.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 885,
+   "belief_present": 45,
+   "fx": 1180.0,
+   "fy": 885.0,
+   "in_tok": 3690,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom-center banner under current gaze is partly sharp; text reads Experience The... check it closely",
+   "decision": "fixate",
+   "x": 500,
+   "y": 885,
+   "belief_present": 40,
+   "fx": 500.0,
+   "fy": 885.0,
+   "in_tok": 3742,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-center banner under gaze reads Experience The...; likely partial text, not yet confirmed as target.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 885,
+   "belief_present": 45,
+   "fx": 500.0,
+   "fy": 885.0,
+   "in_tok": 3784,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom banner under gaze shows red-circled button; text still unreadable, partially blurred edges near center.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 885,
+   "belief_present": 35,
+   "fx": 620.0,
+   "fy": 885.0,
+   "in_tok": 3830,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom banner button under gaze still unreadable; bottom-center button edges partly visible, text unclear.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 620.0,
+   "fy": 885.0,
+   "in_tok": 3875,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom banner button text still unreadable; the gaze has covered many areas without finding the target.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 470.0,
+   "fy": 820.0,
+   "in_tok": 3920,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom banner button text near gaze still unreadable; many areas checked, target not found yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 880.0,
+   "in_tok": 3960,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top nav blurred; Disney California Adventure label likely in unexamined mid-right or bottom banner text; checking right-side banner area.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 60.0,
+   "in_tok": 4000,
+   "out_tok": 80
+  },
+  {
+   "observation": "Bottom banner text near gaze still blurry; many areas checked, target not found; right-side banner unexamined.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1180.0,
+   "fy": 880.0,
+   "in_tok": 4056,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red-circled logo at upper right clearly reads Disney California Adventure.",
+   "decision": "found",
+   "x": 1200,
+   "y": 315,
+   "belief_present": 97,
+   "fx": 1180.0,
+   "fy": 300.0,
+   "in_tok": 4103,
+   "out_tok": 238
+  }
+ ]
+}

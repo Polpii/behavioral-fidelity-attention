@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "69ba30_R8m1TRzISh__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3ddd24",
+  "patience": 31,
+  "speed": -0.244,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   130.0
+  ],
+  [
+   180.0,
+   110.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:13+00:00",
+ "seconds": 4.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   191.9,
+   176.3
+  ],
+  [
+   182.8,
+   116.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  92
+ ],
+ "steps": [
+  {
+   "observation": "Keypad-like circles with digits 2, 5, 8 visible; no text readable yet beyond the gaze area.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze shows text 'our initial pin code' near top; target 'Enter Pin Code' likely header above, unclear.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 110,
+   "belief_present": 60,
+   "fx": 191.9,
+   "fy": 176.3,
+   "in_tok": 1401,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows 'Pin Code' header text near top; likely the target label.",
+   "decision": "found",
+   "x": 150,
+   "y": 92,
+   "belief_present": 85,
+   "fx": 182.8,
+   "fy": 116.7,
+   "in_tok": 1451,
+   "out_tok": 58
+  }
+ ]
+}

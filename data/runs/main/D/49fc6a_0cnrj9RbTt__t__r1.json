@@ -1,0 +1,269 @@
+{
+ "agent": "D",
+ "task_id": "49fc6a_0cnrj9RbTt",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:26:09+00:00",
+ "seconds": 32.2,
+ "W": 1024,
+ "H": 769,
+ "fixations": [
+  [
+   512.0,
+   384.5
+  ],
+  [
+   760.0,
+   330.0
+  ],
+  [
+   760.0,
+   200.0
+  ],
+  [
+   330.0,
+   120.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   200.0,
+   440.0
+  ],
+  [
+   200.0,
+   540.0
+  ],
+  [
+   700.0,
+   540.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   150.0,
+   700.0
+  ],
+  [
+   900.0,
+   80.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  900,
+  80
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows an Open menu item; no NFC tag text nearby, periphery blurred.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 512.0,
+   "fy": 384.5,
+   "in_tok": 1868,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at center-right; sharp view shows empty space, no NFC tag text nearby.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 760.0,
+   "fy": 330.0,
+   "in_tok": 1923,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows power and sleep settings; no NFC tag text visible yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 760.0,
+   "fy": 200.0,
+   "in_tok": 1963,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current sharp view shows settings text at left; no NFC tag text visible yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 120.0,
+   "in_tok": 2005,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp view shows Turn off the screen text; no NFC tag text here, periphery blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 440,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 300.0,
+   "in_tok": 2041,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows Change when the PC battery power text; no NFC tag text here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 440.0,
+   "in_tok": 2083,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp view shows Replace Command Prompt with Windows PowerShell; no NFC tag text here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 540.0,
+   "in_tok": 2120,
+   "out_tok": 69
+  },
+  {
+   "observation": "Checked left-side results and power settings; no NFC tag text seen yet; right-lower area blank.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 540.0,
+   "in_tok": 2165,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view near bottom-left shows web results text; no NFC tag text visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 2207,
+   "out_tok": 61
+  },
+  {
+   "observation": "Searched many regions; no NFC tag text seen; upper-left and bottom areas still unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 25,
+   "fx": 600.0,
+   "fy": 300.0,
+   "in_tok": 2244,
+   "out_tok": 67
+  },
+  {
+   "observation": "Searched many regions; no NFC tag text seen; unchecked areas remain at top-left and bottom.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 2287,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom-left results area; web results text visible, no NFC tag text; top-left still unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 600.0,
+   "in_tok": 2331,
+   "out_tok": 75
+  },
+  {
+   "observation": "Top-left tabs area is sharp now; no NFC tag text visible near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 60.0,
+   "in_tok": 2377,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom search bar area near gaze shows blurred text; NFC tag not readable yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 700.0,
+   "in_tok": 2415,
+   "out_tok": 64
+  },
+  {
+   "observation": "Search bar text area sharp; no NFC tag text visible; remaining unchecked region is top-right corner.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 80,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 700.0,
+   "in_tok": 2455,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-right corner; Feedback button sharp, no NFC tag text visible yet.",
+   "decision": "absent",
+   "x": 900,
+   "y": 80,
+   "belief_present": 15,
+   "fx": 900.0,
+   "fy": 80.0,
+   "in_tok": 2500,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "bb23c6_7AZ86aknay",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:13:38+00:00",
+ "seconds": 2.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   560.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a movie poster with blurred text; target is a small GET TICKETS button, not visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1254,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze near GET TICKETS button; the button text appears to match target.",
+   "decision": "found",
+   "x": 206,
+   "y": 575,
+   "belief_present": 92,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1312,
+   "out_tok": 60
+  }
+ ]
+}

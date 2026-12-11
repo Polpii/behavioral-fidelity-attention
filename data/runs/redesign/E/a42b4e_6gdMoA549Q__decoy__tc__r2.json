@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "a42b4e_6gdMoA549Q__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "85d8f6",
+  "patience": 36,
+  "speed": 0.321,
+  "hasty": 0.587,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   120.0,
+   200.0
+  ],
+  [
+   330.0,
+   452.0
+  ],
+  [
+   300.0,
+   180.0
+  ],
+  [
+   150.0,
+   110.0
+  ],
+  [
+   80.0,
+   110.0
+  ],
+  [
+   60.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:53+00:00",
+ "seconds": 9.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   132.3,
+   226.1
+  ],
+  [
+   359.3,
+   389.3
+  ],
+  [
+   314.2,
+   171.3
+  ],
+  [
+   148.4,
+   151.1
+  ],
+  [
+   76.0,
+   128.0
+  ],
+  [
+   39.5,
+   299.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  40,
+  294
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue screen with white top-left region; text near center unreadable, target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows blurred text near left edge; 'Beans' not readable yet, text at center-right unclear.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 452,
+   "belief_present": 55,
+   "fx": 132.3,
+   "fy": 226.1,
+   "in_tok": 1399,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows blue area with orange box near right edge; text 'Items to your shopping list' unclear, no Beans seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 359.3,
+   "fy": 389.3,
+   "in_tok": 1446,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze shows Hamburgers and Asparagus text; no Beans visible yet in sharp region.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 110,
+   "belief_present": 60,
+   "fx": 314.2,
+   "fy": 171.3,
+   "in_tok": 1500,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows blurred list text at top; Beans not yet readable, left-middle list items unseen.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 110,
+   "belief_present": 55,
+   "fx": 148.4,
+   "fy": 151.1,
+   "in_tok": 1545,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows Asparagus and Bacon list rows; Beans not visible yet, lower list unseen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 76.0,
+   "fy": 128.0,
+   "in_tok": 1589,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows 'Beans' text in the sharp region at left.",
+   "decision": "found",
+   "x": 40,
+   "y": 294,
+   "belief_present": 95,
+   "fx": 39.5,
+   "fy": 299.0,
+   "in_tok": 1636,
+   "out_tok": 55
+  }
+ ]
+}

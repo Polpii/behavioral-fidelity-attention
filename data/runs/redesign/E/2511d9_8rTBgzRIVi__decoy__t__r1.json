@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "2511d9_8rTBgzRIVi__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "015f21",
+  "patience": 30,
+  "speed": -0.008,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   372.0,
+   120.0
+  ],
+  [
+   470.0,
+   620.0
+  ],
+  [
+   900.0,
+   780.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   1200.0,
+   400.0
+  ],
+  [
+   1215.0,
+   345.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:24:07+00:00",
+ "seconds": 34.9,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   393.5,
+   325.7
+  ],
+  [
+   996.6,
+   329.5
+  ],
+  [
+   709.0,
+   232.8
+  ],
+  [
+   396.7,
+   86.5
+  ],
+  [
+   372.7,
+   124.5
+  ],
+  [
+   437.0,
+   672.8
+  ],
+  [
+   860.0,
+   724.7
+  ],
+  [
+   1115.0,
+   608.8
+  ],
+  [
+   1184.7,
+   407.0
+  ],
+  [
+   1212.6,
+   357.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1205,
+  345
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows a red roller-coaster-like sign structure near center; no readable text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 2545,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp view shows a white building with green awning; no readable target text here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 393.5,
+   "fy": 325.7,
+   "in_tok": 2599,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows a tower building and pole near top right; no readable text yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 996.6,
+   "fy": 329.5,
+   "in_tok": 2631,
+   "out_tok": 57
+  },
+  {
+   "observation": "Teal toolbar with Adults stepper near gaze; no target text readable yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 709.0,
+   "fy": 232.8,
+   "in_tok": 2664,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at top nav; partially readable 'RACTERS & ST' and 'Parks', 'Places' tabs; no Disney California Adventure yet.",
+   "decision": "fixate",
+   "x": 372,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 396.7,
+   "fy": 86.5,
+   "in_tok": 2701,
+   "out_tok": 86
+  },
+  {
+   "observation": "Parks tab sharp near gaze; no Disney California Adventure text visible yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 372.7,
+   "fy": 124.5,
+   "in_tok": 2763,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on pavement area; no readable text here; large unexplored regions remain, including lower and right parts.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 780,
+   "belief_present": 55,
+   "fx": 437.0,
+   "fy": 672.8,
+   "in_tok": 2801,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on red tram front; no readable text here, lower-right and right areas unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 860.0,
+   "fy": 724.7,
+   "in_tok": 2845,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on right-side tree and sign area; no readable target text yet, right and lower areas unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 1115.0,
+   "fy": 608.8,
+   "in_tok": 2885,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sign near gaze reads 'Buena Vista' area; 'CALIFORNIA' sign partially visible above, needs checking.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 345,
+   "belief_present": 60,
+   "fx": 1184.7,
+   "fy": 407.0,
+   "in_tok": 2930,
+   "out_tok": 79
+  },
+  {
+   "observation": "Sharp view shows the Disney California Adventure sign inside the red circle.",
+   "decision": "found",
+   "x": 1205,
+   "y": 345,
+   "belief_present": 95,
+   "fx": 1212.6,
+   "fy": 357.1,
+   "in_tok": 2985,
+   "out_tok": 241
+  }
+ ]
+}

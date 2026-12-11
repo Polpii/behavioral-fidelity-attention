@@ -1,0 +1,359 @@
+{
+ "agent": "D",
+ "task_id": "8ed8ac_V5kzAQ-KcP",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:23:06+00:00",
+ "seconds": 46.9,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   420.0,
+   200.0
+  ],
+  [
+   420.0,
+   140.0
+  ],
+  [
+   420.0,
+   260.0
+  ],
+  [
+   420.0,
+   300.0
+  ],
+  [
+   425.0,
+   350.0
+  ],
+  [
+   430.0,
+   400.0
+  ],
+  [
+   430.0,
+   440.0
+  ],
+  [
+   430.0,
+   500.0
+  ],
+  [
+   430.0,
+   520.0
+  ],
+  [
+   430.0,
+   600.0
+  ],
+  [
+   430.0,
+   650.0
+  ],
+  [
+   520.0,
+   655.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   430.0,
+   600.0
+  ],
+  [
+   600.0,
+   250.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   880.0,
+   500.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   860.0,
+   603.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  858,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a large white panel and blue header; no readable text yet.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1841,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp region shows list items: Operatio, notepad, Win: Toggle, Win: Opacity; no Monitor:Off yet.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 140,
+   "belief_present": 60,
+   "fx": 420.0,
+   "fy": 200.0,
+   "in_tok": 1890,
+   "out_tok": 80
+  },
+  {
+   "observation": "Sharp list shows Operation, notepad, Win: Toggle, Win: Opacity; no Monitor:Off yet.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 260,
+   "belief_present": 55,
+   "fx": 420.0,
+   "fy": 140.0,
+   "in_tok": 1946,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp list shows Win: Opacity entries; Monitor:Off not visible here; check lower list.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 420.0,
+   "fy": 260.0,
+   "in_tok": 1998,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp list shows Win entries; Monitor:Off not here, check further down the list.",
+   "decision": "fixate",
+   "x": 425,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 420.0,
+   "fy": 300.0,
+   "in_tok": 2042,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp list shows Win entries; Monitor:Off still not visible; list continues below.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 425.0,
+   "fy": 350.0,
+   "in_tok": 2080,
+   "out_tok": 63
+  },
+  {
+   "observation": "List continues below current gaze; Monitor:Off not yet seen, check lower list items.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 440,
+   "belief_present": 60,
+   "fx": 430.0,
+   "fy": 400.0,
+   "in_tok": 2119,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows blank white area; list above checked, lower items not yet seen.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 500,
+   "belief_present": 55,
+   "fx": 430.0,
+   "fy": 440.0,
+   "in_tok": 2157,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows blank white area; lower list items still unseen, Monitor:Off not found yet.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 430.0,
+   "fy": 500.0,
+   "in_tok": 2193,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows blank white area; lower list items still unseen below the list.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 430.0,
+   "fy": 520.0,
+   "in_tok": 2236,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current gaze shows blank white area near bottom; a blue bar appears at bottom edge.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 650,
+   "belief_present": 50,
+   "fx": 430.0,
+   "fy": 600.0,
+   "in_tok": 2270,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom shows red plus marker and a blue bar edge; target not yet seen, bottom bar unexplored.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 655,
+   "belief_present": 55,
+   "fx": 430.0,
+   "fy": 650.0,
+   "in_tok": 2310,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at bottom shows blue bar and grey strip; Monitor:Off not readable yet, bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 50,
+   "fx": 520.0,
+   "fy": 655.0,
+   "in_tok": 2361,
+   "out_tok": 77
+  },
+  {
+   "observation": "Bottom bar partly seen; right side near scroll arrow unexplored, target not yet read.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 650.0,
+   "in_tok": 2414,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower list items 11-12 seen but unreadable; Monitor:Off not found yet, checking the list area near gaze at 11.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 600.0,
+   "in_tok": 2455,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze at list area; Monitor:Off not readable yet, unexplored upper-right panel remains.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 430.0,
+   "fy": 600.0,
+   "in_tok": 2508,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at upper-right panel; blurred white area, no readable Monitor:Off yet, unexplored region remains.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 250.0,
+   "in_tok": 2552,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows blank white area; right-side panel region still unexplored, target not seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 300.0,
+   "in_tok": 2601,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right-side panel near gaze shows Volume items and Next; Monitor:Off not visible yet, check lower right panel.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 400.0,
+   "in_tok": 2640,
+   "out_tok": 74
+  },
+  {
+   "observation": "Right panel shows Media and Win items near gaze; Monitor:Off not yet read, lower right unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 880.0,
+   "fy": 500.0,
+   "in_tok": 2690,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze near Media items; a sharp-looking 'Monitor: Off' label is visible just below-left of the red circle.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 603,
+   "belief_present": 85,
+   "fx": 900.0,
+   "fy": 600.0,
+   "in_tok": 2737,
+   "out_tok": 75
+  },
+  {
+   "observation": "Monitor: Off label appears just left of current gaze point, within red circle area.",
+   "decision": "found",
+   "x": 858,
+   "y": 603,
+   "belief_present": 95,
+   "fx": 860.0,
+   "fy": 603.0,
+   "in_tok": 2788,
+   "out_tok": 57
+  }
+ ]
+}

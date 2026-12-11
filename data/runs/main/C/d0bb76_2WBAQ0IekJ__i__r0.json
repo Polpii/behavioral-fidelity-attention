@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "d0bb76_2WBAQ0IekJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:10+00:00",
+ "seconds": 12.8,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   110.0,
+   90.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  56,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; sharp area shows Wheel, WheelClick, Stay labels; no green Running text here",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 1949,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Phrase Replace toolbar; target green Running text not seen; likely top-left area",
+   "decision": "fixate",
+   "x": 110,
+   "y": 90,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 2008,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on toolbar; green Running text sharp? Appears at top-left, near current gaze, matches target.",
+   "decision": "found",
+   "x": 56,
+   "y": 88,
+   "belief_present": 92,
+   "fx": 110.0,
+   "fy": 90.0,
+   "in_tok": 2050,
+   "out_tok": 68
+  }
+ ]
+}

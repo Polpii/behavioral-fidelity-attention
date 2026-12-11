@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "95ce3a_nw5iboy4nC",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:29:52+00:00",
+ "seconds": 10.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   590.0,
+   345.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  587,
+  344
+ ],
+ "steps": [
+  {
+   "observation": "Blurred hero banner; a dark outlined button left of orange CTA may be Learn more.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 345,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2467,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red circle sits on a Learn more button; text matches target clearly.",
+   "decision": "found",
+   "x": 587,
+   "y": 344,
+   "belief_present": 92,
+   "fx": 590.0,
+   "fy": 345.0,
+   "in_tok": 2467,
+   "out_tok": 54
+  }
+ ]
+}

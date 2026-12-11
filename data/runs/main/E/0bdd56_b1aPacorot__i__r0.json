@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "0bdd56_b1aPacorot",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   215.0
+  ],
+  [
+   60.0,
+   215.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:12:46+00:00",
+ "seconds": 4.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   203.7,
+   198.5
+  ],
+  [
+   47.5,
+   196.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  228
+ ],
+ "steps": [
+  {
+   "observation": "Center shows Nursing and Pumping text; target has giraffe icon and pink Measurements text, not seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 215,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1363,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows Measurements with pink text but no giraffe icon clearly; icon likely left of text at x~50.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 215,
+   "belief_present": 60,
+   "fx": 203.7,
+   "fy": 198.5,
+   "in_tok": 1424,
+   "out_tok": 71
+  },
+  {
+   "observation": "Giraffe ruler icon with Measurements text visible at current gaze, matching target.",
+   "decision": "found",
+   "x": 60,
+   "y": 228,
+   "belief_present": 95,
+   "fx": 47.5,
+   "fy": 196.3,
+   "in_tok": 1471,
+   "out_tok": 60
+  }
+ ]
+}

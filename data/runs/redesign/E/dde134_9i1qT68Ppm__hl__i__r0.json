@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "104fea",
+  "patience": 12,
+  "speed": -0.212,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   1200.0,
+   260.0
+  ],
+  [
+   400.0,
+   260.0
+  ],
+  [
+   870.0,
+   265.0
+  ],
+  [
+   210.0,
+   265.0
+  ],
+  [
+   231.0,
+   290.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:16:56+00:00",
+ "seconds": 18.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1034.7,
+   259.6
+  ],
+  [
+   1190.1,
+   291.4
+  ],
+  [
+   578.7,
+   170.7
+  ],
+  [
+   841.7,
+   301.0
+  ],
+  [
+   231.2,
+   339.5
+  ],
+  [
+   241.1,
+   294.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  241,
+  280
+ ],
+ "steps": [
+  {
+   "observation": "Center shows white space and a dark brown photo below; peripheral blobs of color, no clear target yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2679,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on orange/tan banner with partial white text; target blue banner with CORONAVIRUS text not clearly seen yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 1034.7,
+   "fy": 259.6,
+   "in_tok": 2736,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current banner shows Women's Wellness, not the teal Coronavirus banner; other blobs unclear in periphery.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 1190.1,
+   "fy": 291.4,
+   "in_tok": 2790,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on an orange banner with a green plant image; no CORONAVIRUS text visible yet.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 265,
+   "belief_present": 40,
+   "fx": 578.7,
+   "fy": 170.7,
+   "in_tok": 2839,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on Parenthood teal banner; not the Coronavirus target. Left banner is blurred, unchecked.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 265,
+   "belief_present": 45,
+   "fx": 841.7,
+   "fy": 301.0,
+   "in_tok": 2883,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on leftmost banner showing grey-green image with partial CORONAVIRUS text, likely the target.",
+   "decision": "fixate",
+   "x": 231,
+   "y": 290,
+   "belief_present": 80,
+   "fx": 231.2,
+   "fy": 339.5,
+   "in_tok": 2933,
+   "out_tok": 71
+  },
+  {
+   "observation": "Leftmost banner shows CORONAVIRUS 2021 text with grey-green image, matching target; gaze is on it.",
+   "decision": "found",
+   "x": 241,
+   "y": 280,
+   "belief_present": 92,
+   "fx": 241.1,
+   "fy": 294.5,
+   "in_tok": 2980,
+   "out_tok": 73
+  }
+ ]
+}

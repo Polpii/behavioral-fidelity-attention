@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "51f12a_CwjyRI8AXQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:28:07+00:00",
+ "seconds": 3.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   180.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows textured bands at top and bottom; center is plain dark gray, no visible text.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1234,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze now on the VIEW button, text is readable and matches target.",
+   "decision": "found",
+   "x": 206,
+   "y": 176,
+   "belief_present": 97,
+   "fx": 206.0,
+   "fy": 180.0,
+   "in_tok": 1291,
+   "out_tok": 59
+  }
+ ]
+}

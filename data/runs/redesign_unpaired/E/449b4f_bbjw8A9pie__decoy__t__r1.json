@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "449b4f_bbjw8A9pie__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7e94a5",
+  "patience": 34,
+  "speed": 0.114,
+  "hasty": 0.308,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   120.0,
+   200.0
+  ],
+  [
+   139.0,
+   330.0
+  ],
+  [
+   137.0,
+   100.0
+  ],
+  [
+   240.0,
+   160.0
+  ],
+  [
+   262.0,
+   218.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:39+00:00",
+ "seconds": 8.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   139.5,
+   222.7
+  ],
+  [
+   137.3,
+   325.4
+  ],
+  [
+   131.1,
+   99.0
+  ],
+  [
+   238.6,
+   156.0
+  ],
+  [
+   264.5,
+   224.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  264,
+  223
+ ],
+ "steps": [
+  {
+   "observation": "Central grid of tiles visible; labels partly unreadable in periphery; left tiles hidden, need inspection",
+   "decision": "fixate",
+   "x": 120,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1339,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows Station status and nearby list items; Seat map not visible yet.",
+   "decision": "fixate",
+   "x": 139,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 139.5,
+   "fy": 222.7,
+   "in_tok": 1398,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows Booking date and Holiday items; no Seat map label seen yet.",
+   "decision": "fixate",
+   "x": 137,
+   "y": 100,
+   "belief_present": 60,
+   "fx": 137.3,
+   "fy": 325.4,
+   "in_tok": 1433,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows PNR status and Trains by no.; no Seat map label seen yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 131.1,
+   "fy": 99.0,
+   "in_tok": 1470,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right column shows Train status and a tile below reading Seat map area, label blurred",
+   "decision": "fixate",
+   "x": 262,
+   "y": 218,
+   "belief_present": 60,
+   "fx": 238.6,
+   "fy": 156.0,
+   "in_tok": 1508,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at Seat map tile; label appears to read Seat map, sharp within circle.",
+   "decision": "found",
+   "x": 264,
+   "y": 223,
+   "belief_present": 92,
+   "fx": 264.5,
+   "fy": 224.0,
+   "in_tok": 1543,
+   "out_tok": 61
+  }
+ ]
+}

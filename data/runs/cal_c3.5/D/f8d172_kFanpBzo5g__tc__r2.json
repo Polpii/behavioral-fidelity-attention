@@ -1,0 +1,344 @@
+{
+ "agent": "D",
+ "task_id": "f8d172_kFanpBzo5g",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:59:00+00:00",
+ "seconds": 39.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   206.0,
+   640.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   330.0,
+   200.0
+  ],
+  [
+   330.0,
+   420.0
+  ],
+  [
+   330.0,
+   40.0
+  ],
+  [
+   330.0,
+   40.0
+  ],
+  [
+   385.0,
+   52.0
+  ],
+  [
+   388.0,
+   50.0
+  ],
+  [
+   388.0,
+   50.0
+  ],
+  [
+   380.0,
+   45.0
+  ],
+  [
+   200.0,
+   290.0
+  ],
+  [
+   200.0,
+   105.0
+  ],
+  [
+   60.0,
+   620.0
+  ],
+  [
+   60.0,
+   640.0
+  ],
+  [
+   110.0,
+   655.0
+  ],
+  [
+   300.0,
+   650.0
+  ],
+  [
+   320.0,
+   665.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  320,
+  665
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral blobs; central area blank white; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1241,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at top area shows dark blob and text fragments; no clear target label yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1291,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows Drops and partial label near center; no Add new cycle text readable yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1328,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom center; blurred blobs, no readable label; lower-right area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 640.0,
+   "in_tok": 1368,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on jeans image; label beneath is blurred; lower-right and top-right unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 1410,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows suitcase image; label below blurred; top-right area unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 1452,
+   "out_tok": 62
+  },
+  {
+   "observation": "Card Swipe Machine label read at top-right; no Add new cycle text seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 330.0,
+   "fy": 200.0,
+   "in_tok": 1490,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Herb Capsule label; no Add new cycle text; top-right and blank areas unexplored",
+   "decision": "fixate",
+   "x": 330,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 420.0,
+   "in_tok": 1529,
+   "out_tok": 74
+  },
+  {
+   "observation": "Red circle at top-right shows a red plus icon in header; label not yet readable, need closer check.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 40,
+   "belief_present": 55,
+   "fx": 330.0,
+   "fy": 40.0,
+   "in_tok": 1574,
+   "out_tok": 65
+  },
+  {
+   "observation": "Header icon at top-right is sharp but label unclear; the target may be the header action icon.",
+   "decision": "fixate",
+   "x": 385,
+   "y": 52,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 40.0,
+   "in_tok": 1615,
+   "out_tok": 67
+  },
+  {
+   "observation": "Header action icon at top-right is sharp but label still unclear; current gaze near it.",
+   "decision": "fixate",
+   "x": 388,
+   "y": 50,
+   "belief_present": 40,
+   "fx": 385.0,
+   "fy": 52.0,
+   "in_tok": 1653,
+   "out_tok": 61
+  },
+  {
+   "observation": "Header action icon at top-right is sharp; label still unreadable, text may be elsewhere.",
+   "decision": "fixate",
+   "x": 388,
+   "y": 50,
+   "belief_present": 45,
+   "fx": 388.0,
+   "fy": 50.0,
+   "in_tok": 1690,
+   "out_tok": 64
+  },
+  {
+   "observation": "Header action icon at top-right is sharp but label still unreadable; text may be elsewhere.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 45,
+   "belief_present": 35,
+   "fx": 388.0,
+   "fy": 50.0,
+   "in_tok": 1730,
+   "out_tok": 69
+  },
+  {
+   "observation": "Header icon remains unreadable; the search bar and lower-left areas are unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 290,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 45.0,
+   "in_tok": 1770,
+   "out_tok": 67
+  },
+  {
+   "observation": "Header icon still unreadable; search bar and lower-left areas unexplored, so check search bar.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 105,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 290.0,
+   "in_tok": 1808,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on search bar; placeholder text blurred; target label not readable yet; lower-left unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 105.0,
+   "in_tok": 1849,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower-left phone image; label area unexplored, nothing readable yet in periphery.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 620.0,
+   "in_tok": 1894,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower-left phone tile is sharp but its label is still unreadable; right side unchecked.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 655,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 640.0,
+   "in_tok": 1936,
+   "out_tok": 339
+  },
+  {
+   "observation": "Lower-left phone tile sharp but unlabeled; bottom-right suitcase tile label unexplored, check it.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 110.0,
+   "fy": 655.0,
+   "in_tok": 1976,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-right suitcase tile label is blurred and unreadable; checking it now at its label area.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 665,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 650.0,
+   "in_tok": 2025,
+   "out_tok": 66
+  },
+  {
+   "observation": "Searched all tiles, header, search bar; no readable Add new cycle label found.",
+   "decision": "absent",
+   "x": 320,
+   "y": 665,
+   "belief_present": 25,
+   "fx": 320.0,
+   "fy": 665.0,
+   "in_tok": 2067,
+   "out_tok": 351
+  }
+ ]
+}

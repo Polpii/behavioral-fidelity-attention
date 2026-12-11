@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "192583",
+  "patience": 45,
+  "speed": 0.303,
+  "hasty": 0.132,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   150.0
+  ],
+  [
+   330.0,
+   170.0
+  ],
+  [
+   160.0,
+   240.0
+  ],
+  [
+   130.0,
+   180.0
+  ],
+  [
+   283.0,
+   280.0
+  ],
+  [
+   420.0,
+   170.0
+  ],
+  [
+   490.0,
+   170.0
+  ],
+  [
+   555.0,
+   170.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:23:00+00:00",
+ "seconds": 22.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   249.5,
+   225.2
+  ],
+  [
+   329.5,
+   155.4
+  ],
+  [
+   184.5,
+   266.1
+  ],
+  [
+   125.6,
+   169.6
+  ],
+  [
+   274.1,
+   296.8
+  ],
+  [
+   396.8,
+   155.0
+  ],
+  [
+   488.9,
+   155.6
+  ],
+  [
+   547.0,
+   167.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text in center reads fragments about rooms and beers; no Reviews label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2354,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top nav shows BBlog and a partially hidden label starting with 'Re' nearby; need to check it.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 170,
+   "belief_present": 45,
+   "fx": 249.5,
+   "fy": 225.2,
+   "in_tok": 2408,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows BBshop nav label; partially hidden label near left at (160,240) may be Reviews.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 240,
+   "belief_present": 55,
+   "fx": 329.5,
+   "fy": 155.4,
+   "in_tok": 2453,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left nav area shows Links and Books, (game) items; no clear Reviews label yet.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 184.5,
+   "fy": 266.1,
+   "in_tok": 2497,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar shows Home, About, BBlog, BBshop; no clear Reviews label yet.",
+   "decision": "fixate",
+   "x": 283,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 125.6,
+   "fy": 169.6,
+   "in_tok": 2536,
+   "out_tok": 67
+  },
+  {
+   "observation": "Nav bar continues past BBshop; an unread blurred label may sit near x=420.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 170,
+   "belief_present": 55,
+   "fx": 274.1,
+   "fy": 296.8,
+   "in_tok": 2579,
+   "out_tok": 208
+  },
+  {
+   "observation": "Nav bar shows Archive next to BBshop; Reviews label not yet read, possibly past Archive.",
+   "decision": "fixate",
+   "x": 490,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 396.8,
+   "fy": 155.0,
+   "in_tok": 2617,
+   "out_tok": 69
+  },
+  {
+   "observation": "Nav bar shows Archives under gaze; partially visible 'Revi' label just right of Archives at x~550.",
+   "decision": "fixate",
+   "x": 555,
+   "y": 170,
+   "belief_present": 75,
+   "fx": 488.9,
+   "fy": 155.6,
+   "in_tok": 2662,
+   "out_tok": 76
+  },
+  {
+   "observation": "Reviews label is under current gaze, clearly readable in nav bar.",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 97,
+   "fx": 547.0,
+   "fy": 167.3,
+   "in_tok": 2709,
+   "out_tok": 55
+  }
+ ]
+}

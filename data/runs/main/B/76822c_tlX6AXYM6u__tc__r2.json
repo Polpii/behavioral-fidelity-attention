@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "76822c_tlX6AXYM6u",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:51:00+00:00",
+ "seconds": 8.2,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   290.0,
+   262.0
+  ],
+  [
+   260.0,
+   324.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  262,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list rows on white panel; center row text reads like '... per day', not clearly target.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 262,
+   "belief_present": 30,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1410,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp text reads 10 intervals per day; Work Interval field below shows 25 minutes.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 324,
+   "belief_present": 85,
+   "fx": 290.0,
+   "fy": 262.0,
+   "in_tok": 1410,
+   "out_tok": 71
+  },
+  {
+   "observation": "Work Interval field shows '25 minutes' sharply inside the red circle at gaze.",
+   "decision": "found",
+   "x": 262,
+   "y": 324,
+   "belief_present": 95,
+   "fx": 260.0,
+   "fy": 324.0,
+   "in_tok": 1410,
+   "out_tok": 66
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "563395_655LWjSa7d",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   490.0
+  ],
+  [
+   240.0,
+   330.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1180.0,
+   180.0
+  ],
+  [
+   600.0,
+   120.0
+  ],
+  [
+   300.0,
+   90.0
+  ],
+  [
+   180.0,
+   60.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   169.0,
+   490.0
+  ],
+  [
+   169.0,
+   490.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:04:50+00:00",
+ "seconds": 42.7,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   392.9,
+   475.3
+  ],
+  [
+   246.3,
+   301.4
+  ],
+  [
+   812.7,
+   623.1
+  ],
+  [
+   973.4,
+   295.8
+  ],
+  [
+   1170.1,
+   183.3
+  ],
+  [
+   615.0,
+   169.3
+  ],
+  [
+   305.4,
+   114.2
+  ],
+  [
+   172.2,
+   72.9
+  ],
+  [
+   179.2,
+   545.7
+  ],
+  [
+   169.5,
+   485.7
+  ],
+  [
+   168.8,
+   489.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  168,
+  489
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze shows a nav bar with Calendar and News; target Welcome not yet seen, search left of center.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 490,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2552,
+   "out_tok": 70
+  },
+  {
+   "observation": "Nav bar visible with Projects, Sponsorship, Calendar, News; no Welcome text seen yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 392.9,
+   "fy": 475.3,
+   "in_tok": 2611,
+   "out_tok": 71
+  },
+  {
+   "observation": "Logo at top-left; no Welcome text visible yet, large blank areas remain unexamined.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 246.3,
+   "fy": 301.4,
+   "in_tok": 2658,
+   "out_tok": 65
+  },
+  {
+   "observation": "Text block near gaze reads 'The purpose educate birds'; no Welcome seen yet, check upper right area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 812.7,
+   "fy": 623.1,
+   "in_tok": 2699,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on bird photo upper right; no Welcome text visible here, large areas unchecked",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 973.4,
+   "fy": 295.8,
+   "in_tok": 2746,
+   "out_tok": 70
+  },
+  {
+   "observation": "Upper-right area is blank white and blue; no text visible there, target not found yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 120,
+   "belief_present": 55,
+   "fx": 1170.1,
+   "fy": 183.3,
+   "in_tok": 2787,
+   "out_tok": 60
+  },
+  {
+   "observation": "Upper-left and top-center areas remain unexamined; blank white band at top may hold heading text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 90,
+   "belief_present": 55,
+   "fx": 615.0,
+   "fy": 169.3,
+   "in_tok": 2823,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Sonoran Audubon header; text reads partially, no Welcome seen yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 305.4,
+   "fy": 114.2,
+   "in_tok": 2864,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on header area; no Welcome text seen; lower-left and bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 172.2,
+   "fy": 72.9,
+   "in_tok": 2906,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on left nav; Welcome tab appears at top-left nav bar, looks like target text.",
+   "decision": "fixate",
+   "x": 169,
+   "y": 490,
+   "belief_present": 70,
+   "fx": 179.2,
+   "fy": 545.7,
+   "in_tok": 2949,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze is on the Welcome tab in the nav bar; text matches target, verifying it closely.",
+   "decision": "fixate",
+   "x": 169,
+   "y": 490,
+   "belief_present": 85,
+   "fx": 169.5,
+   "fy": 485.7,
+   "in_tok": 2992,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Welcome nav tab, matching target text; verifying closely now.",
+   "decision": "found",
+   "x": 168,
+   "y": 489,
+   "belief_present": 92,
+   "fx": 168.8,
+   "fy": 489.9,
+   "in_tok": 3035,
+   "out_tok": 58
+  }
+ ]
+}

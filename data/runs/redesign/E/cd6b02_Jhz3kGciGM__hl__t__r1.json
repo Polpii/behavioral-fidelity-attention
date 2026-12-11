@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c711f0",
+  "patience": 20,
+  "speed": 0.039,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   200.0
+  ],
+  [
+   640.0,
+   180.0
+  ],
+  [
+   900.0,
+   420.0
+  ],
+  [
+   400.0,
+   520.0
+  ],
+  [
+   420.0,
+   650.0
+  ],
+  [
+   200.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:23+00:00",
+ "seconds": 16.2,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   385.5,
+   238.7
+  ],
+  [
+   626.3,
+   151.8
+  ],
+  [
+   892.8,
+   366.2
+  ],
+  [
+   421.0,
+   650.6
+  ],
+  [
+   420.2,
+   649.7
+  ],
+  [
+   239.1,
+   556.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  220,
+  598
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows vehicles on a road; cannot read text yet; gaze on car area.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1961,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows a railway crossing and vehicles; no readable text near gaze yet",
+   "decision": "fixate",
+   "x": 640,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 385.5,
+   "fy": 238.7,
+   "in_tok": 2016,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on yellow barrier area; text unreadable in periphery; no target-like label seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 626.3,
+   "fy": 151.8,
+   "in_tok": 2053,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on dark striped road area; no readable text; target not seen yet",
+   "decision": "fixate",
+   "x": 400,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 892.8,
+   "fy": 366.2,
+   "in_tok": 2096,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze at bottom-left edge; a dark vehicle-like object and yellow barrier, no readable text yet.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 650,
+   "belief_present": 50,
+   "fx": 421.0,
+   "fy": 650.6,
+   "in_tok": 2129,
+   "out_tok": 72
+  },
+  {
+   "observation": "Five fixations so far; no readable INSTARAM label seen; bottom-left area still unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 420.2,
+   "fy": 649.7,
+   "in_tok": 2177,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze near bottom-left label; partial text 'TARAM' visible in orange box, likely INSTARAM",
+   "decision": "found",
+   "x": 220,
+   "y": 598,
+   "belief_present": 92,
+   "fx": 239.1,
+   "fy": 556.2,
+   "in_tok": 2220,
+   "out_tok": 69
+  }
+ ]
+}

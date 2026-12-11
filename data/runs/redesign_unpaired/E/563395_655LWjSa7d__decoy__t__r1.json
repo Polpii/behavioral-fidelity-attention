@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "563395_655LWjSa7d__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   490.0
+  ],
+  [
+   597.0,
+   575.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:31+00:00",
+ "seconds": 7.0,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   613.7,
+   484.4
+  ],
+  [
+   599.6,
+   571.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  599,
+  571
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a nav bar with Calendar and News labels; a partial word left of Calendar, possibly Welcome.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 490,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2544,
+   "out_tok": 73
+  },
+  {
+   "observation": "Nav bar with Involved, Calendar, News; large script text 'Welcome' appears just below nav bar.",
+   "decision": "fixate",
+   "x": 597,
+   "y": 575,
+   "belief_present": 70,
+   "fx": 613.7,
+   "fy": 484.4,
+   "in_tok": 2606,
+   "out_tok": 75
+  },
+  {
+   "observation": "Large 'Welcome' text is sharp in the red circle, matching the target label.",
+   "decision": "found",
+   "x": 599,
+   "y": 571,
+   "belief_present": 95,
+   "fx": 599.6,
+   "fy": 571.4,
+   "in_tok": 2652,
+   "out_tok": 63
+  }
+ ]
+}

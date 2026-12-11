@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   470.0
+  ],
+  [
+   240.0,
+   200.0
+  ],
+  [
+   180.0,
+   90.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   760.0,
+   330.0
+  ],
+  [
+   900.0,
+   330.0
+  ],
+  [
+   1040.0,
+   240.0
+  ],
+  [
+   960.0,
+   150.0
+  ],
+  [
+   960.0,
+   150.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:18:32+00:00",
+ "seconds": 26.0,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   288.7,
+   490.4
+  ],
+  [
+   233.1,
+   204.2
+  ],
+  [
+   175.2,
+   83.7
+  ],
+  [
+   669.9,
+   264.4
+  ],
+  [
+   744.2,
+   307.8
+  ],
+  [
+   900.7,
+   342.4
+  ],
+  [
+   1022.5,
+   247.6
+  ],
+  [
+   948.5,
+   157.5
+  ],
+  [
+   961.7,
+   146.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  961,
+  146
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; central region shows a person sitting, no text readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2683,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blue Watch free trial button at left; no Amazon Original text visible yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 288.7,
+   "fy": 490.4,
+   "in_tok": 2731,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on 'Watch movie' heading; blurred periphery, no Amazon Original text readable yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 90,
+   "belief_present": 30,
+   "fx": 233.1,
+   "fy": 204.2,
+   "in_tok": 2767,
+   "out_tok": 70
+  },
+  {
+   "observation": "Amazon Video logo at top-left; no Good Omens text visible yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 175.2,
+   "fy": 83.7,
+   "in_tok": 2813,
+   "out_tok": 59
+  },
+  {
+   "observation": "Central figure image sits right of gaze; no Good Omens text readable yet, need check artwork area",
+   "decision": "fixate",
+   "x": 760,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 669.9,
+   "fy": 264.4,
+   "in_tok": 2848,
+   "out_tok": 65
+  },
+  {
+   "observation": "Central figure artwork in red circle; no readable Good Omens text here yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 744.2,
+   "fy": 307.8,
+   "in_tok": 2889,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on central figure artwork; the poster area shows 'THE WAR' text but no Good Omens label yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 900.7,
+   "fy": 342.4,
+   "in_tok": 2924,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Prime thumbnails at top right; orange banner above looks like Good Omens text, unclear.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 1022.5,
+   "fy": 247.6,
+   "in_tok": 2973,
+   "out_tok": 75
+  },
+  {
+   "observation": "Orange banner at top right looks like Good Omens text, currently under gaze; verify closely.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 150,
+   "belief_present": 70,
+   "fx": 948.5,
+   "fy": 157.5,
+   "in_tok": 3019,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange banner at top right with AMAZON ORIGINAL and Good Omens text under gaze, matches target.",
+   "decision": "found",
+   "x": 961,
+   "y": 146,
+   "belief_present": 92,
+   "fx": 961.7,
+   "fy": 146.1,
+   "in_tok": 3059,
+   "out_tok": 69
+  }
+ ]
+}

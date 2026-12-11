@@ -1,0 +1,460 @@
+{
+ "agent": "C",
+ "task_id": "5eb5e5__l2h_tdsMZ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:25:34+00:00",
+ "seconds": 116.6,
+ "W": 1305,
+ "H": 666,
+ "fixations": [
+  [
+   652.5,
+   333.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   900.0,
+   350.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   300.0,
+   350.0
+  ],
+  [
+   150.0,
+   350.0
+  ],
+  [
+   60.0,
+   350.0
+  ],
+  [
+   30.0,
+   350.0
+  ],
+  [
+   1100.0,
+   350.0
+  ],
+  [
+   1200.0,
+   350.0
+  ],
+  [
+   1230.0,
+   350.0
+  ],
+  [
+   1020.0,
+   350.0
+  ],
+  [
+   520.0,
+   350.0
+  ],
+  [
+   700.0,
+   350.0
+  ],
+  [
+   820.0,
+   350.0
+  ],
+  [
+   1150.0,
+   350.0
+  ],
+  [
+   1260.0,
+   350.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   60.0,
+   110.0
+  ],
+  [
+   400.0,
+   115.0
+  ],
+  [
+   1100.0,
+   115.0
+  ],
+  [
+   1200.0,
+   115.0
+  ],
+  [
+   700.0,
+   580.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   600.0,
+   620.0
+  ],
+  [
+   880.0,
+   600.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   150.0,
+   600.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  150,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Blurred green buttons with smile text; target is a pink-purple gradient strip with '[ Smile ]' label, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 652.5,
+   "fy": 333.0,
+   "in_tok": 2033,
+   "out_tok": 81
+  },
+  {
+   "observation": "Blurred periphery shows green buttons; a pink strip near center-right unclear; top-left region unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 2103,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows pink-purple strip segment, not clearly the target label; target has text '[ Smile ]' on left.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 350.0,
+   "in_tok": 2149,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows green button area, no target label visible; pink strip nearby unexplored left part.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 350,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 470.0,
+   "in_tok": 2200,
+   "out_tok": 65
+  },
+  {
+   "observation": "Pink strip at gaze shows gradient; target label '[ Smile ]' not confirmed; left strip region unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 350,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 350.0,
+   "in_tok": 2241,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze on pink strip left part; no clear '[ Smile ]' label visible yet, strip continues left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 350,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 350.0,
+   "in_tok": 2292,
+   "out_tok": 76
+  },
+  {
+   "observation": "Pink strip at left edge near gaze; target strip has dark '[ Smile ]' label at left, unseen here.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 350,
+   "belief_present": 55,
+   "fx": 60.0,
+   "fy": 350.0,
+   "in_tok": 2339,
+   "out_tok": 72
+  },
+  {
+   "observation": "Pink strip at left edge near gaze; target strip label unseen, right side strip unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 30.0,
+   "fy": 350.0,
+   "in_tok": 2387,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on pink-purple strip right side; no '[ Smile ]' label visible; strip continues right.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 350.0,
+   "in_tok": 2429,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on purple strip right side; label '[ Smile ]' not visible; far right strip unchecked.",
+   "decision": "fixate",
+   "x": 1230,
+   "y": 350,
+   "belief_present": 45,
+   "fx": 1200.0,
+   "fy": 350.0,
+   "in_tok": 2476,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on purple strip near right edge; no label visible; remaining strip segments unchecked, far left and mid-right.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 1230.0,
+   "fy": 350.0,
+   "in_tok": 2523,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze on purple strip; target strip not confirmed; remaining unchecked strip segment mid-left near x=500.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 1020.0,
+   "fy": 350.0,
+   "in_tok": 2574,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on pink strip center; label not legible; unchecked strip segment near x=500 is where I am.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 350,
+   "belief_present": 45,
+   "fx": 520.0,
+   "fy": 350.0,
+   "in_tok": 2624,
+   "out_tok": 69
+  },
+  {
+   "observation": "Strip at gaze shows pink gradient; label not legible; remaining unchecked segments near x=750-850 and far right.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 350,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 350.0,
+   "in_tok": 2669,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on pink strip center; target strip with label not yet confirmed; right-middle segment unchecked.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 820.0,
+   "fy": 350.0,
+   "in_tok": 2719,
+   "out_tok": 71
+  },
+  {
+   "observation": "Strip at gaze is purple; target gradient strip with pink start unseen. Unchecked: far right edge and top-left.",
+   "decision": "fixate",
+   "x": 1260,
+   "y": 350,
+   "belief_present": 45,
+   "fx": 1150.0,
+   "fy": 350.0,
+   "in_tok": 2766,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on purple strip at far right; no Smile label seen; top-left region still unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1260.0,
+   "fy": 350.0,
+   "in_tok": 2817,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-left region still unchecked; current gaze is at top-left toolbar area, target strip not seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 60.0,
+   "in_tok": 2858,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-left toolbar; the pink strip at top-left edge is near but label still unseen; upper strip region around y=110 unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 115,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 110.0,
+   "in_tok": 2903,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze on the input field with pink strip; the Smile label here is the input text, not the target strip yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 115,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 115.0,
+   "in_tok": 2961,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on pale blue-purple strip at right of input; target not yet confirmed here.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 115,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 115.0,
+   "in_tok": 3005,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on input strip right end; still no target seen; unchecked areas remain, e.g. lower band.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 580,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 115.0,
+   "in_tok": 3046,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on lower green strip; pink band near bottom-center unexplored; target strip not confirmed yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 580.0,
+   "in_tok": 3090,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on lower pink-orange area; bottom band unexplored, target strip not confirmed here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 3136,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows purple-blue area bottom right; no target label seen, bottom band mostly unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 3180,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom band mostly unchecked; gaze at center-bottom pink area, no label visible yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 620.0,
+   "in_tok": 3226,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on bottom pink-purple band; target strip with left label not seen; bottom-left area unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 880.0,
+   "fy": 600.0,
+   "in_tok": 3269,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-left area is orange-yellow gradient; no target label seen yet, bottom-left unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 600.0,
+   "in_tok": 3316,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left gaze shows orange gradient; no label visible; remaining unchecked areas are sparse.",
+   "decision": "absent",
+   "x": 150,
+   "y": 600,
+   "belief_present": 15,
+   "fx": 150.0,
+   "fy": 600.0,
+   "in_tok": 3362,
+   "out_tok": 69
+  }
+ ]
+}

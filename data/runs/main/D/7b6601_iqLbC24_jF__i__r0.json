@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "7b6601_iqLbC24_jF",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:04:57+00:00",
+ "seconds": 12.6,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   700.0,
+   200.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  730,
+  168
+ ],
+ "steps": [
+  {
+   "observation": "Sharp region shows blurry text blob, not clearly target; peripheral layout unclear.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2562,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp view shows dark gray empty area; no text near gaze; blurred blob to left.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 2616,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze area is empty gray panel; no readable text nearby; blurred bright band lower-left.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2657,
+   "out_tok": 66
+  },
+  {
+   "observation": "Nav item 'THE COLLECTION' sharp in gaze circle, matching target text.",
+   "decision": "found",
+   "x": 730,
+   "y": 168,
+   "belief_present": 92,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 2699,
+   "out_tok": 261
+  }
+ ]
+}

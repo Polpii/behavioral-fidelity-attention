@@ -1,0 +1,115 @@
+{
+ "agent": "B",
+ "task_id": "c71a6f_0dSsbwBU70",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:58+00:00",
+ "seconds": 21.7,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   1020.0,
+   20.0
+  ],
+  [
+   880.0,
+   22.0
+  ],
+  [
+   680.0,
+   22.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  684,
+  22
+ ],
+ "steps": [
+  {
+   "observation": "Blurred photo scene with Watch Live label; no grey Search element visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1769,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred sidebar with TikTok logo, For You, Following, LIVE; no clear Search visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 60.0,
+   "in_tok": 1769,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred screen; top-left shows a story avatar, no clear Search label visible yet.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 20,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1769,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top bar icons visible: home, cloud upload, lightning, chat, avatar; no clear Search label yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 22,
+   "belief_present": 40,
+   "fx": 1020.0,
+   "fy": 20.0,
+   "in_tok": 1770,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred UI; top bar with plus icon, home icon, live viewer count; no clear Search element seen yet near gaze.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 22,
+   "belief_present": 35,
+   "fx": 880.0,
+   "fy": 22.0,
+   "in_tok": 1769,
+   "out_tok": 80
+  },
+  {
+   "observation": "Search field with magnifier icon at top; gaze is on it, looks like search control.",
+   "decision": "found",
+   "x": 684,
+   "y": 22,
+   "belief_present": 85,
+   "fx": 680.0,
+   "fy": 22.0,
+   "in_tok": 1769,
+   "out_tok": 58
+  }
+ ]
+}

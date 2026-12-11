@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "890d33_uJMVanpV5-",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:51:00+00:00",
+ "seconds": 12.8,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   250.0,
+   340.0
+  ],
+  [
+   600.0,
+   85.0
+  ],
+  [
+   370.0,
+   85.0
+  ],
+  [
+   283.0,
+   87.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  283,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; a dropdown list and file entries on right, no clear remove button visible yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 340,
+   "belief_present": 45,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1296,
+   "out_tok": 70
+  },
+  {
+   "observation": "Dropdown list of file formats visible; no remove button seen near gaze; blue bar at top.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 85,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 340.0,
+   "in_tok": 1296,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred blue buttons along top-left; gaze at progress bar area, no clear remove label visible yet.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 85,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 85.0,
+   "in_tok": 1296,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Clear button; a blue Remove button sits just left of it.",
+   "decision": "fixate",
+   "x": 283,
+   "y": 87,
+   "belief_present": 70,
+   "fx": 370.0,
+   "fy": 85.0,
+   "in_tok": 1296,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on Remove button, blue, text appears to read Remove; confirming target.",
+   "decision": "found",
+   "x": 283,
+   "y": 87,
+   "belief_present": 92,
+   "fx": 283.0,
+   "fy": 87.0,
+   "in_tok": 1296,
+   "out_tok": 59
+  }
+ ]
+}

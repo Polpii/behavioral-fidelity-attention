@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "69a953_M5V-x-pAk8__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4df59e",
+  "patience": 23,
+  "speed": 0.052,
+  "hasty": 0.181,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   60.0
+  ],
+  [
+   180.0,
+   70.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:08+00:00",
+ "seconds": 4.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   207.2,
+   55.2
+  ],
+  [
+   177.9,
+   64.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  162,
+  71
+ ],
+ "steps": [
+  {
+   "observation": "Central circle shows Argon and Barium ringtone items; no Choose Ringtone title visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 30,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 68
+  },
+  {
+   "observation": "Title near top appears to read 'Choose Ringtone' partially hidden; need closer look",
+   "decision": "fixate",
+   "x": 180,
+   "y": 70,
+   "belief_present": 60,
+   "fx": 207.2,
+   "fy": 55.2,
+   "in_tok": 1398,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows title 'Choose Ringtone' sharp at top, matching target text.",
+   "decision": "found",
+   "x": 162,
+   "y": 71,
+   "belief_present": 92,
+   "fx": 177.9,
+   "fy": 64.8,
+   "in_tok": 1437,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   380.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   470.0,
+   380.0
+  ],
+  [
+   470.0,
+   120.0
+  ],
+  [
+   455.0,
+   225.0
+  ],
+  [
+   425.0,
+   224.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:50:53+00:00",
+ "seconds": 16.7,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   310.2,
+   380.0
+  ],
+  [
+   195.8,
+   424.3
+  ],
+  [
+   293.5,
+   187.9
+  ],
+  [
+   251.5,
+   500.0
+  ],
+  [
+   300.2,
+   593.3
+  ],
+  [
+   395.2,
+   331.0
+  ],
+  [
+   468.9,
+   388.0
+  ],
+  [
+   465.7,
+   140.6
+  ],
+  [
+   459.5,
+   223.0
+  ],
+  [
+   423.9,
+   214.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  459,
+  223
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with a dropdown-like element near center; target is a small 80% zoom combobox",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 30,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1402,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred dialog; a dropdown near lower-center-left, possibly zoom combobox; need closer look",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 310.2,
+   "fy": 380.0,
+   "in_tok": 1456,
+   "out_tok": 69
+  },
+  {
+   "observation": "Dropdown with 10 seconds visible here; not the 80% zoom combobox. Need to check other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 195.8,
+   "fy": 424.3,
+   "in_tok": 1501,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on checkboxes area; no 80% combobox seen; dropdowns above and below checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 293.5,
+   "fy": 187.9,
+   "in_tok": 1547,
+   "out_tok": 67
+  },
+  {
+   "observation": "Lower area shows blurred text and a red-circled region; no 80% combobox seen yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 251.5,
+   "fy": 500.0,
+   "in_tok": 1590,
+   "out_tok": 63
+  },
+  {
+   "observation": "Lower area blurred text and empty region; no 80% combobox seen yet",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 300.2,
+   "fy": 593.3,
+   "in_tok": 1629,
+   "out_tok": 58
+  },
+  {
+   "observation": "Checked most areas; right side near Size dropdown and top-right remain unchecked",
+   "decision": "fixate",
+   "x": 470,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 395.2,
+   "fy": 331.0,
+   "in_tok": 1663,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze on Size dropdown area; the 80% combobox not seen yet; check upper right region.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 468.9,
+   "fy": 388.0,
+   "in_tok": 1699,
+   "out_tok": 67
+  },
+  {
+   "observation": "Upper-right dropdowns at 10% and 20% seen; greyed item below 20% unclear, needs check",
+   "decision": "fixate",
+   "x": 455,
+   "y": 225,
+   "belief_present": 35,
+   "fx": 465.7,
+   "fy": 140.6,
+   "in_tok": 1742,
+   "out_tok": 70
+  },
+  {
+   "observation": "Red-circled 80% dropdown with plus sign at right; looks like target, verify closely.",
+   "decision": "fixate",
+   "x": 425,
+   "y": 224,
+   "belief_present": 80,
+   "fx": 459.5,
+   "fy": 223.0,
+   "in_tok": 1788,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze near 80% dropdown in red circle; appears to match target, verifying closely",
+   "decision": "found",
+   "x": 459,
+   "y": 223,
+   "belief_present": 90,
+   "fx": 423.9,
+   "fy": 214.6,
+   "in_tok": 1828,
+   "out_tok": 60
+  }
+ ]
+}

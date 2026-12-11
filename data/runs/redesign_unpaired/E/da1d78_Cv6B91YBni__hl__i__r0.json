@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "da1d78_Cv6B91YBni__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   560.0
+  ],
+  [
+   330.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:41+00:00",
+ "seconds": 6.2,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   323.5,
+   554.9
+  ],
+  [
+   323.7,
+   489.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  323,
+  489
+ ],
+ "steps": [
+  {
+   "observation": "Central cartoon character in view; no gray Continue button visible nearby, periphery blurred.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1516,
+   "out_tok": 64
+  },
+  {
+   "observation": "Candidate Continue button with orange underline sits just above gaze point",
+   "decision": "fixate",
+   "x": 330,
+   "y": 492,
+   "belief_present": 60,
+   "fx": 323.5,
+   "fy": 554.9,
+   "in_tok": 1569,
+   "out_tok": 271
+  },
+  {
+   "observation": "Gaze on Continue button with orange underline; text reads Continue, matches target style.",
+   "decision": "found",
+   "x": 323,
+   "y": 489,
+   "belief_present": 85,
+   "fx": 323.7,
+   "fy": 489.9,
+   "in_tok": 1600,
+   "out_tok": 59
+  }
+ ]
+}

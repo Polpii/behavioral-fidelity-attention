@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "563395_655LWjSa7d",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:17:42+00:00",
+ "seconds": 9.3,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   590.0,
+   490.0
+  ],
+  [
+   597.0,
+   575.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  597,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Navigation bar with Calendar and News visible; a partially hidden word left of Calendar, likely Welcome.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 490,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2447,
+   "out_tok": 71
+  },
+  {
+   "observation": "Word 'Welcome' appears clearly below the navigation bar, just outside the gaze circle.",
+   "decision": "fixate",
+   "x": 597,
+   "y": 575,
+   "belief_present": 80,
+   "fx": 590.0,
+   "fy": 490.0,
+   "in_tok": 2507,
+   "out_tok": 71
+  },
+  {
+   "observation": "Target 'Welcome' text is sharp inside gaze circle at center-left below nav bar.",
+   "decision": "found",
+   "x": 597,
+   "y": 575,
+   "belief_present": 97,
+   "fx": 597.0,
+   "fy": 575.0,
+   "in_tok": 2549,
+   "out_tok": 68
+  }
+ ]
+}

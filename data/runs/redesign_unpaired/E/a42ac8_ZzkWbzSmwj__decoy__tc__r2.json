@@ -1,0 +1,564 @@
+{
+ "agent": "E",
+ "task_id": "a42ac8_ZzkWbzSmwj__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "916ea3",
+  "patience": 38,
+  "speed": 0.032,
+  "hasty": 0.115,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   380.0
+  ],
+  [
+   640.0,
+   180.0
+  ],
+  [
+   290.0,
+   180.0
+  ],
+  [
+   449.0,
+   200.0
+  ],
+  [
+   500.0,
+   560.0
+  ],
+  [
+   640.0,
+   560.0
+  ],
+  [
+   880.0,
+   540.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1060.0,
+   390.0
+  ],
+  [
+   1090.0,
+   200.0
+  ],
+  [
+   780.0,
+   180.0
+  ],
+  [
+   760.0,
+   330.0
+  ],
+  [
+   460.0,
+   370.0
+  ],
+  [
+   905.0,
+   215.0
+  ],
+  [
+   930.0,
+   230.0
+  ],
+  [
+   400.0,
+   290.0
+  ],
+  [
+   430.0,
+   360.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   250.0,
+   520.0
+  ],
+  [
+   100.0,
+   560.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   110.0,
+   190.0
+  ],
+  [
+   150.0,
+   150.0
+  ],
+  [
+   154.0,
+   151.0
+  ],
+  [
+   130.0,
+   185.0
+  ],
+  [
+   60.0,
+   276.0
+  ],
+  [
+   50.0,
+   40.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:36+00:00",
+ "seconds": 63.6,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   359.6,
+   382.8
+  ],
+  [
+   606.2,
+   183.1
+  ],
+  [
+   292.5,
+   219.4
+  ],
+  [
+   444.0,
+   201.3
+  ],
+  [
+   448.0,
+   563.9
+  ],
+  [
+   652.0,
+   569.0
+  ],
+  [
+   847.4,
+   553.1
+  ],
+  [
+   948.3,
+   334.8
+  ],
+  [
+   1048.8,
+   396.3
+  ],
+  [
+   1068.1,
+   219.4
+  ],
+  [
+   744.2,
+   238.4
+  ],
+  [
+   753.4,
+   336.5
+  ],
+  [
+   557.4,
+   364.2
+  ],
+  [
+   910.8,
+   203.9
+  ],
+  [
+   929.5,
+   234.0
+  ],
+  [
+   341.4,
+   247.8
+  ],
+  [
+   413.5,
+   358.9
+  ],
+  [
+   195.0,
+   398.7
+  ],
+  [
+   247.7,
+   514.0
+  ],
+  [
+   95.5,
+   544.4
+  ],
+  [
+   84.1,
+   256.1
+  ],
+  [
+   106.0,
+   189.2
+  ],
+  [
+   154.3,
+   151.9
+  ],
+  [
+   154.0,
+   151.2
+  ],
+  [
+   131.8,
+   179.8
+  ],
+  [
+   30.4,
+   280.9
+  ],
+  [
+   39.6,
+   52.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  47
+ ],
+ "steps": [
+  {
+   "observation": "Central DISTRICT MARKET image in view; no File label visible; peripheral blobs unreadable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1925,
+   "out_tok": 68
+  },
+  {
+   "observation": "Pages icon under gaze; no File label readable; top-row labels unreadable in periphery",
+   "decision": "fixate",
+   "x": 640,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 359.6,
+   "fy": 382.8,
+   "in_tok": 1982,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows Downloads PDF folder icon; label reads Downloads, not File. Checking top-left labels next.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 606.2,
+   "fy": 183.1,
+   "in_tok": 2021,
+   "out_tok": 72
+  },
+  {
+   "observation": "Desktop folder under gaze; label reads Desktop, not File. Checking other areas.",
+   "decision": "fixate",
+   "x": 449,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 292.5,
+   "fy": 219.4,
+   "in_tok": 2069,
+   "out_tok": 63
+  },
+  {
+   "observation": "Documents folder under gaze; label reads Documents, not File. Remaining unchecked: bottom-row and right-side blobs.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 444.0,
+   "fy": 201.3,
+   "in_tok": 2108,
+   "out_tok": 76
+  },
+  {
+   "observation": "Volcanoes thumbnail under gaze; label reads Volcanoes, not File. Bottom-left and right areas unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 448.0,
+   "fy": 563.9,
+   "in_tok": 2160,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze on Whitestone PDF icon; label not File. Right-side blobs unchecked, bottom-right partially visible.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 652.0,
+   "fy": 569.0,
+   "in_tok": 2214,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze at bottom-right; right side blobs unreadable, no File label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 847.4,
+   "fy": 553.1,
+   "in_tok": 2267,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on Pages-style icon at right; no File label readable; right-side blobs unchecked.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 390,
+   "belief_present": 35,
+   "fx": 948.3,
+   "fy": 334.8,
+   "in_tok": 2306,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on Screen Printing icon; no File label visible; top-right blobs unchecked",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 1048.8,
+   "fy": 396.3,
+   "in_tok": 2350,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Numbers folder; top-right blobs and middle blurred regions remain unchecked, no File label seen yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 1068.1,
+   "fy": 219.4,
+   "in_tok": 2392,
+   "out_tok": 75
+  },
+  {
+   "observation": "GarageBand for iOS folder under gaze; label not File. Remaining blurred middle regions unchecked.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 744.2,
+   "fy": 238.4,
+   "in_tok": 2443,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on central Market image; remaining unchecked blurred areas in middle-left and bottom-centre.",
+   "decision": "fixate",
+   "x": 460,
+   "y": 370,
+   "belief_present": 25,
+   "fx": 753.4,
+   "fy": 336.5,
+   "in_tok": 2489,
+   "out_tok": 69
+  },
+  {
+   "observation": "Central market image seen; the blue-background area near Keynote is unchecked.",
+   "decision": "fixate",
+   "x": 905,
+   "y": 215,
+   "belief_present": 40,
+   "fx": 557.4,
+   "fy": 364.2,
+   "in_tok": 2534,
+   "out_tok": 214
+  },
+  {
+   "observation": "Keynote folder under gaze; label reads Keynote, not File. Blue background area near Keynote unchecked.",
+   "decision": "fixate",
+   "x": 930,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 910.8,
+   "fy": 203.9,
+   "in_tok": 2568,
+   "out_tok": 71
+  },
+  {
+   "observation": "Keynote folder under gaze; no File label. Blue background near Keynote unchecked; middle-left blurred area remains.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 290,
+   "belief_present": 30,
+   "fx": 929.5,
+   "fy": 234.0,
+   "in_tok": 2615,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Desktop area; no File label seen. Unchecked: middle-left blurred region near Pages and Bandon area.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 360,
+   "belief_present": 40,
+   "fx": 341.4,
+   "fy": 247.8,
+   "in_tok": 2665,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze on Bangkok photo; no File label visible; blue background areas unchecked near left edge.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 413.5,
+   "fy": 358.9,
+   "in_tok": 2717,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on left-middle blurred area; no readable File label; blue background regions near left edge unchecked.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 195.0,
+   "fy": 398.7,
+   "in_tok": 2761,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on bottom-left skateboard poster; no File label; blue background areas near left edge unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 247.7,
+   "fy": 514.0,
+   "in_tok": 2805,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom-left empty area; no File label seen; blue background near left edge unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 95.5,
+   "fy": 544.4,
+   "in_tok": 2850,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sidebar blue highlight near iCloud Drive is unchecked; gaze is below it.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 190,
+   "belief_present": 40,
+   "fx": 84.1,
+   "fy": 256.1,
+   "in_tok": 2892,
+   "out_tok": 243
+  },
+  {
+   "observation": "Gaze on sidebar near iCloud Drive; blue highlight there but label reads iCloud Drive, not File.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 106.0,
+   "fy": 189.2,
+   "in_tok": 2933,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at sidebar near Quick access; blue highlight area unchecked, no File label seen yet.",
+   "decision": "fixate",
+   "x": 154,
+   "y": 151,
+   "belief_present": 35,
+   "fx": 154.3,
+   "fy": 151.9,
+   "in_tok": 2982,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sidebar near Quick access checked; blue highlight area at iCloud Drive row, no File label yet.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 185,
+   "belief_present": 40,
+   "fx": 154.0,
+   "fy": 151.2,
+   "in_tok": 3026,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on sidebar near iCloud Drive; no File label; blue highlight row seen but not File.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 276,
+   "belief_present": 35,
+   "fx": 131.8,
+   "fy": 179.8,
+   "in_tok": 3071,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sidebar checked; top-left corner shows blue splash background, unchecked for a File label.",
+   "decision": "fixate",
+   "x": 50,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 30.4,
+   "fy": 280.9,
+   "in_tok": 3115,
+   "out_tok": 277
+  },
+  {
+   "observation": "Blue File tab sits directly under gaze at top-left, clearly readable.",
+   "decision": "found",
+   "x": 37,
+   "y": 47,
+   "belief_present": 95,
+   "fx": 39.6,
+   "fy": 52.6,
+   "in_tok": 3155,
+   "out_tok": 148
+  }
+ ]
+}

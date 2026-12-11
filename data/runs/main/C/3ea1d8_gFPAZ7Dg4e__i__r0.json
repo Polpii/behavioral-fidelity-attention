@@ -1,0 +1,175 @@
+{
+ "agent": "C",
+ "task_id": "3ea1d8_gFPAZ7Dg4e",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:47+00:00",
+ "seconds": 25.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   343.0,
+   385.0
+  ],
+  [
+   60.0,
+   240.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   200.0,
+   660.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   70.0,
+   386.0
+  ],
+  [
+   30.0,
+   300.0
+  ],
+  [
+   340.0,
+   200.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  340,
+  200
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with blue hero card, tabs row; no clear NEWEST label visible yet.",
+   "decision": "fixate",
+   "x": 343,
+   "y": 385,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1229,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on SUMMARY tab; no NEWEST label seen; tabs row and list blurred",
+   "decision": "fixate",
+   "x": 60,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 343.0,
+   "fy": 385.0,
+   "in_tok": 1284,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on hero card left side; no NEWEST label visible, top bar blurred.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 240.0,
+   "in_tok": 1327,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at top bar; no NEWEST label seen; list and bottom areas still unexamined.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 60.0,
+   "in_tok": 1365,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows list items and green button; no NEWEST label seen; bottom area unexamined.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 560.0,
+   "in_tok": 1407,
+   "out_tok": 64
+  },
+  {
+   "observation": "Green Track this anime button dominates bottom; no NEWEST label seen; tabs and list blurred",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 660.0,
+   "in_tok": 1447,
+   "out_tok": 67
+  },
+  {
+   "observation": "Explored top bar, hero card, tabs, list and button; no NEWEST label seen yet. Unexamined: left tab area.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 386,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 400.0,
+   "in_tok": 1490,
+   "out_tok": 76
+  },
+  {
+   "observation": "Explored most regions; no NEWEST label seen. Left tab area remains unexamined.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 70.0,
+   "fy": 386.0,
+   "in_tok": 1542,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on hero card left edge; no NEWEST label visible; right side unexamined.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 200,
+   "belief_present": 25,
+   "fx": 30.0,
+   "fy": 300.0,
+   "in_tok": 1581,
+   "out_tok": 341
+  },
+  {
+   "observation": "Gaze on hero card right edge; no NEWEST label seen; all regions explored except right side near ads.",
+   "decision": "absent",
+   "x": 340,
+   "y": 200,
+   "belief_present": 15,
+   "fx": 340.0,
+   "fy": 200.0,
+   "in_tok": 1620,
+   "out_tok": 67
+  }
+ ]
+}

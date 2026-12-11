@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1150.0,
+   300.0
+  ],
+  [
+   1040.0,
+   380.0
+  ],
+  [
+   1110.0,
+   240.0
+  ],
+  [
+   1320.0,
+   260.0
+  ],
+  [
+   968.0,
+   380.0
+  ],
+  [
+   976.0,
+   370.0
+  ],
+  [
+   1040.0,
+   180.0
+  ],
+  [
+   1067.0,
+   150.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:57:55+00:00",
+ "seconds": 28.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   972.8,
+   325.1
+  ],
+  [
+   1182.6,
+   290.5
+  ],
+  [
+   1020.0,
+   369.6
+  ],
+  [
+   1103.5,
+   246.0
+  ],
+  [
+   1324.6,
+   266.8
+  ],
+  [
+   1018.5,
+   358.3
+  ],
+  [
+   979.1,
+   374.3
+  ],
+  [
+   1067.6,
+   192.9
+  ],
+  [
+   1067.4,
+   154.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1067,
+  154
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; sharp centre shows a person sitting, no readable title yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2648,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp centre shows a 'The Wall' Original poster, not Good Omens; checking nearby poster area.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 972.8,
+   "fy": 325.1,
+   "in_tok": 2699,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp centre shows a bird-like poster with 'ORIGINAL' text below; title not readable yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 380,
+   "belief_present": 55,
+   "fx": 1182.6,
+   "fy": 290.5,
+   "in_tok": 2747,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp centre shows American Gods poster; no Good Omens title here, still searching nearby.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 1020.0,
+   "fy": 369.6,
+   "in_tok": 2794,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows The Grand Tour poster; no Good Omens title. Left poster partly 'eaky' visible; unexplored area remains right side.",
+   "decision": "fixate",
+   "x": 1320,
+   "y": 260,
+   "belief_present": 55,
+   "fx": 1103.5,
+   "fy": 246.0,
+   "in_tok": 2836,
+   "out_tok": 85
+  },
+  {
+   "observation": "Current gaze shows Jack Ryan poster; no Good Omens title. Partly visible 'ORIGINAL' poster lower left of row.",
+   "decision": "fixate",
+   "x": 968,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 1324.6,
+   "fy": 266.8,
+   "in_tok": 2897,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current gaze on American Gods; left poster 'eaky' partly visible, Good Omens not yet read.",
+   "decision": "fixate",
+   "x": 976,
+   "y": 370,
+   "belief_present": 55,
+   "fx": 1018.5,
+   "fy": 358.3,
+   "in_tok": 2956,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on Sneaky Pete-like poster; left poster partly readable; Good Omens not yet seen, check the poster at top-left of the row.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 979.1,
+   "fy": 374.3,
+   "in_tok": 3001,
+   "out_tok": 85
+  },
+  {
+   "observation": "Current gaze on Grand Tour; the top banner shows 'ON ORIG' and 'd Omens' partly visible, likely Good Omens.",
+   "decision": "fixate",
+   "x": 1067,
+   "y": 150,
+   "belief_present": 80,
+   "fx": 1067.6,
+   "fy": 192.9,
+   "in_tok": 3062,
+   "out_tok": 84
+  },
+  {
+   "observation": "Current gaze shows banner reading 'ON ORIGI' and 'od Omens' clearly enough; likely the target banner.",
+   "decision": "found",
+   "x": 1067,
+   "y": 154,
+   "belief_present": 92,
+   "fx": 1067.4,
+   "fy": 154.0,
+   "in_tok": 3122,
+   "out_tok": 75
+  }
+ ]
+}

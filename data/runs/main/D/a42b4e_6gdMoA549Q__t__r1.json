@@ -1,0 +1,434 @@
+{
+ "agent": "D",
+ "task_id": "a42b4e_6gdMoA549Q",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:29:26+00:00",
+ "seconds": 38.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   450.0
+  ],
+  [
+   206.0,
+   250.0
+  ],
+  [
+   206.0,
+   530.0
+  ],
+  [
+   206.0,
+   640.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   90.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   60.0,
+   540.0
+  ],
+  [
+   80.0,
+   650.0
+  ],
+  [
+   80.0,
+   600.0
+  ],
+  [
+   80.0,
+   650.0
+  ],
+  [
+   80.0,
+   652.0
+  ],
+  [
+   80.0,
+   652.0
+  ],
+  [
+   80.0,
+   652.0
+  ],
+  [
+   80.0,
+   652.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   60.0,
+   560.0
+  ],
+  [
+   60.0,
+   540.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   60.0,
+   655.0
+  ],
+  [
+   60.0,
+   655.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   60.0,
+   360.0
+  ],
+  [
+   40.0,
+   295.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  40,
+  295
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue screen with faint text near center reading unclear; need closer look.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 450,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1233,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred blue screen with partial text 'items to your sh' near center; no Beans seen yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 450.0,
+   "in_tok": 1281,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred blue screen with white wave shape at top; no Beans visible yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 530,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 250.0,
+   "in_tok": 1322,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on blurred text about items; no Beans visible; green top and black bottom unexplored",
+   "decision": "fixate",
+   "x": 206,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 530.0,
+   "in_tok": 1357,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze near bottom; faint button-like shapes at bottom, text unreadable; Beans not seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 640.0,
+   "in_tok": 1397,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred blue screen; faint text near center; bottom has button-like shapes, Beans not readable yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 600.0,
+   "in_tok": 1444,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blurred blue screen; no Beans readable yet; left side and top-left unexplored",
+   "decision": "fixate",
+   "x": 90,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 300.0,
+   "in_tok": 1489,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at bottom-left; blurred text 'Chicken breasts' nearby, Beans not readable yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 90.0,
+   "fy": 600.0,
+   "in_tok": 1527,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at right-middle; list items like Chicken and Chicken breasts visible left; Beans not yet seen",
+   "decision": "fixate",
+   "x": 60,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 1574,
+   "out_tok": 71
+  },
+  {
+   "observation": "Left list shows Chicken and Chicken breasts; Beans likely nearby in list below or above, unread.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 540.0,
+   "in_tok": 1621,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze at bottom-left shows 'Beans' possibly near 'Chicken breasts' area; the element at left-bottom looks like 'Beans and bread' text, not clearly readable.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 80.0,
+   "fy": 650.0,
+   "in_tok": 1666,
+   "out_tok": 98
+  },
+  {
+   "observation": "Gaze at bottom-left list; text near Chicken breasts still unreadable, Beans may be nearby below",
+   "decision": "fixate",
+   "x": 80,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 80.0,
+   "fy": 600.0,
+   "in_tok": 1740,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-left list; text near (80,650) reads possibly 'Beans and bread' but still unclear.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 652,
+   "belief_present": 70,
+   "fx": 80.0,
+   "fy": 650.0,
+   "in_tok": 1786,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-left list item near red circle reads possibly Beans and bread, still unclear",
+   "decision": "fixate",
+   "x": 80,
+   "y": 652,
+   "belief_present": 60,
+   "fx": 80.0,
+   "fy": 652.0,
+   "in_tok": 1835,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-left list item under red circle reads possibly 'Beans and bread', still unclear.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 652,
+   "belief_present": 55,
+   "fx": 80.0,
+   "fy": 652.0,
+   "in_tok": 1873,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-left list item under gaze reads possibly 'Beans and bread' but still unclear.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 652,
+   "belief_present": 60,
+   "fx": 80.0,
+   "fy": 652.0,
+   "in_tok": 1914,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-left list item under gaze still unclear; maybe 'Beans and bread' but not confirmed.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 80.0,
+   "fy": 652.0,
+   "in_tok": 1956,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left list item still unclear; Beans may be in list above Chicken breasts or lower; need closer look at left list middle.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 2002,
+   "out_tok": 76
+  },
+  {
+   "observation": "Left list near gaze shows Chicken and Chicken breasts; Beans not readable yet, need check below.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 560.0,
+   "in_tok": 2054,
+   "out_tok": 69
+  },
+  {
+   "observation": "Left list shows Chicken and Chicken breasts; bottom item looks like Beans and bread, unclear.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 60.0,
+   "fy": 540.0,
+   "in_tok": 2099,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left list item near Chicken breasts still unreadable; possibly Beans and bread below.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 655,
+   "belief_present": 55,
+   "fx": 60.0,
+   "fy": 600.0,
+   "in_tok": 2145,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left list item near gaze still unclear; possibly Beans and bread, not confirmed.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 655,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 655.0,
+   "in_tok": 2188,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left list item under gaze still blurry; possibly Beans and bread, unconfirmed; many regions unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 655.0,
+   "in_tok": 2231,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom-left list item still blurry; top-left list region near Sugar and Chicken unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 470.0,
+   "in_tok": 2283,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left list text blurred; items like Broccoli, Brown sugar, Chicken visible; Beans not yet confirmed.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 360,
+   "belief_present": 55,
+   "fx": 60.0,
+   "fy": 420.0,
+   "in_tok": 2326,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows Broccoli; Beans label visible faintly at top-left list near y=293, unclear.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 295,
+   "belief_present": 70,
+   "fx": 60.0,
+   "fy": 360.0,
+   "in_tok": 2377,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows Beans label clearly at top-left list near y=293, inside red circle.",
+   "decision": "found",
+   "x": 40,
+   "y": 295,
+   "belief_present": 92,
+   "fx": 40.0,
+   "fy": 295.0,
+   "in_tok": 2423,
+   "out_tok": 62
+  }
+ ]
+}

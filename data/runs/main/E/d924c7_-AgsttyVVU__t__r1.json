@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "30b73f",
+  "patience": 38,
+  "speed": 0.05,
+  "hasty": 0.038,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1200.0,
+   560.0
+  ],
+  [
+   1180.0,
+   650.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:15:18+00:00",
+ "seconds": 8.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1128.1,
+   654.6
+  ],
+  [
+   1185.2,
+   654.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1185,
+  654
+ ],
+ "steps": [
+  {
+   "observation": "Center gaze shows dark panel edges; text unreadable in periphery, need to check nearby elements.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2630,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on poster with partial text 'VAU' and 'TH', looks like The Vault; verifying title.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 650,
+   "belief_present": 70,
+   "fx": 1128.1,
+   "fy": 654.6,
+   "in_tok": 2687,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows poster reading 'THE VAULT' clearly, matching target title.",
+   "decision": "found",
+   "x": 1185,
+   "y": 654,
+   "belief_present": 96,
+   "fx": 1185.2,
+   "fy": 654.6,
+   "in_tok": 2734,
+   "out_tok": 62
+  }
+ ]
+}

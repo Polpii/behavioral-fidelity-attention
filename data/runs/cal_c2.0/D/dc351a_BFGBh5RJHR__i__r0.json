@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "dc351a_BFGBh5RJHR",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:26+00:00",
+ "seconds": 3.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  62
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a light pink top bar region near top; text unreadable, target pink header bar may be near top.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1283,
+   "out_tok": 71
+  },
+  {
+   "observation": "Pink header bar at top with title text; current gaze shows 'Android Virtuagym Users' partially, matches target.",
+   "decision": "found",
+   "x": 206,
+   "y": 62,
+   "belief_present": 90,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1343,
+   "out_tok": 75
+  }
+ ]
+}

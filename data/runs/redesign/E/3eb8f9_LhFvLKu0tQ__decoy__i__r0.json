@@ -1,0 +1,450 @@
+{
+ "agent": "E",
+ "task_id": "3eb8f9_LhFvLKu0tQ__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   900.0,
+   470.0
+  ],
+  [
+   1080.0,
+   640.0
+  ],
+  [
+   600.0,
+   620.0
+  ],
+  [
+   905.0,
+   640.0
+  ],
+  [
+   1080.0,
+   820.0
+  ],
+  [
+   600.0,
+   840.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   250.0,
+   600.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1000.0,
+   700.0
+  ],
+  [
+   1200.0,
+   860.0
+  ],
+  [
+   1100.0,
+   880.0
+  ],
+  [
+   1150.0,
+   899.0
+  ],
+  [
+   1159.0,
+   880.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   1000.0,
+   870.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   260.0,
+   880.0
+  ],
+  [
+   200.0,
+   700.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:18:06+00:00",
+ "seconds": 58.6,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   905.2,
+   472.6
+  ],
+  [
+   1100.2,
+   633.2
+  ],
+  [
+   533.2,
+   651.7
+  ],
+  [
+   877.4,
+   630.4
+  ],
+  [
+   1122.6,
+   838.8
+  ],
+  [
+   645.8,
+   858.5
+  ],
+  [
+   391.3,
+   324.5
+  ],
+  [
+   301.5,
+   556.7
+  ],
+  [
+   283.5,
+   800.7
+  ],
+  [
+   651.2,
+   847.3
+  ],
+  [
+   1002.5,
+   899.0
+  ],
+  [
+   1015.1,
+   714.5
+  ],
+  [
+   1222.8,
+   836.5
+  ],
+  [
+   1091.2,
+   899.0
+  ],
+  [
+   1159.4,
+   899.0
+  ],
+  [
+   1158.2,
+   878.7
+  ],
+  [
+   1020.5,
+   778.9
+  ],
+  [
+   998.0,
+   870.0
+  ],
+  [
+   374.2,
+   899.0
+  ],
+  [
+   269.7,
+   859.1
+  ],
+  [
+   217.9,
+   689.8
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  217,
+  689
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Uniform boot; text labels 'Roots' and 'Uniform' nearby, target LINKS not visible yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2541,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Western Boots image; no LINKS text visible here, checking nearby elements.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 905.2,
+   "fy": 472.6,
+   "in_tok": 2608,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Moccasins; no LINKS label visible here; the target text is not seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1100.2,
+   "fy": 633.2,
+   "in_tok": 2649,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Classic boot; no LINKS label visible; peripheral areas still unread.",
+   "decision": "fixate",
+   "x": 905,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 533.2,
+   "fy": 651.7,
+   "in_tok": 2690,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Motorcycle boot; no LINKS label here; remaining areas unread, bottom row partly visible.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 877.4,
+   "fy": 630.4,
+   "in_tok": 2730,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Accessories thumbnail; no LINKS label seen yet; bottom area unread.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 840,
+   "belief_present": 45,
+   "fx": 1122.6,
+   "fy": 838.8,
+   "in_tok": 2780,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Accessories shirt; no LINKS label seen; bottom edge and left unread.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 645.8,
+   "fy": 858.5,
+   "in_tok": 2823,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left menu shows Roots, Boots, Items; LINKS not seen; bottom-left and lower areas unread.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 391.3,
+   "fy": 324.5,
+   "in_tok": 2865,
+   "out_tok": 72
+  },
+  {
+   "observation": "Left menu visible but LINKS label not seen; lower-left area still unread, check bottom menu region.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 301.5,
+   "fy": 556.7,
+   "in_tok": 2913,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on orange logo area; LINKS label not seen; lower part of page unread.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 283.5,
+   "fy": 800.7,
+   "in_tok": 2956,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on shirt thumbnail; LINKS label not seen; bottom area below fold unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 651.2,
+   "fy": 847.3,
+   "in_tok": 2995,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom edge; lower page below fold unread, target LINKS not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1002.5,
+   "fy": 899.0,
+   "in_tok": 3039,
+   "out_tok": 66
+  },
+  {
+   "observation": "Target LINKS not seen; lower page and bottom-right areas remain unread, gaze at Moccasins area.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 1015.1,
+   "fy": 714.5,
+   "in_tok": 3081,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right side is black margin; bottom-right area unread, gaze near edge; no LINKS seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 1222.8,
+   "fy": 836.5,
+   "in_tok": 3129,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom edge; lower page below fold still unread, LINKS not seen yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 899,
+   "belief_present": 60,
+   "fx": 1091.2,
+   "fy": 899.0,
+   "in_tok": 3174,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at bottom edge; lower page below fold unread, no LINKS label seen yet.",
+   "decision": "fixate",
+   "x": 1159,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 1159.4,
+   "fy": 899.0,
+   "in_tok": 3216,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at bottom-right edge; lower page below fold still unread, no LINKS label seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 1158.2,
+   "fy": 878.7,
+   "in_tok": 3258,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at Accessories; bottom area below fold unread, no LINKS seen; check lower-left dark region.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 870,
+   "belief_present": 40,
+   "fx": 1020.5,
+   "fy": 778.9,
+   "in_tok": 3301,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower page below fold still unread; bottom-left dark region unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 998.0,
+   "fy": 870.0,
+   "in_tok": 3348,
+   "out_tok": 58
+  },
+  {
+   "observation": "Lower-left dark region near bottom edge still unchecked; red circle at bottom-left.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 880,
+   "belief_present": 30,
+   "fx": 374.2,
+   "fy": 899.0,
+   "in_tok": 3382,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom-left corner; dark region and menu area still unread, no LINKS label seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 269.7,
+   "fy": 859.1,
+   "in_tok": 3422,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many areas checked; LINKS label not seen; lower-left dark region near bottom unexplored.",
+   "decision": "absent",
+   "x": 217,
+   "y": 689,
+   "belief_present": 12,
+   "fx": 217.9,
+   "fy": 689.8,
+   "in_tok": 3467,
+   "out_tok": 65
+  }
+ ]
+}

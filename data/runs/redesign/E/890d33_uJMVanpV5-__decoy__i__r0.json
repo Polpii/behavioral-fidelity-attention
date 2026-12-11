@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "890d33_uJMVanpV5-__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c82cbb",
+  "patience": 17,
+  "speed": 0.413,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   620.0,
+   330.0
+  ],
+  [
+   250.0,
+   420.0
+  ],
+  [
+   560.0,
+   200.0
+  ],
+  [
+   240.0,
+   120.0
+  ],
+  [
+   300.0,
+   88.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:39+00:00",
+ "seconds": 11.8,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   606.5,
+   348.7
+  ],
+  [
+   262.1,
+   391.9
+  ],
+  [
+   544.7,
+   256.8
+  ],
+  [
+   196.1,
+   137.6
+  ],
+  [
+   294.0,
+   74.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  284,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows document cards with Pending labels; no clear Remove button visible yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1501,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows file list text and blurred blobs; no Remove button visible near gaze.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 606.5,
+   "fy": 348.7,
+   "in_tok": 1551,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows file type dropdown list; no Remove button visible near gaze.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 262.1,
+   "fy": 391.9,
+   "in_tok": 1589,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows document entries with Pending labels; no Remove button visible yet",
+   "decision": "fixate",
+   "x": 240,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 544.7,
+   "fy": 256.8,
+   "in_tok": 1624,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Interplanetary Internet entry; Add Folder button nearby, target Remove button not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 88,
+   "belief_present": 60,
+   "fx": 196.1,
+   "fy": 137.6,
+   "in_tok": 1658,
+   "out_tok": 72
+  },
+  {
+   "observation": "Remove button sits inside the red circle, sharp and matching the target.",
+   "decision": "found",
+   "x": 284,
+   "y": 87,
+   "belief_present": 95,
+   "fx": 294.0,
+   "fy": 74.6,
+   "in_tok": 1706,
+   "out_tok": 184
+  }
+ ]
+}

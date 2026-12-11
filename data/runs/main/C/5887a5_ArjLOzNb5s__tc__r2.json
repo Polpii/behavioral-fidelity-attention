@@ -1,0 +1,925 @@
+{
+ "agent": "C",
+ "task_id": "5887a5_ArjLOzNb5s",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:52:35+00:00",
+ "seconds": 292.5,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   300.0,
+   130.0
+  ],
+  [
+   100.0,
+   180.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   100.0,
+   560.0
+  ],
+  [
+   880.0,
+   300.0
+  ],
+  [
+   400.0,
+   700.0
+  ],
+  [
+   560.0,
+   820.0
+  ],
+  [
+   400.0,
+   870.0
+  ],
+  [
+   520.0,
+   600.0
+  ],
+  [
+   400.0,
+   608.0
+  ],
+  [
+   400.0,
+   608.0
+  ],
+  [
+   620.0,
+   240.0
+  ],
+  [
+   620.0,
+   240.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   900.0,
+   150.0
+  ],
+  [
+   400.0,
+   608.0
+  ],
+  [
+   420.0,
+   607.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   250.0,
+   810.0
+  ],
+  [
+   470.0,
+   620.0
+  ],
+  [
+   400.0,
+   45.0
+  ],
+  [
+   600.0,
+   45.0
+  ],
+  [
+   700.0,
+   40.0
+  ],
+  [
+   760.0,
+   60.0
+  ],
+  [
+   640.0,
+   30.0
+  ],
+  [
+   300.0,
+   20.0
+  ],
+  [
+   120.0,
+   40.0
+  ],
+  [
+   60.0,
+   45.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   200.0,
+   30.0
+  ],
+  [
+   300.0,
+   45.0
+  ],
+  [
+   400.0,
+   45.0
+  ],
+  [
+   520.0,
+   45.0
+  ],
+  [
+   640.0,
+   400.0
+  ],
+  [
+   470.0,
+   620.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   400.0,
+   608.0
+  ],
+  [
+   400.0,
+   608.0
+  ],
+  [
+   470.0,
+   540.0
+  ],
+  [
+   470.0,
+   700.0
+  ],
+  [
+   400.0,
+   608.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   120.0,
+   330.0
+  ],
+  [
+   120.0,
+   288.0
+  ],
+  [
+   480.0,
+   600.0
+  ],
+  [
+   360.0,
+   608.0
+  ],
+  [
+   420.0,
+   607.0
+  ],
+  [
+   440.0,
+   608.0
+  ],
+  [
+   470.0,
+   607.0
+  ],
+  [
+   485.0,
+   606.0
+  ],
+  [
+   495.0,
+   608.0
+  ],
+  [
+   510.0,
+   607.0
+  ],
+  [
+   525.0,
+   607.0
+  ],
+  [
+   530.0,
+   607.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  0,
+  0
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with text blocks and thumbnails; center text is not the target label yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2175,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred page of Unimog text and photos; no Truckee label visible yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 330.0,
+   "in_tok": 2225,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp header area shows Welcome text; no Truckee label here; left sidebar blurred links unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 130.0,
+   "in_tok": 2260,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp sidebar shows Home, About, For Sale; no Truckee label yet; lower sidebar blurred.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 100.0,
+   "fy": 180.0,
+   "in_tok": 2306,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sidebar links Shipping, Contact, FAQs, Photos blurred; lower sidebar unexplored, Truckee not seen yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 100.0,
+   "fy": 400.0,
+   "in_tok": 2355,
+   "out_tok": 82
+  },
+  {
+   "observation": "Sharp sidebar near Welcome badge; no Truckee label; unexplored right side and lower page remain.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 560.0,
+   "in_tok": 2413,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze is in empty right area; page content lies left; unexplored lower page and right regions remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 880.0,
+   "fy": 300.0,
+   "in_tok": 2459,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on MVPA logo area; no Truckee label visible; lower page text blurred, right side empty.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 700.0,
+   "in_tok": 2500,
+   "out_tok": 69
+  },
+  {
+   "observation": "Footer links visible but blurred; no Truckee label seen yet; lower page unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 560.0,
+   "fy": 820.0,
+   "in_tok": 2545,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at footer SEO area; no Truckee label seen; the dropdown area and lower right unexplored.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 870.0,
+   "in_tok": 2585,
+   "out_tok": 70
+  },
+  {
+   "observation": "Dropdown near Show button is unexplored; it may contain Truckee option text.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 608,
+   "belief_present": 40,
+   "fx": 520.0,
+   "fy": 600.0,
+   "in_tok": 2631,
+   "out_tok": 60
+  },
+  {
+   "observation": "Dropdown checked partly; Truckee option not visible; remaining unexplored areas are sparse.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 608,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 608.0,
+   "in_tok": 2667,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dropdown checked partly; Truckee option not visible; remaining areas unexplored at top-right and bottom.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 608.0,
+   "in_tok": 2710,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dropdown checked partly; Truckee option not visible; the sharp centre shows truck photos, no label.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 620.0,
+   "fy": 240.0,
+   "in_tok": 2757,
+   "out_tok": 69
+  },
+  {
+   "observation": "Dropdown and footer checked; Truckee label not seen; right area of page unexplored but empty-looking.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 620.0,
+   "fy": 240.0,
+   "in_tok": 2802,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze in empty right area; no Truckee label seen; dropdown and footer checked already.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 150,
+   "belief_present": 25,
+   "fx": 700.0,
+   "fy": 500.0,
+   "in_tok": 2847,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze in empty right area; many regions checked, target still unseen; dropdown options unclear.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 608,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 150.0,
+   "in_tok": 2887,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dropdown text still unreadable; many regions checked; target not seen, dropdown options unclear here.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 607,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 608.0,
+   "in_tok": 2928,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dropdown text still unreadable; many regions checked, target unseen; try the blurred left-side links",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 420.0,
+   "fy": 607.0,
+   "in_tok": 2971,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; dropdown text unreadable; target still unseen; try the blurred left sidebar lower links.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 330.0,
+   "in_tok": 3013,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; dropdown unreadable; left lower sidebar links still blurred, target unseen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 3060,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on MVPA logo area; no Truckee label visible; many regions checked already.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 700.0,
+   "in_tok": 3104,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right side empty; many regions checked, target unseen; dropdown options unreadable; try the blurred lower-left links.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 3144,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at footer-left area; lower-left links blurred, no Truckee label seen; many regions checked.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 810,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 780.0,
+   "in_tok": 3192,
+   "out_tok": 69
+  },
+  {
+   "observation": "Footer-left area blurred; dropdown options unreadable; many regions checked, target unseen",
+   "decision": "fixate",
+   "x": 470,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 810.0,
+   "in_tok": 3237,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top header banner is blurred and unexplored; target label may be there.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 45,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 620.0,
+   "in_tok": 3277,
+   "out_tok": 237
+  },
+  {
+   "observation": "Current gaze on header banner; banner text is blurred, target not yet confirmed here.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 45,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 45.0,
+   "in_tok": 3308,
+   "out_tok": 67
+  },
+  {
+   "observation": "Header banner near gaze is blurred; the top-right header area beyond the circle is unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 45.0,
+   "in_tok": 3346,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at header banner right end; top-right area near red circle unchecked, small red marker visible.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 40.0,
+   "in_tok": 3387,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top-right header edge; area beyond red circle is blank white, banner text blurred.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 30,
+   "belief_present": 35,
+   "fx": 760.0,
+   "fy": 60.0,
+   "in_tok": 3428,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at header right end; banner area still blurred, target not confirmed; many regions checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 20,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 30.0,
+   "in_tok": 3469,
+   "out_tok": 64
+  },
+  {
+   "observation": "Header banner at left still blurred; unchecked area near left top of banner.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 40,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 20.0,
+   "in_tok": 3509,
+   "out_tok": 57
+  },
+  {
+   "observation": "Header banner left area still blurred; the far-left truck image region near gaze unchecked closely.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 45,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 40.0,
+   "in_tok": 3542,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at header-left truck image; banner text still blurred, target unseen after many fixations.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 45.0,
+   "in_tok": 3582,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at header-left truck image; banner text blurred; header center between dots unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 30,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 3622,
+   "out_tok": 63
+  },
+  {
+   "observation": "Header center between dots near Classic Unimogs title still blurred; target not confirmed yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 45,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 30.0,
+   "in_tok": 3661,
+   "out_tok": 64
+  },
+  {
+   "observation": "Header banner center near title still blurred; gaze at header center unchecked, target not confirmed.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 45,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 45.0,
+   "in_tok": 3701,
+   "out_tok": 64
+  },
+  {
+   "observation": "Header banner center still blurred; target not confirmed; unchecked areas remain in the lower-right and banner center.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 45,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 45.0,
+   "in_tok": 3741,
+   "out_tok": 70
+  },
+  {
+   "observation": "Header banner center near title still blurred; many regions checked, target unconfirmed; try lower-right page area.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 520.0,
+   "fy": 45.0,
+   "in_tok": 3787,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; lower-right page area blank; target still unseen, try the dropdown-adjacent lower text.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 400.0,
+   "in_tok": 3831,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; dropdown and header still blurred; try the unexplored lower-middle text near footer links.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 470.0,
+   "fy": 620.0,
+   "in_tok": 3878,
+   "out_tok": 69
+  },
+  {
+   "observation": "Footer-left checked; many regions seen, target still unconfirmed; try the dropdown box text again.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 608,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 780.0,
+   "in_tok": 3923,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dropdown text still unreadable; many regions checked, target unseen; retry the dropdown box.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 608,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 608.0,
+   "in_tok": 3966,
+   "out_tok": 66
+  },
+  {
+   "observation": "Dropdown still unreadable after many fixations; header and sidebar checked, target unseen.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 608.0,
+   "in_tok": 4008,
+   "out_tok": 64
+  },
+  {
+   "observation": "Dropdown and header checked repeatedly; target still unseen; try the unexplored lower-middle text area near the footer links.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 470.0,
+   "fy": 540.0,
+   "in_tok": 4048,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on red-circled club logo; text blurred, Truckee label not visible; many regions checked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 608,
+   "belief_present": 25,
+   "fx": 470.0,
+   "fy": 700.0,
+   "in_tok": 4098,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dropdown and many regions checked repeatedly; target unseen; try the unexplored header-right and sidebar lower area",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 608.0,
+   "in_tok": 4141,
+   "out_tok": 74
+  },
+  {
+   "observation": "Many regions checked; target unseen; right and header explored, try unexplored lower-left sidebar links near Shipping.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 330,
+   "belief_present": 25,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 4191,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many regions checked; sidebar lower links near Shipping blurred, target still unseen; try Shipping link area.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 288,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 330.0,
+   "in_tok": 4239,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; sidebar and header blurred; no Truckee label found; the dropdown text remains unreadable.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 288.0,
+   "in_tok": 4286,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dropdown text still unreadable at gaze; many regions checked, target unseen; the dropdown is the only unresolved text candidate.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 608,
+   "belief_present": 35,
+   "fx": 480.0,
+   "fy": 600.0,
+   "in_tok": 4334,
+   "out_tok": 78
+  },
+  {
+   "observation": "Many regions checked; dropdown text unreadable; target unseen after 51 fixations, belief low.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 607,
+   "belief_present": 30,
+   "fx": 360.0,
+   "fy": 608.0,
+   "in_tok": 4388,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dropdown text near Show button is the remaining candidate; right part of it not yet checked closely.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 608,
+   "belief_present": 35,
+   "fx": 420.0,
+   "fy": 607.0,
+   "in_tok": 4431,
+   "out_tok": 364
+  },
+  {
+   "observation": "Dropdown text near Show button still unreadable; right part unchecked; target may be the dropdown option",
+   "decision": "fixate",
+   "x": 470,
+   "y": 607,
+   "belief_present": 25,
+   "fx": 440.0,
+   "fy": 608.0,
+   "in_tok": 4472,
+   "out_tok": 66
+  },
+  {
+   "observation": "Dropdown text remains unreadable; right part of dropdown near Show button unchecked, try there.",
+   "decision": "fixate",
+   "x": 485,
+   "y": 606,
+   "belief_present": 35,
+   "fx": 470.0,
+   "fy": 607.0,
+   "in_tok": 4514,
+   "out_tok": 66
+  },
+  {
+   "observation": "Dropdown text still unreadable at gaze; right part near Show button unchecked, try there.",
+   "decision": "fixate",
+   "x": 495,
+   "y": 608,
+   "belief_present": 25,
+   "fx": 485.0,
+   "fy": 606.0,
+   "in_tok": 4556,
+   "out_tok": 69
+  },
+  {
+   "observation": "Dropdown text still unreadable at gaze; right part near Show button unchecked, trying there.",
+   "decision": "fixate",
+   "x": 510,
+   "y": 607,
+   "belief_present": 15,
+   "fx": 495.0,
+   "fy": 608.0,
+   "in_tok": 4596,
+   "out_tok": 70
+  },
+  {
+   "observation": "Dropdown text still unreadable at gaze; right part near Show button unchecked, trying there.",
+   "decision": "fixate",
+   "x": 525,
+   "y": 607,
+   "belief_present": 25,
+   "fx": 510.0,
+   "fy": 607.0,
+   "in_tok": 4637,
+   "out_tok": 70
+  },
+  {
+   "observation": "Dropdown text near Show button still blurred; right part unchecked, gaze moving right.",
+   "decision": "fixate",
+   "x": 530,
+   "y": 607,
+   "belief_present": 25,
+   "fx": 525.0,
+   "fy": 607.0,
+   "in_tok": 4678,
+   "out_tok": 63
+  },
+  {
+   "observation": "Dropdown text near Show button still blurred; right part unchecked, gaze moving right.",
+   "decision": "absent",
+   "x": 0,
+   "y": 0,
+   "belief_present": 8,
+   "fx": 530.0,
+   "fy": 607.0,
+   "in_tok": 4717,
+   "out_tok": 62
+  }
+ ]
+}

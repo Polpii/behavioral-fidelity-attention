@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "61a9f0_btCOPqqP-i__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "192583",
+  "patience": 45,
+  "speed": 0.303,
+  "hasty": 0.132,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   200.0
+  ],
+  [
+   880.0,
+   330.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   120.0,
+   480.0
+  ],
+  [
+   60.0,
+   490.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:49:53+00:00",
+ "seconds": 19.0,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   702.6,
+   202.7
+  ],
+  [
+   844.2,
+   362.7
+  ],
+  [
+   644.9,
+   400.9
+  ],
+  [
+   250.5,
+   320.4
+  ],
+  [
+   303.2,
+   256.5
+  ],
+  [
+   123.4,
+   456.0
+  ],
+  [
+   54.4,
+   493.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  40,
+  491
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; text rows visible but target 'Opacity' not seen yet; check nearby panels.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1926,
+   "out_tok": 68
+  },
+  {
+   "observation": "Peripheral text rows visible; current view shows Order Amount and bonus rows, no Opacity yet",
+   "decision": "fixate",
+   "x": 880,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 702.6,
+   "fy": 202.7,
+   "in_tok": 1983,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right side is blank white; no Opacity text visible in periphery, check lower-left table area.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 844.2,
+   "fy": 362.7,
+   "in_tok": 2027,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows numeric column; no Opacity label seen; left side unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 644.9,
+   "fy": 400.9,
+   "in_tok": 2066,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on color picker panel; target Opacity label may be in left color picker area",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 250.5,
+   "fy": 320.4,
+   "in_tok": 2101,
+   "out_tok": 64
+  },
+  {
+   "observation": "Color picker panel visible; no Opacity label seen yet; lower-left area unexplored",
+   "decision": "fixate",
+   "x": 120,
+   "y": 480,
+   "belief_present": 35,
+   "fx": 303.2,
+   "fy": 256.5,
+   "in_tok": 2136,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at lower-left panel; faint text near bottom-left 'ity' label, Opacity may be there",
+   "decision": "fixate",
+   "x": 60,
+   "y": 490,
+   "belief_present": 45,
+   "fx": 123.4,
+   "fy": 456.0,
+   "in_tok": 2175,
+   "out_tok": 69
+  },
+  {
+   "observation": "Opacity label visible at lower-left near gaze, matches target text",
+   "decision": "found",
+   "x": 40,
+   "y": 491,
+   "belief_present": 85,
+   "fx": 54.4,
+   "fy": 493.7,
+   "in_tok": 2220,
+   "out_tok": 58
+  }
+ ]
+}

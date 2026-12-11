@@ -1,0 +1,412 @@
+{
+ "agent": "E",
+ "task_id": "a42ac8_ZzkWbzSmwj",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "e1d506",
+  "patience": 23,
+  "speed": 0.187,
+  "hasty": 0.255,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   620.0,
+   120.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   1060.0,
+   330.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   400.0,
+   520.0
+  ],
+  [
+   1000.0,
+   580.0
+  ],
+  [
+   250.0,
+   320.0
+  ],
+  [
+   400.0,
+   400.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   540.0,
+   560.0
+  ],
+  [
+   440.0,
+   200.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   300.0,
+   80.0
+  ],
+  [
+   250.0,
+   48.0
+  ],
+  [
+   150.0,
+   48.0
+  ],
+  [
+   115.0,
+   48.0
+  ],
+  [
+   40.0,
+   48.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:10:39+00:00",
+ "seconds": 43.0,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   241.2,
+   180.1
+  ],
+  [
+   552.7,
+   112.2
+  ],
+  [
+   721.2,
+   204.8
+  ],
+  [
+   909.0,
+   431.5
+  ],
+  [
+   1059.0,
+   330.9
+  ],
+  [
+   689.5,
+   554.3
+  ],
+  [
+   387.7,
+   502.4
+  ],
+  [
+   1089.6,
+   552.6
+  ],
+  [
+   219.9,
+   288.0
+  ],
+  [
+   384.3,
+   394.2
+  ],
+  [
+   286.1,
+   524.1
+  ],
+  [
+   546.9,
+   543.1
+  ],
+  [
+   458.2,
+   159.5
+  ],
+  [
+   632.4,
+   138.4
+  ],
+  [
+   306.0,
+   80.4
+  ],
+  [
+   247.3,
+   52.6
+  ],
+  [
+   161.4,
+   49.0
+  ],
+  [
+   117.1,
+   49.3
+  ],
+  [
+   41.9,
+   54.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  47
+ ],
+ "steps": [
+  {
+   "observation": "Center shows District Market image with Download and Preview-like labels; target is small 'File' text icon, not yet seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1950,
+   "out_tok": 71
+  },
+  {
+   "observation": "Peripheral folder icons visible; top-left folder under gaze shows no readable File label yet",
+   "decision": "fixate",
+   "x": 620,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 241.2,
+   "fy": 180.1,
+   "in_tok": 2010,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top area near gaze is blank; no File label visible in sharp region yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 552.7,
+   "fy": 112.2,
+   "in_tok": 2050,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current gaze shows GarageBand folder; no File label visible yet, peripheral items unreadable.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 721.2,
+   "fy": 204.8,
+   "in_tok": 2084,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current sharp region shows Novel document with green check; not the File label target.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 909.0,
+   "fy": 431.5,
+   "in_tok": 2127,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on colorful screenshot thumbnail; no File label seen yet, other areas unreadable in periphery.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1059.0,
+   "fy": 330.9,
+   "in_tok": 2160,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows Yellow file thumbnail; no File label seen; upper-left and middle unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 689.5,
+   "fy": 554.3,
+   "in_tok": 2208,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on a document thumbnail with red-accented content; no File label readable yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 580,
+   "belief_present": 30,
+   "fx": 387.7,
+   "fy": 502.4,
+   "in_tok": 2254,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at bottom-right empty area; unexplored left and middle regions remain, no File label seen yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 320,
+   "belief_present": 45,
+   "fx": 1089.6,
+   "fy": 552.6,
+   "in_tok": 2292,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on empty left area; unexplored middle and left-lower regions remain, no File label seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 219.9,
+   "fy": 288.0,
+   "in_tok": 2337,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on Bangkok Street thumbnail; no File label visible; left-lower and middle regions unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 384.3,
+   "fy": 394.2,
+   "in_tok": 2381,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on Skateboard item; target 'File' label not visible here; unexplored middle-left area remains.",
+   "decision": "fixate",
+   "x": 540,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 286.1,
+   "fy": 524.1,
+   "in_tok": 2430,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on PDF Whitestone icon; no File label seen. Top-middle region unexplored.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 546.9,
+   "fy": 543.1,
+   "in_tok": 2476,
+   "out_tok": 289
+  },
+  {
+   "observation": "Current gaze on folder with red-circled document; no File label readable yet, top-middle unexplored",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 458.2,
+   "fy": 159.5,
+   "in_tok": 2519,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Downloads folder; no File label seen; top-left and middle regions still unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 80,
+   "belief_present": 40,
+   "fx": 632.4,
+   "fy": 138.4,
+   "in_tok": 2560,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-left area near View and Cloud Drive; no File label seen clearly yet, top-left unexplored",
+   "decision": "fixate",
+   "x": 250,
+   "y": 48,
+   "belief_present": 30,
+   "fx": 306.0,
+   "fy": 80.4,
+   "in_tok": 2602,
+   "out_tok": 77
+  },
+  {
+   "observation": "Toolbar shows Share and View near gaze; a File tab may sit left of Share.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 48,
+   "belief_present": 45,
+   "fx": 247.3,
+   "fy": 52.6,
+   "in_tok": 2650,
+   "out_tok": 337
+  },
+  {
+   "observation": "Toolbar shows Home, Share, View; File tab should be left of Share, near Home.",
+   "decision": "fixate",
+   "x": 115,
+   "y": 48,
+   "belief_present": 50,
+   "fx": 161.4,
+   "fy": 49.0,
+   "in_tok": 2688,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze near toolbar; blue File tab at far left of ribbon, partly visible.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 48,
+   "belief_present": 80,
+   "fx": 117.1,
+   "fy": 49.3,
+   "in_tok": 2727,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue File tab sits at top-left under the gaze, matching the target.",
+   "decision": "found",
+   "x": 37,
+   "y": 47,
+   "belief_present": 95,
+   "fx": 41.9,
+   "fy": 54.7,
+   "in_tok": 2766,
+   "out_tok": 194
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "2154a3_E8Ii6LxJiY",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:38+00:00",
+ "seconds": 13.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   700.0,
+   170.0
+  ],
+  [
+   572.0,
+   170.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with list items and header nav; no clear Reviews label near gaze yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2152,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred word resembling Reviews sits in the blue nav bar left of gaze.",
+   "decision": "fixate",
+   "x": 572,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 170.0,
+   "in_tok": 2152,
+   "out_tok": 159
+  },
+  {
+   "observation": "Gaze lands on a blue nav bar with 'Reviews' label, sharp and readable.",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 572.0,
+   "fy": 170.0,
+   "in_tok": 2152,
+   "out_tok": 63
+  }
+ ]
+}

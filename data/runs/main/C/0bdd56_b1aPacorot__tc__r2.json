@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "0bdd56_b1aPacorot",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:52:39+00:00",
+ "seconds": 4.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   210.0,
+   228.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  210,
+  228
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list items visible; 'Measurements' label appears near upper-middle left, at about y=228.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 228,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1218,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on Measurements label, sharp text reads Measurements at upper-middle.",
+   "decision": "found",
+   "x": 210,
+   "y": 228,
+   "belief_present": 97,
+   "fx": 210.0,
+   "fy": 228.0,
+   "in_tok": 1274,
+   "out_tok": 66
+  }
+ ]
+}

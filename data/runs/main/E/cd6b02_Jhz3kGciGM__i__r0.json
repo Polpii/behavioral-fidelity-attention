@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb1eec",
+  "patience": 31,
+  "speed": -0.033,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   900.0,
+   300.0
+  ],
+  [
+   1000.0,
+   130.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   180.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:09:46+00:00",
+ "seconds": 10.8,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   922.7,
+   371.3
+  ],
+  [
+   976.5,
+   109.4
+  ],
+  [
+   331.6,
+   469.5
+  ],
+  [
+   191.3,
+   594.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  190,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Blurred colorful texture; a car near center, no INSTARAM-like orange banner visible yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1964,
+   "out_tok": 67
+  },
+  {
+   "observation": "Peripheral view shows striped road markings and cars; no orange INSTARAM banner visible nearby.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 130,
+   "belief_present": 35,
+   "fx": 922.7,
+   "fy": 371.3,
+   "in_tok": 2020,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on LIVE timer; no INSTARAM banner seen here, need to check other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 976.5,
+   "fy": 109.4,
+   "in_tok": 2064,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on a grey bridge structure; no orange INSTARAM banner nearby, search left and lower areas.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 331.6,
+   "fy": 469.5,
+   "in_tok": 2106,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows a blue-and-orange INSTARAM banner at lower left, matching target text.",
+   "decision": "found",
+   "x": 190,
+   "y": 600,
+   "belief_present": 92,
+   "fx": 191.3,
+   "fy": 594.7,
+   "in_tok": 2153,
+   "out_tok": 65
+  }
+ ]
+}

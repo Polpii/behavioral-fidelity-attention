@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:23:08+00:00",
+ "seconds": 8.3,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   400.0,
+   420.0
+  ],
+  [
+   180.0,
+   120.0
+  ],
+  [
+   420.0,
+   120.0
+  ],
+  [
+   440.0,
+   240.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  440,
+  240
+ ],
+ "steps": [
+  {
+   "observation": "Central area blurred; colored bars top-left, checkbox and font dropdown visible, no clear 80 % text",
+   "decision": "fixate",
+   "x": 400,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1284,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows font dropdowns and Size field; no legible 80 % here",
+   "decision": "fixate",
+   "x": 180,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 420.0,
+   "in_tok": 1343,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top-left shows color swatches and Text Colors heading; no 80 % visible yet, unexplored areas remain.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 180.0,
+   "fy": 120.0,
+   "in_tok": 1377,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze sees 10% and 20% dropdowns; no 80 % visible; unexplored lower and right areas remain.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 420.0,
+   "fy": 120.0,
+   "in_tok": 1425,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current gaze shows the 80% dropdown clearly inside the red circle, matching the target label.",
+   "decision": "found",
+   "x": 440,
+   "y": 240,
+   "belief_present": 97,
+   "fx": 440.0,
+   "fy": 240.0,
+   "in_tok": 1476,
+   "out_tok": 63
+  }
+ ]
+}

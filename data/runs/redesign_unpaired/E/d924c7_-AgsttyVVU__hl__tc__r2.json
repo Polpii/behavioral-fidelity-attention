@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d325c0",
+  "patience": 20,
+  "speed": 0.143,
+  "hasty": 0.028,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   560.0,
+   470.0
+  ],
+  [
+   1190.0,
+   560.0
+  ],
+  [
+   1229.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:23+00:00",
+ "seconds": 15.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   561.4,
+   487.7
+  ],
+  [
+   1229.5,
+   447.7
+  ],
+  [
+   1239.3,
+   613.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1237,
+  612
+ ],
+ "steps": [
+  {
+   "observation": "Dark central area with white outlined box edges; text not readable yet, need closer look.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2644,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on bearded hooded portrait card; no readable 'The Vault' text yet, check other cards.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 561.4,
+   "fy": 487.7,
+   "in_tok": 2693,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current fixation on group-photo card; its title text is not yet readable, need to check card labels.",
+   "decision": "fixate",
+   "x": 1229,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1229.5,
+   "fy": 447.7,
+   "in_tok": 2739,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fixation shows The Vault poster title clearly beneath the red circle.",
+   "decision": "found",
+   "x": 1237,
+   "y": 612,
+   "belief_present": 97,
+   "fx": 1239.3,
+   "fy": 613.8,
+   "in_tok": 2779,
+   "out_tok": 58
+  }
+ ]
+}

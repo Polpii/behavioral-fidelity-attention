@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "c71a6f_0dSsbwBU70__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c20c91",
+  "patience": 22,
+  "speed": -0.289,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   330.0,
+   120.0
+  ],
+  [
+   700.0,
+   90.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   180.0,
+   560.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   600.0,
+   40.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:36+00:00",
+ "seconds": 19.1,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   267.7,
+   155.3
+  ],
+  [
+   323.8,
+   107.7
+  ],
+  [
+   761.8,
+   127.9
+  ],
+  [
+   424.4,
+   541.2
+  ],
+  [
+   178.4,
+   554.7
+  ],
+  [
+   98.1,
+   442.0
+  ],
+  [
+   538.0,
+   0.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  545,
+  24
+ ],
+ "steps": [
+  {
+   "observation": "Blurred central photo of a person; no search box visible yet, only peripheral blur.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1959,
+   "out_tok": 61
+  },
+  {
+   "observation": "Dark left panel edge with blurred shapes; no search box visible in periphery yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 267.7,
+   "fy": 155.3,
+   "in_tok": 2009,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows a rooftop post header; no search box visible nearby, need to check other areas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 323.8,
+   "fy": 107.7,
+   "in_tok": 2047,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on a person's head in photo; no search box visible nearby, periphery blurred.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 761.8,
+   "fy": 127.9,
+   "in_tok": 2086,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on dark thumbnail strip; no search box visible here, peripheral shapes only.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 424.4,
+   "fy": 541.2,
+   "in_tok": 2125,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on left sidebar list; no search box readable nearby, periphery shows list items",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 178.4,
+   "fy": 554.7,
+   "in_tok": 2166,
+   "out_tok": 62
+  },
+  {
+   "observation": "Left sidebar list visible; no search box seen yet; top area unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 98.1,
+   "fy": 442.0,
+   "in_tok": 2204,
+   "out_tok": 64
+  },
+  {
+   "observation": "Search box with placeholder text sits at top, inside the red circle.",
+   "decision": "found",
+   "x": 545,
+   "y": 24,
+   "belief_present": 92,
+   "fx": 538.0,
+   "fy": 0.0,
+   "in_tok": 2239,
+   "out_tok": 252
+  }
+ ]
+}

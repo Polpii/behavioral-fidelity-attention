@@ -1,0 +1,674 @@
+{
+ "agent": "D",
+ "task_id": "d0bb76_2WBAQ0IekJ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:41:51+00:00",
+ "seconds": 96.8,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   640.0,
+   60.0
+  ],
+  [
+   570.0,
+   125.0
+  ],
+  [
+   200.0,
+   20.0
+  ],
+  [
+   900.0,
+   30.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   700.0,
+   480.0
+  ],
+  [
+   470.0,
+   400.0
+  ],
+  [
+   250.0,
+   250.0
+  ],
+  [
+   180.0,
+   240.0
+  ],
+  [
+   120.0,
+   420.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1100.0,
+   250.0
+  ],
+  [
+   1100.0,
+   250.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1100.0,
+   320.0
+  ],
+  [
+   1100.0,
+   240.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   330.0,
+   560.0
+  ],
+  [
+   130.0,
+   580.0
+  ],
+  [
+   540.0,
+   580.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   1100.0,
+   240.0
+  ],
+  [
+   1100.0,
+   260.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1100.0,
+   245.0
+  ],
+  [
+   1100.0,
+   320.0
+  ],
+  [
+   1000.0,
+   255.0
+  ],
+  [
+   1180.0,
+   250.0
+  ],
+  [
+   1240.0,
+   262.0
+  ],
+  [
+   1240.0,
+   300.0
+  ],
+  [
+   1240.0,
+   300.0
+  ],
+  [
+   120.0,
+   200.0
+  ],
+  [
+   1100.0,
+   320.0
+  ],
+  [
+   1100.0,
+   250.0
+  ],
+  [
+   800.0,
+   270.0
+  ],
+  [
+   790.0,
+   205.0
+  ],
+  [
+   1100.0,
+   350.0
+  ],
+  [
+   1100.0,
+   500.0
+  ],
+  [
+   1200.0,
+   620.0
+  ],
+  [
+   60.0,
+   30.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Center shows Wheel/Stay text; blue band at top may hold target; fixate top blue area.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 1962,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top bar; blurred tabs near y=125 show 'Buildin' and partial 'ping' text, not clearly Running",
+   "decision": "fixate",
+   "x": 570,
+   "y": 125,
+   "belief_present": 55,
+   "fx": 640.0,
+   "fy": 60.0,
+   "in_tok": 2017,
+   "out_tok": 78
+  },
+  {
+   "observation": "Tabs near top show Key Mapping and Buildin Fun; no Running visible yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 20,
+   "belief_present": 50,
+   "fx": 570.0,
+   "fy": 125.0,
+   "in_tok": 2071,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top-left blue title bar with Pro version text; no Running label visible yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 30,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 20.0,
+   "in_tok": 2110,
+   "out_tok": 59
+  },
+  {
+   "observation": "Top-right blue bar area is blank; no Running label visible in periphery yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 30.0,
+   "in_tok": 2145,
+   "out_tok": 66
+  },
+  {
+   "observation": "Red circle shows blue highlighted row with small dotted box, no readable text yet; check left list area",
+   "decision": "fixate",
+   "x": 700,
+   "y": 480,
+   "belief_present": 50,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2182,
+   "out_tok": 65
+  },
+  {
+   "observation": "Center shows Stay/Hot/Cur text; left list area near y=250-400 unread; blue highlighted rows on right not yet read.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 480.0,
+   "in_tok": 2223,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current view shows Wheel/Page Down text in left list; no Running label readable yet, left upper area unread",
+   "decision": "fixate",
+   "x": 250,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 400.0,
+   "in_tok": 2278,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows Wheel/VolumeMute text on left blue highlight; target Running not yet seen.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 250.0,
+   "fy": 250.0,
+   "in_tok": 2322,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows VolumeMute on blue highlight; Running not seen; left lower area unread.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 240.0,
+   "in_tok": 2368,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Page Down/Up on white; blue rows on right unread; left lower area unread",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 120.0,
+   "fy": 420.0,
+   "in_tok": 2411,
+   "out_tok": 67
+  },
+  {
+   "observation": "Red circle shows blue highlighted row with dotted box, still no readable Running text here.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2454,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows blue highlighted row with dotted box; text unreadable; blue rows elsewhere unread",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2493,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on blue highlighted row at right; text still unreadable, repeated fixation here not useful.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 1100.0,
+   "fy": 250.0,
+   "in_tok": 2541,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on blue row at right still unreadable; repeated fixations here unhelpful; try lower blue row.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 250.0,
+   "in_tok": 2585,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on right blue row still unreadable; lower blue row near y=300 also unread, repeated fixations unhelpful.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 320,
+   "belief_present": 55,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2632,
+   "out_tok": 76
+  },
+  {
+   "observation": "Right blue rows still unreadable; try the lower blue row near y=320 or the bottom-left area.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 320.0,
+   "in_tok": 2684,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right blue rows remain unreadable at current gaze; the blue band near y=320 is still unclear.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 240.0,
+   "in_tok": 2728,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right blue rows remain unreadable; I'm already at them. Unread: left-lower and bottom areas.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 1100.0,
+   "fy": 420.0,
+   "in_tok": 2772,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right blue rows still unreadable; left-lower and bottom areas unread, try bottom-left list",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2818,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Wheel/VirtualDesktop on white; bottom-left area unread, Running not seen yet.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 580,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 560.0,
+   "in_tok": 2860,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom-left area shows circle and Wheel/VirtualDesktop; bottom-middle blank region still unread.",
+   "decision": "fixate",
+   "x": 540,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 130.0,
+   "fy": 580.0,
+   "in_tok": 2910,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows blank white area bottom-middle; no Running label readable here yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 540.0,
+   "fy": 580.0,
+   "in_tok": 2959,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-middle and bottom-left areas checked; right blue rows unreadable; top-right blue band unread.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 2997,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right blue rows remain unreadable; top-right blue band near y=260 still unclear",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 240.0,
+   "in_tok": 3045,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right blue rows near y=240-320 remain unreadable; try the blue row at y=300 slightly lower.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 260.0,
+   "in_tok": 3084,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right blue rows still unreadable; the top-right blue band and rows near y=240 remain unclear.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 245,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 3131,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right blue rows still unreadable at current gaze; many fixations wasted here, try the upper-right blue band elsewhere",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 245.0,
+   "in_tok": 3175,
+   "out_tok": 75
+  },
+  {
+   "observation": "Right blue rows remain unreadable; many fixations wasted here, try the blue row at top-right elsewhere",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 255,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 320.0,
+   "in_tok": 3226,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right blue rows remain unreadable; try the far-right part of the blue band.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 255.0,
+   "in_tok": 3273,
+   "out_tok": 353
+  },
+  {
+   "observation": "Right blue band far-right end near x=1250 unread; trying there.",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 262,
+   "belief_present": 45,
+   "fx": 1180.0,
+   "fy": 250.0,
+   "in_tok": 3309,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on right blue band shows dropdown arrow; Running text still unreadable; left-top blue area unread at far left.",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1240.0,
+   "fy": 262.0,
+   "in_tok": 3342,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on right blue band still unreadable; many rows checked, far-left blue area unread",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1240.0,
+   "fy": 300.0,
+   "in_tok": 3394,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right blue rows still unreadable; far-left blue highlighted area near VolumeMute unread at top-left.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1240.0,
+   "fy": 300.0,
+   "in_tok": 3434,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on top-left blue highlighted cell shows Wheel Volume text; Running not here, check other blue areas.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 120.0,
+   "fy": 200.0,
+   "in_tok": 3480,
+   "out_tok": 74
+  },
+  {
+   "observation": "Right blue rows remain unreadable after many fixations; left-top and bottom areas checked, try the blue row near top-right at y=250.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 320.0,
+   "in_tok": 3530,
+   "out_tok": 79
+  },
+  {
+   "observation": "Right blue rows still unreadable at gaze; many fixations wasted; try the blue band at far-left edge near x=790.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 270,
+   "belief_present": 45,
+   "fx": 1100.0,
+   "fy": 250.0,
+   "in_tok": 3585,
+   "out_tok": 74
+  },
+  {
+   "observation": "Right blue rows still unreadable; far-left blue band near x=790 suggested, trying there next.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 205,
+   "belief_present": 35,
+   "fx": 800.0,
+   "fy": 270.0,
+   "in_tok": 3635,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on center area; right dropdown rows still unreadable; need to check remaining blue areas.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 350,
+   "belief_present": 35,
+   "fx": 790.0,
+   "fy": 205.0,
+   "in_tok": 3677,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right dropdown rows still unreadable; many fixations wasted; unchecked blue areas remain at bottom-right region.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 350.0,
+   "in_tok": 3721,
+   "out_tok": 75
+  },
+  {
+   "observation": "Right dropdown rows still unreadable; unchecked blue areas remain at bottom-right region of the screen.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 500.0,
+   "in_tok": 3772,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-right corner is blank white with red circle; unchecked blue area remains near top-left edge of screen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 30,
+   "belief_present": 35,
+   "fx": 1200.0,
+   "fy": 620.0,
+   "in_tok": 3819,
+   "out_tok": 70
+  },
+  {
+   "observation": "Running label is visible in the top-left, inside the red circle area.",
+   "decision": "found",
+   "x": 55,
+   "y": 88,
+   "belief_present": 90,
+   "fx": 60.0,
+   "fy": 30.0,
+   "in_tok": 3865,
+   "out_tok": 264
+  }
+ ]
+}

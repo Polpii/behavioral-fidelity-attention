@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "9aabba_kaWCpRrsL9",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2b0a5b",
+  "patience": 16,
+  "speed": -0.248,
+  "hasty": 0.102,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1100.0,
+   480.0
+  ],
+  [
+   1060.0,
+   640.0
+  ],
+  [
+   1090.0,
+   520.0
+  ],
+  [
+   1280.0,
+   540.0
+  ],
+  [
+   1140.0,
+   735.0
+  ],
+  [
+   1200.0,
+   590.0
+  ],
+  [
+   1265.0,
+   676.0
+  ],
+  [
+   1150.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:20:53+00:00",
+ "seconds": 26.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1082.7,
+   435.8
+  ],
+  [
+   1083.4,
+   631.7
+  ],
+  [
+   1081.2,
+   533.4
+  ],
+  [
+   1272.3,
+   511.5
+  ],
+  [
+   1146.1,
+   744.7
+  ],
+  [
+   1219.6,
+   598.5
+  ],
+  [
+   1257.3,
+   672.6
+  ],
+  [
+   1166.9,
+   320.7
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1166,
+  320
+ ],
+ "steps": [
+  {
+   "observation": "Central Indomie Mi Instan packet visible; no 'Read and buy' text readable yet",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 480,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2636,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red button with 'Jakar...' text near gaze; 'Selasa' and 'Masuk' buttons nearby; need to check other buttons.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 1082.7,
+   "fy": 435.8,
+   "in_tok": 2691,
+   "out_tok": 83
+  },
+  {
+   "observation": "Current gaze shows Zuhur 11:57 and Entertainment button; no Read and buy seen yet.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 1083.4,
+   "fy": 631.7,
+   "in_tok": 2750,
+   "out_tok": 71
+  },
+  {
+   "observation": "Prayer-time panel visible; no 'Read and buy' text seen; check red button at right.",
+   "decision": "fixate",
+   "x": 1280,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1081.2,
+   "fy": 533.4,
+   "in_tok": 2797,
+   "out_tok": 65
+  },
+  {
+   "observation": "Magrib prayer panel sharp; no 'Read and buy' text here; check lower right red button.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 735,
+   "belief_present": 40,
+   "fx": 1272.3,
+   "fy": 511.5,
+   "in_tok": 2838,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Selengkapnya red button; text reads Selengkapnya, not Read and buy; other buttons unchecked.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 1146.1,
+   "fy": 744.7,
+   "in_tok": 2881,
+   "out_tok": 77
+  },
+  {
+   "observation": "Ashar panel sharp; orange button at right partly visible, text unreadable; check it.",
+   "decision": "fixate",
+   "x": 1265,
+   "y": 676,
+   "belief_present": 45,
+   "fx": 1219.6,
+   "fy": 598.5,
+   "in_tok": 2934,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange Exercise button under gaze reads Exercise, not Read and buy; remaining areas unchecked.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1257.3,
+   "fy": 672.6,
+   "in_tok": 2974,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at top-right area shows only blurred date text; no Read and buy button seen yet.",
+   "decision": "absent",
+   "x": 1166,
+   "y": 320,
+   "belief_present": 25,
+   "fx": 1166.9,
+   "fy": 320.7,
+   "in_tok": 3021,
+   "out_tok": 69
+  }
+ ]
+}

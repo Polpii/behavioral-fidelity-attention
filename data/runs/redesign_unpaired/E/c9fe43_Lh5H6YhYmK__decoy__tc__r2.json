@@ -1,0 +1,545 @@
+{
+ "agent": "E",
+ "task_id": "c9fe43_Lh5H6YhYmK__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "782607",
+  "patience": 21,
+  "speed": -0.051,
+  "hasty": 0.551,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   512.0,
+   270.0
+  ],
+  [
+   880.0,
+   180.0
+  ],
+  [
+   940.0,
+   150.0
+  ],
+  [
+   942.0,
+   144.0
+  ],
+  [
+   900.0,
+   85.0
+  ],
+  [
+   900.0,
+   300.0
+  ],
+  [
+   866.0,
+   276.0
+  ],
+  [
+   866.0,
+   357.0
+  ],
+  [
+   937.0,
+   197.0
+  ],
+  [
+   937.0,
+   207.0
+  ],
+  [
+   867.0,
+   197.0
+  ],
+  [
+   470.0,
+   200.0
+  ],
+  [
+   620.0,
+   400.0
+  ],
+  [
+   380.0,
+   470.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   150.0,
+   230.0
+  ],
+  [
+   100.0,
+   100.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   75.0,
+   242.0
+  ],
+  [
+   72.0,
+   242.0
+  ],
+  [
+   100.0,
+   380.0
+  ],
+  [
+   98.0,
+   430.0
+  ],
+  [
+   96.0,
+   505.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:56+00:00",
+ "seconds": 53.5,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   516.6,
+   262.0
+  ],
+  [
+   902.8,
+   125.7
+  ],
+  [
+   942.1,
+   144.9
+  ],
+  [
+   942.1,
+   144.1
+  ],
+  [
+   884.0,
+   81.6
+  ],
+  [
+   862.3,
+   307.4
+  ],
+  [
+   863.1,
+   276.5
+  ],
+  [
+   872.0,
+   365.3
+  ],
+  [
+   938.0,
+   207.4
+  ],
+  [
+   937.0,
+   207.0
+  ],
+  [
+   876.6,
+   205.4
+  ],
+  [
+   414.4,
+   215.0
+  ],
+  [
+   604.4,
+   381.5
+  ],
+  [
+   367.3,
+   445.4
+  ],
+  [
+   293.5,
+   566.0
+  ],
+  [
+   131.9,
+   604.4
+  ],
+  [
+   302.4,
+   404.5
+  ],
+  [
+   150.0,
+   220.7
+  ],
+  [
+   102.4,
+   91.8
+  ],
+  [
+   223.5,
+   299.6
+  ],
+  [
+   138.6,
+   302.1
+  ],
+  [
+   72.3,
+   235.0
+  ],
+  [
+   72.1,
+   242.3
+  ],
+  [
+   98.2,
+   379.2
+  ],
+  [
+   97.1,
+   430.9
+  ],
+  [
+   118.5,
+   499.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  96,
+  506
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; a grey dropdown-like element with text 'ope' nearby above-left, not clearly Blender.exe.",
+   "decision": "fixate",
+   "x": 512,
+   "y": 270,
+   "belief_present": 40,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1847,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blurred periphery; grey dropdown 'None' and checkbox 'Tap to unlock' near center; no Blender.exe seen yet",
+   "decision": "fixate",
+   "x": 880,
+   "y": 180,
+   "belief_present": 45,
+   "fx": 516.6,
+   "fy": 262.0,
+   "in_tok": 1912,
+   "out_tok": 86
+  },
+  {
+   "observation": "Current gaze shows orange-highlighted small element at top right, text unreadable; need closer look.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 902.8,
+   "fy": 125.7,
+   "in_tok": 1969,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on orange-outlined element at top right; text still unreadable, need closer look.",
+   "decision": "fixate",
+   "x": 942,
+   "y": 144,
+   "belief_present": 50,
+   "fx": 942.1,
+   "fy": 144.9,
+   "in_tok": 2010,
+   "out_tok": 63
+  },
+  {
+   "observation": "Orange-outlined element at top right still unreadable; other areas blurred, need to check remaining elements.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 85,
+   "belief_present": 40,
+   "fx": 942.1,
+   "fy": 144.1,
+   "in_tok": 2049,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at top-right bar; text still unreadable, need to check other candidate elements.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 884.0,
+   "fy": 81.6,
+   "in_tok": 2092,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on grey elements at right; text in dropdown near center-right still unreadable, check it.",
+   "decision": "fixate",
+   "x": 866,
+   "y": 276,
+   "belief_present": 35,
+   "fx": 862.3,
+   "fy": 307.4,
+   "in_tok": 2130,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on dropdown at right-center; text still blurred, other grey dropdowns unchecked at right side.",
+   "decision": "fixate",
+   "x": 866,
+   "y": 357,
+   "belief_present": 40,
+   "fx": 863.1,
+   "fy": 276.5,
+   "in_tok": 2171,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on dropdown at right-center; text still unreadable, most candidate elements checked without a clear Blender.exe match.",
+   "decision": "fixate",
+   "x": 937,
+   "y": 197,
+   "belief_present": 35,
+   "fx": 872.0,
+   "fy": 365.3,
+   "in_tok": 2217,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current gaze on orange-outlined element at top right; text still unreadable, dropdown-like items remain unchecked.",
+   "decision": "fixate",
+   "x": 937,
+   "y": 207,
+   "belief_present": 35,
+   "fx": 938.0,
+   "fy": 207.4,
+   "in_tok": 2268,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right-side dropdowns and top bar remain unreadable; left area near Shift dropdown unchecked.",
+   "decision": "fixate",
+   "x": 867,
+   "y": 197,
+   "belief_present": 40,
+   "fx": 937.0,
+   "fy": 207.0,
+   "in_tok": 2316,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right-side dropdowns and top bar unreadable; left area near Shift dropdown unchecked, so I will check the left side next.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 876.6,
+   "fy": 205.4,
+   "in_tok": 2361,
+   "out_tok": 81
+  },
+  {
+   "observation": "Left dropdown Shift area checked nearby; text still blurred, no Blender.exe seen yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 414.4,
+   "fy": 215.0,
+   "in_tok": 2413,
+   "out_tok": 68
+  },
+  {
+   "observation": "Center shows red-circle area with no text; many areas checked, left-bottom and bottom unchecked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 604.4,
+   "fy": 381.5,
+   "in_tok": 2457,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on checkboxes; 'Hide Task' and 'Sticky Mod' readable, no Blender.exe seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 367.3,
+   "fy": 445.4,
+   "in_tok": 2500,
+   "out_tok": 80
+  },
+  {
+   "observation": "Left sidebar and bottom-left area unchecked; Tool label near bottom-left still blurred.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 293.5,
+   "fy": 566.0,
+   "in_tok": 2556,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-left shows Tablet Pro Pen Tool logo; left sidebar and remaining areas unchecked, target not yet seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 131.9,
+   "fy": 604.4,
+   "in_tok": 2599,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze on checkboxes; left sidebar and bottom-left checked; no Blender.exe seen; top-left area unchecked",
+   "decision": "fixate",
+   "x": 150,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 302.4,
+   "fy": 404.5,
+   "in_tok": 2656,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze shows process list; red circle reads brushcoremini, brushcore, brush, ime_text; Blender not yet seen",
+   "decision": "fixate",
+   "x": 100,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 220.7,
+   "in_tok": 2710,
+   "out_tok": 77
+  },
+  {
+   "observation": "Process list visible in periphery; top-left area near Advanced toggle unchecked, Blender not seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 102.4,
+   "fy": 91.8,
+   "in_tok": 2763,
+   "out_tok": 70
+  },
+  {
+   "observation": "Process list in red circle shows selected item with blue highlight; text partially readable, Blender not yet seen.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 223.5,
+   "fy": 299.6,
+   "in_tok": 2809,
+   "out_tok": 68
+  },
+  {
+   "observation": "Process list visible; item at y\u2248242 reads only as '\u2026exe', unverified.",
+   "decision": "fixate",
+   "x": 75,
+   "y": 242,
+   "belief_present": 40,
+   "fx": 138.6,
+   "fy": 302.1,
+   "in_tok": 2853,
+   "out_tok": 341
+  },
+  {
+   "observation": "Process list visible; item near y\u2248242 reads only as '\u2026exe', still unverified; Blender not seen.",
+   "decision": "fixate",
+   "x": 72,
+   "y": 242,
+   "belief_present": 35,
+   "fx": 72.3,
+   "fy": 235.0,
+   "in_tok": 2889,
+   "out_tok": 68
+  },
+  {
+   "observation": "Process list items read as Zbrush, sublime, Sai2, Resolve, Photoshop; Blender not seen. Lower rows unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 72.1,
+   "fy": 242.3,
+   "in_tok": 2933,
+   "out_tok": 372
+  },
+  {
+   "observation": "Process list lower rows remain unchecked; Blender.exe not yet seen, likely in list below Illustrator.",
+   "decision": "fixate",
+   "x": 98,
+   "y": 430,
+   "belief_present": 60,
+   "fx": 98.2,
+   "fy": 379.2,
+   "in_tok": 2992,
+   "out_tok": 71
+  },
+  {
+   "observation": "Process list lower rows near bottom; Blender.exe appears at bottom of list, partially visible.",
+   "decision": "fixate",
+   "x": 96,
+   "y": 505,
+   "belief_present": 70,
+   "fx": 97.1,
+   "fy": 430.9,
+   "in_tok": 3039,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blender.exe text visible in process list bottom, within red circle now.",
+   "decision": "found",
+   "x": 96,
+   "y": 506,
+   "belief_present": 95,
+   "fx": 118.5,
+   "fy": 499.4,
+   "in_tok": 3081,
+   "out_tok": 54
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "57879f_X-IWiPqTyu",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   600.0
+  ],
+  [
+   100.0,
+   790.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:33:36+00:00",
+ "seconds": 7.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   153.8,
+   671.5
+  ],
+  [
+   100.7,
+   799.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  795
+ ],
+ "steps": [
+  {
+   "observation": "Central white card with small text; black background not visible yet; checking left side.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2360,
+   "out_tok": 55
+  },
+  {
+   "observation": "Left panel has black bar with text near NOW; target not yet read; black region at lower left edge.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 153.8,
+   "fy": 671.5,
+   "in_tok": 2404,
+   "out_tok": 64
+  },
+  {
+   "observation": "Black bar at lower left reads 'Shop Secure Online' near gaze; looks like target.",
+   "decision": "found",
+   "x": 60,
+   "y": 795,
+   "belief_present": 90,
+   "fx": 100.7,
+   "fy": 799.3,
+   "in_tok": 2444,
+   "out_tok": 63
+  }
+ ]
+}

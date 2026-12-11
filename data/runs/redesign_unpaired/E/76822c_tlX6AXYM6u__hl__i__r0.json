@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d485f4",
+  "patience": 33,
+  "speed": -0.061,
+  "hasty": 0.271,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   600.0,
+   120.0
+  ],
+  [
+   440.0,
+   330.0
+  ],
+  [
+   462.0,
+   200.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   240.0,
+   390.0
+  ],
+  [
+   268.0,
+   325.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:45+00:00",
+ "seconds": 13.4,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   292.3,
+   183.6
+  ],
+  [
+   610.3,
+   162.3
+  ],
+  [
+   462.5,
+   349.5
+  ],
+  [
+   473.7,
+   239.8
+  ],
+  [
+   325.1,
+   448.2
+  ],
+  [
+   253.4,
+   398.8
+  ],
+  [
+   269.9,
+   325.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  269,
+  325
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows horizontal grey lines; no text visible yet, peripheral blobs only.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1606,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows Daily Notification toggle and Off labels; target text not seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 292.3,
+   "fy": 183.6,
+   "in_tok": 1659,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-right area shows blurred text near Off toggle; no target text clear yet",
+   "decision": "fixate",
+   "x": 440,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 610.3,
+   "fy": 162.3,
+   "in_tok": 1697,
+   "out_tok": 64
+  },
+  {
+   "observation": "Central area shows grey lines and blurred text; target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 462,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 462.5,
+   "fy": 349.5,
+   "in_tok": 1732,
+   "out_tok": 59
+  },
+  {
+   "observation": "Central area shows grey lines and blurred text; target still not clearly seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 473.7,
+   "fy": 239.8,
+   "in_tok": 1767,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current gaze shows 'minutes' text near Break settings; target not clearly matched yet, check nearby field above.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 390,
+   "belief_present": 40,
+   "fx": 325.1,
+   "fy": 448.2,
+   "in_tok": 1801,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows 5 minutes and 15 minutes fields; the orange-highlighted field above looks like 25 minutes.",
+   "decision": "fixate",
+   "x": 268,
+   "y": 325,
+   "belief_present": 60,
+   "fx": 253.4,
+   "fy": 398.8,
+   "in_tok": 1848,
+   "out_tok": 75
+  },
+  {
+   "observation": "Orange-highlighted field reads '25 minutes', matching target text; looks like a match.",
+   "decision": "found",
+   "x": 269,
+   "y": 325,
+   "belief_present": 90,
+   "fx": 269.9,
+   "fy": 325.5,
+   "in_tok": 1899,
+   "out_tok": 66
+  }
+ ]
+}

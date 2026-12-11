@@ -1,0 +1,469 @@
+{
+ "agent": "E",
+ "task_id": "256121_paMzAa92cm",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "937c27",
+  "patience": 25,
+  "speed": -0.181,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   200.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   200.0,
+   540.0
+  ],
+  [
+   620.0,
+   560.0
+  ],
+  [
+   800.0,
+   540.0
+  ],
+  [
+   600.0,
+   630.0
+  ],
+  [
+   860.0,
+   620.0
+  ],
+  [
+   120.0,
+   90.0
+  ],
+  [
+   134.0,
+   18.0
+  ],
+  [
+   880.0,
+   25.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   22.0,
+   120.0
+  ],
+  [
+   22.0,
+   52.0
+  ],
+  [
+   22.0,
+   198.0
+  ],
+  [
+   22.0,
+   195.0
+  ],
+  [
+   22.0,
+   250.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   120.0,
+   420.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   600.0,
+   100.0
+  ],
+  [
+   760.0,
+   230.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:41:50+00:00",
+ "seconds": 37.6,
+ "W": 950,
+ "H": 665,
+ "fixations": [
+  [
+   475.0,
+   332.5
+  ],
+  [
+   686.6,
+   174.7
+  ],
+  [
+   98.1,
+   393.8
+  ],
+  [
+   214.4,
+   557.7
+  ],
+  [
+   621.4,
+   488.0
+  ],
+  [
+   787.9,
+   534.8
+  ],
+  [
+   610.1,
+   647.1
+  ],
+  [
+   878.3,
+   624.6
+  ],
+  [
+   134.7,
+   18.6
+  ],
+  [
+   134.1,
+   18.0
+  ],
+  [
+   949.0,
+   6.8
+  ],
+  [
+   0.0,
+   232.4
+  ],
+  [
+   25.5,
+   113.3
+  ],
+  [
+   19.7,
+   48.9
+  ],
+  [
+   0.0,
+   192.8
+  ],
+  [
+   19.4,
+   194.0
+  ],
+  [
+   20.1,
+   243.8
+  ],
+  [
+   61.8,
+   298.6
+  ],
+  [
+   137.5,
+   421.9
+  ],
+  [
+   256.3,
+   180.2
+  ],
+  [
+   414.6,
+   117.1
+  ],
+  [
+   572.1,
+   79.1
+  ],
+  [
+   743.0,
+   260.6
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  742,
+  260
+ ],
+ "steps": [
+  {
+   "observation": "Center shows drop zone text and OPEN FILE button, no grey album label visible yet",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 475.0,
+   "fy": 332.5,
+   "in_tok": 1761,
+   "out_tok": 62
+  },
+  {
+   "observation": "Upper right area is dark empty background; no album label visible nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 686.6,
+   "fy": 174.7,
+   "in_tok": 1812,
+   "out_tok": 55
+  },
+  {
+   "observation": "Left edge shows grey blurred strip; peripheral text unreadable; no album label seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 98.1,
+   "fy": 393.8,
+   "in_tok": 1843,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-left area is dark with green blobs; no readable album label nearby.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 214.4,
+   "fy": 557.7,
+   "in_tok": 1885,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze shows dark empty background; no album label visible; bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 540,
+   "belief_present": 55,
+   "fx": 621.4,
+   "fy": 488.0,
+   "in_tok": 1920,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at bottom-right shows dark empty background; no album label visible; bottom strip unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 630,
+   "belief_present": 60,
+   "fx": 787.9,
+   "fy": 534.8,
+   "in_tok": 1959,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom strip shows icons and grey blobs; no readable album label near gaze yet.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 610.1,
+   "fy": 647.1,
+   "in_tok": 2003,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows Batch Converter and icons; no album label visible; top-left and top-right unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 90,
+   "belief_present": 55,
+   "fx": 878.3,
+   "fy": 624.6,
+   "in_tok": 2042,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-left shows dark bar with partial text 'WER X'; target label not yet seen clearly.",
+   "decision": "fixate",
+   "x": 134,
+   "y": 18,
+   "belief_present": 40,
+   "fx": 134.7,
+   "fy": 18.6,
+   "in_tok": 2087,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-left dark bar shows partial text 'WER X'; top-right green area unexplored, checking it next.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 25,
+   "belief_present": 40,
+   "fx": 134.1,
+   "fy": 18.0,
+   "in_tok": 2129,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-right corner shows green area with window controls; no album label readable yet, unexplored left panel remains.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 949.0,
+   "fy": 6.8,
+   "in_tok": 2174,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left panel with icons is unexplored; gaze is at left edge, checking the sidebar strip.",
+   "decision": "fixate",
+   "x": 22,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 0.0,
+   "fy": 232.4,
+   "in_tok": 2217,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left sidebar icons visible; hamburger menu and image icons, no album label readable yet.",
+   "decision": "fixate",
+   "x": 22,
+   "y": 52,
+   "belief_present": 40,
+   "fx": 25.5,
+   "fy": 113.3,
+   "in_tok": 2259,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left sidebar shows hamburger and icons; the left panel is unexplored lower part near document icon",
+   "decision": "fixate",
+   "x": 22,
+   "y": 198,
+   "belief_present": 35,
+   "fx": 19.7,
+   "fy": 48.9,
+   "in_tok": 2299,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left sidebar icons visible; document icon nearby, but no album label readable yet.",
+   "decision": "fixate",
+   "x": 22,
+   "y": 195,
+   "belief_present": 35,
+   "fx": 0.0,
+   "fy": 192.8,
+   "in_tok": 2341,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sidebar icons checked; left panel lower area near document icon still blurry, no album label seen.",
+   "decision": "fixate",
+   "x": 22,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 19.4,
+   "fy": 194.0,
+   "in_tok": 2378,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sidebar checked; lower-left and middle-left areas still unexplored, gaze near sidebar.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 20.1,
+   "fy": 243.8,
+   "in_tok": 2419,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sidebar checked; lower-left area near gaze still blurry, no album label seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 61.8,
+   "fy": 298.6,
+   "in_tok": 2463,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows dark background near sidebar lower-left; target label not seen; unexplored center-left and top-middle areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 137.5,
+   "fy": 421.9,
+   "in_tok": 2503,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on top-left dark area; no album label visible; top-middle region unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 256.3,
+   "fy": 180.2,
+   "in_tok": 2556,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top-middle region around gaze is dark; no album label visible; checking upper-middle right.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 414.6,
+   "fy": 117.1,
+   "in_tok": 2594,
+   "out_tok": 63
+  },
+  {
+   "observation": "Upper center region around gaze is dark; no album label visible yet, checking middle-right area.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 572.1,
+   "fy": 79.1,
+   "in_tok": 2633,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows dark background with drop zone text; no album label visible yet.",
+   "decision": "absent",
+   "x": 742,
+   "y": 260,
+   "belief_present": 15,
+   "fx": 743.0,
+   "fy": 260.6,
+   "in_tok": 2672,
+   "out_tok": 58
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "de271c_7X-d99jX1u",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d8c8aa",
+  "patience": 61,
+  "speed": -0.246,
+  "hasty": 0.087,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   270.0,
+   630.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:12:51+00:00",
+ "seconds": 2.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   302.8,
+   634.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  290,
+  633
+ ],
+ "steps": [
+  {
+   "observation": "Peripheral view shows orange blob up top and green patch near bottom right; green may match target.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 630,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1337,
+   "out_tok": 63
+  },
+  {
+   "observation": "Green play button visible in red circle at bottom right; appears to match target text.",
+   "decision": "found",
+   "x": 290,
+   "y": 633,
+   "belief_present": 85,
+   "fx": 302.8,
+   "fy": 634.7,
+   "in_tok": 1389,
+   "out_tok": 60
+  }
+ ]
+}

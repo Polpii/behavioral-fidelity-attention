@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "87475d_-JSooEQTTe__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7da9c0",
+  "patience": 16,
+  "speed": -0.404,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   560.0,
+   250.0
+  ],
+  [
+   860.0,
+   180.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   470.0,
+   260.0
+  ],
+  [
+   240.0,
+   180.0
+  ],
+  [
+   1040.0,
+   177.0
+  ],
+  [
+   1040.0,
+   40.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:17:36+00:00",
+ "seconds": 24.0,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   948.6,
+   288.0
+  ],
+  [
+   539.6,
+   219.5
+  ],
+  [
+   924.6,
+   252.9
+  ],
+  [
+   686.2,
+   666.7
+  ],
+  [
+   372.4,
+   224.1
+  ],
+  [
+   248.9,
+   166.3
+  ],
+  [
+   1105.0,
+   80.9
+  ],
+  [
+   1047.4,
+   44.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  38
+ ],
+ "steps": [
+  {
+   "observation": "Central sharp region shows a white box with dark fields; no readable text yet, search elsewhere",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2349,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on tan bar with faint text 'First Dep...' nearby; target is grey 'Search...' text, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 948.6,
+   "fy": 288.0,
+   "in_tok": 2402,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on Today's Best header; peripheral shows nav bar and tan banner, no search field seen yet.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 539.6,
+   "fy": 219.5,
+   "in_tok": 2458,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on tan banner; no search field seen; nav bar text blurred at top right",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 924.6,
+   "fy": 252.9,
+   "in_tok": 2504,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows Listings banner; no grey Search field seen yet; nav bar top unexplored.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 686.2,
+   "fy": 666.7,
+   "in_tok": 2541,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows PICKS header and nav; no grey Search field yet, check top-left nav area",
+   "decision": "fixate",
+   "x": 240,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 372.4,
+   "fy": 224.1,
+   "in_tok": 2583,
+   "out_tok": 66
+  },
+  {
+   "observation": "Nav bar under gaze shows US Poker Sites; no Search field seen yet, check right side of nav.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 177,
+   "belief_present": 40,
+   "fx": 248.9,
+   "fy": 166.3,
+   "in_tok": 2625,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows orange-outlined search-like field at top right, text unclear.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 1105.0,
+   "fy": 80.9,
+   "in_tok": 2671,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows orange search field top right; text 'Search...' faintly visible at its left.",
+   "decision": "found",
+   "x": 1000,
+   "y": 38,
+   "belief_present": 85,
+   "fx": 1047.4,
+   "fy": 44.5,
+   "in_tok": 2708,
+   "out_tok": 63
+  }
+ ]
+}

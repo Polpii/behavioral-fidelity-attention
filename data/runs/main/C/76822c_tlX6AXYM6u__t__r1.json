@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "76822c_tlX6AXYM6u",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:43:15+00:00",
+ "seconds": 9.1,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   300.0,
+   262.0
+  ],
+  [
+   260.0,
+   324.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  260,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list rows; sharp text near center reads '25 min per day' style item, not clearly target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 262,
+   "belief_present": 40,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1481,
+   "out_tok": 68
+  },
+  {
+   "observation": "Work Interval field below shows '25 minutes' but is blurred; need to fixate it",
+   "decision": "fixate",
+   "x": 260,
+   "y": 324,
+   "belief_present": 70,
+   "fx": 300.0,
+   "fy": 262.0,
+   "in_tok": 1538,
+   "out_tok": 67
+  },
+  {
+   "observation": "Work Interval field shows '25 minutes' under gaze; text is sharp but appears to be the target.",
+   "decision": "found",
+   "x": 260,
+   "y": 324,
+   "belief_present": 90,
+   "fx": 260.0,
+   "fy": 324.0,
+   "in_tok": 1576,
+   "out_tok": 65
+  }
+ ]
+}

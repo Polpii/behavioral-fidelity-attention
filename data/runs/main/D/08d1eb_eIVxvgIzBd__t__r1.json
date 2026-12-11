@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "08d1eb_eIVxvgIzBd",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:22:59+00:00",
+ "seconds": 16.0,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   265.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   600.0,
+   520.0
+  ],
+  [
+   900.0,
+   560.0
+  ],
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   1020.0,
+   300.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1020,
+  319
+ ],
+ "steps": [
+  {
+   "observation": "Blurred striped blue and grey bands; center sharp area shows plain grey bar, no readable text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1862,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows messages Gimmicky and Looks very nice; no disconnect text seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 265,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1918,
+   "out_tok": 66
+  },
+  {
+   "observation": "Chat messages visible; no disconnect text in sharp area; lower and right regions unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 265.0,
+   "in_tok": 1960,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current sharp area shows Haha yep message; no disconnect text; lower and right areas unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 420.0,
+   "in_tok": 2000,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp area shows blank grey bubble; no disconnect text; lower and right regions unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 520.0,
+   "in_tok": 2043,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze area is blank white; no readable text; upper-right and bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 560.0,
+   "in_tok": 2086,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on contact avatar; right-side grey items below are unread, blurred text; left panel unexplored.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 150.0,
+   "in_tok": 2128,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Stranger 2 panel; a grey Disconnect button is visible just below the sharp area.",
+   "decision": "found",
+   "x": 1020,
+   "y": 319,
+   "belief_present": 92,
+   "fx": 1020.0,
+   "fy": 300.0,
+   "in_tok": 2174,
+   "out_tok": 68
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "c71a6f_0dSsbwBU70__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c20c91",
+  "patience": 22,
+  "speed": -0.289,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   635.0,
+   22.0
+  ],
+  [
+   620.0,
+   22.0
+  ],
+  [
+   600.0,
+   25.0
+  ],
+  [
+   640.0,
+   22.0
+  ],
+  [
+   520.0,
+   24.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:20+00:00",
+ "seconds": 18.1,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   267.7,
+   155.3
+  ],
+  [
+   662.7,
+   45.4
+  ],
+  [
+   641.0,
+   25.6
+  ],
+  [
+   620.9,
+   19.9
+  ],
+  [
+   599.9,
+   24.5
+  ],
+  [
+   639.6,
+   31.7
+  ],
+  [
+   508.5,
+   12.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  537,
+  24
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with a central photo; no search box visible in periphery yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1959,
+   "out_tok": 58
+  },
+  {
+   "observation": "Dark left panel and blurred photo; no search box visible in periphery yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 267.7,
+   "fy": 155.3,
+   "in_tok": 2006,
+   "out_tok": 59
+  },
+  {
+   "observation": "Search field visible at top with magnifier icon near gaze; needs closer check.",
+   "decision": "fixate",
+   "x": 635,
+   "y": 22,
+   "belief_present": 60,
+   "fx": 662.7,
+   "fy": 45.4,
+   "in_tok": 2041,
+   "out_tok": 59
+  },
+  {
+   "observation": "Search field with magnifier at top right; target looks like faint 'Search' box, possibly here.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 22,
+   "belief_present": 60,
+   "fx": 641.0,
+   "fy": 25.6,
+   "in_tok": 2076,
+   "out_tok": 64
+  },
+  {
+   "observation": "Search field at top right near gaze; orange box at top left of search bar; need closer look at its text",
+   "decision": "fixate",
+   "x": 600,
+   "y": 25,
+   "belief_present": 60,
+   "fx": 620.9,
+   "fy": 19.9,
+   "in_tok": 2116,
+   "out_tok": 63
+  },
+  {
+   "observation": "Search field at top; gaze near it but the orange box text is unclear, need closer check of search bar left side.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 22,
+   "belief_present": 60,
+   "fx": 599.9,
+   "fy": 24.5,
+   "in_tok": 2155,
+   "out_tok": 67
+  },
+  {
+   "observation": "Search bar at top with orange-outlined box on left; text 'Search' partly visible there, needs closer look.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 24,
+   "belief_present": 70,
+   "fx": 639.6,
+   "fy": 31.7,
+   "in_tok": 2198,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange-outlined search box at top is under my gaze; text 'Search' appears there, matching target.",
+   "decision": "found",
+   "x": 537,
+   "y": 24,
+   "belief_present": 85,
+   "fx": 508.5,
+   "fy": 12.8,
+   "in_tok": 2243,
+   "out_tok": 69
+  }
+ ]
+}

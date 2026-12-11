@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   150.0,
+   150.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   560.0,
+   60.0
+  ],
+  [
+   600.0,
+   15.0
+  ],
+  [
+   480.0,
+   40.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   700.0,
+   40.0
+  ],
+  [
+   690.0,
+   40.0
+  ],
+  [
+   735.0,
+   40.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   150.0,
+   800.0
+  ],
+  [
+   600.0,
+   820.0
+  ],
+  [
+   700.0,
+   800.0
+  ],
+  [
+   733.0,
+   620.0
+  ],
+  [
+   100.0,
+   840.0
+  ],
+  [
+   68.0,
+   870.0
+  ],
+  [
+   67.0,
+   871.0
+  ],
+  [
+   67.0,
+   871.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:55:58+00:00",
+ "seconds": 40.5,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   79.8,
+   157.8
+  ],
+  [
+   321.0,
+   47.0
+  ],
+  [
+   542.8,
+   55.6
+  ],
+  [
+   607.0,
+   6.9
+  ],
+  [
+   473.3,
+   38.1
+  ],
+  [
+   199.9,
+   44.3
+  ],
+  [
+   598.6,
+   70.9
+  ],
+  [
+   697.0,
+   36.1
+  ],
+  [
+   734.0,
+   32.9
+  ],
+  [
+   467.9,
+   625.3
+  ],
+  [
+   150.5,
+   779.6
+  ],
+  [
+   573.1,
+   760.3
+  ],
+  [
+   733.8,
+   772.3
+  ],
+  [
+   725.0,
+   612.5
+  ],
+  [
+   68.7,
+   793.9
+  ],
+  [
+   71.2,
+   863.8
+  ],
+  [
+   67.2,
+   873.3
+  ],
+  [
+   66.7,
+   871.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  67,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view shows photo of people in center; no readable text yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1879,
+   "out_tok": 59
+  },
+  {
+   "observation": "Top-left shows people holding a large cheque; text unreadable in periphery; no clear label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 79.8,
+   "fy": 157.8,
+   "in_tok": 1927,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation shows 'ABOUT THE SCHOOL' nearby; 'How Do I?' not yet seen; check other areas.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 321.0,
+   "fy": 47.0,
+   "in_tok": 1969,
+   "out_tok": 85
+  },
+  {
+   "observation": "Top nav shows 'Information F...' and 'Get Started' near top right; 'How Do I?' not yet seen clearly.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 15,
+   "belief_present": 50,
+   "fx": 542.8,
+   "fy": 55.6,
+   "in_tok": 2025,
+   "out_tok": 76
+  },
+  {
+   "observation": "Top nav shows Get Started, Information For, Make a Gift; 'How Do I?' not visible yet nearby",
+   "decision": "fixate",
+   "x": 480,
+   "y": 40,
+   "belief_present": 55,
+   "fx": 607.0,
+   "fy": 6.9,
+   "in_tok": 2077,
+   "out_tok": 77
+  },
+  {
+   "observation": "Top nav visible; 'How Do I?' not seen yet; check the lower-left navigation area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 473.3,
+   "fy": 38.1,
+   "in_tok": 2125,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top nav seen; 'How Do I?' not found yet; remaining unchecked areas include the right-side header and lower page.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 40,
+   "belief_present": 55,
+   "fx": 199.9,
+   "fy": 44.3,
+   "in_tok": 2167,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top nav checked; 'How Do I?' not seen. Unchecked areas remain on lower page and right header.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 598.6,
+   "fy": 70.9,
+   "in_tok": 2217,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on top nav near FIND FACULTY; top-right area still unchecked, 'How Do I?' not seen yet.",
+   "decision": "fixate",
+   "x": 735,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 697.0,
+   "fy": 36.1,
+   "in_tok": 2263,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current gaze at top-right header; the Make a Gift and red-circled area seen, but How Do I? not visible; lower page unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 734.0,
+   "fy": 32.9,
+   "in_tok": 2316,
+   "out_tok": 79
+  },
+  {
+   "observation": "Center lower page is blurred; lower regions unchecked, 'How Do I?' not seen yet",
+   "decision": "fixate",
+   "x": 150,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 467.9,
+   "fy": 625.3,
+   "in_tok": 2371,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on lower-left blue panel; text partly readable, no How Do I? yet; check lower-right area.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 150.5,
+   "fy": 779.6,
+   "in_tok": 2413,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower-right area near red circle shows blurred quote text; no How Do I? label seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 573.1,
+   "fy": 760.3,
+   "in_tok": 2460,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower-right quote panel blurred; left blue panel partly read; no How Do I? seen yet",
+   "decision": "fixate",
+   "x": 733,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 733.8,
+   "fy": 772.3,
+   "in_tok": 2501,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower-left blue panel partly read; red circle area is a laptop photo; no How Do I? seen yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 840,
+   "belief_present": 40,
+   "fx": 725.0,
+   "fy": 612.5,
+   "in_tok": 2543,
+   "out_tok": 75
+  },
+  {
+   "observation": "Lower-left list under Research shows 'How Do I?' at bottom, partly visible near gaze.",
+   "decision": "fixate",
+   "x": 68,
+   "y": 870,
+   "belief_present": 70,
+   "fx": 68.7,
+   "fy": 793.9,
+   "in_tok": 2589,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze near Research list; 'How Do I?' appears at about (67,871) in the red-circled list, need closer check.",
+   "decision": "fixate",
+   "x": 67,
+   "y": 871,
+   "belief_present": 85,
+   "fx": 71.2,
+   "fy": 863.8,
+   "in_tok": 2632,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze near Research list; 'How Do I?' appears at about (67,871) in red circle, needs closer check.",
+   "decision": "fixate",
+   "x": 67,
+   "y": 871,
+   "belief_present": 85,
+   "fx": 67.2,
+   "fy": 873.3,
+   "in_tok": 2681,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze is on 'How Do I?' in the red-circled Research list, near the target text.",
+   "decision": "found",
+   "x": 67,
+   "y": 871,
+   "belief_present": 95,
+   "fx": 66.7,
+   "fy": 871.1,
+   "in_tok": 2729,
+   "out_tok": 61
+  }
+ ]
+}

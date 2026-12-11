@@ -1,0 +1,602 @@
+{
+ "agent": "E",
+ "task_id": "51f8bb_uTWi470VcC",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "ba9a37",
+  "patience": 30,
+  "speed": -0.147,
+  "hasty": 0.464,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   190.0
+  ],
+  [
+   180.0,
+   480.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   880.0,
+   300.0
+  ],
+  [
+   940.0,
+   560.0
+  ],
+  [
+   560.0,
+   60.0
+  ],
+  [
+   700.0,
+   40.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   240.0,
+   82.0
+  ],
+  [
+   120.0,
+   700.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   60.0,
+   790.0
+  ],
+  [
+   400.0,
+   790.0
+  ],
+  [
+   900.0,
+   790.0
+  ],
+  [
+   880.0,
+   600.0
+  ],
+  [
+   600.0,
+   120.0
+  ],
+  [
+   640.0,
+   60.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   900.0,
+   250.0
+  ],
+  [
+   980.0,
+   200.0
+  ],
+  [
+   700.0,
+   100.0
+  ],
+  [
+   600.0,
+   60.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   512.0,
+   60.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   300.0,
+   790.0
+  ],
+  [
+   200.0,
+   700.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:12:07+00:00",
+ "seconds": 65.8,
+ "W": 1024,
+ "H": 819,
+ "fixations": [
+  [
+   512.0,
+   409.5
+  ],
+  [
+   399.5,
+   170.7
+  ],
+  [
+   192.0,
+   428.2
+  ],
+  [
+   666.1,
+   699.7
+  ],
+  [
+   835.9,
+   308.9
+  ],
+  [
+   968.0,
+   634.5
+  ],
+  [
+   531.6,
+   0.0
+  ],
+  [
+   725.3,
+   38.7
+  ],
+  [
+   307.6,
+   119.7
+  ],
+  [
+   246.2,
+   84.9
+  ],
+  [
+   0.0,
+   688.5
+  ],
+  [
+   161.4,
+   745.3
+  ],
+  [
+   73.4,
+   779.6
+  ],
+  [
+   341.3,
+   766.5
+  ],
+  [
+   961.9,
+   784.5
+  ],
+  [
+   874.5,
+   633.7
+  ],
+  [
+   588.4,
+   122.3
+  ],
+  [
+   644.5,
+   58.2
+  ],
+  [
+   249.2,
+   336.4
+  ],
+  [
+   116.3,
+   548.7
+  ],
+  [
+   924.4,
+   328.2
+  ],
+  [
+   974.8,
+   197.0
+  ],
+  [
+   700.5,
+   133.9
+  ],
+  [
+   615.2,
+   71.9
+  ],
+  [
+   280.2,
+   516.2
+  ],
+  [
+   726.9,
+   504.8
+  ],
+  [
+   525.3,
+   31.5
+  ],
+  [
+   545.1,
+   625.5
+  ],
+  [
+   276.1,
+   766.3
+  ],
+  [
+   191.2,
+   667.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  191,
+  666
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue UI with central grid; no yellow button visible except a faint yellow blob near top-left center.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 190,
+   "belief_present": 40,
+   "fx": 512.0,
+   "fy": 409.5,
+   "in_tok": 2057,
+   "out_tok": 69
+  },
+  {
+   "observation": "Yellow button at top is 'E' header, not Brooklyn; peripheral yellow elsewhere unclear.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 399.5,
+   "fy": 170.7,
+   "in_tok": 2115,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows table with grey node icons on left; no yellow Brooklyn button visible here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 192.0,
+   "fy": 428.2,
+   "in_tok": 2163,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fovea shows numeric table values; no yellow Brooklyn button here; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 666.1,
+   "fy": 699.7,
+   "in_tok": 2203,
+   "out_tok": 69
+  },
+  {
+   "observation": "Numeric table visible in fovea; no yellow Brooklyn button here; right side unexplored.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 835.9,
+   "fy": 308.9,
+   "in_tok": 2248,
+   "out_tok": 66
+  },
+  {
+   "observation": "Fovea shows numeric table values near right edge; no yellow Brooklyn button here.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 968.0,
+   "fy": 634.5,
+   "in_tok": 2290,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top edge; peripheral yellow areas unclear, target button not yet seen; check the top-right region.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 531.6,
+   "fy": 0.0,
+   "in_tok": 2329,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top ribbon; no Brooklyn button seen yet; checking the left-side yellow area near the top.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 725.3,
+   "fy": 38.7,
+   "in_tok": 2376,
+   "out_tok": 72
+  },
+  {
+   "observation": "Ribbon area near gaze shows yellow-ish buttons; Brooklyn label not confirmed yet; check left yellow region.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 82,
+   "belief_present": 35,
+   "fx": 307.6,
+   "fy": 119.7,
+   "in_tok": 2424,
+   "out_tok": 78
+  },
+  {
+   "observation": "Ribbon area checked; no Brooklyn button seen. Yellow regions in periphery remain unexplored at bottom-left.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 246.2,
+   "fy": 84.9,
+   "in_tok": 2478,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze at bottom-left; peripheral yellow areas unexplored, checking lower left region near row labels.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 0.0,
+   "fy": 688.5,
+   "in_tok": 2531,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-left; target yellow button not seen yet; bottom tabs area unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 161.4,
+   "fy": 745.3,
+   "in_tok": 2577,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-left region checked; no Brooklyn button seen. Yellow areas unexplored near bottom tabs right side.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 73.4,
+   "fy": 779.6,
+   "in_tok": 2621,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom area checked; yellow regions unexplored near bottom right; no Brooklyn seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 790,
+   "belief_present": 35,
+   "fx": 341.3,
+   "fy": 766.5,
+   "in_tok": 2672,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom-right; no yellow Brooklyn button seen; unexplored yellow areas remain near bottom right.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 961.9,
+   "fy": 784.5,
+   "in_tok": 2717,
+   "out_tok": 76
+  },
+  {
+   "observation": "Still no Brooklyn button seen; peripheral yellow not evident in table area, check upper-middle region.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 874.5,
+   "fy": 633.7,
+   "in_tok": 2769,
+   "out_tok": 69
+  },
+  {
+   "observation": "Ribbon area near gaze is blurred; no Brooklyn button seen yet, checking upper-middle region.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 588.4,
+   "fy": 122.3,
+   "in_tok": 2814,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top ribbon; no Brooklyn button seen; checking upper-left region of ribbon.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 644.5,
+   "fy": 58.2,
+   "in_tok": 2861,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows spreadsheet table; no yellow Brooklyn button visible near gaze; unexplored middle-left area remains.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 249.2,
+   "fy": 336.4,
+   "in_tok": 2906,
+   "out_tok": 77
+  },
+  {
+   "observation": "Many regions checked without yellow Brooklyn button; upper-right and mid-right unexplored; gaze at left graph icons.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 116.3,
+   "fy": 548.7,
+   "in_tok": 2959,
+   "out_tok": 76
+  },
+  {
+   "observation": "Table numbers visible; no yellow Brooklyn button near gaze; upper-right region unexplored",
+   "decision": "fixate",
+   "x": 980,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 924.4,
+   "fy": 328.2,
+   "in_tok": 3011,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right side checked; no yellow Brooklyn button seen; upper-right ribbon area unexplored",
+   "decision": "fixate",
+   "x": 700,
+   "y": 100,
+   "belief_present": 30,
+   "fx": 974.8,
+   "fy": 197.0,
+   "in_tok": 3054,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many regions checked; no Brooklyn button seen. Upper-right ribbon and mid-right unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 700.5,
+   "fy": 133.9,
+   "in_tok": 3097,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top ribbon; no Brooklyn button seen; remaining unexplored areas are sparse, so check mid-left table.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 30,
+   "fx": 615.2,
+   "fy": 71.9,
+   "in_tok": 3144,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on spreadsheet middle-left; no yellow Brooklyn button visible nearby; many regions checked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 280.2,
+   "fy": 516.2,
+   "in_tok": 3198,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view shows spreadsheet cells; no yellow Brooklyn button near gaze; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 512,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 726.9,
+   "fy": 504.8,
+   "in_tok": 3247,
+   "out_tok": 73
+  },
+  {
+   "observation": "Yellow button regions not seen in table; spreadsheet area mostly checked, few areas remain unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 525.3,
+   "fy": 31.5,
+   "in_tok": 3296,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current fovea shows spreadsheet numeric cells; no yellow Brooklyn button here; many areas checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 790,
+   "belief_present": 35,
+   "fx": 545.1,
+   "fy": 625.5,
+   "in_tok": 3342,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom tabs area; many regions checked, no Brooklyn button seen; try bottom-left unexplored tab area",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 276.1,
+   "fy": 766.3,
+   "in_tok": 3390,
+   "out_tok": 77
+  },
+  {
+   "observation": "Many regions checked; no yellow Brooklyn button seen; bottom-left tab area and mid-right remain unexplored.",
+   "decision": "absent",
+   "x": 191,
+   "y": 666,
+   "belief_present": 12,
+   "fx": 191.2,
+   "fy": 667.0,
+   "in_tok": 3443,
+   "out_tok": 74
+  }
+ ]
+}

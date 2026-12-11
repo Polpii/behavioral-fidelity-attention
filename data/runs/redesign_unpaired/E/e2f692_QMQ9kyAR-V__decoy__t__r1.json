@@ -1,0 +1,621 @@
+{
+ "agent": "E",
+ "task_id": "e2f692_QMQ9kyAR-V__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "8f7885",
+  "patience": 35,
+  "speed": 0.025,
+  "hasty": 0.12,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   240.0,
+   160.0
+  ],
+  [
+   470.0,
+   257.0
+  ],
+  [
+   560.0,
+   256.0
+  ],
+  [
+   600.0,
+   256.0
+  ],
+  [
+   700.0,
+   256.0
+  ],
+  [
+   800.0,
+   255.0
+  ],
+  [
+   880.0,
+   256.0
+  ],
+  [
+   1000.0,
+   255.0
+  ],
+  [
+   1090.0,
+   256.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   380.0,
+   640.0
+  ],
+  [
+   620.0,
+   700.0
+  ],
+  [
+   700.0,
+   640.0
+  ],
+  [
+   700.0,
+   790.0
+  ],
+  [
+   300.0,
+   830.0
+  ],
+  [
+   240.0,
+   760.0
+  ],
+  [
+   235.0,
+   700.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   200.0,
+   590.0
+  ],
+  [
+   200.0,
+   530.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   700.0,
+   480.0
+  ],
+  [
+   1050.0,
+   450.0
+  ],
+  [
+   1150.0,
+   700.0
+  ],
+  [
+   1120.0,
+   830.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   200.0,
+   830.0
+  ],
+  [
+   190.0,
+   843.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:59:04+00:00",
+ "seconds": 84.2,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   413.0,
+   347.5
+  ],
+  [
+   252.9,
+   188.8
+  ],
+  [
+   448.5,
+   213.2
+  ],
+  [
+   564.3,
+   240.7
+  ],
+  [
+   603.3,
+   253.3
+  ],
+  [
+   697.6,
+   255.1
+  ],
+  [
+   784.6,
+   256.4
+  ],
+  [
+   862.4,
+   251.9
+  ],
+  [
+   999.2,
+   249.2
+  ],
+  [
+   1085.3,
+   274.8
+  ],
+  [
+   615.6,
+   549.6
+  ],
+  [
+   422.3,
+   536.8
+  ],
+  [
+   385.8,
+   640.7
+  ],
+  [
+   620.8,
+   703.5
+  ],
+  [
+   714.7,
+   648.8
+  ],
+  [
+   706.6,
+   797.0
+  ],
+  [
+   269.1,
+   811.3
+  ],
+  [
+   235.3,
+   765.9
+  ],
+  [
+   220.4,
+   697.8
+  ],
+  [
+   202.9,
+   636.5
+  ],
+  [
+   200.6,
+   587.6
+  ],
+  [
+   202.0,
+   529.3
+  ],
+  [
+   187.6,
+   466.6
+  ],
+  [
+   653.6,
+   471.1
+  ],
+  [
+   1053.1,
+   476.4
+  ],
+  [
+   1117.8,
+   709.9
+  ],
+  [
+   1132.8,
+   824.4
+  ],
+  [
+   1023.1,
+   585.3
+  ],
+  [
+   237.2,
+   893.7
+  ],
+  [
+   186.4,
+   845.7
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  186,
+  845
+ ],
+ "steps": [
+  {
+   "observation": "Centre shows blurred paragraph text about a holiday place; no clear target yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2544,
+   "out_tok": 61
+  },
+  {
+   "observation": "Welcome block at top-left, text unreadable beyond circle; target Countryside not seen yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 413.0,
+   "fy": 347.5,
+   "in_tok": 2594,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-left shows a beach image and an orange-outlined nav bar with Accommodation label; Countryside not visible yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 257,
+   "belief_present": 60,
+   "fx": 252.9,
+   "fy": 188.8,
+   "in_tok": 2636,
+   "out_tok": 74
+  },
+  {
+   "observation": "Nav bar partly visible; Countryside label not yet seen, likely in nav row near Eating Out.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 256,
+   "belief_present": 60,
+   "fx": 448.5,
+   "fy": 213.2,
+   "in_tok": 2686,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar shows Exploring and Eating Out; Countryside label not yet seen, check beyond Exploring.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 256,
+   "belief_present": 60,
+   "fx": 564.3,
+   "fy": 240.7,
+   "in_tok": 2730,
+   "out_tok": 72
+  },
+  {
+   "observation": "Nav bar shows Exploring South; Countryside not yet seen, check right of Exploring.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 256,
+   "belief_present": 60,
+   "fx": 603.3,
+   "fy": 253.3,
+   "in_tok": 2778,
+   "out_tok": 65
+  },
+  {
+   "observation": "Nav bar shows Exploring South East Cornwall; Countryside not yet visible, check further right.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 255,
+   "belief_present": 55,
+   "fx": 697.6,
+   "fy": 255.1,
+   "in_tok": 2819,
+   "out_tok": 72
+  },
+  {
+   "observation": "Nav bar continues right beyond South East Cornwall; next label partly visible at edge, check further right.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 256,
+   "belief_present": 55,
+   "fx": 784.6,
+   "fy": 256.4,
+   "in_tok": 2862,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current nav shows What's On; Countryside not seen yet, nav bar continues to the right edge.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 255,
+   "belief_present": 60,
+   "fx": 862.4,
+   "fy": 251.9,
+   "in_tok": 2905,
+   "out_tok": 67
+  },
+  {
+   "observation": "Nav bar shows WEBCAMS at current gaze; Countryside not seen; check the right end of nav.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 256,
+   "belief_present": 55,
+   "fx": 999.2,
+   "fy": 249.2,
+   "in_tok": 2947,
+   "out_tok": 76
+  },
+  {
+   "observation": "Nav bar right end shows PLANNING YOU; Countryside not seen yet, likely in unseen region below or left.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 1085.3,
+   "fy": 274.8,
+   "in_tok": 2994,
+   "out_tok": 73
+  },
+  {
+   "observation": "Centre shows blurred body text and a green icon; Countryside not seen in nav row yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 615.6,
+   "fy": 549.6,
+   "in_tok": 3043,
+   "out_tok": 64
+  },
+  {
+   "observation": "Nav row checked left to right; Countryside not seen. Lower-left text and icons remain unchecked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 422.3,
+   "fy": 536.8,
+   "in_tok": 3083,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower-left panel shows Late availability box and green icon; Countryside label not visible yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 385.8,
+   "fy": 640.7,
+   "in_tok": 3127,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-right green box shows Green Award text; no Countryside label seen yet, check remaining panel text.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 620.8,
+   "fy": 703.5,
+   "in_tok": 3167,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on Green Acorn box; Countryside label not seen; remaining unchecked areas lower page.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 790,
+   "belief_present": 45,
+   "fx": 714.7,
+   "fy": 648.8,
+   "in_tok": 3211,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-right area around More details link; Countryside label not seen, unchecked regions remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 830,
+   "belief_present": 40,
+   "fx": 706.6,
+   "fy": 797.0,
+   "in_tok": 3257,
+   "out_tok": 63
+  },
+  {
+   "observation": "Lower-left sidebar shows partial labels like SECTA and PAGES; Countryside not seen yet, check sidebar above.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 760,
+   "belief_present": 45,
+   "fx": 269.1,
+   "fy": 811.3,
+   "in_tok": 3296,
+   "out_tok": 77
+  },
+  {
+   "observation": "Left sidebar labels visible but unreadable; Countryside likely among sidebar items above, unchecked.",
+   "decision": "fixate",
+   "x": 235,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 235.3,
+   "fy": 765.9,
+   "in_tok": 3349,
+   "out_tok": 69
+  },
+  {
+   "observation": "Left sidebar labels blurred; Countryside likely among items above Cornwall Map, unchecked area near Suppliers.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 220.4,
+   "fy": 697.8,
+   "in_tok": 3394,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current gaze on left sidebar; labels above Cornwall Map like Local Attractions still blurred, Countryside not seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 590,
+   "belief_present": 60,
+   "fx": 202.9,
+   "fy": 636.5,
+   "in_tok": 3445,
+   "out_tok": 78
+  },
+  {
+   "observation": "Sidebar items above Local Attractions still unread; Countryside not yet seen in left menu.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 530,
+   "belief_present": 60,
+   "fx": 200.6,
+   "fy": 587.6,
+   "in_tok": 3499,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sidebar items above Local Attractions still unread; Countryside not seen. Check upper sidebar items near Late Availability.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 202.0,
+   "fy": 529.3,
+   "in_tok": 3540,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sidebar labels around gaze are readable: Self Catering, Hotels, Caravans, Late Availability; Countryside not among them yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 187.6,
+   "fy": 466.6,
+   "in_tok": 3591,
+   "out_tok": 81
+  },
+  {
+   "observation": "Sidebar top items checked; Countryside not seen; right-hand photo and bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 653.6,
+   "fy": 471.1,
+   "in_tok": 3648,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right photo shows walkers in red circle; Countryside label not visible there, bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 700,
+   "belief_present": 30,
+   "fx": 1053.1,
+   "fy": 476.4,
+   "in_tok": 3694,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower-right photo area in gaze circle shows scenery; no Countryside label seen; bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 1120,
+   "y": 830,
+   "belief_present": 40,
+   "fx": 1117.8,
+   "fy": 709.9,
+   "in_tok": 3739,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows horses and grass in lower-right photo; no Countryside label visible; left bottom sidebar unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1132.8,
+   "fy": 824.4,
+   "in_tok": 3789,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze on stone bridge photo; no Countryside label seen; sidebar bottom and left unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 830,
+   "belief_present": 45,
+   "fx": 1023.1,
+   "fy": 585.3,
+   "in_tok": 3842,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom-left sidebar; lower items SECTA and ACCOMMODATION unread; Countryside not yet seen there.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 843,
+   "belief_present": 40,
+   "fx": 237.2,
+   "fy": 893.7,
+   "in_tok": 3889,
+   "out_tok": 80
+  },
+  {
+   "observation": "Bottom-left sidebar checked; Countryside not seen; top nav and photos checked, no label found.",
+   "decision": "absent",
+   "x": 186,
+   "y": 845,
+   "belief_present": 12,
+   "fx": 186.4,
+   "fy": 845.7,
+   "in_tok": 3945,
+   "out_tok": 67
+  }
+ ]
+}

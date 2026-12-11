@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "533099_WiEq7b162o",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:13:00+00:00",
+ "seconds": 3.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   120.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  120,
+  50
+ ],
+ "steps": [
+  {
+   "observation": "Center region blank white; blurred blue header at top, dark texture at bottom.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1268,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blue header bar at top with sharp region showing status icons, no printer options title here",
+   "decision": "fixate",
+   "x": 120,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1316,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows Printer Options header text in sharp view, matching target icon and title.",
+   "decision": "found",
+   "x": 120,
+   "y": 50,
+   "belief_present": 92,
+   "fx": 120.0,
+   "fy": 60.0,
+   "in_tok": 1351,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   1000.0,
+   200.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:18:29+00:00",
+ "seconds": 13.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   286.8,
+   223.7
+  ],
+  [
+   197.3,
+   301.6
+  ],
+  [
+   969.1,
+   159.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  969,
+  159
+ ],
+ "steps": [
+  {
+   "observation": "Central sharp region shows a person sitting with legs, not text; target is text banner.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 30,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2683,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp area shows 'movies a' text, not Amazon Original Good Omens banner; peripheral text-like rows nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 286.8,
+   "fy": 223.7,
+   "in_tok": 2732,
+   "out_tok": 77
+  },
+  {
+   "observation": "Sharp area shows 'Watch movies' text and subtitle; not the Good Omens banner.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 197.3,
+   "fy": 301.6,
+   "in_tok": 2785,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp area shows AMAZON Good On... banner, matching target text at top right.",
+   "decision": "found",
+   "x": 969,
+   "y": 159,
+   "belief_present": 92,
+   "fx": 969.1,
+   "fy": 159.4,
+   "in_tok": 2827,
+   "out_tok": 59
+  }
+ ]
+}

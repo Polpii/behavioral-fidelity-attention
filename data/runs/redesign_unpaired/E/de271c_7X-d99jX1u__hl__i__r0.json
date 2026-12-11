@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "de271c_7X-d99jX1u__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d325c0",
+  "patience": 20,
+  "speed": 0.143,
+  "hasty": 0.028,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   250.0,
+   620.0
+  ],
+  [
+   276.0,
+   633.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:52+00:00",
+ "seconds": 4.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   247.0,
+   656.9
+  ],
+  [
+   284.5,
+   628.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  277,
+  633
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral blobs; a green-ish patch lower right might be a button; checking it.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 620,
+   "belief_present": 30,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 65
+  },
+  {
+   "observation": "Green play button sits lower right, near my gaze; it matches target text.",
+   "decision": "fixate",
+   "x": 276,
+   "y": 633,
+   "belief_present": 70,
+   "fx": 247.0,
+   "fy": 656.9,
+   "in_tok": 1394,
+   "out_tok": 61
+  },
+  {
+   "observation": "Green play button sits under my gaze at lower right, matching target text.",
+   "decision": "found",
+   "x": 277,
+   "y": 633,
+   "belief_present": 95,
+   "fx": 284.5,
+   "fy": 628.2,
+   "in_tok": 1426,
+   "out_tok": 53
+  }
+ ]
+}

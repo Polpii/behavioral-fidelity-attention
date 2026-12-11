@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "e2f692_QMQ9kyAR-V",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:27+00:00",
+ "seconds": 12.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   1040.0,
+   560.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1040,
+  560
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with text; no bridge image visible near center; right photos and left thumbnail are candidates.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2521,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows stone bridge with arch over river, matching target; it is the image in red circle.",
+   "decision": "found",
+   "x": 1040,
+   "y": 560,
+   "belief_present": 95,
+   "fx": 1040.0,
+   "fy": 560.0,
+   "in_tok": 2578,
+   "out_tok": 64
+  }
+ ]
+}

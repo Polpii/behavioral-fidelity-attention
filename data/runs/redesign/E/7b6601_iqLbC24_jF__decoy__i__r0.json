@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "7b6601_iqLbC24_jF__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d3f231",
+  "patience": 21,
+  "speed": 0.078,
+  "hasty": 0.312,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   700.0,
+   720.0
+  ],
+  [
+   690.0,
+   740.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1150.0,
+   160.0
+  ],
+  [
+   1150.0,
+   167.0
+  ],
+  [
+   1000.0,
+   168.0
+  ],
+  [
+   900.0,
+   166.0
+  ],
+  [
+   700.0,
+   167.0
+  ],
+  [
+   725.0,
+   168.0
+  ],
+  [
+   745.0,
+   168.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:18:35+00:00",
+ "seconds": 39.1,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   974.1,
+   289.0
+  ],
+  [
+   667.3,
+   659.3
+  ],
+  [
+   672.2,
+   749.5
+  ],
+  [
+   987.2,
+   607.3
+  ],
+  [
+   1080.6,
+   134.3
+  ],
+  [
+   1149.7,
+   171.5
+  ],
+  [
+   990.9,
+   166.7
+  ],
+  [
+   915.0,
+   165.7
+  ],
+  [
+   678.3,
+   185.6
+  ],
+  [
+   725.7,
+   170.5
+  ],
+  [
+   745.0,
+   166.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  744,
+  168
+ ],
+ "steps": [
+  {
+   "observation": "Sharp circle shows blurry grey button with dark marks, not matching target text.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2659,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp area shows plain grey panel, no matching text; periphery has white banner shapes and orange blob lower-middle.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 720,
+   "belief_present": 40,
+   "fx": 974.1,
+   "fy": 289.0,
+   "in_tok": 2708,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp text here reads 'inspired by mixing', not target; orange blob below may be a button.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 740,
+   "belief_present": 35,
+   "fx": 667.3,
+   "fy": 659.3,
+   "in_tok": 2758,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fixation shows orange button with no matching text; target 'THE COLLECTION' not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 672.2,
+   "fy": 749.5,
+   "in_tok": 2799,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp area shows body text fragments; no THE COLLECTION label; periphery has white banner shapes at top.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 987.2,
+   "fy": 607.3,
+   "in_tok": 2843,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp circle shows CONTACT nav item; target not matching here, nav bar left items blurred",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 167,
+   "belief_present": 45,
+   "fx": 1080.6,
+   "fy": 134.3,
+   "in_tok": 2891,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows nav bar with VIEW CART and CONTACT; no THE COLLECTION label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 168,
+   "belief_present": 45,
+   "fx": 1149.7,
+   "fy": 171.5,
+   "in_tok": 2934,
+   "out_tok": 73
+  },
+  {
+   "observation": "Nav bar shows NEWS, CONTACT, VIEW CART; left items blurred. Target not yet seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 166,
+   "belief_present": 60,
+   "fx": 990.9,
+   "fy": 166.7,
+   "in_tok": 2982,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current nav shows THE STORY, NEWS, CONTACT, VIEW CART; left nav items still blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 167,
+   "belief_present": 55,
+   "fx": 915.0,
+   "fy": 165.7,
+   "in_tok": 3031,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze at HOME/THE COLLECTION nav area; THE COLLECTION label is blurred nearby, needs closer look.",
+   "decision": "fixate",
+   "x": 725,
+   "y": 168,
+   "belief_present": 60,
+   "fx": 678.3,
+   "fy": 185.6,
+   "in_tok": 3080,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze sits on nav bar between HOME and THE COLLECTION; the target label appears to be right there, cursor in red circle is near it.",
+   "decision": "fixate",
+   "x": 745,
+   "y": 168,
+   "belief_present": 70,
+   "fx": 725.7,
+   "fy": 170.5,
+   "in_tok": 3135,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze sits on nav bar; THE COLLECTION label appears just right of HOME, blurred nearby.",
+   "decision": "found",
+   "x": 744,
+   "y": 168,
+   "belief_present": 85,
+   "fx": 745.0,
+   "fy": 166.9,
+   "in_tok": 3192,
+   "out_tok": 75
+  }
+ ]
+}

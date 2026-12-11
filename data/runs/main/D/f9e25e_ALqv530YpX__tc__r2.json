@@ -1,0 +1,164 @@
+{
+ "agent": "D",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:39:33+00:00",
+ "seconds": 14.9,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   265.0,
+   200.0
+  ],
+  [
+   330.0,
+   420.0
+  ],
+  [
+   420.0,
+   385.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   450.0,
+   600.0
+  ],
+  [
+   470.0,
+   120.0
+  ],
+  [
+   455.0,
+   185.0
+  ],
+  [
+   455.0,
+   225.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  430,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Center shows blurred dropdown area; colored bars top-left; no readable 80 % yet.",
+   "decision": "fixate",
+   "x": 265,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1290,
+   "out_tok": 65
+  },
+  {
+   "observation": "Checkboxes list Critical, Low, Normal, Full on right; no 80 % readable yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 265.0,
+   "fy": 200.0,
+   "in_tok": 1344,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows dropdown and plus button; no readable 80 % here yet.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 385,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 420.0,
+   "in_tok": 1386,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on Size 11 point dropdown; no 80 % visible yet. Unexplored areas remain elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 420.0,
+   "fy": 385.0,
+   "in_tok": 1421,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows bigger/pixel text; no 80 % visible yet; unexplored right and bottom areas remain.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 1472,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows Rate this app button; unexplored top-right area remains unchecked.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 450.0,
+   "fy": 600.0,
+   "in_tok": 1520,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows 10% dropdown; 20% partly visible below; no 80% seen yet.",
+   "decision": "fixate",
+   "x": 455,
+   "y": 185,
+   "belief_present": 60,
+   "fx": 470.0,
+   "fy": 120.0,
+   "in_tok": 1559,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows 20% dropdown; the 80% dropdown is visible just below, at right.",
+   "decision": "fixate",
+   "x": 455,
+   "y": 225,
+   "belief_present": 85,
+   "fx": 455.0,
+   "fy": 185.0,
+   "in_tok": 1602,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze is on 20% dropdown; 80% dropdown with plus sign is visible just below, sharp enough to confirm.",
+   "decision": "found",
+   "x": 430,
+   "y": 225,
+   "belief_present": 92,
+   "fx": 455.0,
+   "fy": 225.0,
+   "in_tok": 1644,
+   "out_tok": 74
+  }
+ ]
+}

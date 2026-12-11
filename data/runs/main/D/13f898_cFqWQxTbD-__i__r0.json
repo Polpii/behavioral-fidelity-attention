@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "13f898_cFqWQxTbD-",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:13:24+00:00",
+ "seconds": 4.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   130.0,
+   345.0
+  ],
+  [
+   100.0,
+   262.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  262
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral text on left near y=343 and y=381; target text is a date line, not yet confirmed.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 345,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1268,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows dates Feb 3, 4, 5 nearby; Feb 2 appears blurred above at top-left.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 262,
+   "belief_present": 60,
+   "fx": 130.0,
+   "fy": 345.0,
+   "in_tok": 1327,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows 'Thursday, February 2' clearly inside red circle, matching target text.",
+   "decision": "found",
+   "x": 100,
+   "y": 262,
+   "belief_present": 97,
+   "fx": 100.0,
+   "fy": 262.0,
+   "in_tok": 1377,
+   "out_tok": 64
+  }
+ ]
+}

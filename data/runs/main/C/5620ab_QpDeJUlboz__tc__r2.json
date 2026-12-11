@@ -1,0 +1,295 @@
+{
+ "agent": "C",
+ "task_id": "5620ab_QpDeJUlboz",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:54:37+00:00",
+ "seconds": 30.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   130.0
+  ],
+  [
+   200.0,
+   580.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   200.0,
+   650.0
+  ],
+  [
+   380.0,
+   430.0
+  ],
+  [
+   200.0,
+   280.0
+  ],
+  [
+   380.0,
+   60.0
+  ],
+  [
+   380.0,
+   280.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   200.0,
+   30.0
+  ],
+  [
+   200.0,
+   90.0
+  ],
+  [
+   60.0,
+   470.0
+  ],
+  [
+   60.0,
+   640.0
+  ],
+  [
+   330.0,
+   600.0
+  ],
+  [
+   330.0,
+   660.0
+  ],
+  [
+   100.0,
+   30.0
+  ],
+  [
+   40.0,
+   60.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  40,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings list with toggles; current gaze on WiFi text, no clear color picker seen yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1219,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blurred settings list; no color picker visible yet, lower items unchecked",
+   "decision": "fixate",
+   "x": 200,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 130.0,
+   "in_tok": 1275,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred list rows; lower items near gaze unclear; no color picker seen yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 580.0,
+   "in_tok": 1309,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred settings list; no color picker visible in peripheral rows yet; unchecked lower and upper items remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 650,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 1346,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on bottom row with red plus icon; no color picker visible yet, top rows checked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 650.0,
+   "in_tok": 1393,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red plus icon region at right; row Accounts blurred, no color picker seen yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 380.0,
+   "fy": 430.0,
+   "in_tok": 1435,
+   "out_tok": 61
+  },
+  {
+   "observation": "Six fixations checked list rows; no color picker visible; top status bar and rows unexplored.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 280.0,
+   "in_tok": 1472,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on top-right plus icon; the top bar and rows around the teal toggle remain unchecked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 380.0,
+   "fy": 60.0,
+   "in_tok": 1512,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on checked toggle; list rows blurred, no color picker seen; top status bar unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 280.0,
+   "in_tok": 1556,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top status bar and upper area unexplored; no color picker seen in checked rows yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 30,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 120.0,
+   "in_tok": 1600,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top status bar and header area still blurred; no color picker seen yet, gaze near top.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 30.0,
+   "in_tok": 1638,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at top center; header and status bar blurred, no color picker seen yet; lower-left rows unexplored",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 90.0,
+   "in_tok": 1676,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Hotspot/Enable rows; no color picker visible; lower-left and bottom area still unexplored",
+   "decision": "fixate",
+   "x": 60,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 470.0,
+   "in_tok": 1722,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom area with Version row and nav bar seen; no color picker visible in periphery yet; right side of Version row unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 640.0,
+   "in_tok": 1770,
+   "out_tok": 75
+  },
+  {
+   "observation": "Right side of Version row and lower-right area still unexplored; no color picker seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 600.0,
+   "in_tok": 1821,
+   "out_tok": 62
+  },
+  {
+   "observation": "Lower-right area and right side of Version row checked; no color picker seen. Top-left status bar unexplored partly.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 30,
+   "belief_present": 30,
+   "fx": 330.0,
+   "fy": 660.0,
+   "in_tok": 1859,
+   "out_tok": 71
+  },
+  {
+   "observation": "Most screen regions checked; top-left status bar area still blurred, no color picker seen.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 100.0,
+   "fy": 30.0,
+   "in_tok": 1906,
+   "out_tok": 62
+  },
+  {
+   "observation": "Most regions checked; top-left status bar and header area still blurred, no color picker seen.",
+   "decision": "absent",
+   "x": 40,
+   "y": 60,
+   "belief_present": 8,
+   "fx": 40.0,
+   "fy": 60.0,
+   "in_tok": 1944,
+   "out_tok": 66
+  }
+ ]
+}

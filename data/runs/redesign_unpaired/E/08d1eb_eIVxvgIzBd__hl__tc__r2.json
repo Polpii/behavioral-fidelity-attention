@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "08d1eb_eIVxvgIzBd__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b840f",
+  "patience": 38,
+  "speed": 0.539,
+  "hasty": 0.474,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   320.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1020.0,
+   320.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:08:36+00:00",
+ "seconds": 11.2,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   313.6,
+   344.4
+  ],
+  [
+   594.1,
+   419.5
+  ],
+  [
+   986.1,
+   195.6
+  ],
+  [
+   1018.6,
+   325.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1018,
+  320
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue and grey horizontal bands; center shows grey strip, no readable text yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1973,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows only chat bubbles; no readable disconnect label yet near gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 313.6,
+   "fy": 344.4,
+   "in_tok": 2027,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows chat bubbles; grey strip below blue bubble, no readable disconnect label yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 594.1,
+   "fy": 419.5,
+   "in_tok": 2065,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on stranger avatar; chat bubbles blurred; no disconnect label seen yet.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 986.1,
+   "fy": 195.6,
+   "in_tok": 2109,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange-highlighted Disconnect button sits right under my gaze, readable now.",
+   "decision": "found",
+   "x": 1018,
+   "y": 320,
+   "belief_present": 95,
+   "fx": 1018.6,
+   "fy": 325.2,
+   "in_tok": 2153,
+   "out_tok": 60
+  }
+ ]
+}

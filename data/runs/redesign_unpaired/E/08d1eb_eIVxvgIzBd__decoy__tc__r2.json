@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "08d1eb_eIVxvgIzBd__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b022c1",
+  "patience": 36,
+  "speed": 0.119,
+  "hasty": 0.137,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   330.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   900.0,
+   320.0
+  ],
+  [
+   1010.0,
+   318.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:08:46+00:00",
+ "seconds": 11.0,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   326.7,
+   353.4
+  ],
+  [
+   690.9,
+   343.1
+  ],
+  [
+   902.9,
+   321.7
+  ],
+  [
+   1007.4,
+   318.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1007,
+  318
+ ],
+ "steps": [
+  {
+   "observation": "Central grey stripe is sharp but reads as blank grey, no text visible",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1973,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current fixation shows a blue message bubble; grey stripes peripheral, need to check grey bubbles elsewhere.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 326.7,
+   "fy": 353.4,
+   "in_tok": 2020,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows blue bubble area; grey bubbles peripheral, no legible disconnect text yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 690.9,
+   "fy": 343.1,
+   "in_tok": 2070,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on grey stripe right side; text unreadable; other grey bubbles peripheral, unchecked.",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 318,
+   "belief_present": 55,
+   "fx": 902.9,
+   "fy": 321.7,
+   "in_tok": 2114,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near a Disconnect button, text appears sharp-ish; label reads Disconnect on grey.",
+   "decision": "found",
+   "x": 1007,
+   "y": 318,
+   "belief_present": 90,
+   "fx": 1007.4,
+   "fy": 318.2,
+   "in_tok": 2161,
+   "out_tok": 68
+  }
+ ]
+}

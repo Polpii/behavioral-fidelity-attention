@@ -1,0 +1,385 @@
+{
+ "agent": "C",
+ "task_id": "57879f_X-IWiPqTyu",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:31+00:00",
+ "seconds": 134.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   470.0,
+   590.0
+  ],
+  [
+   330.0,
+   200.0
+  ],
+  [
+   900.0,
+   40.0
+  ],
+  [
+   250.0,
+   40.0
+  ],
+  [
+   640.0,
+   30.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   900.0,
+   700.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   330.0,
+   870.0
+  ],
+  [
+   600.0,
+   860.0
+  ],
+  [
+   900.0,
+   860.0
+  ],
+  [
+   760.0,
+   870.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   75.0,
+   330.0
+  ],
+  [
+   75.0,
+   450.0
+  ],
+  [
+   75.0,
+   610.0
+  ],
+  [
+   75.0,
+   795.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  40,
+  795
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with red sidebars; sharp region shows text, no clear target yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 590,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2242,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp text around gaze; no 'Shop Secure Online' visible yet; check upper-left header area.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 470.0,
+   "fy": 590.0,
+   "in_tok": 2292,
+   "out_tok": 74
+  },
+  {
+   "observation": "Logo area sharp; no Shop Secure Online text here. Check right side of header.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 40,
+   "belief_present": 30,
+   "fx": 330.0,
+   "fy": 200.0,
+   "in_tok": 2337,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp header shows 'Build your Web site Online in Minutes', not target; check the top-left banner.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 40.0,
+   "in_tok": 2374,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top-left GoDaddy banner sharp now; no Shop Secure Online text visible, only email ad.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 30,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 40.0,
+   "in_tok": 2418,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current sharp area shows Web hosting header text; no Shop Secure Online visible; unexplored areas remain right and lower page.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 30.0,
+   "in_tok": 2463,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on empty grey right panel; no target visible; unexplored lower page remains.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 250.0,
+   "in_tok": 2516,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on grey right panel; unexplored lower page remains, target not yet seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 900.0,
+   "fy": 600.0,
+   "in_tok": 2554,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on grey right panel; lower page unexplored, target not seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 700.0,
+   "in_tok": 2592,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current sharp area shows bold body text; no Shop Secure Online here. Lower page unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 870,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 780.0,
+   "in_tok": 2628,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at lower page; bottom area still unexplored, possibly lower-right of the content column.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 870.0,
+   "in_tok": 2671,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at lower page; bottom-right content area still unexplored, possibly near red circle edge.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 860.0,
+   "in_tok": 2712,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on grey right panel bottom; no target visible; lower-right content unexplored.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 870,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 860.0,
+   "in_tok": 2754,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on grey right panel bottom; lower-right content area near x=700 unexplored; no target seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 760.0,
+   "fy": 870.0,
+   "in_tok": 2793,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on grey right panel; target text not seen; lower page right content unexplored",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 780.0,
+   "in_tok": 2840,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right grey panel mostly checked; upper-left content and bottom text explored; unexplored areas remain in middle-right region near header.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 2877,
+   "out_tok": 77
+  },
+  {
+   "observation": "Right grey panel mostly checked; target not seen; remaining unexplored areas near header and mid-left.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2930,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on empty grey right panel; target not seen; mid-left and header-middle areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 150.0,
+   "in_tok": 2975,
+   "out_tok": 68
+  },
+  {
+   "observation": "Target is small black-background white bold text; not visible in periphery. Mid-left and header areas unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 3019,
+   "out_tok": 68
+  },
+  {
+   "observation": "Mid-left sidebar area blurred; dark black menu bar at left may hold target text; unchecked.",
+   "decision": "fixate",
+   "x": 75,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 300.0,
+   "in_tok": 3063,
+   "out_tok": 68
+  },
+  {
+   "observation": "Black menu bar at left was just checked; remaining unexplored areas are mid-left sidebar lower down and header middle.",
+   "decision": "fixate",
+   "x": 75,
+   "y": 450,
+   "belief_present": 35,
+   "fx": 75.0,
+   "fy": 330.0,
+   "in_tok": 3107,
+   "out_tok": 73
+  },
+  {
+   "observation": "Black menu bar at left checked; lower sidebar and dark bottom-left bar remain unclear.",
+   "decision": "fixate",
+   "x": 75,
+   "y": 610,
+   "belief_present": 35,
+   "fx": 75.0,
+   "fy": 450.0,
+   "in_tok": 3156,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on sidebar; dark black bar near bottom-left unchecked, could hold white bold target text.",
+   "decision": "fixate",
+   "x": 75,
+   "y": 795,
+   "belief_present": 45,
+   "fx": 75.0,
+   "fy": 610.0,
+   "in_tok": 3199,
+   "out_tok": 196
+  },
+  {
+   "observation": "Gaze near sidebar; black bar with white bold text 'Shop Secure Online' appears at left around y=795, near current gaze point but not yet sharply confirmed.",
+   "decision": "found",
+   "x": 40,
+   "y": 795,
+   "belief_present": 80,
+   "fx": 75.0,
+   "fy": 795.0,
+   "in_tok": 3244,
+   "out_tok": 93
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "0bdd56_b1aPacorot",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:52:38+00:00",
+ "seconds": 4.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   210.0,
+   228.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  210,
+  228
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list items; Measurements label visible above Nursing, near upper-left area.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 228,
+   "belief_present": 80,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1142,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Measurements row; label is sharp and matches target text.",
+   "decision": "found",
+   "x": 210,
+   "y": 228,
+   "belief_present": 95,
+   "fx": 210.0,
+   "fy": 228.0,
+   "in_tok": 1142,
+   "out_tok": 54
+  }
+ ]
+}

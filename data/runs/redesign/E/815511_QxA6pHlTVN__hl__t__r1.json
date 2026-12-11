@@ -1,0 +1,298 @@
+{
+ "agent": "E",
+ "task_id": "815511_QxA6pHlTVN__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "aa5b0c",
+  "patience": 34,
+  "speed": 0.148,
+  "hasty": 0.044,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   470.0,
+   360.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   350.0,
+   160.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   230.0,
+   160.0
+  ],
+  [
+   110.0,
+   330.0
+  ],
+  [
+   230.0,
+   380.0
+  ],
+  [
+   335.0,
+   362.0
+  ],
+  [
+   240.0,
+   376.0
+  ],
+  [
+   470.0,
+   540.0
+  ],
+  [
+   352.0,
+   571.0
+  ],
+  [
+   100.0,
+   570.0
+  ],
+  [
+   60.0,
+   476.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:41+00:00",
+ "seconds": 28.9,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   490.0,
+   342.5
+  ],
+  [
+   303.2,
+   249.9
+  ],
+  [
+   358.7,
+   171.4
+  ],
+  [
+   621.1,
+   157.3
+  ],
+  [
+   268.6,
+   165.3
+  ],
+  [
+   108.0,
+   355.8
+  ],
+  [
+   240.7,
+   377.0
+  ],
+  [
+   334.5,
+   376.6
+  ],
+  [
+   251.0,
+   394.8
+  ],
+  [
+   419.8,
+   558.2
+  ],
+  [
+   347.8,
+   571.2
+  ],
+  [
+   97.9,
+   532.7
+  ],
+  [
+   63.5,
+   477.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  70,
+  475
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a faint label near left-centre box, nothing legible yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 360,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1953,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current fixation reads a book card 'The Machinery of the Universe'; not the target. Need to check other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 490.0,
+   "fy": 342.5,
+   "in_tok": 2003,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows blurred red and green panels; no legible Studies label here yet.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 303.2,
+   "fy": 249.9,
+   "in_tok": 2049,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current fixation reads Sketches card, not Studies; other cards are blurred, need checking.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 358.7,
+   "fy": 171.4,
+   "in_tok": 2086,
+   "out_tok": 64
+  },
+  {
+   "observation": "Drafts card sharp at gaze; not Studies. Remaining unchecked: left-side and bottom-left panels.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 621.1,
+   "fy": 157.3,
+   "in_tok": 2126,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Quick Notes card; no Studies label seen; left-side and bottom-left panels remain unchecked.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 268.6,
+   "fy": 165.3,
+   "in_tok": 2175,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze reads Principia card; not Studies. Bottom-left and right panels unchecked.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 380,
+   "belief_present": 55,
+   "fx": 108.0,
+   "fy": 355.8,
+   "in_tok": 2224,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blue card at centre-bottom shows partial label beginning with 'S'; needs a close look.",
+   "decision": "fixate",
+   "x": 335,
+   "y": 362,
+   "belief_present": 55,
+   "fx": 240.7,
+   "fy": 377.0,
+   "in_tok": 2266,
+   "out_tok": 213
+  },
+  {
+   "observation": "Current gaze reads Space, Time and Gravitation card; not Studies. Bottom-left and right areas unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 376,
+   "belief_present": 40,
+   "fx": 334.5,
+   "fy": 376.6,
+   "in_tok": 2307,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Algebra of Logic card; label is not Studies; bottom-left and right areas still unchecked.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 251.0,
+   "fy": 394.8,
+   "in_tok": 2357,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom card at centre shows partial label, likely 'Research'; not yet read as Studies.",
+   "decision": "fixate",
+   "x": 352,
+   "y": 571,
+   "belief_present": 35,
+   "fx": 419.8,
+   "fy": 558.2,
+   "in_tok": 2404,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Research card; label reads Research, not Studies. Left and bottom-left unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 570,
+   "belief_present": 40,
+   "fx": 347.8,
+   "fy": 571.2,
+   "in_tok": 2445,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange-outlined label above Homeworks card looks like 'Studies'; confirming up close.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 476,
+   "belief_present": 85,
+   "fx": 97.9,
+   "fy": 532.7,
+   "in_tok": 2488,
+   "out_tok": 266
+  },
+  {
+   "observation": "Gaze near orange-outlined label at left; Studies label appears at (70,475), needs confirmation.",
+   "decision": "found",
+   "x": 70,
+   "y": 475,
+   "belief_present": 92,
+   "fx": 63.5,
+   "fy": 477.1,
+   "in_tok": 2529,
+   "out_tok": 66
+  }
+ ]
+}

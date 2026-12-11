@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "69a953_M5V-x-pAk8",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:53+00:00",
+ "seconds": 7.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   110.0,
+   110.0
+  ],
+  [
+   200.0,
+   260.0
+  ],
+  [
+   180.0,
+   72.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  180,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Blurred ringtone list dialog; sharp text shows Argon, Barium, not target title yet",
+   "decision": "fixate",
+   "x": 110,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1141,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dialog titled Choose Ringtone visible at top; options blurred below, need to check list items.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 85,
+   "fx": 110.0,
+   "fy": 110.0,
+   "in_tok": 1141,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dialog title 'Choose Ringtone' is blurred at top; list items visible but title unclear",
+   "decision": "fixate",
+   "x": 180,
+   "y": 72,
+   "belief_present": 70,
+   "fx": 200.0,
+   "fy": 260.0,
+   "in_tok": 1141,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on dialog title 'Choose Ringtone' which is clearly visible at top of dialog.",
+   "decision": "found",
+   "x": 180,
+   "y": 72,
+   "belief_present": 97,
+   "fx": 180.0,
+   "fy": 72.0,
+   "in_tok": 1141,
+   "out_tok": 71
+  }
+ ]
+}

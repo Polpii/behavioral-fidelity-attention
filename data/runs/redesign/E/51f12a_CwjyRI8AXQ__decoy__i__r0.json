@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "51f12a_CwjyRI8AXQ__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d3f231",
+  "patience": 21,
+  "speed": 0.078,
+  "hasty": 0.312,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   560.0
+  ],
+  [
+   180.0,
+   560.0
+  ],
+  [
+   340.0,
+   420.0
+  ],
+  [
+   360.0,
+   250.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   200.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:59+00:00",
+ "seconds": 10.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   264.6,
+   589.1
+  ],
+  [
+   185.6,
+   568.1
+  ],
+  [
+   334.3,
+   438.4
+  ],
+  [
+   357.0,
+   266.1
+  ],
+  [
+   161.9,
+   93.0
+  ],
+  [
+   197.9,
+   186.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  197,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows gray textured bands and orange blob; no clear VIEW button visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near a Fill and Sky button; orange blob nearby, no clear VIEW text yet",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 264.6,
+   "fy": 589.1,
+   "in_tok": 1398,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current fixation shows orange box and red cross, not VIEW; lower-right has Fill button text.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 185.6,
+   "fy": 568.1,
+   "in_tok": 1441,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation shows dark panel, no VIEW button; right edge has green blob near bottom.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 334.3,
+   "fy": 438.4,
+   "in_tok": 1483,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows dark panel; no VIEW button visible in sharp region; upper area unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 357.0,
+   "fy": 266.1,
+   "in_tok": 1524,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current fixation shows Sign PDF Forms header and blurred form line; no VIEW button sharp here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 161.9,
+   "fy": 93.0,
+   "in_tok": 1568,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on gray band with VIEW button visible at center; text reads VIEW clearly.",
+   "decision": "found",
+   "x": 197,
+   "y": 176,
+   "belief_present": 95,
+   "fx": 197.9,
+   "fy": 186.5,
+   "in_tok": 1613,
+   "out_tok": 62
+  }
+ ]
+}

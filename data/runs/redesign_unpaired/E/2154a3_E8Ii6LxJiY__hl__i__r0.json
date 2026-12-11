@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4e7346",
+  "patience": 24,
+  "speed": 0.063,
+  "hasty": 0.025,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   900.0,
+   150.0
+  ],
+  [
+   330.0,
+   330.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   700.0,
+   170.0
+  ],
+  [
+   300.0,
+   175.0
+  ],
+  [
+   400.0,
+   170.0
+  ],
+  [
+   560.0,
+   170.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:46:40+00:00",
+ "seconds": 21.0,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   872.1,
+   183.7
+  ],
+  [
+   424.4,
+   336.7
+  ],
+  [
+   308.5,
+   207.5
+  ],
+  [
+   728.6,
+   124.6
+  ],
+  [
+   285.7,
+   216.7
+  ],
+  [
+   404.4,
+   155.7
+  ],
+  [
+   560.0,
+   170.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at centre; text lines nearby are unreadable target-like; peripheral layout shows no obvious blue Reviews button yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 150,
+   "belief_present": 30,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2341,
+   "out_tok": 79
+  },
+  {
+   "observation": "Target is a blue button labeled Reviews; current view shows Google search bar, not Reviews.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 872.1,
+   "fy": 183.7,
+   "in_tok": 2409,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows blue links and text; no Reviews button visible in sharp area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 424.4,
+   "fy": 336.7,
+   "in_tok": 2450,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blue nav bar with Dog, BBshop, Search BBspot; no clear Reviews button in sharp area yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 170,
+   "belief_present": 35,
+   "fx": 308.5,
+   "fy": 207.5,
+   "in_tok": 2485,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current view shows promotional banner; no Reviews button visible near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 728.6,
+   "fy": 124.6,
+   "in_tok": 2535,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blue nav bar with BBlog and BBshop; no Reviews button seen yet in sharp area.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 170,
+   "belief_present": 50,
+   "fx": 285.7,
+   "fy": 216.7,
+   "in_tok": 2569,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar shows BBlog, BBshop, Archives; no Reviews button seen yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 404.4,
+   "fy": 155.7,
+   "in_tok": 2613,
+   "out_tok": 66
+  },
+  {
+   "observation": "Reviews button is visible in the nav bar, currently under gaze at center.",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 560.0,
+   "fy": 170.3,
+   "in_tok": 2655,
+   "out_tok": 56
+  }
+ ]
+}

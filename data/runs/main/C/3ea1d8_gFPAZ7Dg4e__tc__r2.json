@@ -1,0 +1,160 @@
+{
+ "agent": "C",
+ "task_id": "3ea1d8_gFPAZ7Dg4e",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:54:00+00:00",
+ "seconds": 19.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   342.0,
+   386.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   300.0,
+   445.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   60.0,
+   386.0
+  ],
+  [
+   330.0,
+   520.0
+  ],
+  [
+   330.0,
+   560.0
+  ],
+  [
+   330.0,
+   560.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  330,
+  560
+ ],
+ "steps": [
+  {
+   "observation": "Blurred tabs row; center tab INFORMATION sharp, NEWEST likely at right tab near x=340,y=386",
+   "decision": "fixate",
+   "x": 342,
+   "y": 386,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1220,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on SUMMARY tab; sharp text reads SUMMARY, not NEWEST; list rows below blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 342.0,
+   "fy": 386.0,
+   "in_tok": 1284,
+   "out_tok": 76
+  },
+  {
+   "observation": "Green Track this anime button sharp; no NEWEST label here, list rows blurred above.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 445,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 640.0,
+   "in_tok": 1336,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows list row text; NEWEST not seen; tabs checked, none say NEWEST.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 445.0,
+   "in_tok": 1375,
+   "out_tok": 68
+  },
+  {
+   "observation": "Checked tabs, Track button, and list rows; no NEWEST label seen yet; left tab still blurred",
+   "decision": "fixate",
+   "x": 60,
+   "y": 386,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 1419,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on left tab EPISODE, sharp; NEWEST not here. Remaining unchecked: list rows lower and right side.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 386.0,
+   "in_tok": 1464,
+   "out_tok": 78
+  },
+  {
+   "observation": "Right column dates visible in red circle; no NEWEST label sharp yet; lower list rows unchecked",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 520.0,
+   "in_tok": 1518,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right column dates visible; no NEWEST label sharp yet; lower row unchecked",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 560.0,
+   "in_tok": 1562,
+   "out_tok": 62
+  },
+  {
+   "observation": "Lower list row and right column dates checked; no NEWEST label seen sharply yet.",
+   "decision": "absent",
+   "x": 330,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 330.0,
+   "fy": 560.0,
+   "in_tok": 1600,
+   "out_tok": 61
+  }
+ ]
+}

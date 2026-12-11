@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "ba9a37",
+  "patience": 30,
+  "speed": -0.147,
+  "hasty": 0.464,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   120.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:00:52+00:00",
+ "seconds": 3.9,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   185.4,
+   161.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  222,
+  184
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; dark clusters at top and left, nothing readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1963,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on a travel-themed card with a green label reading Travels, inside red circle.",
+   "decision": "found",
+   "x": 222,
+   "y": 184,
+   "belief_present": 95,
+   "fx": 185.4,
+   "fy": 161.7,
+   "in_tok": 2011,
+   "out_tok": 60
+  }
+ ]
+}

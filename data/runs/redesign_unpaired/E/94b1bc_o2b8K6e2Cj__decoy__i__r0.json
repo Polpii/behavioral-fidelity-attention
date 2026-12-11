@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "94b1bc_o2b8K6e2Cj__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3d437e",
+  "patience": 26,
+  "speed": -0.239,
+  "hasty": 0.062,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   210.0,
+   458.0
+  ],
+  [
+   182.0,
+   537.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:14+00:00",
+ "seconds": 6.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   223.4,
+   207.1
+  ],
+  [
+   182.1,
+   471.9
+  ],
+  [
+   192.4,
+   529.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  537
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on ad block with Download Vice City Zombie Mod; target text is purple-ish header, not seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1347,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze near Zombie Apocalypse ad; target-like purple header appears at lower white banner area, unreadable.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 458,
+   "belief_present": 55,
+   "fx": 223.4,
+   "fy": 207.1,
+   "in_tok": 1409,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on Play ad; the lower white banner shows blurred text resembling target, needs check.",
+   "decision": "fixate",
+   "x": 182,
+   "y": 537,
+   "belief_present": 70,
+   "fx": 182.1,
+   "fy": 471.9,
+   "in_tok": 1458,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on middle white banner which looks like target text; reads Cheats GTA VC Characters.",
+   "decision": "found",
+   "x": 200,
+   "y": 537,
+   "belief_present": 92,
+   "fx": 192.4,
+   "fy": 529.3,
+   "in_tok": 1500,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "da1d78_Cv6B91YBni",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:51:04+00:00",
+ "seconds": 6.3,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   330.0,
+   490.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  330,
+  490
+ ],
+ "steps": [
+  {
+   "observation": "Central mascot visible; blurred peripheral layout with email field and grey button below",
+   "decision": "fixate",
+   "x": 330,
+   "y": 490,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1389,
+   "out_tok": 64
+  },
+  {
+   "observation": "Grey Continue button visible at gaze point, text readable inside red circle",
+   "decision": "found",
+   "x": 330,
+   "y": 490,
+   "belief_present": 95,
+   "fx": 330.0,
+   "fy": 490.0,
+   "in_tok": 1437,
+   "out_tok": 60
+  }
+ ]
+}

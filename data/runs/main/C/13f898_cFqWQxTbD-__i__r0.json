@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "13f898_cFqWQxTbD-",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:07+00:00",
+ "seconds": 5.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   100.0,
+   262.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  262
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list of dates visible; February 3-6 rows, target text looks like a date row near February 2.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 262,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1247,
+   "out_tok": 67
+  },
+  {
+   "observation": "Red circle sits on Thursday, February 2 row; text appears to match target.",
+   "decision": "found",
+   "x": 100,
+   "y": 262,
+   "belief_present": 92,
+   "fx": 100.0,
+   "fy": 262.0,
+   "in_tok": 1303,
+   "out_tok": 57
+  }
+ ]
+}

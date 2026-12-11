@@ -1,0 +1,602 @@
+{
+ "agent": "E",
+ "task_id": "7b6601_iqLbC24_jF__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0ebc10",
+  "patience": 14,
+  "speed": -0.14,
+  "hasty": 0.311,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   735.0,
+   470.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1080.0,
+   700.0
+  ],
+  [
+   1150.0,
+   560.0
+  ],
+  [
+   1140.0,
+   300.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   1140.0,
+   620.0
+  ],
+  [
+   1110.0,
+   650.0
+  ],
+  [
+   1040.0,
+   650.0
+  ],
+  [
+   940.0,
+   650.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   760.0,
+   470.0
+  ],
+  [
+   680.0,
+   490.0
+  ],
+  [
+   640.0,
+   470.0
+  ],
+  [
+   600.0,
+   470.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   760.0,
+   420.0
+  ],
+  [
+   1040.0,
+   400.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1190.0,
+   300.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1140.0,
+   170.0
+  ],
+  [
+   1200.0,
+   168.0
+  ],
+  [
+   1240.0,
+   68.0
+  ],
+  [
+   640.0,
+   470.0
+  ],
+  [
+   470.0,
+   520.0
+  ],
+  [
+   250.0,
+   420.0
+  ],
+  [
+   1000.0,
+   700.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:07:54+00:00",
+ "seconds": 97.0,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   1012.0,
+   294.3
+  ],
+  [
+   733.8,
+   438.4
+  ],
+  [
+   1070.4,
+   355.1
+  ],
+  [
+   1020.9,
+   735.0
+  ],
+  [
+   1145.5,
+   546.5
+  ],
+  [
+   1118.0,
+   299.5
+  ],
+  [
+   1005.2,
+   417.3
+  ],
+  [
+   1143.7,
+   585.1
+  ],
+  [
+   1114.3,
+   653.9
+  ],
+  [
+   1037.2,
+   653.2
+  ],
+  [
+   948.3,
+   628.8
+  ],
+  [
+   1058.8,
+   265.3
+  ],
+  [
+   806.1,
+   480.2
+  ],
+  [
+   679.7,
+   496.7
+  ],
+  [
+   645.8,
+   468.8
+  ],
+  [
+   610.7,
+   467.7
+  ],
+  [
+   687.9,
+   408.5
+  ],
+  [
+   767.4,
+   416.3
+  ],
+  [
+   1047.1,
+   330.9
+  ],
+  [
+   1036.0,
+   608.2
+  ],
+  [
+   1282.1,
+   279.4
+  ],
+  [
+   1032.8,
+   174.2
+  ],
+  [
+   1150.6,
+   171.4
+  ],
+  [
+   1202.0,
+   164.3
+  ],
+  [
+   1235.2,
+   76.3
+  ],
+  [
+   692.6,
+   395.1
+  ],
+  [
+   447.7,
+   535.6
+  ],
+  [
+   234.3,
+   451.0
+  ],
+  [
+   1037.4,
+   677.4
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1037,
+  677
+ ],
+ "steps": [
+  {
+   "observation": "Sharp circle shows dark text on grey button, unclear if it says 'the collection'.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2653,
+   "out_tok": 64
+  },
+  {
+   "observation": "Previous fixation showed text on grey button; text looks like 'ABOUT' and 'AGO' blurred, need closer check",
+   "decision": "fixate",
+   "x": 735,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 1012.0,
+   "fy": 294.3,
+   "in_tok": 2706,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current sharp area shows dark glyph-like marks, not readable text; target not confirmed.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 733.8,
+   "fy": 438.4,
+   "in_tok": 2757,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows grey empty area; earlier text near left-center unreadable; need to check other regions.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 1070.4,
+   "fy": 355.1,
+   "in_tok": 2798,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current sharp area shows text 'hits 70s, 60s and 70s' on white, not target.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1020.9,
+   "fy": 735.0,
+   "in_tok": 2840,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current sharp area is empty grey; no readable 'the collection' text here yet.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1145.5,
+   "fy": 546.5,
+   "in_tok": 2882,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current sharp area is empty grey; the 'the collection' label not seen yet here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 1118.0,
+   "fy": 299.5,
+   "in_tok": 2919,
+   "out_tok": 62
+  },
+  {
+   "observation": "Grey empty area around gaze; no readable target yet; text near left-center unreadable, check the grey button region.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 1005.2,
+   "fy": 417.3,
+   "in_tok": 2957,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp area shows grey empty; text 'the collection is' visible just left of gaze on white band.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 1143.7,
+   "fy": 585.1,
+   "in_tok": 3003,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp area shows 'This collection is' text on white band; target label not clearly seen yet",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 1114.3,
+   "fy": 653.9,
+   "in_tok": 3046,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp area shows 'This collection is' text on white band; target label not clearly confirmed yet.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 1037.2,
+   "fy": 653.2,
+   "in_tok": 3086,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp area shows text 'with modern forms. This collection is' on white band, not a clear target button.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 948.3,
+   "fy": 628.8,
+   "in_tok": 3128,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on empty grey area; target label 'the collection' not clearly seen yet; check the grey button at left-center",
+   "decision": "fixate",
+   "x": 760,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 1058.8,
+   "fy": 265.3,
+   "in_tok": 3171,
+   "out_tok": 76
+  },
+  {
+   "observation": "Grey button at left-center shows dark text like 'ABOUT' and 'AGO', not clearly target; checking nearby button text",
+   "decision": "fixate",
+   "x": 680,
+   "y": 490,
+   "belief_present": 45,
+   "fx": 806.1,
+   "fy": 480.2,
+   "in_tok": 3218,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on grey button shows dark stylized text, unclear; 'the collection' not confirmed yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 679.7,
+   "fy": 496.7,
+   "in_tok": 3270,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on dark stylized grey button text, still unreadable; target label not confirmed yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 645.8,
+   "fy": 468.8,
+   "in_tok": 3315,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on grey button with dark stylized text, still unreadable; checking the blurred grey button region near the title.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 610.7,
+   "fy": 467.7,
+   "in_tok": 3356,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on grey button with dark stylized text, still unreadable; checking the button near the title.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 687.9,
+   "fy": 408.5,
+   "in_tok": 3402,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on grey button shows stylized dark text, still unreadable; the collection label not confirmed.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 767.4,
+   "fy": 416.3,
+   "in_tok": 3442,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on empty grey area; text on white band reads 'This collection is' but target label not confirmed.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1047.1,
+   "fy": 330.9,
+   "in_tok": 3486,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp area shows 'This collection is' on white band; target label still unconfirmed, grey button unreadable.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1036.0,
+   "fy": 608.2,
+   "in_tok": 3530,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on empty grey area; the grey button text still unreadable, target not confirmed.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 1282.1,
+   "fy": 279.4,
+   "in_tok": 3577,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on nav CONTACT button; grey area right of it unexamined, faint grey button at right edge.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 170,
+   "belief_present": 35,
+   "fx": 1032.8,
+   "fy": 174.2,
+   "in_tok": 3617,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on VIEW CART button; grey button at right edge unexamined, text unclear",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 168,
+   "belief_present": 40,
+   "fx": 1150.6,
+   "fy": 171.4,
+   "in_tok": 3663,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on VIEW CART; faint grey button at top-right corner unexamined, text unclear.",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 68,
+   "belief_present": 40,
+   "fx": 1202.0,
+   "fy": 164.3,
+   "in_tok": 3703,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at top-right corner; grey button text still unreadable, large grey button region left unexamined.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 1235.2,
+   "fy": 76.3,
+   "in_tok": 3747,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on grey button with dark stylized text still unreadable; large grey region left unexamined",
+   "decision": "fixate",
+   "x": 470,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 692.6,
+   "fy": 395.1,
+   "in_tok": 3789,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on grey stamp-like button left of title; text still unreadable, large left area unexamined.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 447.7,
+   "fy": 535.6,
+   "in_tok": 3829,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on left grey region; sharp area shows only blurred grey texture, no readable label.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 234.3,
+   "fy": 451.0,
+   "in_tok": 3871,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on white text band; no grey button with 'the collection' seen; large regions remain unexamined.",
+   "decision": "absent",
+   "x": 1037,
+   "y": 677,
+   "belief_present": 20,
+   "fx": 1037.4,
+   "fy": 677.4,
+   "in_tok": 3912,
+   "out_tok": 67
+  }
+ ]
+}

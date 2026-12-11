@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "a9793b_9TtatvQxSA",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1200.0,
+   420.0
+  ],
+  [
+   1260.0,
+   700.0
+  ],
+  [
+   1000.0,
+   760.0
+  ],
+  [
+   640.0,
+   760.0
+  ],
+  [
+   360.0,
+   760.0
+  ],
+  [
+   180.0,
+   760.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   357.0,
+   352.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:16:49+00:00",
+ "seconds": 31.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   436.4,
+   232.0
+  ],
+  [
+   1084.8,
+   216.7
+  ],
+  [
+   1211.2,
+   425.9
+  ],
+  [
+   1294.1,
+   685.7
+  ],
+  [
+   1022.0,
+   774.8
+  ],
+  [
+   620.2,
+   756.4
+  ],
+  [
+   381.0,
+   729.6
+  ],
+  [
+   149.1,
+   779.9
+  ],
+  [
+   429.5,
+   279.6
+  ],
+  [
+   355.7,
+   350.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  355,
+  352
+ ],
+ "steps": [
+  {
+   "observation": "Dark blurred banner in center; bottom row shows blurred shapes, no readable text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2642,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze shows 'LEVEL FITNESS' text in dark banner; no shop now visible yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 436.4,
+   "fy": 232.0,
+   "in_tok": 2696,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows a man's face in dark banner; no shop now text readable here.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 1084.8,
+   "fy": 216.7,
+   "in_tok": 2742,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on man's shirt in banner; no shop now text here. Bottom row buttons unexplored.",
+   "decision": "fixate",
+   "x": 1260,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 1211.2,
+   "fy": 425.9,
+   "in_tok": 2777,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on red pants product; no shop now text readable; bottom row unexplored",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 760,
+   "belief_present": 50,
+   "fx": 1294.1,
+   "fy": 685.7,
+   "in_tok": 2822,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on grey tank top product; no readable shop now text; check lower-left products next.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 760,
+   "belief_present": 55,
+   "fx": 1022.0,
+   "fy": 774.8,
+   "in_tok": 2860,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on dark tank top product; no readable shop now text; left products unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 760,
+   "belief_present": 45,
+   "fx": 620.2,
+   "fy": 756.4,
+   "in_tok": 2898,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze on black pants; left-most product region still unchecked, no shop now text seen.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 760,
+   "belief_present": 35,
+   "fx": 381.0,
+   "fy": 729.6,
+   "in_tok": 2935,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on green-logo tank top; no readable shop now button yet, banner text unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 149.1,
+   "fy": 779.9,
+   "in_tok": 2974,
+   "out_tok": 66
+  },
+  {
+   "observation": "Small dark button below 'LEVEL FITNESS' text at left, likely 'shop now'; needs close look.",
+   "decision": "fixate",
+   "x": 357,
+   "y": 352,
+   "belief_present": 70,
+   "fx": 429.5,
+   "fy": 279.6,
+   "in_tok": 3016,
+   "out_tok": 71
+  },
+  {
+   "observation": "Shop Now button is inside the red circle, legible and matches target text.",
+   "decision": "found",
+   "x": 355,
+   "y": 352,
+   "belief_present": 92,
+   "fx": 355.7,
+   "fy": 350.2,
+   "in_tok": 3063,
+   "out_tok": 54
+  }
+ ]
+}

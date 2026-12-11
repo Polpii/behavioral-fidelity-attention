@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "faa31c_EFVV86x7FZ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:18+00:00",
+ "seconds": 11.2,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   1040.0,
+   180.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  975,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a diagram of a capacitor with labels; left sidebar menu, no clear digit 5 yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1838,
+   "out_tok": 77
+  },
+  {
+   "observation": "Sharp view shows an input field containing the digit 5 near gaze.",
+   "decision": "found",
+   "x": 975,
+   "y": 176,
+   "belief_present": 80,
+   "fx": 1040.0,
+   "fy": 180.0,
+   "in_tok": 1904,
+   "out_tok": 294
+  }
+ ]
+}

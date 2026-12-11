@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:12+00:00",
+ "seconds": 7.9,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   430.0,
+   135.0
+  ],
+  [
+   430.0,
+   225.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  430,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with color swatches, checkboxes, dropdowns; no sharp 80 % label visible yet",
+   "decision": "fixate",
+   "x": 430,
+   "y": 135,
+   "belief_present": 60,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1263,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows 10% dropdown sharply; 80% label visible at right, near Normal row, not yet confirmed sharp",
+   "decision": "fixate",
+   "x": 430,
+   "y": 225,
+   "belief_present": 60,
+   "fx": 430.0,
+   "fy": 135.0,
+   "in_tok": 1323,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows 80% dropdown near Normal row, label appears under gaze, seems sharp now",
+   "decision": "found",
+   "x": 430,
+   "y": 225,
+   "belief_present": 92,
+   "fx": 430.0,
+   "fy": 225.0,
+   "in_tok": 1376,
+   "out_tok": 66
+  }
+ ]
+}

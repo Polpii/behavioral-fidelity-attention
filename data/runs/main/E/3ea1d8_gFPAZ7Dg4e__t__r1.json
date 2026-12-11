@@ -1,0 +1,507 @@
+{
+ "agent": "E",
+ "task_id": "3ea1d8_gFPAZ7Dg4e",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4e7346",
+  "patience": 24,
+  "speed": 0.063,
+  "hasty": 0.025,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   180.0
+  ],
+  [
+   206.0,
+   440.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   300.0,
+   480.0
+  ],
+  [
+   300.0,
+   320.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   100.0,
+   660.0
+  ],
+  [
+   60.0,
+   520.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   60.0,
+   130.0
+  ],
+  [
+   150.0,
+   45.0
+  ],
+  [
+   100.0,
+   390.0
+  ],
+  [
+   300.0,
+   440.0
+  ],
+  [
+   360.0,
+   600.0
+  ],
+  [
+   322.0,
+   707.0
+  ],
+  [
+   322.0,
+   706.0
+  ],
+  [
+   200.0,
+   705.0
+  ],
+  [
+   200.0,
+   250.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   340.0,
+   120.0
+  ],
+  [
+   350.0,
+   230.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   200.0,
+   540.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:30:05+00:00",
+ "seconds": 43.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   241.7,
+   183.2
+  ],
+  [
+   217.2,
+   422.8
+  ],
+  [
+   177.4,
+   588.1
+  ],
+  [
+   328.1,
+   483.9
+  ],
+  [
+   334.0,
+   314.6
+  ],
+  [
+   280.7,
+   114.8
+  ],
+  [
+   85.9,
+   704.2
+  ],
+  [
+   56.1,
+   525.4
+  ],
+  [
+   52.4,
+   287.7
+  ],
+  [
+   57.3,
+   123.3
+  ],
+  [
+   164.3,
+   63.8
+  ],
+  [
+   90.4,
+   417.4
+  ],
+  [
+   302.2,
+   430.5
+  ],
+  [
+   342.9,
+   611.2
+  ],
+  [
+   322.9,
+   706.6
+  ],
+  [
+   321.9,
+   705.8
+  ],
+  [
+   208.1,
+   712.0
+  ],
+  [
+   185.3,
+   156.3
+  ],
+  [
+   287.1,
+   222.0
+  ],
+  [
+   331.4,
+   105.0
+  ],
+  [
+   354.0,
+   220.8
+  ],
+  [
+   329.8,
+   293.8
+  ],
+  [
+   301.9,
+   330.4
+  ],
+  [
+   215.4,
+   529.8
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  215,
+  529
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows Kidou Kyoushuushitsu text and INFORMATION button; no NEWEST visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1319,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blue banner with School text; no NEWEST label visible in periphery; try lower area.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 440,
+   "belief_present": 60,
+   "fx": 241.7,
+   "fy": 183.2,
+   "in_tok": 1382,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central area shows Kyoushuushitsu Dai Hakkou text; no NEWEST label visible nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 217.2,
+   "fy": 422.8,
+   "in_tok": 1420,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows Track this app button; no NEWEST label visible here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 480,
+   "belief_present": 50,
+   "fx": 177.4,
+   "fy": 588.1,
+   "in_tok": 1468,
+   "out_tok": 58
+  },
+  {
+   "observation": "Right column shows dates 24 Mar and 17 Mar 2016; no NEWEST label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 328.1,
+   "fy": 483.9,
+   "in_tok": 1502,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze at SUMMARY tab area; no NEWEST label seen; remaining unchecked areas are the top-right and banner edges",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 334.0,
+   "fy": 314.6,
+   "in_tok": 1548,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on top banner right edge; no NEWEST label seen; unchecked areas remain lower-left and bottom.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 280.7,
+   "fy": 114.8,
+   "in_tok": 1603,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on back navigation bar; no NEWEST label seen; upper-left and lower-left unchecked",
+   "decision": "fixate",
+   "x": 60,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 85.9,
+   "fy": 704.2,
+   "in_tok": 1652,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on episode list left; text sharp but no NEWEST label; upper-left region unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 56.1,
+   "fy": 525.4,
+   "in_tok": 1697,
+   "out_tok": 67
+  },
+  {
+   "observation": "Upper-left area near banner edge still unchecked; no NEWEST label seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 130,
+   "belief_present": 35,
+   "fx": 52.4,
+   "fy": 287.7,
+   "in_tok": 1740,
+   "out_tok": 63
+  },
+  {
+   "observation": "Upper-left region near header and Ads area still unchecked; no NEWEST label seen so far.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 45,
+   "belief_present": 40,
+   "fx": 57.3,
+   "fy": 123.3,
+   "in_tok": 1779,
+   "out_tok": 65
+  },
+  {
+   "observation": "Header and top area checked; no NEWEST label visible; remaining unchecked areas are lower-left tab region and bottom bar.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 390,
+   "belief_present": 35,
+   "fx": 164.3,
+   "fy": 63.8,
+   "in_tok": 1820,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze on EPISODE tab; no NEWEST label visible; tab row and episode list checked, SUMMARY seen earlier.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 440,
+   "belief_present": 30,
+   "fx": 90.4,
+   "fy": 417.4,
+   "in_tok": 1872,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on SUMMARY tab area; the label there is not clearly NEWEST; the tabs row has been checked, remaining unchecked regions are the lower-middle and lower-right.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 302.2,
+   "fy": 430.5,
+   "in_tok": 1928,
+   "out_tok": 100
+  },
+  {
+   "observation": "Current gaze shows Track button area; no NEWEST label. Bottom-right nav icon unchecked.",
+   "decision": "fixate",
+   "x": 322,
+   "y": 707,
+   "belief_present": 25,
+   "fx": 342.9,
+   "fy": 611.2,
+   "in_tok": 1999,
+   "out_tok": 266
+  },
+  {
+   "observation": "Current gaze on bottom-right nav icon; no NEWEST label visible; remaining areas are sparse.",
+   "decision": "fixate",
+   "x": 322,
+   "y": 706,
+   "belief_present": 25,
+   "fx": 322.9,
+   "fy": 706.6,
+   "in_tok": 2044,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom nav middle icon area unchecked; no NEWEST label seen in periphery so far.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 705,
+   "belief_present": 25,
+   "fx": 321.9,
+   "fy": 705.8,
+   "in_tok": 2090,
+   "out_tok": 271
+  },
+  {
+   "observation": "Bottom nav icons checked; no NEWEST label seen in periphery; remaining area mostly unchecked is the banner center.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 250,
+   "belief_present": 25,
+   "fx": 208.1,
+   "fy": 712.0,
+   "in_tok": 2132,
+   "out_tok": 76
+  },
+  {
+   "observation": "Banner center checked is blurry; no NEWEST label seen after many fixations; remaining unchecked area is banner center-right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 25,
+   "fx": 185.3,
+   "fy": 156.3,
+   "in_tok": 2184,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on banner right side shows ad imagery; no NEWEST label visible in periphery; remaining areas unchecked.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 287.1,
+   "fy": 222.0,
+   "in_tok": 2235,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on top-right of ad banner; face imagery, no NEWEST label; banner lower-right unchecked.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 331.4,
+   "fy": 105.0,
+   "in_tok": 2286,
+   "out_tok": 240
+  },
+  {
+   "observation": "Gaze on banner face area; no NEWEST label visible; many regions checked, banner lower-right unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 354.0,
+   "fy": 220.8,
+   "in_tok": 2334,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on banner lower-right area; ad region around learn more and plus sign, no NEWEST visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 25,
+   "fx": 329.8,
+   "fy": 293.8,
+   "in_tok": 2381,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; NEWEST label not seen. Remaining unchecked areas are sparse; the lower-middle text region near episode list is partially checked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 540,
+   "belief_present": 25,
+   "fx": 301.9,
+   "fy": 330.4,
+   "in_tok": 2428,
+   "out_tok": 84
+  },
+  {
+   "observation": "Gaze on episode list center; text sharp, no NEWEST label; many regions checked, target not found yet",
+   "decision": "absent",
+   "x": 215,
+   "y": 529,
+   "belief_present": 12,
+   "fx": 215.4,
+   "fy": 529.8,
+   "in_tok": 2488,
+   "out_tok": 67
+  }
+ ]
+}

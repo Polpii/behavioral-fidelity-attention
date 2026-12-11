@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "e643f8__-uST7wNPi",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:55:51+00:00",
+ "seconds": 16.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   720.0,
+   540.0
+  ],
+  [
+   720.0,
+   700.0
+  ],
+  [
+   720.0,
+   820.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  738,
+  882
+ ],
+ "steps": [
+  {
+   "observation": "Center shows 'QUALITY' and 'sample dozen' text; no 'more' visible yet in foveal view.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2548,
+   "out_tok": 77
+  },
+  {
+   "observation": "Center shows price box with 'on order' and '$25' text; no 'more' seen yet.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 540.0,
+   "in_tok": 2609,
+   "out_tok": 63
+  },
+  {
+   "observation": "Brand list visible with DG Eyewear and Xloop; no 'more' link seen yet nearby.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 820,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 700.0,
+   "in_tok": 2648,
+   "out_tok": 68
+  },
+  {
+   "observation": "Red circle shows Locs Eyewear and a small red 'more' link just below Pegasus.",
+   "decision": "found",
+   "x": 738,
+   "y": 882,
+   "belief_present": 95,
+   "fx": 720.0,
+   "fy": 820.0,
+   "in_tok": 2692,
+   "out_tok": 63
+  }
+ ]
+}

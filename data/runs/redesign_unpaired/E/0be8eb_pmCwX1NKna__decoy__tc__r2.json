@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "0be8eb_pmCwX1NKna__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a83f8f",
+  "patience": 33,
+  "speed": 0.184,
+  "hasty": 0.1,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   200.0,
+   660.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:14+00:00",
+ "seconds": 4.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   204.6,
+   551.1
+  ],
+  [
+   193.6,
+   664.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at centre shows blurred text; no OK button visible yet in periphery.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1330,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred text lines; no OK button visible in periphery near current gaze; check lower area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 204.6,
+   "fy": 551.1,
+   "in_tok": 1380,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near bottom; red-circled OK button visible at bottom center, appears to be the target.",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 95,
+   "fx": 193.6,
+   "fy": 664.5,
+   "in_tok": 1419,
+   "out_tok": 63
+  }
+ ]
+}

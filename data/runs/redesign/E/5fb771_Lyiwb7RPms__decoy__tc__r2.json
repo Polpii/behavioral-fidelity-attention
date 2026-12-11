@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "5fb771_Lyiwb7RPms__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4eae4d",
+  "patience": 24,
+  "speed": 0.222,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   150.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1110.0,
+   208.0
+  ],
+  [
+   1000.0,
+   207.0
+  ],
+  [
+   930.0,
+   208.0
+  ],
+  [
+   300.0,
+   208.0
+  ],
+  [
+   230.0,
+   205.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:32:02+00:00",
+ "seconds": 21.0,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   283.1,
+   99.6
+  ],
+  [
+   1048.1,
+   128.6
+  ],
+  [
+   1112.9,
+   201.6
+  ],
+  [
+   1012.6,
+   208.4
+  ],
+  [
+   937.4,
+   227.7
+  ],
+  [
+   312.8,
+   134.7
+  ],
+  [
+   214.2,
+   191.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  227,
+  207
+ ],
+ "steps": [
+  {
+   "observation": "Central headline visible, reads 'Capito visits Logan Co'; no sports label seen yet, check left column and top nav.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2542,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top nav area shows red bar with 'charcoal wit' text; no sports label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 283.1,
+   "fy": 99.6,
+   "in_tok": 2605,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on weather widget and furniture ad; no sports label here; check red nav bar items",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 208,
+   "belief_present": 45,
+   "fx": 1048.1,
+   "fy": 128.6,
+   "in_tok": 2647,
+   "out_tok": 69
+  },
+  {
+   "observation": "Red nav bar shows partial label 'ANCE' left of SUBSCRIPTION; sports may be nearby.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 207,
+   "belief_present": 45,
+   "fx": 1112.9,
+   "fy": 201.6,
+   "in_tok": 2687,
+   "out_tok": 74
+  },
+  {
+   "observation": "Nav bar partially visible; 'SPORTS' likely cut off left of FINANCE, at 'SIS' edge",
+   "decision": "fixate",
+   "x": 930,
+   "y": 208,
+   "belief_present": 60,
+   "fx": 1012.6,
+   "fy": 208.4,
+   "in_tok": 2737,
+   "out_tok": 74
+  },
+  {
+   "observation": "Nav bar shows BUSINESSES, FINANCE, SUBSCRIPTION; no clear sports label yet, check left nav.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 208,
+   "belief_present": 55,
+   "fx": 937.4,
+   "fy": 227.7,
+   "in_tok": 2787,
+   "out_tok": 80
+  },
+  {
+   "observation": "Left nav items near x=300 partially visible; 'SPORTS' possibly cut off left of OPINION; check left nav.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 205,
+   "belief_present": 45,
+   "fx": 312.8,
+   "fy": 134.7,
+   "in_tok": 2843,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows red nav item labelled SPORTS, clearly readable in the sharp circle.",
+   "decision": "found",
+   "x": 227,
+   "y": 207,
+   "belief_present": 97,
+   "fx": 214.2,
+   "fy": 191.6,
+   "in_tok": 2894,
+   "out_tok": 65
+  }
+ ]
+}

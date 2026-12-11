@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "7b6601_iqLbC24_jF",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:47+00:00",
+ "seconds": 25.8,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   1000.0,
+   770.0
+  ],
+  [
+   1150.0,
+   768.0
+  ],
+  [
+   300.0,
+   770.0
+  ],
+  [
+   630.0,
+   168.0
+  ],
+  [
+   745.0,
+   168.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  745,
+  168
+ ],
+ "steps": [
+  {
+   "observation": "Blurred product photo with stamp; navigation bar at top, text block below; no clear target text yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 770,
+   "belief_present": 50,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2524,
+   "out_tok": 67
+  },
+  {
+   "observation": "Text block below photo; small link-like text at right near gaze; need to check it",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 768,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 770.0,
+   "in_tok": 2580,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on 'view more' link; not the target. Left-side link text near y=770 unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 770,
+   "belief_present": 40,
+   "fx": 1150.0,
+   "fy": 768.0,
+   "in_tok": 2614,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows 'LATEST NECKLACE' link text; not the target. Nav bar items remain blurred, unchecked.",
+   "decision": "fixate",
+   "x": 630,
+   "y": 168,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 770.0,
+   "in_tok": 2656,
+   "out_tok": 78
+  },
+  {
+   "observation": "Nav bar item 'THE COLLECTION' is at right of HOME, blurred; need to check it.",
+   "decision": "fixate",
+   "x": 745,
+   "y": 168,
+   "belief_present": 60,
+   "fx": 630.0,
+   "fy": 168.0,
+   "in_tok": 2710,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near THE COLLECTION nav item; text appears legible within red circle, matches target label.",
+   "decision": "found",
+   "x": 745,
+   "y": 168,
+   "belief_present": 92,
+   "fx": 745.0,
+   "fy": 168.0,
+   "in_tok": 2754,
+   "out_tok": 69
+  }
+ ]
+}

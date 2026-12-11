@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "5fb771_Lyiwb7RPms__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   700.0,
+   100.0
+  ],
+  [
+   880.0,
+   207.0
+  ],
+  [
+   1000.0,
+   208.0
+  ],
+  [
+   1075.0,
+   208.0
+  ],
+  [
+   620.0,
+   205.0
+  ],
+  [
+   470.0,
+   208.0
+  ],
+  [
+   300.0,
+   207.0
+  ],
+  [
+   215.0,
+   207.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:04:14+00:00",
+ "seconds": 28.3,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   963.3,
+   110.0
+  ],
+  [
+   705.0,
+   151.7
+  ],
+  [
+   866.5,
+   212.4
+  ],
+  [
+   1010.3,
+   192.6
+  ],
+  [
+   1093.4,
+   205.1
+  ],
+  [
+   572.1,
+   192.3
+  ],
+  [
+   456.6,
+   194.6
+  ],
+  [
+   284.1,
+   217.0
+  ],
+  [
+   205.6,
+   192.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  227,
+  208
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a sharp headline reading 'Capito visits Logan Co...' with no 'sports' label; need to check other areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2555,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze shows weather widget and furniture ad; no sports label here, check the red top bar area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 963.3,
+   "fy": 110.0,
+   "in_tok": 2621,
+   "out_tok": 66
+  },
+  {
+   "observation": "Nav bar items on red band are blurred; right-side items near x 790-1030 unreadable, check them.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 207,
+   "belief_present": 40,
+   "fx": 705.0,
+   "fy": 151.7,
+   "in_tok": 2663,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows nav items CLASSIFIEDS and BUSINESSES, no sports label; check the right nav items.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 208,
+   "belief_present": 50,
+   "fx": 866.5,
+   "fy": 212.4,
+   "in_tok": 2707,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on FINANCE nav item; SUPER/SPORTS-like label cut off at right edge of nav bar.",
+   "decision": "fixate",
+   "x": 1075,
+   "y": 208,
+   "belief_present": 45,
+   "fx": 1010.3,
+   "fy": 192.6,
+   "in_tok": 2759,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on SUBSCRIPTION nav item; no sports label here, nav items to left checked.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 205,
+   "belief_present": 35,
+   "fx": 1093.4,
+   "fy": 205.1,
+   "in_tok": 2810,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on CALENDAR nav item; sports label not seen yet, left nav items blurred.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 208,
+   "belief_present": 45,
+   "fx": 572.1,
+   "fy": 192.3,
+   "in_tok": 2853,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on FEATURES nav item; not sports. Left nav items like OPINION still blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 207,
+   "belief_present": 40,
+   "fx": 456.6,
+   "fy": 194.6,
+   "in_tok": 2895,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on OBITS nav item; SPORTS label at left of nav bar is partly visible, not yet confirmed.",
+   "decision": "fixate",
+   "x": 215,
+   "y": 207,
+   "belief_present": 60,
+   "fx": 284.1,
+   "fy": 217.0,
+   "in_tok": 2938,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on SPORTS nav item inside red circle, label appears to read SPORTS on red.",
+   "decision": "found",
+   "x": 227,
+   "y": 208,
+   "belief_present": 85,
+   "fx": 205.6,
+   "fy": 192.4,
+   "in_tok": 2988,
+   "out_tok": 64
+  }
+ ]
+}

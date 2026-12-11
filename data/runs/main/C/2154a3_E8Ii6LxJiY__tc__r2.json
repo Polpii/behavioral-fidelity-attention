@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "2154a3_E8Ii6LxJiY",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:46:54+00:00",
+ "seconds": 25.3,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   780.0,
+   165.0
+  ],
+  [
+   300.0,
+   245.0
+  ],
+  [
+   150.0,
+   170.0
+  ],
+  [
+   500.0,
+   170.0
+  ],
+  [
+   572.0,
+   170.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; central text list visible, no clear Reviews label; blue nav bar at top.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 165,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2234,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blue nav bar at top shows Search BBspot; no Reviews label visible yet, check left nav bar",
+   "decision": "fixate",
+   "x": 300,
+   "y": 245,
+   "belief_present": 40,
+   "fx": 780.0,
+   "fy": 165.0,
+   "in_tok": 2287,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blue nav bar top has faint labels; left nav area blurred, Reviews not yet seen.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 245.0,
+   "in_tok": 2332,
+   "out_tok": 66
+  },
+  {
+   "observation": "Nav bar shows Home, About, BBlog, BBshop; faint blurred item near x=500 on blue bar.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 170,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 170.0,
+   "in_tok": 2374,
+   "out_tok": 73
+  },
+  {
+   "observation": "Nav bar shows Archives and Reviews text near x=570; Reviews label visible on blue bar but blurred.",
+   "decision": "fixate",
+   "x": 572,
+   "y": 170,
+   "belief_present": 85,
+   "fx": 500.0,
+   "fy": 170.0,
+   "in_tok": 2423,
+   "out_tok": 77
+  },
+  {
+   "observation": "Reviews label sits in the blue nav bar at gaze point, now sharp inside circle.",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 572.0,
+   "fy": 170.0,
+   "in_tok": 2471,
+   "out_tok": 62
+  }
+ ]
+}

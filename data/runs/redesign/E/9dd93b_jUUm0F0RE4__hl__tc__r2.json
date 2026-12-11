@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7da9c0",
+  "patience": 16,
+  "speed": -0.404,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   180.0,
+   160.0
+  ],
+  [
+   180.0,
+   120.0
+  ],
+  [
+   221.0,
+   185.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:37:36+00:00",
+ "seconds": 9.7,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   131.5,
+   191.8
+  ],
+  [
+   176.4,
+   131.2
+  ],
+  [
+   212.7,
+   185.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  222,
+  185
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; orange blur in upper left, dark clutter edges.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 160,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1956,
+   "out_tok": 58
+  },
+  {
+   "observation": "Orange-background card at upper left shows a landscape image; text not yet readable.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 131.5,
+   "fy": 191.8,
+   "in_tok": 2003,
+   "out_tok": 59
+  },
+  {
+   "observation": "Orange card at upper left has a green label near its right side, likely Travels.",
+   "decision": "fixate",
+   "x": 221,
+   "y": 185,
+   "belief_present": 70,
+   "fx": 176.4,
+   "fy": 131.2,
+   "in_tok": 2038,
+   "out_tok": 62
+  },
+  {
+   "observation": "Green label reading Travels sits on the orange card; gaze is already near it",
+   "decision": "found",
+   "x": 222,
+   "y": 185,
+   "belief_present": 92,
+   "fx": 212.7,
+   "fy": 185.1,
+   "in_tok": 2071,
+   "out_tok": 55
+  }
+ ]
+}

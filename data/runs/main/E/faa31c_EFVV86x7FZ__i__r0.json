@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   660.0,
+   525.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   975.0,
+   176.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:09:46+00:00",
+ "seconds": 14.3,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   302.5,
+   192.6
+  ],
+  [
+   1037.0,
+   660.4
+  ],
+  [
+   701.7,
+   600.2
+  ],
+  [
+   654.3,
+   528.0
+  ],
+  [
+   964.3,
+   140.2
+  ],
+  [
+   979.7,
+   177.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1061,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Central element labeled Dielectric with stacked layers; target is a small '5 X' glyph, not visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1959,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Code label area; target '5 X' glyph not seen yet, periphery shows panels",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 302.5,
+   "fy": 192.6,
+   "in_tok": 2019,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-right corner reached; red circle shows only empty orange background, no glyph visible nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 1037.0,
+   "fy": 660.4,
+   "in_tok": 2062,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows blurred white text near bottom-center; a glyph possibly near 650,520 resembles target.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 525,
+   "belief_present": 45,
+   "fx": 701.7,
+   "fy": 600.2,
+   "in_tok": 2105,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows C = 27 equation, no 5 X glyph visible; left panel and right area unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 654.3,
+   "fy": 528.0,
+   "in_tok": 2152,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows a small field with '5' and cursor near 975,176; target glyph '5 X' resembles it but X not clearly visible.",
+   "decision": "fixate",
+   "x": 975,
+   "y": 176,
+   "belief_present": 30,
+   "fx": 964.3,
+   "fy": 140.2,
+   "in_tok": 2197,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current gaze shows field with '5' cursor and X button right of it; matches target",
+   "decision": "found",
+   "x": 1061,
+   "y": 176,
+   "belief_present": 92,
+   "fx": 979.7,
+   "fy": 177.4,
+   "in_tok": 2253,
+   "out_tok": 58
+  }
+ ]
+}

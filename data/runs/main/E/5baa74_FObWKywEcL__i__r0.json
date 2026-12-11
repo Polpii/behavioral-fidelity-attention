@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1120.0,
+   325.0
+  ],
+  [
+   1100.0,
+   540.0
+  ],
+  [
+   1200.0,
+   240.0
+  ],
+  [
+   1150.0,
+   460.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:04:44+00:00",
+ "seconds": 21.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1109.3,
+   240.0
+  ],
+  [
+   1111.4,
+   333.9
+  ],
+  [
+   1093.7,
+   539.7
+  ],
+  [
+   1174.7,
+   277.4
+  ],
+  [
+   1147.6,
+   446.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1147,
+  466
+ ],
+ "steps": [
+  {
+   "observation": "Central text is blurred list items; no search button visible yet in sharp view.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2675,
+   "out_tok": 58
+  },
+  {
+   "observation": "Peripheral 'Search Courses' button at right, grey bar near y=325; target is grey Search button.",
+   "decision": "fixate",
+   "x": 1120,
+   "y": 325,
+   "belief_present": 45,
+   "fx": 1109.3,
+   "fy": 240.0,
+   "in_tok": 2722,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on dark-blue 'Search Courses' button; target is light grey Search bar, not matching.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 1111.4,
+   "fy": 333.9,
+   "in_tok": 2767,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Admission Notice button; target grey Search bar not seen yet here.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 1093.7,
+   "fy": 539.7,
+   "in_tok": 2812,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on empty area near Research & Innovation; no grey Search bar sharp here yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 460,
+   "belief_present": 35,
+   "fx": 1174.7,
+   "fy": 277.4,
+   "in_tok": 2850,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Search button in sharp view; it matches the target grey Search bar.",
+   "decision": "found",
+   "x": 1147,
+   "y": 466,
+   "belief_present": 92,
+   "fx": 1147.6,
+   "fy": 446.4,
+   "in_tok": 2892,
+   "out_tok": 59
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "5620ab_7LpZoYafha",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:20+00:00",
+ "seconds": 9.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   380.0,
+   500.0
+  ],
+  [
+   150.0,
+   130.0
+  ],
+  [
+   60.0,
+   52.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  80,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings list; red-circled area shows WiFi networks text, not target",
+   "decision": "fixate",
+   "x": 380,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1155,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred settings list with toggles; checkbox at gaze, no readable Popwifi text yet",
+   "decision": "fixate",
+   "x": 150,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 380.0,
+   "fy": 500.0,
+   "in_tok": 1155,
+   "out_tok": 66
+  },
+  {
+   "observation": "Title bar at top shows blurred Popwifi Connect text; target likely in header area",
+   "decision": "fixate",
+   "x": 60,
+   "y": 52,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 130.0,
+   "in_tok": 1155,
+   "out_tok": 61
+  },
+  {
+   "observation": "Title bar reads Popwifi Connect at top, sharp inside red circle, matches target.",
+   "decision": "found",
+   "x": 80,
+   "y": 52,
+   "belief_present": 95,
+   "fx": 60.0,
+   "fy": 52.0,
+   "in_tok": 1155,
+   "out_tok": 67
+  }
+ ]
+}

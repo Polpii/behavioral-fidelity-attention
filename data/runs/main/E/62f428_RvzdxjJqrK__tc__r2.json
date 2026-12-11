@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b840f",
+  "patience": 38,
+  "speed": 0.539,
+  "hasty": 0.474,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   60.0
+  ],
+  [
+   192.0,
+   55.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:43:42+00:00",
+ "seconds": 4.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   192.2,
+   130.6
+  ],
+  [
+   190.9,
+   51.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  190,
+  51
+ ],
+ "steps": [
+  {
+   "observation": "Blurred yellow band at top; gaze in blank white center; need to check yellow region.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1349,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze near text at top; faint text 'ght search' visible in red circle, likely the target label",
+   "decision": "fixate",
+   "x": 192,
+   "y": 55,
+   "belief_present": 70,
+   "fx": 192.2,
+   "fy": 130.6,
+   "in_tok": 1400,
+   "out_tok": 64
+  },
+  {
+   "observation": "Yellow band at top with text 'flight searches' visible in gaze circle; likely target label",
+   "decision": "found",
+   "x": 190,
+   "y": 51,
+   "belief_present": 85,
+   "fx": 190.9,
+   "fy": 51.0,
+   "in_tok": 1440,
+   "out_tok": 61
+  }
+ ]
+}

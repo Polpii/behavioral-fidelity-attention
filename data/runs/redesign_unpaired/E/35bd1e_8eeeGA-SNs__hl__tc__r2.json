@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "35bd1e_8eeeGA-SNs__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "80e5dd",
+  "patience": 27,
+  "speed": 0.108,
+  "hasty": 0.36,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   515.0
+  ],
+  [
+   592.0,
+   510.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:05:37+00:00",
+ "seconds": 9.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   592.6,
+   510.8
+  ],
+  [
+   592.0,
+   510.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  592,
+  516
+ ],
+ "steps": [
+  {
+   "observation": "Center shows 'Translate this page' and a blurred orange 'select language' button below.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 515,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2357,
+   "out_tok": 61
+  },
+  {
+   "observation": "Orange Select Language dropdown visible under Translate this page, currently in red circle; looks like target",
+   "decision": "fixate",
+   "x": 592,
+   "y": 510,
+   "belief_present": 70,
+   "fx": 592.6,
+   "fy": 510.8,
+   "in_tok": 2407,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange Select Language dropdown is under the Translate this page heading, now at center of gaze.",
+   "decision": "found",
+   "x": 592,
+   "y": 516,
+   "belief_present": 92,
+   "fx": 592.0,
+   "fy": 510.1,
+   "in_tok": 2448,
+   "out_tok": 62
+  }
+ ]
+}

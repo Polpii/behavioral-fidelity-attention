@@ -1,0 +1,584 @@
+{
+ "agent": "D",
+ "task_id": "3eb8f9_LhFvLKu0tQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:05:23+00:00",
+ "seconds": 123.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1050.0,
+   175.0
+  ],
+  [
+   1150.0,
+   175.0
+  ],
+  [
+   1000.0,
+   175.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   700.0,
+   620.0
+  ],
+  [
+   300.0,
+   480.0
+  ],
+  [
+   1000.0,
+   800.0
+  ],
+  [
+   600.0,
+   820.0
+  ],
+  [
+   300.0,
+   850.0
+  ],
+  [
+   200.0,
+   880.0
+  ],
+  [
+   600.0,
+   870.0
+  ],
+  [
+   900.0,
+   880.0
+  ],
+  [
+   1000.0,
+   860.0
+  ],
+  [
+   1100.0,
+   700.0
+  ],
+  [
+   1100.0,
+   860.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   250.0,
+   880.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1200.0,
+   880.0
+  ],
+  [
+   1000.0,
+   700.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   700.0,
+   800.0
+  ],
+  [
+   1200.0,
+   700.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   400.0,
+   880.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   700.0,
+   895.0
+  ],
+  [
+   700.0,
+   895.0
+  ],
+  [
+   1000.0,
+   895.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1000,
+  895
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Uniform boot card; target is a dark LINKS button, not seen yet nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2457,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on a '67 years in Business' badge; no LINKS button visible nearby; dark buttons not seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 700.0,
+   "in_tok": 2513,
+   "out_tok": 80
+  },
+  {
+   "observation": "Top navigation bar is blurred; dark grey bar at top-right may hold buttons.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 175,
+   "belief_present": 45,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2564,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on dark grey top bar with Google+ icon; no LINKS text readable here yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 1050.0,
+   "fy": 175.0,
+   "in_tok": 2604,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dark grey top bar with red-circled small icon at gaze; no LINKS text readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 1150.0,
+   "fy": 175.0,
+   "in_tok": 2647,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dark grey top bar with social icons; no LINKS text readable yet, rest blurred",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 175.0,
+   "in_tok": 2690,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top bar explored; boot card region blurred, lower grid and left side unexplored; target LINKS button is dark grey with white text.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 2730,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on hiking boots card; lower grid and left side still blurred, no LINKS seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 620.0,
+   "in_tok": 2782,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left menu and lower grid explored partly; dark grey buttons unseen in lower area, bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 800,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 480.0,
+   "in_tok": 2824,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on Accessories card; lower-left area still blurred and unexplored, dark buttons possible there.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 800.0,
+   "in_tok": 2874,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Shirts card; lower-left and bottom area still unexplored, dark buttons possible there.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 850,
+   "belief_present": 55,
+   "fx": 600.0,
+   "fy": 820.0,
+   "in_tok": 2920,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Current Events badge; lower-left and bottom area still blurred, unexplored dark buttons possible.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 880,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 850.0,
+   "in_tok": 2965,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom-left Current Events area; lower-left and bottom still unexplored, dark buttons possible.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 880.0,
+   "in_tok": 3013,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Shirts card; bottom area below fold unexplored, dark buttons possible near bottom.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 870.0,
+   "in_tok": 3061,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on hat card at bottom; bottom area below fold unexplored, lower buttons possible.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 880.0,
+   "in_tok": 3106,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom of page below fold unexplored; dark buttons possible; gaze near accessories card.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 860.0,
+   "in_tok": 3150,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom of page below fold still unexplored; dark buttons possible there, none seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 700.0,
+   "in_tok": 3192,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom of page still unexplored; gaze near accessories card, no LINKS seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 860.0,
+   "in_tok": 3233,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower-left and bottom areas remain unexplored; dark buttons possible near bottom-left edge.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 3275,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-left and bottom areas still unexplored; dark buttons possible near bottom edge.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 780.0,
+   "in_tok": 3319,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-left and bottom areas still unexplored; lower screen below fold unseen, dark buttons possible.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 250.0,
+   "fy": 880.0,
+   "in_tok": 3361,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom area below fold still unseen; gaze at accessories/shirts row, no LINKS seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 3408,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom of page remains unexplored; dark buttons possible near lower edge, none seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 500.0,
+   "in_tok": 3454,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom of page still mostly unexplored; no dark LINKS button seen; check lower-right area below cards.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3497,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower-right area below cards still blurred; gaze at bottom-right corner, no LINKS button visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 880.0,
+   "in_tok": 3544,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower grid and bottom-left explored; bottom area below fold still unseen, dark buttons possible",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 700.0,
+   "in_tok": 3592,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom of page still unseen; gaze at accessories card, no LINKS button found yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3636,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom of page still unseen; many fixations spent, gaze near accessories card again, no LINKS found.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 800,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3677,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many areas explored; bottom of page below fold still unseen; no LINKS button found yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 800.0,
+   "in_tok": 3722,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at right edge; bottom of page below fold still unseen, lower-left unexplored near bottom.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 700.0,
+   "in_tok": 3763,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many areas explored; bottom of page still unseen; no LINKS button found in sharp views yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 1100.0,
+   "fy": 600.0,
+   "in_tok": 3809,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom of page still unseen; gaze near accessories card; the lower-left and bottom remain unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 880.0,
+   "in_tok": 3851,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom of page below fold still unseen; many fixations spent, no LINKS button found yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 600.0,
+   "in_tok": 3897,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom of page below fold still unseen; many fixations spent, scanning lower edge for dark LINKS button.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 895,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 860.0,
+   "in_tok": 3938,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom of page below fold still unseen; gaze near shirts card; many fixations spent.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 895,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 895.0,
+   "in_tok": 3985,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom of page still unseen; gaze at shirts card; scroll area below fold unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 895,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 895.0,
+   "in_tok": 4025,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at accessories card bottom; many areas explored, bottom below fold unseen, no LINKS found.",
+   "decision": "absent",
+   "x": 1000,
+   "y": 895,
+   "belief_present": 15,
+   "fx": 1000.0,
+   "fy": 895.0,
+   "in_tok": 4068,
+   "out_tok": 70
+  }
+ ]
+}

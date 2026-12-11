@@ -1,0 +1,298 @@
+{
+ "agent": "E",
+ "task_id": "51f12a_CwjyRI8AXQ__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   210.0,
+   556.0
+  ],
+  [
+   213.0,
+   558.0
+  ],
+  [
+   213.0,
+   558.0
+  ],
+  [
+   215.0,
+   556.0
+  ],
+  [
+   230.0,
+   655.0
+  ],
+  [
+   225.0,
+   555.0
+  ],
+  [
+   225.0,
+   555.0
+  ],
+  [
+   213.0,
+   556.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   388.0,
+   600.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   250.0,
+   150.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:28+00:00",
+ "seconds": 19.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   178.4,
+   586.4
+  ],
+  [
+   213.2,
+   558.6
+  ],
+  [
+   213.0,
+   558.0
+  ],
+  [
+   213.0,
+   558.0
+  ],
+  [
+   215.0,
+   555.9
+  ],
+  [
+   212.6,
+   670.5
+  ],
+  [
+   237.7,
+   596.8
+  ],
+  [
+   224.4,
+   549.2
+  ],
+  [
+   213.1,
+   557.1
+  ],
+  [
+   303.7,
+   662.2
+  ],
+  [
+   371.8,
+   596.6
+  ],
+  [
+   241.1,
+   329.4
+  ],
+  [
+   197.2,
+   147.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  175
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view of textured dark background; no readable label near gaze yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1339,
+   "out_tok": 61
+  },
+  {
+   "observation": "Orange-outlined brown button near gaze, text not yet readable; could be VIEW label",
+   "decision": "fixate",
+   "x": 210,
+   "y": 556,
+   "belief_present": 40,
+   "fx": 178.4,
+   "fy": 586.4,
+   "in_tok": 1389,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on orange-outlined brown button; label still needs closer check.",
+   "decision": "fixate",
+   "x": 213,
+   "y": 558,
+   "belief_present": 40,
+   "fx": 213.2,
+   "fy": 558.6,
+   "in_tok": 1428,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current gaze on orange button; label still unreadable, need closer look at its text",
+   "decision": "fixate",
+   "x": 213,
+   "y": 558,
+   "belief_present": 50,
+   "fx": 213.0,
+   "fy": 558.0,
+   "in_tok": 1462,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on orange button; label still unreadable at this distance, needs closer look",
+   "decision": "fixate",
+   "x": 215,
+   "y": 556,
+   "belief_present": 45,
+   "fx": 213.0,
+   "fy": 558.0,
+   "in_tok": 1496,
+   "out_tok": 59
+  },
+  {
+   "observation": "Orange button text still unreadable after repeated fixations; checking the grey element below.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 655,
+   "belief_present": 45,
+   "fx": 215.0,
+   "fy": 555.9,
+   "in_tok": 1531,
+   "out_tok": 229
+  },
+  {
+   "observation": "Gaze on grey FILL AN... button; orange button text still unreadable; target VIEW not seen yet",
+   "decision": "fixate",
+   "x": 225,
+   "y": 555,
+   "belief_present": 55,
+   "fx": 212.6,
+   "fy": 670.5,
+   "in_tok": 1567,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze near grey FILL AN button; orange button text still unreadable; no VIEW label confirmed yet.",
+   "decision": "fixate",
+   "x": 225,
+   "y": 555,
+   "belief_present": 55,
+   "fx": 237.7,
+   "fy": 596.8,
+   "in_tok": 1612,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange button near gaze still unreadable; text blurred, need to check its label closely",
+   "decision": "fixate",
+   "x": 213,
+   "y": 556,
+   "belief_present": 50,
+   "fx": 224.4,
+   "fy": 549.2,
+   "in_tok": 1659,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange button text still unreadable from current gaze; repeated fixations on it without clear label.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 213.1,
+   "fy": 557.1,
+   "in_tok": 1695,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on grey FILL AND SIGN button; VIEW label not visible; right side bottom unexplored near icon",
+   "decision": "fixate",
+   "x": 388,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 303.7,
+   "fy": 662.2,
+   "in_tok": 1734,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on empty right area; orange button still unreadable, unexplored upper regions remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 371.8,
+   "fy": 596.6,
+   "in_tok": 1783,
+   "out_tok": 64
+  },
+  {
+   "observation": "Upper and middle screen areas remain unexplored; orange button text still unreadable after many fixations.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 241.1,
+   "fy": 329.4,
+   "in_tok": 1823,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near top; red circle shows a VIEW label just below the red crosshair, appears to be the button.",
+   "decision": "found",
+   "x": 206,
+   "y": 175,
+   "belief_present": 85,
+   "fx": 197.2,
+   "fy": 147.2,
+   "in_tok": 1865,
+   "out_tok": 66
+  }
+ ]
+}

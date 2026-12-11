@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "9dd93b_jUUm0F0RE4",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:46+00:00",
+ "seconds": 15.0,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   610.0,
+   540.0
+  ],
+  [
+   250.0,
+   180.0
+  ],
+  [
+   221.0,
+   184.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  221,
+  184
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; top dark nav bar, white content, faint text at bottom; no clear target yet.",
+   "decision": "fixate",
+   "x": 610,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1764,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred page with a butterfly image and flowers at bottom; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 610.0,
+   "fy": 540.0,
+   "in_tok": 1764,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred thumbnail with green label near gaze; text reads Travels, partially visible.",
+   "decision": "fixate",
+   "x": 221,
+   "y": 184,
+   "belief_present": 85,
+   "fx": 250.0,
+   "fy": 180.0,
+   "in_tok": 1764,
+   "out_tok": 63
+  },
+  {
+   "observation": "Green label reading Travels sits on the thumbnail inside the gaze circle.",
+   "decision": "found",
+   "x": 221,
+   "y": 184,
+   "belief_present": 97,
+   "fx": 221.0,
+   "fy": 184.0,
+   "in_tok": 1764,
+   "out_tok": 58
+  }
+ ]
+}

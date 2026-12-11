@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "2511d9_8rTBgzRIVi__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a02b6",
+  "patience": 21,
+  "speed": -0.197,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   677.0,
+   450.0
+  ],
+  [
+   677.0,
+   300.0
+  ],
+  [
+   700.0,
+   395.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:31+00:00",
+ "seconds": 12.0,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   677.0,
+   450.1
+  ],
+  [
+   654.1,
+   302.5
+  ],
+  [
+   701.9,
+   400.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  701,
+  400
+ ],
+ "steps": [
+  {
+   "observation": "Red tram-like vehicle with white roof visible near gaze center; appears to be the target.",
+   "decision": "fixate",
+   "x": 677,
+   "y": 450,
+   "belief_present": 85,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 3296,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red tram with white roof is at gaze; verifying its sign and details up close.",
+   "decision": "fixate",
+   "x": 677,
+   "y": 300,
+   "belief_present": 85,
+   "fx": 677.0,
+   "fy": 450.1,
+   "in_tok": 3348,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows a blurred scene with a red torii-like structure; no tram sign visible here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 395,
+   "belief_present": 60,
+   "fx": 654.1,
+   "fy": 302.5,
+   "in_tok": 3383,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red tram with Buena Vista St sign under gaze, matching target closely; verifying.",
+   "decision": "found",
+   "x": 701,
+   "y": 400,
+   "belief_present": 92,
+   "fx": 701.9,
+   "fy": 400.8,
+   "in_tok": 3423,
+   "out_tok": 61
+  }
+ ]
+}

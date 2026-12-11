@@ -1,0 +1,179 @@
+{
+ "agent": "D",
+ "task_id": "2c9c76_6ecWykuqSJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:10:16+00:00",
+ "seconds": 17.4,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   120.0,
+   250.0
+  ],
+  [
+   60.0,
+   85.0
+  ],
+  [
+   790.0,
+   100.0
+  ],
+  [
+   840.0,
+   300.0
+  ],
+  [
+   840.0,
+   500.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   640.0,
+   541.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  640,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google logo at center; peripheral layout unclear, no settings icon identified yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1613,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-left toolbar area shows blurred icons; target gear-like Settings item not yet seen clearly.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 1667,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at left-center; blurred page content, no settings icon visible yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 1712,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze shows blank white area; no settings icon seen; left sidebar unexplored",
+   "decision": "fixate",
+   "x": 60,
+   "y": 85,
+   "belief_present": 40,
+   "fx": 120.0,
+   "fy": 250.0,
+   "in_tok": 1747,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows top-left browser toolbar; no settings gear visible, right side unexplored.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 100,
+   "belief_present": 55,
+   "fx": 60.0,
+   "fy": 85.0,
+   "in_tok": 1786,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze now at top-right; favorites and historic icons visible but no gear settings icon yet.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 790.0,
+   "fy": 100.0,
+   "in_tok": 1828,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right side blurred; large empty area near gaze, no gear icon visible yet",
+   "decision": "fixate",
+   "x": 840,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 840.0,
+   "fy": 300.0,
+   "in_tok": 1869,
+   "out_tok": 59
+  },
+  {
+   "observation": "Right-lower area near gaze is blank and blurred; unexplored regions remain at bottom and lower-left.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 840.0,
+   "fy": 500.0,
+   "in_tok": 1904,
+   "out_tok": 75
+  },
+  {
+   "observation": "Faint gear-like Settings item visible near lower right, around (600-680, 541); fixating to confirm.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 541,
+   "belief_present": 70,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 1950,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Settings item with gear icon inside red circle; matches target.",
+   "decision": "found",
+   "x": 640,
+   "y": 541,
+   "belief_present": 95,
+   "fx": 640.0,
+   "fy": 541.0,
+   "in_tok": 1995,
+   "out_tok": 56
+  }
+ ]
+}

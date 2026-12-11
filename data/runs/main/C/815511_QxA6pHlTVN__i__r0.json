@@ -1,0 +1,160 @@
+{
+ "agent": "C",
+ "task_id": "815511_QxA6pHlTVN",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:08+00:00",
+ "seconds": 38.9,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   350.0,
+   160.0
+  ],
+  [
+   220.0,
+   160.0
+  ],
+  [
+   620.0,
+   160.0
+  ],
+  [
+   220.0,
+   370.0
+  ],
+  [
+   220.0,
+   500.0
+  ],
+  [
+   345.0,
+   560.0
+  ],
+  [
+   90.0,
+   570.0
+  ],
+  [
+   55.0,
+   475.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  475
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grid of book covers; target is small text label 'Studies' on dark background, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1848,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sharp view shows Sketches label, not Studies; need to check other covers nearby",
+   "decision": "fixate",
+   "x": 220,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 350.0,
+   "fy": 160.0,
+   "in_tok": 1907,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows Quick Notes label, not Studies; check remaining covers",
+   "decision": "fixate",
+   "x": 620,
+   "y": 160,
+   "belief_present": 55,
+   "fx": 220.0,
+   "fy": 160.0,
+   "in_tok": 1944,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows Drafts label, not Studies; remaining unchecked covers in bottom row and left top cover.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 370,
+   "belief_present": 60,
+   "fx": 620.0,
+   "fy": 160.0,
+   "in_tok": 1980,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows The Algebra of Logic label, not Studies; bottom row covers unchecked.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 220.0,
+   "fy": 370.0,
+   "in_tok": 2026,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom row covers remain unchecked; Code book visible at gaze, label Studies not seen yet",
+   "decision": "fixate",
+   "x": 345,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 220.0,
+   "fy": 500.0,
+   "in_tok": 2068,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows Research and Code covers; no Studies label sharp yet; left covers unchecked",
+   "decision": "fixate",
+   "x": 90,
+   "y": 570,
+   "belief_present": 60,
+   "fx": 345.0,
+   "fy": 560.0,
+   "in_tok": 2111,
+   "out_tok": 65
+  },
+  {
+   "observation": "Faint section header 'Studies' visible at left above Homeworks row; verifying sharply.",
+   "decision": "fixate",
+   "x": 55,
+   "y": 475,
+   "belief_present": 85,
+   "fx": 90.0,
+   "fy": 570.0,
+   "in_tok": 2152,
+   "out_tok": 248
+  },
+  {
+   "observation": "Studies section header is visible at left, just above Homeworks row; gaze is near it but label is blurred.",
+   "decision": "found",
+   "x": 55,
+   "y": 475,
+   "belief_present": 90,
+   "fx": 55.0,
+   "fy": 475.0,
+   "in_tok": 2192,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,970 @@
+{
+ "agent": "C",
+ "task_id": "d1ef30_h7WTI0GjZc",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:55:14+00:00",
+ "seconds": 126.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   100.0,
+   358.0
+  ],
+  [
+   100.0,
+   358.0
+  ],
+  [
+   60.0,
+   358.0
+  ],
+  [
+   60.0,
+   358.0
+  ],
+  [
+   120.0,
+   358.0
+  ],
+  [
+   140.0,
+   358.0
+  ],
+  [
+   190.0,
+   358.0
+  ],
+  [
+   150.0,
+   358.0
+  ],
+  [
+   200.0,
+   358.0
+  ],
+  [
+   250.0,
+   358.0
+  ],
+  [
+   150.0,
+   358.0
+  ],
+  [
+   40.0,
+   358.0
+  ],
+  [
+   30.0,
+   358.0
+  ],
+  [
+   100.0,
+   358.0
+  ],
+  [
+   200.0,
+   358.0
+  ],
+  [
+   60.0,
+   520.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   60.0,
+   358.0
+  ],
+  [
+   240.0,
+   160.0
+  ],
+  [
+   100.0,
+   358.0
+  ],
+  [
+   300.0,
+   642.0
+  ],
+  [
+   150.0,
+   358.0
+  ],
+  [
+   150.0,
+   358.0
+  ],
+  [
+   180.0,
+   300.0
+  ],
+  [
+   180.0,
+   358.0
+  ],
+  [
+   130.0,
+   358.0
+  ],
+  [
+   60.0,
+   358.0
+  ],
+  [
+   60.0,
+   358.0
+  ],
+  [
+   80.0,
+   358.0
+  ],
+  [
+   200.0,
+   358.0
+  ],
+  [
+   330.0,
+   358.0
+  ],
+  [
+   120.0,
+   358.0
+  ],
+  [
+   240.0,
+   358.0
+  ],
+  [
+   60.0,
+   520.0
+  ],
+  [
+   210.0,
+   120.0
+  ],
+  [
+   92.0,
+   105.0
+  ],
+  [
+   370.0,
+   45.0
+  ],
+  [
+   180.0,
+   358.0
+  ],
+  [
+   200.0,
+   440.0
+  ],
+  [
+   300.0,
+   358.0
+  ],
+  [
+   60.0,
+   358.0
+  ],
+  [
+   30.0,
+   358.0
+  ],
+  [
+   30.0,
+   358.0
+  ],
+  [
+   330.0,
+   358.0
+  ],
+  [
+   200.0,
+   262.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   90.0,
+   300.0
+  ],
+  [
+   60.0,
+   520.0
+  ],
+  [
+   120.0,
+   358.0
+  ],
+  [
+   300.0,
+   358.0
+  ],
+  [
+   200.0,
+   358.0
+  ],
+  [
+   200.0,
+   355.0
+  ],
+  [
+   240.0,
+   355.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   140.0,
+   358.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   330.0,
+   620.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   90.0,
+   358.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  330,
+  300
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on phone-number field area; blurred text at left of field looks like target candidate",
+   "decision": "fixate",
+   "x": 100,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1222,
+   "out_tok": 61
+  },
+  {
+   "observation": "Phone field at gaze shows faint placeholder text; need sharper check of its text",
+   "decision": "fixate",
+   "x": 100,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 358.0,
+   "in_tok": 1272,
+   "out_tok": 60
+  },
+  {
+   "observation": "Placeholder text at gaze looks like phone number but unclear; check the field text sharply.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 358.0,
+   "in_tok": 1308,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze sits on placeholder text inside phone field; text looks like a phone number but needs sharper check.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 358,
+   "belief_present": 55,
+   "fx": 60.0,
+   "fy": 358.0,
+   "in_tok": 1347,
+   "out_tok": 68
+  },
+  {
+   "observation": "Placeholder inside phone field looks like phone number, still unclear; check text sharply",
+   "decision": "fixate",
+   "x": 120,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 358.0,
+   "in_tok": 1391,
+   "out_tok": 61
+  },
+  {
+   "observation": "Placeholder inside phone field looks like phone number; still unclear, check right side text.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 358.0,
+   "in_tok": 1428,
+   "out_tok": 61
+  },
+  {
+   "observation": "Placeholder in phone field still unclear; right side text not yet checked sharply.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 140.0,
+   "fy": 358.0,
+   "in_tok": 1465,
+   "out_tok": 60
+  },
+  {
+   "observation": "Placeholder text in phone field still unclear; right side not checked; likely the target field",
+   "decision": "fixate",
+   "x": 150,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 190.0,
+   "fy": 358.0,
+   "in_tok": 1501,
+   "out_tok": 60
+  },
+  {
+   "observation": "Placeholder in phone field still unclear; right side text unchecked, likely target area",
+   "decision": "fixate",
+   "x": 200,
+   "y": 358,
+   "belief_present": 70,
+   "fx": 150.0,
+   "fy": 358.0,
+   "in_tok": 1537,
+   "out_tok": 60
+  },
+  {
+   "observation": "Phone field placeholder right side still unclear; checking far right portion of field text.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 358.0,
+   "in_tok": 1573,
+   "out_tok": 64
+  },
+  {
+   "observation": "Phone field placeholder still unclear after many fixations; right side of field unchecked",
+   "decision": "fixate",
+   "x": 150,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 250.0,
+   "fy": 358.0,
+   "in_tok": 1608,
+   "out_tok": 60
+  },
+  {
+   "observation": "Phone field placeholder text still blurry; many fixations on it without clear confirmation; check the field's left text",
+   "decision": "fixate",
+   "x": 40,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 358.0,
+   "in_tok": 1644,
+   "out_tok": 73
+  },
+  {
+   "observation": "Phone field placeholder still blurry; left part near gaze is unclear, need sharper check",
+   "decision": "fixate",
+   "x": 30,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 40.0,
+   "fy": 358.0,
+   "in_tok": 1688,
+   "out_tok": 63
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; target text likely there but unconfirmed.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 30.0,
+   "fy": 358.0,
+   "in_tok": 1727,
+   "out_tok": 65
+  },
+  {
+   "observation": "Phone field placeholder still blurry; many fixations here without clear confirmation of the target text.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 358.0,
+   "in_tok": 1768,
+   "out_tok": 64
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; text near left unclear; try the lower area",
+   "decision": "fixate",
+   "x": 60,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 358.0,
+   "in_tok": 1808,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on empty lower-left area; phone field placeholder still unclear after many fixations, try elsewhere.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 520.0,
+   "in_tok": 1848,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on empty lower area near call-to-action; phone field placeholder still unclear, check it again",
+   "decision": "fixate",
+   "x": 60,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 1895,
+   "out_tok": 66
+  },
+  {
+   "observation": "Phone field placeholder still blurry; target text likely at field but unconfirmed; check the top row of buttons.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 358.0,
+   "in_tok": 1937,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on top avatar row; blurred icons only, no readable phone text here",
+   "decision": "fixate",
+   "x": 100,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 240.0,
+   "fy": 160.0,
+   "in_tok": 1983,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on phone field again; placeholder still blurry, unconfirmed after many fixations; try footer text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 642,
+   "belief_present": 55,
+   "fx": 100.0,
+   "fy": 358.0,
+   "in_tok": 2018,
+   "out_tok": 70
+  },
+  {
+   "observation": "Footer text at gaze reads a different number, 1-800-531-6154, not the target.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 358,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 642.0,
+   "in_tok": 2064,
+   "out_tok": 62
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; footer checked, different number.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 358,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 358.0,
+   "in_tok": 2102,
+   "out_tok": 60
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; footer checked, different number.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 358.0,
+   "in_tok": 2138,
+   "out_tok": 60
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; need sharper look at field text.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 300.0,
+   "in_tok": 2174,
+   "out_tok": 61
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; gaze at field again, unconfirmed.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 358,
+   "belief_present": 40,
+   "fx": 180.0,
+   "fy": 358.0,
+   "in_tok": 2211,
+   "out_tok": 66
+  },
+  {
+   "observation": "Phone field placeholder still blurry at gaze; text looks numeric but unreadable; need sharper check at field left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 130.0,
+   "fy": 358.0,
+   "in_tok": 2253,
+   "out_tok": 72
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; gaze at left edge again.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 358.0,
+   "in_tok": 2301,
+   "out_tok": 61
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; no sharp confirmation yet.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 358,
+   "belief_present": 55,
+   "fx": 60.0,
+   "fy": 358.0,
+   "in_tok": 2338,
+   "out_tok": 63
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; likely target field but unconfirmed.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 358,
+   "belief_present": 55,
+   "fx": 80.0,
+   "fy": 358.0,
+   "in_tok": 2377,
+   "out_tok": 64
+  },
+  {
+   "observation": "Phone field placeholder at left still obscured by blue dots; right side near x=330 unchecked",
+   "decision": "fixate",
+   "x": 330,
+   "y": 358,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 358.0,
+   "in_tok": 2417,
+   "out_tok": 218
+  },
+  {
+   "observation": "Gaze on the empty right side of phone field showing a plus sign; target text still unconfirmed",
+   "decision": "fixate",
+   "x": 120,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 358.0,
+   "in_tok": 2458,
+   "out_tok": 65
+  },
+  {
+   "observation": "Phone field placeholder still blurry at gaze; many fixations on it without sharp confirmation.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 358.0,
+   "in_tok": 2499,
+   "out_tok": 66
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; footer checked, different number.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 240.0,
+   "fy": 358.0,
+   "in_tok": 2541,
+   "out_tok": 65
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; unchecked regions remain elsewhere on screen.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 520.0,
+   "in_tok": 2577,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top avatar area; phone field placeholder still blurry, many fixations already spent there.",
+   "decision": "fixate",
+   "x": 92,
+   "y": 105,
+   "belief_present": 60,
+   "fx": 210.0,
+   "fy": 120.0,
+   "in_tok": 2622,
+   "out_tok": 66
+  },
+  {
+   "observation": "Phone field placeholder still blurry; many fixations spent; check top-right header area unchecked.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 45,
+   "belief_present": 55,
+   "fx": 92.0,
+   "fy": 105.0,
+   "in_tok": 2664,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top-right Skip button; phone field placeholder still blurry after many fixations; header checked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 358,
+   "belief_present": 40,
+   "fx": 370.0,
+   "fy": 45.0,
+   "in_tok": 2705,
+   "out_tok": 68
+  },
+  {
+   "observation": "Phone field placeholder still blurry at gaze; many fixations spent, text unreadable; unchecked areas remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 180.0,
+   "fy": 358.0,
+   "in_tok": 2749,
+   "out_tok": 73
+  },
+  {
+   "observation": "Phone field placeholder remains blurry; many fixations spent there without sharp confirmation.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 358,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 440.0,
+   "in_tok": 2798,
+   "out_tok": 64
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; gaze now on right side plus sign",
+   "decision": "fixate",
+   "x": 60,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 358.0,
+   "in_tok": 2838,
+   "out_tok": 63
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; need to check remaining unchecked areas, such as the left text.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 358,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 358.0,
+   "in_tok": 2877,
+   "out_tok": 71
+  },
+  {
+   "observation": "Phone field placeholder at gaze still blurry; many fixations spent, no sharp confirmation yet.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 30.0,
+   "fy": 358.0,
+   "in_tok": 2924,
+   "out_tok": 69
+  },
+  {
+   "observation": "Phone field placeholder at gaze still blurry after many fixations; unchecked areas remain elsewhere",
+   "decision": "fixate",
+   "x": 330,
+   "y": 358,
+   "belief_present": 40,
+   "fx": 30.0,
+   "fy": 358.0,
+   "in_tok": 2969,
+   "out_tok": 69
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; paragraph text above unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 262,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 358.0,
+   "in_tok": 3014,
+   "out_tok": 512
+  },
+  {
+   "observation": "Phone field placeholder still blurry; paragraph text above unchecked, gaze moving to it",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 262.0,
+   "in_tok": 3053,
+   "out_tok": 65
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; paragraph text above now checked, no clear target.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 3094,
+   "out_tok": 67
+  },
+  {
+   "observation": "Phone field placeholder still blurry; many fixations spent; checking the unchecked left-side text next.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 3137,
+   "out_tok": 67
+  },
+  {
+   "observation": "Phone field placeholder still blurry; unchecked left-side text near bottom-left remains; checking the lower-left area.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 3180,
+   "out_tok": 73
+  },
+  {
+   "observation": "Phone field placeholder still blurry; lower-left area unchecked, footer number differs; trying left text.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 90.0,
+   "fy": 300.0,
+   "in_tok": 3229,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on empty lower-left area; phone field placeholder still unreadable; trying the phone field text again.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 520.0,
+   "in_tok": 3273,
+   "out_tok": 69
+  },
+  {
+   "observation": "Phone field placeholder still blurry at gaze; many fixations spent, text unreadable; checking field right side.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 358,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 358.0,
+   "in_tok": 3318,
+   "out_tok": 70
+  },
+  {
+   "observation": "Phone field placeholder still blurry at right side; many fixations spent without sharp confirmation.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 358,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 358.0,
+   "in_tok": 3364,
+   "out_tok": 65
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; checking the field text at its center again.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 355,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 358.0,
+   "in_tok": 3405,
+   "out_tok": 62
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; need to check remaining areas like the right side of the field",
+   "decision": "fixate",
+   "x": 240,
+   "y": 355,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 355.0,
+   "in_tok": 3443,
+   "out_tok": 67
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; right side unchecked, gaze moving on.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 240.0,
+   "fy": 355.0,
+   "in_tok": 3486,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on empty right side of phone field; placeholder text still blurry, unconfirmed.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 358,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 300.0,
+   "in_tok": 3528,
+   "out_tok": 65
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; need a fresh check elsewhere on screen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 140.0,
+   "fy": 358.0,
+   "in_tok": 3569,
+   "out_tok": 67
+  },
+  {
+   "observation": "Footer number reads different; phone field placeholder still blurry; many fixations spent; check the empty lower-right area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 3612,
+   "out_tok": 71
+  },
+  {
+   "observation": "Phone field placeholder still blurry; many fixations spent; unchecked lower-right area near Skip remains",
+   "decision": "fixate",
+   "x": 330,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 3659,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower-right area; footer number differs, phone field placeholder still blurry; unchecked areas remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 330.0,
+   "fy": 620.0,
+   "in_tok": 3704,
+   "out_tok": 72
+  },
+  {
+   "observation": "Phone field placeholder at left still blurry after many fixations; trying one sharp check of its text.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 560.0,
+   "in_tok": 3752,
+   "out_tok": 463
+  },
+  {
+   "observation": "Phone field placeholder still blurry after many fixations; footer checked; trying remaining unchecked area.",
+   "decision": "absent",
+   "x": 330,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 90.0,
+   "fy": 358.0,
+   "in_tok": 3793,
+   "out_tok": 67
+  }
+ ]
+}

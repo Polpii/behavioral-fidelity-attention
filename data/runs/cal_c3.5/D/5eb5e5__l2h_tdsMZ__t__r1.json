@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "5eb5e5__l2h_tdsMZ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:54:47+00:00",
+ "seconds": 6.5,
+ "W": 1305,
+ "H": 666,
+ "fixations": [
+  [
+   652.5,
+   333.0
+  ],
+  [
+   652.0,
+   250.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  652,
+  250
+ ],
+ "steps": [
+  {
+   "observation": "Gaze centre shows a pink bar; a blurred label '{Smile}' sits just above, text unreadable.",
+   "decision": "fixate",
+   "x": 652,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 652.5,
+   "fy": 333.0,
+   "in_tok": 1958,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze shows '[ Smile ]' label clearly at center, matches target text.",
+   "decision": "found",
+   "x": 652,
+   "y": 250,
+   "belief_present": 95,
+   "fx": 652.0,
+   "fy": 250.0,
+   "in_tok": 2018,
+   "out_tok": 59
+  }
+ ]
+}

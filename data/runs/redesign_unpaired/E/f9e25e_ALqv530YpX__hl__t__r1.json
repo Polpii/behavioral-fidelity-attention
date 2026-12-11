@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   400.0,
+   220.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:59:41+00:00",
+ "seconds": 4.2,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   291.9,
+   203.3
+  ],
+  [
+   386.3,
+   229.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  432,
+  226
+ ],
+ "steps": [
+  {
+   "observation": "Center region shows blurred dropdown area; no legible '80 %' yet; peripheral text unreadable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1368,
+   "out_tok": 69
+  },
+  {
+   "observation": "Checkbox list visible sharply; Low, Normal checked; no '80 %' label here yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 291.9,
+   "fy": 203.3,
+   "in_tok": 1426,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows an orange-highlighted box reading 80% at right, appears to match target.",
+   "decision": "found",
+   "x": 432,
+   "y": 226,
+   "belief_present": 92,
+   "fx": 386.3,
+   "fy": 229.7,
+   "in_tok": 1468,
+   "out_tok": 62
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "agent": "D",
+ "task_id": "83b5c8_lwCx4Nt2lT",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:53:21+00:00",
+ "seconds": 54.5,
+ "W": 813,
+ "H": 669,
+ "fixations": [
+  [
+   406.5,
+   334.5
+  ],
+  [
+   400.0,
+   60.0
+  ],
+  [
+   400.0,
+   180.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   400.0,
+   640.0
+  ],
+  [
+   200.0,
+   650.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   100.0,
+   300.0
+  ],
+  [
+   120.0,
+   110.0
+  ],
+  [
+   600.0,
+   40.0
+  ],
+  [
+   740.0,
+   300.0
+  ],
+  [
+   780.0,
+   560.0
+  ],
+  [
+   780.0,
+   60.0
+  ],
+  [
+   560.0,
+   330.0
+  ],
+  [
+   400.0,
+   440.0
+  ],
+  [
+   200.0,
+   540.0
+  ],
+  [
+   100.0,
+   240.0
+  ],
+  [
+   60.0,
+   100.0
+  ],
+  [
+   40.0,
+   20.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   200.0,
+   200.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  200,
+  200
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with text lines; blue header bar not visible yet, large red banner at top",
+   "decision": "fixate",
+   "x": 400,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 406.5,
+   "fy": 334.5,
+   "in_tok": 1603,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red banner at top; blue header bar not yet seen clearly; text lines in middle.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 60.0,
+   "in_tok": 1654,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red banner at top and text list visible; no blue header bar seen yet in center.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 180.0,
+   "in_tok": 1692,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom; blue-ish bar near bottom edge, no clear Featured Game header seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 620.0,
+   "in_tok": 1727,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom; blue-ish bar near bottom edge, no clear header text yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 650,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 640.0,
+   "in_tok": 1774,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at bottom; blue-ish bar near bottom edge, no clear header text yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 650.0,
+   "in_tok": 1815,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at bottom-left; large blurred areas, no Featured Game header seen yet; unexplored regions remain on the left and top.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 100.0,
+   "fy": 600.0,
+   "in_tok": 1856,
+   "out_tok": 78
+  },
+  {
+   "observation": "Left list shows bargain words; no Featured Game header visible yet; top-left dark band unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 110,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 300.0,
+   "in_tok": 1910,
+   "out_tok": 67
+  },
+  {
+   "observation": "Thesaurus app; no Featured Game blue header seen yet; top-left and right areas unexplored",
+   "decision": "fixate",
+   "x": 600,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 110.0,
+   "in_tok": 1953,
+   "out_tok": 72
+  },
+  {
+   "observation": "Red banner at top; blue header bar with white text not yet seen clearly; right side unexplored",
+   "decision": "fixate",
+   "x": 740,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 40.0,
+   "in_tok": 1996,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right side shows thesaurus definitions; no blue Featured Game header visible yet, right edge unexplored.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 740.0,
+   "fy": 300.0,
+   "in_tok": 2036,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right side bottom shows bargaining text; blue Featured Game header not seen yet, unexplored area remains at top-right",
+   "decision": "fixate",
+   "x": 780,
+   "y": 60,
+   "belief_present": 30,
+   "fx": 780.0,
+   "fy": 560.0,
+   "in_tok": 2082,
+   "out_tok": 78
+  },
+  {
+   "observation": "Top-right corner near close button seen; no Featured Game header yet, unexplored area remains",
+   "decision": "fixate",
+   "x": 560,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 780.0,
+   "fy": 60.0,
+   "in_tok": 2131,
+   "out_tok": 63
+  },
+  {
+   "observation": "Center shows thesaurus definitions; no blue Featured Game header seen; middle-left area unexplored",
+   "decision": "fixate",
+   "x": 400,
+   "y": 440,
+   "belief_present": 25,
+   "fx": 560.0,
+   "fy": 330.0,
+   "in_tok": 2170,
+   "out_tok": 68
+  },
+  {
+   "observation": "Center shows thesaurus definitions; no blue Featured Game header seen; unexplored regions remain on the left-middle and top-left",
+   "decision": "fixate",
+   "x": 200,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 440.0,
+   "in_tok": 2214,
+   "out_tok": 77
+  },
+  {
+   "observation": "Left-middle area and bottom-left unexplored; no Featured Game header seen yet in periphery.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 540.0,
+   "in_tok": 2267,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left panel explored; no blue Featured Game header seen; top-left dark band still unclear.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 240.0,
+   "in_tok": 2310,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-left dark band near window title still unexplored; target blue header may be there",
+   "decision": "fixate",
+   "x": 40,
+   "y": 20,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 100.0,
+   "in_tok": 2350,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top-left area near window title explored; no Featured Game header seen; remaining unexplored regions are sparse.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 40.0,
+   "fy": 20.0,
+   "in_tok": 2383,
+   "out_tok": 69
+  },
+  {
+   "observation": "Explored most regions; no Featured Game blue header seen; remaining unexplored area is center-left near gaze.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 2428,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows bargain word list and red circle; no Featured Game header seen yet.",
+   "decision": "absent",
+   "x": 200,
+   "y": 200,
+   "belief_present": 15,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 2474,
+   "out_tok": 60
+  }
+ ]
+}

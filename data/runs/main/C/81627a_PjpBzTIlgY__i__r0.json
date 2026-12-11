@@ -1,0 +1,130 @@
+{
+ "agent": "C",
+ "task_id": "81627a_PjpBzTIlgY",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:20+00:00",
+ "seconds": 41.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   840.0,
+   625.0
+  ],
+  [
+   120.0,
+   630.0
+  ],
+  [
+   1080.0,
+   625.0
+  ],
+  [
+   360.0,
+   625.0
+  ],
+  [
+   600.0,
+   625.0
+  ],
+  [
+   1318.0,
+   625.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1318,
+  625
+ ],
+ "steps": [
+  {
+   "observation": "Blurred banner with blue area at center; nav icons row below at y~620; target is an icon with label, likely in nav row",
+   "decision": "fixate",
+   "x": 840,
+   "y": 625,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2549,
+   "out_tok": 72
+  },
+  {
+   "observation": "Nav row shows icons with labels; center one is Monitors, not Electronics; check left nav items.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 630,
+   "belief_present": 60,
+   "fx": 840.0,
+   "fy": 625.0,
+   "in_tok": 2610,
+   "out_tok": 66
+  },
+  {
+   "observation": "Nav row icons visible; Laptops sharp at left, others blurred; Electronics icon not yet seen clearly.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 625,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 630.0,
+   "in_tok": 2652,
+   "out_tok": 74
+  },
+  {
+   "observation": "Servers & Storage sharp under gaze; Electronics icon likely at blurred nav item near x=600 or 360.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 625,
+   "belief_present": 60,
+   "fx": 1080.0,
+   "fy": 625.0,
+   "in_tok": 2702,
+   "out_tok": 73
+  },
+  {
+   "observation": "Desktops sharp under gaze; Electronics label not matching; blurred item near x=600 unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 625,
+   "belief_present": 60,
+   "fx": 360.0,
+   "fy": 625.0,
+   "in_tok": 2751,
+   "out_tok": 69
+  },
+  {
+   "observation": "Workstations sharp under gaze now; not Electronics. Rightmost nav item at x~1318 still blurred, unchecked.",
+   "decision": "fixate",
+   "x": 1318,
+   "y": 625,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 625.0,
+   "in_tok": 2796,
+   "out_tok": 78
+  },
+  {
+   "observation": "Electronics headphone icon with label under gaze, matches target exactly.",
+   "decision": "found",
+   "x": 1318,
+   "y": 625,
+   "belief_present": 97,
+   "fx": 1318.0,
+   "fy": 625.0,
+   "in_tok": 2850,
+   "out_tok": 56
+  }
+ ]
+}

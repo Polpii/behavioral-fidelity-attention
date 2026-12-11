@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "72cfd2_AX5CV1bwsW__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   470.0,
+   335.0
+  ],
+  [
+   375.0,
+   330.0
+  ],
+  [
+   376.0,
+   430.0
+  ],
+  [
+   362.0,
+   540.0
+  ],
+  [
+   376.0,
+   215.0
+  ],
+  [
+   240.0,
+   220.0
+  ],
+  [
+   250.0,
+   325.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:02+00:00",
+ "seconds": 26.1,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   469.5,
+   337.0
+  ],
+  [
+   376.2,
+   336.2
+  ],
+  [
+   362.6,
+   426.0
+  ],
+  [
+   385.5,
+   535.2
+  ],
+  [
+   365.3,
+   236.2
+  ],
+  [
+   247.9,
+   213.1
+  ],
+  [
+   237.5,
+   344.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  237,
+  344
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; partial text 'TuTiTu' and 'English' nearby, left edge shows 'ia' text fragment.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 335,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1966,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on Kids Pedia tile; text readable but not the target; check other tiles",
+   "decision": "fixate",
+   "x": 375,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 469.5,
+   "fy": 337.0,
+   "in_tok": 2032,
+   "out_tok": 67
+  },
+  {
+   "observation": "Kids Pedia tile read; not target. Tiles above and below unreadable; check the tile below.",
+   "decision": "fixate",
+   "x": 376,
+   "y": 430,
+   "belief_present": 50,
+   "fx": 376.2,
+   "fy": 336.2,
+   "in_tok": 2070,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current tile shows a green cube character, text partly 'Ele...Box', not 'appu series'; check tile above or below.",
+   "decision": "fixate",
+   "x": 362,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 362.6,
+   "fy": 426.0,
+   "in_tok": 2112,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current tile shows Hooray Kids; text not target. Other tiles above unreadable, check top tile.",
+   "decision": "fixate",
+   "x": 376,
+   "y": 215,
+   "belief_present": 50,
+   "fx": 385.5,
+   "fy": 535.2,
+   "in_tok": 2161,
+   "out_tok": 68
+  },
+  {
+   "observation": "Kids TV tile under gaze, text partly readable as Kids TV, not appu series; left tiles unclear",
+   "decision": "fixate",
+   "x": 240,
+   "y": 220,
+   "belief_present": 40,
+   "fx": 365.3,
+   "fy": 236.2,
+   "in_tok": 2205,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange-highlighted tile on the left is unread; its label is blurred from here.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 325,
+   "belief_present": 35,
+   "fx": 247.9,
+   "fy": 213.1,
+   "in_tok": 2251,
+   "out_tok": 220
+  },
+  {
+   "observation": "Orange-highlighted tile at left reads 'Appu Series' clearly now under gaze.",
+   "decision": "found",
+   "x": 237,
+   "y": 344,
+   "belief_present": 95,
+   "fx": 237.5,
+   "fy": 344.7,
+   "in_tok": 2287,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "a42ac8_ZzkWbzSmwj",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:35+00:00",
+ "seconds": 16.3,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   185.0,
+   50.0
+  ],
+  [
+   37.0,
+   46.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  46
+ ],
+ "steps": [
+  {
+   "observation": "Blurred file explorer grid with folders; sharp area shows District Market image, not File.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1738,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred interface; menu bar at top with small text items, possibly File near top-left.",
+   "decision": "fixate",
+   "x": 185,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 120.0,
+   "in_tok": 1738,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blue tab at top-left likely the File menu, blurred; checking it.",
+   "decision": "fixate",
+   "x": 37,
+   "y": 46,
+   "belief_present": 80,
+   "fx": 185.0,
+   "fy": 50.0,
+   "in_tok": 1738,
+   "out_tok": 122
+  },
+  {
+   "observation": "Blue File tab at top-left, sharp under gaze, reads File.",
+   "decision": "found",
+   "x": 37,
+   "y": 46,
+   "belief_present": 95,
+   "fx": 37.0,
+   "fy": 46.0,
+   "in_tok": 1738,
+   "out_tok": 55
+  }
+ ]
+}

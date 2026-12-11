@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "578bc6",
+  "patience": 26,
+  "speed": 0.279,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1200.0,
+   250.0
+  ],
+  [
+   330.0,
+   260.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   1090.0,
+   268.0
+  ],
+  [
+   400.0,
+   260.0
+  ],
+  [
+   200.0,
+   260.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:50+00:00",
+ "seconds": 18.1,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1222.1,
+   198.1
+  ],
+  [
+   333.3,
+   110.8
+  ],
+  [
+   617.2,
+   268.0
+  ],
+  [
+   1087.6,
+   236.6
+  ],
+  [
+   416.3,
+   351.1
+  ],
+  [
+   211.4,
+   298.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  211,
+  265
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows a dark photo below gaze; no text visible; periphery shows blurred color blobs",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2695,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows a tan banner with 'WELLNESS' text, not the target; target is a yellow-tinted coronavirus banner.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 260,
+   "belief_present": 25,
+   "fx": 1222.1,
+   "fy": 198.1,
+   "in_tok": 2751,
+   "out_tok": 85
+  },
+  {
+   "observation": "Current gaze shows 'HEALTH TOPICS' header text; target banner not seen yet; peripheral banners are blurred.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 333.3,
+   "fy": 110.8,
+   "in_tok": 2807,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze on NUTRITION banner, not the target; other banners blurred in periphery",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 268,
+   "belief_present": 35,
+   "fx": 617.2,
+   "fy": 268.0,
+   "in_tok": 2860,
+   "out_tok": 69
+  },
+  {
+   "observation": "Women's wellness banner under gaze, not target; blurred banners left and middle unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 1087.6,
+   "fy": 236.6,
+   "in_tok": 2900,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on leftmost orange-bordered banner, blurred; its content is unclear, needs checking.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 416.3,
+   "fy": 351.1,
+   "in_tok": 2940,
+   "out_tok": 68
+  },
+  {
+   "observation": "Leftmost orange-bordered banner under gaze shows coronavirus-like grey-green art with text, matching target.",
+   "decision": "found",
+   "x": 211,
+   "y": 265,
+   "belief_present": 85,
+   "fx": 211.4,
+   "fy": 298.1,
+   "in_tok": 2984,
+   "out_tok": 70
+  }
+ ]
+}

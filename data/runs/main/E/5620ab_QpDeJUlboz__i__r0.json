@@ -1,0 +1,450 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_QpDeJUlboz",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   200.0,
+   130.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   60.0,
+   620.0
+  ],
+  [
+   340.0,
+   420.0
+  ],
+  [
+   380.0,
+   280.0
+  ],
+  [
+   120.0,
+   420.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   60.0,
+   120.0
+  ],
+  [
+   39.0,
+   87.0
+  ],
+  [
+   360.0,
+   100.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   340.0,
+   600.0
+  ],
+  [
+   359.0,
+   400.0
+  ],
+  [
+   380.0,
+   352.0
+  ],
+  [
+   60.0,
+   195.0
+  ],
+  [
+   60.0,
+   196.0
+  ],
+  [
+   49.0,
+   206.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:15:40+00:00",
+ "seconds": 34.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   181.4,
+   215.6
+  ],
+  [
+   210.8,
+   546.2
+  ],
+  [
+   178.9,
+   138.6
+  ],
+  [
+   199.6,
+   55.0
+  ],
+  [
+   250.8,
+   484.2
+  ],
+  [
+   213.1,
+   647.5
+  ],
+  [
+   47.8,
+   617.1
+  ],
+  [
+   334.0,
+   440.9
+  ],
+  [
+   369.2,
+   293.2
+  ],
+  [
+   119.9,
+   456.0
+  ],
+  [
+   62.0,
+   293.0
+  ],
+  [
+   39.3,
+   87.9
+  ],
+  [
+   39.0,
+   87.1
+  ],
+  [
+   334.8,
+   105.9
+  ],
+  [
+   218.5,
+   309.8
+  ],
+  [
+   359.5,
+   589.4
+  ],
+  [
+   350.9,
+   418.0
+  ],
+  [
+   374.9,
+   355.9
+  ],
+  [
+   14.8,
+   240.2
+  ],
+  [
+   49.0,
+   206.8
+  ],
+  [
+   49.2,
+   205.9
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  49,
+  205
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows menu items like 'Radio' and 'seen WiFi networks'; no color picker visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1330,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows WiFi menu items; no Color picker text visible in periphery yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 181.4,
+   "fy": 215.6,
+   "in_tok": 1390,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows list items; no Color picker text visible near gaze; lower area unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 210.8,
+   "fy": 546.2,
+   "in_tok": 1428,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred list items visible; no Color picker text seen yet; top and bottom unexplored",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 178.9,
+   "fy": 138.6,
+   "in_tok": 1467,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top bar and app title visible; no Color picker text seen; lower list area unexplored",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 199.6,
+   "fy": 55.0,
+   "in_tok": 1506,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows Connect list items; no Color picker text seen; lower area near bottom unexplored",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 55,
+   "fx": 250.8,
+   "fy": 484.2,
+   "in_tok": 1543,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at bottom button area; no Color picker text seen; unexplored regions remain on left and right edges.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 213.1,
+   "fy": 647.5,
+   "in_tok": 1586,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze at UUID/Version area; no Color picker visible; right side and mid-lower list unexplored.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 47.8,
+   "fy": 617.1,
+   "in_tok": 1631,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right side mid-screen unexplored; blurred icons at right edge, no Color picker text seen yet.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 334.0,
+   "fy": 440.9,
+   "in_tok": 1677,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right side checkboxes visible; left upper area and mid-left items unexplored; no Color picker text seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 369.2,
+   "fy": 293.2,
+   "in_tok": 1721,
+   "out_tok": 71
+  },
+  {
+   "observation": "Central area around Accounts visible; no Color picker text seen; left upper and mid-left items unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 119.9,
+   "fy": 456.0,
+   "in_tok": 1768,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many list items checked; no Color picker seen. Upper-left area near title and Messages unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 120,
+   "belief_present": 30,
+   "fx": 62.0,
+   "fy": 293.0,
+   "in_tok": 1812,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-left corner area; title and Messages region near; no Color picker text seen yet.",
+   "decision": "fixate",
+   "x": 39,
+   "y": 87,
+   "belief_present": 30,
+   "fx": 39.3,
+   "fy": 87.9,
+   "in_tok": 1854,
+   "out_tok": 70
+  },
+  {
+   "observation": "Checked many list items; no Color picker seen. Top-right and upper area near title unexplored.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 39.0,
+   "fy": 87.1,
+   "in_tok": 1895,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-right area near gaze is empty red-circled space; no Color picker text seen yet. Remaining unexplored areas are mostly checked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 334.8,
+   "fy": 105.9,
+   "in_tok": 1935,
+   "out_tok": 80
+  },
+  {
+   "observation": "No Color picker seen yet; right-middle area between UUID and Connect unexplored.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 218.5,
+   "fy": 309.8,
+   "in_tok": 1991,
+   "out_tok": 345
+  },
+  {
+   "observation": "Current gaze shows empty red-circled area on right; no Color picker text visible; right-middle unexplored.",
+   "decision": "fixate",
+   "x": 359,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 359.5,
+   "fy": 589.4,
+   "in_tok": 2029,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right-middle area near Accounts and checkbox is blurred; no Color picker text readable yet.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 352,
+   "belief_present": 35,
+   "fx": 350.9,
+   "fy": 418.0,
+   "in_tok": 2074,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred item near upper-left at y\u2248195 is unchecked; might be the target.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 195,
+   "belief_present": 45,
+   "fx": 374.9,
+   "fy": 355.9,
+   "in_tok": 2116,
+   "out_tok": 444
+  },
+  {
+   "observation": "Gaze at left edge; upper-left items around Usage Stats blurred; Color picker not yet seen, unchecked item near y=195 remains.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 196,
+   "belief_present": 35,
+   "fx": 14.8,
+   "fy": 240.2,
+   "in_tok": 2153,
+   "out_tok": 82
+  },
+  {
+   "observation": "Usage Stats item near gaze is blurred; target not yet seen clearly; unchecked item near y=195 remains.",
+   "decision": "fixate",
+   "x": 49,
+   "y": 206,
+   "belief_present": 25,
+   "fx": 49.0,
+   "fy": 206.8,
+   "in_tok": 2211,
+   "out_tok": 73
+  },
+  {
+   "observation": "Usage Stats area still blurred; no Color picker text seen after many fixations; list largely checked.",
+   "decision": "absent",
+   "x": 49,
+   "y": 205,
+   "belief_present": 15,
+   "fx": 49.2,
+   "fy": 205.9,
+   "in_tok": 2260,
+   "out_tok": 65
+  }
+ ]
+}

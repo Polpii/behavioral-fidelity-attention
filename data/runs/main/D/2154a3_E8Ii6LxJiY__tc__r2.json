@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "2154a3_E8Ii6LxJiY",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:30:42+00:00",
+ "seconds": 10.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   640.0,
+   170.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  580,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Center shows fragments of body text; no Reviews button visible; blue area top-left.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2255,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows About and BBlog nav items on blue bar; no Reviews visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 2305,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at search box top-right; no Reviews label visible; blue bar nav items seen earlier",
+   "decision": "fixate",
+   "x": 640,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 180.0,
+   "in_tok": 2346,
+   "out_tok": 66
+  },
+  {
+   "observation": "Reviews label appears sharp in the gaze circle on the blue nav bar, between BBlog and search box.",
+   "decision": "found",
+   "x": 580,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 640.0,
+   "fy": 170.0,
+   "in_tok": 2388,
+   "out_tok": 72
+  }
+ ]
+}

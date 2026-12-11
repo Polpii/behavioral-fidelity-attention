@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "57879f_X-IWiPqTyu__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   900.0,
+   250.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   150.0,
+   200.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   200.0,
+   800.0
+  ],
+  [
+   150.0,
+   800.0
+  ],
+  [
+   100.0,
+   800.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:35:04+00:00",
+ "seconds": 23.7,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   861.0,
+   310.4
+  ],
+  [
+   1001.7,
+   622.9
+  ],
+  [
+   413.3,
+   697.5
+  ],
+  [
+   165.4,
+   178.0
+  ],
+  [
+   425.3,
+   121.9
+  ],
+  [
+   195.7,
+   829.8
+  ],
+  [
+   148.3,
+   812.2
+  ],
+  [
+   99.3,
+   793.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  800
+ ],
+ "steps": [
+  {
+   "observation": "Central text panel visible; no black background seen yet, peripheral mostly grey and red blobs",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2360,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right side is plain grey; no black background visible yet; text panel center-left.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 861.0,
+   "fy": 310.4,
+   "in_tok": 2413,
+   "out_tok": 59
+  },
+  {
+   "observation": "Right side still plain grey; no black background visible; text panel left-center unexplored lower left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 1001.7,
+   "fy": 622.9,
+   "in_tok": 2448,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current text block is light background; no black background visible; left and top unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 413.3,
+   "fy": 697.5,
+   "in_tok": 2487,
+   "out_tok": 56
+  },
+  {
+   "observation": "Current gaze shows red and white top-left logo area; no black background here yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 165.4,
+   "fy": 178.0,
+   "in_tok": 2519,
+   "out_tok": 58
+  },
+  {
+   "observation": "Top header area sharp: GoDaddy copyright text, no black button here; unexplored lower-left and bottom.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 800,
+   "belief_present": 35,
+   "fx": 425.3,
+   "fy": 121.9,
+   "in_tok": 2553,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze at lower-left shows dark blotch near orange box; checking it for target button.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 195.7,
+   "fy": 829.8,
+   "in_tok": 2600,
+   "out_tok": 63
+  },
+  {
+   "observation": "Dark box with orange outline near sidebar shows partial word 'cure'; need to read full label.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 800,
+   "belief_present": 60,
+   "fx": 148.3,
+   "fy": 812.2,
+   "in_tok": 2639,
+   "out_tok": 318
+  },
+  {
+   "observation": "Dark box with orange outline at sidebar shows partial word; label reads 'Shop Secure Online' likely.",
+   "decision": "found",
+   "x": 60,
+   "y": 800,
+   "belief_present": 92,
+   "fx": 99.3,
+   "fy": 793.7,
+   "in_tok": 2680,
+   "out_tok": 69
+  }
+ ]
+}

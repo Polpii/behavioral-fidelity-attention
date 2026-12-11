@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "72cfd2_AX5CV1bwsW__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   470.0,
+   335.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   480.0,
+   440.0
+  ],
+  [
+   378.0,
+   550.0
+  ],
+  [
+   600.0,
+   500.0
+  ],
+  [
+   760.0,
+   470.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   780.0,
+   200.0
+  ],
+  [
+   400.0,
+   210.0
+  ],
+  [
+   760.0,
+   240.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1100.0,
+   260.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   1150.0,
+   470.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1000.0,
+   420.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:36:54+00:00",
+ "seconds": 40.8,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   478.9,
+   323.3
+  ],
+  [
+   714.6,
+   355.4
+  ],
+  [
+   469.3,
+   466.4
+  ],
+  [
+   394.6,
+   571.6
+  ],
+  [
+   619.6,
+   502.7
+  ],
+  [
+   770.6,
+   453.3
+  ],
+  [
+   417.0,
+   305.1
+  ],
+  [
+   803.4,
+   182.8
+  ],
+  [
+   422.0,
+   198.0
+  ],
+  [
+   787.9,
+   268.3
+  ],
+  [
+   971.1,
+   497.8
+  ],
+  [
+   999.4,
+   537.9
+  ],
+  [
+   1152.7,
+   248.2
+  ],
+  [
+   1088.8,
+   599.3
+  ],
+  [
+   1153.2,
+   485.6
+  ],
+  [
+   1086.2,
+   288.3
+  ],
+  [
+   982.0,
+   434.9
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  981,
+  434
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on blurred center; text at left edge reads partially, dark panel with small text; check left panel.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 335,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1956,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Kids Pedia panel; text readable but not target; check the TuTiTu English panel next",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 478.9,
+   "fy": 323.3,
+   "in_tok": 2012,
+   "out_tok": 68
+  },
+  {
+   "observation": "TuTiTu Language Learn English to Chinese panel visible; not target. Need to check other panels.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 440,
+   "belief_present": 55,
+   "fx": 714.6,
+   "fy": 355.4,
+   "in_tok": 2056,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on eLearn Box panel; not target. Hoopla tile below is unread.",
+   "decision": "fixate",
+   "x": 378,
+   "y": 550,
+   "belief_present": 60,
+   "fx": 469.3,
+   "fy": 466.4,
+   "in_tok": 2099,
+   "out_tok": 63
+  },
+  {
+   "observation": "Hoopla Kidz panel under gaze, not target; no appu series visible yet",
+   "decision": "fixate",
+   "x": 600,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 394.6,
+   "fy": 571.6,
+   "in_tok": 2138,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows TuTiTu panel bottom; target text not yet seen. Check remaining tiles.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 619.6,
+   "fy": 502.7,
+   "in_tok": 2175,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on TuTiTu SO panel bottom-right; text unreadable, no appu series seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 770.6,
+   "fy": 453.3,
+   "in_tok": 2221,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Kids Pedia tile; no appu series seen yet, remaining tiles unchecked at top and right.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 417.0,
+   "fy": 305.1,
+   "in_tok": 2267,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on TuTiTu Language panel top; text readable but not appu series; remaining tiles unchecked",
+   "decision": "fixate",
+   "x": 400,
+   "y": 210,
+   "belief_present": 50,
+   "fx": 803.4,
+   "fy": 182.8,
+   "in_tok": 2316,
+   "out_tok": 70
+  },
+  {
+   "observation": "KidsTV 123 tile under gaze, not target; remaining tiles unchecked on right side",
+   "decision": "fixate",
+   "x": 760,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 422.0,
+   "fy": 198.0,
+   "in_tok": 2362,
+   "out_tok": 65
+  },
+  {
+   "observation": "Checked most left and center tiles; right side tiles and bottom-right remain unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 787.9,
+   "fy": 268.3,
+   "in_tok": 2403,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on TuTiTu Specials tile bottom-right; text partly visible, not yet clearly appu series.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 971.1,
+   "fy": 497.8,
+   "in_tok": 2440,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on TuTiTu Specials tile; right edge tiles unchecked, appu series not seen yet",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 260,
+   "belief_present": 35,
+   "fx": 999.4,
+   "fy": 537.9,
+   "in_tok": 2488,
+   "out_tok": 76
+  },
+  {
+   "observation": "Right edge tile under gaze shows Toy video; appu series text not visible; lower right partly unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1152.7,
+   "fy": 248.2,
+   "in_tok": 2535,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right corner under gaze is dark; right tiles partly unread, no appu series seen yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 1088.8,
+   "fy": 599.3,
+   "in_tok": 2581,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right edge tiles partly unread; top-right tile and lower right remain; no appu series seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1153.2,
+   "fy": 485.6,
+   "in_tok": 2626,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right tiles checked mostly; top-right Toy tile and bottom-right region read; no appu series seen yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 1086.2,
+   "fy": 288.3,
+   "in_tok": 2670,
+   "out_tok": 71
+  },
+  {
+   "observation": "Most tiles checked; no appu series text seen; right edge partly unread, giving up soon.",
+   "decision": "absent",
+   "x": 981,
+   "y": 434,
+   "belief_present": 12,
+   "fx": 982.0,
+   "fy": 434.9,
+   "in_tok": 2716,
+   "out_tok": 63
+  }
+ ]
+}

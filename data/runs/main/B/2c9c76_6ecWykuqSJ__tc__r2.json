@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "2c9c76_6ecWykuqSJ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:12+00:00",
+ "seconds": 8.6,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   640.0,
+   355.0
+  ],
+  [
+   640.0,
+   540.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  651,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google page with a right-side panel of grey menu items; target not clear yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 355,
+   "belief_present": 55,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1505,
+   "out_tok": 67
+  },
+  {
+   "observation": "Menu list visible; Settings label near bottom at left panel, blurred, not yet clear.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 355.0,
+   "in_tok": 1505,
+   "out_tok": 64
+  },
+  {
+   "observation": "Settings item with gear icon is sharp inside the red circle at gaze.",
+   "decision": "found",
+   "x": 651,
+   "y": 541,
+   "belief_present": 97,
+   "fx": 640.0,
+   "fy": 540.0,
+   "in_tok": 1505,
+   "out_tok": 56
+  }
+ ]
+}

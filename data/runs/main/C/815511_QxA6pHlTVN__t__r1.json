@@ -1,0 +1,220 @@
+{
+ "agent": "C",
+ "task_id": "815511_QxA6pHlTVN",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:43:02+00:00",
+ "seconds": 48.1,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   350.0,
+   30.0
+  ],
+  [
+   350.0,
+   165.0
+  ],
+  [
+   600.0,
+   560.0
+  ],
+  [
+   470.0,
+   600.0
+  ],
+  [
+   345.0,
+   570.0
+  ],
+  [
+   220.0,
+   185.0
+  ],
+  [
+   90.0,
+   165.0
+  ],
+  [
+   600.0,
+   165.0
+  ],
+  [
+   220.0,
+   375.0
+  ],
+  [
+   90.0,
+   375.0
+  ],
+  [
+   55.0,
+   476.0
+  ],
+  [
+   60.0,
+   560.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  476
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grid of book/cover thumbnails; top bar has faint text; nothing legible near gaze.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 30,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1840,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top bar faint text near gaze; green-outlined card at top; target text not legible yet.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 165,
+   "belief_present": 60,
+   "fx": 350.0,
+   "fy": 30.0,
+   "in_tok": 1898,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows Sketches card, not Studies; other cards blurred, need inspection elsewhere.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 350.0,
+   "fy": 165.0,
+   "in_tok": 1937,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom-center empty area; blurred dark panel, no legible label; unchecked regions remain.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 560.0,
+   "in_tok": 1982,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left card at (345,570) has blurred label; unchecked, likely candidate for Studies.",
+   "decision": "fixate",
+   "x": 345,
+   "y": 570,
+   "belief_present": 50,
+   "fx": 470.0,
+   "fy": 600.0,
+   "in_tok": 2028,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows Research card at gaze, not Studies; top-left and top-right cards unchecked.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 185,
+   "belief_present": 60,
+   "fx": 345.0,
+   "fy": 570.0,
+   "in_tok": 2072,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Quick Notes card; Studies not legible here; top-left and top-right cards unchecked.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 165,
+   "belief_present": 60,
+   "fx": 220.0,
+   "fy": 185.0,
+   "in_tok": 2116,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current sharp view shows All pages card; Studies not legible; top-right cards unchecked",
+   "decision": "fixate",
+   "x": 600,
+   "y": 165,
+   "belief_present": 60,
+   "fx": 90.0,
+   "fy": 165.0,
+   "in_tok": 2161,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows Drafts card, not Studies; remaining unchecked cards are blurred, e.g. Annotation row left side.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 375,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 165.0,
+   "in_tok": 2200,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current sharp view shows Algebra of Logic card; Studies not legible; left-top and bottom cards unchecked",
+   "decision": "fixate",
+   "x": 90,
+   "y": 375,
+   "belief_present": 55,
+   "fx": 220.0,
+   "fy": 375.0,
+   "in_tok": 2254,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows Principia card; Studies section header at bottom-left is unchecked.",
+   "decision": "fixate",
+   "x": 55,
+   "y": 476,
+   "belief_present": 70,
+   "fx": 90.0,
+   "fy": 375.0,
+   "in_tok": 2302,
+   "out_tok": 124
+  },
+  {
+   "observation": "Studies header is at bottom-left, label legible in periphery; the card below it is blurred.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 70,
+   "fx": 55.0,
+   "fy": 476.0,
+   "in_tok": 2339,
+   "out_tok": 63
+  },
+  {
+   "observation": "Studies section header is legible at bottom-left, seen earlier at fixation 12.",
+   "decision": "found",
+   "x": 55,
+   "y": 476,
+   "belief_present": 90,
+   "fx": 60.0,
+   "fy": 560.0,
+   "in_tok": 2378,
+   "out_tok": 346
+  }
+ ]
+}

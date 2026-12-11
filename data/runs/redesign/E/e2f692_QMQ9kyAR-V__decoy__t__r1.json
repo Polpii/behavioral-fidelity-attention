@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "e2f692_QMQ9kyAR-V__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   700.0,
+   380.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   830.0,
+   440.0
+  ],
+  [
+   882.0,
+   400.0
+  ],
+  [
+   885.0,
+   520.0
+  ],
+  [
+   880.0,
+   540.0
+  ],
+  [
+   880.0,
+   570.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:26:30+00:00",
+ "seconds": 20.8,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   709.9,
+   388.8
+  ],
+  [
+   990.9,
+   343.0
+  ],
+  [
+   836.5,
+   462.4
+  ],
+  [
+   885.8,
+   394.3
+  ],
+  [
+   899.6,
+   508.4
+  ],
+  [
+   879.7,
+   549.9
+  ],
+  [
+   878.8,
+   571.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  878,
+  571
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text block in center; target not readable yet, peripheral layout shows text panels.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2539,
+   "out_tok": 62
+  },
+  {
+   "observation": "Centre text block readable only near gaze; no Countryside label visible yet; check other text panels.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 709.9,
+   "fy": 388.8,
+   "in_tok": 2590,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on coastal photo with WEBCAMS label above; no Countryside label readable nearby yet.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 440,
+   "belief_present": 55,
+   "fx": 990.9,
+   "fy": 343.0,
+   "in_tok": 2630,
+   "out_tok": 69
+  },
+  {
+   "observation": "Vertical label text visible at left edge of photo panel, unreadable; checking it.",
+   "decision": "fixate",
+   "x": 882,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 836.5,
+   "fy": 462.4,
+   "in_tok": 2675,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on vertical label 'Coast' in photo panel; text reads Coast, not Countryside; lower vertical label 'side' unread.",
+   "decision": "fixate",
+   "x": 885,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 885.8,
+   "fy": 394.3,
+   "in_tok": 2712,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on lower vertical label reading 'side'; likely Countryside label is the vertical text below Coast panel, verifying.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 540,
+   "belief_present": 80,
+   "fx": 899.6,
+   "fy": 508.4,
+   "in_tok": 2769,
+   "out_tok": 76
+  },
+  {
+   "observation": "Vertical label reads 'ntrysid' near gaze; full word Countryside appears in panel below Coast.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 570,
+   "belief_present": 90,
+   "fx": 879.7,
+   "fy": 549.9,
+   "in_tok": 2821,
+   "out_tok": 70
+  },
+  {
+   "observation": "Vertical label reads 'ntrysid' near gaze; Countryside label in panel below Coast, nearly confirmed.",
+   "decision": "found",
+   "x": 878,
+   "y": 571,
+   "belief_present": 95,
+   "fx": 878.8,
+   "fy": 571.9,
+   "in_tok": 2867,
+   "out_tok": 73
+  }
+ ]
+}

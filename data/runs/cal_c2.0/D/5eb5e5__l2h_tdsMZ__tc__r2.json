@@ -1,0 +1,329 @@
+{
+ "agent": "D",
+ "task_id": "5eb5e5__l2h_tdsMZ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:57:49+00:00",
+ "seconds": 62.3,
+ "W": 1305,
+ "H": 666,
+ "fixations": [
+  [
+   652.5,
+   333.0
+  ],
+  [
+   652.0,
+   250.0
+  ],
+  [
+   652.0,
+   455.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   1150.0,
+   420.0
+  ],
+  [
+   1150.0,
+   420.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   880.0,
+   470.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1200.0,
+   300.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   200.0,
+   100.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   700.0,
+   130.0
+  ],
+  [
+   300.0,
+   30.0
+  ],
+  [
+   100.0,
+   60.0
+  ],
+  [
+   52.0,
+   112.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  52,
+  112
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on pink bar; sharp text '{ Smile }' above at top-center, not target yet.",
+   "decision": "fixate",
+   "x": 652,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 652.5,
+   "fy": 333.0,
+   "in_tok": 1964,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp '[ Smile ]' on green background at centre; background is not grey. Check lower blurred label.",
+   "decision": "fixate",
+   "x": 652,
+   "y": 455,
+   "belief_present": 45,
+   "fx": 652.0,
+   "fy": 250.0,
+   "in_tok": 2020,
+   "out_tok": 220
+  },
+  {
+   "observation": "Current label is on green, not grey; checking the dark grey-looking top-right area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 652.0,
+   "fy": 455.0,
+   "in_tok": 2065,
+   "out_tok": 242
+  },
+  {
+   "observation": "Top-right area is dark maroon, no readable label; other labels were on green, not grey.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 60.0,
+   "in_tok": 2102,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on left green area; no grey background visible nearby; unexplored left and bottom regions remain.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 420.0,
+   "in_tok": 2140,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on bottom-left orange area; no grey background visible; unexplored regions remain at right.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 600.0,
+   "in_tok": 2184,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on bottom-right blue-grey area; no readable label here yet, right side unexplored.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 600.0,
+   "in_tok": 2227,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on dark area right-center; no readable label here; grey background not yet found.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1150.0,
+   "fy": 420.0,
+   "in_tok": 2270,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on dark right-center area; no grey background or target label seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1150.0,
+   "fy": 420.0,
+   "in_tok": 2307,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on bottom-center reddish strip; no readable grey-background label here yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2341,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on green area with label; no grey background visible yet; right-top region unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 880.0,
+   "fy": 470.0,
+   "in_tok": 2379,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on top-right dark area; no readable label; grey background not seen yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 2418,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on green area right of centre; no grey background or target label visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 300.0,
+   "in_tok": 2455,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on dark green-area right side; no grey background label visible; left-top region unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 100,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 2489,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-left area has a faint decorative text label; no grey background target seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 100.0,
+   "in_tok": 2529,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on pink bar; unexplored grey background areas remain, mainly top-left and upper-right regions.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 330.0,
+   "in_tok": 2564,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on pink-grey bar at top; no readable grey-background target label here yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 30,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 130.0,
+   "in_tok": 2610,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at top-left; faint decorative text nearby, no grey label seen yet; top-left corner unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 30.0,
+   "in_tok": 2648,
+   "out_tok": 72
+  },
+  {
+   "observation": "Small '[ Smile ]' label sits on a light grey bar at top-left, unverified.",
+   "decision": "fixate",
+   "x": 52,
+   "y": 112,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 60.0,
+   "in_tok": 2696,
+   "out_tok": 202
+  },
+  {
+   "observation": "Current gaze shows small '[ Smile ]' label on light grey bar at top-left, sharp and readable",
+   "decision": "found",
+   "x": 52,
+   "y": 112,
+   "belief_present": 90,
+   "fx": 52.0,
+   "fy": 112.0,
+   "in_tok": 2736,
+   "out_tok": 72
+  }
+ ]
+}

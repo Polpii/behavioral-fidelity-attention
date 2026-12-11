@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "563395_655LWjSa7d__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0ebc10",
+  "patience": 14,
+  "speed": -0.14,
+  "hasty": 0.311,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   490.0
+  ],
+  [
+   597.0,
+   575.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:24:47+00:00",
+ "seconds": 11.9,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   597.8,
+   499.8
+  ],
+  [
+   590.4,
+   593.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  590,
+  574
+ ],
+ "steps": [
+  {
+   "observation": "Navigation bar visible with Calendar and News; a partly hidden label left of Calendar, possibly Welcome.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 490,
+   "belief_present": 45,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2549,
+   "out_tok": 72
+  },
+  {
+   "observation": "Nav bar with Get Involved, Calendar, News; Welcome text appears just below, likely the target.",
+   "decision": "fixate",
+   "x": 597,
+   "y": 575,
+   "belief_present": 70,
+   "fx": 597.8,
+   "fy": 499.8,
+   "in_tok": 2610,
+   "out_tok": 68
+  },
+  {
+   "observation": "Welcome text is sharp inside the circle at center, matching target label.",
+   "decision": "found",
+   "x": 590,
+   "y": 574,
+   "belief_present": 95,
+   "fx": 590.4,
+   "fy": 593.5,
+   "in_tok": 2654,
+   "out_tok": 54
+  }
+ ]
+}

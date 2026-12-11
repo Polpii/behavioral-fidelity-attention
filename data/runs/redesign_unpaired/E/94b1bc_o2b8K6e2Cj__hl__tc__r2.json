@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "94b1bc_o2b8K6e2Cj__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "192583",
+  "patience": 45,
+  "speed": 0.303,
+  "hasty": 0.132,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   470.0
+  ],
+  [
+   205.0,
+   457.0
+  ],
+  [
+   205.0,
+   457.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:29+00:00",
+ "seconds": 6.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   205.2,
+   483.4
+  ],
+  [
+   205.2,
+   455.8
+  ],
+  [
+   205.0,
+   457.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  457
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on purple ad box; text reads Download Vice City Zombie Mod, not target.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1352,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on center; white banner above reads Cheats GTA VC - Player, close to target text.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 457,
+   "belief_present": 70,
+   "fx": 205.2,
+   "fy": 483.4,
+   "in_tok": 1406,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Cheats GTA VC - Player banner; text looks like target, verifying closely.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 457,
+   "belief_present": 70,
+   "fx": 205.2,
+   "fy": 455.8,
+   "in_tok": 1447,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on white banner reading Cheats GTA VC - Player, matching target text.",
+   "decision": "found",
+   "x": 205,
+   "y": 457,
+   "belief_present": 92,
+   "fx": 205.0,
+   "fy": 457.1,
+   "in_tok": 1491,
+   "out_tok": 61
+  }
+ ]
+}

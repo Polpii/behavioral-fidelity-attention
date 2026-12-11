@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "9b3896_d7TnE06IBz",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a02b6",
+  "patience": 21,
+  "speed": -0.197,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   470.0,
+   330.0
+  ],
+  [
+   470.0,
+   250.0
+  ],
+  [
+   620.0,
+   240.0
+  ],
+  [
+   820.0,
+   420.0
+  ],
+  [
+   834.0,
+   600.0
+  ],
+  [
+   400.0,
+   540.0
+  ],
+  [
+   760.0,
+   420.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   640.0
+  ],
+  [
+   260.0,
+   600.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   107.0,
+   411.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:42:21+00:00",
+ "seconds": 30.2,
+ "W": 1068,
+ "H": 667,
+ "fixations": [
+  [
+   534.0,
+   333.5
+  ],
+  [
+   479.7,
+   337.2
+  ],
+  [
+   468.6,
+   253.8
+  ],
+  [
+   650.6,
+   256.9
+  ],
+  [
+   834.9,
+   415.3
+  ],
+  [
+   843.0,
+   617.1
+  ],
+  [
+   413.5,
+   545.8
+  ],
+  [
+   781.1,
+   417.7
+  ],
+  [
+   339.1,
+   560.3
+  ],
+  [
+   295.6,
+   651.9
+  ],
+  [
+   262.8,
+   592.6
+  ],
+  [
+   107.9,
+   411.8
+  ],
+  [
+   106.9,
+   411.1
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  106,
+  411
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows a light panel with small text 'Poorest Covid' partly visible; black region right of it.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 534.0,
+   "fy": 333.5,
+   "in_tok": 1866,
+   "out_tok": 67
+  },
+  {
+   "observation": "Panel text near gaze reads 'Calls For Boosted Covid'; target black background not seen yet",
+   "decision": "fixate",
+   "x": 470,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 479.7,
+   "fy": 337.2,
+   "in_tok": 1922,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current fixation shows news headline text on light panel; no black target background here yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 468.6,
+   "fy": 253.8,
+   "in_tok": 1965,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on a photo of a man at trading floor; no text label visible here.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 650.6,
+   "fy": 256.9,
+   "in_tok": 1999,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on trading photo caption text area; no black background target seen yet here.",
+   "decision": "fixate",
+   "x": 834,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 834.9,
+   "fy": 415.3,
+   "in_tok": 2033,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on article text near red circle; no black background target visible here yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 843.0,
+   "fy": 617.1,
+   "in_tok": 2067,
+   "out_tok": 56
+  },
+  {
+   "observation": "Gaze on news list near Police Chief headline; no black background target seen yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 413.5,
+   "fy": 545.8,
+   "in_tok": 2099,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze on article text near photo; no black target background visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 781.1,
+   "fy": 417.7,
+   "in_tok": 2134,
+   "out_tok": 55
+  },
+  {
+   "observation": "Current gaze on news list; no black background target visible; unexplored left and bottom areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 339.1,
+   "fy": 560.3,
+   "in_tok": 2165,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red circle shows news list with Forbes and Thomas Really headline; no black background target yet.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 295.6,
+   "fy": 651.9,
+   "in_tok": 2205,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows news list and photo; no black background with target label seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 262.8,
+   "fy": 592.6,
+   "in_tok": 2245,
+   "out_tok": 56
+  },
+  {
+   "observation": "Gaze on left sidebar list; target label not yet clearly read; black background not seen here.",
+   "decision": "fixate",
+   "x": 107,
+   "y": 411,
+   "belief_present": 35,
+   "fx": 107.9,
+   "fy": 411.8,
+   "in_tok": 2277,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left sidebar items visible; no black-background 'Hot? Don't panic!' label seen yet.",
+   "decision": "absent",
+   "x": 106,
+   "y": 411,
+   "belief_present": 10,
+   "fx": 106.9,
+   "fy": 411.1,
+   "in_tok": 2316,
+   "out_tok": 66
+  }
+ ]
+}

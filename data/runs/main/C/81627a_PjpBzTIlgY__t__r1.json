@@ -1,0 +1,190 @@
+{
+ "agent": "C",
+ "task_id": "81627a_PjpBzTIlgY",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:37+00:00",
+ "seconds": 44.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   330.0,
+   75.0
+  ],
+  [
+   500.0,
+   70.0
+  ],
+  [
+   700.0,
+   72.0
+  ],
+  [
+   1130.0,
+   40.0
+  ],
+  [
+   1100.0,
+   630.0
+  ],
+  [
+   340.0,
+   640.0
+  ],
+  [
+   120.0,
+   640.0
+  ],
+  [
+   600.0,
+   630.0
+  ],
+  [
+   840.0,
+   630.0
+  ],
+  [
+   1320.0,
+   625.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1320,
+  625
+ ],
+ "steps": [
+  {
+   "observation": "Blurred hero banner; top nav bar and category row visible but text unreadable at periphery.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 75,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2525,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top nav shows Solutions and Services near gaze; Electronics not seen yet, likely in blurred top nav right of Services",
+   "decision": "fixate",
+   "x": 500,
+   "y": 70,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 75.0,
+   "in_tok": 2578,
+   "out_tok": 75
+  },
+  {
+   "observation": "Top nav near Support and Deals sharp; Electronics not here, check blurred items right of Deals.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 72,
+   "belief_present": 60,
+   "fx": 500.0,
+   "fy": 70.0,
+   "in_tok": 2629,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp nav shows Financing; Electronics not here. Blurred items at top right remain unchecked.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 40,
+   "belief_present": 55,
+   "fx": 700.0,
+   "fy": 72.0,
+   "in_tok": 2672,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sign In and Cart sharp at top right; Electronics not among them; left nav row blurred",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 630,
+   "belief_present": 45,
+   "fx": 1130.0,
+   "fy": 40.0,
+   "in_tok": 2717,
+   "out_tok": 70
+  },
+  {
+   "observation": "Category row icons blurred; labels unreadable except Servers & Storage; left items unchecked.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 640,
+   "belief_present": 55,
+   "fx": 1100.0,
+   "fy": 630.0,
+   "in_tok": 2758,
+   "out_tok": 70
+  },
+  {
+   "observation": "Desktops sharp in category row; left category items blurred, labels unreadable, Electronics possibly there",
+   "decision": "fixate",
+   "x": 120,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 340.0,
+   "fy": 640.0,
+   "in_tok": 2799,
+   "out_tok": 67
+  },
+  {
+   "observation": "Laptops sharp at gaze; Electronics not here. Category icons at center-right blurred, unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 630,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 640.0,
+   "in_tok": 2842,
+   "out_tok": 70
+  },
+  {
+   "observation": "Workstations sharp at gaze; Electronics not here. Blurred category icon at center-right unchecked.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 630,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 630.0,
+   "in_tok": 2888,
+   "out_tok": 69
+  },
+  {
+   "observation": "Monitors sharp at gaze; rightmost category item near x=1320 blurred, unchecked.",
+   "decision": "fixate",
+   "x": 1320,
+   "y": 625,
+   "belief_present": 40,
+   "fx": 840.0,
+   "fy": 630.0,
+   "in_tok": 2933,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze at rightmost category; Electronics label sharp inside red circle, matches target.",
+   "decision": "found",
+   "x": 1320,
+   "y": 625,
+   "belief_present": 97,
+   "fx": 1320.0,
+   "fy": 625.0,
+   "in_tok": 2977,
+   "out_tok": 63
+  }
+ ]
+}

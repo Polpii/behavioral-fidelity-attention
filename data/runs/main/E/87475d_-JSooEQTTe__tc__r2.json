@@ -1,0 +1,773 @@
+{
+ "agent": "E",
+ "task_id": "87475d_-JSooEQTTe",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f34813",
+  "patience": 28,
+  "speed": 0.152,
+  "hasty": 0.013,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   520.0
+  ],
+  [
+   611.0,
+   500.0
+  ],
+  [
+   760.0,
+   400.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   1040.0,
+   215.0
+  ],
+  [
+   1140.0,
+   180.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   380.0,
+   330.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   1005.0,
+   731.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   700.0,
+   180.0
+  ],
+  [
+   1040.0,
+   640.0
+  ],
+  [
+   1020.0,
+   570.0
+  ],
+  [
+   330.0,
+   420.0
+  ],
+  [
+   240.0,
+   240.0
+  ],
+  [
+   150.0,
+   180.0
+  ],
+  [
+   300.0,
+   180.0
+  ],
+  [
+   470.0,
+   178.0
+  ],
+  [
+   600.0,
+   178.0
+  ],
+  [
+   860.0,
+   178.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   120.0,
+   480.0
+  ],
+  [
+   100.0,
+   700.0
+  ],
+  [
+   60.0,
+   470.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   470.0,
+   700.0
+  ],
+  [
+   640.0,
+   400.0
+  ],
+  [
+   760.0,
+   180.0
+  ],
+  [
+   640.0,
+   175.0
+  ],
+  [
+   1000.0,
+   178.0
+  ],
+  [
+   1000.0,
+   38.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:34:11+00:00",
+ "seconds": 121.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   611.4,
+   500.3
+  ],
+  [
+   611.0,
+   500.0
+  ],
+  [
+   783.9,
+   431.1
+  ],
+  [
+   985.6,
+   255.9
+  ],
+  [
+   1040.0,
+   210.5
+  ],
+  [
+   1127.8,
+   177.1
+  ],
+  [
+   700.4,
+   719.2
+  ],
+  [
+   379.3,
+   409.0
+  ],
+  [
+   392.6,
+   333.2
+  ],
+  [
+   179.3,
+   562.9
+  ],
+  [
+   396.2,
+   737.2
+  ],
+  [
+   1005.0,
+   731.8
+  ],
+  [
+   1005.1,
+   731.0
+  ],
+  [
+   290.1,
+   450.6
+  ],
+  [
+   637.4,
+   574.4
+  ],
+  [
+   305.0,
+   291.0
+  ],
+  [
+   174.8,
+   572.3
+  ],
+  [
+   801.4,
+   286.8
+  ],
+  [
+   1063.7,
+   634.0
+  ],
+  [
+   1018.5,
+   569.6
+  ],
+  [
+   401.3,
+   381.9
+  ],
+  [
+   241.0,
+   235.0
+  ],
+  [
+   153.4,
+   182.7
+  ],
+  [
+   303.6,
+   173.2
+  ],
+  [
+   487.2,
+   162.4
+  ],
+  [
+   575.0,
+   171.0
+  ],
+  [
+   865.1,
+   165.9
+  ],
+  [
+   1010.6,
+   265.2
+  ],
+  [
+   210.7,
+   587.7
+  ],
+  [
+   107.1,
+   712.9
+  ],
+  [
+   108.0,
+   451.5
+  ],
+  [
+   344.9,
+   593.8
+  ],
+  [
+   448.3,
+   682.4
+  ],
+  [
+   677.0,
+   410.1
+  ],
+  [
+   766.7,
+   198.6
+  ],
+  [
+   633.9,
+   184.4
+  ],
+  [
+   1028.2,
+   110.0
+  ],
+  [
+   998.7,
+   31.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  40
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; central area shows white blob with dark text-like band, no clear Search label yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 520,
+   "belief_present": 30,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2344,
+   "out_tok": 66
+  },
+  {
+   "observation": "Central element is dark textured box with white top; no readable Search label yet.",
+   "decision": "fixate",
+   "x": 611,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 611.4,
+   "fy": 500.3,
+   "in_tok": 2399,
+   "out_tok": 56
+  },
+  {
+   "observation": "Central dark textured box with white top; no readable label; periphery blurred.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 611.0,
+   "fy": 500.0,
+   "in_tok": 2431,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current view shows promo text '110 up to + Months' and 'Bonus Cash', no Search label; blurred periphery elsewhere.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 783.9,
+   "fy": 431.1,
+   "in_tok": 2464,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on dark bar near top-right with Poker Town text; no Search label readable yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 215,
+   "belief_present": 50,
+   "fx": 985.6,
+   "fy": 255.9,
+   "in_tok": 2519,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp view shows 'Poker Tournaments' bar; no Search label here yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 180,
+   "belief_present": 45,
+   "fx": 1040.0,
+   "fy": 210.5,
+   "in_tok": 2560,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp view shows PartyPoker logo and 2011 WS text; no Search label seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 1127.8,
+   "fy": 177.1,
+   "in_tok": 2607,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows 'stings' and '2005 alone' text, 'lion' large; no Search label visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 700.4,
+   "fy": 719.2,
+   "in_tok": 2650,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows $1,000 rows with Review buttons; no Search label visible yet in sharp area.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 379.3,
+   "fy": 409.0,
+   "in_tok": 2696,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows $1,000 rows with Review buttons; no Search label visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 392.6,
+   "fy": 333.2,
+   "in_tok": 2739,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows Cult Poker and Pugu Poker rows; no Search label readable yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 179.3,
+   "fy": 562.9,
+   "in_tok": 2777,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows text fragments near left-bottom promo; no Search label readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 396.2,
+   "fy": 737.2,
+   "in_tok": 2818,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows bottom-right fine print about promo rolls; no Search label readable yet.",
+   "decision": "fixate",
+   "x": 1005,
+   "y": 731,
+   "belief_present": 45,
+   "fx": 1005.0,
+   "fy": 731.8,
+   "in_tok": 2856,
+   "out_tok": 64
+  },
+  {
+   "observation": "Fine print near bottom-right read; no Search label seen after 13 fixations yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 1005.1,
+   "fy": 731.0,
+   "in_tok": 2896,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows Poker row with Review buttons; no Search label, still unchecked areas remain.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 290.1,
+   "fy": 450.6,
+   "in_tok": 2934,
+   "out_tok": 67
+  },
+  {
+   "observation": "Central sharp view shows dark textured box; no Search label visible; unchecked areas remain on left and top.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 637.4,
+   "fy": 574.4,
+   "in_tok": 2977,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows Bonus and Review header area; no Search label seen yet, unchecked regions remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 305.0,
+   "fy": 291.0,
+   "in_tok": 3021,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows Colt Poker row; no Search label here, unchecked areas remain elsewhere.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 174.8,
+   "fy": 572.3,
+   "in_tok": 3066,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows LatinPoker title area; no Search label; unchecked areas remain across the screen.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 801.4,
+   "fy": 286.8,
+   "in_tok": 3111,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows bottom-right orange button area, faint label; no clear Search label yet.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 570,
+   "belief_present": 40,
+   "fx": 1063.7,
+   "fy": 634.0,
+   "in_tok": 3154,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on orange Download button; no Search label seen; left-middle and top-left areas unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 1018.5,
+   "fy": 569.6,
+   "in_tok": 3193,
+   "out_tok": 67
+  },
+  {
+   "observation": "Still no Search label; the top-left and left-middle areas remain unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 401.3,
+   "fy": 381.9,
+   "in_tok": 3236,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at top-left nav area; header 'US Poker' visible, no Search label seen yet; top-left unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 180,
+   "belief_present": 45,
+   "fx": 241.0,
+   "fy": 235.0,
+   "in_tok": 3271,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top-left nav area checked; no Search label seen yet; the nav bar's left portion is still blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 153.4,
+   "fy": 182.7,
+   "in_tok": 3321,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar middle region around US Poker Sites checked; no Search label seen; blurred gap between nav items remains.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 178,
+   "belief_present": 30,
+   "fx": 303.6,
+   "fy": 173.2,
+   "in_tok": 3365,
+   "out_tok": 72
+  },
+  {
+   "observation": "Nav bar middle items blurred; the gap near Best Poker Bonuses and Search-like label not yet verified",
+   "decision": "fixate",
+   "x": 600,
+   "y": 178,
+   "belief_present": 40,
+   "fx": 487.2,
+   "fy": 162.4,
+   "in_tok": 3413,
+   "out_tok": 71
+  },
+  {
+   "observation": "Nav bar items around Best Poker Pl... checked; Search label not verified yet; right nav area near Poker Tournaments unclear.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 178,
+   "belief_present": 35,
+   "fx": 575.0,
+   "fy": 171.0,
+   "in_tok": 3460,
+   "out_tok": 79
+  },
+  {
+   "observation": "Nav bar right side near Poker Room Reviews still blurred; Search label not verified yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 865.1,
+   "fy": 165.9,
+   "in_tok": 3515,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on top-right area; no Search label readable yet; left-middle region unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 480,
+   "belief_present": 25,
+   "fx": 1010.6,
+   "fy": 265.2,
+   "in_tok": 3557,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Colt Poker row; no Search label readable; left-middle and bottom-left areas still unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 210.7,
+   "fy": 587.7,
+   "in_tok": 3596,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-left promo text sharp here; no Search label; left-middle rows and search-like elements remain unverified.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 107.1,
+   "fy": 712.9,
+   "in_tok": 3644,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Juicy Stakes row; left-middle region checked, no Search label readable yet; blurred areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 108.0,
+   "fy": 451.5,
+   "in_tok": 3691,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Colt Poker row; no Search label readable; unchecked areas remain in lower-left and middle.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 344.9,
+   "fy": 593.8,
+   "in_tok": 3741,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on bottom promo text; no Search label seen; many areas still unchecked, including top-left nav and middle.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 448.3,
+   "fy": 682.4,
+   "in_tok": 3788,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many regions checked; no Search label seen; top-right nav near Poker Room Reviews and remaining blurred areas unverified.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 677.0,
+   "fy": 410.1,
+   "in_tok": 3836,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on nav bar near Poker Room Reviews; no Search label visible yet, still blurred.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 766.7,
+   "fy": 198.6,
+   "in_tok": 3888,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar items blurred; Search label not yet verified, near right nav area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 178,
+   "belief_present": 30,
+   "fx": 633.9,
+   "fy": 184.4,
+   "in_tok": 3932,
+   "out_tok": 60
+  },
+  {
+   "observation": "Faint text on a white blob at top-right near (990,38) may read Search.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 38,
+   "belief_present": 70,
+   "fx": 1028.2,
+   "fy": 110.0,
+   "in_tok": 3968,
+   "out_tok": 176
+  },
+  {
+   "observation": "Sharp view shows white search box with 'Search...' placeholder at top right.",
+   "decision": "found",
+   "x": 1000,
+   "y": 40,
+   "belief_present": 85,
+   "fx": 998.7,
+   "fy": 31.7,
+   "in_tok": 4002,
+   "out_tok": 245
+  }
+ ]
+}

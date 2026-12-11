@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "174696_LqCmmj2ckb",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:13:32+00:00",
+ "seconds": 6.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   500.0
+  ],
+  [
+   206.0,
+   220.0
+  ],
+  [
+   206.0,
+   80.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  46
+ ],
+ "steps": [
+  {
+   "observation": "Central text about route planning and traffic info; no disclaimer visible yet, peripheral blur only.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1252,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp text region around gaze shows privacy-related body text; no disclaimer heading visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 220,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 500.0,
+   "in_tok": 1307,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp text here is body paragraph about process and experience; no disclaimer heading seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 80,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 220.0,
+   "in_tok": 1350,
+   "out_tok": 65
+  },
+  {
+   "observation": "Heading 'Disclaimer of Privacy' is sharp inside the red circle at top.",
+   "decision": "found",
+   "x": 206,
+   "y": 46,
+   "belief_present": 95,
+   "fx": 206.0,
+   "fy": 80.0,
+   "in_tok": 1391,
+   "out_tok": 211
+  }
+ ]
+}

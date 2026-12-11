@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d3f231",
+  "patience": 21,
+  "speed": 0.078,
+  "hasty": 0.312,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   270.0,
+   120.0
+  ],
+  [
+   120.0,
+   95.0
+  ],
+  [
+   180.0,
+   22.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:10:55+00:00",
+ "seconds": 8.7,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   265.2,
+   122.9
+  ],
+  [
+   125.0,
+   66.7
+  ],
+  [
+   172.6,
+   15.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  185,
+  25
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text reads Windows start and Node, nothing like Help nearby; need to scan elsewhere.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1416,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows blurred highlighted row; text unreadable; no Help seen yet, scan upper-left list items",
+   "decision": "fixate",
+   "x": 120,
+   "y": 95,
+   "belief_present": 45,
+   "fx": 265.2,
+   "fy": 122.9,
+   "in_tok": 1474,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows Snooze in sharp view; Help label seen at top menu area, blurred.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 22,
+   "belief_present": 60,
+   "fx": 125.0,
+   "fy": 66.7,
+   "in_tok": 1522,
+   "out_tok": 66
+  },
+  {
+   "observation": "Help label sits at top menu, currently sharp under gaze near x=172 but not clearly confirmed as Help.",
+   "decision": "found",
+   "x": 185,
+   "y": 25,
+   "belief_present": 85,
+   "fx": 172.6,
+   "fy": 15.2,
+   "in_tok": 1564,
+   "out_tok": 74
+  }
+ ]
+}

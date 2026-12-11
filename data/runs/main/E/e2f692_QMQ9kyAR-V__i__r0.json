@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "e2f692_QMQ9kyAR-V",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "192583",
+  "patience": 45,
+  "speed": 0.303,
+  "hasty": 0.132,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1039.0,
+   542.0
+  ],
+  [
+   1040.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:05:26+00:00",
+ "seconds": 14.9,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   241.2,
+   129.7
+  ],
+  [
+   1039.8,
+   542.7
+  ],
+  [
+   1038.9,
+   542.0
+  ],
+  [
+   1040.3,
+   560.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1040,
+  559
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text block in centre looks like a text paragraph, not a bridge image; need to check periphery for a photo of a stone bridge over water.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 30,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2647,
+   "out_tok": 80
+  },
+  {
+   "observation": "Coastal photo top-left shows sea and rocks, not a stone bridge; need to search elsewhere.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 241.2,
+   "fy": 129.7,
+   "in_tok": 2716,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on right-side photo showing stone arch bridge over water, matches target scene",
+   "decision": "fixate",
+   "x": 1039,
+   "y": 542,
+   "belief_present": 70,
+   "fx": 1039.8,
+   "fy": 542.7,
+   "in_tok": 2762,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right-side photo at gaze shows stone arch bridge over water, similar to target; verifying closely.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 560,
+   "belief_present": 80,
+   "fx": 1038.9,
+   "fy": 542.0,
+   "in_tok": 2800,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right-side photo at gaze shows stone arch bridge over water, matching target scene closely.",
+   "decision": "found",
+   "x": 1040,
+   "y": 559,
+   "belief_present": 92,
+   "fx": 1040.3,
+   "fy": 560.0,
+   "in_tok": 2844,
+   "out_tok": 63
+  }
+ ]
+}

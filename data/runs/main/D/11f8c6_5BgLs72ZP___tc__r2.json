@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "11f8c6_5BgLs72ZP_",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:40:57+00:00",
+ "seconds": 17.8,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   120.0,
+   420.0
+  ],
+  [
+   120.0,
+   600.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   1050.0,
+   470.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  493
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a lip-print blob at centre; no readable Undo label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1891,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at left grey area; blurred periphery shows no readable Undo label nearby.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1944,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on grey left area; no readable Undo label in sharp region.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 420.0,
+   "in_tok": 1983,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp region shows grey bottom-left panel with small labels D2, E2; no Undo yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 600.0,
+   "in_tok": 2017,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on diagonal line and grey area; no Undo label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 560.0,
+   "in_tok": 2060,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on trees and grey patch; no readable Undo label in sharp region.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 2096,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on bottom-right grey area; no readable Undo label in sharp region yet.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 600.0,
+   "in_tok": 2132,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze now on pie menu; Undo label visible at lower part of wheel, sharp.",
+   "decision": "found",
+   "x": 1066,
+   "y": 493,
+   "belief_present": 92,
+   "fx": 1050.0,
+   "fy": 470.0,
+   "in_tok": 2172,
+   "out_tok": 63
+  }
+ ]
+}

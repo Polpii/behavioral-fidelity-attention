@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "533099_WiEq7b162o",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:35:50+00:00",
+ "seconds": 4.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurry white screen with blue header at top; center empty; target likely in header bar",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1247,
+   "out_tok": 59
+  },
+  {
+   "observation": "Header bar at top shows Printer Options with menu icon; target looks like this header, currently under gaze but blurred and sharp view shows it",
+   "decision": "found",
+   "x": 206,
+   "y": 60,
+   "belief_present": 85,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1295,
+   "out_tok": 76
+  }
+ ]
+}

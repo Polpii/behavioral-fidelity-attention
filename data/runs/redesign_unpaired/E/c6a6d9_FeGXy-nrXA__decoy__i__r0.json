@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4fa6c3",
+  "patience": 41,
+  "speed": 0.059,
+  "hasty": 0.16,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   180.0,
+   180.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   100.0,
+   700.0
+  ],
+  [
+   40.0,
+   810.0
+  ],
+  [
+   50.0,
+   870.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:36+00:00",
+ "seconds": 14.0,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   150.1,
+   152.4
+  ],
+  [
+   710.7,
+   133.7
+  ],
+  [
+   0.0,
+   764.7
+  ],
+  [
+   36.0,
+   807.8
+  ],
+  [
+   49.4,
+   886.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  45,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows a blurred scene with a red circle on a group of people; target is a small dark 'How Do I?' button-like element, not visible yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1891,
+   "out_tok": 81
+  },
+  {
+   "observation": "Blurred periphery shows photos and a cheque; no clear 'How Do I?' button visible yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 150.1,
+   "fy": 152.4,
+   "in_tok": 1961,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows cheque and people photos; no How Do I button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 710.7,
+   "fy": 133.7,
+   "in_tok": 2005,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-left shows blurred navigation panel with Research links; possible small arrow button nearby, not yet readable.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 810,
+   "belief_present": 40,
+   "fx": 0.0,
+   "fy": 764.7,
+   "in_tok": 2043,
+   "out_tok": 72
+  },
+  {
+   "observation": "Navigation list at bottom-left; a 'How Do I?' item appears near y=871, needs closer look.",
+   "decision": "fixate",
+   "x": 50,
+   "y": 870,
+   "belief_present": 60,
+   "fx": 36.0,
+   "fy": 807.8,
+   "in_tok": 2091,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows 'How Do I?' nav item with arrow just above gaze.",
+   "decision": "found",
+   "x": 45,
+   "y": 871,
+   "belief_present": 90,
+   "fx": 49.4,
+   "fy": 886.0,
+   "in_tok": 2136,
+   "out_tok": 319
+  }
+ ]
+}

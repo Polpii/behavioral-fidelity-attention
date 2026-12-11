@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "d1ef30_h7WTI0GjZc",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:28:37+00:00",
+ "seconds": 5.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   135.0,
+   360.0
+  ],
+  [
+   100.0,
+   358.0
+  ],
+  [
+   60.0,
+   358.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  358
+ ],
+ "steps": [
+  {
+   "observation": "Central view shows 'or' and 'from Address' text; faint '212' text at left, target may be there",
+   "decision": "fixate",
+   "x": 135,
+   "y": 360,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1238,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at phone field; faint '212 555-1212' text visible at left, partially readable",
+   "decision": "fixate",
+   "x": 100,
+   "y": 358,
+   "belief_present": 70,
+   "fx": 135.0,
+   "fy": 360.0,
+   "in_tok": 1292,
+   "out_tok": 63
+  },
+  {
+   "observation": "Phone field text visible at left; gaze near '(212) 555-1212' but partially faint, needs confirmation.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 358,
+   "belief_present": 85,
+   "fx": 100.0,
+   "fy": 358.0,
+   "in_tok": 1331,
+   "out_tok": 71
+  },
+  {
+   "observation": "Phone field text at left is faint; current gaze sits on the placeholder, confirming partial match",
+   "decision": "found",
+   "x": 60,
+   "y": 358,
+   "belief_present": 85,
+   "fx": 60.0,
+   "fy": 358.0,
+   "in_tok": 1378,
+   "out_tok": 62
+  }
+ ]
+}

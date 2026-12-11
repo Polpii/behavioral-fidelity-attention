@@ -1,0 +1,450 @@
+{
+ "agent": "E",
+ "task_id": "57879f_X-IWiPqTyu__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a83f8f",
+  "patience": 33,
+  "speed": 0.184,
+  "hasty": 0.1,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   900.0,
+   250.0
+  ],
+  [
+   640.0,
+   180.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   600.0,
+   560.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   700.0,
+   160.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   600.0,
+   620.0
+  ],
+  [
+   600.0,
+   690.0
+  ],
+  [
+   560.0,
+   820.0
+  ],
+  [
+   640.0,
+   840.0
+  ],
+  [
+   640.0,
+   880.0
+  ],
+  [
+   400.0,
+   860.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   250.0,
+   870.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   100.0,
+   560.0
+  ],
+  [
+   95.0,
+   622.0
+  ],
+  [
+   60.0,
+   740.0
+  ],
+  [
+   60.0,
+   795.0
+  ],
+  [
+   58.0,
+   795.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:50:17+00:00",
+ "seconds": 56.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   855.9,
+   287.0
+  ],
+  [
+   620.4,
+   197.9
+  ],
+  [
+   260.4,
+   206.8
+  ],
+  [
+   608.9,
+   559.5
+  ],
+  [
+   600.9,
+   271.2
+  ],
+  [
+   705.4,
+   154.4
+  ],
+  [
+   623.1,
+   423.9
+  ],
+  [
+   591.2,
+   617.9
+  ],
+  [
+   604.2,
+   704.8
+  ],
+  [
+   538.0,
+   807.2
+  ],
+  [
+   635.4,
+   814.2
+  ],
+  [
+   651.8,
+   871.4
+  ],
+  [
+   402.2,
+   830.0
+  ],
+  [
+   301.9,
+   704.2
+  ],
+  [
+   247.6,
+   864.7
+  ],
+  [
+   217.7,
+   687.3
+  ],
+  [
+   123.5,
+   577.1
+  ],
+  [
+   91.8,
+   620.1
+  ],
+  [
+   40.9,
+   751.1
+  ],
+  [
+   58.1,
+   787.9
+  ],
+  [
+   57.8,
+   794.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  57,
+  794
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a text block with 'Available' and red circle; no target text readable yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2355,
+   "out_tok": 61
+  },
+  {
+   "observation": "Right side is plain grey; no text visible near gaze. Target is small white text on dark.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 855.9,
+   "fy": 287.0,
+   "in_tok": 2405,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on red box with blurred edges; no white-on-dark text readable yet nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 620.4,
+   "fy": 197.9,
+   "in_tok": 2443,
+   "out_tok": 64
+  },
+  {
+   "observation": "Logo area at top-left; no target text readable yet, gaze on logo.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 260.4,
+   "fy": 206.8,
+   "in_tok": 2483,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on red-highlighted text block; target 'Shop Secure Online' not readable yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 608.9,
+   "fy": 559.5,
+   "in_tok": 2517,
+   "out_tok": 66
+  },
+  {
+   "observation": "Red box top-right of center is blank; target not readable yet, check nearby red areas",
+   "decision": "fixate",
+   "x": 700,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 600.9,
+   "fy": 271.2,
+   "in_tok": 2559,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on blank red box top-right; no readable target text nearby yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 705.4,
+   "fy": 154.4,
+   "in_tok": 2595,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on text block near Available; no Shop Secure Online text readable yet, check lower areas",
+   "decision": "fixate",
+   "x": 600,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 623.1,
+   "fy": 423.9,
+   "in_tok": 2629,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on text block; target not readable yet, lower text areas unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 690,
+   "belief_present": 45,
+   "fx": 591.2,
+   "fy": 617.9,
+   "in_tok": 2670,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze on text block; target not readable; lower-left and lower text areas unchecked.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 604.2,
+   "fy": 704.8,
+   "in_tok": 2705,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on lower text block; Register Now visible, no Shop Secure Online yet; check lower area",
+   "decision": "fixate",
+   "x": 640,
+   "y": 840,
+   "belief_present": 50,
+   "fx": 538.0,
+   "fy": 807.2,
+   "in_tok": 2744,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on lower text block near Register Now; target not readable; lower area unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 635.4,
+   "fy": 814.2,
+   "in_tok": 2787,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at lower text block; bottom area near 'provide the solution' unchecked, no target yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 651.8,
+   "fy": 871.4,
+   "in_tok": 2825,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on lower text block; target not yet seen; bottom and left areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 402.2,
+   "fy": 830.0,
+   "in_tok": 2868,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on guarantee text; no Shop Secure Online visible yet; unchecked lower-left and left areas remain.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 301.9,
+   "fy": 704.2,
+   "in_tok": 2908,
+   "out_tok": 75
+  },
+  {
+   "observation": "Lower-left area near gaze still unchecked; red circle region shows no readable Shop Secure text yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 247.6,
+   "fy": 864.7,
+   "in_tok": 2959,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on left guarantee text; left edge and bottom-left still unchecked, no target seen.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 217.7,
+   "fy": 687.3,
+   "in_tok": 3004,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left menu area near current gaze; black 'NOW' button visible, possibly 'Shop Secure Online' bar nearby unread.",
+   "decision": "fixate",
+   "x": 95,
+   "y": 622,
+   "belief_present": 40,
+   "fx": 123.5,
+   "fy": 577.1,
+   "in_tok": 3047,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on left menu; black Register NOW bar visible, target not yet readable; check lower-left menu bar.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 740,
+   "belief_present": 40,
+   "fx": 91.8,
+   "fy": 620.1,
+   "in_tok": 3101,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near left menu; black Shop Secure Online bar appears at lower-left menu, needs checking closely.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 795,
+   "belief_present": 60,
+   "fx": 40.9,
+   "fy": 751.1,
+   "in_tok": 3148,
+   "out_tok": 71
+  },
+  {
+   "observation": "Black Shop Secure Online bar in left menu near gaze; likely target, verify closely.",
+   "decision": "fixate",
+   "x": 58,
+   "y": 795,
+   "belief_present": 80,
+   "fx": 58.1,
+   "fy": 787.9,
+   "in_tok": 3195,
+   "out_tok": 64
+  },
+  {
+   "observation": "Black bar with white text 'Shop Secure Online' is at gaze; matches target closely.",
+   "decision": "found",
+   "x": 57,
+   "y": 794,
+   "belief_present": 92,
+   "fx": 57.8,
+   "fy": 794.7,
+   "in_tok": 3235,
+   "out_tok": 67
+  }
+ ]
+}

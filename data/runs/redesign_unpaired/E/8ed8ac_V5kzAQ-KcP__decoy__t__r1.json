@@ -1,0 +1,317 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c82cbb",
+  "patience": 17,
+  "speed": 0.413,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   90.0
+  ],
+  [
+   400.0,
+   60.0
+  ],
+  [
+   520.0,
+   111.0
+  ],
+  [
+   700.0,
+   110.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   317.0,
+   60.0
+  ],
+  [
+   620.0,
+   110.0
+  ],
+  [
+   900.0,
+   110.0
+  ],
+  [
+   960.0,
+   165.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   880.0,
+   445.0
+  ],
+  [
+   880.0,
+   520.0
+  ],
+  [
+   873.0,
+   600.0
+  ],
+  [
+   830.0,
+   603.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:59:31+00:00",
+ "seconds": 30.0,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   245.0,
+   96.8
+  ],
+  [
+   400.0,
+   79.7
+  ],
+  [
+   517.7,
+   95.4
+  ],
+  [
+   703.7,
+   135.9
+  ],
+  [
+   280.6,
+   27.2
+  ],
+  [
+   315.7,
+   60.6
+  ],
+  [
+   629.9,
+   74.8
+  ],
+  [
+   929.8,
+   74.0
+  ],
+  [
+   943.8,
+   180.6
+  ],
+  [
+   904.4,
+   407.0
+  ],
+  [
+   880.5,
+   447.9
+  ],
+  [
+   873.6,
+   524.6
+  ],
+  [
+   872.1,
+   577.9
+  ],
+  [
+   837.7,
+   601.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  857,
+  604
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows only large light panels and a blue header; no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 90,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1946,
+   "out_tok": 61
+  },
+  {
+   "observation": "Menu bar with Help, Remove, Search, Phrase Replace visible; no Monitor:Off seen yet",
+   "decision": "fixate",
+   "x": 400,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 245.0,
+   "fy": 96.8,
+   "in_tok": 1996,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows Hotkey Map tab and toolbar; Monitor:Off not visible yet, check the toolbar to the right.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 111,
+   "belief_present": 50,
+   "fx": 400.0,
+   "fy": 79.7,
+   "in_tok": 2044,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current view shows Key Mapping tab and blurred tabs; Monitor:Off not readable yet, check right side toolbar.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 110,
+   "belief_present": 60,
+   "fx": 517.7,
+   "fy": 95.4,
+   "in_tok": 2097,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows Config tab and red circle; no Monitor:Off readable here yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 703.7,
+   "fy": 135.9,
+   "in_tok": 2149,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange highlighted box near top; text inside not readable yet, possibly a menu item.",
+   "decision": "fixate",
+   "x": 317,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 280.6,
+   "fy": 27.2,
+   "in_tok": 2189,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows the orange highlighted box and red circle; Monitor:Off not readable yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 315.7,
+   "fy": 60.6,
+   "in_tok": 2227,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Buildin Functions area; Monitor:Off not readable, unexplored right and lower regions remain.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 110,
+   "belief_present": 60,
+   "fx": 629.9,
+   "fy": 74.8,
+   "in_tok": 2268,
+   "out_tok": 74
+  },
+  {
+   "observation": "Right side near gaze shows blurred panel with text-like shapes; Monitor:Off not readable yet.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 165,
+   "belief_present": 50,
+   "fx": 929.8,
+   "fy": 74.0,
+   "in_tok": 2318,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right panel shows Win_WheelUp and a blue item reading 'Up'; Monitor:Off not seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 943.8,
+   "fy": 180.6,
+   "in_tok": 2363,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows right panel with 'Volume: Mute' and nearby items; Monitor:Off not readable yet, check lower right list.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 445,
+   "belief_present": 45,
+   "fx": 904.4,
+   "fy": 407.0,
+   "in_tok": 2413,
+   "out_tok": 85
+  },
+  {
+   "observation": "Right panel shows Media and Volume items; Monitor:Off not seen yet, check lower right list.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 880.5,
+   "fy": 447.9,
+   "in_tok": 2469,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Win: Opacity Up and Toggle Topmost; Monitor:Off not seen, check lower right list.",
+   "decision": "fixate",
+   "x": 873,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 873.6,
+   "fy": 524.6,
+   "in_tok": 2512,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows Win: Toggle_Topmost; Monitor: Off is just below, near (830,603).",
+   "decision": "fixate",
+   "x": 830,
+   "y": 603,
+   "belief_present": 80,
+   "fx": 872.1,
+   "fy": 577.9,
+   "in_tok": 2565,
+   "out_tok": 71
+  },
+  {
+   "observation": "Monitor: Off text is visible in the sharp region near gaze at lower right list.",
+   "decision": "found",
+   "x": 857,
+   "y": 604,
+   "belief_present": 92,
+   "fx": 837.7,
+   "fy": 601.4,
+   "in_tok": 2612,
+   "out_tok": 59
+  }
+ ]
+}

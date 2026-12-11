@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "31bba3_XfhhO5z6Bh",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:44:52+00:00",
+ "seconds": 10.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   206.0,
+   271.0
+  ],
+  [
+   206.0,
+   421.0
+  ],
+  [
+   206.0,
+   520.0
+  ],
+  [
+   206.0,
+   620.0
+  ],
+  [
+   206.0,
+   670.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  206,
+  670
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text inside circle reads 'his new car?'; not the target; blurred periphery shows text rows.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1242,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp region shows START button area and grey bar with score; no Discount calculator here",
+   "decision": "fixate",
+   "x": 206,
+   "y": 271,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1300,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp area shows 'home?' row with plus sign; not Discount calculator. Other rows blurred.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 421,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 271.0,
+   "in_tok": 1336,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current fixation shows 'students in Room 12?' row; not target. Lower rows blurred, need checking.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 421.0,
+   "in_tok": 1381,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current fixation shows 'us English' row; not target. Lower rows still blurred, need checking.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 520.0,
+   "in_tok": 1426,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fixation shows 'are ... long' row; not target. Rows below and bottom area still blurred.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 670,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 620.0,
+   "in_tok": 1467,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows 'capital of Thailand' row; not target. Rows above checked, none match.",
+   "decision": "absent",
+   "x": 206,
+   "y": 670,
+   "belief_present": 8,
+   "fx": 206.0,
+   "fy": 670.0,
+   "in_tok": 1510,
+   "out_tok": 65
+  }
+ ]
+}

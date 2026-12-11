@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0ebc10",
+  "patience": 14,
+  "speed": -0.14,
+  "hasty": 0.311,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   540.0
+  ],
+  [
+   240.0,
+   200.0
+  ],
+  [
+   330.0,
+   560.0
+  ],
+  [
+   330.0,
+   590.0
+  ],
+  [
+   250.0,
+   603.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:15+00:00",
+ "seconds": 11.6,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   372.4,
+   593.9
+  ],
+  [
+   210.4,
+   237.4
+  ],
+  [
+   375.0,
+   583.5
+  ],
+  [
+   326.4,
+   589.4
+  ],
+  [
+   246.4,
+   595.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  215,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows a car and red car; no readable orange sign yet; peripheral text unreadable.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1972,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange sign with number 9 near gaze; text unreadable, looks like a small orange tag, not clearly INSTARAM.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 372.4,
+   "fy": 593.9,
+   "in_tok": 2026,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on bridge area; no readable INSTARAM sign; orange tag at bottom left unclear.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 210.4,
+   "fy": 237.4,
+   "in_tok": 2078,
+   "out_tok": 74
+  },
+  {
+   "observation": "Orange tag with number 9 near gaze still unreadable; need closer look at its text.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 590,
+   "belief_present": 60,
+   "fx": 375.0,
+   "fy": 583.5,
+   "in_tok": 2123,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange tag with number 9 at bottom; left orange tag partly visible near 250,600 looks like INSTARAM text",
+   "decision": "fixate",
+   "x": 250,
+   "y": 603,
+   "belief_present": 60,
+   "fx": 326.4,
+   "fy": 589.4,
+   "in_tok": 2161,
+   "out_tok": 74
+  },
+  {
+   "observation": "Orange tag at bottom left reads partly as INSTARAM text near gaze, fairly likely target.",
+   "decision": "found",
+   "x": 215,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 246.4,
+   "fy": 595.7,
+   "in_tok": 2211,
+   "out_tok": 66
+  }
+ ]
+}

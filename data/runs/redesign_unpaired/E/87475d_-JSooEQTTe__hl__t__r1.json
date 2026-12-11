@@ -1,0 +1,450 @@
+{
+ "agent": "E",
+ "task_id": "87475d_-JSooEQTTe__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a7080",
+  "patience": 10,
+  "speed": -0.103,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   300.0
+  ],
+  [
+   800.0,
+   280.0
+  ],
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   830.0,
+   178.0
+  ],
+  [
+   640.0,
+   177.0
+  ],
+  [
+   300.0,
+   180.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   150.0,
+   560.0
+  ],
+  [
+   600.0,
+   590.0
+  ],
+  [
+   400.0,
+   450.0
+  ],
+  [
+   1100.0,
+   720.0
+  ],
+  [
+   1140.0,
+   60.0
+  ],
+  [
+   1100.0,
+   42.0
+  ],
+  [
+   1085.0,
+   40.0
+  ],
+  [
+   1000.0,
+   40.0
+  ],
+  [
+   1000.0,
+   38.0
+  ],
+  [
+   1000.0,
+   39.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:57:20+00:00",
+ "seconds": 60.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   582.1,
+   279.5
+  ],
+  [
+   777.4,
+   264.8
+  ],
+  [
+   1012.0,
+   179.5
+  ],
+  [
+   895.6,
+   197.0
+  ],
+  [
+   648.2,
+   233.4
+  ],
+  [
+   258.3,
+   160.5
+  ],
+  [
+   120.7,
+   289.1
+  ],
+  [
+   290.9,
+   359.8
+  ],
+  [
+   1055.6,
+   589.3
+  ],
+  [
+   783.3,
+   763.2
+  ],
+  [
+   276.7,
+   704.7
+  ],
+  [
+   138.2,
+   556.1
+  ],
+  [
+   665.3,
+   621.9
+  ],
+  [
+   442.0,
+   431.4
+  ],
+  [
+   1039.7,
+   732.5
+  ],
+  [
+   1146.7,
+   0.0
+  ],
+  [
+   1097.6,
+   49.4
+  ],
+  [
+   1085.5,
+   41.2
+  ],
+  [
+   989.6,
+   28.1
+  ],
+  [
+   1000.4,
+   40.0
+  ],
+  [
+   1000.0,
+   38.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  39
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; bright button-like shape at center, text unreadable; checking elsewhere.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2336,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on top banner with chip logo; text 'Calendar' partly visible but not the target 'Search' yet.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 582.1,
+   "fy": 279.5,
+   "in_tok": 2391,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on Cake Poker banner; no Search label visible here, text in top bar blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 777.4,
+   "fy": 264.8,
+   "in_tok": 2439,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Poker Tournaments nav item; top bar has labels but no Search seen yet.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 178,
+   "belief_present": 60,
+   "fx": 1012.0,
+   "fy": 179.5,
+   "in_tok": 2481,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top nav bar has Poker Room Reviews and Poker Tournaments; no Search seen yet, check left nav area.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 177,
+   "belief_present": 60,
+   "fx": 895.6,
+   "fy": 197.0,
+   "in_tok": 2523,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top nav shows Poker Room Reviews, Poker Tournaments; left nav area unchecked, Search not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 180,
+   "belief_present": 55,
+   "fx": 648.2,
+   "fy": 233.4,
+   "in_tok": 2573,
+   "out_tok": 76
+  },
+  {
+   "observation": "Nav bar shows US Poker Sites and blurred labels; no Search label read yet, left area unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 258.3,
+   "fy": 160.5,
+   "in_tok": 2625,
+   "out_tok": 70
+  },
+  {
+   "observation": "Left nav area and lower panels still blurred; Search label not yet seen anywhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 120.7,
+   "fy": 289.1,
+   "in_tok": 2671,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on Poker Site Ranking rows; Search label not visible; lower panels and right side unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 290.9,
+   "fy": 359.8,
+   "in_tok": 2709,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on orange button reading 'nload'; area below right panel blurred, Search not seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 1055.6,
+   "fy": 589.3,
+   "in_tok": 2757,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on bottom-right promo text; no Search label readable yet; lower-left unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 783.3,
+   "fy": 763.2,
+   "in_tok": 2800,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on Sign Up promo; lower-left text blurred, no Search label readable here yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 276.7,
+   "fy": 704.7,
+   "in_tok": 2843,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Fugu and Colt Poker rows; no Search label readable nearby, lower-left still unclear.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 138.2,
+   "fy": 556.1,
+   "in_tok": 2886,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on bottom-center promo; large blurred areas remain, no Search label seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 665.3,
+   "fy": 621.9,
+   "in_tok": 2934,
+   "out_tok": 65
+  },
+  {
+   "observation": "Review buttons visible near gaze; no Search label seen; top-right and bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 720,
+   "belief_present": 45,
+   "fx": 442.0,
+   "fy": 431.4,
+   "in_tok": 2975,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-right promo text blurred; top-right corner and right edge unchecked for Search label.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1039.7,
+   "fy": 732.5,
+   "in_tok": 3019,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange-outlined input box at top right, possibly the search field; label unreadable.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 42,
+   "belief_present": 55,
+   "fx": 1146.7,
+   "fy": 0.0,
+   "in_tok": 3061,
+   "out_tok": 183
+  },
+  {
+   "observation": "Orange-outlined input box at top right under gaze; label still unreadable, likely the search field.",
+   "decision": "fixate",
+   "x": 1085,
+   "y": 40,
+   "belief_present": 70,
+   "fx": 1097.6,
+   "fy": 49.4,
+   "in_tok": 3098,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange-outlined top-right input box likely the search field; label still blurred, need closer look",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 1085.5,
+   "fy": 41.2,
+   "in_tok": 3139,
+   "out_tok": 63
+  },
+  {
+   "observation": "Orange-outlined search input at top right shows faint 'Search...' placeholder; gaze is near it.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 38,
+   "belief_present": 75,
+   "fx": 989.6,
+   "fy": 28.1,
+   "in_tok": 3177,
+   "out_tok": 69
+  },
+  {
+   "observation": "Faint 'Search...' placeholder in orange-outlined input at top right; need closer look to confirm label.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 39,
+   "belief_present": 85,
+   "fx": 1000.4,
+   "fy": 40.0,
+   "in_tok": 3222,
+   "out_tok": 70
+  },
+  {
+   "observation": "Faint 'Search...' placeholder in orange-outlined input at top right, gaze already near it.",
+   "decision": "found",
+   "x": 1000,
+   "y": 39,
+   "belief_present": 92,
+   "fx": 1000.0,
+   "fy": 38.9,
+   "in_tok": 3268,
+   "out_tok": 65
+  }
+ ]
+}

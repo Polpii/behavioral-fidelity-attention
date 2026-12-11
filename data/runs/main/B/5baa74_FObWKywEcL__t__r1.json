@@ -1,0 +1,145 @@
+{
+ "agent": "B",
+ "task_id": "5baa74_FObWKywEcL",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:52+00:00",
+ "seconds": 34.0,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1240.0,
+   42.0
+  ],
+  [
+   1060.0,
+   115.0
+  ],
+  [
+   1180.0,
+   40.0
+  ],
+  [
+   1080.0,
+   115.0
+  ],
+  [
+   1200.0,
+   240.0
+  ],
+  [
+   1090.0,
+   325.0
+  ],
+  [
+   1167.0,
+   465.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1167,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with body text and header; no clear Search button visible near gaze.",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 42,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2447,
+   "out_tok": 59
+  },
+  {
+   "observation": "Red Apply Now button sharp at gaze; blurred nav bar with small text at top right.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 115,
+   "belief_present": 40,
+   "fx": 1240.0,
+   "fy": 42.0,
+   "in_tok": 2448,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred nav bar; Alumni and Portal visible, no clear Search label near gaze.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 1060.0,
+   "fy": 115.0,
+   "in_tok": 2448,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred page; red Apply Now button sharp at gaze, no clear Search element visible yet.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 115,
+   "belief_present": 40,
+   "fx": 1180.0,
+   "fy": 40.0,
+   "in_tok": 2448,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred nav bar; Alumni and Portal visible near gaze, no clear Search label.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 1080.0,
+   "fy": 115.0,
+   "in_tok": 2448,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred nav bar; a 'Search Courses' panel at right, possibly target nearby but unclear",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 325,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 240.0,
+   "in_tok": 2448,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Search Courses header; the faint Search button sits below the dropdowns.",
+   "decision": "fixate",
+   "x": 1167,
+   "y": 465,
+   "belief_present": 60,
+   "fx": 1090.0,
+   "fy": 325.0,
+   "in_tok": 2448,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze lands on the Search button, text visible and readable in sharp region.",
+   "decision": "found",
+   "x": 1167,
+   "y": 465,
+   "belief_present": 95,
+   "fx": 1167.0,
+   "fy": 465.0,
+   "in_tok": 2448,
+   "out_tok": 57
+  }
+ ]
+}

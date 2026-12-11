@@ -1,0 +1,130 @@
+{
+ "agent": "B",
+ "task_id": "5eb5e5__l2h_tdsMZ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:23+00:00",
+ "seconds": 46.7,
+ "W": 1305,
+ "H": 666,
+ "fixations": [
+  [
+   652.5,
+   333.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   900.0,
+   345.0
+  ],
+  [
+   400.0,
+   345.0
+  ],
+  [
+   900.0,
+   345.0
+  ],
+  [
+   600.0,
+   450.0
+  ],
+  [
+   700.0,
+   452.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  700,
+  452
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen with green panels; text labels near center show Smile-like items, need closer look.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 652.5,
+   "fy": 333.0,
+   "in_tok": 1957,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred screen with green bars; target is a pinkish-purple gradient strip, not clearly visible yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 345,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 250.0,
+   "in_tok": 1957,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred strip at gaze shows purple-pink bar; target is a thin gradient strip with label, not yet confirmed.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 345,
+   "belief_present": 30,
+   "fx": 900.0,
+   "fy": 345.0,
+   "in_tok": 1957,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on a pink horizontal strip; no readable label matching target yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 345,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 345.0,
+   "in_tok": 1957,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on a pinkish-purple strip; target is a thin label bar with pale mauve tones, not clearly matching yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 450,
+   "belief_present": 30,
+   "fx": 900.0,
+   "fy": 345.0,
+   "in_tok": 1957,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp text '[ Smile ]' with bars nearby at gaze center; not the exact target pattern yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 452,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 1957,
+   "out_tok": 71
+  },
+  {
+   "observation": "Green bar with dark text '[ Smile ]' at center, under gaze; text looks like target label.",
+   "decision": "found",
+   "x": 700,
+   "y": 452,
+   "belief_present": 85,
+   "fx": 700.0,
+   "fy": 452.0,
+   "in_tok": 1957,
+   "out_tok": 64
+  }
+ ]
+}

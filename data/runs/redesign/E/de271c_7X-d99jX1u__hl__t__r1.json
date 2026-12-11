@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "de271c_7X-d99jX1u__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b840f",
+  "patience": 38,
+  "speed": 0.539,
+  "hasty": 0.474,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   600.0
+  ],
+  [
+   275.0,
+   630.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:03+00:00",
+ "seconds": 5.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   238.1,
+   561.2
+  ],
+  [
+   265.4,
+   631.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  265,
+  631
+ ],
+ "steps": [
+  {
+   "observation": "Central area blank; blurred blobs at top and bottom, nothing text-like visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1336,
+   "out_tok": 64
+  },
+  {
+   "observation": "Green button near bottom right has blurred text resembling play; needs closer look.",
+   "decision": "fixate",
+   "x": 275,
+   "y": 630,
+   "belief_present": 60,
+   "fx": 238.1,
+   "fy": 561.2,
+   "in_tok": 1389,
+   "out_tok": 138
+  },
+  {
+   "observation": "Green button at gaze shows text reading play, sharp within circle.",
+   "decision": "found",
+   "x": 265,
+   "y": 631,
+   "belief_present": 95,
+   "fx": 265.4,
+   "fy": 631.5,
+   "in_tok": 1423,
+   "out_tok": 53
+  }
+ ]
+}

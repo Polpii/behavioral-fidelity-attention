@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "ce9bfe_ycbvDIgE06__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d485f4",
+  "patience": 33,
+  "speed": -0.061,
+  "hasty": 0.271,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   735.0,
+   250.0
+  ],
+  [
+   720.0,
+   540.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:24:22+00:00",
+ "seconds": 9.3,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   995.7,
+   310.5
+  ],
+  [
+   706.4,
+   249.2
+  ],
+  [
+   704.3,
+   522.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  752,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Central card with text fragments; gaze on paragraph, no readable Find a Pro yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2546,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right side is empty white; target not visible there. Central card text partly seen earlier.",
+   "decision": "fixate",
+   "x": 735,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 995.7,
+   "fy": 310.5,
+   "in_tok": 2599,
+   "out_tok": 65
+  },
+  {
+   "observation": "Central card top reads Do-it-Yourself; no Find a Pro label visible yet.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 706.4,
+   "fy": 249.2,
+   "in_tok": 2635,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near Find a Pro label area; label appears at lower card, text seems to read Find a Pro.",
+   "decision": "found",
+   "x": 752,
+   "y": 530,
+   "belief_present": 85,
+   "fx": 704.3,
+   "fy": 522.0,
+   "in_tok": 2674,
+   "out_tok": 66
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "87475d_-JSooEQTTe",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:19+00:00",
+ "seconds": 9.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   1040.0,
+   45.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1040,
+  45
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with blue list left, food image center, dark panel bottom; no clear search element yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2226,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at US Poker Sites tab; top nav area blurred, search may be top right",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 45,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 2281,
+   "out_tok": 68
+  },
+  {
+   "observation": "Search input box at top right, placeholder reads Search, sharp under gaze.",
+   "decision": "found",
+   "x": 1040,
+   "y": 45,
+   "belief_present": 95,
+   "fx": 1040.0,
+   "fy": 45.0,
+   "in_tok": 2320,
+   "out_tok": 58
+  }
+ ]
+}

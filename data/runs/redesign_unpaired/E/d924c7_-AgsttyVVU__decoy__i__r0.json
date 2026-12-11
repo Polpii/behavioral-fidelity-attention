@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4e7346",
+  "patience": 24,
+  "speed": 0.063,
+  "hasty": 0.025,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1210.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:46:23+00:00",
+ "seconds": 11.9,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1039.4,
+   449.3
+  ],
+  [
+   1217.1,
+   584.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1217,
+  584
+ ],
+ "steps": [
+  {
+   "observation": "Center region is dark blurred area between two white-bordered panels; target poster has bright faces top-center and dark title area, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2751,
+   "out_tok": 81
+  },
+  {
+   "observation": "Right panel at gaze shows dark blurred area; middle panel has bright colorful image, not poster. Check right white-bordered panel.",
+   "decision": "fixate",
+   "x": 1210,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 1039.4,
+   "fy": 449.3,
+   "in_tok": 2821,
+   "out_tok": 79
+  },
+  {
+   "observation": "Right panel at gaze shows a poster with 'THE VAULT' title and matching circle; appears to match target.",
+   "decision": "found",
+   "x": 1217,
+   "y": 584,
+   "belief_present": 95,
+   "fx": 1217.1,
+   "fy": 584.8,
+   "in_tok": 2876,
+   "out_tok": 69
+  }
+ ]
+}

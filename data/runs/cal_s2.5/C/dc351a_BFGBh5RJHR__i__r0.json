@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "dc351a_BFGBh5RJHR",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:05+00:00",
+ "seconds": 26.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   60.0
+  ],
+  [
+   40.0,
+   55.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  40,
+  55
+ ],
+ "steps": [
+  {
+   "observation": "Blurred post feed; pink header bar at top, no clear target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1262,
+   "out_tok": 57
+  },
+  {
+   "observation": "Header bar shows blurred title text 'Android Virtuagym Users' with back arrow at left; gaze on title.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 55,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1308,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze near back arrow and title in header; target appears sharp here matching arrow and title text.",
+   "decision": "found",
+   "x": 40,
+   "y": 55,
+   "belief_present": 90,
+   "fx": 40.0,
+   "fy": 55.0,
+   "in_tok": 1356,
+   "out_tok": 67
+  }
+ ]
+}

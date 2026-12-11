@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "f735e9_VoMaxI4VJq",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:28:12+00:00",
+ "seconds": 4.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   180.0
+  ],
+  [
+   206.0,
+   40.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  40
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows only texture bands; center region blank white, no readable text nearby.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1233,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows a headline with text; no CSN label visible yet; top area has colorful logo.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 180.0,
+   "in_tok": 1285,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows CSN logo at top; label appears to read CSN in the logo area, but needs confirmation.",
+   "decision": "found",
+   "x": 206,
+   "y": 40,
+   "belief_present": 85,
+   "fx": 206.0,
+   "fy": 40.0,
+   "in_tok": 1327,
+   "out_tok": 69
+  }
+ ]
+}

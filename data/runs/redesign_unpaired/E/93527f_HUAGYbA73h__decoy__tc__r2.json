@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "93527f_HUAGYbA73h__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a03819",
+  "patience": 18,
+  "speed": -0.287,
+  "hasty": 0.343,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   320.0,
+   370.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:45+00:00",
+ "seconds": 4.0,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   365.4,
+   386.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Center is empty dark; blue blobs are left and right clusters, text unreadable in periphery.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 370,
+   "belief_present": 55,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1970,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Lookup-like button area; text reads Lookup in sharp view.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 92,
+   "fx": 365.4,
+   "fy": 386.2,
+   "in_tok": 2024,
+   "out_tok": 59
+  }
+ ]
+}

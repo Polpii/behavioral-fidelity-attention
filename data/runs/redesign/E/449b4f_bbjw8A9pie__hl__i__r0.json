@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "449b4f_bbjw8A9pie__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d325c0",
+  "patience": 20,
+  "speed": 0.143,
+  "hasty": 0.028,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   120.0,
+   330.0
+  ],
+  [
+   240.0,
+   510.0
+  ],
+  [
+   240.0,
+   240.0
+  ],
+  [
+   290.0,
+   219.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:00+00:00",
+ "seconds": 8.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   118.0,
+   351.7
+  ],
+  [
+   226.8,
+   517.6
+  ],
+  [
+   220.9,
+   232.7
+  ],
+  [
+   282.6,
+   222.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  282,
+  222
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows colored tiles and blurred labels; no clear text target yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1338,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows Booking date and Budget hotels tiles; no Seat map text visible yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 510,
+   "belief_present": 40,
+   "fx": 118.0,
+   "fy": 351.7,
+   "in_tok": 1386,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows Uber ride offer and blurred items; no Seat map text visible.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 226.8,
+   "fy": 517.6,
+   "in_tok": 1427,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze near seat icon; label 'Seat map' partly visible at right, blurred beyond circle.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 219,
+   "belief_present": 60,
+   "fx": 220.9,
+   "fy": 232.7,
+   "in_tok": 1464,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows Seat map label sharply inside the red circle, matching target text.",
+   "decision": "found",
+   "x": 282,
+   "y": 222,
+   "belief_present": 95,
+   "fx": 282.6,
+   "fy": 222.7,
+   "in_tok": 1508,
+   "out_tok": 59
+  }
+ ]
+}

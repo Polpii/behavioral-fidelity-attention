@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "8b14c2_BCmCEB_74x",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:16+00:00",
+ "seconds": 40.8,
+ "W": 1184,
+ "H": 665,
+ "fixations": [
+  [
+   592.0,
+   332.5
+  ],
+  [
+   900.0,
+   60.0
+  ],
+  [
+   300.0,
+   30.0
+  ],
+  [
+   200.0,
+   40.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  40
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue sky, mountain, figure on left; no text visible near center; target text is white on dark blue at top.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 592.0,
+   "fy": 332.5,
+   "in_tok": 1789,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred UI with avatar icon top right; target text 'SELECT' in dark banner not visible here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 30,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 60.0,
+   "in_tok": 1789,
+   "out_tok": 68
+  },
+  {
+   "observation": "Dark banner with 'RIDER' text top-left; target text 'SELECT' not visible yet, blurred area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 30.0,
+   "in_tok": 1789,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blurred banner at top-left reads SELECT RIDER; target text visible there, likely matches.",
+   "decision": "found",
+   "x": 200,
+   "y": 40,
+   "belief_present": 90,
+   "fx": 200.0,
+   "fy": 40.0,
+   "in_tok": 1789,
+   "out_tok": 64
+  }
+ ]
+}

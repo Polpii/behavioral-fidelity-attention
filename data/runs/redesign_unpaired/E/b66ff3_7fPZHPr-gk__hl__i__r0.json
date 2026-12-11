@@ -1,0 +1,488 @@
+{
+ "agent": "E",
+ "task_id": "b66ff3_7fPZHPr-gk__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb1eec",
+  "patience": 31,
+  "speed": -0.033,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   150.0
+  ],
+  [
+   760.0,
+   160.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   560.0,
+   140.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   100.0,
+   150.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   120.0,
+   628.0
+  ],
+  [
+   120.0,
+   660.0
+  ],
+  [
+   120.0,
+   735.0
+  ],
+  [
+   600.0,
+   840.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   560.0,
+   540.0
+  ],
+  [
+   900.0,
+   700.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   820.0
+  ],
+  [
+   1000.0,
+   790.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1000.0,
+   210.0
+  ],
+  [
+   1040.0,
+   225.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   1052.0,
+   57.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:18+00:00",
+ "seconds": 66.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   283.3,
+   199.4
+  ],
+  [
+   726.6,
+   125.9
+  ],
+  [
+   382.3,
+   143.0
+  ],
+  [
+   554.6,
+   127.1
+  ],
+  [
+   205.8,
+   294.2
+  ],
+  [
+   119.2,
+   174.0
+  ],
+  [
+   78.8,
+   310.8
+  ],
+  [
+   120.2,
+   547.3
+  ],
+  [
+   122.9,
+   627.4
+  ],
+  [
+   121.4,
+   657.6
+  ],
+  [
+   111.9,
+   731.6
+  ],
+  [
+   573.6,
+   855.9
+  ],
+  [
+   688.3,
+   767.7
+  ],
+  [
+   567.4,
+   540.2
+  ],
+  [
+   970.0,
+   698.8
+  ],
+  [
+   1042.9,
+   282.8
+  ],
+  [
+   952.4,
+   899.0
+  ],
+  [
+   979.8,
+   793.4
+  ],
+  [
+   994.5,
+   397.1
+  ],
+  [
+   1029.8,
+   189.1
+  ],
+  [
+   1043.6,
+   222.8
+  ],
+  [
+   1036.1,
+   102.3
+  ],
+  [
+   1061.8,
+   51.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1061,
+  57
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with text block at center; target is a blue TUTORIALS button, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2346,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred nav bar near top-left with search icon; no clear TUTORIALS button visible yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 283.3,
+   "fy": 199.4,
+   "in_tok": 2404,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred navigation bar at top; a blue button-like area near top right, not clearly readable.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 726.6,
+   "fy": 125.9,
+   "in_tok": 2447,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred top nav bar; no readable TUTORIALS button near gaze yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 140,
+   "belief_present": 55,
+   "fx": 382.3,
+   "fy": 143.0,
+   "in_tok": 2487,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred top nav bar; no readable TUTORIALS button near current gaze yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 554.6,
+   "fy": 127.1,
+   "in_tok": 2525,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation shows a Timeline Free featured item; no TUTORIALS button here, lower-left nav unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 150,
+   "belief_present": 60,
+   "fx": 205.8,
+   "fy": 294.2,
+   "in_tok": 2564,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows search box; no TUTORIALS button sharp here; check lower-left nav area.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 119.2,
+   "fy": 174.0,
+   "in_tok": 2614,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows Genie Timeline featured item; lower-left area still unexplored for TUTORIALS button.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 78.8,
+   "fy": 310.8,
+   "in_tok": 2657,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-left links visible but unreadable; no TUTORIALS button seen yet, check the lower-left area further.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 628,
+   "belief_present": 60,
+   "fx": 120.2,
+   "fy": 547.3,
+   "in_tok": 2705,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower-left links are blurred; no readable TUTORIALS button near current gaze yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 122.9,
+   "fy": 627.4,
+   "in_tok": 2752,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-left links read as sidebar; no TUTORIALS button seen yet; bottom-left unexplored",
+   "decision": "fixate",
+   "x": 120,
+   "y": 735,
+   "belief_present": 45,
+   "fx": 121.4,
+   "fy": 657.6,
+   "in_tok": 2792,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-left links visible but no TUTORIALS button; bottom area near UPDATE unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 840,
+   "belief_present": 55,
+   "fx": 111.9,
+   "fy": 731.6,
+   "in_tok": 2838,
+   "out_tok": 68
+  },
+  {
+   "observation": "Newest section visible at bottom; text unreadable; bottom-right and center-bottom unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 573.6,
+   "fy": 855.9,
+   "in_tok": 2882,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Text Viewers and Video Tools links; no TUTORIALS button sharp here yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 688.3,
+   "fy": 767.7,
+   "in_tok": 2925,
+   "out_tok": 71
+  },
+  {
+   "observation": "Center-bottom links are sharp-ish but no TUTORIALS button; right side and bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 567.4,
+   "fy": 540.2,
+   "in_tok": 2972,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right sidebar links sharp near gaze; no TUTORIALS button seen yet; check upper-right and bottom-right areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 970.0,
+   "fy": 698.8,
+   "in_tok": 3020,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze near SUBMIT button; sharp area shows no TUTORIALS button; bottom-right still unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 1042.9,
+   "fy": 282.8,
+   "in_tok": 3074,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at bottom-right near AVG ad; sidebar text unclear, bottom-right unexplored, no TUTORIALS seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 952.4,
+   "fy": 899.0,
+   "in_tok": 3125,
+   "out_tok": 84
+  },
+  {
+   "observation": "Sidebar shows AVG ad and Web Design links; no TUTORIALS button seen yet, upper-right unexplored",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 979.8,
+   "fy": 793.4,
+   "in_tok": 3184,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze on Computer Networking sidebar link; no TUTORIALS button sharp here; upper-right region unexplored",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 210,
+   "belief_present": 40,
+   "fx": 994.5,
+   "fy": 397.1,
+   "in_tok": 3235,
+   "out_tok": 76
+  },
+  {
+   "observation": "Upper-right nav buttons read DRIVERS, NEW DOWNLOADS, MOST POPULAR; TUTORIALS not seen yet, unexplored areas remain.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 225,
+   "belief_present": 40,
+   "fx": 1029.8,
+   "fy": 189.1,
+   "in_tok": 3287,
+   "out_tok": 96
+  },
+  {
+   "observation": "Upper-right nav buttons seen; TUTORIALS not among them; remaining unexplored areas near top-center nav",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 1043.6,
+   "fy": 222.8,
+   "in_tok": 3359,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on SCRIPTS button; TUTORIALS button sits just above it, appears at top of nav, visible in periphery",
+   "decision": "fixate",
+   "x": 1052,
+   "y": 57,
+   "belief_present": 85,
+   "fx": 1036.1,
+   "fy": 102.3,
+   "in_tok": 3409,
+   "out_tok": 77
+  },
+  {
+   "observation": "Sharp TUTORIALS button sits under my gaze inside the red circle, matching the target.",
+   "decision": "found",
+   "x": 1061,
+   "y": 57,
+   "belief_present": 95,
+   "fx": 1061.8,
+   "fy": 51.4,
+   "in_tok": 3462,
+   "out_tok": 233
+  }
+ ]
+}

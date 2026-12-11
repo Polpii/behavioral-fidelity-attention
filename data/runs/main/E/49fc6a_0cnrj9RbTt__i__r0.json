@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "49fc6a_0cnrj9RbTt",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   248.0,
+   400.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   400.0,
+   520.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   480.0,
+   690.0
+  ],
+  [
+   780.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:11:31+00:00",
+ "seconds": 25.2,
+ "W": 1024,
+ "H": 769,
+ "fixations": [
+  [
+   512.0,
+   384.5
+  ],
+  [
+   248.5,
+   228.7
+  ],
+  [
+   232.1,
+   411.9
+  ],
+  [
+   303.4,
+   626.0
+  ],
+  [
+   709.2,
+   348.6
+  ],
+  [
+   435.3,
+   164.8
+  ],
+  [
+   338.0,
+   285.2
+  ],
+  [
+   371.9,
+   548.4
+  ],
+  [
+   122.4,
+   329.3
+  ],
+  [
+   219.8,
+   581.3
+  ],
+  [
+   500.0,
+   693.4
+  ],
+  [
+   779.1,
+   578.2
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  779,
+  578
+ ],
+ "steps": [
+  {
+   "observation": "Center shows an Open button and a sidebar edge; no NFC target visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 512.0,
+   "fy": 384.5,
+   "in_tok": 1997,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred list items at left; top-left area shows settings text, no NFC icon visible yet.",
+   "decision": "fixate",
+   "x": 248,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 248.5,
+   "fy": 228.7,
+   "in_tok": 2047,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fovea shows PowerShell and sleep power text; no NFC Tag On visible here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 232.1,
+   "fy": 411.9,
+   "in_tok": 2087,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fovea shows blurred bottom area with 'results' text; no NFC icon visible.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 303.4,
+   "fy": 626.0,
+   "in_tok": 2128,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right panel shows Open button and blurred app header; no NFC Tag On item seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 709.2,
+   "fy": 348.6,
+   "in_tok": 2168,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fovea shows Sleep settings row; no NFC icon visible, peripheral list unclear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 435.3,
+   "fy": 164.8,
+   "in_tok": 2208,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fovea shows PowerShell and power text; no NFC Tag On item visible here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 338.0,
+   "fy": 285.2,
+   "in_tok": 2251,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fovea shows search result text about sleep and power; no NFC icon here.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 371.9,
+   "fy": 548.4,
+   "in_tok": 2290,
+   "out_tok": 59
+  },
+  {
+   "observation": "Searching search results list; no NFC Tag On item seen yet, lower area unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 122.4,
+   "fy": 329.3,
+   "in_tok": 2325,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fovea shows Suggestions and web results text; no NFC Tag On icon here.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 690,
+   "belief_present": 15,
+   "fx": 219.8,
+   "fy": 581.3,
+   "in_tok": 2364,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom taskbar area blurred; no NFC Tag On item seen yet, lower-right unexplored.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 500.0,
+   "fy": 693.4,
+   "in_tok": 2403,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right lower area is empty white; no NFC Tag On item seen yet.",
+   "decision": "absent",
+   "x": 779,
+   "y": 578,
+   "belief_present": 10,
+   "fx": 779.1,
+   "fy": 578.2,
+   "in_tok": 2449,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "69a953_M5V-x-pAk8",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:51+00:00",
+ "seconds": 4.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   80.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  186,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Dialog list of ringtones visible; title blurred at top, target not yet seen clearly",
+   "decision": "fixate",
+   "x": 206,
+   "y": 80,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1217,
+   "out_tok": 63
+  },
+  {
+   "observation": "Dialog title 'Choose Ringtone' is visible at top, sharp under current gaze; target identified.",
+   "decision": "found",
+   "x": 186,
+   "y": 72,
+   "belief_present": 97,
+   "fx": 206.0,
+   "fy": 80.0,
+   "in_tok": 1269,
+   "out_tok": 67
+  }
+ ]
+}

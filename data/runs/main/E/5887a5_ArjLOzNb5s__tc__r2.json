@@ -1,0 +1,602 @@
+{
+ "agent": "E",
+ "task_id": "5887a5_ArjLOzNb5s",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb1eec",
+  "patience": 31,
+  "speed": -0.033,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   620.0
+  ],
+  [
+   470.0,
+   700.0
+  ],
+  [
+   300.0,
+   380.0
+  ],
+  [
+   240.0,
+   240.0
+  ],
+  [
+   268.0,
+   300.0
+  ],
+  [
+   330.0,
+   130.0
+  ],
+  [
+   470.0,
+   230.0
+  ],
+  [
+   600.0,
+   230.0
+  ],
+  [
+   600.0,
+   400.0
+  ],
+  [
+   640.0,
+   520.0
+  ],
+  [
+   600.0,
+   620.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   150.0,
+   470.0
+  ],
+  [
+   80.0,
+   568.0
+  ],
+  [
+   110.0,
+   780.0
+  ],
+  [
+   40.0,
+   620.0
+  ],
+  [
+   150.0,
+   620.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   450.0,
+   300.0
+  ],
+  [
+   560.0,
+   180.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   760.0,
+   420.0
+  ],
+  [
+   600.0,
+   470.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   70.0,
+   444.0
+  ],
+  [
+   70.0,
+   444.0
+  ],
+  [
+   70.0,
+   444.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:36:13+00:00",
+ "seconds": 86.5,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   295.0,
+   585.3
+  ],
+  [
+   471.6,
+   700.4
+  ],
+  [
+   315.3,
+   409.5
+  ],
+  [
+   268.9,
+   220.3
+  ],
+  [
+   252.1,
+   280.3
+  ],
+  [
+   310.3,
+   140.3
+  ],
+  [
+   446.1,
+   231.1
+  ],
+  [
+   575.5,
+   233.3
+  ],
+  [
+   596.2,
+   399.1
+  ],
+  [
+   626.1,
+   514.1
+  ],
+  [
+   599.2,
+   606.2
+  ],
+  [
+   639.0,
+   715.8
+  ],
+  [
+   418.7,
+   247.0
+  ],
+  [
+   119.7,
+   484.7
+  ],
+  [
+   78.4,
+   575.7
+  ],
+  [
+   73.8,
+   784.0
+  ],
+  [
+   31.3,
+   618.9
+  ],
+  [
+   145.9,
+   628.4
+  ],
+  [
+   316.3,
+   329.9
+  ],
+  [
+   426.0,
+   279.5
+  ],
+  [
+   522.4,
+   168.9
+  ],
+  [
+   653.2,
+   290.6
+  ],
+  [
+   763.4,
+   413.1
+  ],
+  [
+   589.4,
+   489.6
+  ],
+  [
+   289.7,
+   229.9
+  ],
+  [
+   407.1,
+   323.6
+  ],
+  [
+   48.4,
+   398.0
+  ],
+  [
+   71.6,
+   447.5
+  ],
+  [
+   70.1,
+   443.8
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  70,
+  443
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text near gaze reads about model year, EPA, registration; no Truckee label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2280,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp view shows SOLD sign and 404 Fire Truck label; no Truckee text yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 295.0,
+   "fy": 585.3,
+   "in_tok": 2336,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows Unimog-Club logo and text; no Truckee label here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 471.6,
+   "fy": 700.4,
+   "in_tok": 2380,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows Unimog text paragraphs; no Truckee label seen yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 315.3,
+   "fy": 409.5,
+   "in_tok": 2417,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on orange Unimog photo; text labels near top-left unreadable; Truckee not yet seen.",
+   "decision": "fixate",
+   "x": 268,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 268.9,
+   "fy": 220.3,
+   "in_tok": 2454,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on photo caption area; no Truckee label visible yet; top header text unreadable.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 130,
+   "belief_present": 60,
+   "fx": 252.1,
+   "fy": 280.3,
+   "in_tok": 2500,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at header; Welcome text readable, no Truckee label; right side photos blurred, unexplored.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 310.3,
+   "fy": 140.3,
+   "in_tok": 2540,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on green Unimog photo; no Truckee label read; right side photo and lower-right unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 446.1,
+   "fy": 231.1,
+   "in_tok": 2585,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on military truck photo; no Truckee label visible yet; text right side unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 575.5,
+   "fy": 233.3,
+   "in_tok": 2630,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at paragraph right side; no Truckee label read yet; unexplored areas remain lower-right and bottom text.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 596.2,
+   "fy": 399.1,
+   "in_tok": 2670,
+   "out_tok": 74
+  },
+  {
+   "observation": "Lower-right area around gaze shows blurred paragraph text; no Truckee label visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 626.1,
+   "fy": 514.1,
+   "in_tok": 2720,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at lower-right empty area; no Truckee label visible; unexplored right and bottom regions remain.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 599.2,
+   "fy": 606.2,
+   "in_tok": 2762,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-right empty area; Unimog club logo region checked; no Truckee label yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 639.0,
+   "fy": 715.8,
+   "in_tok": 2808,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on green Unimog photo again; no Truckee label read; remaining unexplored areas are left-side and bottom-left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 418.7,
+   "fy": 247.0,
+   "in_tok": 2852,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blurred blue text near left edge at bottom resembles a '493' label; checking it.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 568,
+   "belief_present": 60,
+   "fx": 119.7,
+   "fy": 484.7,
+   "in_tok": 2904,
+   "out_tok": 163
+  },
+  {
+   "observation": "Sharp view shows a blue LCD counter; no Truckee label. Bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 78.4,
+   "fy": 575.7,
+   "in_tok": 2942,
+   "out_tok": 277
+  },
+  {
+   "observation": "Gaze at bottom-left empty area; no Truckee label seen; left sidebar mostly checked.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 73.8,
+   "fy": 784.0,
+   "in_tok": 2986,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sidebar and most regions checked; no Truckee label found yet; bottom-left explored, top-right blank.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 31.3,
+   "fy": 618.9,
+   "in_tok": 3030,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp view shows blue LCD counter area; no Truckee label; most regions checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 145.9,
+   "fy": 628.4,
+   "in_tok": 3076,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; no Truckee label found; top area and center text still unclear.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 316.3,
+   "fy": 329.9,
+   "in_tok": 3115,
+   "out_tok": 59
+  },
+  {
+   "observation": "Many regions checked, no Truckee label; top header and center text still unclear.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 426.0,
+   "fy": 279.5,
+   "in_tok": 3150,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on military truck photo region; no Truckee label read; right side mostly unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 522.4,
+   "fy": 168.9,
+   "in_tok": 3184,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on empty right area; no Truckee label visible; blank region right of screenshot unchecked.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 653.2,
+   "fy": 290.6,
+   "in_tok": 3224,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right side of screen is blank; target not yet found, checking remaining areas near center-right text.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 763.4,
+   "fy": 413.1,
+   "in_tok": 3267,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; blue text near left edge unclear; center text unresolved, remaining unchecked areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 589.4,
+   "fy": 489.6,
+   "in_tok": 3306,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on orange Unimog photo; no Truckee label read; many regions checked already.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 289.7,
+   "fy": 229.9,
+   "in_tok": 3351,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; no Truckee label read; left Photos area still unchecked.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 444,
+   "belief_present": 30,
+   "fx": 407.1,
+   "fy": 323.6,
+   "in_tok": 3390,
+   "out_tok": 210
+  },
+  {
+   "observation": "Gaze on left menu; Photos area unchecked, remaining sidebar text blurred; no Truckee label seen yet.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 444,
+   "belief_present": 35,
+   "fx": 48.4,
+   "fy": 398.0,
+   "in_tok": 3426,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on left menu; Photos area still unchecked, sidebar text blurred, no Truckee label yet.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 444,
+   "belief_present": 35,
+   "fx": 71.6,
+   "fy": 447.5,
+   "in_tok": 3477,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; no legible Truckee 493 label found anywhere on screen.",
+   "decision": "absent",
+   "x": 70,
+   "y": 443,
+   "belief_present": 15,
+   "fx": 70.1,
+   "fy": 443.8,
+   "in_tok": 3524,
+   "out_tok": 388
+  }
+ ]
+}

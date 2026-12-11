@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   470.0
+  ],
+  [
+   620.0,
+   520.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   880.0,
+   210.0
+  ],
+  [
+   830.0,
+   275.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:18:39+00:00",
+ "seconds": 14.9,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   400.4,
+   488.5
+  ],
+  [
+   609.5,
+   516.6
+  ],
+  [
+   665.9,
+   279.1
+  ],
+  [
+   879.3,
+   220.0
+  ],
+  [
+   837.1,
+   272.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  837,
+  272
+ ],
+ "steps": [
+  {
+   "observation": "Center shows a menu area; 'Popula...' and 'Underst...' text in orange and blue, nothing matching yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2285,
+   "out_tok": 74
+  },
+  {
+   "observation": "Center-left shows sign-up text and a username field; no matching target seen yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 400.4,
+   "fy": 488.5,
+   "in_tok": 2348,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows orange links 'Understand...', 'Trouble paying...', 'Learn easy ways'; no match yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 609.5,
+   "fy": 516.6,
+   "in_tok": 2383,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current view shows a wind turbine image; no matching text here. Orange banner at upper right unexplored.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 210,
+   "belief_present": 60,
+   "fx": 665.9,
+   "fy": 279.1,
+   "in_tok": 2436,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange banner below Home shows 'Solutions for My Business'; need to read it closely.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 275,
+   "belief_present": 70,
+   "fx": 879.3,
+   "fy": 220.0,
+   "in_tok": 2479,
+   "out_tok": 164
+  },
+  {
+   "observation": "Current gaze shows 'Energy Solutions for My Business' banner clearly in center of view.",
+   "decision": "found",
+   "x": 837,
+   "y": 272,
+   "belief_present": 95,
+   "fx": 837.1,
+   "fy": 272.1,
+   "in_tok": 2518,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "533099_WiEq7b162o__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   236.0,
+   50.0
+  ],
+  [
+   120.0,
+   45.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:14+00:00",
+ "seconds": 7.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   236.3,
+   101.0
+  ],
+  [
+   235.4,
+   59.5
+  ],
+  [
+   125.2,
+   49.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  125,
+  49
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; blue textured band at top, brown band at bottom.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1323,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze on grey bar in blue header area; text not readable yet; target likely a button on blue band",
+   "decision": "fixate",
+   "x": 236,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 236.3,
+   "fy": 101.0,
+   "in_tok": 1369,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on blue header band; icons row at top, text near left unreadable; check left side of band",
+   "decision": "fixate",
+   "x": 120,
+   "y": 45,
+   "belief_present": 45,
+   "fx": 235.4,
+   "fy": 59.5,
+   "in_tok": 1410,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows Printer Options text in sharp view on blue header; target appears at this location.",
+   "decision": "found",
+   "x": 125,
+   "y": 49,
+   "belief_present": 95,
+   "fx": 125.2,
+   "fy": 49.9,
+   "in_tok": 1449,
+   "out_tok": 62
+  }
+ ]
+}

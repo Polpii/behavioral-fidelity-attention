@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "548c01__1TerKwucV__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a3b27",
+  "patience": 30,
+  "speed": -0.062,
+  "hasty": 0.077,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   180.0,
+   406.0
+  ],
+  [
+   150.0,
+   406.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:51+00:00",
+ "seconds": 4.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   190.0,
+   410.4
+  ],
+  [
+   152.2,
+   401.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  152,
+  405
+ ],
+ "steps": [
+  {
+   "observation": "Text near gaze reads 'nt and structure' below a 'ration' item; likely target just left-below.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 406,
+   "belief_present": 85,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1319,
+   "out_tok": 67
+  },
+  {
+   "observation": "Text 'ent and structure' visible at gaze, partially cut off left; need to read full label.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 406,
+   "belief_present": 70,
+   "fx": 190.0,
+   "fy": 410.4,
+   "in_tok": 1375,
+   "out_tok": 64
+  },
+  {
+   "observation": "Label 'Content and structure' is visible at gaze, reads clearly now.",
+   "decision": "found",
+   "x": 152,
+   "y": 405,
+   "belief_present": 97,
+   "fx": 152.2,
+   "fy": 401.4,
+   "in_tok": 1415,
+   "out_tok": 57
+  }
+ ]
+}

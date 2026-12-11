@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "8daca7_1_asfWMGA7__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3ddd24",
+  "patience": 31,
+  "speed": -0.244,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   700.0,
+   220.0
+  ],
+  [
+   480.0,
+   230.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:50:22+00:00",
+ "seconds": 7.7,
+ "W": 1184,
+ "H": 667,
+ "fixations": [
+  [
+   592.0,
+   333.5
+  ],
+  [
+   297.7,
+   221.1
+  ],
+  [
+   710.4,
+   259.3
+  ],
+  [
+   462.3,
+   253.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  462,
+  253
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a large white quadrant layout with blue cross lines; no clear capacitor visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 592.0,
+   "fy": 333.5,
+   "in_tok": 2032,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows a resistor symbol in red circle; not the capacitor. Other cells blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 297.7,
+   "fy": 221.1,
+   "in_tok": 2093,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows a filter sine symbol, not a capacitor; other cells blurred.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 710.4,
+   "fy": 259.3,
+   "in_tok": 2137,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows a capacitor symbol in the red circle, matching the target shape with labelled Capacitor cell.",
+   "decision": "found",
+   "x": 462,
+   "y": 253,
+   "belief_present": 92,
+   "fx": 462.3,
+   "fy": 253.3,
+   "in_tok": 2177,
+   "out_tok": 76
+  }
+ ]
+}

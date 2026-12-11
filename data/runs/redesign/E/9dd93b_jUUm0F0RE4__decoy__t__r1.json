@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d325c0",
+  "patience": 20,
+  "speed": 0.143,
+  "hasty": 0.028,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   150.0
+  ],
+  [
+   180.0,
+   180.0
+  ],
+  [
+   220.0,
+   184.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:57+00:00",
+ "seconds": 8.1,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   300.5,
+   137.9
+  ],
+  [
+   174.1,
+   200.7
+  ],
+  [
+   218.4,
+   177.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  221,
+  184
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; only blurred dark clusters at top, left, and orange blob at right visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1953,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-left shows a dark toolbar with Modify and Delete; a small panel with a thumbnail sits left.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 300.5,
+   "fy": 137.9,
+   "in_tok": 2007,
+   "out_tok": 76
+  },
+  {
+   "observation": "Green Travels label visible on the thumbnail card, right of image; needs closer check.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 184,
+   "belief_present": 70,
+   "fx": 174.1,
+   "fy": 200.7,
+   "in_tok": 2054,
+   "out_tok": 61
+  },
+  {
+   "observation": "Green Travels label is under current gaze on the thumbnail card; text reads Travels.",
+   "decision": "found",
+   "x": 221,
+   "y": 184,
+   "belief_present": 95,
+   "fx": 218.4,
+   "fy": 177.0,
+   "in_tok": 2091,
+   "out_tok": 60
+  }
+ ]
+}

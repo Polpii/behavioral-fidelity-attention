@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "a44943_X8iVN9cL-B",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:30+00:00",
+ "seconds": 13.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   900.0,
+   300.0
+  ],
+  [
+   1020.0,
+   145.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1027,
+  150
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with a hero image of people; no readable Good Omens label near gaze yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2468,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred banner top-right reads Good Omens text; need to move gaze there.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 145,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 300.0,
+   "in_tok": 2468,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze near AMAZON ORIGINAL Good Omens banner text, sharp enough to read it.",
+   "decision": "found",
+   "x": 1027,
+   "y": 150,
+   "belief_present": 92,
+   "fx": 1020.0,
+   "fy": 145.0,
+   "in_tok": 2469,
+   "out_tok": 68
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "faa31c_EFVV86x7FZ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:31+00:00",
+ "seconds": 11.1,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   1040.0,
+   160.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1062,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Blurred diagram with blue layers and labels; no target-like glyph near gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1773,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred diagram of parallel plate capacitor; no clear target glyph near gaze yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 1773,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze near input fields; a sharp '5' with an X clear button is visible at the cursor area.",
+   "decision": "found",
+   "x": 1062,
+   "y": 176,
+   "belief_present": 90,
+   "fx": 1040.0,
+   "fy": 160.0,
+   "in_tok": 1774,
+   "out_tok": 70
+  }
+ ]
+}

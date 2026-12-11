@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1200.0,
+   600.0
+  ],
+  [
+   1150.0,
+   520.0
+  ],
+  [
+   1168.0,
+   465.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:18:05+00:00",
+ "seconds": 11.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1193.7,
+   651.4
+  ],
+  [
+   1173.5,
+   523.6
+  ],
+  [
+   1168.9,
+   463.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1168,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text nearby reads Rachna College of Engineering, not Search; periphery is blurred.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2633,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp area shows Links and partial Events buttons; no Search label visible here.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1193.7,
+   "fy": 651.4,
+   "in_tok": 2690,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp area shows Admission Notification button; a Search label sits just above it, unread.",
+   "decision": "fixate",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 60,
+   "fx": 1173.5,
+   "fy": 523.6,
+   "in_tok": 2727,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on the Search button; label reads Search clearly inside the red circle.",
+   "decision": "found",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 95,
+   "fx": 1168.9,
+   "fy": 463.9,
+   "in_tok": 2766,
+   "out_tok": 58
+  }
+ ]
+}

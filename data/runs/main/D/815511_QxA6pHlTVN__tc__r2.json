@@ -1,0 +1,119 @@
+{
+ "agent": "D",
+ "task_id": "815511_QxA6pHlTVN",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:39:52+00:00",
+ "seconds": 14.0,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   470.0,
+   360.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   120.0,
+   540.0
+  ],
+  [
+   60.0,
+   475.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  475
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; blurred periphery shows blobs, a small label near left panel at 510,358.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 360,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1867,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation shows book 'The Machinery of the Universe', not Studies; check other areas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 470.0,
+   "fy": 360.0,
+   "in_tok": 1922,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows empty dark blue area; no Studies label visible nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 300.0,
+   "in_tok": 1963,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows Research label on blue panel; Studies not readable here yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 1999,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Homeworks card; a faint label 'dies' near left edge at top of shelf, possibly Studies.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 475,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 540.0,
+   "in_tok": 2035,
+   "out_tok": 73
+  },
+  {
+   "observation": "Studies label is sharp at left shelf heading near gaze point, confirmed text reads Studies.",
+   "decision": "found",
+   "x": 55,
+   "y": 475,
+   "belief_present": 95,
+   "fx": 60.0,
+   "fy": 475.0,
+   "in_tok": 2084,
+   "out_tok": 64
+  }
+ ]
+}

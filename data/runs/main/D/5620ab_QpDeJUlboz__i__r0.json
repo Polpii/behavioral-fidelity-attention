@@ -1,0 +1,179 @@
+{
+ "agent": "D",
+ "task_id": "5620ab_QpDeJUlboz",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:15:09+00:00",
+ "seconds": 16.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   290.0
+  ],
+  [
+   200.0,
+   510.0
+  ],
+  [
+   200.0,
+   590.0
+  ],
+  [
+   200.0,
+   137.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   200.0,
+   440.0
+  ],
+  [
+   200.0,
+   660.0
+  ],
+  [
+   200.0,
+   216.0
+  ],
+  [
+   200.0,
+   216.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  200,
+  216
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows 'seen WiFi networks' text; target 'Color picker' not visible yet, peripheral list items blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 290,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1241,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp view shows 'WiFi radio' row; no Color picker text here, list continues below.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 510,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 290.0,
+   "in_tok": 1306,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp view shows Connect app text; no Color picker here, list continues.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 590,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 510.0,
+   "in_tok": 1347,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current sharp view shows UUID text row; no Color picker here; list above unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 137,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 590.0,
+   "in_tok": 1382,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows 'Popwifi places' row; no Color picker text here, top area unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 137.0,
+   "in_tok": 1420,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current sharp view shows the top header with plus icon; no Color picker seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 440,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1463,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current sharp view shows 'with usernames' row; no Color picker text here; lower area unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 440.0,
+   "in_tok": 1500,
+   "out_tok": 67
+  },
+  {
+   "observation": "List rows checked except the 'network usage' row near y=216; target not yet seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 216,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 660.0,
+   "in_tok": 1543,
+   "out_tok": 184
+  },
+  {
+   "observation": "Current sharp view shows 'Network usage' row; no Color picker text here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 216,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 216.0,
+   "in_tok": 1579,
+   "out_tok": 59
+  },
+  {
+   "observation": "All visible list rows checked; no Color picker text found in any sharp view.",
+   "decision": "absent",
+   "x": 200,
+   "y": 216,
+   "belief_present": 10,
+   "fx": 200.0,
+   "fy": 216.0,
+   "in_tok": 1614,
+   "out_tok": 314
+  }
+ ]
+}

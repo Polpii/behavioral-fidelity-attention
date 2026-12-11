@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   630.0,
+   250.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   620.0,
+   330.0
+  ],
+  [
+   700.0,
+   380.0
+  ],
+  [
+   400.0,
+   420.0
+  ],
+  [
+   600.0,
+   440.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   293.0,
+   260.0
+  ],
+  [
+   250.0,
+   324.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:15+00:00",
+ "seconds": 23.5,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   618.2,
+   244.4
+  ],
+  [
+   260.8,
+   207.4
+  ],
+  [
+   644.5,
+   317.0
+  ],
+  [
+   701.6,
+   372.3
+  ],
+  [
+   420.6,
+   430.7
+  ],
+  [
+   620.5,
+   432.4
+  ],
+  [
+   703.2,
+   494.1
+  ],
+  [
+   330.4,
+   510.3
+  ],
+  [
+   293.5,
+   401.0
+  ],
+  [
+   294.7,
+   249.8
+  ],
+  [
+   252.2,
+   317.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  262,
+  323
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred gray lines; orange blob at right, nothing readable yet.",
+   "decision": "fixate",
+   "x": 630,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1596,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-highlighted button at gaze is blank-ish; text not readable yet; other areas blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 618.2,
+   "fy": 244.4,
+   "in_tok": 1647,
+   "out_tok": 68
+  },
+  {
+   "observation": "Toggle and 'Target Intervals' label visible; 10 intervals field read, no '25 minutes' yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 260.8,
+   "fy": 207.4,
+   "in_tok": 1691,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze area shows blank gray lines; no readable '25 minutes' text nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 644.5,
+   "fy": 317.0,
+   "in_tok": 1739,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows blank field; no readable text. Lower fields and right side unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 701.6,
+   "fy": 372.3,
+   "in_tok": 1779,
+   "out_tok": 63
+  },
+  {
+   "observation": "Lower fields and right side still blurred; no readable 25 minutes yet, checking lower field.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 440,
+   "belief_present": 55,
+   "fx": 420.6,
+   "fy": 430.7,
+   "in_tok": 1818,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower rows and right side remain blurred; no readable 25 minutes yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 620.5,
+   "fy": 432.4,
+   "in_tok": 1859,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows blank field at lower row; no readable 25 minutes yet; bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 703.2,
+   "fy": 494.1,
+   "in_tok": 1895,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows 'Break After' row; '25 minutes' not readable yet; upper-left area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 330.4,
+   "fy": 510.3,
+   "in_tok": 1942,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows Short Break 5 minutes; 25 minutes not seen; Long Break row read as 15 minutes.",
+   "decision": "fixate",
+   "x": 293,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 293.5,
+   "fy": 401.0,
+   "in_tok": 1990,
+   "out_tok": 76
+  },
+  {
+   "observation": "Work Interval field at left shows blurred '? minutes'; its value is unread.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 324,
+   "belief_present": 55,
+   "fx": 294.7,
+   "fy": 249.8,
+   "in_tok": 2042,
+   "out_tok": 225
+  },
+  {
+   "observation": "Gaze on Work Interval field shows '25 minutes' clearly within red circle.",
+   "decision": "found",
+   "x": 262,
+   "y": 323,
+   "belief_present": 97,
+   "fx": 252.2,
+   "fy": 317.9,
+   "in_tok": 2078,
+   "out_tok": 60
+  }
+ ]
+}

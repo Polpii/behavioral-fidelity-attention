@@ -1,0 +1,355 @@
+{
+ "agent": "E",
+ "task_id": "244dfc_hffj5_kDTC__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   700.0,
+   180.0
+  ],
+  [
+   240.0,
+   330.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   880.0,
+   430.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   760.0,
+   180.0
+  ],
+  [
+   730.0,
+   420.0
+  ],
+  [
+   640.0,
+   560.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   642.0,
+   598.0
+  ],
+  [
+   700.0,
+   590.0
+  ],
+  [
+   640.0,
+   605.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   600.0,
+   590.0
+  ],
+  [
+   490.0,
+   590.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:08:23+00:00",
+ "seconds": 43.8,
+ "W": 1185,
+ "H": 669,
+ "fixations": [
+  [
+   592.5,
+   334.5
+  ],
+  [
+   677.4,
+   203.6
+  ],
+  [
+   245.9,
+   389.8
+  ],
+  [
+   692.1,
+   241.6
+  ],
+  [
+   825.8,
+   410.6
+  ],
+  [
+   980.4,
+   558.1
+  ],
+  [
+   705.5,
+   49.3
+  ],
+  [
+   743.9,
+   199.7
+  ],
+  [
+   704.5,
+   428.1
+  ],
+  [
+   642.9,
+   544.9
+  ],
+  [
+   642.3,
+   598.3
+  ],
+  [
+   641.9,
+   598.0
+  ],
+  [
+   703.5,
+   585.8
+  ],
+  [
+   646.2,
+   603.6
+  ],
+  [
+   595.7,
+   600.4
+  ],
+  [
+   600.4,
+   590.0
+  ],
+  [
+   482.5,
+   589.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  488,
+  591
+ ],
+ "steps": [
+  {
+   "observation": "Central figure in suit with tie; no visible Spy label on black yet; check dark areas nearby",
+   "decision": "fixate",
+   "x": 700,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 334.5,
+   "in_tok": 1955,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on dark background near figure's head; no readable Spy label yet, check other areas.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 677.4,
+   "fy": 203.6,
+   "in_tok": 2009,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left woman with tablet in sharp view; no Spy label here, dark areas unchecked on right.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 245.9,
+   "fy": 389.8,
+   "in_tok": 2048,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on dark background near figure's head; no Spy label seen yet, dark right area unchecked",
+   "decision": "fixate",
+   "x": 880,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 692.1,
+   "fy": 241.6,
+   "in_tok": 2090,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on blank white area right of center; no Spy label visible; dark regions checked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 825.8,
+   "fy": 410.6,
+   "in_tok": 2132,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on bottom-right white area with small text overlay; no Spy label visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 980.4,
+   "fy": 558.1,
+   "in_tok": 2170,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top center; dark area of central figure's background unchecked, Spy label not seen yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 180,
+   "belief_present": 55,
+   "fx": 705.5,
+   "fy": 49.3,
+   "in_tok": 2209,
+   "out_tok": 66
+  },
+  {
+   "observation": "Dark background right of figure's head checked; no readable Spy label yet, check lower dark area",
+   "decision": "fixate",
+   "x": 730,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 743.9,
+   "fy": 199.7,
+   "in_tok": 2251,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on central figure's lower body; dark lower area near bottom of suit unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 704.5,
+   "fy": 428.1,
+   "in_tok": 2290,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on lower suit area; text overlay near bottom is unreadable; no Spy label yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 642.9,
+   "fy": 544.9,
+   "in_tok": 2330,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on lower suit area; text overlay near bottom unreadable; dark regions mostly checked.",
+   "decision": "fixate",
+   "x": 642,
+   "y": 598,
+   "belief_present": 45,
+   "fx": 642.3,
+   "fy": 598.3,
+   "in_tok": 2373,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower text overlays remain unreadable; dark areas mostly checked, no Spy label seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 641.9,
+   "fy": 598.0,
+   "in_tok": 2417,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many dark areas checked; text overlays near bottom still unreadable; target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 605,
+   "belief_present": 45,
+   "fx": 703.5,
+   "fy": 585.8,
+   "in_tok": 2461,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower text overlays remain unreadable; many dark areas checked, no Spy label seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 646.2,
+   "fy": 603.6,
+   "in_tok": 2504,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom text overlay still unreadable; Spy label not seen after many dark areas checked",
+   "decision": "fixate",
+   "x": 600,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 595.7,
+   "fy": 600.4,
+   "in_tok": 2544,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom text overlays remain unreadable; the lower-left orange button area is unchecked.",
+   "decision": "fixate",
+   "x": 490,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 600.4,
+   "fy": 590.0,
+   "in_tok": 2587,
+   "out_tok": 64
+  },
+  {
+   "observation": "The orange-outlined 'Spy' label is sharp inside the red circle at the lower left.",
+   "decision": "found",
+   "x": 488,
+   "y": 591,
+   "belief_present": 95,
+   "fx": 482.5,
+   "fy": 589.6,
+   "in_tok": 2627,
+   "out_tok": 166
+  }
+ ]
+}

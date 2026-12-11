@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "563395_655LWjSa7d",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:18+00:00",
+ "seconds": 8.1,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   575.0,
+   575.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  595,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; a heading-like text near middle-left at Welcome area, not yet clear.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 575,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2350,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze lands on the Welcome heading text, sharp and readable.",
+   "decision": "found",
+   "x": 595,
+   "y": 575,
+   "belief_present": 95,
+   "fx": 575.0,
+   "fy": 575.0,
+   "in_tok": 2350,
+   "out_tok": 60
+  }
+ ]
+}

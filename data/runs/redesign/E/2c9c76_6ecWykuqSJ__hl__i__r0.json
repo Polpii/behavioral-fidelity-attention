@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "2c9c76_6ecWykuqSJ__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "e1d506",
+  "patience": 23,
+  "speed": 0.187,
+  "hasty": 0.255,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   200.0
+  ],
+  [
+   600.0,
+   320.0
+  ],
+  [
+   600.0,
+   430.0
+  ],
+  [
+   598.0,
+   545.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:37+00:00",
+ "seconds": 8.2,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   587.7,
+   216.4
+  ],
+  [
+   589.0,
+   324.3
+  ],
+  [
+   601.3,
+   448.9
+  ],
+  [
+   592.5,
+   539.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  640,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Google logo centered; peripheral area blurred; a Settings-like gear icon may be near right of logo",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1718,
+   "out_tok": 67
+  },
+  {
+   "observation": "Context menu visible with Close, Hide tab, Download, Sync; no Settings yet seen clearly.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 320,
+   "belief_present": 35,
+   "fx": 587.7,
+   "fy": 216.4,
+   "in_tok": 1774,
+   "out_tok": 69
+  },
+  {
+   "observation": "Context menu items visible; Themes, Tabs, and a faint icon below; no Settings label read yet",
+   "decision": "fixate",
+   "x": 600,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 589.0,
+   "fy": 324.3,
+   "in_tok": 1819,
+   "out_tok": 72
+  },
+  {
+   "observation": "Context menu items Language, About, Remove visible; no Settings label read yet",
+   "decision": "fixate",
+   "x": 598,
+   "y": 545,
+   "belief_present": 55,
+   "fx": 601.3,
+   "fy": 448.9,
+   "in_tok": 1862,
+   "out_tok": 58
+  },
+  {
+   "observation": "Settings item with gear icon sits in sharp view at gaze point, matching target",
+   "decision": "found",
+   "x": 640,
+   "y": 541,
+   "belief_present": 95,
+   "fx": 592.5,
+   "fy": 539.2,
+   "in_tok": 1896,
+   "out_tok": 57
+  }
+ ]
+}

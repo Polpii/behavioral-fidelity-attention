@@ -1,0 +1,220 @@
+{
+ "agent": "C",
+ "task_id": "5e2ff9_TSPKrhBSV7",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:51+00:00",
+ "seconds": 26.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   180.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   100.0,
+   480.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   330.0,
+   520.0
+  ],
+  [
+   100.0,
+   250.0
+  ],
+  [
+   60.0,
+   120.0
+  ],
+  [
+   300.0,
+   100.0
+  ],
+  [
+   360.0,
+   400.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   60.0,
+   560.0
+  ],
+  [
+   40.0,
+   400.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  40,
+  400
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with form fields at top; no green button visible near gaze; bottom has blue band.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1237,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred form page; no green button visible in periphery; top area has pink band.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 180.0,
+   "in_tok": 1290,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred bottom area shows blue band and nav bar; no green button visible near gaze.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 600.0,
+   "in_tok": 1324,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred form page; no green button visible in periphery near current gaze area.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 100.0,
+   "fy": 480.0,
+   "in_tok": 1363,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred form page; no green button visible in periphery; right side unexplored near gaze.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 300.0,
+   "in_tok": 1396,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view blurred form; no green button visible in periphery; unexplored areas remain on left and top.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 520.0,
+   "in_tok": 1434,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred form page with Age field; no green button visible in periphery; upper-left unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 250.0,
+   "in_tok": 1475,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred form page; upper-left explored; no green button seen; check remaining areas",
+   "decision": "fixate",
+   "x": 300,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 120.0,
+   "in_tok": 1515,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze at top-right; location row and blank area, no green button visible in periphery.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 100.0,
+   "in_tok": 1551,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view blurred form; right-middle explored, no green button seen; lower-right and left-middle remain unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 360.0,
+   "fy": 400.0,
+   "in_tok": 1587,
+   "out_tok": 71
+  },
+  {
+   "observation": "Explored most points; no green button seen. Lower-left and left-middle remain unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 300.0,
+   "in_tok": 1634,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred form page; lower-left area near gaze shows no green button; remaining unchecked areas are left-middle and lower-left edge.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 560.0,
+   "in_tok": 1673,
+   "out_tok": 83
+  },
+  {
+   "observation": "Left-middle area under gaze shows no green button; most of screen explored already.",
+   "decision": "absent",
+   "x": 40,
+   "y": 400,
+   "belief_present": 10,
+   "fx": 40.0,
+   "fy": 400.0,
+   "in_tok": 1727,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "7b6601_iqLbC24_jF",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:33+00:00",
+ "seconds": 13.0,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   700.0,
+   170.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  745,
+  168
+ ],
+ "steps": [
+  {
+   "observation": "Blurred product photo with stamped text; navigation bar at top, no clear label visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2448,
+   "out_tok": 65
+  },
+  {
+   "observation": "Nav bar shows NEWS, CONTACT, THE STORY; no clear 'the collection' yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 180.0,
+   "in_tok": 2449,
+   "out_tok": 70
+  },
+  {
+   "observation": "Nav bar shows HOME and THE COLLECTION; target text appears under gaze.",
+   "decision": "found",
+   "x": 745,
+   "y": 168,
+   "belief_present": 85,
+   "fx": 700.0,
+   "fy": 170.0,
+   "in_tok": 2448,
+   "out_tok": 61
+  }
+ ]
+}

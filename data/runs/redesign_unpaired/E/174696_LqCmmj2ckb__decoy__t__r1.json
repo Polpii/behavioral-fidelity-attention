@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "174696_LqCmmj2ckb__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b65a82",
+  "patience": 30,
+  "speed": -0.107,
+  "hasty": 0.112,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   186.0,
+   445.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   190.0,
+   45.0
+  ],
+  [
+   200.0,
+   45.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:02+00:00",
+ "seconds": 10.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   186.8,
+   231.2
+  ],
+  [
+   180.3,
+   459.3
+  ],
+  [
+   183.1,
+   587.6
+  ],
+  [
+   186.2,
+   99.3
+  ],
+  [
+   191.3,
+   39.7
+  ],
+  [
+   199.9,
+   45.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  199,
+  45
+ ],
+ "steps": [
+  {
+   "observation": "Central text visible but blurred; no legible 'Disclaimer of Privacy' yet; check upper area.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1330,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred text blocks visible; no legible Disclaimer heading yet; check lower-middle area.",
+   "decision": "fixate",
+   "x": 186,
+   "y": 445,
+   "belief_present": 60,
+   "fx": 186.8,
+   "fy": 231.2,
+   "in_tok": 1388,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows body text about anonymous service; no Disclaimer heading visible; check lower area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 180.3,
+   "fy": 459.3,
+   "in_tok": 1431,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows body text about user data; no Disclaimer heading visible yet; check top area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 183.1,
+   "fy": 587.6,
+   "in_tok": 1474,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fixation shows top header area blurred; heading text 'Disclaimer of Pr...' partly visible but unclear.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 45,
+   "belief_present": 60,
+   "fx": 186.2,
+   "fy": 99.3,
+   "in_tok": 1515,
+   "out_tok": 74
+  },
+  {
+   "observation": "Header at top shows partly visible 'Disclaimer of Priv' text; need closer look to confirm.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 45,
+   "belief_present": 70,
+   "fx": 191.3,
+   "fy": 39.7,
+   "in_tok": 1565,
+   "out_tok": 68
+  },
+  {
+   "observation": "Header text reads 'Disclaimer of Privacy' clearly at top, gaze now on it",
+   "decision": "found",
+   "x": 199,
+   "y": 45,
+   "belief_present": 95,
+   "fx": 199.9,
+   "fy": 45.0,
+   "in_tok": 1609,
+   "out_tok": 63
+  }
+ ]
+}

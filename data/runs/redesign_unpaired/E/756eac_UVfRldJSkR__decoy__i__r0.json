@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "756eac_UVfRldJSkR__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   200.0,
+   382.0
+  ],
+  [
+   205.0,
+   115.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:22+00:00",
+ "seconds": 8.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   195.2,
+   202.9
+  ],
+  [
+   191.1,
+   398.5
+  ],
+  [
+   189.1,
+   95.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  380
+ ],
+ "steps": [
+  {
+   "observation": "Central dialog shows You earned Level 1 100 coins; target text is in sharp view nearby but not clearly matching.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 30,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1330,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze near medal icon; 'Level 1' text visible in center dialog but seen earlier, not matching clearly.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 382,
+   "belief_present": 45,
+   "fx": 195.2,
+   "fy": 202.9,
+   "in_tok": 1392,
+   "out_tok": 73
+  },
+  {
+   "observation": "Center dialog shows Level 1 text in orange; blurred header text at top unclear",
+   "decision": "fixate",
+   "x": 205,
+   "y": 115,
+   "belief_present": 35,
+   "fx": 191.1,
+   "fy": 398.5,
+   "in_tok": 1441,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange bold 'Level 1' text in centre dialog matches target style",
+   "decision": "found",
+   "x": 205,
+   "y": 380,
+   "belief_present": 80,
+   "fx": 189.1,
+   "fy": 95.7,
+   "in_tok": 1478,
+   "out_tok": 378
+  }
+ ]
+}

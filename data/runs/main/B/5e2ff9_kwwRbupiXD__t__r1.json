@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "5e2ff9_kwwRbupiXD",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:08+00:00",
+ "seconds": 8.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   60.0,
+   186.0
+  ],
+  [
+   47.0,
+   225.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  47,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Blurred form screen; faint label near left at upper area, nothing clearly readable yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 186,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1135,
+   "out_tok": 68
+  },
+  {
+   "observation": "Red circle covers BASIC header; Age label visible just below-left, not yet sharp.",
+   "decision": "fixate",
+   "x": 47,
+   "y": 225,
+   "belief_present": 70,
+   "fx": 60.0,
+   "fy": 186.0,
+   "in_tok": 1135,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red circle sits on Age label text, which appears to read Age clearly.",
+   "decision": "found",
+   "x": 47,
+   "y": 225,
+   "belief_present": 92,
+   "fx": 47.0,
+   "fy": 225.0,
+   "in_tok": 1135,
+   "out_tok": 55
+  }
+ ]
+}

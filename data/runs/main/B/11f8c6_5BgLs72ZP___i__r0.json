@@ -1,0 +1,115 @@
+{
+ "agent": "B",
+ "task_id": "11f8c6_5BgLs72ZP_",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:26+00:00",
+ "seconds": 25.2,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   1080.0,
+   440.0
+  ],
+  [
+   1066.0,
+   492.0
+  ],
+  [
+   1066.0,
+   492.0
+  ],
+  [
+   1066.0,
+   492.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with lips image centered; target is a small undo icon, not yet seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1797,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred screen; sharp region shows trees and labels F2 G2, no undo icon visible yet.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 440,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 560.0,
+   "in_tok": 1797,
+   "out_tok": 69
+  },
+  {
+   "observation": "Radial pie menu visible; undo icon at lower left of wheel, not yet clearly seen.",
+   "decision": "fixate",
+   "x": 1066,
+   "y": 492,
+   "belief_present": 55,
+   "fx": 1080.0,
+   "fy": 440.0,
+   "in_tok": 1798,
+   "out_tok": 67
+  },
+  {
+   "observation": "Radial menu visible; Undo icon under gaze is sharp but not target-like label",
+   "decision": "fixate",
+   "x": 1066,
+   "y": 492,
+   "belief_present": 35,
+   "fx": 1066.0,
+   "fy": 492.0,
+   "in_tok": 1798,
+   "out_tok": 67
+  },
+  {
+   "observation": "Radial menu visible; Undo icon under gaze near bottom-left, not yet clearly matching target",
+   "decision": "fixate",
+   "x": 1066,
+   "y": 492,
+   "belief_present": 35,
+   "fx": 1066.0,
+   "fy": 492.0,
+   "in_tok": 1798,
+   "out_tok": 73
+  },
+  {
+   "observation": "Radial menu visible; Undo icon under gaze at lower-left, target looks like undo arrow.",
+   "decision": "found",
+   "x": 1066,
+   "y": 492,
+   "belief_present": 92,
+   "fx": 1066.0,
+   "fy": 492.0,
+   "in_tok": 1798,
+   "out_tok": 66
+  }
+ ]
+}

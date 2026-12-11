@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "256121_paMzAa92cm",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:34:00+00:00",
+ "seconds": 21.9,
+ "W": 950,
+ "H": 665,
+ "fixations": [
+  [
+   475.0,
+   332.5
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   880.0,
+   60.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  880,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark UI with central drop-zone text; no list item visible near gaze.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 475.0,
+   "fy": 332.5,
+   "in_tok": 1658,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred dark UI; sidebar left, drop zone center; no list item seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 1708,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows bottom toolbar icons; no list item with target text visible in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 600.0,
+   "in_tok": 1747,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows drop zone and sidebar; no list items visible; target text not seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 1785,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred dark drop-zone screen; no list items with text visible in periphery; top-right green button.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 1822,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows drop zone and window controls; no list item resembling target visible.",
+   "decision": "absent",
+   "x": 880,
+   "y": 60,
+   "belief_present": 8,
+   "fx": 880.0,
+   "fy": 60.0,
+   "in_tok": 1864,
+   "out_tok": 57
+  }
+ ]
+}

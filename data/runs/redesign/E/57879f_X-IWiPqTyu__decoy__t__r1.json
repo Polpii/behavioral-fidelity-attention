@@ -1,0 +1,488 @@
+{
+ "agent": "E",
+ "task_id": "57879f_X-IWiPqTyu__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb40c6",
+  "patience": 72,
+  "speed": 0.329,
+  "hasty": 0.167,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   250.0,
+   300.0
+  ],
+  [
+   600.0,
+   520.0
+  ],
+  [
+   620.0,
+   600.0
+  ],
+  [
+   330.0,
+   390.0
+  ],
+  [
+   560.0,
+   690.0
+  ],
+  [
+   640.0,
+   840.0
+  ],
+  [
+   600.0,
+   870.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   640.0,
+   640.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   660.0,
+   880.0
+  ],
+  [
+   640.0,
+   880.0
+  ],
+  [
+   700.0,
+   885.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   640.0,
+   400.0
+  ],
+  [
+   640.0,
+   650.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1021.0,
+   546.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   120.0,
+   740.0
+  ],
+  [
+   80.0,
+   795.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:27:29+00:00",
+ "seconds": 68.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   229.1,
+   238.2
+  ],
+  [
+   636.8,
+   534.2
+  ],
+  [
+   607.8,
+   606.1
+  ],
+  [
+   307.2,
+   382.4
+  ],
+  [
+   521.0,
+   747.1
+  ],
+  [
+   643.8,
+   829.0
+  ],
+  [
+   592.7,
+   871.8
+  ],
+  [
+   699.8,
+   519.2
+  ],
+  [
+   623.7,
+   623.0
+  ],
+  [
+   644.9,
+   697.6
+  ],
+  [
+   680.8,
+   848.9
+  ],
+  [
+   643.4,
+   883.2
+  ],
+  [
+   700.8,
+   885.3
+  ],
+  [
+   706.3,
+   778.3
+  ],
+  [
+   556.7,
+   283.1
+  ],
+  [
+   650.2,
+   394.3
+  ],
+  [
+   644.7,
+   619.0
+  ],
+  [
+   1021.0,
+   546.3
+  ],
+  [
+   1021.0,
+   546.0
+  ],
+  [
+   313.3,
+   616.7
+  ],
+  [
+   174.6,
+   705.9
+  ],
+  [
+   123.9,
+   745.4
+  ],
+  [
+   87.9,
+   799.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  50,
+  795
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible but unreadable link text; peripheral layout shows no clear target yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2355,
+   "out_tok": 63
+  },
+  {
+   "observation": "Logo area sharp; no 'shop secure online' text visible here; check the text block below.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 229.1,
+   "fy": 238.2,
+   "in_tok": 2407,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central text block still unreadable; right column and lower text unchecked, possible link nearby.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 636.8,
+   "fy": 534.2,
+   "in_tok": 2445,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current fixation shows text block; no 'shop secure online' readable yet; right column unchecked",
+   "decision": "fixate",
+   "x": 330,
+   "y": 390,
+   "belief_present": 40,
+   "fx": 607.8,
+   "fy": 606.1,
+   "in_tok": 2483,
+   "out_tok": 69
+  },
+  {
+   "observation": "Left nav links sharp here; no 'shop secure online' text; check lower page area.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 307.2,
+   "fy": 382.4,
+   "in_tok": 2523,
+   "out_tok": 61
+  },
+  {
+   "observation": "Lower text block sharp here; no 'shop secure online' readable; right side and bottom unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 840,
+   "belief_present": 35,
+   "fx": 521.0,
+   "fy": 747.1,
+   "in_tok": 2560,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows lower text near 'Live Life To'; no readable 'shop secure online' yet; bottom area unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 870,
+   "belief_present": 50,
+   "fx": 643.8,
+   "fy": 829.0,
+   "in_tok": 2603,
+   "out_tok": 77
+  },
+  {
+   "observation": "Bottom text near current gaze unreadable; right column and bottom edge unchecked, no target seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 592.7,
+   "fy": 871.8,
+   "in_tok": 2656,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right column text near gaze unreadable; right side beyond page unchecked, bottom-right text area remains.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 699.8,
+   "fy": 519.2,
+   "in_tok": 2701,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows central text; target not readable yet; bottom-right text area unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 623.7,
+   "fy": 623.0,
+   "in_tok": 2745,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows lower text block; no readable target yet; bottom-right area unchecked.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 880,
+   "belief_present": 55,
+   "fx": 644.9,
+   "fy": 697.6,
+   "in_tok": 2784,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows lower-right text; target not readable; bottom-right and bottom edge still unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 680.8,
+   "fy": 848.9,
+   "in_tok": 2824,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom text; right-bottom area with text 'Live Life To' seen; bottom edge unchecked, nothing readable yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 885,
+   "belief_present": 40,
+   "fx": 643.4,
+   "fy": 883.2,
+   "in_tok": 2869,
+   "out_tok": 81
+  },
+  {
+   "observation": "Bottom text near gaze reads 'de the solution for you'; no 'shop secure online' seen yet; right area unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 700.8,
+   "fy": 885.3,
+   "in_tok": 2926,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at lower-right text; bottom-right area and right margin unchecked, no target readable yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 706.3,
+   "fy": 778.3,
+   "in_tok": 2978,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at header area; top-right banner and mobile text unreadable; no target seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 556.7,
+   "fy": 283.1,
+   "in_tok": 3021,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right column and mobile text unreadable; many areas checked, no target seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 650.2,
+   "fy": 394.3,
+   "in_tok": 3061,
+   "out_tok": 60
+  },
+  {
+   "observation": "Central text checked; right column and lower text unread; no target found yet, bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 644.7,
+   "fy": 619.0,
+   "in_tok": 3097,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gray right area beyond page is empty; no text there; target not visible in periphery.",
+   "decision": "fixate",
+   "x": 1021,
+   "y": 546,
+   "belief_present": 35,
+   "fx": 1021.0,
+   "fy": 546.3,
+   "in_tok": 3139,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gray right area empty; unchecked regions remain on the page's left and upper text, so search continues.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 1021.0,
+   "fy": 546.0,
+   "in_tok": 3176,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left text block around gaze is blurred; circled area unreadable; left lower text unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 313.3,
+   "fy": 616.7,
+   "in_tok": 3217,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left side lower area near gaze shows sidebar text blurred; left vertical labels unchecked, target not readable yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 740,
+   "belief_present": 40,
+   "fx": 174.6,
+   "fy": 705.9,
+   "in_tok": 3257,
+   "out_tok": 73
+  },
+  {
+   "observation": "Left nav column has a 'Secure' label near the bottom; need to read it.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 795,
+   "belief_present": 45,
+   "fx": 123.9,
+   "fy": 745.4,
+   "in_tok": 3306,
+   "out_tok": 179
+  },
+  {
+   "observation": "Current gaze shows left nav; 'Shop Secure Online' link is sharp and matches target.",
+   "decision": "found",
+   "x": 50,
+   "y": 795,
+   "belief_present": 95,
+   "fx": 87.9,
+   "fy": 799.2,
+   "in_tok": 3341,
+   "out_tok": 64
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "a7ac1b_9_cClXIELQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:43:05+00:00",
+ "seconds": 4.9,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   300.0,
+   620.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  300,
+  620
+ ],
+ "steps": [
+  {
+   "observation": "Blurred menu with items like Run at Windows startup, Night Mode; no Language visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1286,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at bottom menu area; blurred text near Language item, still unreadable clearly",
+   "decision": "found",
+   "x": 300,
+   "y": 620,
+   "belief_present": 85,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 1341,
+   "out_tok": 61
+  }
+ ]
+}

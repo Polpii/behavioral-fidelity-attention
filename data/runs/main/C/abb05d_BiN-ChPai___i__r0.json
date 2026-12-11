@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "abb05d_BiN-ChPai_",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:20+00:00",
+ "seconds": 12.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   180.0
+  ],
+  [
+   206.0,
+   306.0
+  ],
+  [
+   206.0,
+   306.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  306
+ ],
+ "steps": [
+  {
+   "observation": "Central sharp item is a '3' coin cluster, not clearly target; blurred items above and below show similar coin stacks with numbers 2, 4, 5.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1237,
+   "out_tok": 85
+  },
+  {
+   "observation": "Current sharp item is a '2' coin cluster, not the target '3'.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 306,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 180.0,
+   "in_tok": 1311,
+   "out_tok": 58
+  },
+  {
+   "observation": "Sharp item at gaze is a '3' coin cluster, similar to target but unverified",
+   "decision": "fixate",
+   "x": 206,
+   "y": 306,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 306.0,
+   "in_tok": 1345,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp '3' coin cluster at gaze matches the target's layout and numeral.",
+   "decision": "found",
+   "x": 206,
+   "y": 306,
+   "belief_present": 85,
+   "fx": 206.0,
+   "fy": 306.0,
+   "in_tok": 1383,
+   "out_tok": 275
+  }
+ ]
+}

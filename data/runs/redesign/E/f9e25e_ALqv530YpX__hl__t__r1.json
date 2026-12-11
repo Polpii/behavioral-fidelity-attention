@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d485f4",
+  "patience": 33,
+  "speed": -0.061,
+  "hasty": 0.271,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   200.0
+  ],
+  [
+   430.0,
+   225.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:27:54+00:00",
+ "seconds": 4.4,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   377.5,
+   196.0
+  ],
+  [
+   435.0,
+   223.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  435,
+  223
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows dropdown-like controls; no readable 80 % yet; peripheral text blurred.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1381,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows 20% and 40% fields; an orange-highlighted 80% box is visible at right, likely the target.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 225,
+   "belief_present": 85,
+   "fx": 377.5,
+   "fy": 196.0,
+   "in_tok": 1437,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze is on the orange box at right reading 80%, matching the target.",
+   "decision": "found",
+   "x": 435,
+   "y": 223,
+   "belief_present": 95,
+   "fx": 435.0,
+   "fy": 223.1,
+   "in_tok": 1487,
+   "out_tok": 56
+  }
+ ]
+}

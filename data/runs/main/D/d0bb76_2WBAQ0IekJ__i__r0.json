@@ -1,0 +1,314 @@
+{
+ "agent": "D",
+ "task_id": "d0bb76_2WBAQ0IekJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:10:53+00:00",
+ "seconds": 40.1,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   400.0,
+   240.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   1150.0,
+   380.0
+  ],
+  [
+   1180.0,
+   560.0
+  ],
+  [
+   700.0,
+   580.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   500.0,
+   420.0
+  ],
+  [
+   1200.0,
+   260.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   700.0,
+   260.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   1200.0,
+   630.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1200,
+  630
+ ],
+ "steps": [
+  {
+   "observation": "Central area blurred; menu-like labels visible but none readable as Running yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 1970,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows menu labels blurred; Wheel Tab sharp, not Running; check other areas",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 240.0,
+   "in_tok": 2018,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows blurred right panel with no readable Running label yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 420.0,
+   "in_tok": 2061,
+   "out_tok": 56
+  },
+  {
+   "observation": "Right panel blurred; no readable Running label yet; lower-left area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 420.0,
+   "in_tok": 2093,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at lower-left menu; text blurred, no Running label readable yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 2130,
+   "out_tok": 60
+  },
+  {
+   "observation": "Central menu labels blurred; upper-left and lower-left checked, no Running seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 420.0,
+   "in_tok": 2166,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right panel near gaze blurred; no readable Running label; unexplored areas remain upper-right and bottom.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 520.0,
+   "in_tok": 2207,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze in upper-right panel; blurred, no readable Running label yet; bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 1150.0,
+   "fy": 380.0,
+   "in_tok": 2254,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze in bottom-right; area blurred, no Running label visible; unexplored regions remain bottom-left and bottom-middle.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 580,
+   "belief_present": 40,
+   "fx": 1180.0,
+   "fy": 560.0,
+   "in_tok": 2300,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze in bottom-middle area; blurred labels, no Running visible; unexplored regions remain bottom-left.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 580.0,
+   "in_tok": 2354,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze in bottom-left menu; labels blurred, Wheel VirtualDesktop sharp, no Running seen; bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 600.0,
+   "in_tok": 2403,
+   "out_tok": 85
+  },
+  {
+   "observation": "Current gaze shows Wheel VirtualDesktop; no Running seen; many areas checked, bottom-middle right unexplored",
+   "decision": "fixate",
+   "x": 500,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 2464,
+   "out_tok": 77
+  },
+  {
+   "observation": "Central menu checked; labels blurred; no Running seen. Unchecked area remains upper-left-middle and far right top.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 260,
+   "belief_present": 25,
+   "fx": 500.0,
+   "fy": 420.0,
+   "in_tok": 2517,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze at upper-right dropdown control; near it, no Running label readable yet; target not seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 1200.0,
+   "fy": 260.0,
+   "in_tok": 2567,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at right dropdown area; target not readable; upper-left-middle and far right top remain unchecked",
+   "decision": "fixate",
+   "x": 700,
+   "y": 260,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2611,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on Toprer menu; Enable, Wheel, WheelClick readable; no Running label here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 260.0,
+   "in_tok": 2655,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at bottom-middle-right; no Running label visible; remaining unchecked area is bottom-right corner.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2702,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at bottom-right; all areas checked, no Running label readable; bottom-right corner unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 630,
+   "belief_present": 30,
+   "fx": 1100.0,
+   "fy": 600.0,
+   "in_tok": 2751,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom-right; all regions checked, no Running label readable yet.",
+   "decision": "absent",
+   "x": 1200,
+   "y": 630,
+   "belief_present": 15,
+   "fx": 1200.0,
+   "fy": 630.0,
+   "in_tok": 2798,
+   "out_tok": 60
+  }
+ ]
+}

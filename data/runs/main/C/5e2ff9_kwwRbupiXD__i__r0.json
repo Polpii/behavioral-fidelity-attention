@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "5e2ff9_kwwRbupiXD",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:16+00:00",
+ "seconds": 7.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   80.0,
+   140.0
+  ],
+  [
+   46.0,
+   232.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  46,
+  226
+ ],
+ "steps": [
+  {
+   "observation": "Blurred form with text-like blocks near top-left; center mostly empty, no target clear yet.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 140,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1221,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fixation shows Custom Location; target 'Age' is visible in blurred area below, near BASIC header.",
+   "decision": "fixate",
+   "x": 46,
+   "y": 232,
+   "belief_present": 70,
+   "fx": 80.0,
+   "fy": 140.0,
+   "in_tok": 1275,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Age label inside red circle; text 'Age' matches target clearly.",
+   "decision": "found",
+   "x": 46,
+   "y": 226,
+   "belief_present": 97,
+   "fx": 46.0,
+   "fy": 232.0,
+   "in_tok": 1321,
+   "out_tok": 64
+  }
+ ]
+}

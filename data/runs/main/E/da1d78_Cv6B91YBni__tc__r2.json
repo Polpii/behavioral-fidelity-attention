@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "da1d78_Cv6B91YBni",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   330.0,
+   470.0
+  ],
+  [
+   330.0,
+   491.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:41:13+00:00",
+ "seconds": 4.6,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   312.5,
+   454.7
+  ],
+  [
+   332.5,
+   492.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  332,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Central character in red circle; no readable Continue button nearby, peripheral blobs unclear.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1499,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze near email field; grey Continue button visible just below it, label readable in periphery.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 491,
+   "belief_present": 80,
+   "fx": 312.5,
+   "fy": 454.7,
+   "in_tok": 1552,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Continue button label area; grey button visible, text reads Continue.",
+   "decision": "found",
+   "x": 332,
+   "y": 492,
+   "belief_present": 95,
+   "fx": 332.5,
+   "fy": 492.3,
+   "in_tok": 1590,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   820.0,
+   180.0
+  ],
+  [
+   1040.0,
+   180.0
+  ],
+  [
+   1100.0,
+   500.0
+  ],
+  [
+   600.0,
+   520.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   400.0,
+   60.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1100.0,
+   120.0
+  ],
+  [
+   1100.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:28+00:00",
+ "seconds": 28.9,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   824.1,
+   212.3
+  ],
+  [
+   1004.8,
+   174.9
+  ],
+  [
+   1111.8,
+   498.4
+  ],
+  [
+   541.1,
+   516.5
+  ],
+  [
+   311.4,
+   594.6
+  ],
+  [
+   707.8,
+   409.4
+  ],
+  [
+   431.8,
+   102.8
+  ],
+  [
+   676.1,
+   118.2
+  ],
+  [
+   928.0,
+   617.9
+  ],
+  [
+   738.6,
+   541.4
+  ],
+  [
+   996.8,
+   333.0
+  ],
+  [
+   1061.6,
+   146.1
+  ],
+  [
+   1077.7,
+   53.7
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1077,
+  53
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows a dielectric diagram in centre; no pink element with a 5 visible yet.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1970,
+   "out_tok": 65
+  },
+  {
+   "observation": "Peripheral view shows diagram and blurred blobs; no pink element with a 5 visible yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 824.1,
+   "fy": 212.3,
+   "in_tok": 2024,
+   "out_tok": 68
+  },
+  {
+   "observation": "Input field shows 5 with cursor, but background is orange-red, not pink; checking other areas.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 1004.8,
+   "fy": 174.9,
+   "in_tok": 2068,
+   "out_tok": 66
+  },
+  {
+   "observation": "Input field shows 5 on orange background; target needs pink. Checking remaining areas.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 1111.8,
+   "fy": 498.4,
+   "in_tok": 2110,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze area shows orange-red background and the letter C; no pink 5 here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 541.1,
+   "fy": 516.5,
+   "in_tok": 2148,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at bottom-left on dark navy area; no pink 5 seen yet, unexplored regions remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 311.4,
+   "fy": 594.6,
+   "in_tok": 2185,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze is on orange area; the input 5 is orange-red, not pink; unexplored top-left remains.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 707.8,
+   "fy": 409.4,
+   "in_tok": 2232,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows the dielectric diagram; the only visible 5 is orange-red input field, not pink.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 30,
+   "fx": 431.8,
+   "fy": 102.8,
+   "in_tok": 2278,
+   "out_tok": 67
+  },
+  {
+   "observation": "Only the orange-red input field showing 5 seen; no pink 5 found yet, checking remaining areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 676.1,
+   "fy": 118.2,
+   "in_tok": 2321,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-right; background orange-red everywhere, no pink element with a 5 seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 928.0,
+   "fy": 617.9,
+   "in_tok": 2366,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many orange-red areas inspected; no pink element labelled 5 found yet; top-right unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 738.6,
+   "fy": 541.4,
+   "in_tok": 2411,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-right area near the faint blurred blobs is unexplored; no pink 5 seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 120,
+   "belief_present": 25,
+   "fx": 996.8,
+   "fy": 333.0,
+   "in_tok": 2455,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at top-right; the 5 in the input field is orange, not pink; checking remaining unexplored area nearby.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 60,
+   "belief_present": 30,
+   "fx": 1061.6,
+   "fy": 146.1,
+   "in_tok": 2498,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at top-right; no pink element labelled 5 seen; the only 5 is orange input field.",
+   "decision": "absent",
+   "x": 1077,
+   "y": 53,
+   "belief_present": 15,
+   "fx": 1077.7,
+   "fy": 53.7,
+   "in_tok": 2548,
+   "out_tok": 67
+  }
+ ]
+}

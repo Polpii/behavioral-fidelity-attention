@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "ffd262_chDFsaWtTP__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   620.0,
+   470.0
+  ],
+  [
+   575.0,
+   510.0
+  ],
+  [
+   600.0,
+   575.0
+  ],
+  [
+   640.0,
+   640.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:52+00:00",
+ "seconds": 13.3,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   621.7,
+   469.2
+  ],
+  [
+   574.7,
+   510.0
+  ],
+  [
+   596.0,
+   574.0
+  ],
+  [
+   633.4,
+   634.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  633,
+  642
+ ],
+ "steps": [
+  {
+   "observation": "Red popup card with 'Severe storms' text; target not yet readable, need to check nearby elements.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2351,
+   "out_tok": 66
+  },
+  {
+   "observation": "Red popup card with 'Severe storms' and 'See more' link; target text not readable yet.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 510,
+   "belief_present": 40,
+   "fx": 621.7,
+   "fy": 469.2,
+   "in_tok": 2406,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red popup with 'Severe storms' text; no 'Honor for pops' visible yet; check the 'On the year' area below.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 575,
+   "belief_present": 60,
+   "fx": 574.7,
+   "fy": 510.0,
+   "in_tok": 2446,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows 'On the road' item; orange-outlined item below reads 'Honor for' partially, likely target.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 640,
+   "belief_present": 70,
+   "fx": 596.0,
+   "fy": 574.0,
+   "in_tok": 2497,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze shows orange-outlined item reading 'Honor for Pops', matching target text.",
+   "decision": "found",
+   "x": 633,
+   "y": 642,
+   "belief_present": 92,
+   "fx": 633.4,
+   "fy": 634.7,
+   "in_tok": 2546,
+   "out_tok": 63
+  }
+ ]
+}

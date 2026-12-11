@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "92c389_MCu4h4JV-5",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:23:57+00:00",
+ "seconds": 23.8,
+ "W": 1187,
+ "H": 667,
+ "fixations": [
+  [
+   593.5,
+   333.5
+  ],
+  [
+   1000.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  44
+ ],
+ "steps": [
+  {
+   "observation": "Blurred article grid with a sidebar; no back-arrow Keyboard label visible in periphery.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.5,
+   "in_tok": 1878,
+   "out_tok": 68
+  },
+  {
+   "observation": "Keyboard panel top-right is sharp near gaze; target matches the Keyboard header with back arrow.",
+   "decision": "found",
+   "x": 1000,
+   "y": 44,
+   "belief_present": 92,
+   "fx": 1000.0,
+   "fy": 60.0,
+   "in_tok": 1935,
+   "out_tok": 68
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "agent": "D",
+ "task_id": "a0992a_SqIMALAFc5",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:55:16+00:00",
+ "seconds": 52.4,
+ "W": 1067,
+ "H": 668,
+ "fixations": [
+  [
+   533.5,
+   334.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   780.0,
+   200.0
+  ],
+  [
+   860.0,
+   300.0
+  ],
+  [
+   860.0,
+   440.0
+  ],
+  [
+   860.0,
+   500.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   120.0,
+   630.0
+  ],
+  [
+   760.0,
+   640.0
+  ],
+  [
+   640.0,
+   400.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1040.0,
+   500.0
+  ],
+  [
+   1040.0,
+   600.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1040,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Center shows blurred gray road area; no readable FREE label nearby; peripheral blobs of colour.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 533.5,
+   "fy": 334.0,
+   "in_tok": 1765,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on food truck window; no FREE label readable here; other regions blurred.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1822,
+   "out_tok": 61
+  },
+  {
+   "observation": "Right panel shows small list items near edge; no readable FREE label yet.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 780.0,
+   "fy": 200.0,
+   "in_tok": 1859,
+   "out_tok": 57
+  },
+  {
+   "observation": "Chat panel text is sharp here but no FREE label visible; right panel lower area unchecked.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 440,
+   "belief_present": 50,
+   "fx": 860.0,
+   "fy": 300.0,
+   "in_tok": 1892,
+   "out_tok": 65
+  },
+  {
+   "observation": "Chat panel lower area readable; no FREE label visible near Becca or Joe messages.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 860.0,
+   "fy": 440.0,
+   "in_tok": 1933,
+   "out_tok": 63
+  },
+  {
+   "observation": "Chat panel lower area checked; no FREE label. Bottom-left and bottom-right blurred, unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 860.0,
+   "fy": 500.0,
+   "in_tok": 1972,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows bottom toolbar area near red circle; no readable FREE label yet; bottom-left unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2020,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on bottom toolbar; no FREE label here; bottom-left area still unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 620.0,
+   "in_tok": 2070,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-left toolbar area near gaze unchecked; no FREE label visible yet, peripheral blur only.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 630,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 600.0,
+   "in_tok": 2112,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-left toolbar checked; no FREE label near; remaining unchecked areas are the bottom-right and mid-left.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 120.0,
+   "fy": 630.0,
+   "in_tok": 2160,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom-right toolbar and mid-left areas remain unchecked; the FREE label not yet seen.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 760.0,
+   "fy": 640.0,
+   "in_tok": 2212,
+   "out_tok": 69
+  },
+  {
+   "observation": "Center truck area checked; remaining unchecked regions are mid-left and upper-right edge; no FREE label seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 640.0,
+   "fy": 400.0,
+   "in_tok": 2257,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on bottom-left truck area; no FREE label visible; mid-left and upper-right remain unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 400.0,
+   "in_tok": 2307,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on left truck side; FREE label not seen; mid-left and upper-right remain unchecked, so check upper-right edge.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 300.0,
+   "in_tok": 2356,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze on chat panel top; upper-right edge checked, no FREE label visible; remaining unchecked area is the far right edge below chat.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2410,
+   "out_tok": 82
+  },
+  {
+   "observation": "Far right edge below chat unchecked; toolbar icons there, no FREE label seen yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1040.0,
+   "fy": 500.0,
+   "in_tok": 2468,
+   "out_tok": 66
+  },
+  {
+   "observation": "Far right edge below chat checked; no FREE label seen; most areas inspected, none found.",
+   "decision": "absent",
+   "x": 1040,
+   "y": 600,
+   "belief_present": 15,
+   "fx": 1040.0,
+   "fy": 600.0,
+   "in_tok": 2510,
+   "out_tok": 68
+  }
+ ]
+}

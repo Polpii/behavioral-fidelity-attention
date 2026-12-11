@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "2154a3_E8Ii6LxJiY",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:03+00:00",
+ "seconds": 22.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   170.0
+  ],
+  [
+   700.0,
+   175.0
+  ],
+  [
+   570.0,
+   170.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  570,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Blurred article list with blue header bars; no clear Reviews button visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 170,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2160,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred nav bar with Blog, BBshop, Archive; target 'Reviews' not visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 170.0,
+   "in_tok": 2160,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred navigation bar with Search button; no clear Reviews tab in focus yet",
+   "decision": "fixate",
+   "x": 570,
+   "y": 170,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 175.0,
+   "in_tok": 2160,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Reviews tab in navigation bar; target text appears here, sharp.",
+   "decision": "found",
+   "x": 570,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 570.0,
+   "fy": 170.0,
+   "in_tok": 2160,
+   "out_tok": 60
+  }
+ ]
+}

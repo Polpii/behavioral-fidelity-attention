@@ -1,0 +1,52 @@
+{
+ "agent": "C",
+ "task_id": "92c389_MCu4h4JV-5",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:19:50+00:00",
+ "seconds": 30.8,
+ "W": 1187,
+ "H": 667,
+ "fixations": [
+  [
+   593.5,
+   333.5
+  ],
+  [
+   1000.0,
+   40.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  935,
+  44
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows article cards and a sidebar; no clear back-arrow Keyboard label yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.5,
+   "in_tok": 1878,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near sidebar header; Keyboard back-arrow label appears sharp at top right.",
+   "decision": "found",
+   "x": 935,
+   "y": 44,
+   "belief_present": 95,
+   "fx": 1000.0,
+   "fy": 40.0,
+   "in_tok": 1938,
+   "out_tok": 63
+  }
+ ]
+}

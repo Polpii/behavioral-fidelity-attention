@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "fc7118_OzqrO0fcUJ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:55:28+00:00",
+ "seconds": 11.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   150.0,
+   285.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   150.0,
+   520.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   300.0,
+   580.0
+  ],
+  [
+   370.0,
+   500.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  370,
+  500
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a green image card with a blue button and text below; no clear options label yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 285,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1231,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows a character image card with text overlay; no options label visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 285.0,
+   "in_tok": 1284,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current view shows blank white card area with checkmark; no options label visible here.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 400.0,
+   "in_tok": 1317,
+   "out_tok": 57
+  },
+  {
+   "observation": "Print button and form rows below are visible; the options label is not yet seen.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 150.0,
+   "fy": 520.0,
+   "in_tok": 1350,
+   "out_tok": 56
+  },
+  {
+   "observation": "Form rows Size, Orientation, Margins visible at left; no options label seen yet in sharp view.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 580,
+   "belief_present": 55,
+   "fx": 150.0,
+   "fy": 600.0,
+   "in_tok": 1382,
+   "out_tok": 67
+  },
+  {
+   "observation": "Faint text at top right beside Print button resembles an options label.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 580.0,
+   "in_tok": 1425,
+   "out_tok": 132
+  },
+  {
+   "observation": "Gaze near Options button at top right, label appears sharp within red circle.",
+   "decision": "found",
+   "x": 370,
+   "y": 500,
+   "belief_present": 95,
+   "fx": 370.0,
+   "fy": 500.0,
+   "in_tok": 1454,
+   "out_tok": 55
+  }
+ ]
+}

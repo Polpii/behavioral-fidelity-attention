@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "c71a6f_0dSsbwBU70",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a3b27",
+  "patience": 30,
+  "speed": -0.062,
+  "hasty": 0.077,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   250.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   90.0,
+   60.0
+  ],
+  [
+   40.0,
+   78.0
+  ],
+  [
+   60.0,
+   160.0
+  ],
+  [
+   57.0,
+   171.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   700.0,
+   30.0
+  ],
+  [
+   686.0,
+   24.0
+  ],
+  [
+   685.0,
+   24.0
+  ],
+  [
+   684.0,
+   24.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:24:54+00:00",
+ "seconds": 31.9,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   607.7,
+   255.8
+  ],
+  [
+   307.4,
+   204.4
+  ],
+  [
+   172.6,
+   129.8
+  ],
+  [
+   92.8,
+   37.3
+  ],
+  [
+   41.1,
+   67.1
+  ],
+  [
+   57.4,
+   171.1
+  ],
+  [
+   56.9,
+   171.0
+  ],
+  [
+   58.0,
+   200.7
+  ],
+  [
+   738.6,
+   63.4
+  ],
+  [
+   688.7,
+   9.5
+  ],
+  [
+   684.9,
+   24.2
+  ],
+  [
+   684.1,
+   24.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  684,
+  24
+ ],
+ "steps": [
+  {
+   "observation": "Blurred scene with a person and railing; faint text near top of circle, unreadable.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1944,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred photo with a Watch LIVE button under gaze; no Search label visible yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 607.7,
+   "fy": 255.8,
+   "in_tok": 1994,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred photo scene; left dark panel and top-left area unexplored; no Search label seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 307.4,
+   "fy": 204.4,
+   "in_tok": 2033,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows blank white area with faint text 'ring' near left; a Search label may be near top-left menu.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 172.6,
+   "fy": 129.8,
+   "in_tok": 2076,
+   "out_tok": 75
+  },
+  {
+   "observation": "Left sidebar shows TikTok logo, For You, Following; Search icon not yet seen clearly.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 78,
+   "belief_present": 60,
+   "fx": 92.8,
+   "fy": 37.3,
+   "in_tok": 2122,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sidebar shows For You and Following; Search item likely just below Following, unread.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 41.1,
+   "fy": 67.1,
+   "in_tok": 2166,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sidebar shows For You, Following, LIVE; Search item likely between LIVE and Following list, unread.",
+   "decision": "fixate",
+   "x": 57,
+   "y": 171,
+   "belief_present": 70,
+   "fx": 57.4,
+   "fy": 171.1,
+   "in_tok": 2202,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sidebar shows For You, Following, LIVE; no Search item seen yet, Search may be hidden or below.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 56.9,
+   "fy": 171.0,
+   "in_tok": 2248,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sidebar shows no Search item; top bar center still unchecked, typical search location.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 30,
+   "belief_present": 45,
+   "fx": 58.0,
+   "fy": 200.7,
+   "in_tok": 2295,
+   "out_tok": 373
+  },
+  {
+   "observation": "Search icon appears at top right of the sharp circle, near the top bar; verifying label",
+   "decision": "fixate",
+   "x": 686,
+   "y": 24,
+   "belief_present": 60,
+   "fx": 738.6,
+   "fy": 63.4,
+   "in_tok": 2332,
+   "out_tok": 61
+  },
+  {
+   "observation": "Search magnifier icon visible in top search bar, gaze near it; verifying label",
+   "decision": "fixate",
+   "x": 685,
+   "y": 24,
+   "belief_present": 85,
+   "fx": 688.7,
+   "fy": 9.5,
+   "in_tok": 2369,
+   "out_tok": 60
+  },
+  {
+   "observation": "Search magnifier icon in top bar is inside red circle; verifying label near it.",
+   "decision": "fixate",
+   "x": 684,
+   "y": 24,
+   "belief_present": 80,
+   "fx": 684.9,
+   "fy": 24.2,
+   "in_tok": 2405,
+   "out_tok": 60
+  },
+  {
+   "observation": "Search magnifier icon sits inside the top search bar under gaze, appears to be the target",
+   "decision": "found",
+   "x": 684,
+   "y": 24,
+   "belief_present": 90,
+   "fx": 684.1,
+   "fy": 24.0,
+   "in_tok": 2441,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2b0a5b",
+  "patience": 16,
+  "speed": -0.248,
+  "hasty": 0.102,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1200.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:15:31+00:00",
+ "seconds": 8.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1137.8,
+   532.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1137,
+  532
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view shows bright white-framed panels; target poster has dark figures and red/yellow scene at bottom; need closer look.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2756,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze shows a poster with dark figures and FREDDIE HIGHMORE text; matches target's cast poster layout, likely the target.",
+   "decision": "found",
+   "x": 1137,
+   "y": 532,
+   "belief_present": 92,
+   "fx": 1137.8,
+   "fy": 532.0,
+   "in_tok": 2826,
+   "out_tok": 80
+  }
+ ]
+}

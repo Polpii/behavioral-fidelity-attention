@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "8daca7_1_asfWMGA7",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:22:43+00:00",
+ "seconds": 6.8,
+ "W": 1184,
+ "H": 667,
+ "fixations": [
+  [
+   592.0,
+   333.5
+  ],
+  [
+   640.0,
+   200.0
+  ],
+  [
+   470.0,
+   210.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  470,
+  210
+ ],
+ "steps": [
+  {
+   "observation": "Central blurred view shows blue bar and cross lines; no readable label nearby yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 592.0,
+   "fy": 333.5,
+   "in_tok": 1863,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows a waveform icon box near gaze; no Capacitor label visible yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 210,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 200.0,
+   "in_tok": 1914,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current sharp view shows a capacitor symbol inside red circle, matching target icon.",
+   "decision": "found",
+   "x": 470,
+   "y": 210,
+   "belief_present": 92,
+   "fx": 470.0,
+   "fy": 210.0,
+   "in_tok": 1955,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "e643f8__-uST7wNPi",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:56:19+00:00",
+ "seconds": 20.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   720.0,
+   540.0
+  ],
+  [
+   900.0,
+   560.0
+  ],
+  [
+   852.0,
+   585.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  852,
+  585
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on sharp text 'ample dozen' under QUALITY heading; no 'more' visible yet.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2548,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sharp view shows dollar price and 'find out' text; no 'more' label yet; check the blue-band right side.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 720.0,
+   "fy": 540.0,
+   "in_tok": 2607,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blue band shows 'find out more' text; 'more' sits just left of the gaze point.",
+   "decision": "fixate",
+   "x": 852,
+   "y": 585,
+   "belief_present": 70,
+   "fx": 900.0,
+   "fy": 560.0,
+   "in_tok": 2654,
+   "out_tok": 277
+  },
+  {
+   "observation": "Sharp view shows 'find out more' text; 'more' is just left of gaze point, near (852,585).",
+   "decision": "found",
+   "x": 852,
+   "y": 585,
+   "belief_present": 95,
+   "fx": 852.0,
+   "fy": 585.0,
+   "in_tok": 2693,
+   "out_tok": 66
+  }
+ ]
+}

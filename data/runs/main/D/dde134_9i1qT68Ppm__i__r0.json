@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "dde134_9i1qT68Ppm",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:03:11+00:00",
+ "seconds": 16.0,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1200.0,
+   560.0
+  ],
+  [
+   1240.0,
+   540.0
+  ],
+  [
+   1215.0,
+   525.0
+  ],
+  [
+   1250.0,
+   525.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1250,
+  525
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a dark photo sits below gaze, colorful blobs in bands; target is a teal banner with white text.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2590,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows a teal illustrated banner with stairs; text unclear, likely a candidate but needs checking.",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 560.0,
+   "in_tok": 2655,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows teal illustrated banner with stairs and yellow text, similar to target but needs checking.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 525,
+   "belief_present": 60,
+   "fx": 1240.0,
+   "fy": 540.0,
+   "in_tok": 2704,
+   "out_tok": 70
+  },
+  {
+   "observation": "Teal illustrated banner with stairs at gaze; text partly visible, looks like target but unverified.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 525,
+   "belief_present": 70,
+   "fx": 1215.0,
+   "fy": 525.0,
+   "in_tok": 2750,
+   "out_tok": 68
+  },
+  {
+   "observation": "Teal illustrated banner with stairs and figure at gaze; text partly readable, matches target layout.",
+   "decision": "found",
+   "x": 1250,
+   "y": 525,
+   "belief_present": 85,
+   "fx": 1250.0,
+   "fy": 525.0,
+   "in_tok": 2794,
+   "out_tok": 66
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "92c389_MCu4h4JV-5",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:14+00:00",
+ "seconds": 12.2,
+ "W": 1187,
+ "H": 667,
+ "fixations": [
+  [
+   593.5,
+   333.5
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   700.0,
+   40.0
+  ],
+  [
+   900.0,
+   40.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  935,
+  44
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows article cards; the center is a card with sharp text fragments, no keyboard item visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.5,
+   "in_tok": 1899,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top bar dark area near gaze; no keyboard item visible; cards below are blurred articles.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1960,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dark top bar near gaze; no keyboard back-arrow item visible; cards blurred below.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 40.0,
+   "in_tok": 2001,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at panel top-right shows Keyboard header with back arrow near gaze, matching target.",
+   "decision": "found",
+   "x": 935,
+   "y": 44,
+   "belief_present": 92,
+   "fx": 900.0,
+   "fy": 40.0,
+   "in_tok": 2043,
+   "out_tok": 64
+  }
+ ]
+}

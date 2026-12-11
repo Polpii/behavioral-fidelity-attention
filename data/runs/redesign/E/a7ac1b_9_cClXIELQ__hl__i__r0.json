@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d3f231",
+  "patience": 21,
+  "speed": 0.078,
+  "hasty": 0.312,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   271.0,
+   210.0
+  ],
+  [
+   300.0,
+   440.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   292.0,
+   160.0
+  ],
+  [
+   277.0,
+   540.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   200.0,
+   80.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:35+00:00",
+ "seconds": 17.3,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   268.2,
+   211.7
+  ],
+  [
+   307.7,
+   395.8
+  ],
+  [
+   292.2,
+   462.9
+  ],
+  [
+   277.9,
+   160.0
+  ],
+  [
+   292.0,
+   534.1
+  ],
+  [
+   200.2,
+   589.2
+  ],
+  [
+   355.0,
+   132.9
+  ],
+  [
+   188.0,
+   78.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  183,
+  22
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text reads 'Windows startu' and 'Node' near gaze; no Help visible yet.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 210,
+   "belief_present": 30,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1416,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows 'ock in floating' and 'Windows startu' menu items, no Help visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 268.2,
+   "fy": 211.7,
+   "in_tok": 1473,
+   "out_tok": 66
+  },
+  {
+   "observation": "Menu items visible: 'ound', 'ock in floating', 'Windows startu', 'Node'; no Help yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 307.7,
+   "fy": 395.8,
+   "in_tok": 1515,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows blurred menu items; no Help visible in sharp region yet.",
+   "decision": "fixate",
+   "x": 292,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 292.2,
+   "fy": 462.9,
+   "in_tok": 1565,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred menu items visible; no Help seen in sharp region yet, lower items unchecked.",
+   "decision": "fixate",
+   "x": 277,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 277.9,
+   "fy": 160.0,
+   "in_tok": 1602,
+   "out_tok": 65
+  },
+  {
+   "observation": "Menu items blurred; lower region near 'Top' unchecked, no Help seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 292.0,
+   "fy": 534.1,
+   "in_tok": 1643,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp region shows 'guage' and 'ways on Top'; no Help visible, upper menu unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 200.2,
+   "fy": 589.2,
+   "in_tok": 1683,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on blurred top area; menu items above and below unchecked; no Help seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 80,
+   "belief_present": 40,
+   "fx": 355.0,
+   "fy": 132.9,
+   "in_tok": 1730,
+   "out_tok": 64
+  },
+  {
+   "observation": "Help button with orange highlight visible at top, near gaze; target appears there.",
+   "decision": "found",
+   "x": 183,
+   "y": 22,
+   "belief_present": 90,
+   "fx": 188.0,
+   "fy": 78.5,
+   "in_tok": 1770,
+   "out_tok": 56
+  }
+ ]
+}

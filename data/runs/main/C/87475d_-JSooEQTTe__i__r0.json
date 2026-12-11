@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "87475d_-JSooEQTTe",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:10+00:00",
+ "seconds": 14.7,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1050.0,
+   38.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  40
+ ],
+ "steps": [
+  {
+   "observation": "Blurry screen with image of seeds and blue list; no search field visible yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2239,
+   "out_tok": 59
+  },
+  {
+   "observation": "Search field visible at top right, blurred; likely the target 'Search...' box",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 38,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 2287,
+   "out_tok": 59
+  },
+  {
+   "observation": "Search field with placeholder text at top right, currently under gaze, looks like target",
+   "decision": "found",
+   "x": 1000,
+   "y": 40,
+   "belief_present": 92,
+   "fx": 1050.0,
+   "fy": 38.0,
+   "in_tok": 2322,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "d924c7_-AgsttyVVU",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:01:44+00:00",
+ "seconds": 9.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1200.0,
+   560.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1200,
+  560
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a dark poster-like panel with white borders; target is a movie poster with dark figures and red/yellow tones.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2667,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze shows a poster with dark figures and THE VAULT text, matching target layout.",
+   "decision": "found",
+   "x": 1200,
+   "y": 560,
+   "belief_present": 97,
+   "fx": 1200.0,
+   "fy": 560.0,
+   "in_tok": 2735,
+   "out_tok": 63
+  }
+ ]
+}

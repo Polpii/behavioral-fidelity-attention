@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "563395_655LWjSa7d",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:04:13+00:00",
+ "seconds": 17.9,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   400.0,
+   490.0
+  ],
+  [
+   180.0,
+   300.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   600.0,
+   575.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  600,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Central fixation shows nav bar with Calendar and News; target Welcome not yet seen.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 490,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2463,
+   "out_tok": 64
+  },
+  {
+   "observation": "Nav bar visible with Projects, Sponsorship, Calendar, News; no Welcome seen yet",
+   "decision": "fixate",
+   "x": 180,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 400.0,
+   "fy": 490.0,
+   "in_tok": 2516,
+   "out_tok": 74
+  },
+  {
+   "observation": "Logo and nav bar seen; no Welcome text visible yet; check the page body below",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 180.0,
+   "fy": 300.0,
+   "in_tok": 2561,
+   "out_tok": 61
+  },
+  {
+   "observation": "Partial word 'ome' visible at right edge of gaze; Welcome text likely starts left of it.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 575,
+   "belief_present": 80,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2598,
+   "out_tok": 269
+  },
+  {
+   "observation": "Welcome text now sharp under gaze at center, matches target exactly.",
+   "decision": "found",
+   "x": 600,
+   "y": 575,
+   "belief_present": 97,
+   "fx": 600.0,
+   "fy": 575.0,
+   "in_tok": 2641,
+   "out_tok": 60
+  }
+ ]
+}

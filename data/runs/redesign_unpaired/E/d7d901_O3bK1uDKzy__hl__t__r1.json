@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   620.0,
+   470.0
+  ],
+  [
+   700.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:57:31+00:00",
+ "seconds": 9.0,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   620.7,
+   463.9
+  ],
+  [
+   719.0,
+   273.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  770,
+  275
+ ],
+ "steps": [
+  {
+   "observation": "Center shows blurred menu fragments; 'Popula' and 'Understand' text in orange/blue nearby.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2293,
+   "out_tok": 71
+  },
+  {
+   "observation": "Center shows menu items like Popular energy and Understanding; target not yet seen clearly",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 620.7,
+   "fy": 463.9,
+   "in_tok": 2353,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange button in gaze circle reads 'Energy so...' and 'My bu...', likely the target.",
+   "decision": "found",
+   "x": 770,
+   "y": 275,
+   "belief_present": 85,
+   "fx": 719.0,
+   "fy": 273.3,
+   "in_tok": 2391,
+   "out_tok": 298
+  }
+ ]
+}

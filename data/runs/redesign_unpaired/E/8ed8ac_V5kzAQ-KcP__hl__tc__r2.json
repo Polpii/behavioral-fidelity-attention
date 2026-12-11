@@ -1,0 +1,355 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b022c1",
+  "patience": 36,
+  "speed": 0.119,
+  "hasty": 0.137,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   110.0
+  ],
+  [
+   520.0,
+   250.0
+  ],
+  [
+   380.0,
+   430.0
+  ],
+  [
+   640.0,
+   500.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   180.0,
+   400.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   620.0,
+   200.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   820.0,
+   200.0
+  ],
+  [
+   790.0,
+   300.0
+  ],
+  [
+   820.0,
+   390.0
+  ],
+  [
+   830.0,
+   480.0
+  ],
+  [
+   790.0,
+   570.0
+  ],
+  [
+   830.0,
+   604.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:08:24+00:00",
+ "seconds": 34.6,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   309.6,
+   190.3
+  ],
+  [
+   298.2,
+   91.4
+  ],
+  [
+   528.5,
+   230.2
+  ],
+  [
+   368.4,
+   439.5
+  ],
+  [
+   655.3,
+   526.9
+  ],
+  [
+   324.4,
+   577.8
+  ],
+  [
+   130.4,
+   395.9
+  ],
+  [
+   428.1,
+   318.4
+  ],
+  [
+   625.3,
+   187.5
+  ],
+  [
+   685.6,
+   319.6
+  ],
+  [
+   821.1,
+   202.2
+  ],
+  [
+   787.9,
+   298.7
+  ],
+  [
+   838.0,
+   374.0
+  ],
+  [
+   818.4,
+   483.5
+  ],
+  [
+   792.3,
+   578.2
+  ],
+  [
+   834.5,
+   602.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  832,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Central area is blank white; blurry blobs at top and bottom right, nothing readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1951,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze near top-left button area showing Replace-like labels; target not yet readable; check nearby buttons.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 110,
+   "belief_present": 50,
+   "fx": 309.6,
+   "fy": 190.3,
+   "in_tok": 2004,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-left buttons read Phrase Replace and Notice; no Monitor:Off visible yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 298.2,
+   "fy": 91.4,
+   "in_tok": 2049,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows Toggle Topmost, Opacity Up, Opacity Down; no Monitor:Off here yet.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 528.5,
+   "fy": 230.2,
+   "in_tok": 2092,
+   "out_tok": 79
+  },
+  {
+   "observation": "Central area still blank white; list items near top right show Toggle Topmost and Opacity labels, no Monitor:Off seen.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 368.4,
+   "fy": 439.5,
+   "in_tok": 2142,
+   "out_tok": 75
+  },
+  {
+   "observation": "Lower right area is blurry; no readable Monitor:Off near gaze yet, checking bottom-left white region.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 655.3,
+   "fy": 526.9,
+   "in_tok": 2193,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-left region is blank white; no readable Monitor:Off near gaze yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 324.4,
+   "fy": 577.8,
+   "in_tok": 2240,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left-middle area blank white; no Monitor:Off text visible in periphery yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 130.4,
+   "fy": 395.9,
+   "in_tok": 2279,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central area is blank white; no Monitor:Off text visible in periphery yet; check upper right list.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 428.1,
+   "fy": 318.4,
+   "in_tok": 2317,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows Toggle Topmost and Opacity labels; Monitor:Off not visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 625.3,
+   "fy": 187.5,
+   "in_tok": 2359,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right side is blurry white; unexplored areas remain at upper right list.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 685.6,
+   "fy": 319.6,
+   "in_tok": 2403,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze on Win: Opacity Up list; the right panel shows Default and Block, no Monitor:Off visible yet.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 821.1,
+   "fy": 202.2,
+   "in_tok": 2436,
+   "out_tok": 75
+  },
+  {
+   "observation": "Right panel shows Send Key, Run Command, Send Text, Volume items; Monitor:Off not seen yet.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 390,
+   "belief_present": 45,
+   "fx": 787.9,
+   "fy": 298.7,
+   "in_tok": 2487,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right panel shows Volume items and Media Next; Monitor:Off not seen yet, check lower right list.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 838.0,
+   "fy": 374.0,
+   "in_tok": 2536,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right panel lower list shows Win: Opacity Down/Up and partial Win: Toggle; Monitor:Off not seen yet.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 570,
+   "belief_present": 30,
+   "fx": 818.4,
+   "fy": 483.5,
+   "in_tok": 2581,
+   "out_tok": 79
+  },
+  {
+   "observation": "Monitor:Off label is visible in orange highlight near bottom right of list.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 604,
+   "belief_present": 85,
+   "fx": 792.3,
+   "fy": 578.2,
+   "in_tok": 2636,
+   "out_tok": 59
+  },
+  {
+   "observation": "Monitor:Off is visible in orange highlight at bottom right of list, near gaze.",
+   "decision": "found",
+   "x": 832,
+   "y": 603,
+   "belief_present": 95,
+   "fx": 834.5,
+   "fy": 602.5,
+   "in_tok": 2671,
+   "out_tok": 61
+  }
+ ]
+}

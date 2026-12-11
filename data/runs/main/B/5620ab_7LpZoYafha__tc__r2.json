@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "5620ab_7LpZoYafha",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:19+00:00",
+ "seconds": 6.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   497.0
+  ],
+  [
+   100.0,
+   492.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings list with toggles; text near gaze is WiFi networks, not target.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 497,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1146,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on a row reading 'Enable Popwifi Connect'-like text; target text appears to be 'Cable Popwifi Connect' nearby, unclear.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 492,
+   "belief_present": 70,
+   "fx": 200.0,
+   "fy": 497.0,
+   "in_tok": 1146,
+   "out_tok": 89
+  },
+  {
+   "observation": "Gaze on 'Enable Popwifi Connect' row; it is the target text, though it reads Enable not Popwifi Connect alone.",
+   "decision": "found",
+   "x": 100,
+   "y": 492,
+   "belief_present": 88,
+   "fx": 100.0,
+   "fy": 492.0,
+   "in_tok": 1146,
+   "out_tok": 78
+  }
+ ]
+}

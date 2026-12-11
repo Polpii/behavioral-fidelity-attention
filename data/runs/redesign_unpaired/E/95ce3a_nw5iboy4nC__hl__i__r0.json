@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "95ce3a_nw5iboy4nC__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "ba9a37",
+  "patience": 30,
+  "speed": -0.147,
+  "hasty": 0.464,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   620.0
+  ],
+  [
+   390.0,
+   672.0
+  ],
+  [
+   700.0,
+   380.0
+  ],
+  [
+   612.0,
+   344.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:46:54+00:00",
+ "seconds": 14.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   348.5,
+   632.0
+  ],
+  [
+   392.4,
+   680.5
+  ],
+  [
+   663.9,
+   385.3
+  ],
+  [
+   621.2,
+   341.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  590,
+  343
+ ],
+ "steps": [
+  {
+   "observation": "Dark band with orange blobs; no readable button visible near gaze; large blurred shapes around",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2666,
+   "out_tok": 64
+  },
+  {
+   "observation": "Text 'Hear...' below search bar near gaze, looks like Learn more button partially; check it",
+   "decision": "fixate",
+   "x": 390,
+   "y": 672,
+   "belief_present": 40,
+   "fx": 348.5,
+   "fy": 632.0,
+   "in_tok": 2719,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze shows 'Hear what' text, not Learn more; need to check other areas for button.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 392.4,
+   "fy": 680.5,
+   "in_tok": 2760,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on dark button 'Learn more' partly visible at top; candidate looks similar but text is obscured by blur",
+   "decision": "fixate",
+   "x": 612,
+   "y": 344,
+   "belief_present": 60,
+   "fx": 663.9,
+   "fy": 385.3,
+   "in_tok": 2800,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on dark Learn more button at left; text readable and matches target.",
+   "decision": "found",
+   "x": 590,
+   "y": 343,
+   "belief_present": 85,
+   "fx": 621.2,
+   "fy": 341.2,
+   "in_tok": 2848,
+   "out_tok": 55
+  }
+ ]
+}

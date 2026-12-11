@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "5fb771_Lyiwb7RPms__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "192583",
+  "patience": 45,
+  "speed": 0.303,
+  "hasty": 0.132,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1100.0,
+   100.0
+  ],
+  [
+   1100.0,
+   620.0
+  ],
+  [
+   1120.0,
+   700.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   790.0,
+   200.0
+  ],
+  [
+   300.0,
+   207.0
+  ],
+  [
+   290.0,
+   208.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:22+00:00",
+ "seconds": 28.7,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   1133.5,
+   139.1
+  ],
+  [
+   1123.1,
+   600.7
+  ],
+  [
+   1121.5,
+   713.0
+  ],
+  [
+   701.8,
+   294.4
+  ],
+  [
+   408.8,
+   198.4
+  ],
+  [
+   801.5,
+   160.4
+  ],
+  [
+   305.0,
+   298.5
+  ],
+  [
+   291.2,
+   207.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  227,
+  207
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on article text 'Capito visits Logan'; target is red SPORTS tag, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2562,
+   "out_tok": 74
+  },
+  {
+   "observation": "Red banner at top right; no SPORTS tag visible yet, need to check red areas",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 1133.5,
+   "fy": 139.1,
+   "in_tok": 2625,
+   "out_tok": 67
+  },
+  {
+   "observation": "Red box at lower right has orange outline, possibly a tag; check it closely.",
+   "decision": "fixate",
+   "x": 1120,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 1123.1,
+   "fy": 600.7,
+   "in_tok": 2663,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fixation on State Farm ad; not SPORTS tag. Need to check other red areas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 1121.5,
+   "fy": 713.0,
+   "in_tok": 2699,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on top red nav bar area; text unreadable, no SPORTS tag clearly seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 701.8,
+   "fy": 294.4,
+   "in_tok": 2740,
+   "out_tok": 69
+  },
+  {
+   "observation": "Nav bar shows OPINION, FEATURES, ENTERTAINMENT, SUBSCRIPTION; no SPORTS tag seen yet.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 408.8,
+   "fy": 198.4,
+   "in_tok": 2785,
+   "out_tok": 87
+  },
+  {
+   "observation": "Current gaze on nav bar near CLASSIFIEDS; no SPORTS tag seen; nav has hidden red items",
+   "decision": "fixate",
+   "x": 300,
+   "y": 207,
+   "belief_present": 45,
+   "fx": 801.5,
+   "fy": 160.4,
+   "in_tok": 2848,
+   "out_tok": 75
+  },
+  {
+   "observation": "Nav bar partially blurred; SPORTS tag may be among hidden red nav items at left",
+   "decision": "fixate",
+   "x": 290,
+   "y": 208,
+   "belief_present": 45,
+   "fx": 305.0,
+   "fy": 298.5,
+   "in_tok": 2899,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red nav tab with white bold SPORTS text sits left of gaze, matching target.",
+   "decision": "found",
+   "x": 227,
+   "y": 207,
+   "belief_present": 90,
+   "fx": 291.2,
+   "fy": 207.2,
+   "in_tok": 2939,
+   "out_tok": 379
+  }
+ ]
+}

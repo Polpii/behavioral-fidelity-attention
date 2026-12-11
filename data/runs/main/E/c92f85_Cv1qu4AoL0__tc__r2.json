@@ -1,0 +1,450 @@
+{
+ "agent": "E",
+ "task_id": "c92f85_Cv1qu4AoL0",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f177ff",
+  "patience": 9,
+  "speed": 0.126,
+  "hasty": 0.094,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   590.0,
+   110.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   300.0,
+   40.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   110.0,
+   330.0
+  ],
+  [
+   900.0,
+   60.0
+  ],
+  [
+   560.0,
+   35.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   1010.0,
+   45.0
+  ],
+  [
+   1060.0,
+   300.0
+  ],
+  [
+   1060.0,
+   500.0
+  ],
+  [
+   1100.0,
+   620.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   500.0,
+   600.0
+  ],
+  [
+   310.0,
+   504.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   520.0,
+   600.0
+  ],
+  [
+   636.0,
+   551.0
+  ],
+  [
+   700.0,
+   430.0
+  ],
+  [
+   745.0,
+   480.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:43:08+00:00",
+ "seconds": 43.1,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   604.2,
+   132.6
+  ],
+  [
+   279.4,
+   366.3
+  ],
+  [
+   369.8,
+   26.8
+  ],
+  [
+   145.7,
+   281.8
+  ],
+  [
+   106.4,
+   328.5
+  ],
+  [
+   863.7,
+   216.8
+  ],
+  [
+   546.9,
+   54.4
+  ],
+  [
+   964.6,
+   58.3
+  ],
+  [
+   1005.9,
+   45.4
+  ],
+  [
+   1054.5,
+   280.3
+  ],
+  [
+   1052.7,
+   504.0
+  ],
+  [
+   1105.0,
+   620.0
+  ],
+  [
+   472.1,
+   460.6
+  ],
+  [
+   295.6,
+   594.7
+  ],
+  [
+   480.5,
+   560.5
+  ],
+  [
+   277.3,
+   500.3
+  ],
+  [
+   186.1,
+   641.7
+  ],
+  [
+   544.7,
+   565.7
+  ],
+  [
+   622.8,
+   547.9
+  ],
+  [
+   679.9,
+   427.4
+  ],
+  [
+   760.4,
+   479.5
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  760,
+  479
+ ],
+ "steps": [
+  {
+   "observation": "Central area is dark with blurred bars; no readable text visible yet near gaze.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 110,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1958,
+   "out_tok": 60
+  },
+  {
+   "observation": "Animation Desk card at top is readable; no Partners label seen; try the top-left faint text area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 604.2,
+   "fy": 132.6,
+   "in_tok": 2007,
+   "out_tok": 65
+  },
+  {
+   "observation": "Description field and Message placeholder visible; no Partners label near gaze; top-left faint text unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 279.4,
+   "fy": 366.3,
+   "in_tok": 2048,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-left area near gaze shows faint bar; no readable Partners label yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 369.8,
+   "fy": 26.8,
+   "in_tok": 2092,
+   "out_tok": 59
+  },
+  {
+   "observation": "Left card is blurred and unreadable at periphery; gaze near it, label text below card unclear",
+   "decision": "fixate",
+   "x": 110,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 145.7,
+   "fy": 281.8,
+   "in_tok": 2127,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left card region is sharp but shows no Partners label; top-right faint text unexplored",
+   "decision": "fixate",
+   "x": 900,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 106.4,
+   "fy": 328.5,
+   "in_tok": 2167,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on dark empty area; top-right faint text unexplored, blurred shapes only.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 35,
+   "belief_present": 45,
+   "fx": 863.7,
+   "fy": 216.8,
+   "in_tok": 2204,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows only the Upload to An... header; no Partners label seen yet. Top-right unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 546.9,
+   "fy": 54.4,
+   "in_tok": 2245,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top-right corner; small faint text near right edge, unreadable yet.",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 45,
+   "belief_present": 40,
+   "fx": 964.6,
+   "fy": 58.3,
+   "in_tok": 2291,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top-right corner shows email text, not Partners; remaining unexplored areas lower-right and bottom.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1005.9,
+   "fy": 45.4,
+   "in_tok": 2329,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right side dark textured area; no Partners label visible; remaining unexplored lower regions.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1054.5,
+   "fy": 280.3,
+   "in_tok": 2374,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-right area sharp but dark; bottom and left regions remain unexplored, no Partners label seen.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 1052.7,
+   "fy": 504.0,
+   "in_tok": 2414,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left and lower-middle areas remain unexplored; Partners label not seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1105.0,
+   "fy": 620.0,
+   "in_tok": 2460,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on checkbox area; no Partners label readable nearby; lower-left and bottom-middle unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 472.1,
+   "fy": 460.6,
+   "in_tok": 2501,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on lower-left checkbox area; Partners label not readable; bottom-middle unexplored.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 295.6,
+   "fy": 594.7,
+   "in_tok": 2550,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left checkbox column row near y=504 is blurred; could read Partners.",
+   "decision": "fixate",
+   "x": 310,
+   "y": 504,
+   "belief_present": 40,
+   "fx": 480.5,
+   "fy": 560.5,
+   "in_tok": 2594,
+   "out_tok": 204
+  },
+  {
+   "observation": "Gaze on checkbox column; Adventure checked, no Partners label readable nearby; bottom-middle and left edge unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 277.3,
+   "fy": 500.3,
+   "in_tok": 2628,
+   "out_tok": 78
+  },
+  {
+   "observation": "Bottom-left corner is gaze area; Cancel button and bottom-middle remain unexplored, no Partners seen.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 186.1,
+   "fy": 641.7,
+   "in_tok": 2682,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Cancel area; Partners label not seen; checkbox right column and bottom-middle unexplored.",
+   "decision": "fixate",
+   "x": 636,
+   "y": 551,
+   "belief_present": 40,
+   "fx": 544.7,
+   "fy": 565.7,
+   "in_tok": 2732,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near Sport checkbox and Save; no Partners label readable yet; right column unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 622.8,
+   "fy": 547.9,
+   "in_tok": 2779,
+   "out_tok": 67
+  },
+  {
+   "observation": "Explored most areas; no Partners label seen. Remaining unchecked: checkbox right column near Sport and Save region.",
+   "decision": "fixate",
+   "x": 745,
+   "y": 480,
+   "belief_present": 35,
+   "fx": 679.9,
+   "fy": 427.4,
+   "in_tok": 2822,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Sci-Fi checkbox; no Partners label readable here; most areas already explored.",
+   "decision": "absent",
+   "x": 760,
+   "y": 479,
+   "belief_present": 8,
+   "fx": 760.4,
+   "fy": 479.5,
+   "in_tok": 2871,
+   "out_tok": 66
+  }
+ ]
+}

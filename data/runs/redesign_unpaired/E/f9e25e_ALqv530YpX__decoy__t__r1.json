@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   265.0,
+   400.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   480.0,
+   120.0
+  ],
+  [
+   458.0,
+   225.0
+  ],
+  [
+   440.0,
+   225.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:59:48+00:00",
+ "seconds": 9.7,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   271.6,
+   397.2
+  ],
+  [
+   383.6,
+   352.4
+  ],
+  [
+   458.5,
+   143.4
+  ],
+  [
+   451.6,
+   228.2
+  ],
+  [
+   440.1,
+   223.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  420,
+  224
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows dropdown-like controls; no readable 80 % yet, periphery blurry.",
+   "decision": "fixate",
+   "x": 265,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1373,
+   "out_tok": 65
+  },
+  {
+   "observation": "Central dropdowns Microsoft Sans Serif and seconds; no 80 % visible yet, periphery blurry.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 271.6,
+   "fy": 397.2,
+   "in_tok": 1427,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows Size label and 11 point dropdown; no 80 % visible yet.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 383.6,
+   "fy": 352.4,
+   "in_tok": 1477,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on 10%/20% dropdowns; a faded control near (430,225) may read 40%, not 80%.",
+   "decision": "fixate",
+   "x": 458,
+   "y": 225,
+   "belief_present": 40,
+   "fx": 458.5,
+   "fy": 143.4,
+   "in_tok": 1515,
+   "out_tok": 72
+  },
+  {
+   "observation": "Red circle shows dropdown reading 80% plus red mark near gaze; likely target at 80% dropdown.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 225,
+   "belief_present": 85,
+   "fx": 451.6,
+   "fy": 228.2,
+   "in_tok": 1563,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red circle shows 80% dropdown near gaze; text appears to read 80 %.",
+   "decision": "found",
+   "x": 420,
+   "y": 224,
+   "belief_present": 85,
+   "fx": 440.1,
+   "fy": 223.0,
+   "in_tok": 1610,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "agent": "B",
+ "task_id": "b2165e_92xbTLliPA",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:05+00:00",
+ "seconds": 23.4,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   200.0,
+   140.0
+  ],
+  [
+   105.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  105,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred office scene with a person at desk; no readable text visible near gaze.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1763,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred photo scene with chair and people; no UI text visible near gaze.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 560.0,
+   "in_tok": 1764,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred office scene; no readable Information label near gaze, only window and people.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 1763,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred photo of people in a hallway; no readable UI labels visible near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 1764,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred photo-like interface; left side has faint text block near top, no clear Information label yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 140,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 1763,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred heading at top-left looks like the target word; need to fixate it to confirm.",
+   "decision": "fixate",
+   "x": 105,
+   "y": 60,
+   "belief_present": 70,
+   "fx": 200.0,
+   "fy": 140.0,
+   "in_tok": 1763,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red circle sits on the word Information at top left, sharp and readable.",
+   "decision": "found",
+   "x": 105,
+   "y": 60,
+   "belief_present": 96,
+   "fx": 105.0,
+   "fy": 60.0,
+   "in_tok": 1763,
+   "out_tok": 54
+  }
+ ]
+}

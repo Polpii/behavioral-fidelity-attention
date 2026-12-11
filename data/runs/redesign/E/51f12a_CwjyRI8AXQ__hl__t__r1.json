@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "51f12a_CwjyRI8AXQ__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   170.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:11+00:00",
+ "seconds": 2.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   172.1,
+   196.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  175
+ ],
+ "steps": [
+  {
+   "observation": "Central area blank; blurred orange blob at top, grey textures at edges; nothing legible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 170,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1339,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange-outlined VIEW button visible near top center, at gaze area; matches target label",
+   "decision": "found",
+   "x": 205,
+   "y": 175,
+   "belief_present": 90,
+   "fx": 172.1,
+   "fy": 196.6,
+   "in_tok": 1394,
+   "out_tok": 65
+  }
+ ]
+}

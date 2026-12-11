@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "563395_655LWjSa7d",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:11+00:00",
+ "seconds": 6.8,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   595.0,
+   575.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  595,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with green panels; a large 'Welcome' heading appears at upper-left of content area.",
+   "decision": "fixate",
+   "x": 595,
+   "y": 575,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2431,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp 'Welcome' heading is inside the red circle at current gaze on green panel.",
+   "decision": "found",
+   "x": 595,
+   "y": 575,
+   "belief_present": 95,
+   "fx": 595.0,
+   "fy": 575.0,
+   "in_tok": 2486,
+   "out_tok": 62
+  }
+ ]
+}

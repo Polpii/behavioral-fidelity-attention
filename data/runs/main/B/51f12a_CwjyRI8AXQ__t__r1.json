@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "51f12a_CwjyRI8AXQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:45+00:00",
+ "seconds": 7.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   380.0,
+   125.0
+  ],
+  [
+   260.0,
+   175.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  175
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark screen; faint bright blob near top-right and bottom-right green button; nothing legible at gaze.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 125,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1137,
+   "out_tok": 77
+  },
+  {
+   "observation": "Blurred peripheral view; gaze sits on a small icon with a red plus, not clearly labelled VIEW.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 175,
+   "belief_present": 30,
+   "fx": 380.0,
+   "fy": 125.0,
+   "in_tok": 1137,
+   "out_tok": 77
+  },
+  {
+   "observation": "VIEW button is sharp at gaze center, labelled VIEW in white.",
+   "decision": "found",
+   "x": 206,
+   "y": 175,
+   "belief_present": 97,
+   "fx": 260.0,
+   "fy": 175.0,
+   "in_tok": 1137,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   200.0,
+   50.0
+  ],
+  [
+   150.0,
+   52.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:43+00:00",
+ "seconds": 5.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   226.0,
+   132.3
+  ],
+  [
+   201.2,
+   49.9
+  ],
+  [
+   152.3,
+   45.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  152,
+  45
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows only colored noise bands at top and bottom; center is white, no readable text yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1329,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top region shows text-like label near top, partially readable 'searches' but unclear; need closer look.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 50,
+   "belief_present": 40,
+   "fx": 226.0,
+   "fy": 132.3,
+   "in_tok": 1386,
+   "out_tok": 65
+  },
+  {
+   "observation": "Yellow header label reads 'flight searches' near gaze; target text likely the partially visible label",
+   "decision": "fixate",
+   "x": 150,
+   "y": 52,
+   "belief_present": 60,
+   "fx": 201.2,
+   "fy": 49.9,
+   "in_tok": 1427,
+   "out_tok": 64
+  },
+  {
+   "observation": "Yellow header shows 'Recent flight searches' text under current gaze, appears to match target label.",
+   "decision": "found",
+   "x": 152,
+   "y": 45,
+   "belief_present": 90,
+   "fx": 152.3,
+   "fy": 45.3,
+   "in_tok": 1467,
+   "out_tok": 63
+  }
+ ]
+}

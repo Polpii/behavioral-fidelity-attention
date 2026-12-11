@@ -1,0 +1,610 @@
+{
+ "agent": "C",
+ "task_id": "49fc6a_0cnrj9RbTt",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:33+00:00",
+ "seconds": 131.7,
+ "W": 1024,
+ "H": 769,
+ "fixations": [
+  [
+   512.0,
+   384.5
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   230.0,
+   590.0
+  ],
+  [
+   230.0,
+   700.0
+  ],
+  [
+   120.0,
+   600.0
+  ],
+  [
+   700.0,
+   480.0
+  ],
+  [
+   880.0,
+   330.0
+  ],
+  [
+   800.0,
+   600.0
+  ],
+  [
+   900.0,
+   450.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   940.0,
+   130.0
+  ],
+  [
+   990.0,
+   60.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   400.0,
+   450.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   60.0,
+   470.0
+  ],
+  [
+   60.0,
+   740.0
+  ],
+  [
+   340.0,
+   745.0
+  ],
+  [
+   600.0,
+   745.0
+  ],
+  [
+   800.0,
+   745.0
+  ],
+  [
+   860.0,
+   745.0
+  ],
+  [
+   900.0,
+   745.0
+  ],
+  [
+   960.0,
+   420.0
+  ],
+  [
+   960.0,
+   560.0
+  ],
+  [
+   1000.0,
+   680.0
+  ],
+  [
+   1000.0,
+   680.0
+  ],
+  [
+   200.0,
+   130.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   100.0,
+   250.0
+  ],
+  [
+   100.0,
+   330.0
+  ],
+  [
+   40.0,
+   600.0
+  ],
+  [
+   30.0,
+   300.0
+  ],
+  [
+   30.0,
+   470.0
+  ],
+  [
+   30.0,
+   530.0
+  ],
+  [
+   30.0,
+   650.0
+  ],
+  [
+   40.0,
+   600.0
+  ],
+  [
+   30.0,
+   530.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  30,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with sidebar list and an Open button; no clear target label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 512.0,
+   "fy": 384.5,
+   "in_tok": 1847,
+   "out_tok": 62
+  },
+  {
+   "observation": "Search results list visible; target not readable here, left column items blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 1898,
+   "out_tok": 54
+  },
+  {
+   "observation": "Search results list visible; left items readable but none say NFC tag on; check lower list.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 400.0,
+   "in_tok": 1928,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at search suggestions; lower area blurred, no NFC tag text seen yet; check bottom taskbar area.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 230.0,
+   "fy": 590.0,
+   "in_tok": 1964,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows search box text 'power & sleep settings'; no NFC tag label here.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 230.0,
+   "fy": 700.0,
+   "in_tok": 2014,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on search suggestions; no NFC tag label seen; many areas still unchecked, lower-right unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 480,
+   "belief_present": 55,
+   "fx": 120.0,
+   "fy": 600.0,
+   "in_tok": 2054,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view blurred; search results checked, no NFC tag label; lower-right area unexplored.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 480.0,
+   "in_tok": 2103,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right panel shows Open button; lower-right area unexplored, no NFC tag label seen.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 880.0,
+   "fy": 330.0,
+   "in_tok": 2143,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right panel lower area is blurred and unexplored; no NFC tag label seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 450,
+   "belief_present": 35,
+   "fx": 800.0,
+   "fy": 600.0,
+   "in_tok": 2183,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right panel and search results checked; no NFC tag label; upper-right area unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 450.0,
+   "in_tok": 2222,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right panel and search results checked; no NFC tag label; upper-right area unexplored.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 130,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 2260,
+   "out_tok": 67
+  },
+  {
+   "observation": "Upper-right corner near Feedback area is unexplored; current gaze shows only Power panel, no NFC tag label.",
+   "decision": "fixate",
+   "x": 990,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 940.0,
+   "fy": 130.0,
+   "in_tok": 2298,
+   "out_tok": 73
+  },
+  {
+   "observation": "Upper-right corner near gaze shows Feedback and menu icons; no NFC tag label visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 30,
+   "fx": 990.0,
+   "fy": 60.0,
+   "in_tok": 2347,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows red circle edge near right; no NFC tag label seen; left and lower-left areas largely checked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 2393,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-right and bottom-center areas still blurred; no NFC tag label seen in checked regions.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 650.0,
+   "in_tok": 2441,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many regions checked; no NFC tag label found; left-middle and taskbar areas remain less examined.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 400.0,
+   "fy": 450.0,
+   "in_tok": 2484,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many regions checked; left-middle and taskbar areas remain less examined; no NFC tag label yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 300.0,
+   "in_tok": 2527,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; taskbar and left-middle less examined; no NFC tag label seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 740,
+   "belief_present": 25,
+   "fx": 60.0,
+   "fy": 470.0,
+   "in_tok": 2571,
+   "out_tok": 66
+  },
+  {
+   "observation": "Taskbar icons blurred near gaze; no NFC tag label visible; taskbar less examined.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 745,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 740.0,
+   "in_tok": 2613,
+   "out_tok": 67
+  },
+  {
+   "observation": "Taskbar icons blurred; no NFC tag label seen; remaining unexplored areas include taskbar right side.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 745,
+   "belief_present": 35,
+   "fx": 340.0,
+   "fy": 745.0,
+   "in_tok": 2656,
+   "out_tok": 72
+  },
+  {
+   "observation": "Taskbar right side still unexplored; icons blurred near gaze, no NFC tag label seen.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 745,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 745.0,
+   "in_tok": 2704,
+   "out_tok": 67
+  },
+  {
+   "observation": "Taskbar right side icons blurred near gaze; tray area unexplored, no NFC tag label seen.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 745,
+   "belief_present": 40,
+   "fx": 800.0,
+   "fy": 745.0,
+   "in_tok": 2747,
+   "out_tok": 69
+  },
+  {
+   "observation": "Taskbar right side icons blurred near gaze; checking remaining tray area at far right.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 745,
+   "belief_present": 40,
+   "fx": 860.0,
+   "fy": 745.0,
+   "in_tok": 2792,
+   "out_tok": 63
+  },
+  {
+   "observation": "Taskbar tray right edge checked; icons blurred, no NFC tag label visible yet.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 745.0,
+   "in_tok": 2831,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on empty right panel; remaining unexplored areas are mid-right and lower-right; no NFC tag label seen.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 960.0,
+   "fy": 420.0,
+   "in_tok": 2872,
+   "out_tok": 75
+  },
+  {
+   "observation": "Lower-right area around the red circle is blurred; no NFC tag label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 680,
+   "belief_present": 35,
+   "fx": 960.0,
+   "fy": 560.0,
+   "in_tok": 2923,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at lower-right corner; area around red circle still blurred, no NFC label seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 680,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 680.0,
+   "in_tok": 2962,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at lower-right corner; nothing readable; remaining unchecked area is the upper-left and mid-left panel.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 680.0,
+   "in_tok": 3003,
+   "out_tok": 74
+  },
+  {
+   "observation": "Search results blurred; no NFC tag label visible; upper-left panel remains unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 130.0,
+   "in_tok": 3053,
+   "out_tok": 64
+  },
+  {
+   "observation": "Search panel and right panel checked; no NFC tag label seen; remaining areas are mid-left and upper-left.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 3093,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; no NFC tag label seen; upper-left and mid-left remain unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 250.0,
+   "in_tok": 3140,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at left settings list; no NFC tag label readable; many regions checked, left-middle unexplored near sidebar.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 100.0,
+   "fy": 330.0,
+   "in_tok": 3183,
+   "out_tok": 74
+  },
+  {
+   "observation": "Many regions checked; left sidebar icons near gaze, no NFC tag label; unexplored mid-left area remains.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 40.0,
+   "fy": 600.0,
+   "in_tok": 3233,
+   "out_tok": 73
+  },
+  {
+   "observation": "Many regions checked; no NFC tag label seen; left-middle sidebar area near gaze is blurred.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 30.0,
+   "fy": 300.0,
+   "in_tok": 3282,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on left sidebar near red circle; nothing readable; remaining unexplored area is lower-left sidebar and mid-left.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 530,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 470.0,
+   "in_tok": 3327,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at left sidebar; lower-left sidebar and mid-left areas still unexamined, nothing readable yet.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 650,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 530.0,
+   "in_tok": 3381,
+   "out_tok": 74
+  },
+  {
+   "observation": "Many regions checked; no NFC tag label seen; remaining unchecked area is the lower-left sidebar near the taskbar.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 650.0,
+   "in_tok": 3431,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on left sidebar icons; no NFC tag label readable; many regions checked, none remaining obvious.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 530,
+   "belief_present": 25,
+   "fx": 40.0,
+   "fy": 600.0,
+   "in_tok": 3483,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; no NFC tag label seen; sidebar and taskbar mostly blurred, nothing readable yet.",
+   "decision": "absent",
+   "x": 30,
+   "y": 530,
+   "belief_present": 15,
+   "fx": 30.0,
+   "fy": 530.0,
+   "in_tok": 3530,
+   "out_tok": 74
+  }
+ ]
+}

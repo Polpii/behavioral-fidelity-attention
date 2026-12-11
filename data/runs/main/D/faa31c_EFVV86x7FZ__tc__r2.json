@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "faa31c_EFVV86x7FZ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:39:34+00:00",
+ "seconds": 10.5,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   900.0,
+   200.0
+  ],
+  [
+   972.0,
+   262.0
+  ],
+  [
+   975.0,
+   176.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  975,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Center shows a dielectric label diagram; no pink-background element labelled 5 visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1865,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dark blue left region with faint label; pink areas on right unexplored, need to check right side.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 420.0,
+   "in_tok": 1919,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right side shows pink element with partial label near \u03b5_r; a '5' appears near (975,260) at pink edge.",
+   "decision": "fixate",
+   "x": 972,
+   "y": 262,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 200.0,
+   "in_tok": 1958,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on \u03b5_r panel; a '5' appears at upper-left of the 1.5 box, near (975,176).",
+   "decision": "fixate",
+   "x": 975,
+   "y": 176,
+   "belief_present": 70,
+   "fx": 972.0,
+   "fy": 262.0,
+   "in_tok": 2004,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows a text field containing '5' with pink-ish background at the \u03b5_r panel.",
+   "decision": "found",
+   "x": 975,
+   "y": 176,
+   "belief_present": 92,
+   "fx": 975.0,
+   "fy": 176.0,
+   "in_tok": 2052,
+   "out_tok": 63
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "449b4f_bbjw8A9pie",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fef825",
+  "patience": 31,
+  "speed": 0.259,
+  "hasty": 0.287,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   130.0,
+   250.0
+  ],
+  [
+   330.0,
+   330.0
+  ],
+  [
+   110.0,
+   160.0
+  ],
+  [
+   240.0,
+   600.0
+  ],
+  [
+   100.0,
+   470.0
+  ],
+  [
+   100.0,
+   290.0
+  ],
+  [
+   300.0,
+   220.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:43:42+00:00",
+ "seconds": 13.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   116.7,
+   254.3
+  ],
+  [
+   322.8,
+   330.3
+  ],
+  [
+   86.7,
+   172.2
+  ],
+  [
+   250.8,
+   585.5
+  ],
+  [
+   96.0,
+   438.9
+  ],
+  [
+   111.4,
+   294.4
+  ],
+  [
+   314.0,
+   221.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  290,
+  219
+ ],
+ "steps": [
+  {
+   "observation": "Central cluster of colored tiles with partial labels; target text not readable yet, peripheral blur only.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1344,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows Station status and Offline routes; no Seat map readable here yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 116.7,
+   "fy": 254.3,
+   "in_tok": 1400,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows Local & Metro, Station Alarm, Holiday packages; no Seat map seen yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 322.8,
+   "fy": 330.3,
+   "in_tok": 1436,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows Trains by no. and PNR status; no Seat map visible yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 86.7,
+   "fy": 172.2,
+   "in_tok": 1482,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows Karma and Uber promo area; no Seat map text here.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 250.8,
+   "fy": 585.5,
+   "in_tok": 1519,
+   "out_tok": 60
+  },
+  {
+   "observation": "Explored most menu items; Seat map not seen yet; lower-left and bottom areas unchecked",
+   "decision": "fixate",
+   "x": 100,
+   "y": 290,
+   "belief_present": 45,
+   "fx": 96.0,
+   "fy": 438.9,
+   "in_tok": 1555,
+   "out_tok": 71
+  },
+  {
+   "observation": "Menu items checked; Seat map not seen; upper right and lower areas remain unchecked",
+   "decision": "fixate",
+   "x": 300,
+   "y": 220,
+   "belief_present": 45,
+   "fx": 111.4,
+   "fy": 294.4,
+   "in_tok": 1597,
+   "out_tok": 63
+  },
+  {
+   "observation": "Seat map label is visible under the gaze point in the red circle.",
+   "decision": "found",
+   "x": 290,
+   "y": 219,
+   "belief_present": 95,
+   "fx": 314.0,
+   "fy": 221.8,
+   "in_tok": 1636,
+   "out_tok": 174
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_7LpZoYafha__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c711f0",
+  "patience": 20,
+  "speed": 0.039,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   290.0
+  ],
+  [
+   221.0,
+   100.0
+  ],
+  [
+   150.0,
+   52.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:30+00:00",
+ "seconds": 6.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   221.2,
+   286.1
+  ],
+  [
+   195.9,
+   107.1
+  ],
+  [
+   145.0,
+   62.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a blurred list of text; 'seen WiFi networks' visible, target not yet seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 290,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1349,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred settings list; 'radio' and 'network usage' visible, no Popwifi Connect yet",
+   "decision": "fixate",
+   "x": 221,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 221.2,
+   "fy": 286.1,
+   "in_tok": 1406,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at top; blurred header with 'nect' visible, likely Popwifi Connect title partially cut off",
+   "decision": "fixate",
+   "x": 150,
+   "y": 52,
+   "belief_present": 45,
+   "fx": 195.9,
+   "fy": 107.1,
+   "in_tok": 1450,
+   "out_tok": 70
+  },
+  {
+   "observation": "Header at top shows 'fi Connect' text, likely the target title, partly visible under my gaze.",
+   "decision": "found",
+   "x": 110,
+   "y": 52,
+   "belief_present": 85,
+   "fx": 145.0,
+   "fy": 62.9,
+   "in_tok": 1496,
+   "out_tok": 64
+  }
+ ]
+}

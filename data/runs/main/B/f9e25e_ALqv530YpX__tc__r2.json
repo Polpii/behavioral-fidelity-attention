@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:49:34+00:00",
+ "seconds": 14.9,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   420.0,
+   135.0
+  ],
+  [
+   430.0,
+   225.0
+  ],
+  [
+   425.0,
+   226.0
+  ],
+  [
+   432.0,
+   226.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  428,
+  226
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings dialog; red and green swatches, dropdowns; no clear 80 % label near centre.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 135,
+   "belief_present": 45,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1193,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows 10% dropdown; 80% dropdown visible blurred lower right of list.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 225,
+   "belief_present": 70,
+   "fx": 420.0,
+   "fy": 135.0,
+   "in_tok": 1193,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dropdown at gaze shows '80%' partly visible under red mark; text looks like 80 %.",
+   "decision": "fixate",
+   "x": 425,
+   "y": 226,
+   "belief_present": 60,
+   "fx": 430.0,
+   "fy": 225.0,
+   "in_tok": 1193,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view shows 10%, 20%, and 80% dropdown near gaze; the 80% label is partly visible.",
+   "decision": "fixate",
+   "x": 432,
+   "y": 226,
+   "belief_present": 60,
+   "fx": 425.0,
+   "fy": 226.0,
+   "in_tok": 1193,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Normal dropdown showing 80%, text sharp inside circle; target appears here.",
+   "decision": "found",
+   "x": 428,
+   "y": 226,
+   "belief_present": 92,
+   "fx": 432.0,
+   "fy": 226.0,
+   "in_tok": 1193,
+   "out_tok": 64
+  }
+ ]
+}

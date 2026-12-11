@@ -1,0 +1,254 @@
+{
+ "agent": "D",
+ "task_id": "0af35a_rObhWsDzsR",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:08:19+00:00",
+ "seconds": 41.1,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   780.0,
+   515.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   600.0,
+   250.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   350.0,
+   800.0
+  ],
+  [
+   700.0,
+   800.0
+  ],
+  [
+   1060.0,
+   800.0
+  ],
+  [
+   1200.0,
+   300.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   560.0,
+   360.0
+  ],
+  [
+   1050.0,
+   560.0
+  ],
+  [
+   1150.0,
+   800.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1150,
+  800
+ ],
+ "steps": [
+  {
+   "observation": "Center shows Parent icon with small label; target is a bullet text, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 515,
+   "belief_present": 50,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2564,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows Parentville Identity label; no bullet Present Tense seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 780.0,
+   "fy": 515.0,
+   "in_tok": 2617,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows Fresc\u043e Tours image; no bullet text visible; target not seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2656,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on empty area; no bullet text visible; unexplored regions remain, including left and bottom.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2696,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on blurred header; unexplored left and bottom regions remain unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 250.0,
+   "in_tok": 2739,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Glenn Horne image; no bullet text visible; bottom row unexplored.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 800,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 2777,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on pizza image; bottom row partly unexplored, text labels unreadable in periphery.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 350.0,
+   "fy": 800.0,
+   "in_tok": 2818,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on bottom-center graphic; bottom-right tile and remaining areas unexplored, no bullet text seen.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 800.0,
+   "in_tok": 2862,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on findings tile; no bullet text visible; header and top-right unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1060.0,
+   "fy": 800.0,
+   "in_tok": 2914,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on empty top-right area; header and left regions remain unexplored, target not seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1200.0,
+   "fy": 300.0,
+   "in_tok": 2953,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top-left nav; header and bottom-right tiles remain unexplored, no bullet text seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2992,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at center-top empty area; header and top-left unexplored, target bullet text not seen.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 360,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 3041,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on dark blue tile; bullet text not visible; unexplored regions remain at bottom-right.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 560.0,
+   "fy": 360.0,
+   "in_tok": 3082,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows Fresc\u043e Tours image; bottom-right tiles unexplored, no bullet text seen.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 1050.0,
+   "fy": 560.0,
+   "in_tok": 3129,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on findings tile; bottom-right explored, no Present Tense bullet seen yet.",
+   "decision": "absent",
+   "x": 1150,
+   "y": 800,
+   "belief_present": 10,
+   "fx": 1150.0,
+   "fy": 800.0,
+   "in_tok": 3175,
+   "out_tok": 67
+  }
+ ]
+}

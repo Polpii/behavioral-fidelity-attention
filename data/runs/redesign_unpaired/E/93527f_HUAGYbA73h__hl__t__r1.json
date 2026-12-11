@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "93527f_HUAGYbA73h__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   380.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:00:47+00:00",
+ "seconds": 4.3,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   313.6,
+   397.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Center view shows empty dark area; peripheral blobs of blue at left and right, no readable text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1946,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze lands on the Lookup button cluster; Lookup label appears highlighted with orange box, text readable.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 95,
+   "fx": 313.6,
+   "fy": 397.0,
+   "in_tok": 2000,
+   "out_tok": 74
+  }
+ ]
+}

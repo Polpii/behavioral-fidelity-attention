@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "ffd262_chDFsaWtTP",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:21+00:00",
+ "seconds": 15.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   640.0,
+   643.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  640,
+  643
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with red news panel; no clear target text visible yet; nothing matching yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2174,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on 'Magic touch' item; 'Honor for Pops' text visible just below, blurred.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 643,
+   "belief_present": 70,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2174,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze lands on 'Honor for 'Pops'' menu item, text sharp inside red circle.",
+   "decision": "found",
+   "x": 640,
+   "y": 643,
+   "belief_present": 95,
+   "fx": 640.0,
+   "fy": 643.0,
+   "in_tok": 2174,
+   "out_tok": 66
+  }
+ ]
+}

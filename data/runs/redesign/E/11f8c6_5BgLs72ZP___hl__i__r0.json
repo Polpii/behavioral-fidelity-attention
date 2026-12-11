@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "11f8c6_5BgLs72ZP___hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   560.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   700.0,
+   380.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   1190.0,
+   300.0
+  ],
+  [
+   1000.0,
+   520.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:17+00:00",
+ "seconds": 22.2,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   248.5,
+   540.7
+  ],
+  [
+   127.4,
+   602.6
+  ],
+  [
+   1071.6,
+   88.6
+  ],
+  [
+   690.2,
+   386.4
+  ],
+  [
+   986.8,
+   256.6
+  ],
+  [
+   400.7,
+   53.8
+  ],
+  [
+   161.3,
+   274.5
+  ],
+  [
+   1035.0,
+   174.4
+  ],
+  [
+   1076.7,
+   504.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1068,
+  497
+ ],
+ "steps": [
+  {
+   "observation": "Lips shape in center is a kiss mark, not an undo icon; target is an undo arrow with label.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1991,
+   "out_tok": 67
+  },
+  {
+   "observation": "Peripheral view shows trees at left; no undo icon visible yet; checking lower-left area near gaze.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 248.5,
+   "fy": 540.7,
+   "in_tok": 2047,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze area shows column labels D2, E2, F2 and grid; no undo icon here",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 127.4,
+   "fy": 602.6,
+   "in_tok": 2092,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top-right shows blurry colors; no undo icon visible in sharp circle yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 1071.6,
+   "fy": 88.6,
+   "in_tok": 2133,
+   "out_tok": 71
+  },
+  {
+   "observation": "Center shows a signature and kiss mark; no undo arrow visible yet in sharp view.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 690.2,
+   "fy": 386.4,
+   "in_tok": 2175,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on diagonal ruler and pale area; no undo icon visible yet in sharp circle.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 986.8,
+   "fy": 256.6,
+   "in_tok": 2215,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-left shows a blurry app header; no undo icon visible near gaze yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 400.7,
+   "fy": 53.8,
+   "in_tok": 2258,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on misty mountain area; no undo icon visible in sharp circle; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 161.3,
+   "fy": 274.5,
+   "in_tok": 2295,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on top-right ruler area; no undo icon seen. Unexplored: top-left header, bottom-right, bottom-center.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1035.0,
+   "fy": 174.4,
+   "in_tok": 2341,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze is on radial menu; orange-boxed Undo icon is visible right under gaze.",
+   "decision": "found",
+   "x": 1068,
+   "y": 497,
+   "belief_present": 92,
+   "fx": 1076.7,
+   "fy": 504.0,
+   "in_tok": 2396,
+   "out_tok": 64
+  }
+ ]
+}

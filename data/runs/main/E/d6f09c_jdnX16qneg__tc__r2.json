@@ -1,0 +1,507 @@
+{
+ "agent": "E",
+ "task_id": "d6f09c_jdnX16qneg",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   720.0,
+   300.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1000.0,
+   680.0
+  ],
+  [
+   1200.0,
+   500.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   520.0,
+   790.0
+  ],
+  [
+   760.0,
+   620.0
+  ],
+  [
+   560.0,
+   600.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   600.0,
+   400.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   1250.0,
+   700.0
+  ],
+  [
+   720.0,
+   740.0
+  ],
+  [
+   400.0,
+   400.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1150.0,
+   250.0
+  ],
+  [
+   1000.0,
+   400.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:37:55+00:00",
+ "seconds": 72.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   715.7,
+   309.6
+  ],
+  [
+   1107.1,
+   291.6
+  ],
+  [
+   959.0,
+   603.5
+  ],
+  [
+   1004.3,
+   699.0
+  ],
+  [
+   1198.6,
+   474.0
+  ],
+  [
+   275.5,
+   670.4
+  ],
+  [
+   164.6,
+   788.6
+  ],
+  [
+   509.4,
+   813.2
+  ],
+  [
+   772.8,
+   643.0
+  ],
+  [
+   557.1,
+   623.0
+  ],
+  [
+   366.6,
+   533.4
+  ],
+  [
+   611.1,
+   402.4
+  ],
+  [
+   334.4,
+   172.2
+  ],
+  [
+   148.8,
+   133.8
+  ],
+  [
+   590.8,
+   596.3
+  ],
+  [
+   977.1,
+   478.0
+  ],
+  [
+   1103.0,
+   562.5
+  ],
+  [
+   1208.0,
+   750.8
+  ],
+  [
+   653.8,
+   730.7
+  ],
+  [
+   370.9,
+   430.9
+  ],
+  [
+   534.0,
+   294.8
+  ],
+  [
+   886.1,
+   164.7
+  ],
+  [
+   1144.0,
+   257.1
+  ],
+  [
+   989.7,
+   413.3
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  989,
+  413
+ ],
+ "steps": [
+  {
+   "observation": "Dark screen with gold blurred shapes; center shows 'NIC' text and small 'UK ONLINE' label.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2651,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gold logo fragments visible; no gray background button readable near center yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 715.7,
+   "fy": 309.6,
+   "in_tok": 2713,
+   "out_tok": 63
+  },
+  {
+   "observation": "Dark screen; right side shows blurred dark panel and leaf graphic, no readable button here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1107.1,
+   "fy": 291.6,
+   "in_tok": 2747,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze lands on dark area near lower right; no readable button here, mostly blurred dark panel.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 680,
+   "belief_present": 40,
+   "fx": 959.0,
+   "fy": 603.5,
+   "in_tok": 2788,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dark lower-right area blurred; no readable gray button near gaze yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 1004.3,
+   "fy": 699.0,
+   "in_tok": 2831,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows dark right-side panel, no readable button; left and bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 1198.6,
+   "fy": 474.0,
+   "in_tok": 2867,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze over Australia map area; left-bottom region unexplored, no readable button here yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 275.5,
+   "fy": 670.4,
+   "in_tok": 2909,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom-left corner; dark empty area, no readable gray button; unexplored bottom-center remains.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 790,
+   "belief_present": 55,
+   "fx": 164.6,
+   "fy": 788.6,
+   "in_tok": 2949,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze in dark bottom-center area; no readable button yet; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 509.4,
+   "fy": 813.2,
+   "in_tok": 2997,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dark bottom-center and right areas checked; no readable gray button yet; unexplored center-left remains.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 772.8,
+   "fy": 643.0,
+   "in_tok": 3038,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze over dark area left of center; no readable gray button yet, unexplored regions remain nearby.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 557.1,
+   "fy": 623.0,
+   "in_tok": 3082,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on EUROPE label area; no readable 'Find new friends!' button here, dark surroundings.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 366.6,
+   "fy": 533.4,
+   "in_tok": 3125,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on center logo; no gray button readable nearby; unexplored top-left and bottom-right remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 611.1,
+   "fy": 402.4,
+   "in_tok": 3170,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows dark top-left area; no readable gray button here, top-left region unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 334.4,
+   "fy": 172.2,
+   "in_tok": 3215,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dark top-left corner checked; no readable gray button here; remaining unexplored areas nearby.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 148.8,
+   "fy": 133.8,
+   "in_tok": 3256,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows dark center-bottom area; no readable gray button; unexplored right-middle and bottom-right remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 590.8,
+   "fy": 596.3,
+   "in_tok": 3298,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze over dark right-middle panel; no readable gray button here, unexplored areas remain.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 977.1,
+   "fy": 478.0,
+   "in_tok": 3348,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze over dark lower-right panel; no readable gray button nearby; bottom-right area unchecked.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 1103.0,
+   "fy": 562.5,
+   "in_tok": 3390,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right area is dark and empty; no gray button visible here.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 740,
+   "belief_present": 25,
+   "fx": 1208.0,
+   "fy": 750.8,
+   "in_tok": 3436,
+   "out_tok": 243
+  },
+  {
+   "observation": "Dark bottom-center area still unreadable; no gray button seen yet, unexplored regions remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 653.8,
+   "fy": 730.7,
+   "in_tok": 3468,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dark screen; blurred gold shapes; no gray button readable in periphery yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 370.9,
+   "fy": 430.9,
+   "in_tok": 3511,
+   "out_tok": 62
+  },
+  {
+   "observation": "Center logo area checked; no readable gray 'Find new friends!' button yet, right-top unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 534.0,
+   "fy": 294.8,
+   "in_tok": 3549,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on dark top-right chocolate area; no readable button here yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 886.1,
+   "fy": 164.7,
+   "in_tok": 3593,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on dark top-right area; no readable button; top-right region near gaze unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 1144.0,
+   "fy": 257.1,
+   "in_tok": 3629,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on chocolate emblem area; no readable button here; most regions checked.",
+   "decision": "absent",
+   "x": 989,
+   "y": 413,
+   "belief_present": 12,
+   "fx": 989.7,
+   "fy": 413.3,
+   "in_tok": 3669,
+   "out_tok": 60
+  }
+ ]
+}

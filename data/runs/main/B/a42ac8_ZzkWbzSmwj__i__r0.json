@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "a42ac8_ZzkWbzSmwj",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:53+00:00",
+ "seconds": 18.6,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   130.0,
+   50.0
+  ],
+  [
+   37.0,
+   48.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Sharp area shows District Market thumbnail, not a File button; searching elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1748,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred UI with File menu likely at top-left; gaze near View, need to check left.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 50,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1748,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blue File tab at top-left, just left of the gaze point.",
+   "decision": "fixate",
+   "x": 37,
+   "y": 48,
+   "belief_present": 85,
+   "fx": 130.0,
+   "fy": 50.0,
+   "in_tok": 1748,
+   "out_tok": 54
+  },
+  {
+   "observation": "Gaze on File tab in ribbon; target text 'File' appears sharp here but not yet confirmed as match.",
+   "decision": "found",
+   "x": 37,
+   "y": 48,
+   "belief_present": 92,
+   "fx": 37.0,
+   "fy": 48.0,
+   "in_tok": 1748,
+   "out_tok": 69
+  }
+ ]
+}

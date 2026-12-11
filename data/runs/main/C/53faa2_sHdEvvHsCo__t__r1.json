@@ -1,0 +1,550 @@
+{
+ "agent": "C",
+ "task_id": "53faa2_sHdEvvHsCo",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:04+00:00",
+ "seconds": 198.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1010.0,
+   268.0
+  ],
+  [
+   1200.0,
+   820.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1150.0,
+   455.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   400.0,
+   850.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   1000.0,
+   860.0
+  ],
+  [
+   1200.0,
+   600.0
+  ],
+  [
+   1060.0,
+   540.0
+  ],
+  [
+   1060.0,
+   540.0
+  ],
+  [
+   500.0,
+   140.0
+  ],
+  [
+   330.0,
+   60.0
+  ],
+  [
+   800.0,
+   40.0
+  ],
+  [
+   1000.0,
+   40.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   300.0,
+   540.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   640.0,
+   790.0
+  ],
+  [
+   1100.0,
+   870.0
+  ],
+  [
+   1300.0,
+   760.0
+  ],
+  [
+   1100.0,
+   620.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   700.0,
+   380.0
+  ],
+  [
+   1100.0,
+   700.0
+  ],
+  [
+   1100.0,
+   540.0
+  ],
+  [
+   1200.0,
+   180.0
+  ],
+  [
+   1000.0,
+   140.0
+  ],
+  [
+   500.0,
+   440.0
+  ],
+  [
+   200.0,
+   300.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  200,
+  300
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; search input with green button at top, likely the search button near (1010,268).",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 268,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2531,
+   "out_tok": 61
+  },
+  {
+   "observation": "Green Download button sharp at gaze; text reads Download, not target.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 820,
+   "belief_present": 30,
+   "fx": 1010.0,
+   "fy": 268.0,
+   "in_tok": 2581,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze on Chrome download banner; text reads Download Chrome, not target. Unexplored areas remain.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 1200.0,
+   "fy": 820.0,
+   "in_tok": 2614,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on sentence text near tabs; no SEARCH TICKETS visible, unexplored areas remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 600.0,
+   "in_tok": 2660,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on paste input field; no SEARCH TICKETS text visible, periphery blurred.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 455,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 2707,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Advertising area; no target text visible, blurred periphery elsewhere.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 1150.0,
+   "fy": 455.0,
+   "in_tok": 2750,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on dailymotion link; text sharp, not SEARCH TICKETS. Left and right regions still unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 700.0,
+   "in_tok": 2789,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on sendspace/youtube list; text sharp, not target. Right side and bottom unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 700.0,
+   "in_tok": 2840,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on red-circled site list; nearby text is sharp but not SEARCH TICKETS; bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 850,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 780.0,
+   "in_tok": 2886,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on streamago.com area; no SEARCH TICKETS seen. Bottom-left and lower regions unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 850.0,
+   "in_tok": 2939,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom-left explored; lower-right and bottom areas remain unchecked, blurred text there.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 880.0,
+   "in_tok": 2991,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on red-circled list; lower-right area near Chrome banner unexplored, blurred text there.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 860.0,
+   "in_tok": 3034,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right side mid-page and tabs area blurred; no target text seen yet there.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 600.0,
+   "in_tok": 3079,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on tabs area; right side mid-page blurred, no target text seen yet.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 1060.0,
+   "fy": 540.0,
+   "in_tok": 3115,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on tabs area; no target seen. Upper-left header and top region unexplored.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 140,
+   "belief_present": 35,
+   "fx": 1060.0,
+   "fy": 540.0,
+   "in_tok": 3154,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at top-center; header and top-left regions still blurred and unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 500.0,
+   "fy": 140.0,
+   "in_tok": 3193,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze at top-left logo; header nav blurred, no target text sharp yet.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 60.0,
+   "in_tok": 3229,
+   "out_tok": 61
+  },
+  {
+   "observation": "Top-right header area near For webmasters is blurred and unexplored; target may be there",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 800.0,
+   "fy": 40.0,
+   "in_tok": 3266,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-right nav; For webmasters and Help sharp, no SEARCH TICKETS seen; mid-left blurred",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 1000.0,
+   "fy": 40.0,
+   "in_tok": 3303,
+   "out_tok": 84
+  },
+  {
+   "observation": "Mid-left page region around tabs and blurred text remains unchecked; no target seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 3358,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on tabs area; mid-left blurred content unchecked, no target seen.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 540.0,
+   "in_tok": 3398,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on sendspace area; mid-left blurred content checked; lower-middle region near vk and twitter unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 790,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 620.0,
+   "in_tok": 3436,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on vk.com list; no SEARCH TICKETS seen; lower-middle explored, bottom-right blurred text unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 870,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 790.0,
+   "in_tok": 3486,
+   "out_tok": 82
+  },
+  {
+   "observation": "Bottom-right area near Chrome banner checked; blurred text, no target visible yet.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 760,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 870.0,
+   "in_tok": 3544,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right-middle page area near x=1100, y=620 is blurred and unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 620,
+   "belief_present": 30,
+   "fx": 1300.0,
+   "fy": 760.0,
+   "in_tok": 3584,
+   "out_tok": 271
+  },
+  {
+   "observation": "Right-middle area around gaze is blurred; no readable target text yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 620.0,
+   "in_tok": 3622,
+   "out_tok": 58
+  },
+  {
+   "observation": "Right-middle area around gaze is blurred; no readable SEARCH TICKETS text found yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 1000.0,
+   "fy": 400.0,
+   "in_tok": 3656,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at right-middle near Advertising; no SEARCH TICKETS seen; large unchecked regions remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 380,
+   "belief_present": 25,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 3700,
+   "out_tok": 73
+  },
+  {
+   "observation": "Many regions checked; no SEARCH TICKETS seen. Remaining unchecked areas are sparse.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 700.0,
+   "fy": 380.0,
+   "in_tok": 3749,
+   "out_tok": 76
+  },
+  {
+   "observation": "Right-middle area around gaze is blurred; many regions checked, no SEARCH TICKETS seen.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 540,
+   "belief_present": 25,
+   "fx": 1100.0,
+   "fy": 700.0,
+   "in_tok": 3796,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many regions checked; top-right nav and mid-right tabs area seen, no target yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 540.0,
+   "in_tok": 3842,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top-right empty area; no target text visible, periphery blurred, many regions checked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 140,
+   "belief_present": 25,
+   "fx": 1200.0,
+   "fy": 180.0,
+   "in_tok": 3882,
+   "out_tok": 71
+  },
+  {
+   "observation": "Most regions checked; no SEARCH TICKETS seen; mid-left empty area unchecked.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 440,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 140.0,
+   "in_tok": 3924,
+   "out_tok": 225
+  },
+  {
+   "observation": "Mid-left empty area around (200,300) unchecked; no target seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 500.0,
+   "fy": 440.0,
+   "in_tok": 3967,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze at empty mid-left area; most regions checked, no SEARCH TICKETS seen yet.",
+   "decision": "absent",
+   "x": 200,
+   "y": 300,
+   "belief_present": 12,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 4003,
+   "out_tok": 68
+  }
+ ]
+}

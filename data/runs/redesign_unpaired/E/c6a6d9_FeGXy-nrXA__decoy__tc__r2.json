@@ -1,0 +1,355 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "104fea",
+  "patience": 12,
+  "speed": -0.212,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   180.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   400.0,
+   20.0
+  ],
+  [
+   700.0,
+   20.0
+  ],
+  [
+   600.0,
+   10.0
+  ],
+  [
+   700.0,
+   20.0
+  ],
+  [
+   760.0,
+   20.0
+  ],
+  [
+   700.0,
+   40.0
+  ],
+  [
+   740.0,
+   500.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   200.0,
+   830.0
+  ],
+  [
+   170.0,
+   808.0
+  ],
+  [
+   150.0,
+   855.0
+  ],
+  [
+   80.0,
+   871.0
+  ],
+  [
+   66.0,
+   871.0
+  ],
+  [
+   62.0,
+   871.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:04:42+00:00",
+ "seconds": 41.7,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   191.3,
+   297.3
+  ],
+  [
+   597.2,
+   44.3
+  ],
+  [
+   403.3,
+   31.7
+  ],
+  [
+   748.7,
+   28.4
+  ],
+  [
+   617.4,
+   14.7
+  ],
+  [
+   706.6,
+   24.1
+  ],
+  [
+   750.9,
+   28.1
+  ],
+  [
+   695.8,
+   33.4
+  ],
+  [
+   739.2,
+   503.3
+  ],
+  [
+   219.5,
+   769.1
+  ],
+  [
+   210.3,
+   837.1
+  ],
+  [
+   168.9,
+   803.8
+  ],
+  [
+   147.2,
+   860.1
+  ],
+  [
+   76.2,
+   871.3
+  ],
+  [
+   66.4,
+   869.3
+  ],
+  [
+   61.9,
+   872.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows photo of people and colored blobs; no readable text yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1882,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp text here reads Innovation Shark, join us February 15; not the target yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 191.3,
+   "fy": 297.3,
+   "in_tok": 1932,
+   "out_tok": 62
+  },
+  {
+   "observation": "Top nav with Information For, Patient Care, Find Faculty; no How Do I visible yet, blue area unseen.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 20,
+   "belief_present": 60,
+   "fx": 597.2,
+   "fy": 44.3,
+   "in_tok": 1970,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top nav visible sharply; no How Do I label seen; blue background area unexplored, maybe right side near Make a Gift.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 20,
+   "belief_present": 60,
+   "fx": 403.3,
+   "fy": 31.7,
+   "in_tok": 2019,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows orange-outlined plus button at top right; no How Do I label readable yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 10,
+   "belief_present": 45,
+   "fx": 748.7,
+   "fy": 28.4,
+   "in_tok": 2070,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top right; orange-outlined button seen; How Do I label not yet readable; blue area unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 20,
+   "belief_present": 60,
+   "fx": 617.4,
+   "fy": 14.7,
+   "in_tok": 2111,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top right shows Make a Gift and an orange-outlined button; How Do I label not yet read; blue area unexplored.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 20,
+   "belief_present": 45,
+   "fx": 706.6,
+   "fy": 24.1,
+   "in_tok": 2158,
+   "out_tok": 78
+  },
+  {
+   "observation": "Top-right area sharp but no How Do I label; blue background region unexplored, try lower-right menu area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 40,
+   "belief_present": 55,
+   "fx": 750.9,
+   "fy": 28.1,
+   "in_tok": 2207,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-right nav sharp but no How Do I label; lower-right blue area unexplored, try there.",
+   "decision": "fixate",
+   "x": 740,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 695.8,
+   "fy": 33.4,
+   "in_tok": 2251,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows people photo; blue background areas in lower-left unexplored; top-right checked without target.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 739.2,
+   "fy": 503.3,
+   "in_tok": 2293,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blue box at lower-left with Breakthrough text; current gaze near it, label partly visible but not clearly How Do I.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 830,
+   "belief_present": 60,
+   "fx": 219.5,
+   "fy": 769.1,
+   "in_tok": 2337,
+   "out_tok": 74
+  },
+  {
+   "observation": "Lower-left blue box shows partial text; current gaze near Breakthrough items, label not clearly How Do I yet.",
+   "decision": "fixate",
+   "x": 170,
+   "y": 808,
+   "belief_present": 55,
+   "fx": 210.3,
+   "fy": 837.1,
+   "in_tok": 2387,
+   "out_tok": 73
+  },
+  {
+   "observation": "Lower-left blue box has partial text; current gaze near it but no clear How Do I label yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 855,
+   "belief_present": 60,
+   "fx": 168.9,
+   "fy": 803.8,
+   "in_tok": 2436,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower-left blue box shows partial text; 'Do I?' fragment near gaze, label not clearly read yet.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 871,
+   "belief_present": 60,
+   "fx": 147.2,
+   "fy": 860.1,
+   "in_tok": 2477,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows 'How Do I?' fragment in lower-left blue box, near gaze; needs closer check.",
+   "decision": "fixate",
+   "x": 66,
+   "y": 871,
+   "belief_present": 85,
+   "fx": 76.2,
+   "fy": 871.3,
+   "in_tok": 2525,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows How Do I? fragment in lower-left blue box, text near gaze partly readable.",
+   "decision": "fixate",
+   "x": 62,
+   "y": 871,
+   "belief_present": 85,
+   "fx": 66.4,
+   "fy": 869.3,
+   "in_tok": 2573,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower-left blue box shows 'How Do I?' text near gaze, readable but needs closer confirmation.",
+   "decision": "found",
+   "x": 60,
+   "y": 871,
+   "belief_present": 92,
+   "fx": 61.9,
+   "fy": 872.1,
+   "in_tok": 2617,
+   "out_tok": 68
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a78aeb",
+  "patience": 40,
+  "speed": 0.363,
+  "hasty": 0.263,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   400.0,
+   110.0
+  ],
+  [
+   520.0,
+   111.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   800.0,
+   300.0
+  ],
+  [
+   790.0,
+   380.0
+  ],
+  [
+   820.0,
+   455.0
+  ],
+  [
+   820.0,
+   525.0
+  ],
+  [
+   826.0,
+   598.0
+  ],
+  [
+   833.0,
+   603.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:59:17+00:00",
+ "seconds": 23.7,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   273.7,
+   166.2
+  ],
+  [
+   406.9,
+   114.1
+  ],
+  [
+   500.1,
+   105.2
+  ],
+  [
+   728.6,
+   277.2
+  ],
+  [
+   787.0,
+   300.7
+  ],
+  [
+   799.6,
+   373.1
+  ],
+  [
+   810.0,
+   467.2
+  ],
+  [
+   819.6,
+   529.1
+  ],
+  [
+   839.5,
+   592.2
+  ],
+  [
+   835.3,
+   602.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  828,
+  604
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows large white panel and blue header; no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1946,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows Phrase Replace button area; target Monitor:Off not visible yet, check toolbar nearby.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 110,
+   "belief_present": 60,
+   "fx": 273.7,
+   "fy": 166.2,
+   "in_tok": 1994,
+   "out_tok": 72
+  },
+  {
+   "observation": "Tab bar visible; Hotkey Map and Key Map tabs, no Monitor:Off seen yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 111,
+   "belief_present": 50,
+   "fx": 406.9,
+   "fy": 114.1,
+   "in_tok": 2042,
+   "out_tok": 71
+  },
+  {
+   "observation": "Tabs visible at top; Key Mapping and Hotkey Map tabs, no Monitor:Off text seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 500.1,
+   "fy": 105.2,
+   "in_tok": 2089,
+   "out_tok": 75
+  },
+  {
+   "observation": "Right side shows a context menu with items like Send, Run; Monitor:Off not yet read.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 728.6,
+   "fy": 277.2,
+   "in_tok": 2140,
+   "out_tok": 64
+  },
+  {
+   "observation": "Context menu visible near gaze shows Block, Send Key, Run Command, Send Text, Volume items; Monitor:Off not seen yet.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 787.0,
+   "fy": 300.7,
+   "in_tok": 2180,
+   "out_tok": 82
+  },
+  {
+   "observation": "Context menu visible; Volume items read, Monitor:Off not yet seen; lower menu items blurred.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 455,
+   "belief_present": 55,
+   "fx": 799.6,
+   "fy": 373.1,
+   "in_tok": 2238,
+   "out_tok": 69
+  },
+  {
+   "observation": "Context menu shows Media and Win items; Monitor:Off likely lower in menu, unread.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 525,
+   "belief_present": 60,
+   "fx": 810.0,
+   "fy": 467.2,
+   "in_tok": 2283,
+   "out_tok": 65
+  },
+  {
+   "observation": "Context menu lower items visible; Monitor: Off likely near bottom orange highlight, unread.",
+   "decision": "fixate",
+   "x": 826,
+   "y": 598,
+   "belief_present": 70,
+   "fx": 819.6,
+   "fy": 529.1,
+   "in_tok": 2324,
+   "out_tok": 66
+  },
+  {
+   "observation": "Monitor: Off appears in orange highlight near gaze; reading it now to confirm.",
+   "decision": "fixate",
+   "x": 833,
+   "y": 603,
+   "belief_present": 85,
+   "fx": 839.5,
+   "fy": 592.2,
+   "in_tok": 2366,
+   "out_tok": 63
+  },
+  {
+   "observation": "Monitor: Off is in orange highlight near gaze, text appears to read Monitor: Off.",
+   "decision": "found",
+   "x": 828,
+   "y": 604,
+   "belief_present": 92,
+   "fx": 835.3,
+   "fy": 602.9,
+   "in_tok": 2405,
+   "out_tok": 64
+  }
+ ]
+}

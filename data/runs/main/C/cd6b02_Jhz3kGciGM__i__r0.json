@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "cd6b02_Jhz3kGciGM",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:38+00:00",
+ "seconds": 11.8,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   200.0,
+   600.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  180,
+  590
+ ],
+ "steps": [
+  {
+   "observation": "Blurred street scene with cars; no orange INSTARAM sign visible in periphery yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1859,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred orange INSTARAM-like sign at bottom left, near gaze; needs closer check.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 1913,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp view shows orange INSTARAM sign with RAM bar at bottom left, matching target.",
+   "decision": "found",
+   "x": 180,
+   "y": 590,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 1956,
+   "out_tok": 65
+  }
+ ]
+}

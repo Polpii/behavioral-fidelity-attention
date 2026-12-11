@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "174696_LqCmmj2ckb",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "aa5b0c",
+  "patience": 34,
+  "speed": 0.148,
+  "hasty": 0.044,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   150.0
+  ],
+  [
+   204.0,
+   440.0
+  ],
+  [
+   200.0,
+   90.0
+  ],
+  [
+   300.0,
+   40.0
+  ],
+  [
+   200.0,
+   46.0
+  ],
+  [
+   160.0,
+   45.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:44+00:00",
+ "seconds": 11.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   204.9,
+   156.9
+  ],
+  [
+   225.0,
+   439.1
+  ],
+  [
+   231.5,
+   105.2
+  ],
+  [
+   290.7,
+   56.1
+  ],
+  [
+   200.3,
+   57.1
+  ],
+  [
+   157.3,
+   52.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  46
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text block in center; peripheral text unreadable; no clear target seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1333,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows blurred paragraph text; target not readable yet; check the lower text block.",
+   "decision": "fixate",
+   "x": 204,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 204.9,
+   "fy": 156.9,
+   "in_tok": 1384,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows blurred paragraph text near center; no readable target yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 90,
+   "belief_present": 50,
+   "fx": 225.0,
+   "fy": 439.1,
+   "in_tok": 1422,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current fixation shows blurred paragraph text near top; header reads partially 'Disclaimer of Privacy' but target not confirmed yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 231.5,
+   "fy": 105.2,
+   "in_tok": 1457,
+   "out_tok": 81
+  },
+  {
+   "observation": "Header partially readable as 'Disclaimer of Privacy' at top; need to confirm exact label.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 46,
+   "belief_present": 60,
+   "fx": 290.7,
+   "fy": 56.1,
+   "in_tok": 1514,
+   "out_tok": 67
+  },
+  {
+   "observation": "Header at top appears to read 'Disclaimer of Privacy' but is partly blurred; need to confirm exact label.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 45,
+   "belief_present": 60,
+   "fx": 200.3,
+   "fy": 57.1,
+   "in_tok": 1557,
+   "out_tok": 78
+  },
+  {
+   "observation": "Header text in red circle reads 'Disclaimer of Privacy' clearly at top center.",
+   "decision": "found",
+   "x": 205,
+   "y": 46,
+   "belief_present": 85,
+   "fx": 157.3,
+   "fy": 52.0,
+   "in_tok": 1606,
+   "out_tok": 210
+  }
+ ]
+}

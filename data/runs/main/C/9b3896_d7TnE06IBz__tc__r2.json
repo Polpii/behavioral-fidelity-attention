@@ -1,0 +1,625 @@
+{
+ "agent": "C",
+ "task_id": "9b3896_d7TnE06IBz",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:38+00:00",
+ "seconds": 153.4,
+ "W": 1068,
+ "H": 667,
+ "fixations": [
+  [
+   534.0,
+   333.5
+  ],
+  [
+   380.0,
+   330.0
+  ],
+  [
+   250.0,
+   500.0
+  ],
+  [
+   250.0,
+   240.0
+  ],
+  [
+   257.0,
+   196.0
+  ],
+  [
+   250.0,
+   90.0
+  ],
+  [
+   250.0,
+   30.0
+  ],
+  [
+   250.0,
+   640.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   120.0,
+   400.0
+  ],
+  [
+   120.0,
+   180.0
+  ],
+  [
+   800.0,
+   600.0
+  ],
+  [
+   900.0,
+   470.0
+  ],
+  [
+   1000.0,
+   80.0
+  ],
+  [
+   1017.0,
+   617.0
+  ],
+  [
+   790.0,
+   280.0
+  ],
+  [
+   400.0,
+   430.0
+  ],
+  [
+   400.0,
+   430.0
+  ],
+  [
+   250.0,
+   560.0
+  ],
+  [
+   250.0,
+   640.0
+  ],
+  [
+   700.0,
+   630.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   600.0,
+   400.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   250.0,
+   580.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   900.0,
+   520.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   800.0,
+   520.0
+  ],
+  [
+   620.0,
+   560.0
+  ],
+  [
+   700.0,
+   630.0
+  ],
+  [
+   830.0,
+   650.0
+  ],
+  [
+   760.0,
+   620.0
+  ],
+  [
+   250.0,
+   640.0
+  ],
+  [
+   300.0,
+   640.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   1000.0,
+   630.0
+  ],
+  [
+   1040.0,
+   650.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1040,
+  650
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with article list and image; no black background visible yet, need to check left list area.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 534.0,
+   "fy": 333.5,
+   "in_tok": 1756,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows article list item about IMF debt payments; no black background target seen yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 380.0,
+   "fy": 330.0,
+   "in_tok": 1806,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows article list with thumbnails; no black Hot? Don't panic element seen yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 250.0,
+   "fy": 500.0,
+   "in_tok": 1844,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp view shows Dow S&P article; black-background item at top-left thumbnail area is unexamined.",
+   "decision": "fixate",
+   "x": 257,
+   "y": 196,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 240.0,
+   "in_tok": 1887,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows a dark thumbnail with a red cross; text unreadable, need check other areas.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 257.0,
+   "fy": 196.0,
+   "in_tok": 1932,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Capital One article; target not readable here; check top-left thumbnails area.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 30,
+   "belief_present": 60,
+   "fx": 250.0,
+   "fy": 90.0,
+   "in_tok": 1975,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows Dow Jones top thumbnail; target not readable; unexamined areas remain lower-left and bottom.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 250.0,
+   "fy": 30.0,
+   "in_tok": 2015,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at bottom-left thumbnail; text unreadable. Unexamined area is the bottom article below the Twitter item.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 640.0,
+   "in_tok": 2067,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom article region checked; Twitter item visible but target text unreadable; left sidebar unexamined.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2119,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze is on the left sidebar Technology list; red circle region shows TechCrunch, Guardian, MIT items, none clearly labelled Hot? Don't panic.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 120.0,
+   "fy": 400.0,
+   "in_tok": 2163,
+   "out_tok": 91
+  },
+  {
+   "observation": "Left sidebar checked; Hot? Don't panic not seen; remaining unexamined area is right-side panel.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 180.0,
+   "in_tok": 2230,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right-side article panel is blurred; target not yet seen there; check lower right area.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 800.0,
+   "fy": 600.0,
+   "in_tok": 2277,
+   "out_tok": 60
+  },
+  {
+   "observation": "Right article panel blurred; upper right header area unchecked, target not yet seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 80,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 470.0,
+   "in_tok": 2313,
+   "out_tok": 61
+  },
+  {
+   "observation": "Upper right header checked by gaze now; no Hot? Don't panic visible; remaining area is lower right button.",
+   "decision": "fixate",
+   "x": 1017,
+   "y": 617,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 80.0,
+   "in_tok": 2350,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on blue chat button; no black Hot? Don't panic element here. Checking central image.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 1017.0,
+   "fy": 617.0,
+   "in_tok": 2397,
+   "out_tok": 490
+  },
+  {
+   "observation": "Central image checked; no Hot? Don't panic label. Checking unexamined middle article list.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 430,
+   "belief_present": 30,
+   "fx": 790.0,
+   "fy": 280.0,
+   "in_tok": 2438,
+   "out_tok": 347
+  },
+  {
+   "observation": "Checked most regions; middle article list and sidebar seen, no Hot? Don't panic label; unexamined areas remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 430,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 430.0,
+   "in_tok": 2478,
+   "out_tok": 74
+  },
+  {
+   "observation": "Most regions checked; no Hot? Don't panic label seen; remaining unchecked area is the lower-left thumbnails.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 430.0,
+   "in_tok": 2528,
+   "out_tok": 75
+  },
+  {
+   "observation": "Searched most regions; no Hot? Don't panic label seen; bottom thumbnails and lower-left remain unchecked.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 560.0,
+   "in_tok": 2579,
+   "out_tok": 75
+  },
+  {
+   "observation": "Most regions checked; bottom thumbnails remain, the lower-right article text is unreadable in periphery.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 630,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 640.0,
+   "in_tok": 2630,
+   "out_tok": 69
+  },
+  {
+   "observation": "Most regions checked; lower-right article text unreadable; blue chat button seen, no target label.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 630.0,
+   "in_tok": 2675,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-right article text still blurred; many regions checked, no Hot? Don't panic label seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 900.0,
+   "fy": 600.0,
+   "in_tok": 2715,
+   "out_tok": 66
+  },
+  {
+   "observation": "Most regions checked; lower-left and middle areas remain; no target label seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 560.0,
+   "in_tok": 2757,
+   "out_tok": 61
+  },
+  {
+   "observation": "Most regions checked; no Hot? Don't panic label; remaining unchecked area is middle-left thumbnails near Dow article.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 400.0,
+   "in_tok": 2794,
+   "out_tok": 77
+  },
+  {
+   "observation": "Most regions checked without seeing the target; remaining unchecked area is the lower-left thumbnails near bottom.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 580,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 2847,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; no Hot? Don't panic label seen; unchecked middle-right text area remains.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 580.0,
+   "in_tok": 2894,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; no Hot? Don't panic label; unchecked middle-right text area remains.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 520,
+   "belief_present": 25,
+   "fx": 700.0,
+   "fy": 520.0,
+   "in_tok": 2938,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; the lower-right article text remains unreadable, target not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 520.0,
+   "in_tok": 2980,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; lower-right article text still blurred, target not seen; try middle-right text area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 560.0,
+   "in_tok": 3019,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; target not seen; unchecked middle-right text area remains near bottom.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 3061,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; current gaze center shows article text, no Hot? Don't panic label visible.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 800.0,
+   "fy": 520.0,
+   "in_tok": 3100,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on middle article text; target label still not seen; many regions checked, few remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 630,
+   "belief_present": 35,
+   "fx": 620.0,
+   "fy": 560.0,
+   "in_tok": 3141,
+   "out_tok": 61
+  },
+  {
+   "observation": "Many regions checked; no Hot? Don't panic label seen; remaining areas blurred near bottom text.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 650,
+   "belief_present": 25,
+   "fx": 700.0,
+   "fy": 630.0,
+   "in_tok": 3178,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many regions checked; bottom-right article text blurred, target not seen; few areas remain unchecked.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 830.0,
+   "fy": 650.0,
+   "in_tok": 3223,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many regions checked; target not seen; few areas remain, try bottom-left thumbnail area.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 760.0,
+   "fy": 620.0,
+   "in_tok": 3266,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many regions checked; bottom-left thumbnails near gaze still unreadable; target not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 640.0,
+   "in_tok": 3307,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; bottom-left thumbnail near Twitter item still unclear; few areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 640.0,
+   "in_tok": 3351,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; target not seen; few areas remain near bottom-right edge.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 630,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 3395,
+   "out_tok": 61
+  },
+  {
+   "observation": "Many regions checked; target not seen; few areas remain near bottom-right edge, unexamined.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 650,
+   "belief_present": 25,
+   "fx": 1000.0,
+   "fy": 630.0,
+   "in_tok": 3432,
+   "out_tok": 66
+  },
+  {
+   "observation": "Most regions checked across fixations; no black Hot? Don't panic element seen anywhere.",
+   "decision": "absent",
+   "x": 1040,
+   "y": 650,
+   "belief_present": 12,
+   "fx": 1040.0,
+   "fy": 650.0,
+   "in_tok": 3474,
+   "out_tok": 547
+  }
+ ]
+}

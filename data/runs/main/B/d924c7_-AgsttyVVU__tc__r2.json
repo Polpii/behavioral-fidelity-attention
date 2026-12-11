@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "d924c7_-AgsttyVVU",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:46:12+00:00",
+ "seconds": 16.9,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   1200.0,
+   120.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1215.0,
+   600.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1215,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with movie posters; no clear text readable at center yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2455,
+   "out_tok": 56
+  },
+  {
+   "observation": "Blurred page; header and cards visible, no clear 'The Vault' label near gaze yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 400.0,
+   "fy": 200.0,
+   "in_tok": 2455,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred page; sharp text only near gaze reads 'smallest size'. No Vault label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1200.0,
+   "fy": 120.0,
+   "in_tok": 2456,
+   "out_tok": 75
+  },
+  {
+   "observation": "Blurred movie posters; right poster shows text like 'THE VAULT' near bottom, unclear.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2456,
+   "out_tok": 69
+  },
+  {
+   "observation": "Movie poster with 'THE VAULT' text under red circle, likely the target.",
+   "decision": "found",
+   "x": 1215,
+   "y": 600,
+   "belief_present": 90,
+   "fx": 1215.0,
+   "fy": 600.0,
+   "in_tok": 2456,
+   "out_tok": 59
+  }
+ ]
+}

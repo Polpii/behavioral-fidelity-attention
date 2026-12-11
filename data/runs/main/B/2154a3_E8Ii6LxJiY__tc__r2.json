@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "2154a3_E8Ii6LxJiY",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:46:40+00:00",
+ "seconds": 12.0,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   560.0,
+   170.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; central text list visible, no Reviews label on blue seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2158,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred nav bar at top; Reviews label not clearly visible; blue bar region near left.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 170,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 240.0,
+   "in_tok": 2158,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp text 'Reviews' in dark blue nav bar under gaze, target confirmed.",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 97,
+   "fx": 560.0,
+   "fy": 170.0,
+   "in_tok": 2158,
+   "out_tok": 64
+  }
+ ]
+}

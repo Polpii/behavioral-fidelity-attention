@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "72cfd2_AX5CV1bwsW",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:22+00:00",
+ "seconds": 8.1,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   150.0,
+   320.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  322
+ ],
+ "steps": [
+  {
+   "observation": "Center shows Tututu Languages card; target is a small red-cartoon Appu icon, not seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1877,
+   "out_tok": 69
+  },
+  {
+   "observation": "Appu Series icon with red background and elephant character sits at left, under gaze.",
+   "decision": "found",
+   "x": 150,
+   "y": 322,
+   "belief_present": 97,
+   "fx": 150.0,
+   "fy": 320.0,
+   "in_tok": 1935,
+   "out_tok": 62
+  }
+ ]
+}

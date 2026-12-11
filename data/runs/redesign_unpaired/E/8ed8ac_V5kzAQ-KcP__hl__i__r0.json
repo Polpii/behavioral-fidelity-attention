@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   470.0,
+   110.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   880.0,
+   380.0
+  ],
+  [
+   800.0,
+   520.0
+  ],
+  [
+   800.0,
+   590.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:50:09+00:00",
+ "seconds": 16.2,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   306.2,
+   183.2
+  ],
+  [
+   463.3,
+   102.7
+  ],
+  [
+   327.9,
+   483.7
+  ],
+  [
+   845.0,
+   262.1
+  ],
+  [
+   804.2,
+   508.2
+  ],
+  [
+   816.0,
+   600.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  815,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows large blue band at top, white layout; no clear target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1935,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze near button bar with Replace text; target Monitor: Off not visible yet, check toolbar area right",
+   "decision": "fixate",
+   "x": 470,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 306.2,
+   "fy": 183.2,
+   "in_tok": 1985,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Key Mapping tab area; text Monitor: Off not seen yet, check lower-left options.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 463.3,
+   "fy": 102.7,
+   "in_tok": 2030,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows blank white panel lower area; no Monitor Off text visible in periphery, check right side",
+   "decision": "fixate",
+   "x": 880,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 327.9,
+   "fy": 483.7,
+   "in_tok": 2076,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right side list shows Win: Opacity Up, Default, Block, Send Key; no Monitor Off yet.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 845.0,
+   "fy": 262.1,
+   "in_tok": 2118,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right list shows media and opacity items; lower orange button unreadable, no Monitor Off seen yet.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 590,
+   "belief_present": 35,
+   "fx": 804.2,
+   "fy": 508.2,
+   "in_tok": 2165,
+   "out_tok": 73
+  },
+  {
+   "observation": "Monitor: Off text is inside red circle at current gaze, appears to match target.",
+   "decision": "found",
+   "x": 815,
+   "y": 603,
+   "belief_present": 92,
+   "fx": 816.0,
+   "fy": 600.3,
+   "in_tok": 2209,
+   "out_tok": 58
+  }
+ ]
+}

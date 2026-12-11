@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "509783_XbCXTiSw1z",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3ddd24",
+  "patience": 31,
+  "speed": -0.244,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   250.0,
+   370.0
+  ],
+  [
+   255.0,
+   361.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:57+00:00",
+ "seconds": 4.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   255.2,
+   361.5
+  ],
+  [
+   255.1,
+   361.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  255,
+  350
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on window showing Winnie the Pooh; right panel looks like Happy Birthday card",
+   "decision": "fixate",
+   "x": 250,
+   "y": 370,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1337,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze centred on the birthday card window; the Happy Birthday card lies right of centre",
+   "decision": "fixate",
+   "x": 255,
+   "y": 361,
+   "belief_present": 70,
+   "fx": 255.2,
+   "fy": 361.5,
+   "in_tok": 1392,
+   "out_tok": 68
+  },
+  {
+   "observation": "Birthday card window centred; text reads Happy Birthday, appears to match target",
+   "decision": "found",
+   "x": 255,
+   "y": 350,
+   "belief_present": 90,
+   "fx": 255.1,
+   "fy": 361.0,
+   "in_tok": 1431,
+   "out_tok": 62
+  }
+ ]
+}

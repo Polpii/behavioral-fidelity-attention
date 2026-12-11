@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "1b307f_DS48IkUFDC",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:01+00:00",
+ "seconds": 21.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   285.0,
+   220.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  277,
+  220
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen; a Test button near upper-middle right, a gray bar left of it; no clear Calibrate seen yet.",
+   "decision": "fixate",
+   "x": 285,
+   "y": 220,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1220,
+   "out_tok": 75
+  },
+  {
+   "observation": "Calibrate button sits inside red circle at current gaze, matching target text.",
+   "decision": "found",
+   "x": 277,
+   "y": 220,
+   "belief_present": 95,
+   "fx": 285.0,
+   "fy": 220.0,
+   "in_tok": 1284,
+   "out_tok": 56
+  }
+ ]
+}

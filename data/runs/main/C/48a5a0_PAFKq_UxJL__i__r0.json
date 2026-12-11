@@ -1,0 +1,310 @@
+{
+ "agent": "C",
+ "task_id": "48a5a0_PAFKq_UxJL",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:35:27+00:00",
+ "seconds": 83.1,
+ "W": 1024,
+ "H": 819,
+ "fixations": [
+  [
+   512.0,
+   409.5
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   200.0,
+   480.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   850.0,
+   600.0
+  ],
+  [
+   400.0,
+   700.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   300.0,
+   500.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   400.0,
+   400.0
+  ],
+  [
+   250.0,
+   520.0
+  ],
+  [
+   150.0,
+   650.0
+  ],
+  [
+   500.0,
+   300.0
+  ],
+  [
+   900.0,
+   700.0
+  ],
+  [
+   620.0,
+   520.0
+  ],
+  [
+   620.0,
+   700.0
+  ],
+  [
+   900.0,
+   500.0
+  ],
+  [
+   960.0,
+   300.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  960,
+  300
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a white dialog top-left and grey background; no clear target yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 512.0,
+   "fy": 409.5,
+   "in_tok": 1925,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view of dialog list items; no INSTALL button visible here, text is COMPACT/REPAIR entries.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 1977,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view is blurred grey background; no INSTALL button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 480.0,
+   "in_tok": 2026,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows blurred grey background; no INSTALL button visible in periphery.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 2063,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at lower right; blurred grey background, no INSTALL button visible; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 850.0,
+   "fy": 600.0,
+   "in_tok": 2099,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower area; blurred grey background, no INSTALL button visible; unexplored right and top areas remain.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 700.0,
+   "in_tok": 2144,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at right-center; blurred grey background, no INSTALL button visible; top-right unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 400.0,
+   "in_tok": 2192,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at top-right; blurred grey background, no INSTALL button seen yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 120.0,
+   "in_tok": 2236,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred periphery shows no green INSTALL button; unexplored areas remain at left-bottom and center-top.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 500.0,
+   "in_tok": 2283,
+   "out_tok": 71
+  },
+  {
+   "observation": "Center-top and left-middle remain unexplored; no INSTALL button seen in periphery yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 300.0,
+   "in_tok": 2330,
+   "out_tok": 66
+  },
+  {
+   "observation": "Center-top and left-middle areas unexplored; no INSTALL button seen so far.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 400.0,
+   "in_tok": 2372,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at lower-left; blurred background, no INSTALL button seen; left-bottom area near (150,650) unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 650,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 520.0,
+   "in_tok": 2410,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze lower-left area is blurred; no INSTALL button visible; remaining unexplored regions include bottom-right and top-left edges.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 650.0,
+   "in_tok": 2462,
+   "out_tok": 81
+  },
+  {
+   "observation": "Blurred periphery shows no green INSTALL button; bottom-right area still unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 500.0,
+   "fy": 300.0,
+   "in_tok": 2519,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower-right already seen; remaining unexplored areas are bottom-center and right-middle; no INSTALL visible.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 700.0,
+   "in_tok": 2559,
+   "out_tok": 77
+  },
+  {
+   "observation": "Center region around gaze is grey background; bottom-center and right-middle unexplored; no INSTALL seen.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 620.0,
+   "fy": 520.0,
+   "in_tok": 2612,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze area is blurred grey; no green INSTALL button visible; right-middle unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 620.0,
+   "fy": 700.0,
+   "in_tok": 2658,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right-middle area around gaze is grey; no green INSTALL button seen; remaining unexplored regions are sparse.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 900.0,
+   "fy": 500.0,
+   "in_tok": 2701,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right-middle area around current gaze is grey; no green INSTALL button seen; remaining areas sparse.",
+   "decision": "absent",
+   "x": 960,
+   "y": 300,
+   "belief_present": 12,
+   "fx": 960.0,
+   "fy": 300.0,
+   "in_tok": 2750,
+   "out_tok": 68
+  }
+ ]
+}

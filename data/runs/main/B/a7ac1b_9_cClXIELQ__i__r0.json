@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "a7ac1b_9_cClXIELQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:23+00:00",
+ "seconds": 9.5,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   120.0,
+   90.0
+  ],
+  [
+   183.0,
+   25.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  183,
+  25
+ ],
+ "steps": [
+  {
+   "observation": "Blurred menu with items like Run at Windows startup; no Help label visible yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 90,
+   "belief_present": 30,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1222,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred menu bar shows Options and Help; Help at top right, not yet sharp.",
+   "decision": "fixate",
+   "x": 183,
+   "y": 25,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 90.0,
+   "in_tok": 1222,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp Help menu item visible at gaze; matches target text exactly.",
+   "decision": "found",
+   "x": 183,
+   "y": 25,
+   "belief_present": 95,
+   "fx": 183.0,
+   "fy": 25.0,
+   "in_tok": 1222,
+   "out_tok": 56
+  }
+ ]
+}

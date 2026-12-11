@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "35bd1e_8eeeGA-SNs__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3d437e",
+  "patience": 26,
+  "speed": -0.239,
+  "hasty": 0.062,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   517.0
+  ],
+  [
+   640.0,
+   516.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:48:27+00:00",
+ "seconds": 5.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   610.3,
+   525.2
+  ],
+  [
+   635.0,
+   518.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  640,
+  516
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows translate widget with a dropdown partly visible near Select language.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 517,
+   "belief_present": 55,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2349,
+   "out_tok": 58
+  },
+  {
+   "observation": "Select Language dropdown visible at center, appears to match target; verifying closely",
+   "decision": "fixate",
+   "x": 640,
+   "y": 516,
+   "belief_present": 70,
+   "fx": 610.3,
+   "fy": 525.2,
+   "in_tok": 2396,
+   "out_tok": 63
+  },
+  {
+   "observation": "Select Language dropdown at center matches target; verifying closely now",
+   "decision": "found",
+   "x": 640,
+   "y": 516,
+   "belief_present": 92,
+   "fx": 635.0,
+   "fy": 518.6,
+   "in_tok": 2430,
+   "out_tok": 52
+  }
+ ]
+}

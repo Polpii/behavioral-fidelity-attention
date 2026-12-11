@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "94b1bc_o2b8K6e2Cj",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:06+00:00",
+ "seconds": 7.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   456.0
+  ],
+  [
+   206.0,
+   537.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  537
+ ],
+ "steps": [
+  {
+   "observation": "Blurred purple ad cards; sharp area shows Download Vice City Zombie Mod ad, not target.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 456,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1161,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp text here reads Cheats GTA VC - Player, not target; target likely the lower Characters button.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 537,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 456.0,
+   "in_tok": 1161,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Cheats GTA VC Characters button; text matches target, sharp enough.",
+   "decision": "found",
+   "x": 206,
+   "y": 537,
+   "belief_present": 95,
+   "fx": 206.0,
+   "fy": 537.0,
+   "in_tok": 1161,
+   "out_tok": 62
+  }
+ ]
+}

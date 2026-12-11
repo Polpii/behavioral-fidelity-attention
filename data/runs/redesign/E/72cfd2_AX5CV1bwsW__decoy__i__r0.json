@@ -1,0 +1,355 @@
+{
+ "agent": "E",
+ "task_id": "72cfd2_AX5CV1bwsW__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a021c0",
+  "patience": 17,
+  "speed": -0.026,
+  "hasty": 0.065,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   660.0,
+   290.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   375.0,
+   435.0
+  ],
+  [
+   377.0,
+   545.0
+  ],
+  [
+   380.0,
+   160.0
+  ],
+  [
+   700.0,
+   590.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   900.0,
+   470.0
+  ],
+  [
+   1040.0,
+   290.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   640.0,
+   620.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   395.0,
+   540.0
+  ],
+  [
+   200.0,
+   330.0
+  ],
+  [
+   150.0,
+   324.0
+  ],
+  [
+   152.0,
+   322.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:29+00:00",
+ "seconds": 38.7,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   661.0,
+   300.0
+  ],
+  [
+   438.2,
+   313.0
+  ],
+  [
+   387.1,
+   452.0
+  ],
+  [
+   375.1,
+   542.2
+  ],
+  [
+   412.4,
+   219.8
+  ],
+  [
+   703.2,
+   665.0
+  ],
+  [
+   710.9,
+   494.8
+  ],
+  [
+   906.4,
+   493.1
+  ],
+  [
+   1035.2,
+   305.0
+  ],
+  [
+   1019.4,
+   625.9
+  ],
+  [
+   644.3,
+   610.9
+  ],
+  [
+   291.1,
+   580.1
+  ],
+  [
+   404.0,
+   547.8
+  ],
+  [
+   145.9,
+   278.6
+  ],
+  [
+   159.4,
+   328.8
+  ],
+  [
+   151.4,
+   323.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  151,
+  323
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; peripheral shows dark panel left and a red-yellow item with TUTITU ENGLISH right of center.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 290,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1982,
+   "out_tok": 76
+  },
+  {
+   "observation": "Red-yellow TUTITU item at gaze; need to check nearby cards for Appu Series icon.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 661.0,
+   "fy": 300.0,
+   "in_tok": 2047,
+   "out_tok": 68
+  },
+  {
+   "observation": "Kids Pedia icon at gaze; target Appu Series has red-yellow character icon, check other cards",
+   "decision": "fixate",
+   "x": 375,
+   "y": 435,
+   "belief_present": 60,
+   "fx": 438.2,
+   "fy": 313.0,
+   "in_tok": 2091,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows ELEAN Box card; target Appu icon not matching, check card below.",
+   "decision": "fixate",
+   "x": 377,
+   "y": 545,
+   "belief_present": 60,
+   "fx": 387.1,
+   "fy": 452.0,
+   "in_tok": 2135,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows Hop card with dog and heart; not Appu icon. Other cards remain unchecked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 375.1,
+   "fy": 542.2,
+   "in_tok": 2175,
+   "out_tok": 70
+  },
+  {
+   "observation": "KidsTV 123 card at gaze; not Appu. Remaining cards to the right and lower unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 590,
+   "belief_present": 60,
+   "fx": 412.4,
+   "fy": 219.8,
+   "in_tok": 2221,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom edge; right-side cards and bottom bar unchecked, Appu icon not yet seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 703.2,
+   "fy": 665.0,
+   "in_tok": 2267,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on song card; target red-yellow Appu icon not seen yet; right cards unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 710.9,
+   "fy": 494.8,
+   "in_tok": 2315,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on TuTiTu card at right; right-side cards partly unchecked, target icon not seen yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 290,
+   "belief_present": 45,
+   "fx": 906.4,
+   "fy": 493.1,
+   "in_tok": 2359,
+   "out_tok": 77
+  },
+  {
+   "observation": "Right cards show TuTiTu Language and Toy cards; no Appu icon seen yet, bottom bar unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 1035.2,
+   "fy": 305.0,
+   "in_tok": 2407,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze on bottom-right empty area; Appu icon not seen yet; bottom bar mostly unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 1019.4,
+   "fy": 625.9,
+   "in_tok": 2459,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom bar and left panel partly unchecked; Appu icon not seen yet, gaze at bottom-center.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 644.3,
+   "fy": 610.9,
+   "in_tok": 2508,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom-left Nursery Day card; Appu-like red icon not seen yet, unchecked areas remain.",
+   "decision": "fixate",
+   "x": 395,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 291.1,
+   "fy": 580.1,
+   "in_tok": 2556,
+   "out_tok": 75
+  },
+  {
+   "observation": "Hoopla Kidz card at gaze; not Appu. Remaining unchecked: left-middle and right-side cards.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 404.0,
+   "fy": 547.8,
+   "in_tok": 2607,
+   "out_tok": 74
+  },
+  {
+   "observation": "Red-yellow Appu character icon sits just below my gaze, matching the target.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 324,
+   "belief_present": 85,
+   "fx": 145.9,
+   "fy": 278.6,
+   "in_tok": 2657,
+   "out_tok": 347
+  },
+  {
+   "observation": "Appu Series red icon with elephant character sits at left, matching target; verifying closely.",
+   "decision": "fixate",
+   "x": 152,
+   "y": 322,
+   "belief_present": 92,
+   "fx": 159.4,
+   "fy": 328.8,
+   "in_tok": 2693,
+   "out_tok": 62
+  },
+  {
+   "observation": "Appu Series red icon with elephant character matches target at left card, verified closely.",
+   "decision": "found",
+   "x": 151,
+   "y": 323,
+   "belief_present": 95,
+   "fx": 151.4,
+   "fy": 323.2,
+   "in_tok": 2731,
+   "out_tok": 57
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "a7ac1b_9_cClXIELQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:26+00:00",
+ "seconds": 7.2,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   200.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  185,
+  25
+ ],
+ "steps": [
+  {
+   "observation": "Blurred menu with items; center shows 'Run at Windows startup', no Help text visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1298,
+   "out_tok": 66
+  },
+  {
+   "observation": "Help menu item visible sharp at top near gaze; matches target label",
+   "decision": "found",
+   "x": 185,
+   "y": 25,
+   "belief_present": 90,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1353,
+   "out_tok": 58
+  }
+ ]
+}

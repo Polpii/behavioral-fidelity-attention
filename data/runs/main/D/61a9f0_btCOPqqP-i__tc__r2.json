@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "61a9f0_btCOPqqP-i",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:38:01+00:00",
+ "seconds": 15.6,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   570.0,
+   200.0
+  ],
+  [
+   760.0,
+   330.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   120.0,
+   400.0
+  ],
+  [
+   120.0,
+   500.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  48,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows rows with text like 'Wind Bikes' and 'Childrens'; no 'Opacity' label visible yet.",
+   "decision": "fixate",
+   "x": 570,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1820,
+   "out_tok": 84
+  },
+  {
+   "observation": "Sharp view shows table header and rows; no Opacity label here; check other areas.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 570.0,
+   "fy": 200.0,
+   "in_tok": 1888,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows empty white area right of table; no Opacity label nearby; check lower or upper regions.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 760.0,
+   "fy": 330.0,
+   "in_tok": 1924,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows amounts column in red circle; no Opacity label; unexplored areas remain left and bottom.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 470.0,
+   "in_tok": 1966,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows blank grey panel at bottom-left; no Opacity label visible; unexplored left areas remain.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 560.0,
+   "in_tok": 2011,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on colour picker; grey panel at left and bottom unexplored, no Opacity label seen yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 400.0,
+   "in_tok": 2060,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze now on grey panel; a faint label near left reads like 'Opacity' at left edge.",
+   "decision": "found",
+   "x": 48,
+   "y": 492,
+   "belief_present": 85,
+   "fx": 120.0,
+   "fy": 500.0,
+   "in_tok": 2105,
+   "out_tok": 64
+  }
+ ]
+}

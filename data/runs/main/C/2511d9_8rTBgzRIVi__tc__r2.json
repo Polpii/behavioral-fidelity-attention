@@ -1,0 +1,760 @@
+{
+ "agent": "C",
+ "task_id": "2511d9_8rTBgzRIVi",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:51:06+00:00",
+ "seconds": 262.6,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   470.0,
+   120.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1200.0,
+   120.0
+  ],
+  [
+   660.0,
+   120.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   400.0,
+   30.0
+  ],
+  [
+   1000.0,
+   20.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   640.0,
+   370.0
+  ],
+  [
+   200.0,
+   130.0
+  ],
+  [
+   180.0,
+   120.0
+  ],
+  [
+   100.0,
+   125.0
+  ],
+  [
+   130.0,
+   105.0
+  ],
+  [
+   90.0,
+   100.0
+  ],
+  [
+   300.0,
+   15.0
+  ],
+  [
+   560.0,
+   15.0
+  ],
+  [
+   1040.0,
+   60.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   100.0,
+   590.0
+  ],
+  [
+   180.0,
+   800.0
+  ],
+  [
+   600.0,
+   850.0
+  ],
+  [
+   1000.0,
+   830.0
+  ],
+  [
+   700.0,
+   870.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   150.0,
+   880.0
+  ],
+  [
+   150.0,
+   880.0
+  ],
+  [
+   1100.0,
+   880.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   520.0,
+   880.0
+  ],
+  [
+   390.0,
+   880.0
+  ],
+  [
+   700.0,
+   870.0
+  ],
+  [
+   200.0,
+   880.0
+  ],
+  [
+   560.0,
+   200.0
+  ],
+  [
+   470.0,
+   60.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   60.0,
+   120.0
+  ],
+  [
+   60.0,
+   120.0
+  ],
+  [
+   100.0,
+   105.0
+  ],
+  [
+   110.0,
+   100.0
+  ],
+  [
+   200.0,
+   165.0
+  ],
+  [
+   240.0,
+   100.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   1100.0,
+   300.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1140,
+  305
+ ],
+ "steps": [
+  {
+   "observation": "Blurred tram image with red vehicle and BUENA VISTA sign; no clear target text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 2446,
+   "out_tok": 67
+  },
+  {
+   "observation": "Navigation bar shows Parks menu under gaze; Disney text blurred at left of header, need to check it.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 2502,
+   "out_tok": 69
+  },
+  {
+   "observation": "Header logo at left is blurred pink text; need sharper look at Disney logo area",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 2547,
+   "out_tok": 60
+  },
+  {
+   "observation": "Header logo at left remains blurred pink; target text not yet confirmed; check the nav tabs to the right.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 2583,
+   "out_tok": 69
+  },
+  {
+   "observation": "Places to Stay tab sharp under gaze; not the target. Header tabs to the right are blurred, unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 470.0,
+   "fy": 120.0,
+   "in_tok": 2628,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Tickets & Packages tab; header logo still blurred; right-side tabs blurred and unchecked.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 2677,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on search box; header tabs and logo at left still blurred; target not yet seen.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 120.0,
+   "in_tok": 2727,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Things to Do tab, not target; top bar partly blurred, Disney logo still unclear",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 660.0,
+   "fy": 120.0,
+   "in_tok": 2766,
+   "out_tok": 68
+  },
+  {
+   "observation": "Header logo at left still blurred pink; Disney California Adventure text not confirmed; top-left region unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 2810,
+   "out_tok": 71
+  },
+  {
+   "observation": "Header logo at left still blurred pink; top bar and tram image unchecked in sharp detail.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 30,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 2857,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top bar; header logo region repeatedly blurred; target text not confirmed yet, check tram image area",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 20,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 30.0,
+   "in_tok": 2898,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on top bar; header logo and tram image still blurred; target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 20.0,
+   "in_tok": 2946,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Vacation Package options; target not seen. Top-left logo and tram area still unverified.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 370,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 240.0,
+   "in_tok": 2987,
+   "out_tok": 67
+  },
+  {
+   "observation": "Tram image sharp under gaze; no target text. Header logo at left still blurred, unverified.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 370.0,
+   "in_tok": 3030,
+   "out_tok": 65
+  },
+  {
+   "observation": "Header logo at left still blurred pink; repeatedly unresolved, needs a different spot checked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 130.0,
+   "in_tok": 3071,
+   "out_tok": 66
+  },
+  {
+   "observation": "Header logo at left remains blurred pink; repeated fixations there unresolved; check the top-left Disney logo area differently.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 125,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 120.0,
+   "in_tok": 3113,
+   "out_tok": 74
+  },
+  {
+   "observation": "Logo at top-left still blurred pink; repeated fixations unresolved; try the Disney header area below nav.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 105,
+   "belief_present": 55,
+   "fx": 100.0,
+   "fy": 125.0,
+   "in_tok": 3163,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-left logo area repeatedly blurred pink; target text still unconfirmed, try a different spot.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 100,
+   "belief_present": 60,
+   "fx": 130.0,
+   "fy": 105.0,
+   "in_tok": 3209,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-left logo area repeatedly blurred; target text still unconfirmed; try the top bar left side.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 15,
+   "belief_present": 50,
+   "fx": 90.0,
+   "fy": 100.0,
+   "in_tok": 3253,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-left logo area repeatedly blurred; top bar and tram unchecked; try the Disney logo spot in the top nav bar.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 15,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 15.0,
+   "in_tok": 3297,
+   "out_tok": 78
+  },
+  {
+   "observation": "Top-left logo area still blurred pink; target unconfirmed; try the right side of the header near Places tab.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 560.0,
+   "fy": 15.0,
+   "in_tok": 3351,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-right header and search area blurred; the Disney California Adventure label not yet seen, try the lower-left panel.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1040.0,
+   "fy": 60.0,
+   "in_tok": 3397,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower-left panel shows blurred Disneyland sign and castle; checking that area sharply.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 3444,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp Disneyland sign at left panel is not the target label; other areas unchecked, e.g. lower panel and bottom strip.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 800,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 590.0,
+   "in_tok": 3485,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current sharp view shows Buena Vista label in yellow text, not Disney California Adventure; bottom strip and lower-right unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 850,
+   "belief_present": 40,
+   "fx": 180.0,
+   "fy": 800.0,
+   "in_tok": 3539,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current gaze on bottom edge; bottom strip partly visible with red circle, unchecked elements remain",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 830,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 850.0,
+   "in_tok": 3595,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at lower-right tram plaza; bottom strip partly visible, target label still unseen",
+   "decision": "fixate",
+   "x": 700,
+   "y": 870,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 830.0,
+   "in_tok": 3640,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom strip shows blurred tiles near Extra Magic label; target label not yet seen, check bottom-left strip.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 870.0,
+   "in_tok": 3681,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom-left strip near gaze is blurred tiles; target label not seen yet, check bottom-left strip.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 880.0,
+   "in_tok": 3731,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-left strip tiles blurred; current gaze at bottom edge; target label not yet seen there.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 880.0,
+   "in_tok": 3778,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-left strip still blurred; unchecked areas remain in bottom tiles and right side of header.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 880.0,
+   "in_tok": 3823,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-right tile labelled Print Your Tickets is sharp-ish; bottom-center tiles still blurred, target unseen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 880.0,
+   "in_tok": 3868,
+   "out_tok": 80
+  },
+  {
+   "observation": "Bottom-center tiles near Extra Magic still blurred; target label unseen, check bottom-center tile at x=390.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 880,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3924,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom-center tile under red circle still blurred; checking tile at x=390 near Step Into label.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 520.0,
+   "fy": 880.0,
+   "in_tok": 3974,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom-center tile near Step Into label; still blurred, target not confirmed; unchecked tiles remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 390.0,
+   "fy": 880.0,
+   "in_tok": 4017,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom strip tiles still blurred; bottom-left tile near x=150 unverified after earlier glance; checking bottom tile at left edge.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 870.0,
+   "in_tok": 4068,
+   "out_tok": 82
+  },
+  {
+   "observation": "Bottom strip tiles still blurred; target label not visible; unchecked middle-left region near header tabs remains.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 880.0,
+   "in_tok": 4126,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; target label still unseen; middle-left area near header tabs unchecked, Disney logo blurred",
+   "decision": "fixate",
+   "x": 470,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 560.0,
+   "fy": 200.0,
+   "in_tok": 4173,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze still on Places tab area; header logo and middle-left unchecked; target not seen after many fixations.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 470.0,
+   "fy": 60.0,
+   "in_tok": 4220,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at left dark panel; Disneyland sign seen; target label not found, header logo still blurred pink.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 100.0,
+   "fy": 400.0,
+   "in_tok": 4265,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-left header logo still blurred pink; unchecked area near header tabs and logo needs sharp look.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 120.0,
+   "in_tok": 4311,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-left header logo still blurred pink; the Disney California Adventure label may be there, needs sharp look at the logo strip below nav.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 105,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 120.0,
+   "in_tok": 4355,
+   "out_tok": 78
+  },
+  {
+   "observation": "Top-left header logo remains blurred pink; many fixations unresolved, try the lower header strip just below nav.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 100,
+   "belief_present": 45,
+   "fx": 100.0,
+   "fy": 105.0,
+   "in_tok": 4409,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-left header logo still blurred pink; repeated fixations unresolved; try the lower header strip just below nav",
+   "decision": "fixate",
+   "x": 200,
+   "y": 165,
+   "belief_present": 45,
+   "fx": 110.0,
+   "fy": 100.0,
+   "in_tok": 4455,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-left header logo area repeatedly blurred pink; target still unconfirmed; try the Disney logo strip near nav.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 100,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 165.0,
+   "in_tok": 4501,
+   "out_tok": 75
+  },
+  {
+   "observation": "Top-left pink header logo still blurred; repeated fixations there unresolved, need to check other header area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 240.0,
+   "fy": 100.0,
+   "in_tok": 4552,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top-left header logo area still blurred pink after many fixations; unchecked region is the lower-left blurred panel near Disneyland sign and bottom-left tiles.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 60.0,
+   "in_tok": 4596,
+   "out_tok": 88
+  },
+  {
+   "observation": "Gaze on Vacation area; Disney California Adventure label not seen; mid-right and lower-left panel unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 4660,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sharp Disney California Adventure sign under red circle at top-right of tram image.",
+   "decision": "found",
+   "x": 1140,
+   "y": 305,
+   "belief_present": 92,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 4711,
+   "out_tok": 242
+  }
+ ]
+}

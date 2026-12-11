@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "2511d9_8rTBgzRIVi__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "104fea",
+  "patience": 12,
+  "speed": -0.212,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   677.0,
+   430.0
+  ],
+  [
+   679.0,
+   400.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   700.0,
+   380.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:22+00:00",
+ "seconds": 14.3,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   679.1,
+   433.0
+  ],
+  [
+   680.4,
+   402.3
+  ],
+  [
+   687.0,
+   325.9
+  ],
+  [
+   696.5,
+   381.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  680,
+  400
+ ],
+ "steps": [
+  {
+   "observation": "Red tram-like object in center, blurred; looks like the target tram near center.",
+   "decision": "fixate",
+   "x": 677,
+   "y": 430,
+   "belief_present": 70,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 3296,
+   "out_tok": 58
+  },
+  {
+   "observation": "Red tram with white roof in center; likely the target, need closer look at sign.",
+   "decision": "fixate",
+   "x": 679,
+   "y": 400,
+   "belief_present": 85,
+   "fx": 679.1,
+   "fy": 433.0,
+   "in_tok": 3343,
+   "out_tok": 58
+  },
+  {
+   "observation": "Red tram with white roof and Buena Vista St sign visible at center; sign partly visible in fixation.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 85,
+   "fx": 680.4,
+   "fy": 402.3,
+   "in_tok": 3377,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sign partly visible showing BUENA VISTA text; tram roof and sign near center, still blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 380,
+   "belief_present": 85,
+   "fx": 687.0,
+   "fy": 325.9,
+   "in_tok": 3421,
+   "out_tok": 73
+  },
+  {
+   "observation": "Tram with Buena Vista St sign is visible in the center; the target matches it closely.",
+   "decision": "found",
+   "x": 680,
+   "y": 400,
+   "belief_present": 95,
+   "fx": 696.5,
+   "fy": 381.4,
+   "in_tok": 3465,
+   "out_tok": 60
+  }
+ ]
+}

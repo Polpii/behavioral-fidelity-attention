@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "55d636",
+  "patience": 18,
+  "speed": 0.49,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   260.0
+  ],
+  [
+   1100.0,
+   260.0
+  ],
+  [
+   575.0,
+   255.0
+  ],
+  [
+   870.0,
+   265.0
+  ],
+  [
+   240.0,
+   265.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:32:36+00:00",
+ "seconds": 16.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   411.3,
+   196.2
+  ],
+  [
+   1086.4,
+   227.4
+  ],
+  [
+   594.6,
+   192.2
+  ],
+  [
+   880.3,
+   295.2
+  ],
+  [
+   256.1,
+   275.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  256,
+  265
+ ],
+ "steps": [
+  {
+   "observation": "Center shows white space and a dark photo; no readable blue element nearby yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2649,
+   "out_tok": 59
+  },
+  {
+   "observation": "Top-left shows blurred teal and orange blocks with partial text; target not readable yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 411.3,
+   "fy": 196.2,
+   "in_tok": 2697,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows tan button with WOMEN text; not the target. Need to check other buttons.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 255,
+   "belief_present": 45,
+   "fx": 1086.4,
+   "fy": 227.4,
+   "in_tok": 2737,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows orange button with blurred text; target label not readable yet, check teal button right.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 265,
+   "belief_present": 55,
+   "fx": 594.6,
+   "fy": 192.2,
+   "in_tok": 2778,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on PARENTHOOD teal button; text is readable and not the target. Left teal button partly unread.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 265,
+   "belief_present": 60,
+   "fx": 880.3,
+   "fy": 295.2,
+   "in_tok": 2818,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on the Coronavirus button; text reads ORONAVIRUS 2021, matching target label on teal background.",
+   "decision": "found",
+   "x": 256,
+   "y": 265,
+   "belief_present": 95,
+   "fx": 256.1,
+   "fy": 275.7,
+   "in_tok": 2864,
+   "out_tok": 71
+  }
+ ]
+}

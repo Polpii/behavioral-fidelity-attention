@@ -1,0 +1,685 @@
+{
+ "agent": "C",
+ "task_id": "5e2ff9_TSPKrhBSV7",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:55:05+00:00",
+ "seconds": 74.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   660.0
+  ],
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   480.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   330.0,
+   280.0
+  ],
+  [
+   330.0,
+   120.0
+  ],
+  [
+   80.0,
+   300.0
+  ],
+  [
+   80.0,
+   520.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   360.0,
+   200.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   60.0,
+   130.0
+  ],
+  [
+   200.0,
+   440.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   370.0,
+   560.0
+  ],
+  [
+   360.0,
+   330.0
+  ],
+  [
+   340.0,
+   200.0
+  ],
+  [
+   370.0,
+   90.0
+  ],
+  [
+   370.0,
+   40.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   120.0,
+   250.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   340.0,
+   620.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   60.0,
+   230.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   100.0,
+   300.0
+  ],
+  [
+   300.0,
+   380.0
+  ],
+  [
+   360.0,
+   280.0
+  ],
+  [
+   330.0,
+   420.0
+  ],
+  [
+   150.0,
+   470.0
+  ],
+  [
+   80.0,
+   400.0
+  ],
+  [
+   240.0,
+   520.0
+  ],
+  [
+   260.0,
+   600.0
+  ],
+  [
+   260.0,
+   300.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   120.0,
+   165.0
+  ],
+  [
+   60.0,
+   90.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  60,
+  90
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; a blue-tinted bar at bottom, faint text near top-left, nothing green seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 660,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1219,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred page; bottom bar with blue tint, no green seen yet; top area has text-like shapes.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 660.0,
+   "in_tok": 1279,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred top form fields; no green visible near gaze; unexplored middle-lower area remains.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 480,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 120.0,
+   "in_tok": 1323,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred middle area, no green visible; unexplored lower-middle and right regions remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 480.0,
+   "in_tok": 1364,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred page with no green visible near gaze; upper-right and mid-right areas unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 560.0,
+   "in_tok": 1403,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred page; no green visible near gaze; upper-right area still unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 280.0,
+   "in_tok": 1444,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred page; no green visible near current gaze; upper-left and left-middle unexplored.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 120.0,
+   "in_tok": 1480,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows Age field and blurred page; no green seen yet; left-lower area unexplored.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 80.0,
+   "fy": 300.0,
+   "in_tok": 1520,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze at lower-left; blurred area, no green seen; left-lower region checked, remaining unexplored areas near lower-right and mid-left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 80.0,
+   "fy": 520.0,
+   "in_tok": 1561,
+   "out_tok": 83
+  },
+  {
+   "observation": "Nine fixations, no green sign-up element seen; right-middle and upper-left remain unexplored.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 420.0,
+   "in_tok": 1620,
+   "out_tok": 67
+  },
+  {
+   "observation": "Ten fixations, no green sign-up element seen; upper-left and right-middle remain unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 360.0,
+   "fy": 200.0,
+   "in_tok": 1663,
+   "out_tok": 67
+  },
+  {
+   "observation": "Eleven fixations, no green sign-up element seen; upper-left area unexplored, checking near top-left",
+   "decision": "fixate",
+   "x": 60,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 100.0,
+   "fy": 400.0,
+   "in_tok": 1706,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view shows only form labels; no green sign-up element near gaze; many areas unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 130.0,
+   "in_tok": 1750,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred page; no green sign-up element near gaze; upper-middle area near title unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 440.0,
+   "in_tok": 1790,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred page; no green sign-up element visible; title area near top unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 1831,
+   "out_tok": 59
+  },
+  {
+   "observation": "Top title bar area near gaze; no green sign-up seen; bottom and sides mostly checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1866,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at center-right; all sampled regions blurred, no green sign-up button seen yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1908,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at lower-left; blurred page, bottom bar blue-tinted, no green sign-up seen after many fixations.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 600.0,
+   "in_tok": 1949,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at right side; blurred area, no green sign-up button seen; unexplored regions remain on right-middle and upper-right.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 370.0,
+   "fy": 560.0,
+   "in_tok": 2000,
+   "out_tok": 76
+  },
+  {
+   "observation": "Right-middle area near gaze is blurred; no green sign-up button seen yet, upper-right unexplored.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 360.0,
+   "fy": 330.0,
+   "in_tok": 2052,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at right-middle; blurred page, no green sign-up button seen after twenty fixations; upper-right unexplored.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 340.0,
+   "fy": 200.0,
+   "in_tok": 2098,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at upper-right; red circle shows only plus sign and blurred area, no green sign-up seen.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 370.0,
+   "fy": 90.0,
+   "in_tok": 2149,
+   "out_tok": 69
+  },
+  {
+   "observation": "Upper-right checked; plus sign visible, no green sign-up seen; remaining unexplored areas are sparse",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 370.0,
+   "fy": 40.0,
+   "in_tok": 2194,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many fixations checked; no green sign-up element seen; remaining unexplored mid-left area near Age field.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 2241,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many fixations done; no green sign-up button seen; mid-left and lower-right remain partly unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 120.0,
+   "fy": 250.0,
+   "in_tok": 2286,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower-right region; blurred, no green sign-up button seen yet; mostly checked.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 520.0,
+   "in_tok": 2331,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at lower-right; blurred area, bottom bar blue-tinted, no green sign-up button seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 340.0,
+   "fy": 620.0,
+   "in_tok": 2374,
+   "out_tok": 78
+  },
+  {
+   "observation": "Many fixations done; no green sign-up button seen; remaining unchecked area is the mid-left Age field region.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 2423,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Age field region; still blurred, no green sign-up button seen after many fixations.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 230.0,
+   "in_tok": 2469,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many fixations done; no green sign-up button seen; mid-left and lower areas largely checked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 560.0,
+   "in_tok": 2509,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many fixations done; no green sign-up button seen; unexplored areas remain at mid-right and center.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 300.0,
+   "in_tok": 2550,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many fixations done; no green sign-up button seen; center area around gaze blurred, unexplored mid-right remains.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 380.0,
+   "in_tok": 2593,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many fixations done; no green sign-up button seen; mid-right and center remain unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 360.0,
+   "fy": 280.0,
+   "in_tok": 2641,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many fixations done; no green sign-up button seen; center-left and bottom-center areas still unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 330.0,
+   "fy": 420.0,
+   "in_tok": 2681,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many fixations done; no green sign-up button seen; unchecked areas remain near center-left and bottom.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 150.0,
+   "fy": 470.0,
+   "in_tok": 2725,
+   "out_tok": 73
+  },
+  {
+   "observation": "Many fixations done; no green sign-up button seen; center-left and bottom-center still unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 80.0,
+   "fy": 400.0,
+   "in_tok": 2769,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at center; blurred area, no green sign-up button seen; bottom-center unchecked.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 240.0,
+   "fy": 520.0,
+   "in_tok": 2811,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at center-bottom; blurred area, no green sign-up button seen; bottom-center region unchecked.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 260.0,
+   "fy": 600.0,
+   "in_tok": 2853,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many fixations done; no green sign-up button seen; bottom-center region near 260,600 checked, remaining unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 260.0,
+   "fy": 300.0,
+   "in_tok": 2900,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blurred page; bottom bar blue-tinted; no green sign-up seen near current gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 2950,
+   "out_tok": 354
+  },
+  {
+   "observation": "Forty fixations, no green sign-up element seen; most areas checked, bottom bar blue-tinted.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 660.0,
+   "in_tok": 2992,
+   "out_tok": 69
+  },
+  {
+   "observation": "Still no green sign-up button; upper-left gap between title and location remains unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 165,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 300.0,
+   "in_tok": 3037,
+   "out_tok": 234
+  },
+  {
+   "observation": "Gaze at custom location area; blurred, no green sign-up seen. Upper-left gap between title and location near y=90 still unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 90,
+   "belief_present": 30,
+   "fx": 120.0,
+   "fy": 165.0,
+   "in_tok": 3074,
+   "out_tok": 84
+  },
+  {
+   "observation": "Gaze at top-left; only location header and Custom Location visible, no green sign-up seen; many areas checked.",
+   "decision": "absent",
+   "x": 60,
+   "y": 90,
+   "belief_present": 8,
+   "fx": 60.0,
+   "fy": 90.0,
+   "in_tok": 3129,
+   "out_tok": 69
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "da1d78_Cv6B91YBni",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:41:15+00:00",
+ "seconds": 6.7,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   330.0,
+   470.0
+  ],
+  [
+   330.0,
+   492.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  330,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Central character sharp; no Continue button visible here, periphery shows blurred shapes",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1410,
+   "out_tok": 61
+  },
+  {
+   "observation": "Continue button visible just below email field, greyish bar at center; looks like target",
+   "decision": "fixate",
+   "x": 330,
+   "y": 492,
+   "belief_present": 70,
+   "fx": 330.0,
+   "fy": 470.0,
+   "in_tok": 1460,
+   "out_tok": 57
+  },
+  {
+   "observation": "Continue button is under the email field, gaze already on it; confirming label",
+   "decision": "found",
+   "x": 330,
+   "y": 492,
+   "belief_present": 95,
+   "fx": 330.0,
+   "fy": 492.0,
+   "in_tok": 1493,
+   "out_tok": 53
+  }
+ ]
+}

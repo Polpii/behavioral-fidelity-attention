@@ -1,0 +1,209 @@
+{
+ "agent": "D",
+ "task_id": "b66ff3_7fPZHPr-gk",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:02:11+00:00",
+ "seconds": 35.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   280.0
+  ],
+  [
+   470.0,
+   270.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   680.0,
+   580.0
+  ],
+  [
+   1000.0,
+   580.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   700.0,
+   180.0
+  ],
+  [
+   400.0,
+   60.0
+  ],
+  [
+   1000.0,
+   230.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1000.0,
+   58.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  58
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred text panel; no clear TUTORIALS button visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2262,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred UI with buttons at top row; target is a blue TUTORIALS button, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 270,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 280.0,
+   "in_tok": 2313,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on LibreOffice thumbnail; no TUTORIALS button visible in periphery yet",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 470.0,
+   "fy": 270.0,
+   "in_tok": 2360,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on right text panel; bottom-right has blurred buttons, no clear TUTORIALS yet.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 580,
+   "belief_present": 55,
+   "fx": 700.0,
+   "fy": 520.0,
+   "in_tok": 2404,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on bottom menu list; blurred labels, no clear TUTORIALS button yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 680.0,
+   "fy": 580.0,
+   "in_tok": 2450,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right menu list visible; blurred labels, no TUTORIALS button seen yet near gaze.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 580.0,
+   "in_tok": 2492,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on category header; right column blurred, no TUTORIALS button seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 180,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2535,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at top header area; blurred blue bars, no TUTORIALS button clearly visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 700.0,
+   "fy": 180.0,
+   "in_tok": 2573,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at top-left logo area; blurred periphery, no TUTORIALS button seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 230,
+   "belief_present": 50,
+   "fx": 400.0,
+   "fy": 60.0,
+   "in_tok": 2617,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right menu buttons blurred; top buttons show NEWEST DOWNLOADS, MOST POPULAR; no TUTORIALS seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 230.0,
+   "in_tok": 2661,
+   "out_tok": 87
+  },
+  {
+   "observation": "Top right button stack; TUTORIALS likely the topmost button at y~58, just above SCRIPTS.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 58,
+   "belief_present": 70,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 2724,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze now on top buttons; TUTORIALS button text partially visible under red circle at y~58.",
+   "decision": "found",
+   "x": 1000,
+   "y": 58,
+   "belief_present": 95,
+   "fx": 1000.0,
+   "fy": 58.0,
+   "in_tok": 2771,
+   "out_tok": 66
+  }
+ ]
+}

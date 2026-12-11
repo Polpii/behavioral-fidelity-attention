@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "69ba30_R8m1TRzISh",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:35:48+00:00",
+ "seconds": 13.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   240.0
+  ],
+  [
+   180.0,
+   215.0
+  ],
+  [
+   130.0,
+   185.0
+  ],
+  [
+   100.0,
+   92.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  92
+ ],
+ "steps": [
+  {
+   "observation": "Keypad with digits blurred; target is a text field 'Enter Pin Code', likely the dark top box area, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1229,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on pin field box at top; text inside is blank, placeholder not clearly visible yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 215,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 240.0,
+   "in_tok": 1297,
+   "out_tok": 66
+  },
+  {
+   "observation": "Pin field box at top center; placeholder text still unclear, gaze near it",
+   "decision": "fixate",
+   "x": 130,
+   "y": 185,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 215.0,
+   "in_tok": 1339,
+   "out_tok": 58
+  },
+  {
+   "observation": "Faint 'Enter Pin Code' heading visible near top left, around y=92; needs a closer look.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 92,
+   "belief_present": 75,
+   "fx": 130.0,
+   "fy": 185.0,
+   "in_tok": 1373,
+   "out_tok": 163
+  },
+  {
+   "observation": "Gaze now on 'Enter Pin Code' heading at top left; text appears to match target.",
+   "decision": "found",
+   "x": 100,
+   "y": 92,
+   "belief_present": 95,
+   "fx": 100.0,
+   "fy": 92.0,
+   "in_tok": 1417,
+   "out_tok": 62
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "aa5b0c",
+  "patience": 34,
+  "speed": 0.148,
+  "hasty": 0.044,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1220.0,
+   560.0
+  ],
+  [
+   1200.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:46+00:00",
+ "seconds": 10.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   360.5,
+   252.2
+  ],
+  [
+   1301.2,
+   453.9
+  ],
+  [
+   1190.7,
+   656.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1190,
+  655
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze shows dark area between white-outlined panels; no readable text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2638,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows Welcome text near top-left; no 'The Vault' readable yet, panels are blurred.",
+   "decision": "fixate",
+   "x": 1220,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 360.5,
+   "fy": 252.2,
+   "in_tok": 2687,
+   "out_tok": 77
+  },
+  {
+   "observation": "Right panel shows a movie-poster style image; label text not readable yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 1301.2,
+   "fy": 453.9,
+   "in_tok": 2735,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on poster reads THE VAULT text clearly in red circle.",
+   "decision": "found",
+   "x": 1190,
+   "y": 655,
+   "belief_present": 97,
+   "fx": 1190.7,
+   "fy": 656.0,
+   "in_tok": 2769,
+   "out_tok": 57
+  }
+ ]
+}

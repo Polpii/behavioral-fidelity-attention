@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "174696_LqCmmj2ckb__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d91aa3",
+  "patience": 31,
+  "speed": -0.106,
+  "hasty": 0.074,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   180.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   200.0,
+   445.0
+  ],
+  [
+   200.0,
+   110.0
+  ],
+  [
+   208.0,
+   46.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:43+00:00",
+ "seconds": 11.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   210.8,
+   176.3
+  ],
+  [
+   185.0,
+   300.5
+  ],
+  [
+   187.7,
+   467.9
+  ],
+  [
+   208.8,
+   86.2
+  ],
+  [
+   205.4,
+   46.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  46
+ ],
+ "steps": [
+  {
+   "observation": "Central text region visible but unreadable; no clear target label yet; grey background areas around.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1336,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze region shows privacy-related text fragments but no readable Disclaimer of Privacy label yet; check lower text block.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 210.8,
+   "fy": 176.3,
+   "in_tok": 1386,
+   "out_tok": 80
+  },
+  {
+   "observation": "Central text block still unreadable; lower area near y=440 shows faint text, unexplored upper header too.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 445,
+   "belief_present": 50,
+   "fx": 185.0,
+   "fy": 300.5,
+   "in_tok": 1437,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows lower text block, still unreadable; no disclaimer heading visible yet; check the top header area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 110,
+   "belief_present": 55,
+   "fx": 187.7,
+   "fy": 467.9,
+   "in_tok": 1480,
+   "out_tok": 71
+  },
+  {
+   "observation": "Header at top shows orange banner with partially readable title; likely the target label near top center.",
+   "decision": "fixate",
+   "x": 208,
+   "y": 46,
+   "belief_present": 70,
+   "fx": 208.8,
+   "fy": 86.2,
+   "in_tok": 1527,
+   "out_tok": 60
+  },
+  {
+   "observation": "Header banner at gaze reads Disclaimer of Privacy, matching the target label.",
+   "decision": "found",
+   "x": 205,
+   "y": 46,
+   "belief_present": 92,
+   "fx": 205.4,
+   "fy": 46.7,
+   "in_tok": 1563,
+   "out_tok": 238
+  }
+ ]
+}

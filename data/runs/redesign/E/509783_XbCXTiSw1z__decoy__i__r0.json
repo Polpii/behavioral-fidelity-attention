@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "509783_XbCXTiSw1z__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b5af1",
+  "patience": 29,
+  "speed": 0.432,
+  "hasty": 0.191,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   255.0,
+   375.0
+  ],
+  [
+   261.0,
+   374.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:19+00:00",
+ "seconds": 4.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   261.2,
+   374.6
+  ],
+  [
+   261.0,
+   374.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  261,
+  374
+ ],
+ "steps": [
+  {
+   "observation": "Central window pair shows cartoon birthday cards; right card reads Happy Birthday with blue border, possibly target",
+   "decision": "fixate",
+   "x": 255,
+   "y": 375,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1355,
+   "out_tok": 76
+  },
+  {
+   "observation": "Right card in central window shows Happy Birthday with blue border, matching target style",
+   "decision": "fixate",
+   "x": 261,
+   "y": 374,
+   "belief_present": 70,
+   "fx": 261.2,
+   "fy": 374.6,
+   "in_tok": 1415,
+   "out_tok": 58
+  },
+  {
+   "observation": "Right card in central window shows Happy Birthday with blue border, matching target style",
+   "decision": "found",
+   "x": 261,
+   "y": 374,
+   "belief_present": 90,
+   "fx": 261.0,
+   "fy": 374.1,
+   "in_tok": 1449,
+   "out_tok": 56
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "56f999",
+  "patience": 16,
+  "speed": -0.318,
+  "hasty": 0.496,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   720.0,
+   280.0
+  ],
+  [
+   1200.0,
+   260.0
+  ],
+  [
+   1000.0,
+   290.0
+  ],
+  [
+   640.0,
+   265.0
+  ],
+  [
+   300.0,
+   280.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:24:25+00:00",
+ "seconds": 19.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   693.8,
+   293.3
+  ],
+  [
+   1205.5,
+   284.4
+  ],
+  [
+   990.3,
+   320.5
+  ],
+  [
+   640.5,
+   290.5
+  ],
+  [
+   307.0,
+   276.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  306,
+  276
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; centre shows a dark image block below gaze; no readable text nearby yet.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 280,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2653,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on orange button in top nav; text unreadable. Nav bar spans width; target not yet seen.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 693.8,
+   "fy": 293.3,
+   "in_tok": 2706,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on Women's Wellness button; text reads Women's Wellness, not Coronavirus 2021.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 290,
+   "belief_present": 55,
+   "fx": 1205.5,
+   "fy": 284.4,
+   "in_tok": 2752,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on teal Food button in top nav; text blurred, not target yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 265,
+   "belief_present": 60,
+   "fx": 990.3,
+   "fy": 320.5,
+   "in_tok": 2799,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on orange nav button reading partly 'NUTRITION'; no Coronavirus text visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 640.5,
+   "fy": 290.5,
+   "in_tok": 2834,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on the leftmost nav button, text reads CORONAVIRUS 2021 clearly.",
+   "decision": "found",
+   "x": 306,
+   "y": 276,
+   "belief_present": 97,
+   "fx": 307.0,
+   "fy": 276.1,
+   "in_tok": 2881,
+   "out_tok": 66
+  }
+ ]
+}

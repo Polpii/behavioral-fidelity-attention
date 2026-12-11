@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "2511d9_8rTBgzRIVi",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   677.0,
+   300.0
+  ],
+  [
+   677.0,
+   450.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:01:10+00:00",
+ "seconds": 11.4,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   678.3,
+   286.5
+  ],
+  [
+   666.3,
+   425.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  677,
+  400
+ ],
+ "steps": [
+  {
+   "observation": "Red tram with Buena Vista St sign visible at gaze center, appears to be the target.",
+   "decision": "fixate",
+   "x": 677,
+   "y": 300,
+   "belief_present": 85,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 3291,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows a building facade and sign; the red tram sits just below, previously noted.",
+   "decision": "fixate",
+   "x": 677,
+   "y": 450,
+   "belief_present": 85,
+   "fx": 678.3,
+   "fy": 286.5,
+   "in_tok": 3343,
+   "out_tok": 68
+  },
+  {
+   "observation": "Red tram with Buena Vista St sign is at gaze center, matching target.",
+   "decision": "found",
+   "x": 677,
+   "y": 400,
+   "belief_present": 95,
+   "fx": 666.3,
+   "fy": 425.4,
+   "in_tok": 3382,
+   "out_tok": 57
+  }
+ ]
+}

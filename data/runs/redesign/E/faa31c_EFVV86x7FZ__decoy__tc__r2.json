@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c20c91",
+  "patience": 22,
+  "speed": -0.289,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   900.0,
+   150.0
+  ],
+  [
+   975.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:36:31+00:00",
+ "seconds": 6.2,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   907.0,
+   202.8
+  ],
+  [
+   972.3,
+   173.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  972,
+  175
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows dielectric diagram; no readable pink-background element labelled 5 yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1954,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze near permittivity label; a white field with '1.5' visible nearby, possibly a value box with 5 nearby.",
+   "decision": "fixate",
+   "x": 975,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 907.0,
+   "fy": 202.8,
+   "in_tok": 2007,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on input box showing '5' with cursor; the field appears to contain 5 on white background.",
+   "decision": "found",
+   "x": 972,
+   "y": 175,
+   "belief_present": 85,
+   "fx": 972.3,
+   "fy": 173.5,
+   "in_tok": 2057,
+   "out_tok": 63
+  }
+ ]
+}

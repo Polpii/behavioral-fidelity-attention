@@ -1,0 +1,431 @@
+{
+ "agent": "E",
+ "task_id": "72cfd2_AX5CV1bwsW",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a021c0",
+  "patience": 17,
+  "speed": -0.026,
+  "hasty": 0.065,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   640.0,
+   290.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   375.0,
+   200.0
+  ],
+  [
+   375.0,
+   430.0
+  ],
+  [
+   375.0,
+   540.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   660.0,
+   300.0
+  ],
+  [
+   900.0,
+   300.0
+  ],
+  [
+   1040.0,
+   230.0
+  ],
+  [
+   1100.0,
+   450.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1040.0,
+   630.0
+  ],
+  [
+   1160.0,
+   300.0
+  ],
+  [
+   1150.0,
+   500.0
+  ],
+  [
+   700.0,
+   620.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   120.0,
+   600.0
+  ],
+  [
+   180.0,
+   540.0
+  ],
+  [
+   120.0,
+   430.0
+  ],
+  [
+   150.0,
+   305.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:09:58+00:00",
+ "seconds": 45.0,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   640.8,
+   298.0
+  ],
+  [
+   375.5,
+   315.5
+  ],
+  [
+   385.2,
+   214.3
+  ],
+  [
+   370.5,
+   423.6
+  ],
+  [
+   384.9,
+   558.2
+  ],
+  [
+   642.5,
+   397.3
+  ],
+  [
+   667.5,
+   282.8
+  ],
+  [
+   907.8,
+   328.3
+  ],
+  [
+   1036.8,
+   240.2
+  ],
+  [
+   1113.4,
+   454.1
+  ],
+  [
+   1002.1,
+   595.6
+  ],
+  [
+   1038.7,
+   624.1
+  ],
+  [
+   1184.0,
+   324.3
+  ],
+  [
+   1117.5,
+   469.2
+  ],
+  [
+   791.5,
+   665.0
+  ],
+  [
+   270.2,
+   665.0
+  ],
+  [
+   99.0,
+   599.7
+  ],
+  [
+   177.4,
+   542.5
+  ],
+  [
+   122.6,
+   409.4
+  ],
+  [
+   140.0,
+   305.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  151,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; peripheral shows partial red-yellow icon near right edge, possibly target thumbnail.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 290,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1982,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red-yellow icon with label 'TuTiTu Lang' at gaze; target Appu Series thumbnail may be elsewhere, check left panel",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 640.8,
+   "fy": 298.0,
+   "in_tok": 2042,
+   "out_tok": 84
+  },
+  {
+   "observation": "Current gaze shows Kidspedia thumbnail; target Appu red-yellow icon not yet matched here.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 375.5,
+   "fy": 315.5,
+   "in_tok": 2102,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Kids TV 123 thumbnail; no Appu icon here. Lower panel item is blank white-green.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 385.2,
+   "fy": 214.3,
+   "in_tok": 2149,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows Fleet Box thumbnail; no Appu red-yellow icon here. Lower item partly visible, unclear.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 370.5,
+   "fy": 423.6,
+   "in_tok": 2201,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze on Hoopla Kidz thumbnail; no Appu icon seen yet, lower items unclear.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 384.9,
+   "fy": 558.2,
+   "in_tok": 2256,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on music-note tile; red-yellow Appu-like icons not yet seen clearly; check top-right thumbnails.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 642.5,
+   "fy": 397.3,
+   "in_tok": 2305,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at right thumbnail area; red-yellow icons seen but not Appu; check top-right tiles",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 667.5,
+   "fy": 282.8,
+   "in_tok": 2357,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right tile shows TuTiTu Spanish flag thumbnail; target Appu icon not confirmed yet, check other tiles.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 907.8,
+   "fy": 328.3,
+   "in_tok": 2402,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze on TuTiTu tile; Appu icon not confirmed. Unchecked areas remain on far right and lower-right tiles.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 450,
+   "belief_present": 55,
+   "fx": 1036.8,
+   "fy": 240.2,
+   "in_tok": 2457,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current gaze on candy-stick tile; no Appu icon seen; lower-right tile partly checked, left panel checked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1113.4,
+   "fy": 454.1,
+   "in_tok": 2515,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom-right tile checked partly; lower-left and far-right edge areas remain unchecked.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 630,
+   "belief_present": 35,
+   "fx": 1002.1,
+   "fy": 595.6,
+   "in_tok": 2566,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-right tile checked; far-right edge and lower-left areas remain unchecked, no Appu icon yet.",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1038.7,
+   "fy": 624.1,
+   "in_tok": 2609,
+   "out_tok": 74
+  },
+  {
+   "observation": "Far-right edge tile partly cut off; unchecked, possibly holds Appu thumbnail; gaze near it.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1184.0,
+   "fy": 324.3,
+   "in_tok": 2659,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on candy tile; far-right edge and lower-left still unchecked, Appu icon not seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 1117.5,
+   "fy": 469.2,
+   "in_tok": 2709,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom edge; many tiles checked, lower-left area unchecked, no Appu icon seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 791.5,
+   "fy": 665.0,
+   "in_tok": 2755,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom edge explored; lower-left area and left panel lower items still unchecked near bottom",
+   "decision": "fixate",
+   "x": 120,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 270.2,
+   "fy": 665.0,
+   "in_tok": 2804,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on Dora thumbnail; lower-left panel area unchecked, target red Appu icon not seen yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 99.0,
+   "fy": 599.7,
+   "in_tok": 2844,
+   "out_tok": 74
+  },
+  {
+   "observation": "Lower-left panel item at left edge is blurred white-red; Appu icon not confirmed yet, check it.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 177.4,
+   "fy": 542.5,
+   "in_tok": 2894,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on left panel train thumbnail; the red-yellow Appu-like icon at upper-left panel unchecked closely.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 305,
+   "belief_present": 35,
+   "fx": 122.6,
+   "fy": 409.4,
+   "in_tok": 2940,
+   "out_tok": 77
+  },
+  {
+   "observation": "Red-yellow Appu character thumbnail inside the red circle matches the target.",
+   "decision": "found",
+   "x": 151,
+   "y": 324,
+   "belief_present": 95,
+   "fx": 140.0,
+   "fy": 305.4,
+   "in_tok": 2993,
+   "out_tok": 236
+  }
+ ]
+}

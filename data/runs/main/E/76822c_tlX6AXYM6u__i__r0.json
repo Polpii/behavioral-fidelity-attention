@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   120.0
+  ],
+  [
+   240.0,
+   340.0
+  ],
+  [
+   262.0,
+   325.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:11:01+00:00",
+ "seconds": 8.2,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   229.4,
+   146.6
+  ],
+  [
+   262.2,
+   367.8
+  ],
+  [
+   262.8,
+   326.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  262,
+  325
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at centre shows horizontal grey lines; no text readable; periphery blurred with blue band top and right.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1593,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows Dark Theme and Daily Notification toggles; target text not seen yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 340,
+   "belief_present": 45,
+   "fx": 229.4,
+   "fy": 146.6,
+   "in_tok": 1653,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Work Interval field with 25 minutes, matching target text.",
+   "decision": "fixate",
+   "x": 262,
+   "y": 325,
+   "belief_present": 85,
+   "fx": 262.2,
+   "fy": 367.8,
+   "in_tok": 1693,
+   "out_tok": 58
+  },
+  {
+   "observation": "Work Interval field shows 25 minutes, matching target text under current gaze.",
+   "decision": "found",
+   "x": 262,
+   "y": 325,
+   "belief_present": 95,
+   "fx": 262.8,
+   "fy": 326.4,
+   "in_tok": 1727,
+   "out_tok": 57
+  }
+ ]
+}

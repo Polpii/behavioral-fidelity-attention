@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de1b9f",
+  "patience": 37,
+  "speed": 0.484,
+  "hasty": 0.492,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   60.0
+  ],
+  [
+   190.0,
+   50.0
+  ],
+  [
+   80.0,
+   52.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:12+00:00",
+ "seconds": 6.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   217.7,
+   25.5
+  ],
+  [
+   190.8,
+   51.8
+  ],
+  [
+   81.3,
+   50.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  28,
+  51
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; yellow header band at top, brown texture at bottom.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1373,
+   "out_tok": 58
+  },
+  {
+   "observation": "Yellow header band at top with partial text 'ight searches' near gaze; likely the target header.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 217.7,
+   "fy": 25.5,
+   "in_tok": 1420,
+   "out_tok": 64
+  },
+  {
+   "observation": "Yellow header with 'flight searches' text visible near gaze; target text likely here, but left part is blurred.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 52,
+   "belief_present": 70,
+   "fx": 190.8,
+   "fy": 51.8,
+   "in_tok": 1460,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows hamburger menu icon and 'Recent flight searches' header; matches target exactly.",
+   "decision": "found",
+   "x": 28,
+   "y": 51,
+   "belief_present": 95,
+   "fx": 81.3,
+   "fy": 50.3,
+   "in_tok": 1505,
+   "out_tok": 67
+  }
+ ]
+}

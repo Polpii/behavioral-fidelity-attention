@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "ce9bfe_ycbvDIgE06__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "953b55",
+  "patience": 34,
+  "speed": 0.03,
+  "hasty": 0.53,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   760.0,
+   530.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:04:42+00:00",
+ "seconds": 4.8,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   766.2,
+   514.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  754,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Center shows text fragments; sharp region reads 'The latest, build your own have reviews'; no Find a Pro yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 530,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2551,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on orange-boxed button reading 'Find a Pro', matches target label.",
+   "decision": "found",
+   "x": 754,
+   "y": 530,
+   "belief_present": 95,
+   "fx": 766.2,
+   "fy": 514.1,
+   "in_tok": 2614,
+   "out_tok": 60
+  }
+ ]
+}

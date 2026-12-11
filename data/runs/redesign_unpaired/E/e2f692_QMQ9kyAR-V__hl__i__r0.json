@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "e2f692_QMQ9kyAR-V__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "80e5dd",
+  "patience": 27,
+  "speed": 0.108,
+  "hasty": 0.36,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   400.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   1100.0,
+   380.0
+  ],
+  [
+   1000.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:49:21+00:00",
+ "seconds": 12.8,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   120.1,
+   406.4
+  ],
+  [
+   721.5,
+   229.1
+  ],
+  [
+   1057.0,
+   370.8
+  ],
+  [
+   1010.0,
+   653.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1010,
+  653
+ ],
+ "steps": [
+  {
+   "observation": "Blurred centre shows blue text block in white panel; target is a bridge photo with Countryside label, likely an image elsewhere.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2647,
+   "out_tok": 76
+  },
+  {
+   "observation": "Left sidebar shows Tourism logo and SELF CATERING/HOTELS links; no bridge photo visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 120.1,
+   "fy": 406.4,
+   "in_tok": 2712,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current fixation shows a boat harbour photo under South East Cornwall banner; not a bridge. Right side has green/brown blurred areas possibly photos.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 721.5,
+   "fy": 229.1,
+   "in_tok": 2763,
+   "out_tok": 86
+  },
+  {
+   "observation": "Current fixation shows a coastal rocky photo with people; not a bridge. Lower regions still unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 1057.0,
+   "fy": 370.8,
+   "in_tok": 2825,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows a bridge photo with arch and river in right column; matches target bridge scene.",
+   "decision": "found",
+   "x": 1010,
+   "y": 653,
+   "belief_present": 90,
+   "fx": 1010.0,
+   "fy": 653.5,
+   "in_tok": 2872,
+   "out_tok": 64
+  }
+ ]
+}

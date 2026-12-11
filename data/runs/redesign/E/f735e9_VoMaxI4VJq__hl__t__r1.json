@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   80.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:12+00:00",
+ "seconds": 3.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.1,
+   75.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows bands of brown, grey and black; no readable text yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 80,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 61
+  },
+  {
+   "observation": "Red circle shows CSN logo at top; the target label CSN is visible here.",
+   "decision": "found",
+   "x": 206,
+   "y": 60,
+   "belief_present": 95,
+   "fx": 206.1,
+   "fy": 75.2,
+   "in_tok": 1372,
+   "out_tok": 57
+  }
+ ]
+}

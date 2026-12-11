@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "449b4f_bbjw8A9pie",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:02+00:00",
+ "seconds": 8.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   120.0,
+   160.0
+  ],
+  [
+   230.0,
+   330.0
+  ],
+  [
+   232.0,
+   219.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  290,
+  219
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grid of tiles; target text 'Seat map' not yet seen clearly; check top-left area.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1149,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred app menu with list items; target text 'Seat map' not seen yet near gaze",
+   "decision": "fixate",
+   "x": 230,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 160.0,
+   "in_tok": 1149,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp area shows Station Alarm; target Seat map is above at right column.",
+   "decision": "fixate",
+   "x": 232,
+   "y": 219,
+   "belief_present": 70,
+   "fx": 230.0,
+   "fy": 330.0,
+   "in_tok": 1149,
+   "out_tok": 59
+  },
+  {
+   "observation": "Sharp view shows Seat map label right of the red icon at gaze point.",
+   "decision": "found",
+   "x": 290,
+   "y": 219,
+   "belief_present": 92,
+   "fx": 232.0,
+   "fy": 219.0,
+   "in_tok": 1149,
+   "out_tok": 61
+  }
+ ]
+}

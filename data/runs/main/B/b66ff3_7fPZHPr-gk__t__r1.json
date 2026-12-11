@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "b66ff3_7fPZHPr-gk",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:21+00:00",
+ "seconds": 12.2,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   320.0
+  ],
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   1050.0,
+   58.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1050,
+  57
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with product panels; no readable Tutorials label near gaze yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 320,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2153,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred page with cards and a right sidebar; no clear Tutorials label near gaze.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 320.0,
+   "in_tok": 2153,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp area shows NEW DOWNLOADS and MOST POPULAR; Tutorials button visible blurred above, near top right.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 58,
+   "belief_present": 70,
+   "fx": 1000.0,
+   "fy": 180.0,
+   "in_tok": 2154,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on nav menu; TUTORIALS label sits under the cursor area, partially visible near center of red circle.",
+   "decision": "found",
+   "x": 1050,
+   "y": 57,
+   "belief_present": 92,
+   "fx": 1050.0,
+   "fy": 58.0,
+   "in_tok": 2154,
+   "out_tok": 71
+  }
+ ]
+}

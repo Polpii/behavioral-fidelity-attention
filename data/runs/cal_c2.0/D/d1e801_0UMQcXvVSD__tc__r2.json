@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "d1e801_0UMQcXvVSD",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:56:20+00:00",
+ "seconds": 28.7,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   850.0,
+   700.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   100.0,
+   500.0
+  ],
+  [
+   120.0,
+   570.0
+  ],
+  [
+   115.0,
+   614.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  115,
+  614
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a game-like screenshot with a dark teal scene; no readable BMW label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2253,
+   "out_tok": 75
+  },
+  {
+   "observation": "Peripheral view shows blurred white areas; no readable BMW label near current gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2312,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows body text about a bike; no BMW label visible yet. Left column and right sidebar unexplored.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2350,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows an HTC phone image in sidebar; no BMW label readable here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 850.0,
+   "fy": 700.0,
+   "in_tok": 2398,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp view shows a silver sedan car image; no BMW label here, left column unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 2435,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp view shows Tata Indica, Nissan Micra, Volkswagen Passat links; no BMW label here yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 570,
+   "belief_present": 45,
+   "fx": 100.0,
+   "fy": 500.0,
+   "in_tok": 2475,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp view shows Maruti Suzuki links; BMW X1 sDrive 18i link is just below, readable-ish",
+   "decision": "fixate",
+   "x": 115,
+   "y": 614,
+   "belief_present": 70,
+   "fx": 120.0,
+   "fy": 570.0,
+   "in_tok": 2527,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows BMW X1 sDrive 18i link in red circle; target BMW label not clearly confirmed yet",
+   "decision": "found",
+   "x": 115,
+   "y": 614,
+   "belief_present": 85,
+   "fx": 115.0,
+   "fy": 614.0,
+   "in_tok": 2578,
+   "out_tok": 78
+  }
+ ]
+}

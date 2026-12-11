@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "ce9bfe_ycbvDIgE06__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7f761a",
+  "patience": 36,
+  "speed": 0.414,
+  "hasty": 0.173,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   760.0,
+   528.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:07+00:00",
+ "seconds": 5.6,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   765.6,
+   532.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  755,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible but unreadable in periphery; need to check nearby elements like the orange button.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 528,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2554,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on orange-outlined button reading Find a Pro; text appears to match target",
+   "decision": "found",
+   "x": 755,
+   "y": 530,
+   "belief_present": 85,
+   "fx": 765.6,
+   "fy": 532.5,
+   "in_tok": 2607,
+   "out_tok": 59
+  }
+ ]
+}

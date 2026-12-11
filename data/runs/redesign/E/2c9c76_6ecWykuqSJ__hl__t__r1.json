@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "2c9c76_6ecWykuqSJ__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c82cbb",
+  "patience": 17,
+  "speed": 0.413,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   520.0
+  ],
+  [
+   640.0,
+   541.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:47+00:00",
+ "seconds": 5.8,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   695.5,
+   564.1
+  ],
+  [
+   628.4,
+   538.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  651,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google logo at centre; peripheral layout shows no obvious settings link yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1701,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows a box near bottom-right reading Settings, likely the target, but text is small.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 541,
+   "belief_present": 70,
+   "fx": 695.5,
+   "fy": 564.1,
+   "in_tok": 1754,
+   "out_tok": 65
+  },
+  {
+   "observation": "Settings item with gear icon visible in orange box near bottom-right, gaze on it",
+   "decision": "found",
+   "x": 651,
+   "y": 541,
+   "belief_present": 90,
+   "fx": 628.4,
+   "fy": 538.3,
+   "in_tok": 1795,
+   "out_tok": 64
+  }
+ ]
+}

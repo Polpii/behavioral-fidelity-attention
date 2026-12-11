@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "95ce3a_nw5iboy4nC__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d485f4",
+  "patience": 33,
+  "speed": -0.061,
+  "hasty": 0.271,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   560.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:48+00:00",
+ "seconds": 5.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   543.7,
+   322.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  543,
+  322
+ ],
+ "steps": [
+  {
+   "observation": "Black background region around gaze; no readable text yet, only blurred shapes in periphery.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2647,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows a 'Learn more' button with outlined box; text reads Learn more clearly.",
+   "decision": "found",
+   "x": 543,
+   "y": 322,
+   "belief_present": 92,
+   "fx": 543.7,
+   "fy": 322.7,
+   "in_tok": 2698,
+   "out_tok": 65
+  }
+ ]
+}

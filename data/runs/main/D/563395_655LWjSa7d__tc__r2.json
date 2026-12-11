@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "563395_655LWjSa7d",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:32:18+00:00",
+ "seconds": 8.1,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   600.0,
+   490.0
+  ],
+  [
+   597.0,
+   575.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  597,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a nav bar showing Calendar and News; Welcome label likely just left of Calendar.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 490,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2452,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar with Get Involved, Calendar, News; Welcome text visible below at left-center.",
+   "decision": "fixate",
+   "x": 597,
+   "y": 575,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 490.0,
+   "in_tok": 2509,
+   "out_tok": 71
+  },
+  {
+   "observation": "Welcome label is sharp inside the red circle at center-left, on green background.",
+   "decision": "found",
+   "x": 597,
+   "y": 575,
+   "belief_present": 95,
+   "fx": 597.0,
+   "fy": 575.0,
+   "in_tok": 2551,
+   "out_tok": 56
+  }
+ ]
+}

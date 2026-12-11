@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4df59e",
+  "patience": 23,
+  "speed": 0.052,
+  "hasty": 0.181,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   900.0,
+   150.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   960.0,
+   515.0
+  ],
+  [
+   700.0,
+   540.0
+  ],
+  [
+   200.0,
+   580.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1040.0,
+   160.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:51:06+00:00",
+ "seconds": 28.7,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   325.7,
+   194.9
+  ],
+  [
+   848.9,
+   134.5
+  ],
+  [
+   978.2,
+   386.3
+  ],
+  [
+   346.2,
+   480.4
+  ],
+  [
+   1010.9,
+   475.7
+  ],
+  [
+   961.9,
+   517.5
+  ],
+  [
+   659.1,
+   566.9
+  ],
+  [
+   156.3,
+   622.3
+  ],
+  [
+   937.5,
+   626.1
+  ],
+  [
+   1098.0,
+   279.4
+  ],
+  [
+   1034.4,
+   170.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows dielectric layer diagram; no obvious target glyph nearby, peripheral clutter only.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1967,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze near Code/Design menu; no target glyph visible yet, only menu text and checkmark.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 325.7,
+   "fy": 194.9,
+   "in_tok": 2026,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Area/red circle; no target glyph seen yet, text near circle unclear",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 848.9,
+   "fy": 134.5,
+   "in_tok": 2069,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows red circle area with no target glyph; left menu and diagram checked already.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 978.2,
+   "fy": 386.3,
+   "in_tok": 2108,
+   "out_tok": 61
+  },
+  {
+   "observation": "Target is a small '5' with a cross mark; not seen yet in blurred periphery, unexplored right-bottom area remains.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 346.2,
+   "fy": 480.4,
+   "in_tok": 2145,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows red circle area; a white glyph partly visible at lower right edge.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 515,
+   "belief_present": 45,
+   "fx": 1010.9,
+   "fy": 475.7,
+   "in_tok": 2197,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on 1nF red circle area; target '5 \u00d7' not visible yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
+   "belief_present": 55,
+   "fx": 961.9,
+   "fy": 517.5,
+   "in_tok": 2235,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows C = 27 1nF text; no target '5 \u00d7' seen; unexplored areas remain on left and bottom.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 659.1,
+   "fy": 566.9,
+   "in_tok": 2281,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at bottom-left circle; no target glyph visible; unexplored areas remain on right and top.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 156.3,
+   "fy": 622.3,
+   "in_tok": 2332,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom-right; no target '5 \u00d7' visible yet; unexplored top-right and middle areas remain.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 937.5,
+   "fy": 626.1,
+   "in_tok": 2376,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on top-right area; red-circle region shows blurred shapes, no target glyph visible yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 1098.0,
+   "fy": 279.4,
+   "in_tok": 2426,
+   "out_tok": 69
+  },
+  {
+   "observation": "The d field shows '5' with an X clear icon inside the red circle.",
+   "decision": "found",
+   "x": 1000,
+   "y": 176,
+   "belief_present": 95,
+   "fx": 1034.4,
+   "fy": 170.1,
+   "in_tok": 2471,
+   "out_tok": 331
+  }
+ ]
+}

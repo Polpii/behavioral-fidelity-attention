@@ -1,0 +1,322 @@
+{
+ "agent": "B",
+ "task_id": "d1e801_0UMQcXvVSD",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:21:58+00:00",
+ "seconds": 165.2,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   830.0,
+   560.0
+  ],
+  [
+   920.0,
+   630.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   1000.0,
+   140.0
+  ],
+  [
+   1100.0,
+   240.0
+  ],
+  [
+   430.0,
+   330.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   180.0,
+   590.0
+  ],
+  [
+   60.0,
+   614.0
+  ],
+  [
+   80.0,
+   614.0
+  ],
+  [
+   60.0,
+   614.0
+  ],
+  [
+   75.0,
+   614.0
+  ],
+  [
+   62.0,
+   726.0
+  ],
+  [
+   228.0,
+   719.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  240,
+  719
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with car image, game ad, article; no clear BMW text visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2159,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred page; car image in left column, no clear BMW logo seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2159,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred page; car image with red circle, no clear BMW logo visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 300.0,
+   "in_tok": 2159,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred game ad with orange button and spaceships; no clear BMW text seen near gaze.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 330.0,
+   "in_tok": 2159,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on a phone image; target is small blue-text BMW link, not seen clearly yet.",
+   "decision": "fixate",
+   "x": 920,
+   "y": 630,
+   "belief_present": 40,
+   "fx": 830.0,
+   "fy": 560.0,
+   "in_tok": 2159,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred phone listings on right; small text links, no BMW visible near gaze.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 920.0,
+   "fy": 630.0,
+   "in_tok": 2159,
+   "out_tok": 60
+  },
+  {
+   "observation": "Game ad in center, blurred peripheral text; no BMW logo seen near gaze yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 140,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 300.0,
+   "in_tok": 2159,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred page; sharp region shows search box only, no BMW text visible here.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 140.0,
+   "in_tok": 2160,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp area shows Nokia N8 text; no BMW logo visible here, scanning elsewhere.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 240.0,
+   "in_tok": 2160,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred page with game ad and car image; no clear BMW text visible near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 430.0,
+   "fy": 330.0,
+   "in_tok": 2159,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred page; center-left area near gaze shows empty grey header bar, no BMW text visible.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 2159,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred page; sharp text only near gaze; no BMW visible yet in center.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 600.0,
+   "in_tok": 2159,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred page; text and links near gaze, no clear BMW logo visible yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 420.0,
+   "in_tok": 2159,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred link list on left; red circle area shows Maruti links, not BMW target yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 614,
+   "belief_present": 45,
+   "fx": 180.0,
+   "fy": 590.0,
+   "in_tok": 2159,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red circle highlights BMW X1 sDrive 18i link near left list; target BMW text likely there but blurry.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 614,
+   "belief_present": 70,
+   "fx": 60.0,
+   "fy": 614.0,
+   "in_tok": 2159,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp area shows BMW X1 sDrive18i link, but target is a small BMW logo-like item; not confirmed yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 614,
+   "belief_present": 40,
+   "fx": 80.0,
+   "fy": 614.0,
+   "in_tok": 2159,
+   "out_tok": 77
+  },
+  {
+   "observation": "Sharp area shows Maruti/BMW list; BMW X1 sDrive item near gaze, target BMW text not yet confirmed.",
+   "decision": "fixate",
+   "x": 75,
+   "y": 614,
+   "belief_present": 55,
+   "fx": 60.0,
+   "fy": 614.0,
+   "in_tok": 2159,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on BMW X1 sDrive link area; text sharp but target BMW logo not clearly seen yet",
+   "decision": "fixate",
+   "x": 62,
+   "y": 726,
+   "belief_present": 40,
+   "fx": 75.0,
+   "fy": 614.0,
+   "in_tok": 2159,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp area shows Fiat Motors list; target BMW link not yet seen clearly.",
+   "decision": "fixate",
+   "x": 228,
+   "y": 719,
+   "belief_present": 60,
+   "fx": 62.0,
+   "fy": 726.0,
+   "in_tok": 2159,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red circle shows BMW link at gaze point, sharp text matches target.",
+   "decision": "found",
+   "x": 240,
+   "y": 719,
+   "belief_present": 95,
+   "fx": 228.0,
+   "fy": 719.0,
+   "in_tok": 2159,
+   "out_tok": 61
+  }
+ ]
+}

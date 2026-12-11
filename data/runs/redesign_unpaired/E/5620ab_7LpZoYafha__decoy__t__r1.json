@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_7LpZoYafha__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fdbc2d",
+  "patience": 26,
+  "speed": 0.389,
+  "hasty": 0.103,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   150.0,
+   290.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   150.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:03+00:00",
+ "seconds": 6.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   155.9,
+   282.4
+  ],
+  [
+   192.0,
+   416.2
+  ],
+  [
+   135.3,
+   491.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  135,
+  491
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on blurred list item 'seen WiFi networks'; target text not readable here, nearby items unclear.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 290,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1330,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on 'Saver' item near WiFi radio control; target text not readable, check other items.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 155.9,
+   "fy": 282.4,
+   "in_tok": 1390,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on 'ounts' item; text unreadable. Lower list item near bottom looks like 'Connect' at lower left area.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 492,
+   "belief_present": 50,
+   "fx": 192.0,
+   "fy": 416.2,
+   "in_tok": 1431,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows 'Popwifi Connect' text clearly inside red circle; target matches.",
+   "decision": "found",
+   "x": 135,
+   "y": 491,
+   "belief_present": 97,
+   "fx": 135.3,
+   "fy": 491.6,
+   "in_tok": 1484,
+   "out_tok": 64
+  }
+ ]
+}

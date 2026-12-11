@@ -1,0 +1,359 @@
+{
+ "agent": "D",
+ "task_id": "dc351a_BFGBh5RJHR",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:55:35+00:00",
+ "seconds": 44.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   60.0,
+   510.0
+  ],
+  [
+   60.0,
+   240.0
+  ],
+  [
+   200.0,
+   650.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   380.0,
+   120.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   60.0,
+   130.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   300.0,
+   380.0
+  ],
+  [
+   300.0,
+   380.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   380.0,
+   600.0
+  ],
+  [
+   330.0,
+   470.0
+  ],
+  [
+   100.0,
+   660.0
+  ],
+  [
+   200.0,
+   690.0
+  ],
+  [
+   300.0,
+   650.0
+  ],
+  [
+   340.0,
+   690.0
+  ],
+  [
+   60.0,
+   150.0
+  ],
+  [
+   60.0,
+   60.0
+  ],
+  [
+   200.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  63
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; sharp area shows text fragments, no target label visible yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 510,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1237,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current sharp area shows phil-2001 post, not the target label; need to check other areas",
+   "decision": "fixate",
+   "x": 60,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 510.0,
+   "in_tok": 1285,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp area shows group description text; no target label. Other posts blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 650,
+   "belief_present": 50,
+   "fx": 60.0,
+   "fy": 240.0,
+   "in_tok": 1322,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current sharp area shows bottom post fragment; no target label; upper posts unchecked near top right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 650.0,
+   "in_tok": 1355,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current sharp area shows blurred post on right; no target label visible; upper-right region unchecked",
+   "decision": "fixate",
+   "x": 380,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 420.0,
+   "in_tok": 1397,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-right header with plus icon; label not readable, upper-right checked region unclear.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 380.0,
+   "fy": 120.0,
+   "in_tok": 1437,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp area shows group description text; target label not visible; upper-left header unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 1478,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at header plus icon; no readable target label here; checked most regions already",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 130.0,
+   "in_tok": 1515,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current sharp area shows phil-2001 post with French text; no target label; most regions checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 560.0,
+   "in_tok": 1549,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current sharp area shows blurred post name; target label not readable; most regions checked already",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 380.0,
+   "in_tok": 1588,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current sharp area shows blurred post name; target not readable; most regions checked already",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 380.0,
+   "in_tok": 1624,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on phil-2001 post area; target label not readable; most regions checked, bottom and right areas remain",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 1659,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many regions checked; no target label readable yet; bottom-right and right areas remain unchecked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 1704,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at right post area; still no readable target label; bottom-right and lower region remain unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 600.0,
+   "in_tok": 1745,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on post area on right; still no readable target label; bottom-left and lower regions unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 470.0,
+   "in_tok": 1787,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom post and nav bar area visible; no target label readable; bottom-left unchecked near back button.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 660.0,
+   "in_tok": 1829,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom post and nav bar visible; target label still unreadable; bottom-left and lower-right areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 690.0,
+   "in_tok": 1872,
+   "out_tok": 72
+  },
+  {
+   "observation": "Many regions checked; bottom-right post area remains partly unchecked; no target label seen yet",
+   "decision": "fixate",
+   "x": 340,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 650.0,
+   "in_tok": 1920,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-right post area checked; many regions read, no target label seen yet; header and bottom-left remain",
+   "decision": "fixate",
+   "x": 60,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 340.0,
+   "fy": 690.0,
+   "in_tok": 1960,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at header region; header text blurred, bottom-left and header still unchecked; target not yet seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 150.0,
+   "in_tok": 2003,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at header region again; header text blurred, title not readable yet; header partly unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 60.0,
+   "in_tok": 2047,
+   "out_tok": 64
+  },
+  {
+   "observation": "Header title 'Android Virtuagym Users' sits under current gaze, matching the target label.",
+   "decision": "found",
+   "x": 200,
+   "y": 63,
+   "belief_present": 92,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 2087,
+   "out_tok": 234
+  }
+ ]
+}

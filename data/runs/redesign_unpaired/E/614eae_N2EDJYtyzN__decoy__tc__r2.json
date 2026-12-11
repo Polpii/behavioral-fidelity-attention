@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "614eae_N2EDJYtyzN__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   200.0,
+   660.0
+  ],
+  [
+   320.0,
+   660.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   200.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:14+00:00",
+ "seconds": 8.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   217.2,
+   575.1
+  ],
+  [
+   197.1,
+   654.5
+  ],
+  [
+   315.4,
+   655.7
+  ],
+  [
+   125.7,
+   140.2
+  ],
+  [
+   212.2,
+   495.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  477
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on title text; blurred periphery shows no clear Share button yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on article text; no Share button visible nearby in periphery yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 217.2,
+   "fy": 575.1,
+   "in_tok": 1370,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on bottom ad banner; blue button at right edge looks like a possible button, unread.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 197.1,
+   "fy": 654.5,
+   "in_tok": 1404,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on ad banner; Learn More button read, no Share label here; check other areas.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 315.4,
+   "fy": 655.7,
+   "in_tok": 1445,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on header logo area; no Share label visible in periphery here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 125.7,
+   "fy": 140.2,
+   "in_tok": 1483,
+   "out_tok": 56
+  },
+  {
+   "observation": "Share label is visible in the sharp center at current gaze point, grey background.",
+   "decision": "found",
+   "x": 206,
+   "y": 477,
+   "belief_present": 95,
+   "fx": 212.2,
+   "fy": 495.8,
+   "in_tok": 1515,
+   "out_tok": 55
+  }
+ ]
+}

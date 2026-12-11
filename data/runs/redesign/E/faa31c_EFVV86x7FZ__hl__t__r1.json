@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "578bc6",
+  "patience": 26,
+  "speed": 0.279,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   520.0
+  ],
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   1000.0,
+   140.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:09+00:00",
+ "seconds": 8.3,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   333.2,
+   564.9
+  ],
+  [
+   1071.7,
+   107.0
+  ],
+  [
+   1002.6,
+   143.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  975,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a dielectric diagram; periphery shows blurred blobs, no readable labels yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1964,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on dark blue corner; periphery shows blurred blobs, no readable labels nearby.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 333.2,
+   "fy": 564.9,
+   "in_tok": 2021,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on top-right UI panel; small fields with partial numbers, text unclear, need closer check.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 140,
+   "belief_present": 45,
+   "fx": 1071.7,
+   "fy": 107.0,
+   "in_tok": 2065,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on top-right panel; field below 105 shows a '5' in an input box.",
+   "decision": "found",
+   "x": 975,
+   "y": 176,
+   "belief_present": 92,
+   "fx": 1002.6,
+   "fy": 143.7,
+   "in_tok": 2109,
+   "out_tok": 59
+  }
+ ]
+}

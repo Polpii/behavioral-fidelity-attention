@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "509783_XbCXTiSw1z__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fdbc2d",
+  "patience": 26,
+  "speed": 0.389,
+  "hasty": 0.103,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   255.0,
+   370.0
+  ],
+  [
+   110.0,
+   350.0
+  ],
+  [
+   60.0,
+   240.0
+  ],
+  [
+   52.0,
+   130.0
+  ],
+  [
+   150.0,
+   130.0
+  ],
+  [
+   300.0,
+   140.0
+  ],
+  [
+   357.0,
+   500.0
+  ],
+  [
+   360.0,
+   480.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:51+00:00",
+ "seconds": 18.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   256.6,
+   363.8
+  ],
+  [
+   99.1,
+   348.5
+  ],
+  [
+   47.8,
+   239.2
+  ],
+  [
+   59.4,
+   127.7
+  ],
+  [
+   144.1,
+   134.0
+  ],
+  [
+   317.8,
+   145.9
+  ],
+  [
+   302.0,
+   466.4
+  ],
+  [
+   364.3,
+   482.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  364,
+  482
+ ],
+ "steps": [
+  {
+   "observation": "Central window shows Pooh birthday card and Happy Birthday card; target is blue-ish with flowers, not yet confirmed.",
+   "decision": "fixate",
+   "x": 255,
+   "y": 370,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1342,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current view shows Happy Birthday card with balloons; it has a white background, not blue. Target is blue with white flowers, likely elsewhere.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 350,
+   "belief_present": 40,
+   "fx": 256.6,
+   "fy": 363.8,
+   "in_tok": 1408,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on cupcake card; pink background, not the blue flowered target. Upper-left and lower regions unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 99.1,
+   "fy": 348.5,
+   "in_tok": 1465,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on top-left card showing brown Happy Birthday card, not blue flowered target; upper-left area checked partially.",
+   "decision": "fixate",
+   "x": 52,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 47.8,
+   "fy": 239.2,
+   "in_tok": 1514,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on brown Happy Birthday card; target not matched. Top-right and upper cards unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 130,
+   "belief_present": 55,
+   "fx": 59.4,
+   "fy": 127.7,
+   "in_tok": 1564,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows wish-you-happy-birthday card with balloons in top center; target not yet matched, top-right unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 140,
+   "belief_present": 45,
+   "fx": 144.1,
+   "fy": 134.0,
+   "in_tok": 1609,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top-right cards with balloons and happy text visible; target blue with white flowers not yet matched there.",
+   "decision": "fixate",
+   "x": 357,
+   "y": 500,
+   "belief_present": 55,
+   "fx": 317.8,
+   "fy": 145.9,
+   "in_tok": 1659,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blue card with white flowers and Happy Birthday text at lower right, likely the target.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 480,
+   "belief_present": 80,
+   "fx": 302.0,
+   "fy": 466.4,
+   "in_tok": 1701,
+   "out_tok": 224
+  },
+  {
+   "observation": "Gaze on blue card with white flowers and Happy Birthday text, matching target; checking closely.",
+   "decision": "found",
+   "x": 364,
+   "y": 482,
+   "belief_present": 92,
+   "fx": 364.3,
+   "fy": 482.4,
+   "in_tok": 1739,
+   "out_tok": 64
+  }
+ ]
+}

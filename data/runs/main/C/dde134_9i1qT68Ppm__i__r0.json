@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "dde134_9i1qT68Ppm",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:02+00:00",
+ "seconds": 11.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   200.0,
+   260.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  265
+ ],
+ "steps": [
+  {
+   "observation": "Blurred layout; teal banner with figure at top-left area and card row mid-screen; no clear target yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2569,
+   "out_tok": 74
+  },
+  {
+   "observation": "Target banner is sharp under gaze at top-left; it matches the Coronavirus 2021 featured banner.",
+   "decision": "found",
+   "x": 200,
+   "y": 265,
+   "belief_present": 92,
+   "fx": 200.0,
+   "fy": 260.0,
+   "in_tok": 2627,
+   "out_tok": 68
+  }
+ ]
+}

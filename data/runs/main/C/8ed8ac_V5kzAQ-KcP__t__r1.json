@@ -1,0 +1,160 @@
+{
+ "agent": "C",
+ "task_id": "8ed8ac_V5kzAQ-KcP",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:04+00:00",
+ "seconds": 34.7,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   470.0,
+   190.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   620.0,
+   200.0
+  ],
+  [
+   620.0,
+   245.0
+  ],
+  [
+   820.0,
+   260.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   900.0,
+   540.0
+  ],
+  [
+   860.0,
+   603.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  860,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred menu list near top center with items like Opacity Up, Opacity Down; target not yet clear.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 190,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1820,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current sharp area shows hotkey list items; no Monitor:Off visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 190.0,
+   "in_tok": 1877,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on empty white area; blurred list above shows hotkey items, no Monitor:Off seen yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 1915,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp area shows Win: Opacity Up; list continues below, Monitor:Off not visible yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 245,
+   "belief_present": 60,
+   "fx": 620.0,
+   "fy": 200.0,
+   "in_tok": 1961,
+   "out_tok": 69
+  },
+  {
+   "observation": "Hotkey list visible; Monitor:Off not seen. Right panel blurred, unexplored; lower area unchecked.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 620.0,
+   "fy": 245.0,
+   "in_tok": 2006,
+   "out_tok": 75
+  },
+  {
+   "observation": "Right panel dropdown visible but blurred; lower right and lower list unchecked for Monitor:Off.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 820.0,
+   "fy": 260.0,
+   "in_tok": 2057,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right panel lower items blurred; Monitor:Off not yet seen there, lower right unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 400.0,
+   "in_tok": 2102,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right panel lower items blurred; Monitor:Off likely near (860,603) below Win: Toggle Topmost.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 603,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 540.0,
+   "in_tok": 2145,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current sharp area shows Monitor:Off text under the red circle, matching the target.",
+   "decision": "found",
+   "x": 860,
+   "y": 603,
+   "belief_present": 97,
+   "fx": 860.0,
+   "fy": 603.0,
+   "in_tok": 2194,
+   "out_tok": 64
+  }
+ ]
+}

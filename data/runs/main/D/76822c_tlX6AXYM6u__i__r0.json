@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "76822c_tlX6AXYM6u",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:10:55+00:00",
+ "seconds": 7.6,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   620.0,
+   200.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   200.0,
+   330.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  240,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows gray horizontal lines, no readable text; periphery is blurred noise with blue bands at top and right.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1509,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze center shows blank gray lines, no readable text; target not yet seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 620.0,
+   "fy": 200.0,
+   "in_tok": 1570,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows Dark Theme toggle and Off label; no target text visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 1606,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows Work Interval field with 25 minutes; matches target text.",
+   "decision": "found",
+   "x": 240,
+   "y": 324,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 330.0,
+   "in_tok": 1643,
+   "out_tok": 58
+  }
+ ]
+}

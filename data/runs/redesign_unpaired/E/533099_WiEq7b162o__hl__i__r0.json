@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "533099_WiEq7b162o__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "953b55",
+  "patience": 34,
+  "speed": 0.03,
+  "hasty": 0.53,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   60.0
+  ],
+  [
+   60.0,
+   52.0
+  ],
+  [
+   40.0,
+   48.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:58+00:00",
+ "seconds": 5.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   189.9,
+   52.9
+  ],
+  [
+   29.2,
+   65.5
+  ],
+  [
+   40.5,
+   49.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  40,
+  49
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows large textured bands at top and bottom; center is blank white.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1365,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows a gray bar with 'Options' text near top; looks like a header with a printer icon possibly at left, not yet clearly matching.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 52,
+   "belief_present": 35,
+   "fx": 189.9,
+   "fy": 52.9,
+   "in_tok": 1415,
+   "out_tok": 87
+  },
+  {
+   "observation": "Header bar at top-left with printer icon and back arrow looks similar; need closer check.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 48,
+   "belief_present": 55,
+   "fx": 29.2,
+   "fy": 65.5,
+   "in_tok": 1473,
+   "out_tok": 62
+  },
+  {
+   "observation": "Header bar at top-left with printer icon and back arrow closely resembles target; checking it.",
+   "decision": "found",
+   "x": 40,
+   "y": 49,
+   "belief_present": 85,
+   "fx": 40.5,
+   "fy": 49.6,
+   "in_tok": 1511,
+   "out_tok": 61
+  }
+ ]
+}

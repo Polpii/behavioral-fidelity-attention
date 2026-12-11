@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "548c01__1TerKwucV",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:57+00:00",
+ "seconds": 3.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   406.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  406
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list with Presentation, Content and structure, Behavior options; target likely below gaze.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 406,
+   "belief_present": 85,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1138,
+   "out_tok": 65
+  },
+  {
+   "observation": "Target text 'Content and structure' is within the sharp red circle at gaze.",
+   "decision": "found",
+   "x": 200,
+   "y": 406,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 406.0,
+   "in_tok": 1138,
+   "out_tok": 62
+  }
+ ]
+}

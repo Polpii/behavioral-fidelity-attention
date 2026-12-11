@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "69a953_M5V-x-pAk8",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:13:16+00:00",
+ "seconds": 5.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   120.0
+  ],
+  [
+   180.0,
+   72.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  162,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows Argon and Barium text, no Choose Ringtone header visible yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1244,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows Default alarm sound and None; header blurred at top, need check header region.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 72,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 120.0,
+   "in_tok": 1295,
+   "out_tok": 61
+  },
+  {
+   "observation": "Header 'Choose Ringtone' sits under current gaze at top, matching target text.",
+   "decision": "found",
+   "x": 162,
+   "y": 72,
+   "belief_present": 95,
+   "fx": 180.0,
+   "fy": 72.0,
+   "in_tok": 1332,
+   "out_tok": 212
+  }
+ ]
+}

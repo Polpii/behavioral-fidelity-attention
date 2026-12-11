@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "de271c_7X-d99jX1u__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b840f",
+  "patience": 38,
+  "speed": 0.539,
+  "hasty": 0.474,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   600.0
+  ],
+  [
+   275.0,
+   635.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:04+00:00",
+ "seconds": 5.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   238.1,
+   561.2
+  ],
+  [
+   264.8,
+   636.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  264,
+  636
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral blobs only; no readable text near center; need to inspect elements.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1336,
+   "out_tok": 62
+  },
+  {
+   "observation": "Green button at bottom right has text resembling play, just outside gaze.",
+   "decision": "fixate",
+   "x": 275,
+   "y": 635,
+   "belief_present": 60,
+   "fx": 238.1,
+   "fy": 561.2,
+   "in_tok": 1387,
+   "out_tok": 161
+  },
+  {
+   "observation": "Green button with text 'play' is under current gaze, legible in red circle.",
+   "decision": "found",
+   "x": 264,
+   "y": 636,
+   "belief_present": 95,
+   "fx": 264.8,
+   "fy": 636.6,
+   "in_tok": 1419,
+   "out_tok": 55
+  }
+ ]
+}

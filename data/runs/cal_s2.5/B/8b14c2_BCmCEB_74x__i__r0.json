@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "8b14c2_BCmCEB_74x",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:12+00:00",
+ "seconds": 37.2,
+ "W": 1184,
+ "H": 665,
+ "fixations": [
+  [
+   592.0,
+   332.5
+  ],
+  [
+   900.0,
+   120.0
+  ],
+  [
+   400.0,
+   60.0
+  ],
+  [
+   200.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue background, snowy mountain, figure on left; no text visible near center.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 592.0,
+   "fy": 332.5,
+   "in_tok": 1789,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred blue panel with character card; no select text visible near gaze yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 120.0,
+   "in_tok": 1789,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred banner with partial text at top-left; hooded figure sharp at gaze; no clear SELECT text yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 400.0,
+   "fy": 60.0,
+   "in_tok": 1789,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp text 'SELECT RIDER' banner under gaze; matches target text.",
+   "decision": "found",
+   "x": 200,
+   "y": 60,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1789,
+   "out_tok": 60
+  }
+ ]
+}

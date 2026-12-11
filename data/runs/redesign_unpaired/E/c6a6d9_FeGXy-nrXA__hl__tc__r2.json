@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "e1d506",
+  "patience": 23,
+  "speed": 0.187,
+  "hasty": 0.255,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   150.0,
+   150.0
+  ],
+  [
+   620.0,
+   200.0
+  ],
+  [
+   330.0,
+   600.0
+  ],
+  [
+   200.0,
+   790.0
+  ],
+  [
+   150.0,
+   820.0
+  ],
+  [
+   120.0,
+   840.0
+  ],
+  [
+   72.0,
+   871.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:04:16+00:00",
+ "seconds": 18.7,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   148.3,
+   130.5
+  ],
+  [
+   614.3,
+   135.5
+  ],
+  [
+   343.8,
+   576.5
+  ],
+  [
+   197.3,
+   792.4
+  ],
+  [
+   152.9,
+   820.0
+  ],
+  [
+   117.1,
+   836.3
+  ],
+  [
+   69.6,
+   868.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  69,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Central photo of people; no blue text button visible in periphery; large blurred blobs elsewhere.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1898,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-left shows a man holding a cheque, 'Finalist' text; no 'How Do I?' visible yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 148.3,
+   "fy": 130.5,
+   "in_tok": 1953,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top-right cheque area sharp; text unreadable at this spot, no blue button seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 614.3,
+   "fy": 135.5,
+   "in_tok": 2001,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows 'Today' tile; no How Do I button seen yet; check lower-left blue area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 790,
+   "belief_present": 60,
+   "fx": 343.8,
+   "fy": 576.5,
+   "in_tok": 2042,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blue lower-left panel with partly readable links; text cut off, need closer look at its left side.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 197.3,
+   "fy": 792.4,
+   "in_tok": 2087,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blue lower-left panel shows partly readable links; left side text cut off, need closer look.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 840,
+   "belief_present": 55,
+   "fx": 152.9,
+   "fy": 820.0,
+   "in_tok": 2127,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze near lower-left; a small orange-outlined 'How Do I?' button is visible at bottom-left, needs confirmation.",
+   "decision": "fixate",
+   "x": 72,
+   "y": 871,
+   "belief_present": 85,
+   "fx": 117.1,
+   "fy": 836.3,
+   "in_tok": 2166,
+   "out_tok": 78
+  },
+  {
+   "observation": "Orange-outlined 'How Do I?' button visible at bottom-left, sharp enough to confirm now",
+   "decision": "found",
+   "x": 69,
+   "y": 871,
+   "belief_present": 95,
+   "fx": 69.6,
+   "fy": 868.1,
+   "in_tok": 2220,
+   "out_tok": 72
+  }
+ ]
+}

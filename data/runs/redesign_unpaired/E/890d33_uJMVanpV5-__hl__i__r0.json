@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "890d33_uJMVanpV5-__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c711f0",
+  "patience": 20,
+  "speed": 0.039,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   330.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   600.0,
+   400.0
+  ],
+  [
+   690.0,
+   200.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   300.0,
+   150.0
+  ],
+  [
+   285.0,
+   88.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:45+00:00",
+ "seconds": 18.5,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   173.4,
+   332.7
+  ],
+  [
+   299.3,
+   469.1
+  ],
+  [
+   616.6,
+   362.8
+  ],
+  [
+   687.8,
+   173.8
+  ],
+  [
+   716.2,
+   405.0
+  ],
+  [
+   718.2,
+   245.4
+  ],
+  [
+   576.9,
+   291.8
+  ],
+  [
+   284.2,
+   161.4
+  ],
+  [
+   263.1,
+   97.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  288,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with file list; a white-ish button region at lower left; target is a small blue Remove button, not yet seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1493,
+   "out_tok": 78
+  },
+  {
+   "observation": "Dropdown list of file types visible; no blue Remove button seen near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 173.4,
+   "fy": 332.7,
+   "in_tok": 1555,
+   "out_tok": 60
+  },
+  {
+   "observation": "Dropdown list covers center; no blue Remove button visible near gaze; right side unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 299.3,
+   "fy": 469.1,
+   "in_tok": 1591,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on right panel; no blue Remove button visible nearby; right side upper area unexplored.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 616.6,
+   "fy": 362.8,
+   "in_tok": 1632,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right panel upper area sharp; no blue Remove button visible here yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 687.8,
+   "fy": 173.8,
+   "in_tok": 1674,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on right panel lower area; file rows blurred; no blue Remove button seen yet near gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 55,
+   "fx": 716.2,
+   "fy": 405.0,
+   "in_tok": 1708,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on right panel; no blue Remove button visible yet; unexplored lower-left and right file rows remain",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 718.2,
+   "fy": 245.4,
+   "in_tok": 1753,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on file row area; no blue Remove button visible nearby; unexplored upper-left region remains.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 576.9,
+   "fy": 291.8,
+   "in_tok": 1799,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top button labeled Remove sits in periphery; checking it closely to confirm.",
+   "decision": "fixate",
+   "x": 285,
+   "y": 88,
+   "belief_present": 70,
+   "fx": 284.2,
+   "fy": 161.4,
+   "in_tok": 1843,
+   "out_tok": 221
+  },
+  {
+   "observation": "Blue Remove button at top is highlighted in the sharp circle now, matching target.",
+   "decision": "found",
+   "x": 288,
+   "y": 87,
+   "belief_present": 92,
+   "fx": 263.1,
+   "fy": 97.7,
+   "in_tok": 1879,
+   "out_tok": 59
+  }
+ ]
+}

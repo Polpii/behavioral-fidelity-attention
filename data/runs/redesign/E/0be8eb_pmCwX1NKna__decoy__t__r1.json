@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "0be8eb_pmCwX1NKna__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   205.0,
+   658.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:12+00:00",
+ "seconds": 4.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   197.3,
+   580.0
+  ],
+  [
+   202.2,
+   667.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text visible; center shows Analytics library and Android version text, no OK seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1321,
+   "out_tok": 64
+  },
+  {
+   "observation": "Possible OK button at bottom centre, partly hidden under the dark bar.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 658,
+   "belief_present": 70,
+   "fx": 197.3,
+   "fy": 580.0,
+   "in_tok": 1374,
+   "out_tok": 122
+  },
+  {
+   "observation": "Gaze is on the bottom OK button inside the dark bar; label reads OK clearly.",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 95,
+   "fx": 202.2,
+   "fy": 667.3,
+   "in_tok": 1409,
+   "out_tok": 67
+  }
+ ]
+}

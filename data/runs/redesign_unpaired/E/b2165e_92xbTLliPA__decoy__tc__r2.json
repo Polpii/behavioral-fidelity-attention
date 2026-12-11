@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7e94a5",
+  "patience": 34,
+  "speed": 0.114,
+  "hasty": 0.308,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   820.0,
+   200.0
+  ],
+  [
+   1000.0,
+   450.0
+  ],
+  [
+   640.0,
+   560.0
+  ],
+  [
+   1080.0,
+   180.0
+  ],
+  [
+   150.0,
+   120.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:08:34+00:00",
+ "seconds": 17.6,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   320.5,
+   205.3
+  ],
+  [
+   825.5,
+   274.2
+  ],
+  [
+   979.3,
+   454.1
+  ],
+  [
+   592.0,
+   541.5
+  ],
+  [
+   1039.3,
+   262.8
+  ],
+  [
+   120.1,
+   117.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  115,
+  62
+ ],
+ "steps": [
+  {
+   "observation": "Blurred multicolored background with a white cross-shaped window; no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1971,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows partial text 'mother sets' and 'David a'; not the target yet, need to check other areas.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 320.5,
+   "fy": 205.3,
+   "in_tok": 2021,
+   "out_tok": 74
+  },
+  {
+   "observation": "Dark jacket figure in center-right; no readable Information text nearby; check other areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 825.5,
+   "fy": 274.2,
+   "in_tok": 2066,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows a white chair and dark cabinet; no readable Information label here.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 979.3,
+   "fy": 454.1,
+   "in_tok": 2104,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on playback controls; no Information label visible; unexplored areas remain, top-right and bottom-left.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 180,
+   "belief_present": 45,
+   "fx": 592.0,
+   "fy": 541.5,
+   "in_tok": 2141,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on shelf area top-right; no readable Information label; unexplored top-left and bottom-left remain.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1039.3,
+   "fy": 262.8,
+   "in_tok": 2188,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top-left shows a red-circled word that looks like 'Information' title.",
+   "decision": "found",
+   "x": 115,
+   "y": 62,
+   "belief_present": 85,
+   "fx": 120.1,
+   "fy": 117.0,
+   "in_tok": 2234,
+   "out_tok": 59
+  }
+ ]
+}

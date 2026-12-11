@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d485f4",
+  "patience": 33,
+  "speed": -0.061,
+  "hasty": 0.271,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   100.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:53+00:00",
+ "seconds": 3.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   207.2,
+   89.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  207,
+  89
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view shows brown top band, white middle, dark bottom; no clear logo visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1365,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top area shows CSN logo in brown banner, matching target logo; close check needed.",
+   "decision": "found",
+   "x": 207,
+   "y": 89,
+   "belief_present": 85,
+   "fx": 207.2,
+   "fy": 89.2,
+   "in_tok": 1424,
+   "out_tok": 63
+  }
+ ]
+}

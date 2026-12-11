@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "244dfc_hffj5_kDTC",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:31:44+00:00",
+ "seconds": 22.9,
+ "W": 1185,
+ "H": 669,
+ "fixations": [
+  [
+   592.5,
+   334.5
+  ],
+  [
+   300.0,
+   90.0
+  ],
+  [
+   600.0,
+   80.0
+  ],
+  [
+   620.0,
+   600.0
+  ],
+  [
+   480.0,
+   595.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  478,
+  591
+ ],
+ "steps": [
+  {
+   "observation": "Blurred photo cards; sharp central image shows a man with pipe and magnifier, no text target seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 90,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 334.5,
+   "in_tok": 1771,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred layout with title Alpha and image cards; no clear Spy text visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 80,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 90.0,
+   "in_tok": 1771,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred cards with figures; top-left faint text; target 'Spy' label not yet seen clearly.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 80.0,
+   "in_tok": 1771,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred peripheral view; center card has caption text near gaze, no clear Spy label visible",
+   "decision": "fixate",
+   "x": 480,
+   "y": 595,
+   "belief_present": 30,
+   "fx": 620.0,
+   "fy": 600.0,
+   "in_tok": 1771,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp text 'Spy' visible under gaze at tile caption; target appears here.",
+   "decision": "found",
+   "x": 478,
+   "y": 591,
+   "belief_present": 95,
+   "fx": 480.0,
+   "fy": 595.0,
+   "in_tok": 1771,
+   "out_tok": 60
+  }
+ ]
+}

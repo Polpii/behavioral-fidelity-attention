@@ -1,0 +1,295 @@
+{
+ "agent": "C",
+ "task_id": "d6f09c_jdnX16qneg",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:14+00:00",
+ "seconds": 102.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   660.0,
+   530.0
+  ],
+  [
+   760.0,
+   700.0
+  ],
+  [
+   400.0,
+   360.0
+  ],
+  [
+   180.0,
+   600.0
+  ],
+  [
+   380.0,
+   620.0
+  ],
+  [
+   560.0,
+   600.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1250.0,
+   450.0
+  ],
+  [
+   1300.0,
+   200.0
+  ],
+  [
+   1300.0,
+   780.0
+  ],
+  [
+   200.0,
+   800.0
+  ],
+  [
+   150.0,
+   150.0
+  ],
+  [
+   400.0,
+   100.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   1000.0,
+   120.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1000,
+  120
+ ],
+ "steps": [
+  {
+   "observation": "Dark blurred page with Green & Black's logo; no visible button matching target yet.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 530,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2539,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred page; nav links GREEN AMERICA and UK ONLINE STORE visible, no match yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 660.0,
+   "fy": 530.0,
+   "in_tok": 2589,
+   "out_tok": 76
+  },
+  {
+   "observation": "Dark empty area below nav; no button visible in peripheral view here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 360,
+   "belief_present": 50,
+   "fx": 760.0,
+   "fy": 700.0,
+   "in_tok": 2636,
+   "out_tok": 56
+  },
+  {
+   "observation": "Dark page; blurred blob at bottom-left may hold a button; unexplored.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 360.0,
+   "in_tok": 2668,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on world map image; no readable button text here; blurred area near nav unexplored.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 180.0,
+   "fy": 600.0,
+   "in_tok": 2705,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on empty dark area near nav; target is a light gray button, not yet seen.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 380.0,
+   "fy": 620.0,
+   "in_tok": 2743,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on dark area near North America nav; no light gray button visible here yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 560.0,
+   "fy": 600.0,
+   "in_tok": 2781,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on dark area right of nav; no light gray button visible here yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 600.0,
+   "in_tok": 2816,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on dark area near right side; no light gray button seen yet; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2851,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows dark chocolate background; target light gray button not seen; unexplored right and top areas remain.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2893,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right side dark area, no light gray button visible; top-right and upper areas unexplored.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 1250.0,
+   "fy": 450.0,
+   "in_tok": 2938,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right side dark area explored; top-left and bottom-right remain unexplored, no light gray button seen.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 1300.0,
+   "fy": 200.0,
+   "in_tok": 2977,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-right explored area dark; remaining unexplored bottom-left and top-left regions.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 1300.0,
+   "fy": 780.0,
+   "in_tok": 3021,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-left area near gaze is dark; top-left region still unexplored, no light gray button seen.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 800.0,
+   "in_tok": 3062,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-left region around current gaze is dark; no light gray button visible in periphery.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 150.0,
+   "in_tok": 3105,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top-center region around current gaze is dark; no light gray button visible; unexplored areas remain near top-right.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 100.0,
+   "in_tok": 3141,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-center and top-left explored; top-right area near gaze still unexplored, no light gray button seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 120.0,
+   "in_tok": 3186,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current top-right view dark chocolate; no light gray button visible; most areas explored.",
+   "decision": "absent",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 15,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 3230,
+   "out_tok": 61
+  }
+ ]
+}

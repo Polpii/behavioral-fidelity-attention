@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "94b1bc_o2b8K6e2Cj",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:13:21+00:00",
+ "seconds": 4.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   205.0,
+   456.0
+  ],
+  [
+   205.0,
+   540.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  538
+ ],
+ "steps": [
+  {
+   "observation": "Faint purple text resembling target appears in white band near center-lower area.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 456,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1258,
+   "out_tok": 155
+  },
+  {
+   "observation": "Current view shows Cheats GTA+VC - Player; target text lies in lower white band below.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 205.0,
+   "fy": 456.0,
+   "in_tok": 1303,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on band showing 'Cheats GTA: VC - Characters' text, matches target closely.",
+   "decision": "found",
+   "x": 205,
+   "y": 538,
+   "belief_present": 95,
+   "fx": 205.0,
+   "fy": 540.0,
+   "in_tok": 1343,
+   "out_tok": 70
+  }
+ ]
+}

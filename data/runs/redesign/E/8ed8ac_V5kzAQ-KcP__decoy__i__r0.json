@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   60.0
+  ],
+  [
+   317.0,
+   60.0
+  ],
+  [
+   300.0,
+   110.0
+  ],
+  [
+   620.0,
+   200.0
+  ],
+  [
+   400.0,
+   480.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   230.0,
+   170.0
+  ],
+  [
+   120.0,
+   230.0
+  ],
+  [
+   900.0,
+   250.0
+  ],
+  [
+   960.0,
+   300.0
+  ],
+  [
+   1000.0,
+   450.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1000.0,
+   570.0
+  ],
+  [
+   1000.0,
+   572.0
+  ],
+  [
+   940.0,
+   572.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   860.0,
+   603.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:05+00:00",
+ "seconds": 39.8,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   311.1,
+   19.7
+  ],
+  [
+   318.9,
+   59.6
+  ],
+  [
+   301.1,
+   103.6
+  ],
+  [
+   641.0,
+   233.9
+  ],
+  [
+   392.2,
+   487.8
+  ],
+  [
+   160.1,
+   371.9
+  ],
+  [
+   187.7,
+   151.0
+  ],
+  [
+   117.9,
+   233.1
+  ],
+  [
+   941.4,
+   176.8
+  ],
+  [
+   954.5,
+   312.1
+  ],
+  [
+   1025.3,
+   436.7
+  ],
+  [
+   991.8,
+   535.4
+  ],
+  [
+   1000.4,
+   572.2
+  ],
+  [
+   1000.0,
+   571.9
+  ],
+  [
+   947.7,
+   575.3
+  ],
+  [
+   896.4,
+   602.5
+  ],
+  [
+   856.8,
+   598.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  830,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Central area is blank white; blue header band at top, faint grey shapes periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1935,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blue header with orange-outlined button near top; target text 'Monitor: Off' not yet seen clearly.",
+   "decision": "fixate",
+   "x": 317,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 311.1,
+   "fy": 19.7,
+   "in_tok": 1984,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current region shows orange button with plus sign; tabs 'Erase Replace' and 'Hotkey' nearby, no target text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 110,
+   "belief_present": 50,
+   "fx": 318.9,
+   "fy": 59.6,
+   "in_tok": 2030,
+   "out_tok": 79
+  },
+  {
+   "observation": "Tabs 'Phrase Replace' and 'Hotkey' visible; no 'Monitor: Off' text seen yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 301.1,
+   "fy": 103.6,
+   "in_tok": 2085,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows a blank grey bar; no 'Monitor: Off' text visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 641.0,
+   "fy": 233.9,
+   "in_tok": 2138,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current region is blank white; no Monitor text visible; left side unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 392.2,
+   "fy": 487.8,
+   "in_tok": 2180,
+   "out_tok": 58
+  },
+  {
+   "observation": "Left side region around gaze is blank white; no monitor text visible yet.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 170,
+   "belief_present": 35,
+   "fx": 160.1,
+   "fy": 371.9,
+   "in_tok": 2214,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows tabs and grey area; no Monitor Off text seen yet, upper-left unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 187.7,
+   "fy": 151.0,
+   "in_tok": 2247,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Win_WheelDown list items; target text not here. Right side and lower-right unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 117.9,
+   "fy": 233.1,
+   "in_tok": 2294,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on Win_WheelUp list; target not seen. Right side lower area unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 941.4,
+   "fy": 176.8,
+   "in_tok": 2340,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right panel lower area around gaze is blurred; target not yet seen there, lower right unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 954.5,
+   "fy": 312.1,
+   "in_tok": 2382,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on lower-right panel; red circle area blank grey, target not readable here yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1025.3,
+   "fy": 436.7,
+   "in_tok": 2425,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze sees a highlighted row near lower right; text unreadable; remaining unchecked area is lower-right row area",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 570,
+   "belief_present": 40,
+   "fx": 991.8,
+   "fy": 535.4,
+   "in_tok": 2464,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze at lower-right row; the highlighted row text still unreadable, nearby rows unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 572,
+   "belief_present": 40,
+   "fx": 1000.4,
+   "fy": 572.2,
+   "in_tok": 2514,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-right row near gaze still unreadable; rows around y=571 unchecked, text 'Monitor' not seen yet.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 572,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 571.9,
+   "in_tok": 2559,
+   "out_tok": 76
+  },
+  {
+   "observation": "Lower-right rows near gaze still unreadable; row at y~571 'e Topmost' visible, 'Monitor' not yet seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 947.7,
+   "fy": 575.3,
+   "in_tok": 2611,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current gaze near lower-right; 'Monitor: Off' text appears just left of gaze, partly visible but not clearly read.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 603,
+   "belief_present": 70,
+   "fx": 896.4,
+   "fy": 602.5,
+   "in_tok": 2667,
+   "out_tok": 76
+  },
+  {
+   "observation": "Red circle now sharp; 'Monitor: Off' text visible at lower right of list.",
+   "decision": "found",
+   "x": 830,
+   "y": 603,
+   "belief_present": 90,
+   "fx": 856.8,
+   "fy": 598.1,
+   "in_tok": 2719,
+   "out_tok": 285
+  }
+ ]
+}

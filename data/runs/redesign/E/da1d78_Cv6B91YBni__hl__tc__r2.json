@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "da1d78_Cv6B91YBni__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   330.0,
+   470.0
+  ],
+  [
+   330.0,
+   491.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:02+00:00",
+ "seconds": 6.2,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   312.5,
+   454.7
+  ],
+  [
+   332.5,
+   492.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  332,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Central character figure with red circle; blurred shapes elsewhere, no readable Continue button yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1499,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near email input; Continue button appears just below it, grey-tan, readable soon.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 491,
+   "belief_present": 70,
+   "fx": 312.5,
+   "fy": 454.7,
+   "in_tok": 1554,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze sits on the Continue button area; label appears readable, grey-tan button centered here.",
+   "decision": "found",
+   "x": 332,
+   "y": 492,
+   "belief_present": 92,
+   "fx": 332.5,
+   "fy": 492.3,
+   "in_tok": 1593,
+   "out_tok": 62
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "d0bb76_2WBAQ0IekJ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:34+00:00",
+ "seconds": 10.9,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   55.0,
+   88.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; blue header bar at top, no clear Running label visible near gaze.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 1941,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred toolbar; green-ish 'Running' text appears at left near y=88, not yet sharp",
+   "decision": "fixate",
+   "x": 55,
+   "y": 88,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1992,
+   "out_tok": 73
+  },
+  {
+   "observation": "Green bold 'Running' label sits in toolbar at top-left, under gaze; matches target.",
+   "decision": "found",
+   "x": 55,
+   "y": 88,
+   "belief_present": 95,
+   "fx": 55.0,
+   "fy": 88.0,
+   "in_tok": 2036,
+   "out_tok": 63
+  }
+ ]
+}

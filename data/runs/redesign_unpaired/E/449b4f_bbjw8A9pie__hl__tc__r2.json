@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "449b4f_bbjw8A9pie__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "8f7885",
+  "patience": 35,
+  "speed": 0.025,
+  "hasty": 0.12,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   240.0,
+   330.0
+  ],
+  [
+   110.0,
+   330.0
+  ],
+  [
+   112.0,
+   500.0
+  ],
+  [
+   260.0,
+   450.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   110.0,
+   210.0
+  ],
+  [
+   320.0,
+   110.0
+  ],
+  [
+   300.0,
+   165.0
+  ],
+  [
+   300.0,
+   219.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:34+00:00",
+ "seconds": 17.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   239.3,
+   337.4
+  ],
+  [
+   112.5,
+   334.6
+  ],
+  [
+   107.1,
+   484.5
+  ],
+  [
+   267.5,
+   433.4
+  ],
+  [
+   137.6,
+   127.1
+  ],
+  [
+   112.5,
+   214.1
+  ],
+  [
+   316.9,
+   93.7
+  ],
+  [
+   292.5,
+   156.5
+  ],
+  [
+   297.5,
+   213.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  297,
+  213
+ ],
+ "steps": [
+  {
+   "observation": "Central dialog with icons; labels partly blurred; right-top label 'Stat' near bell icon, possibly Seat map.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1336,
+   "out_tok": 75
+  },
+  {
+   "observation": "Central dialog shows Local, Station Ala, Holiday; no clear Seat map label yet; check left column labels",
+   "decision": "fixate",
+   "x": 110,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 239.3,
+   "fy": 337.4,
+   "in_tok": 1400,
+   "out_tok": 71
+  },
+  {
+   "observation": "Left column labels Offline routes, Booking date, Budget hotels; none read as Seat map yet.",
+   "decision": "fixate",
+   "x": 112,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 112.5,
+   "fy": 334.6,
+   "in_tok": 1447,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows 'Book a confirmed' row; no Seat map label visible here yet.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 107.1,
+   "fy": 484.5,
+   "in_tok": 1490,
+   "out_tok": 70
+  },
+  {
+   "observation": "Target not seen yet; top header region remains unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 25,
+   "fx": 267.5,
+   "fy": 433.4,
+   "in_tok": 1531,
+   "out_tok": 328
+  },
+  {
+   "observation": "Top area with PNR status and Trains by no. visible; unchecked row below them blurred.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 210,
+   "belief_present": 40,
+   "fx": 137.6,
+   "fy": 127.1,
+   "in_tok": 1559,
+   "out_tok": 63
+  },
+  {
+   "observation": "Station status is read; right-column top row labels remain unchecked and blurred.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 110,
+   "belief_present": 55,
+   "fx": 112.5,
+   "fy": 214.1,
+   "in_tok": 1598,
+   "out_tok": 218
+  },
+  {
+   "observation": "Gaze on Search trains; nearby right column labels Train status and orange-highlighted row unread.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 165,
+   "belief_present": 45,
+   "fx": 316.9,
+   "fy": 93.7,
+   "in_tok": 1632,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange-highlighted row at right middle looks like Seat map label; need to confirm text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 219,
+   "belief_present": 70,
+   "fx": 292.5,
+   "fy": 156.5,
+   "in_tok": 1674,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange-highlighted row at right middle appears to read Seat map; gaze is already on it.",
+   "decision": "found",
+   "x": 297,
+   "y": 213,
+   "belief_present": 90,
+   "fx": 297.5,
+   "fy": 213.5,
+   "in_tok": 1713,
+   "out_tok": 62
+  }
+ ]
+}

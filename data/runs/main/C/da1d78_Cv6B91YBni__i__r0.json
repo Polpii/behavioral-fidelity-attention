@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "da1d78_Cv6B91YBni",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:39+00:00",
+ "seconds": 7.3,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   330.0,
+   490.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  330,
+  490
+ ],
+ "steps": [
+  {
+   "observation": "Blurred login-style card with mascot; no clear Continue button visible yet, grey bar near y=490.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 490,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1398,
+   "out_tok": 68
+  },
+  {
+   "observation": "Grey Continue bar sits under the red circle, matching the target's look",
+   "decision": "found",
+   "x": 330,
+   "y": 490,
+   "belief_present": 85,
+   "fx": 330.0,
+   "fy": 490.0,
+   "in_tok": 1455,
+   "out_tok": 232
+  }
+ ]
+}

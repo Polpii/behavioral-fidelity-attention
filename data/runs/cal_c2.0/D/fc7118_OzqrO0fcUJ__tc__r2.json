@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "fc7118_OzqrO0fcUJ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:57:27+00:00",
+ "seconds": 8.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   150.0,
+   280.0
+  ],
+  [
+   280.0,
+   400.0
+  ],
+  [
+   260.0,
+   450.0
+  ],
+  [
+   330.0,
+   500.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  370,
+  500
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on white card area; blurred image top-left, text '1 of 1' below; no options visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 280,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1237,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on product image; text 'Get Full Animate' overlay, no options label visible yet.",
+   "decision": "fixate",
+   "x": 280,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 280.0,
+   "in_tok": 1294,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on round check button; no 'options' text visible here; text '1 of 1' seen below",
+   "decision": "fixate",
+   "x": 260,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 280.0,
+   "fy": 400.0,
+   "in_tok": 1335,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on '1 of 1' and plus sign; blue bar below, no options label seen yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 260.0,
+   "fy": 450.0,
+   "in_tok": 1375,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on blue bar; 'Options' label sharp at right of bar, matches target.",
+   "decision": "found",
+   "x": 370,
+   "y": 500,
+   "belief_present": 95,
+   "fx": 330.0,
+   "fy": 500.0,
+   "in_tok": 1416,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "890d33_uJMVanpV5-__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "578bc6",
+  "patience": 26,
+  "speed": 0.279,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   180.0,
+   90.0
+  ],
+  [
+   300.0,
+   88.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:10:51+00:00",
+ "seconds": 5.2,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   178.2,
+   65.2
+  ],
+  [
+   307.4,
+   81.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  285,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows document cards with Pending labels; no clear remove button yet; blue region at top-left.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 90,
+   "belief_present": 50,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1498,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue button strip at top shows Add Folder; partially hidden labels to left, need closer look",
+   "decision": "fixate",
+   "x": 300,
+   "y": 88,
+   "belief_present": 40,
+   "fx": 178.2,
+   "fy": 65.2,
+   "in_tok": 1553,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red circle now over a blue Remove button showing the label clearly near top center.",
+   "decision": "found",
+   "x": 285,
+   "y": 87,
+   "belief_present": 92,
+   "fx": 307.4,
+   "fy": 81.0,
+   "in_tok": 1593,
+   "out_tok": 56
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "agent": "B",
+ "task_id": "a76ed6_MNa9S7qYf0",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:19:45+00:00",
+ "seconds": 30.5,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   700.0,
+   450.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  712,
+  456
+ ],
+ "steps": [
+  {
+   "observation": "Sharp area shows a face photo and 'caring in FULL COLOR' banner nearby; target text not yet confirmed.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2102,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze near 'FULL COLOR' banner; target text appears at center of current view, likely here.",
+   "decision": "found",
+   "x": 712,
+   "y": 456,
+   "belief_present": 85,
+   "fx": 700.0,
+   "fy": 450.0,
+   "in_tok": 2102,
+   "out_tok": 64
+  }
+ ]
+}

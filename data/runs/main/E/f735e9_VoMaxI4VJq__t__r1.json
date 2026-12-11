@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   160.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   206.0,
+   60.0
+  ],
+  [
+   206.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:16+00:00",
+ "seconds": 7.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.1,
+   156.6
+  ],
+  [
+   206.3,
+   507.9
+  ],
+  [
+   150.6,
+   136.5
+  ],
+  [
+   206.8,
+   66.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  50
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows only large textured bands; no readable labels yet near centre.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 160,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on timestamp and headline fragment; no CSN label visible yet in this area.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.1,
+   "fy": 156.6,
+   "in_tok": 1372,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation shows body text about Jonathan Toe and Richard Pank; no CSN label here.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 206.3,
+   "fy": 507.9,
+   "in_tok": 1411,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows byline area; no CSN label visible; top logo area unexamined closely.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 150.6,
+   "fy": 136.5,
+   "in_tok": 1454,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on top logo area shows CSN logo clearly in red circle",
+   "decision": "found",
+   "x": 206,
+   "y": 50,
+   "belief_present": 92,
+   "fx": 206.8,
+   "fy": 66.8,
+   "in_tok": 1494,
+   "out_tok": 56
+  }
+ ]
+}

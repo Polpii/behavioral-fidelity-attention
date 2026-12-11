@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de1b9f",
+  "patience": 37,
+  "speed": 0.484,
+  "hasty": 0.492,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   271.0,
+   220.0
+  ],
+  [
+   264.0,
+   470.0
+  ],
+  [
+   250.0,
+   420.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   200.0,
+   630.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:01:47+00:00",
+ "seconds": 9.9,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   264.8,
+   210.6
+  ],
+  [
+   248.4,
+   502.9
+  ],
+  [
+   266.0,
+   421.5
+  ],
+  [
+   133.1,
+   257.8
+  ],
+  [
+   272.1,
+   551.2
+  ],
+  [
+   194.6,
+   646.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  165,
+  628
+ ],
+ "steps": [
+  {
+   "observation": "Blurred menu-like text; 'Windows start' and 'Mode' visible near center, no Language yet.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 220,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1412,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred menu items visible: 'und', 'lock in floating', 'Windows start', 'Mode'; no Language yet",
+   "decision": "fixate",
+   "x": 264,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 264.8,
+   "fy": 210.6,
+   "in_tok": 1470,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current view shows blurred menu items; 'Language' not visible near gaze; lower area unexplored.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 248.4,
+   "fy": 502.9,
+   "in_tok": 1521,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows blurred menu items; no Language visible; upper-left and lower areas unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 266.0,
+   "fy": 421.5,
+   "in_tok": 1564,
+   "out_tok": 68
+  },
+  {
+   "observation": "Menu items visible; Show clock, Run at Windows startup, Dark mode, Taskbar, Arrange by, On Top; no Language yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 133.1,
+   "fy": 257.8,
+   "in_tok": 1608,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current view shows blurred menu items; Language not visible; lower area near Top unexplored",
+   "decision": "fixate",
+   "x": 200,
+   "y": 630,
+   "belief_present": 40,
+   "fx": 272.1,
+   "fy": 551.2,
+   "in_tok": 1666,
+   "out_tok": 62
+  },
+  {
+   "observation": "Language label is visible inside the red circle at bottom-left of menu.",
+   "decision": "found",
+   "x": 165,
+   "y": 628,
+   "belief_present": 95,
+   "fx": 194.6,
+   "fy": 646.7,
+   "in_tok": 1704,
+   "out_tok": 54
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "a44943_X8iVN9cL-B",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:27+00:00",
+ "seconds": 15.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1100.0,
+   260.0
+  ],
+  [
+   1000.0,
+   150.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  150
+ ],
+ "steps": [
+  {
+   "observation": "Blurred hero banner with figures; no clear Good Omens text visible yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2489,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred header region at top shows a large dark banner with Good Omens text near right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 55,
+   "fx": 1100.0,
+   "fy": 260.0,
+   "in_tok": 2490,
+   "out_tok": 61
+  },
+  {
+   "observation": "Good Omens Amazon Original text visible at top right, gaze on it",
+   "decision": "found",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 92,
+   "fx": 1000.0,
+   "fy": 150.0,
+   "in_tok": 2490,
+   "out_tok": 61
+  }
+ ]
+}

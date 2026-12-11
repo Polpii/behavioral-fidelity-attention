@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "4f3f84_7mzJjCEYzQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:29:08+00:00",
+ "seconds": 10.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   100.0,
+   260.0
+  ],
+  [
+   300.0,
+   460.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   330.0,
+   120.0
+  ],
+  [
+   150.0,
+   400.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  150,
+  400
+ ],
+ "steps": [
+  {
+   "observation": "Center shows blurred text fragment 'phone had been connec'; peripheral dark background, no clear target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1235,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows blurred background and partial text; no target seen yet near gaze.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1294,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze area shows blank dark background; no target text visible nearby.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 260,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1329,
+   "out_tok": 56
+  },
+  {
+   "observation": "Gaze area shows blank dark background; no target text visible nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 460,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 260.0,
+   "in_tok": 1361,
+   "out_tok": 56
+  },
+  {
+   "observation": "Gaze area shows blank background; text fragment 'phone had been connected' nearby, target not seen.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 460.0,
+   "in_tok": 1393,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze area shows blank background; text fragment nearby, target not yet seen.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 300.0,
+   "in_tok": 1436,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze area shows dark background and blurred header; target text not visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 120.0,
+   "in_tok": 1472,
+   "out_tok": 58
+  },
+  {
+   "observation": "Center shows 'No phone had been connected' text; target label not seen; all dots visited, areas unchecked remain",
+   "decision": "absent",
+   "x": 150,
+   "y": 400,
+   "belief_present": 15,
+   "fx": 150.0,
+   "fy": 400.0,
+   "in_tok": 1506,
+   "out_tok": 69
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_7LpZoYafha__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8af58",
+  "patience": 17,
+  "speed": -0.36,
+  "hasty": 0.413,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   200.0
+  ],
+  [
+   213.0,
+   290.0
+  ],
+  [
+   222.0,
+   70.0
+  ],
+  [
+   100.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:40+00:00",
+ "seconds": 6.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   213.1,
+   206.1
+  ],
+  [
+   222.3,
+   282.9
+  ],
+  [
+   254.3,
+   68.4
+  ],
+  [
+   108.4,
+   58.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  108,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Center shows WiFi network list text; target not readable yet, peripheral menu items visible",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 62
+  },
+  {
+   "observation": "Menu items visible: 'Wifi places', 'Network usage', 'radio', 'My seen WiFi networks', 'usernames'; none reads Popwifi Connect yet",
+   "decision": "fixate",
+   "x": 213,
+   "y": 290,
+   "belief_present": 45,
+   "fx": 213.1,
+   "fy": 206.1,
+   "in_tok": 1391,
+   "out_tok": 98
+  },
+  {
+   "observation": "Current view shows WiFi radio and network list items; no Popwifi Connect read yet.",
+   "decision": "fixate",
+   "x": 222,
+   "y": 70,
+   "belief_present": 50,
+   "fx": 222.3,
+   "fy": 282.9,
+   "in_tok": 1460,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows top bar area; orange highlighted tab at top-left, text unreadable; menu items below not yet checked near top-left.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 50,
+   "belief_present": 50,
+   "fx": 254.3,
+   "fy": 68.4,
+   "in_tok": 1499,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze at top-left shows orange highlighted tab reading Popwifi Connect, clearly in view",
+   "decision": "found",
+   "x": 108,
+   "y": 52,
+   "belief_present": 95,
+   "fx": 108.4,
+   "fy": 58.5,
+   "in_tok": 1554,
+   "out_tok": 66
+  }
+ ]
+}

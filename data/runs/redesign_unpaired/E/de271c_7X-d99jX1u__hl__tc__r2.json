@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "de271c_7X-d99jX1u__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   240.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:05+00:00",
+ "seconds": 2.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   295.6,
+   606.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  275,
+  632
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows orange, olive-yellow and grey blobs; no clear green button yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1320,
+   "out_tok": 67
+  },
+  {
+   "observation": "Green play button is visible in the sharp region at lower center, labelled play.",
+   "decision": "found",
+   "x": 275,
+   "y": 632,
+   "belief_present": 95,
+   "fx": 295.6,
+   "fy": 606.7,
+   "in_tok": 1376,
+   "out_tok": 60
+  }
+ ]
+}

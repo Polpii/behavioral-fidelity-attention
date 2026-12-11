@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "da1d78_Cv6B91YBni",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:33:32+00:00",
+ "seconds": 4.5,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   330.0,
+   485.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  330,
+  487
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with mascot in center; no Continue button visible near gaze.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 485,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1322,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gray Continue button under email field, appears to match target text.",
+   "decision": "found",
+   "x": 330,
+   "y": 487,
+   "belief_present": 85,
+   "fx": 330.0,
+   "fy": 485.0,
+   "in_tok": 1322,
+   "out_tok": 50
+  }
+ ]
+}

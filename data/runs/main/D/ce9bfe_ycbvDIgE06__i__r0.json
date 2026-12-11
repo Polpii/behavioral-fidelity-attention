@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "ce9bfe_ycbvDIgE06",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:03:21+00:00",
+ "seconds": 9.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   735.0,
+   530.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  735,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible; target 'Find a Pro' link not yet seen; check near red button area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2455,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows a product card with 'Find a Pro'-like blue heading nearby, text unclear",
+   "decision": "fixate",
+   "x": 735,
+   "y": 530,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2508,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows 'Find a Pro' heading in blue within sharp circle; matches target text.",
+   "decision": "found",
+   "x": 735,
+   "y": 530,
+   "belief_present": 95,
+   "fx": 735.0,
+   "fy": 530.0,
+   "in_tok": 2552,
+   "out_tok": 65
+  }
+ ]
+}

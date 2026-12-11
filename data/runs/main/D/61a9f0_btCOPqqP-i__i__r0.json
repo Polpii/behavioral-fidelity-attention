@@ -1,0 +1,494 @@
+{
+ "agent": "D",
+ "task_id": "61a9f0_btCOPqqP-i",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:08:58+00:00",
+ "seconds": 64.8,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   560.0,
+   240.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   900.0,
+   420.0
+  ],
+  [
+   560.0,
+   470.0
+  ],
+  [
+   300.0,
+   280.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   400.0,
+   400.0
+  ],
+  [
+   200.0,
+   340.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   1050.0,
+   80.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   470.0,
+   300.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   100.0,
+   130.0
+  ],
+  [
+   60.0,
+   80.0
+  ],
+  [
+   100.0,
+   380.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   480.0,
+   560.0
+  ],
+  [
+   620.0,
+   400.0
+  ],
+  [
+   780.0,
+   250.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   250.0,
+   500.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   150.0,
+   420.0
+  ],
+  [
+   30.0,
+   490.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  30,
+  491
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a table row of text; target 'Opacity' not visible yet in sharp region.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1821,
+   "out_tok": 64
+  },
+  {
+   "observation": "Table rows of text visible; target 'Opacity' not seen yet; peripheral layout suggests more content.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 560.0,
+   "fy": 240.0,
+   "in_tok": 1874,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current sharp area shows table header and rows; no Opacity text seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 1919,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current sharp area is empty white space; no Opacity text visible near gaze.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 420.0,
+   "in_tok": 1954,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current sharp area shows dates and amounts list; no Opacity text visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 560.0,
+   "fy": 470.0,
+   "in_tok": 1989,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp area shows color picker values; no Opacity text visible; unexplored areas remain left and bottom.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 280.0,
+   "in_tok": 2026,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current sharp area shows numeric list only; no Opacity text visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 560.0,
+   "in_tok": 2071,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current sharp area shows numeric list only; target Opacity not seen; left side unexplored near color picker.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 340,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 400.0,
+   "in_tok": 2106,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze is on color picker; left lower area and bottom-right unexplored, no Opacity text seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 340.0,
+   "in_tok": 2150,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on empty light area bottom-left; no Opacity text visible yet, left-lower region unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 560.0,
+   "in_tok": 2196,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on empty light area bottom-left; target not seen, unexplored regions remain on right and bottom.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 120.0,
+   "fy": 560.0,
+   "in_tok": 2242,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on empty light area bottom-right; no Opacity text visible; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2288,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right panel is empty light area; unexplored regions remain in upper right and center-bottom.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2332,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top-right region; a blank white bar near top right, no Opacity text visible yet.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 80,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 120.0,
+   "in_tok": 2372,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top-right toolbar area; blank bar, no Opacity text seen; many regions unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 1050.0,
+   "fy": 80.0,
+   "in_tok": 2414,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp area is bottom-right table amounts; no Opacity text visible; upper-left and center unexplored.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 560.0,
+   "in_tok": 2460,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp area shows table text; no Opacity label visible; upper-left toolbar unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 300.0,
+   "in_tok": 2507,
+   "out_tok": 66
+  },
+  {
+   "observation": "Color picker and table visible; upper-left toolbar and left area unexplored, no Opacity label yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 2549,
+   "out_tok": 68
+  },
+  {
+   "observation": "Upper-left toolbar area near gaze unexplored; checking the left toolbar icons for Opacity label.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 80,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 130.0,
+   "in_tok": 2593,
+   "out_tok": 75
+  },
+  {
+   "observation": "Upper-left toolbar icons visible near gaze; no Opacity label seen; left lower area unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 80.0,
+   "in_tok": 2639,
+   "out_tok": 75
+  },
+  {
+   "observation": "Lower-left area near bottom-left toolbar and sidebar still unexplored; no Opacity label seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 380.0,
+   "in_tok": 2685,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom-left red circle area; sharp region shows little; unexplored lower-center table rows remain.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 600.0,
+   "in_tok": 2733,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on bottom table rows; no Opacity text visible; unexplored areas remain in center-bottom and middle.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 480.0,
+   "fy": 560.0,
+   "in_tok": 2780,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on red-circled table area; no Opacity label seen; center-left and top unexplored.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 620.0,
+   "fy": 400.0,
+   "in_tok": 2829,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp area shows empty white space; target Opacity not seen; unexplored center-top and middle-left regions remain.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 780.0,
+   "fy": 250.0,
+   "in_tok": 2870,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current sharp area near top shows toolbar and empty white space; no Opacity text seen.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 120.0,
+   "in_tok": 2919,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; no Opacity label seen. Unexplored: middle-left area near color picker lower part and center table bottom.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 120.0,
+   "in_tok": 2958,
+   "out_tok": 75
+  },
+  {
+   "observation": "Many regions checked; left-middle near color picker lower part unexplored, no Opacity label seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 500.0,
+   "in_tok": 3009,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; left-middle area near color picker lower part still unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 470.0,
+   "in_tok": 3051,
+   "out_tok": 59
+  },
+  {
+   "observation": "Many regions checked; the left slider area near color picker remains unexplored; no Opacity label seen.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 490,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 420.0,
+   "in_tok": 3086,
+   "out_tok": 66
+  },
+  {
+   "observation": "Opacity label appears directly under my gaze at left, inside the sharp region.",
+   "decision": "found",
+   "x": 30,
+   "y": 491,
+   "belief_present": 92,
+   "fx": 30.0,
+   "fy": 490.0,
+   "in_tok": 3128,
+   "out_tok": 235
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "b2165e_92xbTLliPA",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:09:04+00:00",
+ "seconds": 7.7,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   150.0,
+   120.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  104,
+  61
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows dark and bright blobs; no readable text near gaze point.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1880,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze near 'mother sets' text; target 'Information' not visible here, likely elsewhere in periphery.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1931,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red 'Information' heading sits at top-left, matching the target text.",
+   "decision": "found",
+   "x": 104,
+   "y": 61,
+   "belief_present": 92,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 1978,
+   "out_tok": 285
+  }
+ ]
+}

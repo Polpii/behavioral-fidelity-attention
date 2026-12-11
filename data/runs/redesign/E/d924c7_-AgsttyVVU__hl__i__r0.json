@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2b0a5b",
+  "patience": 16,
+  "speed": -0.248,
+  "hasty": 0.102,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1200.0,
+   300.0
+  ],
+  [
+   800.0,
+   520.0
+  ],
+  [
+   560.0,
+   520.0
+  ],
+  [
+   1200.0,
+   500.0
+  ],
+  [
+   1290.0,
+   450.0
+  ],
+  [
+   1290.0,
+   460.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:15:44+00:00",
+ "seconds": 21.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1136.4,
+   271.4
+  ],
+  [
+   808.0,
+   500.3
+  ],
+  [
+   524.6,
+   499.0
+  ],
+  [
+   1307.5,
+   427.0
+  ],
+  [
+   1285.8,
+   450.5
+  ],
+  [
+   1289.6,
+   459.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1289,
+  459
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows colorful blobs; center has dark gap between white-bordered panels, no clear poster visible yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2756,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on dark gray area top right; periphery shows white-bordered panels with colorful images, one near center-right with poster-like colors.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1136.4,
+   "fy": 271.4,
+   "in_tok": 2821,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current center shows a person photo in a panel, not the target poster; left panel is dark, unexplored.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 808.0,
+   "fy": 500.3,
+   "in_tok": 2875,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows dark panel with bearded man in headdress, not the target poster; right side unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 524.6,
+   "fy": 499.0,
+   "in_tok": 2917,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on right panel showing people in dark clothing, possibly the target poster; needs closer check.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 450,
+   "belief_present": 55,
+   "fx": 1307.5,
+   "fy": 427.0,
+   "in_tok": 2962,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right panel shows three people in dark clothing, matching target poster figures; needs closer check of title text.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 460,
+   "belief_present": 60,
+   "fx": 1285.8,
+   "fy": 450.5,
+   "in_tok": 3005,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right panel shows three people in dark clothing matching target figures; title text not yet readable.",
+   "decision": "found",
+   "x": 1289,
+   "y": 459,
+   "belief_present": 80,
+   "fx": 1289.6,
+   "fy": 459.5,
+   "in_tok": 3048,
+   "out_tok": 61
+  }
+ ]
+}

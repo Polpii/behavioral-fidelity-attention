@@ -1,0 +1,190 @@
+{
+ "agent": "C",
+ "task_id": "48a5a0_PAFKq_UxJL",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:51:51+00:00",
+ "seconds": 42.3,
+ "W": 1024,
+ "H": 819,
+ "fixations": [
+  [
+   512.0,
+   409.5
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   700.0,
+   150.0
+  ],
+  [
+   850.0,
+   500.0
+  ],
+  [
+   600.0,
+   650.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   150.0,
+   450.0
+  ],
+  [
+   500.0,
+   250.0
+  ],
+  [
+   850.0,
+   200.0
+  ],
+  [
+   600.0,
+   350.0
+  ],
+  [
+   300.0,
+   250.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  300,
+  250
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a white panel top-left and grey background; no green element visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 512.0,
+   "fy": 409.5,
+   "in_tok": 1925,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at white panel top-left; text items visible but none clearly INSTALL or green.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 1977,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at empty grey area top-right; no green element visible in periphery there.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 150.0,
+   "in_tok": 2016,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at lower-right grey area; no green element visible in periphery here; large unexplored regions remain.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 850.0,
+   "fy": 500.0,
+   "in_tok": 2051,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at lower-center grey area; no green element visible in periphery here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 650.0,
+   "in_tok": 2095,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze at bottom-left grey area; no green element visible; left-middle and bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 450,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 700.0,
+   "in_tok": 2129,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at left-middle grey area; no green element visible in periphery here.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 450.0,
+   "in_tok": 2174,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze at center-top grey area; no green element visible; upper-right and bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 500.0,
+   "fy": 250.0,
+   "in_tok": 2208,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at upper-right grey area; no green element visible in periphery here.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 350,
+   "belief_present": 40,
+   "fx": 850.0,
+   "fy": 200.0,
+   "in_tok": 2251,
+   "out_tok": 58
+  },
+  {
+   "observation": "Center-area grey region under gaze shows no green element; remaining unexplored areas are sparse.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 350.0,
+   "in_tok": 2285,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows white panel top-left with text; no green INSTALL visible; many areas checked.",
+   "decision": "absent",
+   "x": 300,
+   "y": 250,
+   "belief_present": 12,
+   "fx": 300.0,
+   "fy": 250.0,
+   "in_tok": 2326,
+   "out_tok": 63
+  }
+ ]
+}

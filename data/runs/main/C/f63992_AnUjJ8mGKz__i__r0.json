@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "f63992_AnUjJ8mGKz",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:35+00:00",
+ "seconds": 14.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   60.0,
+   680.0
+  ],
+  [
+   205.0,
+   366.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   350.0,
+   150.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  350,
+  150
+ ],
+ "steps": [
+  {
+   "observation": "Blurred pink and magenta layout with woman's face and text; no blue button visible near gaze",
+   "decision": "fixate",
+   "x": 60,
+   "y": 680,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1230,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blue dot near center-right edge; QR code and small text bottom-left, no Alabama button seen yet",
+   "decision": "fixate",
+   "x": 205,
+   "y": 366,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 680.0,
+   "in_tok": 1283,
+   "out_tok": 73
+  },
+  {
+   "observation": "Pink poster with woman and script text; no blue Alabama button seen in periphery yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 205.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows pink poster with AVON text; no blue Alabama button visible in periphery.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 1365,
+   "out_tok": 64
+  },
+  {
+   "observation": "Poster with woman and AVON text; no blue Alabama button visible in periphery",
+   "decision": "fixate",
+   "x": 350,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 300.0,
+   "in_tok": 1405,
+   "out_tok": 60
+  },
+  {
+   "observation": "Pink poster with AVON text; no blue Alabama button visible anywhere yet.",
+   "decision": "absent",
+   "x": 350,
+   "y": 150,
+   "belief_present": 10,
+   "fx": 350.0,
+   "fy": 150.0,
+   "in_tok": 1441,
+   "out_tok": 61
+  }
+ ]
+}

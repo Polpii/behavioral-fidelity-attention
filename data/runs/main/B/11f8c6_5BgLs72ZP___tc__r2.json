@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "11f8c6_5BgLs72ZP_",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:42+00:00",
+ "seconds": 12.1,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   1100.0,
+   450.0
+  ],
+  [
+   1066.0,
+   493.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a lips print and signature; no clear Undo button here.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 450,
+   "belief_present": 60,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1794,
+   "out_tok": 61
+  },
+  {
+   "observation": "Radial menu visible; Undo icon at lower-left of wheel, unclear label blurred",
+   "decision": "fixate",
+   "x": 1066,
+   "y": 493,
+   "belief_present": 70,
+   "fx": 1100.0,
+   "fy": 450.0,
+   "in_tok": 1795,
+   "out_tok": 65
+  },
+  {
+   "observation": "Pie menu with Undo icon sharp near gaze point, label visible below icon.",
+   "decision": "found",
+   "x": 1066,
+   "y": 492,
+   "belief_present": 92,
+   "fx": 1066.0,
+   "fy": 493.0,
+   "in_tok": 1795,
+   "out_tok": 60
+  }
+ ]
+}

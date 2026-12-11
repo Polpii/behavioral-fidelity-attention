@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "da1d78_Cv6B91YBni__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0a02de",
+  "patience": 25,
+  "speed": 0.087,
+  "hasty": 0.1,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   330.0,
+   470.0
+  ],
+  [
+   330.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:46+00:00",
+ "seconds": 4.6,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   313.7,
+   446.0
+  ],
+  [
+   332.2,
+   498.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  332,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Center shows a cartoon character in red circle; peripheral blurred shapes, no Continue button seen yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1503,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze near email field; grey Continue button visible just below it in periphery",
+   "decision": "fixate",
+   "x": 330,
+   "y": 492,
+   "belief_present": 70,
+   "fx": 313.7,
+   "fy": 446.0,
+   "in_tok": 1561,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on grey Continue button, text inside red circle appears to match target.",
+   "decision": "found",
+   "x": 332,
+   "y": 492,
+   "belief_present": 92,
+   "fx": 332.2,
+   "fy": 498.0,
+   "in_tok": 1594,
+   "out_tok": 56
+  }
+ ]
+}

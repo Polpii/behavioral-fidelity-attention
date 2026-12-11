@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "509783_XbCXTiSw1z__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "cc4b02",
+  "patience": 32,
+  "speed": -0.455,
+  "hasty": 0.348,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   255.0,
+   370.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:08+00:00",
+ "seconds": 2.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   266.1,
+   372.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  266,
+  372
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on central window; right panel shows Happy Birthday card, likely target.",
+   "decision": "fixate",
+   "x": 255,
+   "y": 370,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1337,
+   "out_tok": 65
+  },
+  {
+   "observation": "Happy Birthday card sits in the right panel under current gaze; looks like target",
+   "decision": "found",
+   "x": 266,
+   "y": 372,
+   "belief_present": 85,
+   "fx": 266.1,
+   "fy": 372.6,
+   "in_tok": 1386,
+   "out_tok": 62
+  }
+ ]
+}

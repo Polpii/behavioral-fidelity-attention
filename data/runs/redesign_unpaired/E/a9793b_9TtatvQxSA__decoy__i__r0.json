@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "a9793b_9TtatvQxSA__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a02b6",
+  "patience": 21,
+  "speed": -0.197,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   720.0,
+   600.0
+  ],
+  [
+   1250.0,
+   700.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   180.0,
+   560.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1060.0,
+   545.0
+  ],
+  [
+   1074.0,
+   546.0
+  ],
+  [
+   1075.0,
+   547.0
+  ],
+  [
+   1075.0,
+   540.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:32+00:00",
+ "seconds": 33.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   715.3,
+   606.9
+  ],
+  [
+   1288.9,
+   725.2
+  ],
+  [
+   686.5,
+   826.7
+  ],
+  [
+   339.0,
+   713.6
+  ],
+  [
+   230.1,
+   573.8
+  ],
+  [
+   993.8,
+   530.5
+  ],
+  [
+   1074.0,
+   546.1
+  ],
+  [
+   1074.0,
+   546.0
+  ],
+  [
+   1074.8,
+   547.0
+  ],
+  [
+   1074.7,
+   540.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1074,
+  546
+ ],
+ "steps": [
+  {
+   "observation": "Dark blurred blob in center; peripheral layout shows no obvious button; check lower area.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2647,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on a white strip with a figure below; no legible button nearby, periphery shows no obvious dark button.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 715.3,
+   "fy": 606.9,
+   "in_tok": 2700,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red pants image in lower right, no visible button text; peripheral area unclear.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 1288.9,
+   "fy": 725.2,
+   "in_tok": 2747,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze on shirt model; no legible SHOP NOW button seen yet, periphery unclear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 686.5,
+   "fy": 826.7,
+   "in_tok": 2782,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower-left area shows blurred shapes; no legible SHOP NOW button near current gaze.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 339.0,
+   "fy": 713.6,
+   "in_tok": 2826,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on 'ARK LATEST' text strip; no SHOP NOW visible yet, need check other areas",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 230.1,
+   "fy": 573.8,
+   "in_tok": 2868,
+   "out_tok": 72
+  },
+  {
+   "observation": "Orange-outlined dark element near gaze; possible button beside tank top, needs close look.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 545,
+   "belief_present": 40,
+   "fx": 993.8,
+   "fy": 530.5,
+   "in_tok": 2915,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on orange-outlined dark box near banner; looks like a dark button, needs close check.",
+   "decision": "fixate",
+   "x": 1074,
+   "y": 546,
+   "belief_present": 45,
+   "fx": 1074.0,
+   "fy": 546.1,
+   "in_tok": 2955,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on orange-outlined dark box; text not yet legible, looks like button area",
+   "decision": "fixate",
+   "x": 1075,
+   "y": 547,
+   "belief_present": 45,
+   "fx": 1074.0,
+   "fy": 546.0,
+   "in_tok": 2998,
+   "out_tok": 63
+  },
+  {
+   "observation": "Orange-outlined dark box under gaze still unreadable; likely the button but needs confirmation up close.",
+   "decision": "fixate",
+   "x": 1075,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 1074.8,
+   "fy": 547.0,
+   "in_tok": 3037,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange-outlined dark box under gaze still unreadable; gaze has stayed here several fixations.",
+   "decision": "found",
+   "x": 1074,
+   "y": 546,
+   "belief_present": 80,
+   "fx": 1074.7,
+   "fy": 540.2,
+   "in_tok": 3082,
+   "out_tok": 66
+  }
+ ]
+}

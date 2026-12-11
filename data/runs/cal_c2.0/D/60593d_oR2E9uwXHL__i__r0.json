@@ -1,0 +1,164 @@
+{
+ "agent": "D",
+ "task_id": "60593d_oR2E9uwXHL",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:29+00:00",
+ "seconds": 27.9,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   600.0,
+   150.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   450.0,
+   800.0
+  ],
+  [
+   200.0,
+   850.0
+  ],
+  [
+   600.0,
+   860.0
+  ],
+  [
+   690.0,
+   835.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  690,
+  835
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows red banner with text and white area below; no readable target yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1810,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp view shows Morgridge image card; no Create PivotTable text here, only blurred periphery.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 600.0,
+   "in_tok": 1859,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred periphery shows banner and photo; no button-like Create PivotTable visible yet",
+   "decision": "fixate",
+   "x": 600,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 1903,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows a photo of a smiling woman; no Create PivotTable button here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 150.0,
+   "in_tok": 1943,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows right card text fragments; no Create PivotTable button visible here.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 650.0,
+   "in_tok": 1982,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at lower-center card; text blurred; no Create PivotTable button seen yet in periphery.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 850,
+   "belief_present": 40,
+   "fx": 450.0,
+   "fy": 800.0,
+   "in_tok": 2019,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom-left area; lower region blank white, no button-like text visible.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 850.0,
+   "in_tok": 2063,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at bottom-right; faint red text near right edge, unclear; check it.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 835,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 860.0,
+   "in_tok": 2100,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at bottom-right shows Sea all news link; no Create PivotTable button seen yet",
+   "decision": "absent",
+   "x": 690,
+   "y": 835,
+   "belief_present": 8,
+   "fx": 690.0,
+   "fy": 835.0,
+   "in_tok": 2137,
+   "out_tok": 70
+  }
+ ]
+}

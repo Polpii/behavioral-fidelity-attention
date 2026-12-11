@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "ede16b_mJ6-_VL9MQ__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4249f0",
+  "patience": 15,
+  "speed": -0.165,
+  "hasty": 0.073,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   830.0,
+   470.0
+  ],
+  [
+   640.0,
+   295.0
+  ],
+  [
+   400.0,
+   240.0
+  ],
+  [
+   1000.0,
+   230.0
+  ],
+  [
+   1200.0,
+   300.0
+  ],
+  [
+   1240.0,
+   230.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   1140.0,
+   700.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:54:17+00:00",
+ "seconds": 23.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   847.2,
+   474.0
+  ],
+  [
+   613.0,
+   272.6
+  ],
+  [
+   404.1,
+   212.7
+  ],
+  [
+   1058.6,
+   232.0
+  ],
+  [
+   1210.6,
+   297.9
+  ],
+  [
+   1232.5,
+   233.9
+  ],
+  [
+   1065.2,
+   638.1
+  ],
+  [
+   1133.4,
+   709.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1133,
+  703
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; a dark panel with a hand and a text block to the right showing partial text 'PI' and 'aver'.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2542,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows news headline text about Modi DNA remark; not the target label yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 295,
+   "belief_present": 50,
+   "fx": 847.2,
+   "fy": 474.0,
+   "in_tok": 2605,
+   "out_tok": 62
+  },
+  {
+   "observation": "Nav bar with Shows, Photos; headline text below; no NEWS18 PICKS seen yet",
+   "decision": "fixate",
+   "x": 400,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 613.0,
+   "fy": 272.6,
+   "in_tok": 2643,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar partially visible; no NEWS18 PICKS label seen yet; check the right side of nav.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 230,
+   "belief_present": 50,
+   "fx": 404.1,
+   "fy": 212.7,
+   "in_tok": 2687,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right nav area near gaze is a red bar with blurred elements; no readable NEWS18 PICKS yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 1058.6,
+   "fy": 232.0,
+   "in_tok": 2733,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right side near gaze shows blurred blue button labelled partially; not yet readable as NEWS18 PICKS.",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 1210.6,
+   "fy": 297.9,
+   "in_tok": 2781,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right nav shows PROPERTY button; NEWS18 PICKS not readable yet; large unexplored areas remain.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 1232.5,
+   "fy": 233.9,
+   "in_tok": 2830,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze near right-side orange button partly reading 'NEW'; likely NEWS18 PICKS label, needs closer check.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 700,
+   "belief_present": 70,
+   "fx": 1065.2,
+   "fy": 638.1,
+   "in_tok": 2881,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze shows orange label reading NEWS18 PICKS clearly inside red circle.",
+   "decision": "found",
+   "x": 1133,
+   "y": 703,
+   "belief_present": 97,
+   "fx": 1133.4,
+   "fy": 709.9,
+   "in_tok": 2935,
+   "out_tok": 64
+  }
+ ]
+}

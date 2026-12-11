@@ -1,0 +1,175 @@
+{
+ "agent": "C",
+ "task_id": "fc7118_OzqrO0fcUJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:30+00:00",
+ "seconds": 50.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   380.0,
+   45.0
+  ],
+  [
+   150.0,
+   620.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   60.0,
+   110.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   330.0,
+   420.0
+  ],
+  [
+   370.0,
+   500.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  370,
+  500
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen with image card and blue Print button; no clear Options text visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1223,
+   "out_tok": 61
+  },
+  {
+   "observation": "Peripheral view shows top bar with Manage Printers and gear icon; no Options text clear yet",
+   "decision": "fixate",
+   "x": 380,
+   "y": 45,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 1273,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gear icon and plus/menu icons at top right; no Options text visible; target text likely elsewhere.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 45.0,
+   "in_tok": 1315,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view blurred; bottom settings list visible, no Options text seen; check other areas",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 620.0,
+   "in_tok": 1359,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred screen; sharp area shows only the image card, no Options text; unexplored regions remain at top-left and left-middle.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 110,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 300.0,
+   "in_tok": 1396,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current view sharp near top-left; Gallery card visible, no Options text; left-middle unexplored",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 110.0,
+   "in_tok": 1447,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left-middle area sharp now shows only blurred background; no Options text yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 300.0,
+   "in_tok": 1489,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left-middle sharp area empty; unexplored regions remain, including bottom-left and right side near Print",
+   "decision": "fixate",
+   "x": 330,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 420.0,
+   "in_tok": 1533,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right side of the settings tab bar shows a bold label near the bottom right, possibly Options.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 420.0,
+   "in_tok": 1576,
+   "out_tok": 130
+  },
+  {
+   "observation": "Bold Options label appears at right of settings tab bar, near current gaze point; looks matching.",
+   "decision": "found",
+   "x": 370,
+   "y": 500,
+   "belief_present": 92,
+   "fx": 370.0,
+   "fy": 500.0,
+   "in_tok": 1616,
+   "out_tok": 67
+  }
+ ]
+}

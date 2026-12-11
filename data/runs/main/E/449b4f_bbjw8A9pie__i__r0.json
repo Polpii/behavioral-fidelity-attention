@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "449b4f_bbjw8A9pie",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d325c0",
+  "patience": 20,
+  "speed": 0.143,
+  "hasty": 0.028,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   130.0,
+   330.0
+  ],
+  [
+   230.0,
+   280.0
+  ],
+  [
+   276.0,
+   219.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:16+00:00",
+ "seconds": 5.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   128.2,
+   349.5
+  ],
+  [
+   221.9,
+   284.7
+  ],
+  [
+   270.2,
+   216.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  280,
+  218
+ ],
+ "steps": [
+  {
+   "observation": "Central cluster of colored tiles visible; text unreadable in periphery; no clear Seat map label yet.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1338,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Booking date and Budget hotels; no Seat map text seen yet.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 128.2,
+   "fy": 349.5,
+   "in_tok": 1396,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze near Local tile; top-right cell shows Seat label partially visible, text unclear.",
+   "decision": "fixate",
+   "x": 276,
+   "y": 219,
+   "belief_present": 45,
+   "fx": 221.9,
+   "fy": 284.7,
+   "in_tok": 1434,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Seat map label, text reads Seat map inside red circle; matches target.",
+   "decision": "found",
+   "x": 280,
+   "y": 218,
+   "belief_present": 95,
+   "fx": 270.2,
+   "fy": 216.8,
+   "in_tok": 1475,
+   "out_tok": 65
+  }
+ ]
+}

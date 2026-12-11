@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   60.0
+  ],
+  [
+   120.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:59+00:00",
+ "seconds": 3.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   269.7,
+   101.2
+  ],
+  [
+   100.0,
+   59.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  30,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; yellow band at top, dark noisy band at bottom.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1360,
+   "out_tok": 59
+  },
+  {
+   "observation": "Yellow header with partially hidden title 'arches' near top; target likely there, left side unclear.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 269.7,
+   "fy": 101.2,
+   "in_tok": 1408,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on header title; hamburger icon and 'Recent flight searches' title visible at top-left, matches target.",
+   "decision": "found",
+   "x": 30,
+   "y": 52,
+   "belief_present": 92,
+   "fx": 100.0,
+   "fy": 59.9,
+   "in_tok": 1449,
+   "out_tok": 69
+  }
+ ]
+}

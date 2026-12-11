@@ -1,0 +1,220 @@
+{
+ "agent": "C",
+ "task_id": "7b6601_iqLbC24_jF",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:48:17+00:00",
+ "seconds": 63.3,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   1000.0,
+   760.0
+  ],
+  [
+   1150.0,
+   768.0
+  ],
+  [
+   300.0,
+   770.0
+  ],
+  [
+   1100.0,
+   820.0
+  ],
+  [
+   1000.0,
+   655.0
+  ],
+  [
+   1200.0,
+   470.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1120.0,
+   560.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1100.0,
+   165.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   740.0,
+   167.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  740,
+  167
+ ],
+ "steps": [
+  {
+   "observation": "Blurred product photo with stamped text; no grey-background 'the collection' element visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 760,
+   "belief_present": 50,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2530,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows blurred text near a red small label at right; target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 768,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 760.0,
+   "in_tok": 2584,
+   "out_tok": 69
+  },
+  {
+   "observation": "Red circle shows 'view more' link; body text nearby is blurred, no grey-background 'the collection' label seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 770,
+   "belief_present": 60,
+   "fx": 1150.0,
+   "fy": 768.0,
+   "in_tok": 2624,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp view shows necklace label; no grey 'the collection' element here; body text blurred, need other areas",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 770.0,
+   "in_tok": 2674,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp view shows necklace area; no grey-background collection element; try body text line",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 655,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 820.0,
+   "in_tok": 2719,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp text here reads 'modern forms. This collection is' but no grey-background target label seen yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 655.0,
+   "in_tok": 2755,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp text reads 'This collection is' in body; no grey-background button seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 1200.0,
+   "fy": 470.0,
+   "in_tok": 2799,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on grey image area; text 'This collection is' seen but no grey button yet.",
+   "decision": "fixate",
+   "x": 1120,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2838,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on grey image area; body text 'This collection is' seen, no grey button yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 1120.0,
+   "fy": 560.0,
+   "in_tok": 2877,
+   "out_tok": 64
+  },
+  {
+   "observation": "Grey image area and body text seen; target label not yet confirmed; check nav bar region",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 165,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 470.0,
+   "in_tok": 2917,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on nav bar; CONTACT and VIEW CART visible, no grey 'the collection' element seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 165.0,
+   "in_tok": 2955,
+   "out_tok": 75
+  },
+  {
+   "observation": "Blurred nav items left of NEWS; a grey tab near x=740 is unchecked.",
+   "decision": "fixate",
+   "x": 740,
+   "y": 167,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 470.0,
+   "in_tok": 3006,
+   "out_tok": 226
+  },
+  {
+   "observation": "Gaze on THE COLLECTION nav tab; label sharp now, appears white-grey tab, verifying target.",
+   "decision": "found",
+   "x": 740,
+   "y": 167,
+   "belief_present": 85,
+   "fx": 740.0,
+   "fy": 167.0,
+   "in_tok": 3046,
+   "out_tok": 70
+  }
+ ]
+}

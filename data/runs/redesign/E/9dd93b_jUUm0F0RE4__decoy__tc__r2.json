@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7da9c0",
+  "patience": 16,
+  "speed": -0.404,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1010.0,
+   470.0
+  ],
+  [
+   975.0,
+   520.0
+  ],
+  [
+   975.0,
+   520.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1000.0,
+   430.0
+  ],
+  [
+   955.0,
+   440.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1030.0,
+   545.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1012.0,
+   500.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:37:55+00:00",
+ "seconds": 28.3,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   962.5,
+   501.2
+  ],
+  [
+   974.1,
+   522.9
+  ],
+  [
+   974.6,
+   520.0
+  ],
+  [
+   997.8,
+   463.4
+  ],
+  [
+   998.7,
+   427.5
+  ],
+  [
+   949.5,
+   452.1
+  ],
+  [
+   1009.5,
+   533.4
+  ],
+  [
+   1029.6,
+   545.4
+  ],
+  [
+   1013.0,
+   500.0
+  ],
+  [
+   1012.0,
+   500.1
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1012,
+  500
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; orange blob at right, dark clutter top and left, no readable text yet.",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1956,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange panel at right under gaze; text not yet readable, need closer look.",
+   "decision": "fixate",
+   "x": 975,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 962.5,
+   "fy": 501.2,
+   "in_tok": 2009,
+   "out_tok": 63
+  },
+  {
+   "observation": "Orange panel under gaze shows blurry shapes; text still not readable, need closer look.",
+   "decision": "fixate",
+   "x": 975,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 974.1,
+   "fy": 522.9,
+   "in_tok": 2043,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange panel under gaze still blurry; need to check label text nearby.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 974.6,
+   "fy": 520.0,
+   "in_tok": 2082,
+   "out_tok": 58
+  },
+  {
+   "observation": "Orange panel under gaze still unreadable; label text not yet legible, try upper part of panel.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 430,
+   "belief_present": 60,
+   "fx": 997.8,
+   "fy": 463.4,
+   "in_tok": 2115,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on orange panel top; label text still unreadable, check panel lower-left area.",
+   "decision": "fixate",
+   "x": 955,
+   "y": 440,
+   "belief_present": 70,
+   "fx": 998.7,
+   "fy": 427.5,
+   "in_tok": 2156,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange panel under gaze still unreadable; text not legible yet, need closer check of lower panel.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 70,
+   "fx": 949.5,
+   "fy": 452.1,
+   "in_tok": 2194,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange panel under gaze still unreadable; lower-right area of panel not yet checked closely.",
+   "decision": "fixate",
+   "x": 1030,
+   "y": 545,
+   "belief_present": 70,
+   "fx": 1009.5,
+   "fy": 533.4,
+   "in_tok": 2237,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange panel under gaze still unreadable; text not legible yet, all panel dots checked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 1029.6,
+   "fy": 545.4,
+   "in_tok": 2279,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange panel under gaze still unreadable; text not legible despite many fixations, panel is the candidate.",
+   "decision": "fixate",
+   "x": 1012,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 1013.0,
+   "fy": 500.0,
+   "in_tok": 2320,
+   "out_tok": 74
+  },
+  {
+   "observation": "Orange panel still unreadable after many fixations; text never legible at this spot.",
+   "decision": "absent",
+   "x": 1012,
+   "y": 500,
+   "belief_present": 25,
+   "fx": 1012.0,
+   "fy": 500.1,
+   "in_tok": 2365,
+   "out_tok": 64
+  }
+ ]
+}

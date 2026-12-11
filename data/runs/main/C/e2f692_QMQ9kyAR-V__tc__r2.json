@@ -1,0 +1,265 @@
+{
+ "agent": "C",
+ "task_id": "e2f692_QMQ9kyAR-V",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:48:35+00:00",
+ "seconds": 73.0,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   180.0,
+   350.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   700.0,
+   760.0
+  ],
+  [
+   1200.0,
+   400.0
+  ],
+  [
+   700.0,
+   830.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   200.0,
+   790.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   200.0,
+   840.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   1150.0,
+   860.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   960.0,
+   700.0
+  ],
+  [
+   878.0,
+   580.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  878,
+  580
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; central text block visible, green box lower-right of text area, no clear target yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2431,
+   "out_tok": 63
+  },
+  {
+   "observation": "Green Acorn green box is sharp here; not Countryside. Left green area blurred near top-left.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 350,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 650.0,
+   "in_tok": 2483,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on South East Cornwall logo; no Countryside label here, nearby text blurred.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 350.0,
+   "in_tok": 2525,
+   "out_tok": 65
+  },
+  {
+   "observation": "Late Availability box is sharp here; not Countryside. Green box at right checked earlier.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 760,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 620.0,
+   "in_tok": 2566,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on More details link of Green Acorn box; Countryside not seen. Green-tinted areas on right side are blurred.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 760.0,
+   "in_tok": 2605,
+   "out_tok": 76
+  },
+  {
+   "observation": "Right photo strip blurred; green-tinted areas not yet checked closely near left nav lower area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 830,
+   "belief_present": 40,
+   "fx": 1200.0,
+   "fy": 400.0,
+   "in_tok": 2657,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at lower center; Green Acorn box checked, Countryside not seen; left nav lower area unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 830.0,
+   "in_tok": 2699,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on left nav, sharp items near Traffic Information; Countryside not seen; lower nav unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 790,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 700.0,
+   "in_tok": 2747,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on left nav near Traffic Information; lower nav items still unchecked, Countryside not seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 790.0,
+   "in_tok": 2795,
+   "out_tok": 69
+  },
+  {
+   "observation": "Left nav lower area unchecked; gaze currently near Members Pages; Countryside not yet seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 840,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 2840,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom-left nav; Countryside not seen. Lower-right and bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 840.0,
+   "in_tok": 2884,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on right photo of ponies; no Countryside label visible; lower-right area unchecked.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 780.0,
+   "in_tok": 2932,
+   "out_tok": 68
+  },
+  {
+   "observation": "Ponies photo sharp here; no Countryside label. Bottom-left and lower-right areas still unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 1150.0,
+   "fy": 860.0,
+   "in_tok": 2976,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on ponies photo; no Countryside label seen; bottom-left green area near stones unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3024,
+   "out_tok": 69
+  },
+  {
+   "observation": "Vertical blurred word 'Country...' on the middle-right photo's left edge, likely the Countryside label.",
+   "decision": "fixate",
+   "x": 878,
+   "y": 580,
+   "belief_present": 75,
+   "fx": 960.0,
+   "fy": 700.0,
+   "in_tok": 3069,
+   "out_tok": 187
+  },
+  {
+   "observation": "Gaze on vertical word 'Countryside' on middle-right photo, sharp enough to read label.",
+   "decision": "found",
+   "x": 878,
+   "y": 580,
+   "belief_present": 95,
+   "fx": 878.0,
+   "fy": 580.0,
+   "in_tok": 3115,
+   "out_tok": 65
+  }
+ ]
+}

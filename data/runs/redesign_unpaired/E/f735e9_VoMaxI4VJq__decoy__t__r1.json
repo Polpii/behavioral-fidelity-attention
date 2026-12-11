@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   300.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:30+00:00",
+ "seconds": 4.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   208.7,
+   116.7
+  ],
+  [
+   292.0,
+   45.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  240,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view shows only banded textures; no readable labels near center.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze shows CSN logo at top, likely the target; verifying the label.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 50,
+   "belief_present": 70,
+   "fx": 208.7,
+   "fy": 116.7,
+   "in_tok": 1370,
+   "out_tok": 60
+  },
+  {
+   "observation": "CSN logo visible at top, gaze near it; label appears to read CSN",
+   "decision": "found",
+   "x": 240,
+   "y": 52,
+   "belief_present": 92,
+   "fx": 292.0,
+   "fy": 45.3,
+   "in_tok": 1406,
+   "out_tok": 56
+  }
+ ]
+}

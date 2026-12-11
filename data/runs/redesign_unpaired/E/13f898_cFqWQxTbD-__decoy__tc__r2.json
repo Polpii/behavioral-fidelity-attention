@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   120.0,
+   345.0
+  ],
+  [
+   150.0,
+   260.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:30+00:00",
+ "seconds": 4.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   115.5,
+   354.7
+  ],
+  [
+   163.7,
+   259.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  163,
+  260
+ ],
+ "steps": [
+  {
+   "observation": "Gaze centre shows faint text fragments left; peripheral layout unclear, orange band below.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 345,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Saturday, February 4 and Sunday-like rows; Thursday not yet seen, check upper rows.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 260,
+   "belief_present": 55,
+   "fx": 115.5,
+   "fy": 354.7,
+   "in_tok": 1394,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze reads February 2 row at center; looks like target text, verifying",
+   "decision": "found",
+   "x": 163,
+   "y": 260,
+   "belief_present": 85,
+   "fx": 163.7,
+   "fy": 259.5,
+   "in_tok": 1446,
+   "out_tok": 58
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "agent": "E",
+ "task_id": "61a9f0_btCOPqqP-i__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3d437e",
+  "patience": 26,
+  "speed": -0.239,
+  "hasty": 0.062,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   700.0,
+   200.0
+  ],
+  [
+   400.0,
+   290.0
+  ],
+  [
+   600.0,
+   420.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   300.0,
+   390.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   900.0,
+   300.0
+  ],
+  [
+   1040.0,
+   470.0
+  ],
+  [
+   1060.0,
+   150.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   470.0,
+   600.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   850.0,
+   60.0
+  ],
+  [
+   700.0,
+   80.0
+  ],
+  [
+   575.0,
+   80.0
+  ],
+  [
+   520.0,
+   45.0
+  ],
+  [
+   452.0,
+   60.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   240.0,
+   500.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   200.0,
+   520.0
+  ],
+  [
+   150.0,
+   560.0
+  ],
+  [
+   175.0,
+   600.0
+  ],
+  [
+   120.0,
+   480.0
+  ],
+  [
+   50.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:59:21+00:00",
+ "seconds": 58.1,
+ "W": 1141,
+ "H": 663,
+ "fixations": [
+  [
+   570.5,
+   331.5
+  ],
+  [
+   671.4,
+   189.7
+  ],
+  [
+   384.5,
+   291.1
+  ],
+  [
+   575.1,
+   446.2
+  ],
+  [
+   278.0,
+   316.4
+  ],
+  [
+   290.3,
+   378.6
+  ],
+  [
+   314.0,
+   255.4
+  ],
+  [
+   927.1,
+   321.5
+  ],
+  [
+   986.7,
+   475.0
+  ],
+  [
+   979.0,
+   140.0
+  ],
+  [
+   174.9,
+   628.0
+  ],
+  [
+   287.5,
+   587.7
+  ],
+  [
+   477.9,
+   630.6
+  ],
+  [
+   608.5,
+   256.7
+  ],
+  [
+   883.8,
+   78.9
+  ],
+  [
+   665.0,
+   75.5
+  ],
+  [
+   576.3,
+   70.6
+  ],
+  [
+   524.6,
+   46.2
+  ],
+  [
+   449.2,
+   63.4
+  ],
+  [
+   315.7,
+   531.1
+  ],
+  [
+   245.8,
+   506.9
+  ],
+  [
+   196.9,
+   478.3
+  ],
+  [
+   197.4,
+   513.5
+  ],
+  [
+   141.9,
+   553.7
+  ],
+  [
+   171.4,
+   600.7
+  ],
+  [
+   118.7,
+   460.9
+  ],
+  [
+   44.9,
+   503.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  491
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view shows colored bars and a dialog; no legible Opacity label yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 570.5,
+   "fy": 331.5,
+   "in_tok": 1903,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at Order Amount area; text sharp here but no Opacity label visible.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 290,
+   "belief_present": 40,
+   "fx": 671.4,
+   "fy": 189.7,
+   "in_tok": 1958,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current fixation shows Wind Bikes rows; no Opacity label visible yet, check other areas.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 384.5,
+   "fy": 291.1,
+   "in_tok": 1995,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on date column; no Opacity label visible; left panel and top-right unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 575.1,
+   "fy": 446.2,
+   "in_tok": 2038,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left color picker panel visible; no Opacity label seen yet, check the dialog's lower area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 390,
+   "belief_present": 60,
+   "fx": 278.0,
+   "fy": 316.4,
+   "in_tok": 2077,
+   "out_tok": 65
+  },
+  {
+   "observation": "Color picker panel visible; Opacity label not seen yet, check lower dialog area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 290.3,
+   "fy": 378.6,
+   "in_tok": 2118,
+   "out_tok": 62
+  },
+  {
+   "observation": "Color picker panel visible; Opacity label not yet seen; check upper-right and lower areas.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 314.0,
+   "fy": 255.4,
+   "in_tok": 2156,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right side is blank panel; unexplored region near right and bottom-left remain, no Opacity label seen.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 927.1,
+   "fy": 321.5,
+   "in_tok": 2197,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right side is blank panel; no Opacity label seen; check upper-right area",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 986.7,
+   "fy": 475.0,
+   "in_tok": 2241,
+   "out_tok": 59
+  },
+  {
+   "observation": "Right blank panel explored; upper-right near gaze shows no Opacity label; check lower-left area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 979.0,
+   "fy": 140.0,
+   "in_tok": 2275,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at lower-left panel; blurred shapes, no legible Opacity label yet; bottom-left explored partially.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 174.9,
+   "fy": 628.0,
+   "in_tok": 2318,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze at bottom-middle blank area; no Opacity label seen; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 287.5,
+   "fy": 587.7,
+   "in_tok": 2368,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows bottom list of dates; no Opacity label seen; unexplored areas remain at top-right.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 477.9,
+   "fy": 630.6,
+   "in_tok": 2412,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; no Opacity label seen. Upper-right area near top toolbar unexplored.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 608.5,
+   "fy": 256.7,
+   "in_tok": 2459,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top toolbar area near gaze is blurred; no Opacity label legible yet, unexplored region remains.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 80,
+   "belief_present": 45,
+   "fx": 883.8,
+   "fy": 78.9,
+   "in_tok": 2502,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top toolbar near gaze is blurred; no legible Opacity label yet; check toolbar left side.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 80,
+   "belief_present": 45,
+   "fx": 665.0,
+   "fy": 75.5,
+   "in_tok": 2547,
+   "out_tok": 68
+  },
+  {
+   "observation": "Toolbar left side near red circle unexplored; icons visible but no legible Opacity label yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 45,
+   "belief_present": 45,
+   "fx": 576.3,
+   "fy": 70.6,
+   "in_tok": 2591,
+   "out_tok": 66
+  },
+  {
+   "observation": "Toolbar icons near red circle; no legible Opacity label yet; check the right toolbar and tab area.",
+   "decision": "fixate",
+   "x": 452,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 524.6,
+   "fy": 46.2,
+   "in_tok": 2633,
+   "out_tok": 69
+  },
+  {
+   "observation": "Toolbar icons near gaze; no legible Opacity label yet; left panel dialog lower area partly unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 449.2,
+   "fy": 63.4,
+   "in_tok": 2678,
+   "out_tok": 73
+  },
+  {
+   "observation": "Lower color picker area near slider is blurred; no legible Opacity label yet, check dialog lower region.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 500,
+   "belief_present": 55,
+   "fx": 315.7,
+   "fy": 531.1,
+   "in_tok": 2727,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower color picker area still blurred; no Opacity label legible; slider region near bottom-left unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 245.8,
+   "fy": 506.9,
+   "in_tok": 2771,
+   "out_tok": 69
+  },
+  {
+   "observation": "Color picker slider area near gaze; no legible Opacity label, lower-left dialog region still unclear.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 196.9,
+   "fy": 478.3,
+   "in_tok": 2816,
+   "out_tok": 68
+  },
+  {
+   "observation": "Lower color picker area still blurred; no legible Opacity label; check remaining dialog region near bottom-left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 197.4,
+   "fy": 513.5,
+   "in_tok": 2860,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-left panel near gaze blurred; no legible Opacity label; remaining unexplored area is bottom-left dialog.",
+   "decision": "fixate",
+   "x": 175,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 141.9,
+   "fy": 553.7,
+   "in_tok": 2906,
+   "out_tok": 76
+  },
+  {
+   "observation": "Lower-left panel near gaze blurred; remaining unexplored area is the dialog's bottom-left region.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 480,
+   "belief_present": 35,
+   "fx": 171.4,
+   "fy": 600.7,
+   "in_tok": 2958,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred label near the lower-left color picker slider may read Opacity; checking it.",
+   "decision": "fixate",
+   "x": 50,
+   "y": 492,
+   "belief_present": 60,
+   "fx": 118.7,
+   "fy": 460.9,
+   "in_tok": 3004,
+   "out_tok": 198
+  },
+  {
+   "observation": "Opacity label is visible in the sharp region near gaze.",
+   "decision": "found",
+   "x": 37,
+   "y": 491,
+   "belief_present": 95,
+   "fx": 44.9,
+   "fy": 503.5,
+   "in_tok": 3041,
+   "out_tok": 181
+  }
+ ]
+}

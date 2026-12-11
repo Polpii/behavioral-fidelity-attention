@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   330.0,
+   60.0
+  ],
+  [
+   200.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:05+00:00",
+ "seconds": 5.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   186.8,
+   150.6
+  ],
+  [
+   331.1,
+   70.9
+  ],
+  [
+   176.4,
+   47.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  176,
+  47
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; periphery shows brown top, grey bands, black bottom; no target seen yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1357,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current fixation shows article headline text, not the CSN logo; target likely in top bar area",
+   "decision": "fixate",
+   "x": 330,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 186.8,
+   "fy": 150.6,
+   "in_tok": 1412,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current fixation shows the top bar with a red-circled area; CSN-like logo sits left of share icon, partly blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 50,
+   "belief_present": 70,
+   "fx": 331.1,
+   "fy": 70.9,
+   "in_tok": 1450,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows CSN logo in top bar, matching target; verifying location.",
+   "decision": "found",
+   "x": 176,
+   "y": 47,
+   "belief_present": 92,
+   "fx": 176.4,
+   "fy": 47.4,
+   "in_tok": 1500,
+   "out_tok": 58
+  }
+ ]
+}

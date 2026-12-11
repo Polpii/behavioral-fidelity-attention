@@ -1,0 +1,805 @@
+{
+ "agent": "C",
+ "task_id": "9aabba_kaWCpRrsL9",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:02+00:00",
+ "seconds": 291.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1150.0,
+   730.0
+  ],
+  [
+   1150.0,
+   300.0
+  ],
+  [
+   1000.0,
+   860.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1150.0,
+   860.0
+  ],
+  [
+   1280.0,
+   700.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   1290.0,
+   860.0
+  ],
+  [
+   1290.0,
+   880.0
+  ],
+  [
+   1290.0,
+   860.0
+  ],
+  [
+   1290.0,
+   780.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   300.0,
+   870.0
+  ],
+  [
+   130.0,
+   860.0
+  ],
+  [
+   500.0,
+   870.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   1150.0,
+   880.0
+  ],
+  [
+   1150.0,
+   880.0
+  ],
+  [
+   1290.0,
+   700.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   400.0,
+   860.0
+  ],
+  [
+   600.0,
+   860.0
+  ],
+  [
+   600.0,
+   880.0
+  ],
+  [
+   600.0,
+   780.0
+  ],
+  [
+   1290.0,
+   780.0
+  ],
+  [
+   1150.0,
+   700.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   1420.0,
+   880.0
+  ],
+  [
+   1000.0,
+   830.0
+  ],
+  [
+   1000.0,
+   800.0
+  ],
+  [
+   1290.0,
+   830.0
+  ],
+  [
+   1420.0,
+   840.0
+  ],
+  [
+   1150.0,
+   840.0
+  ],
+  [
+   880.0,
+   860.0
+  ],
+  [
+   700.0,
+   800.0
+  ],
+  [
+   130.0,
+   880.0
+  ],
+  [
+   200.0,
+   870.0
+  ],
+  [
+   500.0,
+   800.0
+  ],
+  [
+   1100.0,
+   780.0
+  ],
+  [
+   1100.0,
+   880.0
+  ],
+  [
+   1100.0,
+   860.0
+  ],
+  [
+   1100.0,
+   860.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1000.0,
+   840.0
+  ],
+  [
+   1290.0,
+   780.0
+  ],
+  [
+   1420.0,
+   870.0
+  ],
+  [
+   1200.0,
+   870.0
+  ],
+  [
+   1290.0,
+   830.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   880.0,
+   880.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  880,
+  880
+ ],
+ "steps": [
+  {
+   "observation": "Blurry periphery shows product image and red panels; no readable Read and buy button yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 730,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2526,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current sharp view shows Selengkapnya button, not Read and buy; blurred periphery elsewhere.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 1150.0,
+   "fy": 730.0,
+   "in_tok": 2578,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp view shows red banner area, not Read and buy; bottom row blurred cards unexplored",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 860,
+   "belief_present": 55,
+   "fx": 1150.0,
+   "fy": 300.0,
+   "in_tok": 2625,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on bottom card with people; text unreadable, need to check card area below",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 860.0,
+   "in_tok": 2668,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom cards blurred; Read and buy likely on a card text area below, need to check",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 860,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 2703,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom cards extend below view; Read and buy likely lower on a card, need to scroll region below.",
+   "decision": "fixate",
+   "x": 1280,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 1150.0,
+   "fy": 860.0,
+   "in_tok": 2741,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows Exercise and Selengkapnya; bottom cards unexplored lower area remains.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 60,
+   "fx": 1280.0,
+   "fy": 700.0,
+   "in_tok": 2784,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on bottom card edge; card text unreadable, lower cards still unexplored in periphery.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 860,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 860.0,
+   "in_tok": 2827,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom right card near gaze shows a person photo; no readable Read and buy text yet.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 880,
+   "belief_present": 55,
+   "fx": 1290.0,
+   "fy": 860.0,
+   "in_tok": 2871,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom cards extend below view; lower card text still unexplored near bottom edge.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 1290.0,
+   "fy": 880.0,
+   "in_tok": 2911,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom cards extend below view; Read and buy text not yet seen, need to scroll lower area",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 1290.0,
+   "fy": 860.0,
+   "in_tok": 2949,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom cards extend below view; Read and buy text still unseen, need to look lower-left card area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 55,
+   "fx": 1290.0,
+   "fy": 780.0,
+   "in_tok": 2991,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom cards still blurred; lower-left card area near y=880 unexplored, text not readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 870,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3034,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on bottom-left card; lower cards still unexplored, text unreadable in periphery.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 860,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 870.0,
+   "in_tok": 3078,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-left card still blurred; text unreadable, lower card areas unexplored.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 870,
+   "belief_present": 50,
+   "fx": 130.0,
+   "fy": 860.0,
+   "in_tok": 3120,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom cards extend below view; center card lower area still unchecked near current gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 500.0,
+   "fy": 870.0,
+   "in_tok": 3158,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom cards extend below view; lower card areas remain unchecked, no Read and buy seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 3195,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom cards extend below view; lower card text unchecked; gaze is at bottom-center area.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 880,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 780.0,
+   "in_tok": 3240,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom cards extend below view; lower card text still unseen, need to scroll down area.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 880,
+   "belief_present": 60,
+   "fx": 1150.0,
+   "fy": 880.0,
+   "in_tok": 3283,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom cards extend below view; lower card text still unseen near bottom edge.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 1150.0,
+   "fy": 880.0,
+   "in_tok": 3322,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom cards extend below view; lower card text unseen, all visible areas checked near top of cards.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 1290.0,
+   "fy": 700.0,
+   "in_tok": 3359,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom cards extend below view; lower card text still unseen, need to check lower-left card area.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 860,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 3402,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom cards still blurred; lower card areas unexplored, need to check center-left card lower area.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 860,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 860.0,
+   "in_tok": 3442,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom cards extend below view; center card lower area near gaze unchecked, no Read and buy seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 880,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 860.0,
+   "in_tok": 3484,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom cards extend below view; center card lower area near gaze still unchecked, no Read and buy seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 880.0,
+   "in_tok": 3528,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom cards extend below view; lower card areas still unseen, mostly explored upper parts; scroll-like unexplored region remains.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 780.0,
+   "in_tok": 3573,
+   "out_tok": 79
+  },
+  {
+   "observation": "Bottom cards extend below view; no Read and buy seen; lower card areas unexplored on right side.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 1290.0,
+   "fy": 780.0,
+   "in_tok": 3628,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many bottom card areas checked; lower cards still unseen, no Read and buy found yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 1150.0,
+   "fy": 700.0,
+   "in_tok": 3672,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom cards extend below view; lower card text still unseen across many fixations.",
+   "decision": "fixate",
+   "x": 1420,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 780.0,
+   "in_tok": 3712,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on bottom-right card edge; lower card text still unreadable after many fixations, need new area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 830,
+   "belief_present": 45,
+   "fx": 1420.0,
+   "fy": 880.0,
+   "in_tok": 3748,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom cards extend below view; lower card text still unseen, many areas checked without success.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 800,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 830.0,
+   "in_tok": 3792,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom cards extend below view; many areas checked, Read and buy still unseen; try lower middle-right card.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 830,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 800.0,
+   "in_tok": 3831,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many bottom card areas checked; lower card text still unseen; the page likely extends below view.",
+   "decision": "fixate",
+   "x": 1420,
+   "y": 840,
+   "belief_present": 45,
+   "fx": 1290.0,
+   "fy": 830.0,
+   "in_tok": 3878,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many bottom card areas checked; target still unseen, page extends below view.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 840,
+   "belief_present": 45,
+   "fx": 1420.0,
+   "fy": 840.0,
+   "in_tok": 3918,
+   "out_tok": 58
+  },
+  {
+   "observation": "Many bottom card areas checked; target still unseen, page extends below view; try lower-center card.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 860,
+   "belief_present": 55,
+   "fx": 1150.0,
+   "fy": 840.0,
+   "in_tok": 3952,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom cards still blurred; lower-center card text unseen, page extends below view.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 880.0,
+   "fy": 860.0,
+   "in_tok": 3992,
+   "out_tok": 61
+  },
+  {
+   "observation": "Many bottom card areas checked; target still unseen, page extends below view; try lower-left card area",
+   "decision": "fixate",
+   "x": 130,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 800.0,
+   "in_tok": 4029,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom cards extend below view; target still unseen after many fixations, try lower-left card",
+   "decision": "fixate",
+   "x": 200,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 130.0,
+   "fy": 880.0,
+   "in_tok": 4069,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom cards extend below view; target still unseen after many fixations, try lower card area.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 870.0,
+   "in_tok": 4107,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom cards extend below view; many areas checked, target still unseen; try lower-right card area.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 500.0,
+   "fy": 800.0,
+   "in_tok": 4145,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many bottom card areas checked; target still unseen, page extends below view; try lower-right card area.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 780.0,
+   "in_tok": 4187,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom cards still cut off; lower card text never seen, page extends below view; try scrolling lower-center area.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 1100.0,
+   "fy": 880.0,
+   "in_tok": 4229,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom cards still cut off; target text unseen after many fixations, page extends below view.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 1100.0,
+   "fy": 860.0,
+   "in_tok": 4276,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom cards still cut off; target text unseen after many fixations, page extends below view.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 1100.0,
+   "fy": 860.0,
+   "in_tok": 4315,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom cards still cut off; target never seen after many fixations, try upper card text area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 840,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 880.0,
+   "in_tok": 4354,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom cards still cut off; target never seen, many fixations spent; try the lower-right card area.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 840.0,
+   "in_tok": 4393,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom cards still cut off; target never seen after many fixations, try lower-right card area.",
+   "decision": "fixate",
+   "x": 1420,
+   "y": 870,
+   "belief_present": 25,
+   "fx": 1290.0,
+   "fy": 780.0,
+   "in_tok": 4436,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom cards still cut off; target never seen after many fixations, page extends below view.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 870,
+   "belief_present": 35,
+   "fx": 1420.0,
+   "fy": 870.0,
+   "in_tok": 4476,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom cards still cut off; target never seen after many fixations, page extends below view.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 830,
+   "belief_present": 25,
+   "fx": 1200.0,
+   "fy": 870.0,
+   "in_tok": 4514,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom cards still cut off; target never seen, page extends below view; try the lower card area near bottom edge.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 1290.0,
+   "fy": 830.0,
+   "in_tok": 4552,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom cards still cut off; target never seen after many fixations, page extends below view.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 860.0,
+   "in_tok": 4597,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom cards still cut off; target never seen after many fixations, page extends below view.",
+   "decision": "absent",
+   "x": 880,
+   "y": 880,
+   "belief_present": 12,
+   "fx": 880.0,
+   "fy": 880.0,
+   "in_tok": 4634,
+   "out_tok": 60
+  }
+ ]
+}

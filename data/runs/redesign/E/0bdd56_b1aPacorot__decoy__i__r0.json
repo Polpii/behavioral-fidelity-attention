@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "0bdd56_b1aPacorot__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   215.0
+  ],
+  [
+   110.0,
+   60.0
+  ],
+  [
+   40.0,
+   225.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:45+00:00",
+ "seconds": 5.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   203.7,
+   198.5
+  ],
+  [
+   95.5,
+   38.4
+  ],
+  [
+   74.2,
+   255.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  72,
+  228
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows Nursing and Pumping text in pink; target is a pink Measurements label with giraffe icon, not yet seen.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 215,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1363,
+   "out_tok": 77
+  },
+  {
+   "observation": "Pink Measurements label under gaze is blurred-sharp; text reads Measurements but no giraffe icon visible.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 203.7,
+   "fy": 198.5,
+   "in_tok": 1429,
+   "out_tok": 73
+  },
+  {
+   "observation": "Measurements label seen at fixation 2 lacks giraffe icon; icon may be to its left.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 225,
+   "belief_present": 40,
+   "fx": 95.5,
+   "fy": 38.4,
+   "in_tok": 1478,
+   "out_tok": 66
+  },
+  {
+   "observation": "Giraffe thermometer icon sits left of Measurements label, inside red circle; matches target.",
+   "decision": "found",
+   "x": 72,
+   "y": 228,
+   "belief_present": 95,
+   "fx": 74.2,
+   "fy": 255.0,
+   "in_tok": 1520,
+   "out_tok": 68
+  }
+ ]
+}

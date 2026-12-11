@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "3ea1d8_gFPAZ7Dg4e",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8af58",
+  "patience": 17,
+  "speed": -0.36,
+  "hasty": 0.413,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   330.0,
+   560.0
+  ],
+  [
+   200.0,
+   520.0
+  ],
+  [
+   205.0,
+   650.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   60.0,
+   60.0
+  ],
+  [
+   300.0,
+   47.0
+  ],
+  [
+   300.0,
+   700.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:14:35+00:00",
+ "seconds": 12.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   139.3,
+   147.8
+  ],
+  [
+   363.4,
+   558.0
+  ],
+  [
+   212.4,
+   506.5
+  ],
+  [
+   200.7,
+   634.6
+  ],
+  [
+   216.9,
+   235.1
+  ],
+  [
+   26.3,
+   47.9
+  ],
+  [
+   259.3,
+   6.7
+  ],
+  [
+   285.4,
+   659.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  285,
+  658
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows Kidou Kyoushuushits text and INFORMATION button; no NEWEST visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1352,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blue card with Cardozo Law School text; no NEWEST label visible here, nothing matching target.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 139.3,
+   "fy": 147.8,
+   "in_tok": 1413,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on dates 10 Mar 2016 and 17 Mar 2016; no NEWEST label here, text is grey small.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 520,
+   "belief_present": 30,
+   "fx": 363.4,
+   "fy": 558.0,
+   "in_tok": 1456,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current view shows list items with dates; no NEWEST label visible yet.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 212.4,
+   "fy": 506.5,
+   "in_tok": 1509,
+   "out_tok": 57
+  },
+  {
+   "observation": "Green Track this anime button in view; no NEWEST label seen in periphery yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 200.7,
+   "fy": 634.6,
+   "in_tok": 1542,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on Cardozo ad; no NEWEST label here. Remaining unchecked areas: top bar, bottom nav.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 216.9,
+   "fy": 235.1,
+   "in_tok": 1578,
+   "out_tok": 77
+  },
+  {
+   "observation": "Top bar with back arrow and Anime title; no NEWEST label seen yet near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 47,
+   "belief_present": 45,
+   "fx": 26.3,
+   "fy": 47.9,
+   "in_tok": 1631,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top status bar area inspected; no NEWEST label visible near gaze, remaining unchecked areas are few.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 259.3,
+   "fy": 6.7,
+   "in_tok": 1672,
+   "out_tok": 70
+  },
+  {
+   "observation": "Green Track button and list area inspected; no NEWEST label seen; unchecked areas remain at right side.",
+   "decision": "absent",
+   "x": 285,
+   "y": 658,
+   "belief_present": 15,
+   "fx": 285.4,
+   "fy": 659.0,
+   "in_tok": 1718,
+   "out_tok": 67
+  }
+ ]
+}

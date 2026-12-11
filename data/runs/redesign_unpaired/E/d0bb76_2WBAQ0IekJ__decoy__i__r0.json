@@ -1,0 +1,431 @@
+{
+ "agent": "E",
+ "task_id": "d0bb76_2WBAQ0IekJ__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2233",
+  "patience": 21,
+  "speed": 0.004,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1180.0,
+   420.0
+  ],
+  [
+   1140.0,
+   300.0
+  ],
+  [
+   470.0,
+   240.0
+  ],
+  [
+   470.0,
+   400.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   640.0,
+   560.0
+  ],
+  [
+   1200.0,
+   400.0
+  ],
+  [
+   1200.0,
+   520.0
+  ],
+  [
+   1200.0,
+   590.0
+  ],
+  [
+   1230.0,
+   560.0
+  ],
+  [
+   1200.0,
+   200.0
+  ],
+  [
+   1060.0,
+   130.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   240.0,
+   560.0
+  ],
+  [
+   520.0,
+   620.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   1100.0,
+   500.0
+  ],
+  [
+   120.0,
+   400.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:42+00:00",
+ "seconds": 45.5,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   1012.6,
+   273.6
+  ],
+  [
+   1141.6,
+   393.6
+  ],
+  [
+   1145.2,
+   283.8
+  ],
+  [
+   521.5,
+   255.8
+  ],
+  [
+   465.9,
+   391.7
+  ],
+  [
+   272.5,
+   466.9
+  ],
+  [
+   587.2,
+   581.2
+  ],
+  [
+   1105.9,
+   396.9
+  ],
+  [
+   1171.8,
+   510.9
+  ],
+  [
+   1204.9,
+   591.9
+  ],
+  [
+   1229.3,
+   568.3
+  ],
+  [
+   1196.8,
+   210.2
+  ],
+  [
+   1059.0,
+   135.2
+  ],
+  [
+   384.3,
+   96.9
+  ],
+  [
+   314.5,
+   394.2
+  ],
+  [
+   255.4,
+   565.9
+  ],
+  [
+   525.3,
+   621.3
+  ],
+  [
+   954.2,
+   594.1
+  ],
+  [
+   1100.4,
+   496.0
+  ],
+  [
+   63.9,
+   151.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Central blurred UI with sharp circle; text nearby reads Wheel, Stay, Play; no Running yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 2054,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view shows blue highlighted row on right, no readable Running text yet.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1012.6,
+   "fy": 273.6,
+   "in_tok": 2116,
+   "out_tok": 59
+  },
+  {
+   "observation": "Right side shows blank area and blue row; no readable Running text nearby yet.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1141.6,
+   "fy": 393.6,
+   "in_tok": 2151,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blue highlighted row on right, no readable Running text; left column text unclear.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 1145.2,
+   "fy": 283.8,
+   "in_tok": 2187,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current sharp area shows Wheel/MediaPlay text, not Running; left column unclear.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 521.5,
+   "fy": 255.8,
+   "in_tok": 2222,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current sharp area shows Wheel/Page text, not Running; remaining regions unexplored on left and bottom.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 465.9,
+   "fy": 391.7,
+   "in_tok": 2263,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current sharp area shows arrows and empty grid; no Running text visible.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 272.5,
+   "fy": 466.9,
+   "in_tok": 2310,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current sharp area is empty grid lines; no Running text visible yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 587.2,
+   "fy": 581.2,
+   "in_tok": 2344,
+   "out_tok": 58
+  },
+  {
+   "observation": "Sharp area shows blank right panel; no Running text yet; unexplored regions remain far right and top.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1105.9,
+   "fy": 396.9,
+   "in_tok": 2378,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current sharp area shows blank panel and orange box; no Running text yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 590,
+   "belief_present": 35,
+   "fx": 1171.8,
+   "fy": 510.9,
+   "in_tok": 2422,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current sharp area shows orange box and blank panel; no Running text visible yet.",
+   "decision": "fixate",
+   "x": 1230,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 1204.9,
+   "fy": 591.9,
+   "in_tok": 2457,
+   "out_tok": 61
+  },
+  {
+   "observation": "Orange box and blank panel near gaze; no Running text visible; top-right area unchecked.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1229.3,
+   "fy": 568.3,
+   "in_tok": 2494,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze area shows blank panel; no Running text; unchecked regions remain top-left and mid-right.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 1196.8,
+   "fy": 210.2,
+   "in_tok": 2535,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze in empty top-right area; no Running text visible; unchecked regions remain top-left and left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 1059.0,
+   "fy": 135.2,
+   "in_tok": 2581,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-left region around Replace/Hotkey buttons checked; target Running not seen; left column unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 384.3,
+   "fy": 96.9,
+   "in_tok": 2624,
+   "out_tok": 69
+  },
+  {
+   "observation": "Left column and lower-left regions remain unchecked; no Running text found yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 314.5,
+   "fy": 394.2,
+   "in_tok": 2669,
+   "out_tok": 59
+  },
+  {
+   "observation": "Lower-left grid checked partly; Wheel Virtual text here, no Running yet; remaining bottom area unchecked.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 255.4,
+   "fy": 565.9,
+   "in_tok": 2704,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom-center grid checked; no Running text seen; left-bottom and lower-right unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 525.3,
+   "fy": 621.3,
+   "in_tok": 2755,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze in lower-right blank area; no Running text seen; left-middle and far-left unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 954.2,
+   "fy": 594.1,
+   "in_tok": 2798,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; no Running text seen; left-middle and far-left remain unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 1100.4,
+   "fy": 496.0,
+   "in_tok": 2842,
+   "out_tok": 63
+  },
+  {
+   "observation": "Green bold Running text with dropdown arrow visible in top-left sharp region.",
+   "decision": "found",
+   "x": 55,
+   "y": 88,
+   "belief_present": 95,
+   "fx": 63.9,
+   "fy": 151.0,
+   "in_tok": 2881,
+   "out_tok": 250
+  }
+ ]
+}

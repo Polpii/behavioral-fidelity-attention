@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "faa31c_EFVV86x7FZ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:23:17+00:00",
+ "seconds": 13.4,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   300.0,
+   480.0
+  ],
+  [
+   900.0,
+   180.0
+  ],
+  [
+   1060.0,
+   180.0
+  ],
+  [
+   975.0,
+   177.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  976,
+  177
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows a dielectric diagram; no label '5' visible nearby, peripheral blur only.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1859,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dark blue left region is blank; peripheral blobs show no clear digit near gaze.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 180,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 480.0,
+   "in_tok": 1915,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on permittivity label area; no digit 5 visible nearby, periphery blurred.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 180.0,
+   "in_tok": 1954,
+   "out_tok": 66
+  },
+  {
+   "observation": "Field at left of input column shows a partially visible '5' near y=176.",
+   "decision": "fixate",
+   "x": 975,
+   "y": 177,
+   "belief_present": 70,
+   "fx": 1060.0,
+   "fy": 180.0,
+   "in_tok": 1996,
+   "out_tok": 223
+  },
+  {
+   "observation": "Sharp digit 5 in the middle input field at the gaze point.",
+   "decision": "found",
+   "x": 976,
+   "y": 177,
+   "belief_present": 95,
+   "fx": 975.0,
+   "fy": 177.0,
+   "in_tok": 2028,
+   "out_tok": 154
+  }
+ ]
+}

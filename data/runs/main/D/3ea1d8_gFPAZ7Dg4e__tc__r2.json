@@ -1,0 +1,509 @@
+{
+ "agent": "D",
+ "task_id": "3ea1d8_gFPAZ7Dg4e",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:45:09+00:00",
+ "seconds": 46.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   206.0,
+   690.0
+  ],
+  [
+   60.0,
+   700.0
+  ],
+  [
+   340.0,
+   420.0
+  ],
+  [
+   360.0,
+   560.0
+  ],
+  [
+   360.0,
+   160.0
+  ],
+  [
+   60.0,
+   40.0
+  ],
+  [
+   250.0,
+   520.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   30.0,
+   530.0
+  ],
+  [
+   120.0,
+   620.0
+  ],
+  [
+   330.0,
+   700.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   370.0,
+   470.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   380.0,
+   600.0
+  ],
+  [
+   380.0,
+   470.0
+  ],
+  [
+   395.0,
+   520.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   300.0,
+   100.0
+  ],
+  [
+   380.0,
+   250.0
+  ],
+  [
+   395.0,
+   60.0
+  ],
+  [
+   60.0,
+   470.0
+  ],
+  [
+   60.0,
+   640.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   340.0,
+   500.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  340,
+  500
+ ],
+ "steps": [
+  {
+   "observation": "Central card shows Kidou Kyoushuushitsu and INFORMATION; no NEWEST visible yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1241,
+   "out_tok": 79
+  },
+  {
+   "observation": "Law School card visible at top; no NEWEST label seen; grey background areas at bottom edge unexplored",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1309,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on green Track button area; no NEWEST seen; bottom grey region unexplored",
+   "decision": "fixate",
+   "x": 206,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 600.0,
+   "in_tok": 1353,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom nav; grey corners at bottom edge unexplored, no NEWEST seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 690.0,
+   "in_tok": 1393,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom nav; right side and upper-right grey areas unexplored, no NEWEST seen",
+   "decision": "fixate",
+   "x": 340,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 60.0,
+   "fy": 700.0,
+   "in_tok": 1440,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows SUMMARY and date; NEWEST not seen; right side unexplored",
+   "decision": "fixate",
+   "x": 360,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 340.0,
+   "fy": 420.0,
+   "in_tok": 1485,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows date 10 Mar 2016; NEWEST not seen; upper-right grey area unexplored",
+   "decision": "fixate",
+   "x": 360,
+   "y": 160,
+   "belief_present": 50,
+   "fx": 360.0,
+   "fy": 560.0,
+   "in_tok": 1526,
+   "out_tok": 72
+  },
+  {
+   "observation": "Upper-right area near face is blurred; unexplored grey regions remain, e.g. top-left grey band.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 40,
+   "belief_present": 35,
+   "fx": 360.0,
+   "fy": 160.0,
+   "in_tok": 1574,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-left app bar; grey band near top-left unexplored, NEWEST not seen yet; many areas remain unchecked.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 40.0,
+   "in_tok": 1619,
+   "out_tok": 84
+  },
+  {
+   "observation": "Current gaze shows red circle area with Kyoushuushitsu rows; NEWEST not visible; unexplored regions remain on left middle grey",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 520.0,
+   "in_tok": 1674,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze on episode tab area; NEWEST not seen; left middle grey region near rows still unexplored.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 530,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 420.0,
+   "in_tok": 1732,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on left middle rows; NEWEST not seen; remaining unexplored areas include lower-left and center rows.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 530.0,
+   "in_tok": 1777,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on green Track button; NEWEST not seen. Remaining unexplored: lower-right grey area near nav bar and right edge.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 620.0,
+   "in_tok": 1827,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze at bottom-right nav; NEWEST label not visible here; unexplored areas remain on right-middle and upper-right.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 700.0,
+   "in_tok": 1882,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows Law School card; NEWEST not visible; right-middle and lower-right areas remain unchecked.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 330.0,
+   "fy": 300.0,
+   "in_tok": 1935,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on red-circled date area; NEWEST not visible; remaining unexplored regions are sparse",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 370.0,
+   "fy": 470.0,
+   "in_tok": 1984,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; NEWEST not seen. Remaining unexplored: right-middle grey area near rows and lower-middle.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 2028,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows red-circled date area; NEWEST not visible; right-middle rows unchecked",
+   "decision": "fixate",
+   "x": 380,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 600.0,
+   "in_tok": 2080,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows date area; NEWEST still not seen; right-middle and lower-right grey unchecked",
+   "decision": "fixate",
+   "x": 395,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 470.0,
+   "in_tok": 2123,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on red-circled plus icon area; no NEWEST label visible; remaining unchecked regions are sparse.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 395.0,
+   "fy": 520.0,
+   "in_tok": 2168,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Track button; NEWEST not seen; many regions checked, few remain unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 30,
+   "fx": 200.0,
+   "fy": 640.0,
+   "in_tok": 2217,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; no NEWEST label seen. Remaining unchecked: upper-middle and center-right grey areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 2259,
+   "out_tok": 74
+  },
+  {
+   "observation": "Many regions checked; no NEWEST label seen; upper-middle grey area near ads unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2309,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many regions checked; no NEWEST label seen; upper-middle near ads still unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 120.0,
+   "in_tok": 2352,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many regions checked; no NEWEST label seen; upper-right and right-middle grey areas still weakly covered.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 100.0,
+   "in_tok": 2392,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right-middle area near face and plus icon checked; no NEWEST label seen yet.",
+   "decision": "fixate",
+   "x": 395,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 250.0,
+   "in_tok": 2439,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at top-right plus icon; no NEWEST label visible here. Many regions checked, few remain; lower-left and right-middle rows are weakly covered.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 25,
+   "fx": 395.0,
+   "fy": 60.0,
+   "in_tok": 2477,
+   "out_tok": 92
+  },
+  {
+   "observation": "Many regions checked; no NEWEST label seen; lower-left grey area still weakly covered.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 470.0,
+   "in_tok": 2540,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many regions checked; NEWEST not seen; lower-left and right-middle rows weakly covered, fixate right-middle rows.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 640.0,
+   "in_tok": 2581,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on red-circled date area; NEWEST still not visible; right-middle rows weakly covered",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 560.0,
+   "in_tok": 2634,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many regions checked; no NEWEST label seen; right-middle rows weakly covered, gaze near date rows.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 470.0,
+   "in_tok": 2677,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on red-circled plus icon area; no NEWEST label visible; many regions checked, few remain unchecked.",
+   "decision": "absent",
+   "x": 340,
+   "y": 500,
+   "belief_present": 12,
+   "fx": 340.0,
+   "fy": 500.0,
+   "in_tok": 2724,
+   "out_tok": 72
+  }
+ ]
+}

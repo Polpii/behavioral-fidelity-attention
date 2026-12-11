@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "533099_WiEq7b162o__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3b43f3",
+  "patience": 50,
+  "speed": 0.159,
+  "hasty": 0.322,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   60.0,
+   20.0
+  ],
+  [
+   30.0,
+   48.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:01+00:00",
+ "seconds": 7.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   188.2,
+   108.8
+  ],
+  [
+   296.6,
+   65.2
+  ],
+  [
+   15.5,
+   64.8
+  ],
+  [
+   30.0,
+   48.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  30,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Blank white center with blurred blue band at top and brown band at bottom; no target visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1373,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred blue app bar at top with grey row; text partly visible, no clear printer icon yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 188.2,
+   "fy": 108.8,
+   "in_tok": 1426,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top app bar is blue with dark status icons; a printer icon sits in status bar, not target row yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 20,
+   "belief_present": 40,
+   "fx": 296.6,
+   "fy": 65.2,
+   "in_tok": 1468,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at top-left app bar; target-like printer icon and back arrow appear near here, needs close check.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 48,
+   "belief_present": 60,
+   "fx": 15.5,
+   "fy": 64.8,
+   "in_tok": 1511,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at top-left app bar; printer icon and back arrow look like target, needs closer check",
+   "decision": "found",
+   "x": 30,
+   "y": 48,
+   "belief_present": 85,
+   "fx": 30.0,
+   "fy": 48.0,
+   "in_tok": 1555,
+   "out_tok": 62
+  }
+ ]
+}

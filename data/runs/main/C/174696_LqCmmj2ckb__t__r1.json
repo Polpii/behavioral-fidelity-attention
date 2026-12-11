@@ -1,0 +1,130 @@
+{
+ "agent": "C",
+ "task_id": "174696_LqCmmj2ckb",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:15+00:00",
+ "seconds": 17.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   60.0,
+   262.0
+  ],
+  [
+   60.0,
+   422.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   200.0,
+   650.0
+  ],
+  [
+   205.0,
+   46.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  46
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text paragraphs with section headings; heading at top-left near y=260 and y=422 visible but unreadable.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 262,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1220,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Purpose heading; text blurred. Section headings at y~260 and y~422 unreadable; check lower heading.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 422,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 262.0,
+   "in_tok": 1282,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current fixation reads Cautions heading and service text; not the target. Need other headings.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 422.0,
+   "in_tok": 1334,
+   "out_tok": 66
+  },
+  {
+   "observation": "Cautions text sharp; no Disclaimer heading here. Unvisited areas remain blurred, including top and bottom sections.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 600.0,
+   "in_tok": 1371,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows top paragraph text, not a target heading; lower region near Agree button unchecked",
+   "decision": "fixate",
+   "x": 200,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 120.0,
+   "in_tok": 1423,
+   "out_tok": 66
+  },
+  {
+   "observation": "Header bar at top reads Disclaimer of Privacy, but it is blurred; checking it sharply.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 46,
+   "belief_present": 85,
+   "fx": 200.0,
+   "fy": 650.0,
+   "in_tok": 1465,
+   "out_tok": 199
+  },
+  {
+   "observation": "Header bar at top reads Disclaimer of Privacy, now sharp under gaze at top.",
+   "decision": "found",
+   "x": 205,
+   "y": 46,
+   "belief_present": 90,
+   "fx": 205.0,
+   "fy": 46.0,
+   "in_tok": 1509,
+   "out_tok": 63
+  }
+ ]
+}

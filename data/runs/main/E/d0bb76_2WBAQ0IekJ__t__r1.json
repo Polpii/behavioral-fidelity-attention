@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "d0bb76_2WBAQ0IekJ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   640.0,
+   180.0
+  ],
+  [
+   575.0,
+   126.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   1000.0,
+   240.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1081.0,
+   293.0
+  ],
+  [
+   520.0,
+   230.0
+  ],
+  [
+   350.0,
+   125.0
+  ],
+  [
+   270.0,
+   125.0
+  ],
+  [
+   190.0,
+   125.0
+  ],
+  [
+   90.0,
+   125.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:24:23+00:00",
+ "seconds": 28.2,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   652.8,
+   190.9
+  ],
+  [
+   565.8,
+   131.7
+  ],
+  [
+   692.6,
+   101.8
+  ],
+  [
+   1007.1,
+   233.7
+  ],
+  [
+   971.8,
+   389.9
+  ],
+  [
+   1081.4,
+   293.9
+  ],
+  [
+   1080.9,
+   293.0
+  ],
+  [
+   487.9,
+   248.8
+  ],
+  [
+   374.4,
+   127.1
+  ],
+  [
+   268.8,
+   115.2
+  ],
+  [
+   190.8,
+   127.2
+  ],
+  [
+   90.3,
+   123.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred menu-like items; text near gaze reads Wheel, Stay; no Running yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 2045,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred top menu shows 'Buildin Func' and partial 'ing' text; 'Running' likely there.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 126,
+   "belief_present": 60,
+   "fx": 652.8,
+   "fy": 190.9,
+   "in_tok": 2104,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top menu shows Key Mapping and Buildin Func; Running not clearly seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 60,
+   "fx": 565.8,
+   "fy": 131.7,
+   "in_tok": 2151,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top menu shows Key Mapping, Buildin Functions, and blurred items; Running not yet seen clearly.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 692.6,
+   "fy": 101.8,
+   "in_tok": 2192,
+   "out_tok": 78
+  },
+  {
+   "observation": "Right side shows a highlighted bar near gaze; text unreadable, no Running yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 1007.1,
+   "fy": 233.7,
+   "in_tok": 2241,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right-side highlighted bars and blurred items; no readable Running label yet near gaze.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 971.8,
+   "fy": 389.9,
+   "in_tok": 2280,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right side highlighted bars near gaze; text unreadable; Running not yet seen clearly.",
+   "decision": "fixate",
+   "x": 1081,
+   "y": 293,
+   "belief_present": 55,
+   "fx": 1081.4,
+   "fy": 293.9,
+   "in_tok": 2320,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right side highlighted bars near gaze, text unreadable; Running not yet seen; try left menu area.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 1080.9,
+   "fy": 293.0,
+   "in_tok": 2362,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows Wheel Media mapping text; Running not visible; try the top-left tab area.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 125,
+   "belief_present": 45,
+   "fx": 487.9,
+   "fy": 248.8,
+   "in_tok": 2406,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on tab bar; Replace and Hotkey tabs sharp, Running not among them; check left tabs.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 125,
+   "belief_present": 45,
+   "fx": 374.4,
+   "fy": 127.1,
+   "in_tok": 2449,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Phrase Replace tab; left tabs readable, Running not among them; check far-left tabs.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 125,
+   "belief_present": 45,
+   "fx": 268.8,
+   "fy": 115.2,
+   "in_tok": 2497,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Copy-Search tab; far-left tabs and top menu checked, Running not seen yet.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 125,
+   "belief_present": 45,
+   "fx": 190.8,
+   "fy": 127.2,
+   "in_tok": 2543,
+   "out_tok": 74
+  },
+  {
+   "observation": "Red circle now on Running label at top-left, text appears green and readable",
+   "decision": "found",
+   "x": 55,
+   "y": 88,
+   "belief_present": 95,
+   "fx": 90.3,
+   "fy": 123.0,
+   "in_tok": 2588,
+   "out_tok": 58
+  }
+ ]
+}

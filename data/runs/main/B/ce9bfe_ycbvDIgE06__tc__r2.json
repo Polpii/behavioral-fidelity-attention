@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "ce9bfe_ycbvDIgE06",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:03+00:00",
+ "seconds": 6.8,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   753.0,
+   530.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  753,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text near center reads Online Site Builder review; a blurred Find a Pro heading lower right.",
+   "decision": "fixate",
+   "x": 753,
+   "y": 530,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2357,
+   "out_tok": 68
+  },
+  {
+   "observation": "Find a Pro label visible at gaze point, sharp and matching target text.",
+   "decision": "found",
+   "x": 753,
+   "y": 530,
+   "belief_present": 97,
+   "fx": 753.0,
+   "fy": 530.0,
+   "in_tok": 2357,
+   "out_tok": 61
+  }
+ ]
+}

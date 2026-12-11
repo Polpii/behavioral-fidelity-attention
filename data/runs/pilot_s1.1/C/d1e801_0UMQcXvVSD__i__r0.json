@@ -1,0 +1,127 @@
+{
+ "agent": "C",
+ "task_id": "d1e801_0UMQcXvVSD",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:20:41+00:00",
+ "seconds": 86.9,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   240.0,
+   330.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   200.0,
+   520.0
+  ],
+  [
+   110.0,
+   613.0
+  ],
+  [
+   228.0,
+   719.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  228,
+  719
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; gaze on game ad. Target is small text link, likely in right or left column.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2235,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred page; car image and text links on left, ads on right; no clear BMW text yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 240.0,
+   "fy": 330.0,
+   "in_tok": 2287,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on game ad; no BMW text visible; right sidebar links unexamined in periphery.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 420.0,
+   "in_tok": 2326,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Sony Ericsson text in right sidebar; no BMW visible, check left column links.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 2369,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on Nissan Micra Diesel link; left list shows BMW X1 sDrive 18i nearby, unverified.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 613,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 520.0,
+   "in_tok": 2412,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze on BMW X1 sDrive 18i link; target BMW text likely in More Car Reviews list.",
+   "decision": "fixate",
+   "x": 228,
+   "y": 719,
+   "belief_present": 70,
+   "fx": 110.0,
+   "fy": 613.0,
+   "in_tok": 2466,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on BMW entry in More Car Reviews list; matches target text, confirming it.",
+   "decision": "found",
+   "x": 228,
+   "y": 719,
+   "belief_present": 95,
+   "fx": 228.0,
+   "fy": 719.0,
+   "in_tok": 2513,
+   "out_tok": 62
+  }
+ ]
+}

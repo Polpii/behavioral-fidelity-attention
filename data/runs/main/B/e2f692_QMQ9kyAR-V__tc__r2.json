@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "e2f692_QMQ9kyAR-V",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:40+00:00",
+ "seconds": 19.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   1040.0,
+   180.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   880.0,
+   600.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  880,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; central text block visible, no clear Countryside label on green yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2355,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred page; sharp area shows a ruined tower photo and purple nav, no clear target label yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 1040.0,
+   "fy": 180.0,
+   "in_tok": 2356,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp image with vertical text reading 'Country...' on left edge; likely target label.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 600,
+   "belief_present": 70,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2356,
+   "out_tok": 62
+  },
+  {
+   "observation": "Vertical text reading Countryside on green photo at gaze point, appears to be target.",
+   "decision": "found",
+   "x": 880,
+   "y": 600,
+   "belief_present": 95,
+   "fx": 880.0,
+   "fy": 600.0,
+   "in_tok": 2355,
+   "out_tok": 59
+  }
+ ]
+}

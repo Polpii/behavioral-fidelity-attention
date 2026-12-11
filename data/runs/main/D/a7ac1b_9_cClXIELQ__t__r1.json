@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "a7ac1b_9_cClXIELQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:24:32+00:00",
+ "seconds": 8.7,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   280.0,
+   215.0
+  ],
+  [
+   200.0,
+   520.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   200.0,
+   620.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  628
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with text 'Windows start' and 'Mode' near gaze; no Language visible yet",
+   "decision": "fixate",
+   "x": 280,
+   "y": 215,
+   "belief_present": 50,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1307,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred menu items visible; 'Pick in floating' and 'Windows start' seen, no Language yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 280.0,
+   "fy": 215.0,
+   "in_tok": 1364,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows 'Always on Top' and 'Arrange by'; Language not seen; list items below unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 520.0,
+   "in_tok": 1409,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows Single line and Night Mode; Language not seen; lower items unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 400.0,
+   "in_tok": 1458,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows word 'anguage' at bottom, likely Language; confirming.",
+   "decision": "found",
+   "x": 200,
+   "y": 628,
+   "belief_present": 92,
+   "fx": 200.0,
+   "fy": 620.0,
+   "in_tok": 1499,
+   "out_tok": 60
+  }
+ ]
+}

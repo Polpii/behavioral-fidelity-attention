@@ -1,0 +1,284 @@
+{
+ "agent": "D",
+ "task_id": "72cfd2_AX5CV1bwsW",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:23:26+00:00",
+ "seconds": 36.2,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   520.0,
+   335.0
+  ],
+  [
+   380.0,
+   330.0
+  ],
+  [
+   375.0,
+   200.0
+  ],
+  [
+   375.0,
+   345.0
+  ],
+  [
+   375.0,
+   440.0
+  ],
+  [
+   375.0,
+   550.0
+  ],
+  [
+   470.0,
+   555.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   900.0,
+   300.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   300.0,
+   210.0
+  ],
+  [
+   250.0,
+   500.0
+  ],
+  [
+   250.0,
+   280.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  250,
+  300
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; peripheral text near right shows 'TutiTu' and 'English', left has faint text.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 335,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1861,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze shows Kids Pedia nearby; target 'appu series' not yet seen; check left panel items.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 520.0,
+   "fy": 335.0,
+   "in_tok": 1919,
+   "out_tok": 70
+  },
+  {
+   "observation": "Kids Pedia tile in center; no 'appu series' label seen yet; check tile above or below",
+   "decision": "fixate",
+   "x": 375,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 380.0,
+   "fy": 330.0,
+   "in_tok": 1965,
+   "out_tok": 65
+  },
+  {
+   "observation": "Kids TV and Kids Pedia tiles checked; third tile below is green-themed, unread; target not seen yet.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 345,
+   "belief_present": 60,
+   "fx": 375.0,
+   "fy": 200.0,
+   "in_tok": 2006,
+   "out_tok": 73
+  },
+  {
+   "observation": "Third tile below Kids Pedia is green-themed and unread; checking its label.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 440,
+   "belief_present": 55,
+   "fx": 375.0,
+   "fy": 345.0,
+   "in_tok": 2055,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on green Kids Box tile label; reads 'ELE... Box', not appu series. Lower tile partly visible.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 550,
+   "belief_present": 60,
+   "fx": 375.0,
+   "fy": 440.0,
+   "in_tok": 2091,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on bottom tile label 'HO... KIDS'; text unclear, 'appu series' not yet seen here.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 555,
+   "belief_present": 60,
+   "fx": 375.0,
+   "fy": 550.0,
+   "in_tok": 2142,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom tile read as Hoopla Kidz; no appu series seen. Right panel partly unread; TutiTu English seen.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 470.0,
+   "fy": 555.0,
+   "in_tok": 2192,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on right panel music-note tile; its label is unread. Right panel items remain unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 640.0,
+   "fy": 420.0,
+   "in_tok": 2245,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right panel music-note tile label unread; upper-right tiles remain unchecked, target not seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 330.0,
+   "in_tok": 2287,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right panel tiles partly read; music-note tile label unread; upper-right area unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 300.0,
+   "in_tok": 2331,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on blue-yellow ball tile; its label is unread. Music-note tile label also unread.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 420.0,
+   "in_tok": 2372,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on bottom-right tile labelled TuTiTu Spa... unread; music-note tile label 'TRUCK' partly visible.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 900.0,
+   "fy": 600.0,
+   "in_tok": 2415,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on bottom-center tile, label reads TuTiTu Songs recycling; no appu series seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 210,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 600.0,
+   "in_tok": 2472,
+   "out_tok": 72
+  },
+  {
+   "observation": "Left panel top-left tile labels read TuTiTu TV, Kids 123, Kids Pedia, Ele Box, Hoopla; no appu series seen yet",
+   "decision": "fixate",
+   "x": 250,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 210.0,
+   "in_tok": 2520,
+   "out_tok": 94
+  },
+  {
+   "observation": "Left panel lower tiles read Vidz 4 Kids and Nursery Day; no appu series seen yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 500.0,
+   "in_tok": 2585,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on left tile labelled Appu Series, reading it clearly now.",
+   "decision": "found",
+   "x": 250,
+   "y": 300,
+   "belief_present": 95,
+   "fx": 250.0,
+   "fy": 280.0,
+   "in_tok": 2632,
+   "out_tok": 62
+  }
+ ]
+}

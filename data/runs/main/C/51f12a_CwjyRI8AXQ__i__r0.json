@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "51f12a_CwjyRI8AXQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:35:57+00:00",
+ "seconds": 7.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   380.0,
+   125.0
+  ],
+  [
+   200.0,
+   175.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  175
+ ],
+ "steps": [
+  {
+   "observation": "Dark blurred screen; faint elements at top, a grey button right, bottom-right greenish button",
+   "decision": "fixate",
+   "x": 380,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1223,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top-right icon area; target VIEW button not clearly seen yet, grey bar nearby",
+   "decision": "fixate",
+   "x": 200,
+   "y": 175,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 125.0,
+   "in_tok": 1277,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on VIEW button region; text reads VIEW in red circle, matches target",
+   "decision": "found",
+   "x": 200,
+   "y": 175,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 175.0,
+   "in_tok": 1321,
+   "out_tok": 64
+  }
+ ]
+}

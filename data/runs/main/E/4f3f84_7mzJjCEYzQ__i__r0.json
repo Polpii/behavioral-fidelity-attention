@@ -1,0 +1,488 @@
+{
+ "agent": "E",
+ "task_id": "4f3f84_7mzJjCEYzQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   180.0
+  ],
+  [
+   212.0,
+   480.0
+  ],
+  [
+   179.0,
+   280.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   330.0,
+   600.0
+  ],
+  [
+   80.0,
+   560.0
+  ],
+  [
+   60.0,
+   280.0
+  ],
+  [
+   360.0,
+   150.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   100.0,
+   470.0
+  ],
+  [
+   60.0,
+   660.0
+  ],
+  [
+   150.0,
+   620.0
+  ],
+  [
+   250.0,
+   300.0
+  ],
+  [
+   100.0,
+   260.0
+  ],
+  [
+   60.0,
+   140.0
+  ],
+  [
+   150.0,
+   230.0
+  ],
+  [
+   330.0,
+   260.0
+  ],
+  [
+   340.0,
+   470.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   330.0,
+   560.0
+  ],
+  [
+   380.0,
+   650.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   297.0,
+   557.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:14:21+00:00",
+ "seconds": 33.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   212.8,
+   188.9
+  ],
+  [
+   179.9,
+   523.6
+  ],
+  [
+   154.8,
+   292.7
+  ],
+  [
+   301.4,
+   414.4
+  ],
+  [
+   333.6,
+   601.3
+  ],
+  [
+   86.4,
+   565.0
+  ],
+  [
+   0.0,
+   290.6
+  ],
+  [
+   411.0,
+   157.5
+  ],
+  [
+   292.4,
+   80.1
+  ],
+  [
+   176.6,
+   522.9
+  ],
+  [
+   54.9,
+   665.1
+  ],
+  [
+   170.7,
+   623.7
+  ],
+  [
+   290.1,
+   321.3
+  ],
+  [
+   101.2,
+   284.4
+  ],
+  [
+   50.1,
+   151.1
+  ],
+  [
+   153.9,
+   231.8
+  ],
+  [
+   369.9,
+   236.3
+  ],
+  [
+   319.7,
+   514.2
+  ],
+  [
+   103.7,
+   416.9
+  ],
+  [
+   347.2,
+   597.3
+  ],
+  [
+   376.0,
+   650.9
+  ],
+  [
+   297.6,
+   557.6
+  ],
+  [
+   296.8,
+   557.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  206,
+  366
+ ],
+ "steps": [
+  {
+   "observation": "Dark textured background with centered blurred text fragment; no services text visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1339,
+   "out_tok": 59
+  },
+  {
+   "observation": "Central area shows blurred text line; top and bottom are textured dark bands; no services heading visible",
+   "decision": "fixate",
+   "x": 212,
+   "y": 480,
+   "belief_present": 30,
+   "fx": 212.8,
+   "fy": 188.9,
+   "in_tok": 1387,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows dark background and blurred texture; no services heading visible in periphery.",
+   "decision": "fixate",
+   "x": 179,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 179.9,
+   "fy": 523.6,
+   "in_tok": 1427,
+   "out_tok": 60
+  },
+  {
+   "observation": "Central text fragment blurred; no services heading readable; large unexplored areas remain, lower half and sides",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 154.8,
+   "fy": 292.7,
+   "in_tok": 1463,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows centered sentence fragment; no services heading visible; right side unexplored",
+   "decision": "fixate",
+   "x": 330,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 301.4,
+   "fy": 414.4,
+   "in_tok": 1506,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows dark background; no services heading visible; right and left edges unexplored.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 333.6,
+   "fy": 601.3,
+   "in_tok": 1543,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows dark background with no services heading; left-middle and top-right remain unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 280,
+   "belief_present": 35,
+   "fx": 86.4,
+   "fy": 565.0,
+   "in_tok": 1579,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left-middle explored partly; upper-right and far-left edge still unchecked; no services heading seen yet.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 0.0,
+   "fy": 290.6,
+   "in_tok": 1618,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-right edge; red circle shows only blurred dark texture, no services heading visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 30,
+   "fx": 411.0,
+   "fy": 157.5,
+   "in_tok": 1663,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-right explored; no services heading seen. Unexplored lower-middle and left areas remain.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 292.4,
+   "fy": 80.1,
+   "in_tok": 1705,
+   "out_tok": 65
+  },
+  {
+   "observation": "Explored most edges; lower-left and center-left remain unchecked, no services heading seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 176.6,
+   "fy": 522.9,
+   "in_tok": 1746,
+   "out_tok": 63
+  },
+  {
+   "observation": "Lower-left corner explored with gaze; no services heading visible; center-left and lower-middle unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 54.9,
+   "fy": 665.1,
+   "in_tok": 1785,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower-middle area inside red circle is dark blurred texture; no services heading seen yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 170.7,
+   "fy": 623.7,
+   "in_tok": 1830,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows dark blurred background; no services heading visible; center-left and upper-left unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 290.1,
+   "fy": 321.3,
+   "in_tok": 1870,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at center-left; upper-left and center areas still unchecked, no services heading seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 140,
+   "belief_present": 40,
+   "fx": 101.2,
+   "fy": 284.4,
+   "in_tok": 1912,
+   "out_tok": 64
+  },
+  {
+   "observation": "Upper-left area still unchecked; current gaze at top-left, no services heading visible in red circle.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 230,
+   "belief_present": 30,
+   "fx": 50.1,
+   "fy": 151.1,
+   "in_tok": 1952,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at center-upper area; no services heading seen; unexplored regions remain in center-left and right-middle.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 260,
+   "belief_present": 30,
+   "fx": 153.9,
+   "fy": 231.8,
+   "in_tok": 1994,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows dark background; no services heading visible; right-middle and center unchecked.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 369.9,
+   "fy": 236.3,
+   "in_tok": 2040,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows dark background; no services heading visible; right-middle explored, center-left and bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 319.7,
+   "fy": 514.2,
+   "in_tok": 2077,
+   "out_tok": 71
+  },
+  {
+   "observation": "Center circle shows only the no-phone message; most dots visited, unexplored bottom-right and center-right remain.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 103.7,
+   "fy": 416.9,
+   "in_tok": 2124,
+   "out_tok": 75
+  },
+  {
+   "observation": "Most of screen explored; bottom-right corner near gaze unchecked, no services text seen yet.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 650,
+   "belief_present": 30,
+   "fx": 347.2,
+   "fy": 597.3,
+   "in_tok": 2170,
+   "out_tok": 66
+  },
+  {
+   "observation": "Most of screen explored; bottom-right area near gaze has only dots and empty space.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 376.0,
+   "fy": 650.9,
+   "in_tok": 2212,
+   "out_tok": 61
+  },
+  {
+   "observation": "Most of screen explored; no services heading seen; center-right area near gaze unchecked.",
+   "decision": "fixate",
+   "x": 297,
+   "y": 557,
+   "belief_present": 30,
+   "fx": 297.6,
+   "fy": 557.6,
+   "in_tok": 2249,
+   "out_tok": 62
+  },
+  {
+   "observation": "Most screen explored; no services heading seen; nothing matching target text found yet.",
+   "decision": "absent",
+   "x": 206,
+   "y": 366,
+   "belief_present": 12,
+   "fx": 296.8,
+   "fy": 557.0,
+   "in_tok": 2287,
+   "out_tok": 58
+  }
+ ]
+}

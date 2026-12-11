@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "0bdd56_b1aPacorot__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de66b5",
+  "patience": 15,
+  "speed": -0.15,
+  "hasty": 0.153,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   120.0,
+   150.0
+  ],
+  [
+   180.0,
+   228.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:50+00:00",
+ "seconds": 4.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   109.8,
+   151.6
+  ],
+  [
+   165.6,
+   221.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  165,
+  228
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows Nursing and Pumping text in pink; no giraffe icon visible yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1376,
+   "out_tok": 70
+  },
+  {
+   "observation": "Target is pink Measurements with giraffe; peripheral pink text near middle-left, possibly Measurements row",
+   "decision": "fixate",
+   "x": 180,
+   "y": 228,
+   "belief_present": 55,
+   "fx": 109.8,
+   "fy": 151.6,
+   "in_tok": 1430,
+   "out_tok": 75
+  },
+  {
+   "observation": "Measurements row with giraffe icon is under my gaze, matching target closely.",
+   "decision": "found",
+   "x": 165,
+   "y": 228,
+   "belief_present": 92,
+   "fx": 165.6,
+   "fy": 221.4,
+   "in_tok": 1476,
+   "out_tok": 57
+  }
+ ]
+}

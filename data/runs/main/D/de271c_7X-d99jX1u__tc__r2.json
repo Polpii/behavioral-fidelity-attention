@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "de271c_7X-d99jX1u",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:43:14+00:00",
+ "seconds": 2.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   270.0,
+   630.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  270,
+  630
+ ],
+ "steps": [
+  {
+   "observation": "Peripheral view shows green blob lower right near bottom; need to fixate there.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 630,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1236,
+   "out_tok": 65
+  },
+  {
+   "observation": "Green play button sits sharp at gaze point, label readable as play.",
+   "decision": "found",
+   "x": 270,
+   "y": 630,
+   "belief_present": 97,
+   "fx": 270.0,
+   "fy": 630.0,
+   "in_tok": 1285,
+   "out_tok": 53
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   200.0
+  ],
+  [
+   780.0,
+   120.0
+  ],
+  [
+   960.0,
+   90.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   880.0,
+   400.0
+  ],
+  [
+   1040.0,
+   300.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   1040.0,
+   560.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   200.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:00:19+00:00",
+ "seconds": 28.5,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   417.6,
+   179.6
+  ],
+  [
+   735.1,
+   154.4
+  ],
+  [
+   979.0,
+   52.2
+  ],
+  [
+   642.0,
+   431.0
+  ],
+  [
+   899.5,
+   422.7
+  ],
+  [
+   1055.8,
+   305.9
+  ],
+  [
+   967.3,
+   478.1
+  ],
+  [
+   1033.4,
+   556.8
+  ],
+  [
+   1002.2,
+   625.8
+  ],
+  [
+   322.9,
+   482.4
+  ],
+  [
+   210.1,
+   614.4
+  ],
+  [
+   202.6,
+   600.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  215,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Central cluster shows a dark car and red car; no readable text in periphery.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1961,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on a green-tinted structure top-left; text unreadable; no target seen yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 417.6,
+   "fy": 179.6,
+   "in_tok": 2008,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on road area top-right; sharp view shows only road markings, no readable text.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 90,
+   "belief_present": 45,
+   "fx": 735.1,
+   "fy": 154.4,
+   "in_tok": 2048,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-right LIVE badge; text is small, no INSTARAM label readable here.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 979.0,
+   "fy": 52.2,
+   "in_tok": 2085,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view centre shows red car; no readable INSTARAM label nearby; periphery unreadable.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 642.0,
+   "fy": 431.0,
+   "in_tok": 2126,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on road markings at right; no readable INSTARAM label, periphery unreadable.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 899.5,
+   "fy": 422.7,
+   "in_tok": 2168,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on right-side building edge; no readable INSTARAM label, periphery blurred; keep searching.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1055.8,
+   "fy": 305.9,
+   "in_tok": 2209,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right-side building edge checked; no readable label. Remaining unchecked areas include lower-right and bottom-left.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 967.3,
+   "fy": 478.1,
+   "in_tok": 2254,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows a brick building edge and a grey box; no INSTARAM label readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 1033.4,
+   "fy": 556.8,
+   "in_tok": 2302,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on brick building lower-right; no readable INSTARAM label, periphery blurred; checking bottom-left next.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1002.2,
+   "fy": 625.8,
+   "in_tok": 2345,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on bottom-left structures; no readable INSTARAM label in view yet, checking lower-left area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 322.9,
+   "fy": 482.4,
+   "in_tok": 2395,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze is near bottom-left; a red-outlined blurred label at lower-left looks like the target text.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 210.1,
+   "fy": 614.4,
+   "in_tok": 2441,
+   "out_tok": 68
+  },
+  {
+   "observation": "Label at lower-left reads INSTARAM in sharp view near current gaze; matches target.",
+   "decision": "found",
+   "x": 215,
+   "y": 600,
+   "belief_present": 92,
+   "fx": 202.6,
+   "fy": 600.4,
+   "in_tok": 2485,
+   "out_tok": 62
+  }
+ ]
+}

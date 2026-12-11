@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "015f21",
+  "patience": 30,
+  "speed": -0.008,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1180.0,
+   600.0
+  ],
+  [
+   1115.0,
+   780.0
+  ],
+  [
+   1160.0,
+   300.0
+  ],
+  [
+   1225.0,
+   500.0
+  ],
+  [
+   1168.0,
+   465.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:48:46+00:00",
+ "seconds": 19.9,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1115.6,
+   579.3
+  ],
+  [
+   1160.7,
+   773.1
+  ],
+  [
+   1225.8,
+   277.0
+  ],
+  [
+   1246.6,
+   486.7
+  ],
+  [
+   1165.1,
+   483.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1165,
+  466
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible; no Search button seen yet, periphery shows blurred bands.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2654,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Upcoming Events button; nav buttons visible but no Search button seen; check lower area.",
+   "decision": "fixate",
+   "x": 1115,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 1115.6,
+   "fy": 579.3,
+   "in_tok": 2705,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower nav list visible but text blurred; no Search button clearly seen yet.",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1160.7,
+   "fy": 773.1,
+   "in_tok": 2750,
+   "out_tok": 61
+  },
+  {
+   "observation": "Top-right shows Innovation tab and blurred nav; no Search button clearly visible yet.",
+   "decision": "fixate",
+   "x": 1225,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1225.8,
+   "fy": 277.0,
+   "in_tok": 2787,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on grey box near Admission Notification; looks like a Search button-like bar, needs verification.",
+   "decision": "fixate",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 40,
+   "fx": 1246.6,
+   "fy": 486.7,
+   "in_tok": 2829,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on grey Search-like button at center-right; text readable, matches target.",
+   "decision": "found",
+   "x": 1165,
+   "y": 466,
+   "belief_present": 92,
+   "fx": 1165.1,
+   "fy": 483.4,
+   "in_tok": 2873,
+   "out_tok": 58
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "ffd262_chDFsaWtTP",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:30+00:00",
+ "seconds": 11.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   700.0,
+   620.0
+  ],
+  [
+   660.0,
+   643.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  660,
+  643
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; red popup 'Severe storms' at center; no target text visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2157,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on 'Magic' couch area; list items below include 'Honor for Pops' text at about y=642.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 643,
+   "belief_present": 70,
+   "fx": 700.0,
+   "fy": 620.0,
+   "in_tok": 2157,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on 'Honor for pops' item, text appears to read Honor for 'pops'; confirming.",
+   "decision": "found",
+   "x": 660,
+   "y": 643,
+   "belief_present": 92,
+   "fx": 660.0,
+   "fy": 643.0,
+   "in_tok": 2157,
+   "out_tok": 67
+  }
+ ]
+}

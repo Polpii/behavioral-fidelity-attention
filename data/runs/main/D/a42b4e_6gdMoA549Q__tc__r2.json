@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "a42b4e_6gdMoA549Q",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:44:11+00:00",
+ "seconds": 6.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   110.0,
+   200.0
+  ],
+  [
+   60.0,
+   110.0
+  ],
+  [
+   60.0,
+   290.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  32,
+  294
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue screen; text inside gaze circle reads like 'Items to Pack', not Beans; white area upper-left.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1238,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze shows 'Bacon' and 'banana' list items on white; Beans not seen yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 110,
+   "belief_present": 45,
+   "fx": 110.0,
+   "fy": 200.0,
+   "in_tok": 1302,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze shows Asparagus on white list; Beans not here; list continues below banana",
+   "decision": "fixate",
+   "x": 60,
+   "y": 290,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 110.0,
+   "in_tok": 1344,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze shows Beans label on white list row, sharp text reads Beans with red plus nearby.",
+   "decision": "found",
+   "x": 32,
+   "y": 294,
+   "belief_present": 97,
+   "fx": 60.0,
+   "fy": 290.0,
+   "in_tok": 1381,
+   "out_tok": 64
+  }
+ ]
+}

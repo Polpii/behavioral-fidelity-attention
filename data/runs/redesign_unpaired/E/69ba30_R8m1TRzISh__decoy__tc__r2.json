@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "69ba30_R8m1TRzISh__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4fa6c3",
+  "patience": 41,
+  "speed": 0.059,
+  "hasty": 0.16,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   190.0,
+   150.0
+  ],
+  [
+   190.0,
+   90.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:02+00:00",
+ "seconds": 5.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   190.8,
+   206.7
+  ],
+  [
+   188.5,
+   143.4
+  ],
+  [
+   190.2,
+   91.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  150,
+  92
+ ],
+ "steps": [
+  {
+   "observation": "Central numeric keypad visible with digits 2, 5, 8; no clear 'Enter Pin Code' text yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on upper text field area; initial pin text is blurred, keypad below; no clear target yet.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 190.8,
+   "fy": 206.7,
+   "in_tok": 1404,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows 'Code' heading and pin instruction text; target label not yet clear.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 188.5,
+   "fy": 143.4,
+   "in_tok": 1447,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on 'Code' heading area; 'Enter Pin Code' label appears to be this text, partially readable.",
+   "decision": "found",
+   "x": 150,
+   "y": 92,
+   "belief_present": 85,
+   "fx": 190.2,
+   "fy": 91.4,
+   "in_tok": 1485,
+   "out_tok": 70
+  }
+ ]
+}

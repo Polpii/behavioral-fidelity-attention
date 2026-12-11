@@ -1,0 +1,317 @@
+{
+ "agent": "E",
+ "task_id": "ede16b_mJ6-_VL9MQ__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "937c27",
+  "patience": 25,
+  "speed": -0.181,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   790.0,
+   470.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   560.0,
+   260.0
+  ],
+  [
+   1000.0,
+   230.0
+  ],
+  [
+   1000.0,
+   230.0
+  ],
+  [
+   1150.0,
+   210.0
+  ],
+  [
+   1210.0,
+   230.0
+  ],
+  [
+   1000.0,
+   165.0
+  ],
+  [
+   1085.0,
+   330.0
+  ],
+  [
+   1200.0,
+   420.0
+  ],
+  [
+   1200.0,
+   500.0
+  ],
+  [
+   1190.0,
+   700.0
+  ],
+  [
+   1150.0,
+   703.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:23:16+00:00",
+ "seconds": 49.8,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   769.9,
+   483.1
+  ],
+  [
+   571.1,
+   320.0
+  ],
+  [
+   333.7,
+   549.9
+  ],
+  [
+   615.1,
+   243.1
+  ],
+  [
+   1053.4,
+   269.1
+  ],
+  [
+   1002.5,
+   245.1
+  ],
+  [
+   1148.6,
+   202.5
+  ],
+  [
+   1210.5,
+   226.4
+  ],
+  [
+   993.1,
+   200.7
+  ],
+  [
+   1096.8,
+   343.8
+  ],
+  [
+   1182.3,
+   407.4
+  ],
+  [
+   1193.5,
+   515.5
+  ],
+  [
+   1166.0,
+   658.6
+  ],
+  [
+   1151.1,
+   698.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1152,
+  703
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; a dark panel with a partial label 'PI... aver' to the right of gaze, text unreadable.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2555,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze shows a dark panel with text about PM Modi; target label not seen yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 769.9,
+   "fy": 483.1,
+   "in_tok": 2617,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows a fashion banner with 'SHION W' text; no NEWS18 PICKS label seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 571.1,
+   "fy": 320.0,
+   "in_tok": 2656,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows a face photo; no NEWS18 PICKS label visible, only blurred shapes around.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 333.7,
+   "fy": 549.9,
+   "in_tok": 2704,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on nav bar with 'Shows' and 'Photo'; no NEWS18 PICKS label visible yet, peripheral blur.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 615.1,
+   "fy": 243.1,
+   "in_tok": 2750,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze on right nav area; no NEWS18 PICKS label seen yet, blurred periphery.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 1053.4,
+   "fy": 269.1,
+   "in_tok": 2809,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on right nav area; red bar and dark strip nearby, no NEWS18 PICKS label read yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 210,
+   "belief_present": 50,
+   "fx": 1002.5,
+   "fy": 245.1,
+   "in_tok": 2854,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on top-right area; blurred UI, nav links and a partial red button visible but no readable NEWS18 PICKS label yet.",
+   "decision": "fixate",
+   "x": 1210,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 1148.6,
+   "fy": 202.5,
+   "in_tok": 2903,
+   "out_tok": 80
+  },
+  {
+   "observation": "Top-right area inspected; PROPERTY button and icons visible, no NEWS18 PICKS label yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 165,
+   "belief_present": 50,
+   "fx": 1210.5,
+   "fy": 226.4,
+   "in_tok": 2959,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top-right; nav bar and language button blurred, no NEWS18 PICKS label readable yet.",
+   "decision": "fixate",
+   "x": 1085,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 993.1,
+   "fy": 200.7,
+   "in_tok": 3006,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on banner area; right side shows red blurred block, no readable NEWS18 PICKS label yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1096.8,
+   "fy": 343.8,
+   "in_tok": 3054,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on LIVE TV button; surrounding area blurred, lower-right region unexplored, possible picks label below.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 1182.3,
+   "fy": 407.4,
+   "in_tok": 3101,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on LIVE TV; lower-right area below it is blurred and unexplored, possible picks label there.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1193.5,
+   "fy": 515.5,
+   "in_tok": 3151,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near LIVE TV panel; NEWS18 PICKS label appears in peripheral view at lower right, orange box.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 703,
+   "belief_present": 85,
+   "fx": 1166.0,
+   "fy": 658.6,
+   "in_tok": 3198,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze is near the NEWS18 PICKS orange box; label is visible in the sharp circle.",
+   "decision": "found",
+   "x": 1152,
+   "y": 703,
+   "belief_present": 95,
+   "fx": 1151.1,
+   "fy": 698.2,
+   "in_tok": 3251,
+   "out_tok": 66
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "3eb8f9_LhFvLKu0tQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a3b27",
+  "patience": 30,
+  "speed": -0.062,
+  "hasty": 0.077,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   590.0,
+   415.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   700.0,
+   110.0
+  ],
+  [
+   400.0,
+   60.0
+  ],
+  [
+   180.0,
+   175.0
+  ],
+  [
+   330.0,
+   176.0
+  ],
+  [
+   430.0,
+   175.0
+  ],
+  [
+   520.0,
+   175.0
+  ],
+  [
+   600.0,
+   174.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:17:58+00:00",
+ "seconds": 30.4,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   588.4,
+   424.6
+  ],
+  [
+   1098.4,
+   364.4
+  ],
+  [
+   1007.5,
+   184.8
+  ],
+  [
+   663.7,
+   43.0
+  ],
+  [
+   382.9,
+   82.6
+  ],
+  [
+   165.2,
+   187.0
+  ],
+  [
+   344.0,
+   189.9
+  ],
+  [
+   427.4,
+   187.4
+  ],
+  [
+   522.6,
+   163.6
+  ],
+  [
+   591.3,
+   178.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  601,
+  174
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Uniform boot label; text 'Roots' nearby at left, target not yet read.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 415,
+   "belief_present": 45,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2531,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows boot images with labels; no LINKS text readable yet; need to scan other areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 588.4,
+   "fy": 424.6,
+   "in_tok": 2586,
+   "out_tok": 66
+  },
+  {
+   "observation": "Peripheral text near top-right reads 'since 1948'; no LINKS label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 1098.4,
+   "fy": 364.4,
+   "in_tok": 2628,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-right social icons; no LINKS label visible yet, check nav bar left.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 110,
+   "belief_present": 45,
+   "fx": 1007.5,
+   "fy": 184.8,
+   "in_tok": 2670,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top header; nav bar text blurred, no LINKS label readable yet; left nav area unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 663.7,
+   "fy": 43.0,
+   "in_tok": 2710,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on logo header; nav bar text blurred; left nav area and top-right header unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 175,
+   "belief_present": 45,
+   "fx": 382.9,
+   "fy": 82.6,
+   "in_tok": 2757,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at nav bar left; HOME readable, next nav items blurred; LINKS may be adjacent.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 176,
+   "belief_present": 50,
+   "fx": 165.2,
+   "fy": 187.0,
+   "in_tok": 2800,
+   "out_tok": 70
+  },
+  {
+   "observation": "Nav bar shows HOME, ABOUT, ARTICLES; no LINKS readable yet, check nav items right of ARTICLES.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 175,
+   "belief_present": 55,
+   "fx": 344.0,
+   "fy": 189.9,
+   "in_tok": 2846,
+   "out_tok": 81
+  },
+  {
+   "observation": "Nav bar shows HOME, ABOUT, ARTICLES, METRO; LINKS may be right of METRO, unchecked.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 175,
+   "belief_present": 60,
+   "fx": 427.4,
+   "fy": 187.4,
+   "in_tok": 2903,
+   "out_tok": 79
+  },
+  {
+   "observation": "Nav bar shows METRO EVENTS and a partial 'LINK' label just right of it, at x~597.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 174,
+   "belief_present": 70,
+   "fx": 522.6,
+   "fy": 163.6,
+   "in_tok": 2958,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on nav bar; LINKS label appears just right of METRO EVENTS, at the gaze point",
+   "decision": "found",
+   "x": 601,
+   "y": 174,
+   "belief_present": 92,
+   "fx": 591.3,
+   "fy": 178.0,
+   "in_tok": 3004,
+   "out_tok": 67
+  }
+ ]
+}

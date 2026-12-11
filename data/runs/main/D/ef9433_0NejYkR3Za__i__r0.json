@@ -1,0 +1,119 @@
+{
+ "agent": "D",
+ "task_id": "ef9433_0NejYkR3Za",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:10:02+00:00",
+ "seconds": 16.2,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   510.0,
+   340.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   378.0,
+   285.0
+  ],
+  [
+   330.0,
+   250.0
+  ],
+  [
+   200.0,
+   340.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  340
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze shows red background; a face fragment with eye sits left of center, possible target area.",
+   "decision": "fixate",
+   "x": 510,
+   "y": 340,
+   "belief_present": 45,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1946,
+   "out_tok": 63
+  },
+  {
+   "observation": "Face with eye and red-brown tone at gaze; looks like target's face, but Dexter logo not yet seen clearly.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 510.0,
+   "fy": 340.0,
+   "in_tok": 1998,
+   "out_tok": 79
+  },
+  {
+   "observation": "Face thumbnail with eyes visible; Dexter logo should sit upper-left of it.",
+   "decision": "fixate",
+   "x": 378,
+   "y": 285,
+   "belief_present": 80,
+   "fx": 400.0,
+   "fy": 330.0,
+   "in_tok": 2048,
+   "out_tok": 305
+  },
+  {
+   "observation": "Face thumbnail with eyes seen; Dexter logo should be upper-left, not yet clear.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 250,
+   "belief_present": 70,
+   "fx": 378.0,
+   "fy": 285.0,
+   "in_tok": 2088,
+   "out_tok": 67
+  },
+  {
+   "observation": "Face thumbnail found; red blob left of it may be Dexter logo.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 340,
+   "belief_present": 70,
+   "fx": 330.0,
+   "fy": 250.0,
+   "in_tok": 2131,
+   "out_tok": 335
+  },
+  {
+   "observation": "Gaze on Dexter logo thumbnail within red circle; matches target logo and face.",
+   "decision": "found",
+   "x": 200,
+   "y": 340,
+   "belief_present": 97,
+   "fx": 200.0,
+   "fy": 340.0,
+   "in_tok": 2165,
+   "out_tok": 61
+  }
+ ]
+}

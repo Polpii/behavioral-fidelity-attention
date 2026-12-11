@@ -1,0 +1,659 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "30b73f",
+  "patience": 38,
+  "speed": 0.05,
+  "hasty": 0.038,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   420.0,
+   280.0
+  ],
+  [
+   620.0,
+   250.0
+  ],
+  [
+   300.0,
+   245.0
+  ],
+  [
+   180.0,
+   590.0
+  ],
+  [
+   640.0,
+   720.0
+  ],
+  [
+   600.0,
+   700.0
+  ],
+  [
+   300.0,
+   500.0
+  ],
+  [
+   640.0,
+   320.0
+  ],
+  [
+   900.0,
+   250.0
+  ],
+  [
+   880.0,
+   175.0
+  ],
+  [
+   200.0,
+   170.0
+  ],
+  [
+   130.0,
+   400.0
+  ],
+  [
+   120.0,
+   640.0
+  ],
+  [
+   150.0,
+   700.0
+  ],
+  [
+   600.0,
+   850.0
+  ],
+  [
+   900.0,
+   830.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1060.0,
+   620.0
+  ],
+  [
+   1060.0,
+   760.0
+  ],
+  [
+   1060.0,
+   860.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1100.0,
+   700.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   330.0,
+   380.0
+  ],
+  [
+   330.0,
+   327.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   150.0,
+   170.0
+  ],
+  [
+   300.0,
+   165.0
+  ],
+  [
+   470.0,
+   172.0
+  ],
+  [
+   572.0,
+   170.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:47:54+00:00",
+ "seconds": 91.0,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   445.1,
+   305.4
+  ],
+  [
+   421.0,
+   282.1
+  ],
+  [
+   627.7,
+   278.0
+  ],
+  [
+   266.8,
+   317.0
+  ],
+  [
+   215.8,
+   595.0
+  ],
+  [
+   576.1,
+   776.4
+  ],
+  [
+   592.5,
+   702.9
+  ],
+  [
+   317.3,
+   484.7
+  ],
+  [
+   613.0,
+   255.0
+  ],
+  [
+   918.4,
+   236.0
+  ],
+  [
+   873.8,
+   167.8
+  ],
+  [
+   187.1,
+   269.3
+  ],
+  [
+   128.6,
+   398.1
+  ],
+  [
+   142.0,
+   587.2
+  ],
+  [
+   163.9,
+   706.6
+  ],
+  [
+   645.5,
+   835.3
+  ],
+  [
+   899.6,
+   845.4
+  ],
+  [
+   1048.8,
+   303.6
+  ],
+  [
+   1016.4,
+   594.9
+  ],
+  [
+   1053.1,
+   619.8
+  ],
+  [
+   1049.4,
+   777.4
+  ],
+  [
+   1053.6,
+   868.6
+  ],
+  [
+   1015.6,
+   582.7
+  ],
+  [
+   1113.6,
+   675.3
+  ],
+  [
+   741.8,
+   507.1
+  ],
+  [
+   330.7,
+   327.9
+  ],
+  [
+   329.8,
+   327.0
+  ],
+  [
+   38.6,
+   237.8
+  ],
+  [
+   139.1,
+   156.1
+  ],
+  [
+   296.9,
+   184.0
+  ],
+  [
+   458.6,
+   155.9
+  ],
+  [
+   584.9,
+   166.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  572,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on text block center; sharp text shows 'out of your room', 'pensive beers', not target.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2341,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp text here reads 'Of the sci-fi and fan', not 'Reviews'; a blue header bar is nearby above.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 280,
+   "belief_present": 25,
+   "fx": 445.1,
+   "fy": 305.4,
+   "in_tok": 2397,
+   "out_tok": 82
+  },
+  {
+   "observation": "Blue header bar above text; current sharp text reads 'inks - 8/17/11', not Reviews.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 421.0,
+   "fy": 282.1,
+   "in_tok": 2450,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on blue header bar area; sharp text here is empty blue bar, no Reviews visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 245,
+   "belief_present": 40,
+   "fx": 627.7,
+   "fy": 278.0,
+   "in_tok": 2494,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current sharp text shows Top 100 Books link; no Reviews button visible nearby.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 266.8,
+   "fy": 317.0,
+   "in_tok": 2537,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp area shows antivirus ad on left; no Reviews button visible yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 720,
+   "belief_present": 40,
+   "fx": 215.8,
+   "fy": 595.0,
+   "in_tok": 2576,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current sharp area shows coin and LEGO text, no Reviews button; orange highlight nearby above.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 576.1,
+   "fy": 776.4,
+   "in_tok": 2613,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current sharp area shows orange highlight and text, no Reviews button; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 702.9,
+   "in_tok": 2657,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current sharp text shows Ergonomics and Expensive Beers links; no Reviews button visible.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 317.3,
+   "fy": 484.7,
+   "in_tok": 2699,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue header bar with faint text near top; target Reviews button may be on the header bar area, unexplored right side.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 613.0,
+   "fy": 255.0,
+   "in_tok": 2742,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at right header area; no Reviews text visible; top-right nav bar partially hidden.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 175,
+   "belief_present": 35,
+   "fx": 918.4,
+   "fy": 236.0,
+   "in_tok": 2787,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-right header area seen; no Reviews text yet; left nav bar region unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 170,
+   "belief_present": 45,
+   "fx": 873.8,
+   "fy": 167.8,
+   "in_tok": 2828,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp area shows Books and Fly links on left; no Reviews button visible yet.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 187.1,
+   "fy": 269.3,
+   "in_tok": 2867,
+   "out_tok": 62
+  },
+  {
+   "observation": "Left nav and header explored; Reviews button not found yet. Unexplored lower-left and bottom areas remain.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 128.6,
+   "fy": 398.1,
+   "in_tok": 2905,
+   "out_tok": 71
+  },
+  {
+   "observation": "Left nav explored; lower and bottom areas remain unchecked, including the bottom-left blue bar.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 142.0,
+   "fy": 587.2,
+   "in_tok": 2952,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on lower-left ad area; no Reviews button seen yet; bottom areas unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 850,
+   "belief_present": 45,
+   "fx": 163.9,
+   "fy": 706.6,
+   "in_tok": 2996,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows LEGO text and bottom area; no Reviews button seen yet, bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 830,
+   "belief_present": 40,
+   "fx": 645.5,
+   "fy": 835.3,
+   "in_tok": 3040,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at bottom-right circle; no Reviews button seen; right side and top-right partly unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 899.6,
+   "fy": 845.4,
+   "in_tok": 3089,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right column shows subscribe and social links; no Reviews button visible yet, unexplored areas remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1048.8,
+   "fy": 303.6,
+   "in_tok": 3135,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right column seen; no Reviews button yet; unexplored areas remain in right-middle and bottom-right.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1016.4,
+   "fy": 594.9,
+   "in_tok": 3179,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right column seen; target Reviews button not found; bottom-right area still unexplored.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 760,
+   "belief_present": 40,
+   "fx": 1053.1,
+   "fy": 619.8,
+   "in_tok": 3225,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right column bottom explored; Siemens and laptop ad visible, no Reviews button yet; bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 1049.4,
+   "fy": 777.4,
+   "in_tok": 3263,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze at right column bottom; Cheap Laptops ad visible, no Reviews button seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1053.6,
+   "fy": 868.6,
+   "in_tok": 3315,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right column explored; no Reviews button seen; upper-middle and mid-left areas partly unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 700,
+   "belief_present": 30,
+   "fx": 1015.6,
+   "fy": 582.7,
+   "in_tok": 3362,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on right column; Mockeries Arch visible, no Reviews button seen yet; mid-left unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1113.6,
+   "fy": 675.3,
+   "in_tok": 3407,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on center; no Reviews button seen yet; upper-left header and mid-left unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 741.8,
+   "fy": 507.1,
+   "in_tok": 3457,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Top 100 Books area; no Reviews button visible; header and mid-left still unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 327,
+   "belief_present": 35,
+   "fx": 330.7,
+   "fy": 327.9,
+   "in_tok": 3500,
+   "out_tok": 69
+  },
+  {
+   "observation": "Explored most areas; Reviews button not seen; upper-left header and mid-left remain unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 329.8,
+   "fy": 327.0,
+   "in_tok": 3545,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at upper-left; header and mid-left unchecked; Reviews-like blue button not yet seen.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 170,
+   "belief_present": 40,
+   "fx": 38.6,
+   "fy": 237.8,
+   "in_tok": 3588,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top-left nav; the header bar blue area near 'Reviews' label region unchecked, header text partly hidden.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 165,
+   "belief_present": 40,
+   "fx": 139.1,
+   "fy": 156.1,
+   "in_tok": 3634,
+   "out_tok": 75
+  },
+  {
+   "observation": "Blue nav bar has hidden labels between BBshop and search; Reviews likely there.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 172,
+   "belief_present": 60,
+   "fx": 296.9,
+   "fy": 184.0,
+   "in_tok": 3685,
+   "out_tok": 230
+  },
+  {
+   "observation": "Nav bar shows partly hidden label between Archives and Search; likely Reviews.",
+   "decision": "fixate",
+   "x": 572,
+   "y": 170,
+   "belief_present": 75,
+   "fx": 458.6,
+   "fy": 155.9,
+   "in_tok": 3724,
+   "out_tok": 187
+  },
+  {
+   "observation": "Gaze is on the nav bar; the Reviews label is visible inside the red circle at top center.",
+   "decision": "found",
+   "x": 572,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 584.9,
+   "fy": 166.4,
+   "in_tok": 3762,
+   "out_tok": 68
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "1a2fc7_QIF1xwViF6",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:12+00:00",
+ "seconds": 31.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   246.0
+  ],
+  [
+   206.0,
+   246.0
+  ],
+  [
+   80.0,
+   247.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  80,
+  247
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings list; items like Privacy Policy and Tracking visible, no clear User Agreement yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 246,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1229,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows blurred list; center item looks like User Agreement but unclear.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 246,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 246.0,
+   "in_tok": 1288,
+   "out_tok": 59
+  },
+  {
+   "observation": "Center item resembles User Agreement but still blurred; need sharper check.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 247,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 246.0,
+   "in_tok": 1323,
+   "out_tok": 57
+  },
+  {
+   "observation": "Red circle sits on User Agreement row; text matches target clearly.",
+   "decision": "found",
+   "x": 80,
+   "y": 247,
+   "belief_present": 95,
+   "fx": 80.0,
+   "fy": 247.0,
+   "in_tok": 1356,
+   "out_tok": 54
+  }
+ ]
+}

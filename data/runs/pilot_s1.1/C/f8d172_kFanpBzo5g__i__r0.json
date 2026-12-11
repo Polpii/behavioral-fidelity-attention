@@ -1,0 +1,82 @@
+{
+ "agent": "C",
+ "task_id": "f8d172_kFanpBzo5g",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:20:10+00:00",
+ "seconds": 43.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   100.0,
+   120.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   200.0,
+   640.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  640
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grid of product tiles; no red-circled Add new cycle button visible in periphery",
+   "decision": "fixate",
+   "x": 100,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1247,
+   "out_tok": 64
+  },
+  {
+   "observation": "Search bar and header visible; target red-circled plus icon not seen clearly yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 120.0,
+   "in_tok": 1300,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows Men Jeans tile with red circle; not the Add new cycle button. Lower tiles still blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 1336,
+   "out_tok": 73
+  },
+  {
+   "observation": "Red circled plus icon at bottom center appears under current gaze; target likely here",
+   "decision": "found",
+   "x": 200,
+   "y": 640,
+   "belief_present": 85,
+   "fx": 200.0,
+   "fy": 640.0,
+   "in_tok": 1385,
+   "out_tok": 57
+  }
+ ]
+}

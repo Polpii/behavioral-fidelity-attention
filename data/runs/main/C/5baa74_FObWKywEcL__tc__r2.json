@@ -1,0 +1,340 @@
+{
+ "agent": "C",
+ "task_id": "5baa74_FObWKywEcL",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:48:57+00:00",
+ "seconds": 106.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1240.0,
+   42.0
+  ],
+  [
+   1100.0,
+   113.0
+  ],
+  [
+   300.0,
+   115.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   250.0,
+   60.0
+  ],
+  [
+   470.0,
+   60.0
+  ],
+  [
+   720.0,
+   45.0
+  ],
+  [
+   720.0,
+   45.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   1000.0,
+   60.0
+  ],
+  [
+   640.0,
+   45.0
+  ],
+  [
+   600.0,
+   45.0
+  ],
+  [
+   560.0,
+   45.0
+  ],
+  [
+   180.0,
+   50.0
+  ],
+  [
+   180.0,
+   50.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   1160.0,
+   320.0
+  ],
+  [
+   1168.0,
+   465.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1168,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with header bar, text article; no Search button visible in periphery; red button top right.",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 42,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2529,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red Apply Now button sharp at top right; no Search seen yet; grey header bar has small label at right",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 113,
+   "belief_present": 60,
+   "fx": 1240.0,
+   "fy": 42.0,
+   "in_tok": 2582,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Portal nav item; Search not visible; grey header area near top-left unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 115,
+   "belief_present": 50,
+   "fx": 1100.0,
+   "fy": 113.0,
+   "in_tok": 2626,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on About/Institutions nav; Search not visible; top-left and top-right header areas unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 115.0,
+   "in_tok": 2666,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at top header; Search not seen. Top-left logo area and grey strip unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 60.0,
+   "in_tok": 2712,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top-left logo area and grey strip still unexplored; search may sit there.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 60.0,
+   "in_tok": 2754,
+   "out_tok": 58
+  },
+  {
+   "observation": "Top-left logo area and grey strip still unchecked; gaze currently there but blurred.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 250.0,
+   "fy": 60.0,
+   "in_tok": 2788,
+   "out_tok": 63
+  },
+  {
+   "observation": "Grey search box area near top-center-right at (720,45) is unchecked; faint outline visible there.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 45,
+   "belief_present": 45,
+   "fx": 470.0,
+   "fy": 60.0,
+   "in_tok": 2827,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on faint outlined box at top center; text inside is a plus sign, not clearly Search yet",
+   "decision": "fixate",
+   "x": 720,
+   "y": 45,
+   "belief_present": 45,
+   "fx": 720.0,
+   "fy": 45.0,
+   "in_tok": 2869,
+   "out_tok": 68
+  },
+  {
+   "observation": "Faint outlined box at top center still unclear; gaze on it shows plus-like icon, not Search. Other header areas checked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 720.0,
+   "fy": 45.0,
+   "in_tok": 2913,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on header at top right; Careers and Contact Us visible, no Search label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 60.0,
+   "in_tok": 2965,
+   "out_tok": 66
+  },
+  {
+   "observation": "Header search box near top center-left unchecked; gaze at top right shows Careers and Contact, no Search label.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 45,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 60.0,
+   "in_tok": 3007,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on outlined box at top center shows plus icon; Search label still unseen; check the box left of it.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 45,
+   "belief_present": 45,
+   "fx": 640.0,
+   "fy": 45.0,
+   "in_tok": 3052,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on outlined box shows plus icon; search label not seen; box at top center-left area still unclear.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 45,
+   "belief_present": 55,
+   "fx": 600.0,
+   "fy": 45.0,
+   "in_tok": 3096,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current sharp view shows only a plus icon; top-left logo area remains unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 50,
+   "belief_present": 45,
+   "fx": 560.0,
+   "fy": 45.0,
+   "in_tok": 3140,
+   "out_tok": 285
+  },
+  {
+   "observation": "Top-left logo area still unchecked; gaze there is blurred, no Search label seen yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 50,
+   "belief_present": 40,
+   "fx": 180.0,
+   "fy": 50.0,
+   "in_tok": 3178,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-left logo area still blurred; no Search label seen; check the grey strip below header",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 180.0,
+   "fy": 50.0,
+   "in_tok": 3219,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at top-left header; logo area blurred, grey strip below header unchecked",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 3256,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on blurred centre nav; grey strip below header and right sidebar unchecked.",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 320,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 3293,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Search Courses header; sidebar Search button below dropdowns looks blurred, target not yet confirmed",
+   "decision": "fixate",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 60,
+   "fx": 1160.0,
+   "fy": 320.0,
+   "in_tok": 3334,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on sidebar Search button; label reads Search in sharp view, matching target.",
+   "decision": "found",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 95,
+   "fx": 1168.0,
+   "fy": 465.0,
+   "in_tok": 3384,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c82cbb",
+  "patience": 17,
+  "speed": 0.413,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   880.0,
+   300.0
+  ],
+  [
+   830.0,
+   400.0
+  ],
+  [
+   820.0,
+   490.0
+  ],
+  [
+   830.0,
+   560.0
+  ],
+  [
+   828.0,
+   603.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:22:39+00:00",
+ "seconds": 17.5,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   238.1,
+   214.8
+  ],
+  [
+   690.1,
+   427.9
+  ],
+  [
+   854.5,
+   306.2
+  ],
+  [
+   821.0,
+   412.0
+  ],
+  [
+   818.9,
+   489.0
+  ],
+  [
+   834.6,
+   565.9
+  ],
+  [
+   828.0,
+   606.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  828,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a large white panel and blue top bar; no readable labels yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1946,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze near Up/Down spinner control at top left; text 'Up' and 'Down' visible, no Monitor:Off yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 238.1,
+   "fy": 214.8,
+   "in_tok": 1998,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current periphery shows large white panel, no readable Monitor:Off label; right side has grey strip.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 690.1,
+   "fy": 427.9,
+   "in_tok": 2052,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows Send Key/Run Command menu; no Monitor:Off here, check lower menu items.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 854.5,
+   "fy": 306.2,
+   "in_tok": 2094,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows Volume and Media menu items; no Monitor:Off visible yet, Media: Play below.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 490,
+   "belief_present": 60,
+   "fx": 821.0,
+   "fy": 412.0,
+   "in_tok": 2140,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Media and Win opacity items; Monitor:Off not visible, check the lower menu items.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 818.9,
+   "fy": 489.0,
+   "in_tok": 2187,
+   "out_tok": 70
+  },
+  {
+   "observation": "Monitor: Off appears in the lower menu, just below Win: Toggle Topmost, within the red circle",
+   "decision": "fixate",
+   "x": 828,
+   "y": 603,
+   "belief_present": 85,
+   "fx": 834.6,
+   "fy": 565.9,
+   "in_tok": 2233,
+   "out_tok": 74
+  },
+  {
+   "observation": "Monitor: Off label visible in red circle near gaze, below Win: Toggle Topmost.",
+   "decision": "found",
+   "x": 828,
+   "y": 603,
+   "belief_present": 92,
+   "fx": 828.0,
+   "fy": 606.0,
+   "in_tok": 2278,
+   "out_tok": 64
+  }
+ ]
+}

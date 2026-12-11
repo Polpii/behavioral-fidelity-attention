@@ -1,0 +1,355 @@
+{
+ "agent": "E",
+ "task_id": "49fc6a_0cnrj9RbTt",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d3f231",
+  "patience": 21,
+  "speed": 0.078,
+  "hasty": 0.312,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   600.0,
+   450.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   450.0,
+   260.0
+  ],
+  [
+   230.0,
+   520.0
+  ],
+  [
+   620.0,
+   250.0
+  ],
+  [
+   800.0,
+   300.0
+  ],
+  [
+   880.0,
+   470.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   850.0,
+   620.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   200.0,
+   330.0
+  ],
+  [
+   180.0,
+   450.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   120.0,
+   700.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:41:54+00:00",
+ "seconds": 35.1,
+ "W": 1024,
+ "H": 769,
+ "fixations": [
+  [
+   512.0,
+   384.5
+  ],
+  [
+   309.6,
+   283.1
+  ],
+  [
+   631.0,
+   408.2
+  ],
+  [
+   404.7,
+   603.0
+  ],
+  [
+   227.2,
+   418.9
+  ],
+  [
+   405.9,
+   311.3
+  ],
+  [
+   239.0,
+   559.2
+  ],
+  [
+   582.5,
+   372.9
+  ],
+  [
+   820.4,
+   318.8
+  ],
+  [
+   898.5,
+   450.7
+  ],
+  [
+   698.0,
+   599.0
+  ],
+  [
+   842.9,
+   615.8
+  ],
+  [
+   374.3,
+   238.7
+  ],
+  [
+   208.3,
+   317.4
+  ],
+  [
+   198.5,
+   468.2
+  ],
+  [
+   320.5,
+   641.8
+  ],
+  [
+   124.1,
+   693.6
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  124,
+  693
+ ],
+ "steps": [
+  {
+   "observation": "Sharp area shows an Open button; peripheral layout unclear, no target label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 512.0,
+   "fy": 384.5,
+   "in_tok": 1971,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows Developer Settings text; no NFC tag label visible yet in periphery.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 450,
+   "belief_present": 60,
+   "fx": 309.6,
+   "fy": 283.1,
+   "in_tok": 2024,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows Open button and empty grey area; no NFC tag label seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 631.0,
+   "fy": 408.2,
+   "in_tok": 2063,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows blurred list items; no NFC tag label readable here yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 404.7,
+   "fy": 603.0,
+   "in_tok": 2100,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows blurred list items with PowerShell and power text; no NFC label readable.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 227.2,
+   "fy": 418.9,
+   "in_tok": 2136,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on list item arrow; text around is blurred; no NFC tag label readable yet",
+   "decision": "fixate",
+   "x": 230,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 405.9,
+   "fy": 311.3,
+   "in_tok": 2174,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on blurred Start search results; no NFC tag label readable yet, unexplored areas remain.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 239.0,
+   "fy": 559.2,
+   "in_tok": 2213,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right side of screen is blank grey area; no NFC label seen yet, unexplored right region.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 582.5,
+   "fy": 372.9,
+   "in_tok": 2257,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on settings panel; right side blurred, no NFC tag label readable yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 820.4,
+   "fy": 318.8,
+   "in_tok": 2297,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on empty grey right area; no NFC tag label visible, unexplored lower region remains.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 898.5,
+   "fy": 450.7,
+   "in_tok": 2335,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on empty lower-right grey area; no NFC label visible; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 698.0,
+   "fy": 599.0,
+   "in_tok": 2378,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on empty lower-right grey area; no NFC label visible; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 842.9,
+   "fy": 615.8,
+   "in_tok": 2421,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-left list area; no NFC tag label readable; unexplored regions remain, mostly left-middle list.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 374.3,
+   "fy": 238.7,
+   "in_tok": 2463,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows Choose when to turn off screen text; no NFC tag label here; unexplored left-lower list remains.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 208.3,
+   "fy": 317.4,
+   "in_tok": 2512,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows PowerShell and sleep power text; no NFC tag label seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 198.5,
+   "fy": 468.2,
+   "in_tok": 2562,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on lower-left empty area near Web results; no NFC tag label visible in periphery yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 320.5,
+   "fy": 641.8,
+   "in_tok": 2601,
+   "out_tok": 67
+  },
+  {
+   "observation": "Searched many regions; no NFC tag label seen. Taskbar icons and search bar remain unchecked up close.",
+   "decision": "absent",
+   "x": 124,
+   "y": 693,
+   "belief_present": 12,
+   "fx": 124.1,
+   "fy": 693.6,
+   "in_tok": 2644,
+   "out_tok": 70
+  }
+ ]
+}

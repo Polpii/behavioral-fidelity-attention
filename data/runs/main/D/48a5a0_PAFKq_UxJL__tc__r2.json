@@ -1,0 +1,164 @@
+{
+ "agent": "D",
+ "task_id": "48a5a0_PAFKq_UxJL",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:42:09+00:00",
+ "seconds": 18.3,
+ "W": 1024,
+ "H": 819,
+ "fixations": [
+  [
+   512.0,
+   409.5
+  ],
+  [
+   250.0,
+   200.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   850.0,
+   400.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   600.0,
+   100.0
+  ],
+  [
+   850.0,
+   120.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  850,
+  120
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grey screen; large white bright area upper-left, no clear green element visible yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 512.0,
+   "fy": 409.5,
+   "in_tok": 1946,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp text here reads repair-language labels in white box; no green INSTALL yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 200.0,
+   "in_tok": 1998,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows grey blurred area; no green element visible nearby; right side unexplored.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 2036,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on grey blurred area right side; no green element visible; lower regions unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 850.0,
+   "fy": 400.0,
+   "in_tok": 2076,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on grey lower-right area; no green element visible; lower-left unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2115,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on grey lower-left area; no green INSTALL element visible; remaining unexplored regions top-right and bottom-left edges.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 600.0,
+   "in_tok": 2153,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on white box edge; no green INSTALL visible; large areas still unchecked, top-right region remains.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 100,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 2208,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on grey top area; no green INSTALL visible; top-right region still unchecked near edge.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 100.0,
+   "in_tok": 2254,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-right region checked; grey blurred area, no green INSTALL visible; all dots explored.",
+   "decision": "absent",
+   "x": 850,
+   "y": 120,
+   "belief_present": 15,
+   "fx": 850.0,
+   "fy": 120.0,
+   "in_tok": 2297,
+   "out_tok": 69
+  }
+ ]
+}

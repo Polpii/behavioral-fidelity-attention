@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "0be8eb_pmCwX1NKna",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   520.0
+  ],
+  [
+   200.0,
+   260.0
+  ],
+  [
+   200.0,
+   610.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:08+00:00",
+ "seconds": 7.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   199.1,
+   535.9
+  ],
+  [
+   190.0,
+   292.9
+  ],
+  [
+   208.5,
+   685.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dialog-like screen; center shows text lines, no clear OK yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1321,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred screen with text lines; no OK button visible near gaze; check lower area",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 199.1,
+   "fy": 535.9,
+   "in_tok": 1371,
+   "out_tok": 60
+  },
+  {
+   "observation": "Text lines visible; no OK button seen yet; lower area unexplored near bottom.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 610,
+   "belief_present": 50,
+   "fx": 190.0,
+   "fy": 292.9,
+   "in_tok": 1407,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze near bottom; OK button visible in sharp area at top of bottom bar",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 95,
+   "fx": 208.5,
+   "fy": 685.9,
+   "in_tok": 1445,
+   "out_tok": 59
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "ba9a37",
+  "patience": 30,
+  "speed": -0.147,
+  "hasty": 0.464,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   620.0,
+   200.0
+  ],
+  [
+   570.0,
+   168.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:31:30+00:00",
+ "seconds": 7.4,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   648.6,
+   255.1
+  ],
+  [
+   571.6,
+   183.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  571,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Central text fragments visible but none readable as Reviews; blue background areas at top and left.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2357,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange-highlighted text at top near (570,165) looks like it could read Reviews on blue bar",
+   "decision": "fixate",
+   "x": 570,
+   "y": 168,
+   "belief_present": 55,
+   "fx": 648.6,
+   "fy": 255.1,
+   "in_tok": 2408,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange-highlighted box at center reads Reviews on blue bar, matching target.",
+   "decision": "found",
+   "x": 571,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 571.6,
+   "fy": 183.9,
+   "in_tok": 2450,
+   "out_tok": 59
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "agent": "E",
+ "task_id": "ede16b_mJ6-_VL9MQ__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "275657",
+  "patience": 37,
+  "speed": 0.235,
+  "hasty": 0.204,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   1000.0,
+   230.0
+  ],
+  [
+   400.0,
+   230.0
+  ],
+  [
+   900.0,
+   560.0
+  ],
+  [
+   900.0,
+   570.0
+  ],
+  [
+   700.0,
+   640.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   760.0,
+   810.0
+  ],
+  [
+   900.0,
+   880.0
+  ],
+  [
+   560.0,
+   860.0
+  ],
+  [
+   400.0,
+   860.0
+  ],
+  [
+   1000.0,
+   860.0
+  ],
+  [
+   1081.0,
+   861.0
+  ],
+  [
+   1150.0,
+   700.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:46:57+00:00",
+ "seconds": 44.2,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   418.6,
+   276.1
+  ],
+  [
+   870.5,
+   268.7
+  ],
+  [
+   419.6,
+   208.6
+  ],
+  [
+   901.1,
+   525.7
+  ],
+  [
+   906.6,
+   562.3
+  ],
+  [
+   697.1,
+   627.9
+  ],
+  [
+   700.2,
+   767.5
+  ],
+  [
+   750.7,
+   808.1
+  ],
+  [
+   874.8,
+   899.0
+  ],
+  [
+   553.8,
+   825.6
+  ],
+  [
+   412.2,
+   860.2
+  ],
+  [
+   1081.4,
+   861.6
+  ],
+  [
+   1080.8,
+   860.9
+  ],
+  [
+   1117.3,
+   680.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1150,
+  703
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows a dark panel with hand and small text; no clear NEWS18 PICKS red label yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2561,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows menu items and a red banner; no NEWS18 PICKS label readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 418.6,
+   "fy": 276.1,
+   "in_tok": 2619,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on dark grey bar with red plus; menu shows Live TV, no NEWS18 PICKS visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 870.5,
+   "fy": 268.7,
+   "in_tok": 2660,
+   "out_tok": 75
+  },
+  {
+   "observation": "Red nav bar with Cricket, Movies, Live TV; no NEWS18 PICKS label readable yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 419.6,
+   "fy": 208.6,
+   "in_tok": 2711,
+   "out_tok": 72
+  },
+  {
+   "observation": "Red small text under dark panel near gaze may be a red label; checking nearby red text",
+   "decision": "fixate",
+   "x": 900,
+   "y": 570,
+   "belief_present": 30,
+   "fx": 901.1,
+   "fy": 525.7,
+   "in_tok": 2759,
+   "out_tok": 60
+  },
+  {
+   "observation": "Red small text under dark panel near gaze, reads like constituency headline, not NEWS18 PICKS.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 640,
+   "belief_present": 30,
+   "fx": 906.6,
+   "fy": 562.3,
+   "in_tok": 2795,
+   "out_tok": 69
+  },
+  {
+   "observation": "Red headline text regions visible; no NEWS18 PICKS label readable yet near current gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 697.1,
+   "fy": 627.9,
+   "in_tok": 2840,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on red headline area; still no NEWS18 PICKS label readable, check lower-right headlines.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 810,
+   "belief_present": 40,
+   "fx": 700.2,
+   "fy": 767.5,
+   "in_tok": 2882,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on red headline Director of private; no NEWS18 PICKS label visible yet, check lower area.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 750.7,
+   "fy": 808.1,
+   "in_tok": 2927,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom headline area; no NEWS18 PICKS label readable yet, check lower-left region below image.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 874.8,
+   "fy": 899.0,
+   "in_tok": 2973,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-left region below the image shows red text near bottom; target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 553.8,
+   "fy": 825.6,
+   "in_tok": 3021,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red bold headline text at bottom-left; no NEWS18 PICKS label seen yet, check lower-right area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 412.2,
+   "fy": 860.2,
+   "in_tok": 3059,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at lower-right card with red plus; text blurred, no NEWS18 PICKS label readable yet.",
+   "decision": "fixate",
+   "x": 1081,
+   "y": 861,
+   "belief_present": 30,
+   "fx": 1081.4,
+   "fy": 861.6,
+   "in_tok": 3108,
+   "out_tok": 77
+  },
+  {
+   "observation": "Lower-right card text blurred; no NEWS18 PICKS label seen yet; check right column lower area",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 1080.8,
+   "fy": 860.9,
+   "in_tok": 3156,
+   "out_tok": 74
+  },
+  {
+   "observation": "NEWS18 PICKS red label sits inside the sharp gaze circle near the right sidebar.",
+   "decision": "found",
+   "x": 1150,
+   "y": 703,
+   "belief_present": 95,
+   "fx": 1117.3,
+   "fy": 680.5,
+   "in_tok": 3201,
+   "out_tok": 268
+  }
+ ]
+}

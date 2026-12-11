@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "93527f_HUAGYbA73h",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:23:50+00:00",
+ "seconds": 5.8,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   316.0,
+   385.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view shows two blue blobs; no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1862,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows Password Gen, Whois, Lookup buttons; Lookup is visible but small text unclear",
+   "decision": "fixate",
+   "x": 316,
+   "y": 385,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 330.0,
+   "in_tok": 1910,
+   "out_tok": 75
+  },
+  {
+   "observation": "Lookup button is inside red circle, text readable; target appears here.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 95,
+   "fx": 316.0,
+   "fy": 385.0,
+   "in_tok": 1956,
+   "out_tok": 53
+  }
+ ]
+}

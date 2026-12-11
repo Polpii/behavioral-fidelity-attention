@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "5fb771_Lyiwb7RPms",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:02:10+00:00",
+ "seconds": 13.9,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   300.0,
+   210.0
+  ],
+  [
+   225.0,
+   208.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  227,
+  208
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on article title Capito visits Logan; target is red SPORTS label, likely in top nav or red blocks.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2457,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view shows Kingsford logo; nav below has small labels, SPORTS not yet seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 210,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 120.0,
+   "in_tok": 2518,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar labels visible; the label at left of circle reads SPORTS-like text, blurred; need to verify.",
+   "decision": "fixate",
+   "x": 225,
+   "y": 208,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 210.0,
+   "in_tok": 2562,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on nav bar; SPORTS label appears inside red circle, matching target red box.",
+   "decision": "found",
+   "x": 227,
+   "y": 208,
+   "belief_present": 90,
+   "fx": 225.0,
+   "fy": 208.0,
+   "in_tok": 2609,
+   "out_tok": 68
+  }
+ ]
+}

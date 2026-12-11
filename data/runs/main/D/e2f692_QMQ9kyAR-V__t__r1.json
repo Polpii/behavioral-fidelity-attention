@@ -1,0 +1,434 @@
+{
+ "agent": "D",
+ "task_id": "e2f692_QMQ9kyAR-V",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:19:58+00:00",
+ "seconds": 78.7,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   675.0,
+   300.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   520.0,
+   256.0
+  ],
+  [
+   700.0,
+   256.0
+  ],
+  [
+   790.0,
+   256.0
+  ],
+  [
+   870.0,
+   256.0
+  ],
+  [
+   1000.0,
+   256.0
+  ],
+  [
+   1080.0,
+   256.0
+  ],
+  [
+   1180.0,
+   256.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   260.0,
+   540.0
+  ],
+  [
+   240.0,
+   570.0
+  ],
+  [
+   200.0,
+   650.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   200.0,
+   760.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   200.0,
+   840.0
+  ],
+  [
+   420.0,
+   680.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   900.0,
+   780.0
+  ],
+  [
+   600.0,
+   820.0
+  ],
+  [
+   600.0,
+   640.0
+  ],
+  [
+   470.0,
+   180.0
+  ],
+  [
+   400.0,
+   140.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  400,
+  140
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible but unreadable word-level; no Countryside label seen yet.",
+   "decision": "fixate",
+   "x": 675,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2447,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows blurred page header and text block; no Countryside label legible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 675.0,
+   "fy": 300.0,
+   "in_tok": 2496,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on hiking photo; no legible Countryside label here; text block left unread.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 420.0,
+   "in_tok": 2532,
+   "out_tok": 61
+  },
+  {
+   "observation": "Central text block and hiking photo checked; no legible Countryside label yet; left and lower areas unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 420.0,
+   "in_tok": 2569,
+   "out_tok": 69
+  },
+  {
+   "observation": "Navigation bar partly visible; left menu items DIRECTORY and EATING unreadable; Countryside not seen yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 256,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 2614,
+   "out_tok": 75
+  },
+  {
+   "observation": "Nav bar shows EATING OUT and EXPLORING SOUTH EAST; Countryside not yet seen, check nav bar right side.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 256,
+   "belief_present": 50,
+   "fx": 520.0,
+   "fy": 256.0,
+   "in_tok": 2665,
+   "out_tok": 81
+  },
+  {
+   "observation": "Nav bar right side partly visible; EXPLORING SOUTH EAST CORNWALL, next item unread.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 256,
+   "belief_present": 55,
+   "fx": 700.0,
+   "fy": 256.0,
+   "in_tok": 2722,
+   "out_tok": 72
+  },
+  {
+   "observation": "Nav bar right side shows partial item after EXPLORING SOUTH EAST CORNWALL, reading 'WH...' cut off; check it.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 256,
+   "belief_present": 55,
+   "fx": 790.0,
+   "fy": 256.0,
+   "in_tok": 2770,
+   "out_tok": 88
+  },
+  {
+   "observation": "Gaze on WHAT'S ON; nav bar continues right with cut-off item beyond, unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 256,
+   "belief_present": 60,
+   "fx": 870.0,
+   "fy": 256.0,
+   "in_tok": 2829,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on WEBCAMS nav item; right nav items PLAN... cut off; Countryside not yet seen.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 256,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 256.0,
+   "in_tok": 2874,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on PLANNING YOU nav item; Countryside not yet seen; unchecked areas remain on the left and lower page.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 256,
+   "belief_present": 45,
+   "fx": 1080.0,
+   "fy": 256.0,
+   "in_tok": 2924,
+   "out_tok": 83
+  },
+  {
+   "observation": "Nav bar fully checked; Countryside not seen. Unchecked areas lower left and lower page.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 1180.0,
+   "fy": 256.0,
+   "in_tok": 2978,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left blue menu partially visible; items like ACTIONS, LERS, MAP unreadable; Countryside may be in the left menu.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 540,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 3021,
+   "out_tok": 78
+  },
+  {
+   "observation": "Left blue menu partly visible; the red-circled area shows fragments; Countryside not yet legible.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 570,
+   "belief_present": 45,
+   "fx": 260.0,
+   "fy": 540.0,
+   "in_tok": 3075,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left blue menu partially read; items like B+B, CAMPING, RESTAURANTS visible; Countryside not yet seen; check lower-left menu.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 240.0,
+   "fy": 570.0,
+   "in_tok": 3118,
+   "out_tok": 85
+  },
+  {
+   "observation": "Left menu lower items still unread; gaze is on menu, Countryside not legible yet; check lower-left menu items.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 650.0,
+   "in_tok": 3179,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on left menu; lower items like TRAFFIC INFORMATION and ABOUT SECTA visible but no Countryside label seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 760,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 700.0,
+   "in_tok": 3227,
+   "out_tok": 83
+  },
+  {
+   "observation": "Left menu items seen; Countryside not among them. Unchecked lower-left and blurred top-left areas remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 760.0,
+   "in_tok": 3286,
+   "out_tok": 71
+  },
+  {
+   "observation": "Left menu fully checked, no Countryside; top-left blurred image area and lower-left unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 840,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 400.0,
+   "in_tok": 3333,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left menu and nav bar checked; no Countryside label. Lower-middle area unchecked.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 680,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 840.0,
+   "in_tok": 3376,
+   "out_tok": 255
+  },
+  {
+   "observation": "Current gaze on Late Availability box; no Countryside label visible; lower-middle area unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 420.0,
+   "fy": 680.0,
+   "in_tok": 3417,
+   "out_tok": 67
+  },
+  {
+   "observation": "Green Acorn box checked at gaze; no Countryside label; lower-middle and lower-right areas unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 700.0,
+   "in_tok": 3460,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze on blurred 'Moor' image at lower right; no Countryside label visible; lower-middle area unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 820,
+   "belief_present": 35,
+   "fx": 900.0,
+   "fy": 780.0,
+   "in_tok": 3508,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on empty lower-middle area; no Countryside label visible; check lower-middle region of page.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 820.0,
+   "in_tok": 3559,
+   "out_tok": 67
+  },
+  {
+   "observation": "Lower-middle and lower-right areas checked; no Countryside label seen; top-left image region still unchecked.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 640.0,
+   "in_tok": 3602,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on top-left image; no Countryside label legible yet; top-left region unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 140,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 180.0,
+   "in_tok": 3648,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-left image region checked at gaze; no legible Countryside label; remaining unchecked areas are sparse.",
+   "decision": "absent",
+   "x": 400,
+   "y": 140,
+   "belief_present": 15,
+   "fx": 400.0,
+   "fy": 140.0,
+   "in_tok": 3688,
+   "out_tok": 74
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "69a953_M5V-x-pAk8__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4fa6c3",
+  "patience": 41,
+  "speed": 0.059,
+  "hasty": 0.16,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   260.0
+  ],
+  [
+   190.0,
+   170.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   170.0,
+   72.0
+  ],
+  [
+   150.0,
+   72.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:28+00:00",
+ "seconds": 9.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   190.7,
+   250.2
+  ],
+  [
+   191.0,
+   184.5
+  ],
+  [
+   209.9,
+   52.7
+  ],
+  [
+   170.5,
+   70.6
+  ],
+  [
+   150.3,
+   72.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  165,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Central gaze shows Argon and Barium text; target Choose Ringtone not seen yet, check upper area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows 02bd2Alarm and Achievement; no Choose Ringtone yet. Check the top area.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 170,
+   "belief_present": 40,
+   "fx": 190.7,
+   "fy": 250.2,
+   "in_tok": 1399,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows None and 02bd2Alarm; no Choose Ringtone yet. Check the top header area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 191.0,
+   "fy": 184.5,
+   "in_tok": 1449,
+   "out_tok": 72
+  },
+  {
+   "observation": "Header shows orange highlighted text 'ose Ringtone' near top; likely the target, needs closer check.",
+   "decision": "fixate",
+   "x": 170,
+   "y": 72,
+   "belief_present": 85,
+   "fx": 209.9,
+   "fy": 52.7,
+   "in_tok": 1497,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at header; orange highlighted 'Choose Ringtone' text is visible at top, still partly blurred.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 72,
+   "belief_present": 90,
+   "fx": 170.5,
+   "fy": 70.6,
+   "in_tok": 1542,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at header; orange highlighted Choose Ringtone text partly visible, likely the target.",
+   "decision": "found",
+   "x": 165,
+   "y": 72,
+   "belief_present": 92,
+   "fx": 150.3,
+   "fy": 72.2,
+   "in_tok": 1590,
+   "out_tok": 64
+  }
+ ]
+}

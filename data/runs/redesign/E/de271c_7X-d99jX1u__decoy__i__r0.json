@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "de271c_7X-d99jX1u__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d8c8aa",
+  "patience": 61,
+  "speed": -0.246,
+  "hasty": 0.087,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   270.0,
+   630.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:45+00:00",
+ "seconds": 3.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   302.8,
+   634.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  275,
+  633
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blobs; green-ish element in lower right area near (270,630) resembles target color.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 630,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1337,
+   "out_tok": 64
+  },
+  {
+   "observation": "Green play button with plus sign is inside the red circle; matches target color and label.",
+   "decision": "found",
+   "x": 275,
+   "y": 633,
+   "belief_present": 92,
+   "fx": 302.8,
+   "fy": 634.7,
+   "in_tok": 1390,
+   "out_tok": 56
+  }
+ ]
+}

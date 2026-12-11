@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "563395_655LWjSa7d__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "152086",
+  "patience": 29,
+  "speed": 0.251,
+  "hasty": 0.118,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   490.0
+  ],
+  [
+   597.0,
+   575.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:30+00:00",
+ "seconds": 7.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   604.0,
+   490.1
+  ],
+  [
+   603.8,
+   576.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  603,
+  576
+ ],
+ "steps": [
+  {
+   "observation": "Navigation bar visible with Calendar and News; a partly hidden label to the left, possibly Welcome.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 490,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2539,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange-outlined label below nav bar reads Welcome, partly visible; verify by fixating it closely.",
+   "decision": "fixate",
+   "x": 597,
+   "y": 575,
+   "belief_present": 80,
+   "fx": 604.0,
+   "fy": 490.1,
+   "in_tok": 2597,
+   "out_tok": 74
+  },
+  {
+   "observation": "Orange-outlined label at gaze reads Welcome clearly, matching target text.",
+   "decision": "found",
+   "x": 603,
+   "y": 576,
+   "belief_present": 97,
+   "fx": 603.8,
+   "fy": 576.2,
+   "in_tok": 2642,
+   "out_tok": 59
+  }
+ ]
+}

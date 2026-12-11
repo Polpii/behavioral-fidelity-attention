@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "449b4f_bbjw8A9pie",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:54+00:00",
+ "seconds": 9.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   80.0,
+   250.0
+  ],
+  [
+   240.0,
+   120.0
+  ],
+  [
+   290.0,
+   219.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  290,
+  219
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grid of app tiles; sharp area shows Budget hotels and Holiday packages, not Seat map.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1213,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp area shows Station status and Offline routes, not Seat map; grid tiles blurred elsewhere.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 80.0,
+   "fy": 250.0,
+   "in_tok": 1274,
+   "out_tok": 71
+  },
+  {
+   "observation": "Peripheral view shows a tile labelled Seat map at right, middle row, blurred.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 219,
+   "belief_present": 75,
+   "fx": 240.0,
+   "fy": 120.0,
+   "in_tok": 1321,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze already on Seat map tile at right middle row; label appears sharp enough to confirm.",
+   "decision": "found",
+   "x": 290,
+   "y": 219,
+   "belief_present": 95,
+   "fx": 290.0,
+   "fy": 219.0,
+   "in_tok": 1360,
+   "out_tok": 63
+  }
+ ]
+}

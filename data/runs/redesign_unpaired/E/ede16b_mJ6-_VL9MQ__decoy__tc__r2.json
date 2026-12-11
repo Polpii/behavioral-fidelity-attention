@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "ede16b_mJ6-_VL9MQ__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "275657",
+  "patience": 37,
+  "speed": 0.235,
+  "hasty": 0.204,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   790.0,
+   470.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   880.0,
+   600.0
+  ],
+  [
+   1200.0,
+   300.0
+  ],
+  [
+   1100.0,
+   380.0
+  ],
+  [
+   1200.0,
+   420.0
+  ],
+  [
+   1190.0,
+   600.0
+  ],
+  [
+   1150.0,
+   703.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:47+00:00",
+ "seconds": 22.1,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   770.2,
+   474.7
+  ],
+  [
+   1010.5,
+   504.3
+  ],
+  [
+   888.0,
+   603.5
+  ],
+  [
+   1277.3,
+   293.2
+  ],
+  [
+   1086.2,
+   365.9
+  ],
+  [
+   1190.4,
+   442.5
+  ],
+  [
+   1190.0,
+   617.9
+  ],
+  [
+   1146.8,
+   685.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1152,
+  703
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on dark panel with hand; partial text 'PIA' and 'aver' to the right, unclear.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2564,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on dark card reading 'PM Modi's DNA' and 'Kejriwal'; not the target yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 770.2,
+   "fy": 474.7,
+   "in_tok": 2623,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on dark card edge; text near 'Sonia Gandhi' below is faint, no NEWS18 PICKS seen.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 1010.5,
+   "fy": 504.3,
+   "in_tok": 2673,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on red-text card below dark panel; text unreadable, no NEWS18 PICKS seen yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 888.0,
+   "fy": 603.5,
+   "in_tok": 2727,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on dark bar at top right; no readable NEWS18 PICKS here yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 1277.3,
+   "fy": 293.2,
+   "in_tok": 2775,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Qualcomm Snapdragon ad; no NEWS18 PICKS text seen; red bar right unexplored",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1086.2,
+   "fy": 365.9,
+   "in_tok": 2816,
+   "out_tok": 83
+  },
+  {
+   "observation": "LIVE TV panel sharp; no NEWS18 PICKS text visible here, still unchecked areas remain left and bottom.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1190.4,
+   "fy": 442.5,
+   "in_tok": 2870,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on LIVE TV panel; faint 'NEWS18 PICKS' label visible just below, at lower edge of panel.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 703,
+   "belief_present": 70,
+   "fx": 1190.0,
+   "fy": 617.9,
+   "in_tok": 2924,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze now on NEWS18 PICKS label, red circle overlaps it; text reads NEWS18 PICKS clearly.",
+   "decision": "found",
+   "x": 1152,
+   "y": 703,
+   "belief_present": 95,
+   "fx": 1146.8,
+   "fy": 685.5,
+   "in_tok": 2979,
+   "out_tok": 77
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "agent": "D",
+ "task_id": "11f8c6_5BgLs72ZP_",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:11:00+00:00",
+ "seconds": 44.7,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   60.0,
+   580.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   1180.0,
+   600.0
+  ],
+  [
+   1158.0,
+   655.0
+  ],
+  [
+   1150.0,
+   655.0
+  ],
+  [
+   1187.0,
+   655.0
+  ],
+  [
+   1040.0,
+   650.0
+  ],
+  [
+   700.0,
+   640.0
+  ],
+  [
+   850.0,
+   650.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   600.0,
+   120.0
+  ],
+  [
+   250.0,
+   60.0
+  ],
+  [
+   100.0,
+   30.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1100.0,
+   500.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  493
+ ],
+ "steps": [
+  {
+   "observation": "Lips icon in red circle is not the target; target is an undo arrow with label.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1894,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view is blurred; gaze area shows trees and grey texture, no undo icon.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 560.0,
+   "in_tok": 1942,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze area shows grey foliage texture, no undo icon; peripheral layout unclear",
+   "decision": "fixate",
+   "x": 60,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 300.0,
+   "in_tok": 1980,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze area at bottom-left shows grid labels, no undo icon; bottom-left corner unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 580.0,
+   "in_tok": 2020,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom area shows grid labels; no undo icon seen yet. Check the bottom-right toolbar region.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 2065,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom-right corner; no undo icon visible there, only blurred toolbar arrows.",
+   "decision": "fixate",
+   "x": 1158,
+   "y": 655,
+   "belief_present": 60,
+   "fx": 1180.0,
+   "fy": 600.0,
+   "in_tok": 2112,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-right corner checked; toolbar arrows blurred. Undo icon not yet seen; check bottom-center toolbar area.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 655,
+   "belief_present": 45,
+   "fx": 1158.0,
+   "fy": 655.0,
+   "in_tok": 2157,
+   "out_tok": 80
+  },
+  {
+   "observation": "Bottom-right toolbar arrows blurred; undo icon not seen yet; check bottom-center toolbar.",
+   "decision": "fixate",
+   "x": 1187,
+   "y": 655,
+   "belief_present": 60,
+   "fx": 1150.0,
+   "fy": 655.0,
+   "in_tok": 2213,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-right toolbar arrows still blurred; undo icon not seen. Check bottom-center toolbar.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 650,
+   "belief_present": 55,
+   "fx": 1187.0,
+   "fy": 655.0,
+   "in_tok": 2262,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at bottom-right; toolbar still blurred. Bottom-center toolbar unchecked, so move there.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 1040.0,
+   "fy": 650.0,
+   "in_tok": 2311,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at bottom-right; toolbar still blurred. Bottom-center toolbar unchecked, moving there.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 640.0,
+   "in_tok": 2360,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze at bottom edge; bottom-center toolbar still unchecked, large unexplored areas remain at top.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 850.0,
+   "fy": 650.0,
+   "in_tok": 2409,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at center-bottom; target undo icon not seen; top-right and upper areas unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 600.0,
+   "fy": 600.0,
+   "in_tok": 2458,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at top-right area; no undo icon visible, upper regions still unexplored",
+   "decision": "fixate",
+   "x": 600,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 2502,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at top-center face area; upper-left region unexplored, target undo icon not seen yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 120.0,
+   "in_tok": 2539,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-left area shows mountain texture; no undo icon seen; upper-left region still blurred.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 30,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 60.0,
+   "in_tok": 2581,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-left region around gaze shows Switch button and red circle; no undo icon yet, remaining unexplored areas exist.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 30.0,
+   "in_tok": 2626,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze in red circle shows pen tools; undo icon not visible. Bottom-center toolbar and right-middle area remain unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 500,
+   "belief_present": 55,
+   "fx": 1100.0,
+   "fy": 420.0,
+   "in_tok": 2677,
+   "out_tok": 81
+  },
+  {
+   "observation": "Undo arrow with label sits in the toolbar near the gaze, within the sharp region.",
+   "decision": "found",
+   "x": 1066,
+   "y": 493,
+   "belief_present": 92,
+   "fx": 1100.0,
+   "fy": 500.0,
+   "in_tok": 2734,
+   "out_tok": 235
+  }
+ ]
+}

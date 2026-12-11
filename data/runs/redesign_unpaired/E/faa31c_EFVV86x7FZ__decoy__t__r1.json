@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   150.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   1040.0,
+   180.0
+  ],
+  [
+   1100.0,
+   194.0
+  ],
+  [
+   1000.0,
+   178.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:00:01+00:00",
+ "seconds": 17.5,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   285.1,
+   119.5
+  ],
+  [
+   68.4,
+   635.4
+  ],
+  [
+   355.8,
+   390.0
+  ],
+  [
+   1100.2,
+   194.1
+  ],
+  [
+   1100.0,
+   194.0
+  ],
+  [
+   979.9,
+   171.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  977,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows dielectric diagram; no readable digit 5 nearby, peripheral blur only.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1943,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left panel shows partial text 'acitor' and 'or Code'; no digit 5 visible yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 285.1,
+   "fy": 119.5,
+   "in_tok": 1999,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-left corner shows only blurred dark panel; no readable digit visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 68.4,
+   "fy": 635.4,
+   "in_tok": 2043,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on left panel edge; no digit 5 visible, peripheral text blurred; check right side.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 355.8,
+   "fy": 390.0,
+   "in_tok": 2082,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right panel shows unit dropdowns and a cross button; no readable digit 5 yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 194,
+   "belief_present": 55,
+   "fx": 1100.2,
+   "fy": 194.1,
+   "in_tok": 2126,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right panel shows unit dropdowns and cross; the digit nearby is my own marker.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 178,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 194.0,
+   "in_tok": 2167,
+   "out_tok": 489
+  },
+  {
+   "observation": "The sharp field at my gaze shows a '5' with a text cursor.",
+   "decision": "found",
+   "x": 977,
+   "y": 176,
+   "belief_present": 95,
+   "fx": 979.9,
+   "fy": 171.6,
+   "in_tok": 2206,
+   "out_tok": 168
+  }
+ ]
+}

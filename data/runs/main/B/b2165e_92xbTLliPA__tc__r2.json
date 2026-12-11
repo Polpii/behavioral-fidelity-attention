@@ -1,0 +1,85 @@
+{
+ "agent": "B",
+ "task_id": "b2165e_92xbTLliPA",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:49:11+00:00",
+ "seconds": 13.8,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   150.0,
+   150.0
+  ],
+  [
+   105.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  105,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred scene of a person at a window; no readable text visible near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1769,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred photo scene; top-left has faint text lines, nothing clearly labelled Information yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 330.0,
+   "in_tok": 1769,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred text block at left; red heading 'Information' top-left, not yet sharp.",
+   "decision": "fixate",
+   "x": 105,
+   "y": 60,
+   "belief_present": 80,
+   "fx": 150.0,
+   "fy": 150.0,
+   "in_tok": 1769,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red-circled text at top-left reads 'nformation', likely the target label.",
+   "decision": "found",
+   "x": 105,
+   "y": 60,
+   "belief_present": 92,
+   "fx": 105.0,
+   "fy": 60.0,
+   "in_tok": 1769,
+   "out_tok": 56
+  }
+ ]
+}

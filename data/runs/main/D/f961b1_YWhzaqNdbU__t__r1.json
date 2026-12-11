@@ -1,0 +1,374 @@
+{
+ "agent": "D",
+ "task_id": "f961b1_YWhzaqNdbU",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:22:25+00:00",
+ "seconds": 58.3,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   640.0,
+   410.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   940.0,
+   640.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   400.0,
+   400.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   400.0,
+   860.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   700.0,
+   850.0
+  ],
+  [
+   560.0,
+   890.0
+  ],
+  [
+   600.0,
+   780.0
+  ],
+  [
+   600.0,
+   870.0
+  ],
+  [
+   600.0,
+   890.0
+  ],
+  [
+   600.0,
+   890.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  600,
+  890
+ ],
+ "steps": [
+  {
+   "observation": "Center shows links like 'Reference' and 'Development, Site Prom...'; target 'Results' not yet seen.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 410,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2445,
+   "out_tok": 72
+  },
+  {
+   "observation": "Links visible nearby: Commands Reference, Web Development, Technical Reviews; no Results yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 410.0,
+   "in_tok": 2506,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows tutorial text and links; no Results label visible yet, periphery unclear.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 300.0,
+   "in_tok": 2550,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows Web Server link and blurred text below; no Results label seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 600.0,
+   "in_tok": 2589,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current fixation shows HTML/script links and 'Numerical' text; no Results label seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 700.0,
+   "in_tok": 2625,
+   "out_tok": 66
+  },
+  {
+   "observation": "Explored center column; no Results label seen. Unexplored areas: top-left, right side, bottom.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 300.0,
+   "in_tok": 2667,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Apache and MySQL install links; no Results label here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 560.0,
+   "in_tok": 2709,
+   "out_tok": 57
+  },
+  {
+   "observation": "Right sidebar shows blurred links like Contents, Click Ad; no Results label readable yet.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 640,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 600.0,
+   "in_tok": 2742,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right sidebar ad area blurred; no Results label readable near gaze yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 940.0,
+   "fy": 640.0,
+   "in_tok": 2784,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top banner area blurred; unexplored left and bottom regions remain, no Results label seen.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 700.0,
+   "fy": 200.0,
+   "in_tok": 2820,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at upper-left area; Perl reference text visible but no Results label; unexplored bottom-left region remains.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 400.0,
+   "in_tok": 2860,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current fixation shows Perl-related links near bottom-left; no Results label seen yet; bottom area unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 780.0,
+   "in_tok": 2908,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom-left Perl links; no Results label seen. Bottom area below is unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 55,
+   "fx": 400.0,
+   "fy": 860.0,
+   "in_tok": 2956,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom links; no Results label seen; lower area below unexplored",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 860.0,
+   "in_tok": 3000,
+   "out_tok": 59
+  },
+  {
+   "observation": "Bottom area below current gaze is unexplored; need to scan lower page.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 3035,
+   "out_tok": 58
+  },
+  {
+   "observation": "Bottom area below gaze still unexplored; the page continues past the visible .htaccess heading.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 780.0,
+   "in_tok": 3069,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom area below .htaccess heading still unexplored; scanning further down the page.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 850,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 880.0,
+   "in_tok": 3110,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom of page below .htaccess heading still unexplored; need to scroll lower region.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 890,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 850.0,
+   "in_tok": 3147,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at bottom edge; .htaccess heading visible, lower page still unexplored, no Results label seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 560.0,
+   "fy": 890.0,
+   "in_tok": 3186,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at HTML script links; bottom of page below .htaccess still unexplored, no Results seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 870,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 780.0,
+   "in_tok": 3233,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom edge; lower page below .htaccess heading remains unexplored, no Results seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 890,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 870.0,
+   "in_tok": 3277,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom edge; page continues below, lower area still unexplored, no Results label seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 890,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 890.0,
+   "in_tok": 3322,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom edge shows .htaccess heading; lower page still unexplored, no Results seen yet.",
+   "decision": "absent",
+   "x": 600,
+   "y": 890,
+   "belief_present": 15,
+   "fx": 600.0,
+   "fy": 890.0,
+   "in_tok": 3364,
+   "out_tok": 66
+  }
+ ]
+}

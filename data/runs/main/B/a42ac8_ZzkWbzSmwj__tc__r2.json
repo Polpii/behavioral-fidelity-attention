@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "a42ac8_ZzkWbzSmwj",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:02+00:00",
+ "seconds": 10.1,
+ "W": 1163,
+ "H": 666,
+ "fixations": [
+  [
+   581.5,
+   333.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   40.0,
+   46.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  37,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows District Market thumbnail; blurred periphery, no clear File element on blue.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 581.5,
+   "fy": 333.0,
+   "in_tok": 1744,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred ribbon with Home, Share, View tabs; blue File tab at top-left likely",
+   "decision": "fixate",
+   "x": 40,
+   "y": 46,
+   "belief_present": 70,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1744,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blue File tab visible at top left, sharp within gaze circle.",
+   "decision": "found",
+   "x": 37,
+   "y": 48,
+   "belief_present": 97,
+   "fx": 40.0,
+   "fy": 46.0,
+   "in_tok": 1744,
+   "out_tok": 54
+  }
+ ]
+}

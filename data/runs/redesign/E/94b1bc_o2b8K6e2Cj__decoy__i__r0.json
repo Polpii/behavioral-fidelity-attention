@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "94b1bc_o2b8K6e2Cj__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   250.0,
+   255.0
+  ],
+  [
+   200.0,
+   455.0
+  ],
+  [
+   196.0,
+   540.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:06+00:00",
+ "seconds": 8.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   237.0,
+   278.3
+  ],
+  [
+   196.2,
+   452.2
+  ],
+  [
+   198.0,
+   535.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  197,
+  535
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Download Vice City Zombie Mod ad; target text is purple-ish above, likely near the faint purple text band.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 255,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1363,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on Vice City ad; faint purple text band near top of white area, possibly target",
+   "decision": "fixate",
+   "x": 200,
+   "y": 455,
+   "belief_present": 40,
+   "fx": 237.0,
+   "fy": 278.3,
+   "in_tok": 1428,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp text here reads Cheats GTA VC - Player, not Characters; faint text below in white band may be target",
+   "decision": "fixate",
+   "x": 196,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 196.2,
+   "fy": 452.2,
+   "in_tok": 1466,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows Cheats GTA VC - Characters-like text in white band, looks similar to target",
+   "decision": "found",
+   "x": 197,
+   "y": 535,
+   "belief_present": 80,
+   "fx": 198.0,
+   "fy": 535.5,
+   "in_tok": 1512,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "563395_655LWjSa7d",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:18+00:00",
+ "seconds": 6.7,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   556.0,
+   575.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  556,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on banner image; nav row shows Calendar, Newsletter; Welcome heading visible blurred below",
+   "decision": "fixate",
+   "x": 556,
+   "y": 575,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2426,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red circle is on the Welcome heading, text appears to read Welcome clearly.",
+   "decision": "found",
+   "x": 556,
+   "y": 575,
+   "belief_present": 95,
+   "fx": 556.0,
+   "fy": 575.0,
+   "in_tok": 2486,
+   "out_tok": 59
+  }
+ ]
+}

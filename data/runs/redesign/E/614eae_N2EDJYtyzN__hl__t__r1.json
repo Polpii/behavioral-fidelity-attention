@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "614eae_N2EDJYtyzN__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8af58",
+  "patience": 17,
+  "speed": -0.36,
+  "hasty": 0.413,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   210.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:04+00:00",
+ "seconds": 3.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   212.6,
+   496.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  477
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows title text and author line; no readable Share button yet.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1334,
+   "out_tok": 58
+  },
+  {
+   "observation": "Share button label is visible in the sharp region at center, orange outlined box.",
+   "decision": "found",
+   "x": 206,
+   "y": 477,
+   "belief_present": 95,
+   "fx": 212.6,
+   "fy": 496.9,
+   "in_tok": 1381,
+   "out_tok": 60
+  }
+ ]
+}

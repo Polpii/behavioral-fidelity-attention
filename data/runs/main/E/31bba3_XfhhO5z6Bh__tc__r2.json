@@ -1,0 +1,507 @@
+{
+ "agent": "E",
+ "task_id": "31bba3_XfhhO5z6Bh",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7da9c0",
+  "patience": 16,
+  "speed": -0.404,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   198.0,
+   120.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   200.0,
+   520.0
+  ],
+  [
+   220.0,
+   620.0
+  ],
+  [
+   200.0,
+   670.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   330.0,
+   520.0
+  ],
+  [
+   360.0,
+   160.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   200.0,
+   570.0
+  ],
+  [
+   100.0,
+   620.0
+  ],
+  [
+   360.0,
+   560.0
+  ],
+  [
+   330.0,
+   690.0
+  ],
+  [
+   60.0,
+   560.0
+  ],
+  [
+   389.0,
+   27.0
+  ],
+  [
+   390.0,
+   30.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   60.0,
+   640.0
+  ],
+  [
+   150.0,
+   560.0
+  ],
+  [
+   300.0,
+   640.0
+  ],
+  [
+   395.0,
+   420.0
+  ],
+  [
+   200.0,
+   250.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:45:27+00:00",
+ "seconds": 35.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   198.5,
+   217.8
+  ],
+  [
+   200.9,
+   124.3
+  ],
+  [
+   201.3,
+   298.7
+  ],
+  [
+   220.9,
+   503.8
+  ],
+  [
+   204.8,
+   609.4
+  ],
+  [
+   196.4,
+   663.7
+  ],
+  [
+   377.9,
+   103.3
+  ],
+  [
+   281.7,
+   400.0
+  ],
+  [
+   326.9,
+   522.7
+  ],
+  [
+   343.2,
+   173.8
+  ],
+  [
+   344.0,
+   471.6
+  ],
+  [
+   192.1,
+   551.5
+  ],
+  [
+   121.9,
+   621.6
+  ],
+  [
+   345.5,
+   579.8
+  ],
+  [
+   316.6,
+   690.8
+  ],
+  [
+   47.5,
+   571.6
+  ],
+  [
+   372.0,
+   76.0
+  ],
+  [
+   391.1,
+   29.1
+  ],
+  [
+   44.9,
+   463.1
+  ],
+  [
+   42.5,
+   666.7
+  ],
+  [
+   164.2,
+   570.0
+  ],
+  [
+   322.2,
+   672.8
+  ],
+  [
+   342.8,
+   426.6
+  ],
+  [
+   205.8,
+   253.3
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  205,
+  253
+ ],
+ "steps": [
+  {
+   "observation": "Blue top, grey text lines in middle, dark bottom; no label readable yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1331,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on grey row showing partial text 'ET (585)'; no Discount calculator label readable yet.",
+   "decision": "fixate",
+   "x": 198,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 198.5,
+   "fy": 217.8,
+   "in_tok": 1381,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows START button in blue header; no discount calculator label visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 200.9,
+   "fy": 124.3,
+   "in_tok": 1426,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on text rows; lines read 'home?', 'school bicycle', 'his new car'; no Discount calculator yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 201.3,
+   "fy": 298.7,
+   "in_tok": 1460,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view shows text rows; 'before going to class' line, no Discount calculator label yet.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 220.9,
+   "fy": 503.8,
+   "in_tok": 1512,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows fill-in-blank sentences; no Discount calculator label visible yet, lower rows unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 670,
+   "belief_present": 40,
+   "fx": 204.8,
+   "fy": 609.4,
+   "in_tok": 1551,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current view shows fill-in-blank English sentences; no Discount calculator label seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 196.4,
+   "fy": 663.7,
+   "in_tok": 1601,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red circle top-right over blue header; no readable Discount calculator label yet; unchecked areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 377.9,
+   "fy": 103.3,
+   "in_tok": 1641,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows fill-in-blank sentences; no Discount calculator label seen; lower-right area unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 281.7,
+   "fy": 400.0,
+   "in_tok": 1685,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows fill-in-blank sentences; no Discount calculator label seen; right side unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 326.9,
+   "fy": 522.7,
+   "in_tok": 1732,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on blue header area; no Discount calculator label seen yet; upper-right checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 343.2,
+   "fy": 173.8,
+   "in_tok": 1776,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on fill-in-blank row; no Discount calculator label seen; lower rows unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 570,
+   "belief_present": 45,
+   "fx": 344.0,
+   "fy": 471.6,
+   "in_tok": 1817,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows fill-in-blank sentences; no Discount calculator label seen; lower-left area unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 192.1,
+   "fy": 551.5,
+   "in_tok": 1862,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many rows checked; no Discount calculator label seen; bottom-right and right edge still unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 121.9,
+   "fy": 621.6,
+   "in_tok": 1909,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows fill-in-blank sentences; no Discount calculator label seen; bottom-right area near nav icon unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 690,
+   "belief_present": 30,
+   "fx": 345.5,
+   "fy": 579.8,
+   "in_tok": 1952,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze at bottom nav area; no Discount calculator label seen; many rows checked, bottom-left and bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 316.6,
+   "fy": 690.8,
+   "in_tok": 2005,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current view shows fill-in-blank sentences; no Discount calculator label visible; menu icon top-right unchecked.",
+   "decision": "fixate",
+   "x": 389,
+   "y": 27,
+   "belief_present": 35,
+   "fx": 47.5,
+   "fy": 571.6,
+   "in_tok": 2060,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at top-right menu area; still no Discount calculator label readable; the menu icon region was already sampled nearby.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 30,
+   "belief_present": 35,
+   "fx": 372.0,
+   "fy": 76.0,
+   "in_tok": 2109,
+   "out_tok": 73
+  },
+  {
+   "observation": "Many rows checked; top-right menu area sampled; no Discount calculator label seen yet, bottom-left nav area partly unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 391.1,
+   "fy": 29.1,
+   "in_tok": 2158,
+   "out_tok": 79
+  },
+  {
+   "observation": "Many rows checked; no Discount calculator label seen; bottom-left nav area partly unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 44.9,
+   "fy": 463.1,
+   "in_tok": 2213,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many rows checked, none show Discount calculator; bottom-left nav area partly unchecked, gaze near bottom-left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 42.5,
+   "fy": 666.7,
+   "in_tok": 2256,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows fill-in-blank rows; no Discount calculator label seen; nav area and right edge partly unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 164.2,
+   "fy": 570.0,
+   "in_tok": 2307,
+   "out_tok": 74
+  },
+  {
+   "observation": "Many rows checked, no Discount calculator label; bottom nav and right edge still partly unchecked.",
+   "decision": "fixate",
+   "x": 395,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 322.2,
+   "fy": 672.8,
+   "in_tok": 2357,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on fill-in-blank row; many rows checked, no Discount calculator label seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 342.8,
+   "fy": 426.6,
+   "in_tok": 2400,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many rows checked; no Discount calculator label seen; nav area and remaining rows mostly sampled.",
+   "decision": "absent",
+   "x": 205,
+   "y": 253,
+   "belief_present": 15,
+   "fx": 205.8,
+   "fy": 253.3,
+   "in_tok": 2444,
+   "out_tok": 72
+  }
+ ]
+}

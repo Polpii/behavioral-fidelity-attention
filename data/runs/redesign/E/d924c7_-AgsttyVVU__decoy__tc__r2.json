@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   540.0,
+   520.0
+  ],
+  [
+   1210.0,
+   560.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   887.0,
+   560.0
+  ],
+  [
+   1016.0,
+   330.0
+  ],
+  [
+   1000.0,
+   210.0
+  ],
+  [
+   1060.0,
+   120.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   1100.0,
+   860.0
+  ],
+  [
+   900.0,
+   790.0
+  ],
+  [
+   1110.0,
+   790.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:31:26+00:00",
+ "seconds": 38.9,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   547.0,
+   511.4
+  ],
+  [
+   1286.1,
+   536.2
+  ],
+  [
+   1071.9,
+   304.6
+  ],
+  [
+   863.8,
+   608.0
+  ],
+  [
+   1046.4,
+   299.1
+  ],
+  [
+   983.1,
+   220.7
+  ],
+  [
+   1061.9,
+   124.3
+  ],
+  [
+   276.6,
+   661.1
+  ],
+  [
+   940.8,
+   833.1
+  ],
+  [
+   1086.4,
+   875.1
+  ],
+  [
+   890.7,
+   792.5
+  ],
+  [
+   1149.5,
+   806.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1130,
+  787
+ ],
+ "steps": [
+  {
+   "observation": "Center region dark grey with white-bordered panels; no readable label yet nearby.",
+   "decision": "fixate",
+   "x": 540,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2636,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on left hooded-figure panel; no readable label seen yet; checking the right panel.",
+   "decision": "fixate",
+   "x": 1210,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 547.0,
+   "fy": 511.4,
+   "in_tok": 2685,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right panel shows a figure with small text 'ASTRO...' but not 'The Vault'; need to check other panels.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 1286.1,
+   "fy": 536.2,
+   "in_tok": 2727,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze near top-right text fragments, unreadable; middle panel unchecked, move to it.",
+   "decision": "fixate",
+   "x": 887,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 1071.9,
+   "fy": 304.6,
+   "in_tok": 2776,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on middle poster showing a woman in jacket; no readable 'The Vault' label yet.",
+   "decision": "fixate",
+   "x": 1016,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 863.8,
+   "fy": 608.0,
+   "in_tok": 2817,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-right text fragments remain unreadable; target label not yet seen clearly.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 210,
+   "belief_present": 60,
+   "fx": 1046.4,
+   "fy": 299.1,
+   "in_tok": 2861,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on top text near 'Download YIFY movies' fragment; still unreadable target label, need check elsewhere.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 983.1,
+   "fy": 220.7,
+   "in_tok": 2897,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at top title area; nav text unreadable; 'The Vault' not yet seen, check the lower-left region.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 1061.9,
+   "fy": 124.3,
+   "in_tok": 2947,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Marksman poster; its label is readable but not The Vault; lower-right area unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 55,
+   "fx": 276.6,
+   "fy": 661.1,
+   "in_tok": 2995,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom edge shows partial text 'with VP'; target 'The Vault' not yet seen; lower area unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 860,
+   "belief_present": 55,
+   "fx": 940.8,
+   "fy": 833.1,
+   "in_tok": 3039,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze at bottom edge; faint text near 'The Vault' under middle poster area, unreadable; check it.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 790,
+   "belief_present": 60,
+   "fx": 1086.4,
+   "fy": 875.1,
+   "in_tok": 3094,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at Thunder Force poster caption; text 'der Force' readable, no 'The Vault' yet; check the right poster caption.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 890.7,
+   "fy": 792.5,
+   "in_tok": 3141,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze now on The Vault caption; label readable and matches target text.",
+   "decision": "found",
+   "x": 1130,
+   "y": 787,
+   "belief_present": 95,
+   "fx": 1149.5,
+   "fy": 806.2,
+   "in_tok": 3197,
+   "out_tok": 55
+  }
+ ]
+}

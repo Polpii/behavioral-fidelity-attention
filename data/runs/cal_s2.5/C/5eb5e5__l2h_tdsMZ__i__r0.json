@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "5eb5e5__l2h_tdsMZ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:07+00:00",
+ "seconds": 29.1,
+ "W": 1305,
+ "H": 666,
+ "fixations": [
+  [
+   652.5,
+   333.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   700.0,
+   250.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  640,
+  248
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen; center shows green rows with a '[ Smile ]' label at top; target candidate at upper-left area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 652.5,
+   "fy": 333.0,
+   "in_tok": 2033,
+   "out_tok": 73
+  },
+  {
+   "observation": "Green row at top has '[ Smile ]' label with decorations; likely the target match, need to verify closely.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 250.0,
+   "in_tok": 2095,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows green row with '[ Smile ]' text decorated; target matches this label, verifying clearly.",
+   "decision": "found",
+   "x": 640,
+   "y": 248,
+   "belief_present": 85,
+   "fx": 700.0,
+   "fy": 250.0,
+   "in_tok": 2139,
+   "out_tok": 69
+  }
+ ]
+}

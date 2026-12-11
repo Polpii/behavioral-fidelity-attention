@@ -1,0 +1,317 @@
+{
+ "agent": "E",
+ "task_id": "a42b4e_6gdMoA549Q",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   330.0,
+   540.0
+  ],
+  [
+   130.0,
+   600.0
+  ],
+  [
+   105.0,
+   645.0
+  ],
+  [
+   200.0,
+   650.0
+  ],
+  [
+   110.0,
+   540.0
+  ],
+  [
+   60.0,
+   540.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   40.0,
+   470.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   60.0,
+   480.0
+  ],
+  [
+   50.0,
+   352.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:14:03+00:00",
+ "seconds": 21.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   197.5,
+   580.3
+  ],
+  [
+   333.6,
+   548.3
+  ],
+  [
+   105.8,
+   593.8
+  ],
+  [
+   103.1,
+   634.1
+  ],
+  [
+   189.9,
+   650.4
+  ],
+  [
+   114.0,
+   536.2
+  ],
+  [
+   64.0,
+   533.9
+  ],
+  [
+   45.4,
+   425.5
+  ],
+  [
+   34.8,
+   478.0
+  ],
+  [
+   43.7,
+   597.1
+  ],
+  [
+   207.1,
+   622.4
+  ],
+  [
+   280.7,
+   601.0
+  ],
+  [
+   49.0,
+   412.9
+  ],
+  [
+   47.9,
+   352.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  33,
+  294
+ ],
+ "steps": [
+  {
+   "observation": "Blue field with white and green bands; text under gaze reads unclear, no clear Beans label yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue field with text lines in middle; word under gaze unclear, no Beans label seen yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 197.5,
+   "fy": 580.3,
+   "in_tok": 1396,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on blue button area; nearby text blurred, no Beans label visible yet.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 333.6,
+   "fy": 548.3,
+   "in_tok": 1436,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Chicken breasts label; nearby list items blurred, Beans not seen yet",
+   "decision": "fixate",
+   "x": 105,
+   "y": 645,
+   "belief_present": 40,
+   "fx": 105.8,
+   "fy": 593.8,
+   "in_tok": 1474,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Chicken breasts area; list items below blurred, pink-brown bottom text unreadable, no Beans seen",
+   "decision": "fixate",
+   "x": 200,
+   "y": 650,
+   "belief_present": 50,
+   "fx": 103.1,
+   "fy": 634.1,
+   "in_tok": 1515,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on bottom-left list area; text still unreadable, Beans not seen yet",
+   "decision": "fixate",
+   "x": 110,
+   "y": 540,
+   "belief_present": 55,
+   "fx": 189.9,
+   "fy": 650.4,
+   "in_tok": 1566,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on blurred text near left list; Beans not readable yet, lower-left text unclear",
+   "decision": "fixate",
+   "x": 60,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 114.0,
+   "fy": 536.2,
+   "in_tok": 1604,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on blurred left list text; Chicken label visible, Beans not yet seen nearby.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 64.0,
+   "fy": 533.9,
+   "in_tok": 1645,
+   "out_tok": 72
+  },
+  {
+   "observation": "Left list items blurred; Brown sugar visible near gaze, Beans not yet seen; check list above",
+   "decision": "fixate",
+   "x": 40,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 45.4,
+   "fy": 425.5,
+   "in_tok": 1688,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left list items blurred; Brown sugar and Chicken labels seen, Beans not yet found; check lower list.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 34.8,
+   "fy": 478.0,
+   "in_tok": 1731,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Chicken breasts label; list items near bottom-left still blurred, Beans not seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 43.7,
+   "fy": 597.1,
+   "in_tok": 1778,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on bottom list area; items near Chicken breasts still blurred, Beans not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 207.1,
+   "fy": 622.4,
+   "in_tok": 1822,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on blurred area near add button; list items left side still unreadable, Beans not seen",
+   "decision": "fixate",
+   "x": 60,
+   "y": 480,
+   "belief_present": 35,
+   "fx": 280.7,
+   "fy": 601.0,
+   "in_tok": 1866,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left list shows Broccoli, Brown sugar, Chicken; Beans not yet seen, check upper list area.",
+   "decision": "fixate",
+   "x": 50,
+   "y": 352,
+   "belief_present": 40,
+   "fx": 49.0,
+   "fy": 412.9,
+   "in_tok": 1905,
+   "out_tok": 72
+  },
+  {
+   "observation": "Beans label visible at top-left list, just above Broccoli, within the gaze circle area.",
+   "decision": "found",
+   "x": 33,
+   "y": 294,
+   "belief_present": 92,
+   "fx": 47.9,
+   "fy": 352.8,
+   "in_tok": 1953,
+   "out_tok": 61
+  }
+ ]
+}

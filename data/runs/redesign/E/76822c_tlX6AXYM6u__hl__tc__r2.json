@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   640.0,
+   290.0
+  ],
+  [
+   300.0,
+   480.0
+  ],
+  [
+   253.0,
+   300.0
+  ],
+  [
+   270.0,
+   325.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:38:58+00:00",
+ "seconds": 8.7,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   627.8,
+   284.2
+  ],
+  [
+   253.5,
+   488.8
+  ],
+  [
+   265.2,
+   293.6
+  ],
+  [
+   270.6,
+   322.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  270,
+  322
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows blurred gray lines; no readable text yet; peripheral blue and orange blobs.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 290,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1596,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows blurred gray lines; no readable text; target not yet identified nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 480,
+   "belief_present": 50,
+   "fx": 627.8,
+   "fy": 284.2,
+   "in_tok": 1652,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Long Break 15 minutes and Long Break After fields; target 25 minutes not seen yet.",
+   "decision": "fixate",
+   "x": 253,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 253.5,
+   "fy": 488.8,
+   "in_tok": 1692,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Work Interval field with 25 minutes highlighted in orange box, appears to match target.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 325,
+   "belief_present": 85,
+   "fx": 265.2,
+   "fy": 293.6,
+   "in_tok": 1739,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows Work Interval field reading 25 minutes, matching target text.",
+   "decision": "found",
+   "x": 270,
+   "y": 322,
+   "belief_present": 95,
+   "fx": 270.6,
+   "fy": 322.1,
+   "in_tok": 1784,
+   "out_tok": 59
+  }
+ ]
+}

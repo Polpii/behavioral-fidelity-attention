@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "a44943_X8iVN9cL-B",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:44+00:00",
+ "seconds": 13.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1100.0,
+   140.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1075,
+  140
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with dark hero banner and a figure image; no legible target yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2538,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on Prime Original tile showing Good Omens header above; title text blurred, need check tile labels nearby",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 140,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 300.0,
+   "in_tok": 2587,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Good Omens header; text reads AMAZON ORIGINAL Good Omens, sharp enough to confirm.",
+   "decision": "found",
+   "x": 1075,
+   "y": 140,
+   "belief_present": 92,
+   "fx": 1100.0,
+   "fy": 140.0,
+   "in_tok": 2635,
+   "out_tok": 76
+  }
+ ]
+}

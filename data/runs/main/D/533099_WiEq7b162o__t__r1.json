@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "533099_WiEq7b162o",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:28:01+00:00",
+ "seconds": 13.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   150.0
+  ],
+  [
+   206.0,
+   250.0
+  ],
+  [
+   206.0,
+   510.0
+  ],
+  [
+   206.0,
+   280.0
+  ],
+  [
+   206.0,
+   110.0
+  ],
+  [
+   206.0,
+   60.0
+  ],
+  [
+   130.0,
+   50.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  49
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows blue top band and dark bottom band; center region blank white.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1233,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at top area shows faint text fragment 'ected' near a light bar; target not yet seen.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 250,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 150.0,
+   "in_tok": 1283,
+   "out_tok": 72
+  },
+  {
+   "observation": "Center region blank white; faint text fragment near top bar, nothing readable here.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 510,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 250.0,
+   "in_tok": 1326,
+   "out_tok": 59
+  },
+  {
+   "observation": "Center still blank white; faint text only near top bar; need to check other areas",
+   "decision": "fixate",
+   "x": 206,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 510.0,
+   "in_tok": 1361,
+   "out_tok": 56
+  },
+  {
+   "observation": "Center region blank white; no readable target yet; top bar has faint text fragment.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 110,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 280.0,
+   "in_tok": 1393,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze shows light bar with faint text fragment; 'printer options' not readable yet; nearby top area unexplored",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 110.0,
+   "in_tok": 1428,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows blue top bar with partial text 'ptions'; likely target label nearby, left side unexplored.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 50,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1477,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on blue top bar showing 'Printer Options' text, clearly readable now.",
+   "decision": "found",
+   "x": 110,
+   "y": 49,
+   "belief_present": 95,
+   "fx": 130.0,
+   "fy": 50.0,
+   "in_tok": 1525,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "9a3ade",
+  "patience": 33,
+  "speed": 0.006,
+  "hasty": 0.257,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1024.0,
+   480.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   180.0,
+   560.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   780.0,
+   250.0
+  ],
+  [
+   400.0,
+   250.0
+  ],
+  [
+   180.0,
+   180.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:17+00:00",
+ "seconds": 25.5,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   1024.5,
+   481.0
+  ],
+  [
+   1024.1,
+   480.3
+  ],
+  [
+   977.1,
+   215.8
+  ],
+  [
+   624.4,
+   372.8
+  ],
+  [
+   284.3,
+   337.4
+  ],
+  [
+   155.2,
+   534.7
+  ],
+  [
+   427.5,
+   561.9
+  ],
+  [
+   829.6,
+   239.9
+  ],
+  [
+   420.7,
+   149.7
+  ],
+  [
+   167.6,
+   166.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  167,
+  166
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; peripheral dark gray textures top and left, orange blob right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1993,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-outlined thumbnail with green-ish content near gaze; looks like a photo tile, not yet confirmed.",
+   "decision": "fixate",
+   "x": 1024,
+   "y": 480,
+   "belief_present": 30,
+   "fx": 1024.5,
+   "fy": 481.0,
+   "in_tok": 2044,
+   "out_tok": 75
+  },
+  {
+   "observation": "Orange-outlined tile near gaze shows green grass, not a mountain photo with green label bar.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 25,
+   "fx": 1024.1,
+   "fy": 480.3,
+   "in_tok": 2095,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows blank white area; target has mountain photo with green label bar, not seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 977.1,
+   "fy": 215.8,
+   "in_tok": 2137,
+   "out_tok": 65
+  },
+  {
+   "observation": "Center blank white; orange tile checked was grass, not target; left and top periphery unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 624.4,
+   "fy": 372.8,
+   "in_tok": 2178,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows blank white area; left and bottom periphery unexplored, no target-like tile seen.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 284.3,
+   "fy": 337.4,
+   "in_tok": 2218,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom-left shows flowers and grass; no mountain photo with green label here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 155.2,
+   "fy": 534.7,
+   "in_tok": 2262,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows grass and a butterfly; no mountain photo with green label visible.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 427.5,
+   "fy": 561.9,
+   "in_tok": 2302,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on blank white; unexplored areas remain, top-left and center-left periphery.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 829.6,
+   "fy": 239.9,
+   "in_tok": 2340,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on dark top bar area; no mountain photo with green label seen yet; top-left region unexplored.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 420.7,
+   "fy": 149.7,
+   "in_tok": 2379,
+   "out_tok": 69
+  },
+  {
+   "observation": "Target-like mountain photo with green Travels label sits at top-left under current gaze.",
+   "decision": "found",
+   "x": 167,
+   "y": 166,
+   "belief_present": 92,
+   "fx": 167.6,
+   "fy": 166.5,
+   "in_tok": 2424,
+   "out_tok": 59
+  }
+ ]
+}

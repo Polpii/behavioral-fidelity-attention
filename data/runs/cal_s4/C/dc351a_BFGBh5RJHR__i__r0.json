@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "dc351a_BFGBh5RJHR",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:10+00:00",
+ "seconds": 31.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   40.0
+  ],
+  [
+   70.0,
+   40.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  70,
+  50
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen with a pink top bar; target is a pink header bar with white title, likely at top.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1262,
+   "out_tok": 70
+  },
+  {
+   "observation": "Pink top bar with white title text visible at top, blurred; the title looks like target header area under gaze.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 40.0,
+   "in_tok": 1316,
+   "out_tok": 71
+  },
+  {
+   "observation": "Pink header with back arrow and white title Android Virtuagym Users at top-left, matching target.",
+   "decision": "found",
+   "x": 70,
+   "y": 50,
+   "belief_present": 92,
+   "fx": 70.0,
+   "fy": 40.0,
+   "in_tok": 1358,
+   "out_tok": 63
+  }
+ ]
+}

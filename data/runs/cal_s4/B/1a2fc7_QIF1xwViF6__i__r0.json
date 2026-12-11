@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "1a2fc7_QIF1xwViF6",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:02+00:00",
+ "seconds": 21.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   60.0,
+   245.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  70,
+  247
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list of settings rows; only Privacy Policy and Tracking visible sharply, no clear match yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 245,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1153,
+   "out_tok": 75
+  },
+  {
+   "observation": "Red circle sits on User Agreement row; text matches target, looks like the target.",
+   "decision": "found",
+   "x": 70,
+   "y": 247,
+   "belief_present": 90,
+   "fx": 60.0,
+   "fy": 245.0,
+   "in_tok": 1153,
+   "out_tok": 62
+  }
+ ]
+}

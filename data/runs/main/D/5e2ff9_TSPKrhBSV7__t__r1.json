@@ -1,0 +1,239 @@
+{
+ "agent": "D",
+ "task_id": "5e2ff9_TSPKrhBSV7",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:29:41+00:00",
+ "seconds": 19.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   60.0
+  ],
+  [
+   206.0,
+   250.0
+  ],
+  [
+   206.0,
+   180.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   206.0,
+   520.0
+  ],
+  [
+   206.0,
+   140.0
+  ],
+  [
+   206.0,
+   620.0
+  ],
+  [
+   120.0,
+   420.0
+  ],
+  [
+   320.0,
+   300.0
+  ],
+  [
+   340.0,
+   470.0
+  ],
+  [
+   340.0,
+   600.0
+  ],
+  [
+   200.0,
+   330.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  200,
+  330
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows noisy textures at top and bottom; center is plain white, no readable text.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1235,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top shows 'ook' and 'cation' text fragments; target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 120.0,
+   "in_tok": 1290,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top area shows Facebook and login-like text fragments; no sign-up github label seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1334,
+   "out_tok": 64
+  },
+  {
+   "observation": "Center is blank; fragments at top show facebook and login-like text, no github label yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 250.0,
+   "in_tok": 1374,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows blurred 'cation' text; no github sign-up label seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 180.0,
+   "in_tok": 1411,
+   "out_tok": 63
+  },
+  {
+   "observation": "Center is blank white; top shows facebook and login fragments, no github label seen.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 300.0,
+   "in_tok": 1450,
+   "out_tok": 59
+  },
+  {
+   "observation": "Center is blank white; only top has text fragments, bottom is noisy texture.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 140,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 520.0,
+   "in_tok": 1485,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze shows blurred 'cation' text; remaining unexplored areas are lower screen; no github label seen.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 140.0,
+   "in_tok": 1520,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows blank white area and bottom button-like blue bar; no sign-up label visible.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 620.0,
+   "in_tok": 1567,
+   "out_tok": 66
+  },
+  {
+   "observation": "Center-left blank white; right side and mid-right area unexplored, no label seen there.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 120.0,
+   "fy": 420.0,
+   "in_tok": 1609,
+   "out_tok": 61
+  },
+  {
+   "observation": "Right side and mid-right area remain unexplored; center blank white, no label seen.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 320.0,
+   "fy": 300.0,
+   "in_tok": 1646,
+   "out_tok": 60
+  },
+  {
+   "observation": "Right-middle area around current gaze is blank; unexplored lower-right region remains, no label seen yet.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 340.0,
+   "fy": 470.0,
+   "in_tok": 1682,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze at lower-right shows blank white and a small check icon; no sign-up label visible.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 340.0,
+   "fy": 600.0,
+   "in_tok": 1726,
+   "out_tok": 70
+  },
+  {
+   "observation": "All explored regions blank; no sign-up github label seen; remaining unexplored areas limited.",
+   "decision": "absent",
+   "x": 200,
+   "y": 330,
+   "belief_present": 12,
+   "fx": 200.0,
+   "fy": 330.0,
+   "in_tok": 1767,
+   "out_tok": 63
+  }
+ ]
+}

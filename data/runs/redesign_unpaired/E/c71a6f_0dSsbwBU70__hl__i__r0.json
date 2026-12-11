@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "c71a6f_0dSsbwBU70__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   680.0,
+   22.0
+  ],
+  [
+   530.0,
+   24.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:29+00:00",
+ "seconds": 13.0,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   336.0,
+   94.2
+  ],
+  [
+   594.4,
+   51.3
+  ],
+  [
+   674.9,
+   9.8
+  ],
+  [
+   524.3,
+   30.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  520,
+  25
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows a person in blurred view; a small search field is not evident yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1975,
+   "out_tok": 58
+  },
+  {
+   "observation": "Top-left shows a small card with text rooftop concert; no search field visible yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 30,
+   "fx": 336.0,
+   "fy": 94.2,
+   "in_tok": 2022,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top bar near gaze shows a faint light search-like box near top; unclear, needs closer look.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 22,
+   "belief_present": 35,
+   "fx": 594.4,
+   "fy": 51.3,
+   "in_tok": 2058,
+   "out_tok": 65
+  },
+  {
+   "observation": "Search box with grey placeholder appears near top, left of red circle; orange highlight there.",
+   "decision": "fixate",
+   "x": 530,
+   "y": 24,
+   "belief_present": 60,
+   "fx": 674.9,
+   "fy": 9.8,
+   "in_tok": 2099,
+   "out_tok": 62
+  },
+  {
+   "observation": "Search box with grey placeholder visible at top, matches target appearance under current gaze",
+   "decision": "found",
+   "x": 520,
+   "y": 25,
+   "belief_present": 85,
+   "fx": 524.3,
+   "fy": 30.0,
+   "in_tok": 2137,
+   "out_tok": 58
+  }
+ ]
+}

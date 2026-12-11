@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "0be8eb_pmCwX1NKna__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0a02de",
+  "patience": 25,
+  "speed": 0.087,
+  "hasty": 0.1,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   204.0,
+   620.0
+  ],
+  [
+   206.0,
+   660.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:01+00:00",
+ "seconds": 5.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   204.3,
+   540.6
+  ],
+  [
+   195.5,
+   633.1
+  ],
+  [
+   206.1,
+   656.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  658
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dialog-like list with text lines; no OK button visible near center; need to check other areas.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1328,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fixation shows text line about invisible signatures; no OK button here. Lower area near bottom unexplored.",
+   "decision": "fixate",
+   "x": 204,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 204.3,
+   "fy": 540.6,
+   "in_tok": 1382,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gray bottom button bar with OK label visible inside red circle near gaze.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 660,
+   "belief_present": 70,
+   "fx": 195.5,
+   "fy": 633.1,
+   "in_tok": 1428,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gray bottom bar with OK button sits inside the red circle at current gaze.",
+   "decision": "found",
+   "x": 206,
+   "y": 658,
+   "belief_present": 92,
+   "fx": 206.1,
+   "fy": 656.6,
+   "in_tok": 1463,
+   "out_tok": 58
+  }
+ ]
+}

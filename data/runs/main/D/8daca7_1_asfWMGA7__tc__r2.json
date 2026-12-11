@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "8daca7_1_asfWMGA7",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:39:11+00:00",
+ "seconds": 11.7,
+ "W": 1184,
+ "H": 667,
+ "fixations": [
+  [
+   592.0,
+   333.5
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   470.0,
+   230.0
+  ],
+  [
+   483.0,
+   320.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  483,
+  318
+ ],
+ "steps": [
+  {
+   "observation": "Central fixation shows blue bar and crosshair; no readable label nearby; peripheral white patches unclear.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 592.0,
+   "fy": 333.5,
+   "in_tok": 1868,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current fixation shows a black line element on white; no readable Capacitor label yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 200.0,
+   "in_tok": 1927,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows a pin diagram (Power Supply, Discharge, Threshold); no Capacitor label visible.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 1964,
+   "out_tok": 72
+  },
+  {
+   "observation": "Capacitor symbol on white inside circle; label text below at around (483,320) unreadable.",
+   "decision": "fixate",
+   "x": 483,
+   "y": 320,
+   "belief_present": 70,
+   "fx": 470.0,
+   "fy": 230.0,
+   "in_tok": 2012,
+   "out_tok": 246
+  },
+  {
+   "observation": "Gaze on blue bar label reads 'Capacitor' clearly, matching target text on white-ish bar.",
+   "decision": "found",
+   "x": 483,
+   "y": 318,
+   "belief_present": 92,
+   "fx": 483.0,
+   "fy": 320.0,
+   "in_tok": 2052,
+   "out_tok": 68
+  }
+ ]
+}

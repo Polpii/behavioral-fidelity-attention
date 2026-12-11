@@ -1,0 +1,74 @@
+{
+ "agent": "D",
+ "task_id": "f735e9_VoMaxI4VJq",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:13:10+00:00",
+ "seconds": 4.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   100.0
+  ],
+  [
+   200.0,
+   50.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  50
+ ],
+ "steps": [
+  {
+   "observation": "Center region is blank white; blurred bands at top and bottom, dark header at top.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 100,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1268,
+   "out_tok": 60
+  },
+  {
+   "observation": "CSN logo visible at top header, likely the target; checking it closely",
+   "decision": "fixate",
+   "x": 200,
+   "y": 50,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 100.0,
+   "in_tok": 1317,
+   "out_tok": 55
+  },
+  {
+   "observation": "CSN logo visible in header near gaze; matches target closely",
+   "decision": "found",
+   "x": 200,
+   "y": 50,
+   "belief_present": 90,
+   "fx": 200.0,
+   "fy": 50.0,
+   "in_tok": 1348,
+   "out_tok": 51
+  }
+ ]
+}

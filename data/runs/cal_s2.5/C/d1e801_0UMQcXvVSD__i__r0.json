@@ -1,0 +1,145 @@
+{
+ "agent": "C",
+ "task_id": "d1e801_0UMQcXvVSD",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s2.5",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:28+00:00",
+ "seconds": 59.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   260.0,
+   150.0
+  ],
+  [
+   700.0,
+   140.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   620.0
+  ],
+  [
+   200.0,
+   520.0
+  ],
+  [
+   120.0,
+   640.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  115,
+  614
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen with a game ad in center; no clear BMW text visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2235,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred car ad on left; no clear BMW logo visible yet, check upper nav area.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 2284,
+   "out_tok": 69
+  },
+  {
+   "observation": "Nav bar shows Sites, Cars, Mobiles, Laptops; no BMW text clearly visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 140,
+   "belief_present": 50,
+   "fx": 260.0,
+   "fy": 150.0,
+   "in_tok": 2324,
+   "out_tok": 73
+  },
+  {
+   "observation": "Nav bar and ad regions blurred; no BMW text seen yet, right sidebar unchecked",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 140.0,
+   "in_tok": 2373,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right sidebar phone list is sharp near gaze; no BMW text here, only Nokia and Sony Ericsson.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2417,
+   "out_tok": 80
+  },
+  {
+   "observation": "Sidebar phone list sharp near gaze; Samsung Nexus S text, no BMW seen; left and lower areas unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 620.0,
+   "in_tok": 2468,
+   "out_tok": 79
+  },
+  {
+   "observation": "Left car list sharp near gaze shows Suzuki and Volkswagen links; no BMW text seen.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 520.0,
+   "in_tok": 2523,
+   "out_tok": 74
+  },
+  {
+   "observation": "Left car list shows BMW X1 sDrive 18i link, sharp at gaze; matches target text.",
+   "decision": "found",
+   "x": 115,
+   "y": 614,
+   "belief_present": 92,
+   "fx": 120.0,
+   "fy": 640.0,
+   "in_tok": 2568,
+   "out_tok": 66
+  }
+ ]
+}

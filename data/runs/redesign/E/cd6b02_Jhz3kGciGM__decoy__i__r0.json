@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb1eec",
+  "patience": 31,
+  "speed": -0.033,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   160.0
+  ],
+  [
+   880.0,
+   120.0
+  ],
+  [
+   930.0,
+   70.0
+  ],
+  [
+   1000.0,
+   450.0
+  ],
+  [
+   760.0,
+   420.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   250.0,
+   470.0
+  ],
+  [
+   325.0,
+   598.0
+  ],
+  [
+   250.0,
+   595.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:31+00:00",
+ "seconds": 26.5,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   419.2,
+   220.3
+  ],
+  [
+   836.2,
+   81.6
+  ],
+  [
+   933.8,
+   64.0
+  ],
+  [
+   1025.2,
+   526.9
+  ],
+  [
+   776.6,
+   416.1
+  ],
+  [
+   408.6,
+   579.3
+  ],
+  [
+   240.9,
+   434.6
+  ],
+  [
+   327.8,
+   601.2
+  ],
+  [
+   258.3,
+   584.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  230,
+  590
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a dark car near road; periphery shows no orange INSTARAM banner nearby yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1964,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on a train track and bridge; no orange INSTARAM banner visible here.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 120,
+   "belief_present": 30,
+   "fx": 419.2,
+   "fy": 220.3,
+   "in_tok": 2021,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on road near top right; orange-red banner at upper right edge looks like possible target.",
+   "decision": "fixate",
+   "x": 930,
+   "y": 70,
+   "belief_present": 45,
+   "fx": 836.2,
+   "fy": 81.6,
+   "in_tok": 2059,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on LIVE banner top right; it reads LIVE, not INSTARAM. Need to check other areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 450,
+   "belief_present": 35,
+   "fx": 933.8,
+   "fy": 64.0,
+   "in_tok": 2098,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on orange-red rooftop at lower right; no INSTARAM text readable here.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1025.2,
+   "fy": 526.9,
+   "in_tok": 2147,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on road center; no INSTARAM banner seen; unexplored areas remain left and bottom.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 776.6,
+   "fy": 416.1,
+   "in_tok": 2187,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on yellow-orange vehicle bottom left; no INSTARAM banner readable, unexplored left area remains.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 408.6,
+   "fy": 579.3,
+   "in_tok": 2231,
+   "out_tok": 80
+  },
+  {
+   "observation": "Orange tag at bottom left may be the banner; checking it closely.",
+   "decision": "fixate",
+   "x": 325,
+   "y": 598,
+   "belief_present": 40,
+   "fx": 240.9,
+   "fy": 434.6,
+   "in_tok": 2282,
+   "out_tok": 194
+  },
+  {
+   "observation": "Gaze on blue-orange banner near bottom left; partially reads 'AM', likely INSTARAM banner.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 595,
+   "belief_present": 70,
+   "fx": 327.8,
+   "fy": 601.2,
+   "in_tok": 2314,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current fixation shows the INSTARAM banner text partly readable at bottom left, matching target.",
+   "decision": "found",
+   "x": 230,
+   "y": 590,
+   "belief_present": 92,
+   "fx": 258.3,
+   "fy": 584.6,
+   "in_tok": 2362,
+   "out_tok": 63
+  }
+ ]
+}

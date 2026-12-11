@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "174696_LqCmmj2ckb",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:13+00:00",
+ "seconds": 3.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   120.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  46
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text paragraphs visible; no clear title matching target yet; center shows body text.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1150,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blurred title bar at top reads Disclaimer of Privacy, matching target text.",
+   "decision": "found",
+   "x": 205,
+   "y": 46,
+   "belief_present": 92,
+   "fx": 200.0,
+   "fy": 120.0,
+   "in_tok": 1150,
+   "out_tok": 65
+  }
+ ]
+}

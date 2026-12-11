@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "d1ef30_h7WTI0GjZc__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "02c45e",
+  "patience": 22,
+  "speed": -0.042,
+  "hasty": 0.067,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   140.0,
+   358.0
+  ],
+  [
+   120.0,
+   360.0
+  ],
+  [
+   150.0,
+   360.0
+  ],
+  [
+   180.0,
+   358.0
+  ],
+  [
+   60.0,
+   358.0
+  ],
+  [
+   60.0,
+   357.0
+  ],
+  [
+   40.0,
+   357.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:00+00:00",
+ "seconds": 10.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   131.5,
+   365.4
+  ],
+  [
+   119.2,
+   363.1
+  ],
+  [
+   151.8,
+   359.2
+  ],
+  [
+   182.4,
+   354.7
+  ],
+  [
+   91.9,
+   356.7
+  ],
+  [
+   62.6,
+   355.8
+  ],
+  [
+   33.9,
+   355.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  24,
+  355
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on orange box with a faint '1212' text to the left; likely the phone field.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 358,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on phone field with faint text; placeholder looks like the target number, need closer read",
+   "decision": "fixate",
+   "x": 120,
+   "y": 360,
+   "belief_present": 70,
+   "fx": 131.5,
+   "fy": 365.4,
+   "in_tok": 1373,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on phone field; faint placeholder text partly readable, needs closer check",
+   "decision": "fixate",
+   "x": 150,
+   "y": 360,
+   "belief_present": 70,
+   "fx": 119.2,
+   "fy": 363.1,
+   "in_tok": 1411,
+   "out_tok": 60
+  },
+  {
+   "observation": "Orange phone field with faint placeholder; gaze near its left text, needs closer read of digits.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 358,
+   "belief_present": 75,
+   "fx": 151.8,
+   "fy": 359.2,
+   "in_tok": 1447,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange phone field with faint placeholder; left text partly visible but not clearly readable yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 358,
+   "belief_present": 60,
+   "fx": 182.4,
+   "fy": 354.7,
+   "in_tok": 1488,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on phone field placeholder; text left of field still faint, digits unclear.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 357,
+   "belief_present": 70,
+   "fx": 91.9,
+   "fy": 356.7,
+   "in_tok": 1528,
+   "out_tok": 62
+  },
+  {
+   "observation": "Placeholder in phone field is faint; current gaze on field, digits still unclear but likely the target.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 357,
+   "belief_present": 70,
+   "fx": 62.6,
+   "fy": 355.8,
+   "in_tok": 1566,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on phone field placeholder; faint digits at left, still not clearly read.",
+   "decision": "found",
+   "x": 24,
+   "y": 355,
+   "belief_present": 85,
+   "fx": 33.9,
+   "fy": 355.3,
+   "in_tok": 1608,
+   "out_tok": 59
+  }
+ ]
+}

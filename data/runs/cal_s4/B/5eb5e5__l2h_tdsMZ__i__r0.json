@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "5eb5e5__l2h_tdsMZ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:08+00:00",
+ "seconds": 31.0,
+ "W": 1305,
+ "H": 666,
+ "fixations": [
+  [
+   652.5,
+   333.0
+  ],
+  [
+   200.0,
+   250.0
+  ],
+  [
+   640.0,
+   245.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  640,
+  248
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with green panels; a text label '[ Smile ]' near top-left of panel; target is a small pink-gray strip, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 652.5,
+   "fy": 333.0,
+   "in_tok": 1957,
+   "out_tok": 86
+  },
+  {
+   "observation": "Blurred green panels with faint text; no gradient-strip-like target visible near gaze.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 245,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 250.0,
+   "in_tok": 1957,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on green panel with a '[ Smile ]' text element; matches target text.",
+   "decision": "found",
+   "x": 640,
+   "y": 248,
+   "belief_present": 92,
+   "fx": 640.0,
+   "fy": 245.0,
+   "in_tok": 1957,
+   "out_tok": 59
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "35bd1e_8eeeGA-SNs__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8d321",
+  "patience": 38,
+  "speed": 0.405,
+  "hasty": 0.246,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   515.0
+  ],
+  [
+   598.0,
+   516.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:48:26+00:00",
+ "seconds": 7.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   598.8,
+   524.6
+  ],
+  [
+   596.8,
+   515.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  598,
+  516
+ ],
+ "steps": [
+  {
+   "observation": "Peripheral view shows centered text block; a select-like orange widget below 'Translate this page'.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 515,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2365,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange select widget with 'Select Language' under 'Translate this page' at gaze; looks like target.",
+   "decision": "fixate",
+   "x": 598,
+   "y": 516,
+   "belief_present": 70,
+   "fx": 598.8,
+   "fy": 524.6,
+   "in_tok": 2419,
+   "out_tok": 72
+  },
+  {
+   "observation": "Orange Select Language widget under Translate this page looks like target; verifying closely.",
+   "decision": "found",
+   "x": 598,
+   "y": 516,
+   "belief_present": 88,
+   "fx": 596.8,
+   "fy": 515.2,
+   "in_tok": 2462,
+   "out_tok": 58
+  }
+ ]
+}

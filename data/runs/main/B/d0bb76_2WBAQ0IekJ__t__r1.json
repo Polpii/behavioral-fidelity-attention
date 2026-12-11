@@ -1,0 +1,955 @@
+{
+ "agent": "B",
+ "task_id": "d0bb76_2WBAQ0IekJ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:43+00:00",
+ "seconds": 187.5,
+ "W": 1290,
+ "H": 665,
+ "fixations": [
+  [
+   645.0,
+   332.5
+  ],
+  [
+   440.0,
+   240.0
+  ],
+  [
+   700.0,
+   400.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   830.0,
+   338.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   640.0,
+   580.0
+  ],
+  [
+   800.0,
+   310.0
+  ],
+  [
+   820.0,
+   440.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   330.0,
+   405.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   820.0,
+   125.0
+  ],
+  [
+   620.0,
+   125.0
+  ],
+  [
+   400.0,
+   125.0
+  ],
+  [
+   620.0,
+   125.0
+  ],
+  [
+   440.0,
+   125.0
+  ],
+  [
+   300.0,
+   125.0
+  ],
+  [
+   470.0,
+   125.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   540.0,
+   125.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   540.0,
+   125.0
+  ],
+  [
+   300.0,
+   125.0
+  ],
+  [
+   470.0,
+   60.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   1000.0,
+   125.0
+  ],
+  [
+   830.0,
+   125.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   540.0,
+   125.0
+  ],
+  [
+   400.0,
+   125.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   540.0,
+   125.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   540.0,
+   125.0
+  ],
+  [
+   760.0,
+   125.0
+  ],
+  [
+   560.0,
+   125.0
+  ],
+  [
+   330.0,
+   125.0
+  ],
+  [
+   600.0,
+   125.0
+  ],
+  [
+   760.0,
+   125.0
+  ],
+  [
+   540.0,
+   125.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   470.0,
+   125.0
+  ],
+  [
+   680.0,
+   125.0
+  ],
+  [
+   560.0,
+   125.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   300.0,
+   125.0
+  ],
+  [
+   480.0,
+   125.0
+  ],
+  [
+   300.0,
+   125.0
+  ],
+  [
+   470.0,
+   125.0
+  ],
+  [
+   720.0,
+   125.0
+  ],
+  [
+   560.0,
+   125.0
+  ],
+  [
+   300.0,
+   125.0
+  ],
+  [
+   480.0,
+   125.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   560.0,
+   125.0
+  ],
+  [
+   700.0,
+   125.0
+  ],
+  [
+   480.0,
+   125.0
+  ],
+  [
+   300.0,
+   125.0
+  ],
+  [
+   130.0,
+   88.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  55,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI; sharp region shows Wheel, WheelClick, Stay (beta); no Running visible yet.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 645.0,
+   "fy": 332.5,
+   "in_tok": 1859,
+   "out_tok": 78
+  },
+  {
+   "observation": "Blurred UI with Wheel/Media labels near center; no clear Running text visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 440.0,
+   "fy": 240.0,
+   "in_tok": 1859,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp region shows Stay (beta), not Running; blurred list nearby, no Running visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 400.0,
+   "in_tok": 1859,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blurred list dropdown near gaze; items unreadable, need to check nearby entries.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 338,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 1860,
+   "out_tok": 63
+  },
+  {
+   "observation": "Dropdown list with None, Volume, Media, Tab, Window; no Running visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 830.0,
+   "fy": 338.0,
+   "in_tok": 1859,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred grid of wizard-like cells; no readable Running label near gaze yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 580,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 1859,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred page; gaze area shows plain white panel, no readable Running label nearby.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 310,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 580.0,
+   "in_tok": 1859,
+   "out_tok": 62
+  },
+  {
+   "observation": "Dropdown list shows None, Volume, Media, Tab, Window; no Running visible yet.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 440,
+   "belief_present": 50,
+   "fx": 800.0,
+   "fy": 310.0,
+   "in_tok": 1859,
+   "out_tok": 66
+  },
+  {
+   "observation": "Dropdown list with Volume, Media, Tab, Window, VirtualDesktop, Page Down/Up; no Running visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 30,
+   "fx": 820.0,
+   "fy": 440.0,
+   "in_tok": 1859,
+   "out_tok": 83
+  },
+  {
+   "observation": "Blurred screen; sharp area shows Wheel Tab, not Running. Left column has blue highlighted cells.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 405,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 240.0,
+   "in_tok": 1859,
+   "out_tok": 77
+  },
+  {
+   "observation": "Blurred grid of tiles; center tile sharp but no readable Running label nearby.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 405.0,
+   "in_tok": 1859,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp area shows Buildin Functions tab; Running not visible here, blurred tabs nearby to right",
+   "decision": "fixate",
+   "x": 820,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 120.0,
+   "in_tok": 1859,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred top nav with Config and About buttons; no Running label visible yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 820.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred tabs near top; sharp tabs read Key Mapping, Buildin Functions; no Running visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 125,
+   "belief_present": 50,
+   "fx": 620.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp region shows Replace, Hotkey Map, Key Mapping tabs; no Running label here.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blurred top tab bar; sharp tabs Key Mapping and Buldin Functions, no Running visible",
+   "decision": "fixate",
+   "x": 440,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 620.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Hotkey Map tab; blurred tabs nearby, no Running label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 440.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred UI; sharp area shows Phrase Replace and Copy Search tabs, not Running.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp tabs visible: Hotkey Map, Key Mapping; no Running label here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 45,
+   "fx": 470.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred peripheral tabs visible; sharp center shows Buildin Functions, not Running.",
+   "decision": "fixate",
+   "x": 540,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp text reads Key Mapping at gaze; Running not visible here, tabs blurred nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 55,
+   "fx": 540.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows Buildin Functions tab; no Running label visible nearby, blurred tabs elsewhere.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Hotkey Map tab; blurred tabs nearby, no Running label visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 120.0,
+   "in_tok": 1859,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred top tabs; Buildin Functions sharp at gaze, Running not visible yet",
+   "decision": "fixate",
+   "x": 540,
+   "y": 125,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Key Mapping tab; blurred tabs nearby, Running not visible yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 540.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred UI; gaze on Phrase Replace tab; no Running label visible nearby.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred periphery; tabs visible at y~125 but no clear Running label yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 60.0,
+   "in_tok": 1859,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp area shows Buildin Functions tab; target Running not visible here, blurred tabs nearby",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred periphery; top-right area blank, no clear label visible near gaze.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 125.0,
+   "in_tok": 1860,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred UI; tabs near top include Config and About, no clear Running label.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 30,
+   "fx": 830.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 59
+  },
+  {
+   "observation": "Sharp text here reads Buildin Functions; blurred tabs nearby, none clearly Running.",
+   "decision": "fixate",
+   "x": 540,
+   "y": 125,
+   "belief_present": 30,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp text here reads Key Mapping, not Running; tabs blurred to the left and right.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 125,
+   "belief_present": 30,
+   "fx": 540.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp area shows Hotkey Map and Key Mapping tabs; no Running label visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred tabs near top; Buildin Functions sharp under gaze, no Running label visible yet",
+   "decision": "fixate",
+   "x": 540,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Key Mapping tab; blurred tabs nearby, Running not visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 540.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred tabs at top; Buildin Functions sharp under gaze, no Running label seen yet.",
+   "decision": "fixate",
+   "x": 540,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp text reads Key Mapping tab; target Running not here, blurred tabs elsewhere.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 540.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred top nav shows Buildin Functions, Config, About; Running not visible, likely in blurred items left.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 760.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp text here reads Key Mapping; the target Running is not visible yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 125,
+   "belief_present": 45,
+   "fx": 560.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp view shows Phrase Replace and Hotkey Map tabs; no Running label here.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 125,
+   "belief_present": 25,
+   "fx": 330.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Key Mapping tab; Running not visible here, tabs nearby blurred.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred top nav with Buildin Functions, Config, About; no clear Running label here.",
+   "decision": "fixate",
+   "x": 540,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 760.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Key Mapping tab; Running not visible here, blurred tabs nearby",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 540.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred tabs at top; Buildin Functions sharp under gaze, no Running visible yet",
+   "decision": "fixate",
+   "x": 470,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 71
+  },
+  {
+   "observation": "Tabs visible: Hotkey Map, Key Mapping; blurred row to the left and right, no clear Running",
+   "decision": "fixate",
+   "x": 680,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 470.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blurred tab bar; sharp tabs are Buildin Functions and Config, no Running visible",
+   "decision": "fixate",
+   "x": 560,
+   "y": 125,
+   "belief_present": 25,
+   "fx": 680.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred UI; sharp area shows Key Mapping tab, not Running. Tabs nearby blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 30,
+   "fx": 560.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blurred tabs at top; Buildin Functions sharp under gaze, no Running visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred UI; sharp area shows Phrase Replace and Copy Search tabs, no Running label",
+   "decision": "fixate",
+   "x": 480,
+   "y": 125,
+   "belief_present": 25,
+   "fx": 300.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp tabs visible: Hotkey Map, Key Mapping; no Running yet, blurred elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 125,
+   "belief_present": 50,
+   "fx": 480.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blurred UI; sharp area shows Phrase Replace and Copy Search tabs, no Running visible.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 70
+  },
+  {
+   "observation": "Tabs visible: Hotkey Map, Key Mapping; blurred row extends right; no clear Running label yet.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 470.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 78
+  },
+  {
+   "observation": "Sharp region shows Buildin Functions tab; Running not visible, blurred tabs elsewhere",
+   "decision": "fixate",
+   "x": 560,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 720.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp region shows Key Mapping tab; target Running not visible here, tabs blurred elsewhere.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 125,
+   "belief_present": 50,
+   "fx": 560.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred UI; sharp area shows Phrase Replace and Copy Search tabs, no Running",
+   "decision": "fixate",
+   "x": 480,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp area shows Hotkey Map and Key Mapping tabs; no Running label visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 480.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows Buildin Functions tab, not Running; blurred tabs remain unchecked nearby.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp text reads Key Mapping at gaze; Running not visible, only blurred tabs nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 125,
+   "belief_present": 30,
+   "fx": 560.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows Buildin Functions tab; Running not visible here, blurred periphery only",
+   "decision": "fixate",
+   "x": 480,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp area shows Hotkey Map and Key Mapping tabs; no Running label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 480.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred screen; sharp area shows Phrase Replace tab, no Running visible yet.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 88,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 125.0,
+   "in_tok": 1859,
+   "out_tok": 65
+  },
+  {
+   "observation": "Green 'Running' label sits at upper left, just left of gaze point.",
+   "decision": "found",
+   "x": 55,
+   "y": 88,
+   "belief_present": 95,
+   "fx": 130.0,
+   "fy": 88.0,
+   "in_tok": 1859,
+   "out_tok": 55
+  }
+ ]
+}

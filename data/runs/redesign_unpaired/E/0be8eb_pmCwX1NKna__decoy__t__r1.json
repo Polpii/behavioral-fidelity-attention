@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "0be8eb_pmCwX1NKna__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4e7346",
+  "patience": 24,
+  "speed": 0.063,
+  "hasty": 0.025,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   540.0
+  ],
+  [
+   200.0,
+   150.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   330.0,
+   330.0
+  ],
+  [
+   350.0,
+   460.0
+  ],
+  [
+   200.0,
+   640.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:30+00:00",
+ "seconds": 9.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   204.1,
+   539.5
+  ],
+  [
+   184.7,
+   130.2
+  ],
+  [
+   273.7,
+   588.1
+  ],
+  [
+   293.5,
+   310.7
+  ],
+  [
+   352.8,
+   472.2
+  ],
+  [
+   164.2,
+   686.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  660
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text visible; center shows Analytics library and Android version text, no OK readable yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1316,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred list of text rows; center shows invisible signature text, no OK seen yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 204.1,
+   "fy": 539.5,
+   "in_tok": 1369,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-right orange highlighted box near header; no OK readable yet, unexplored lower area remains.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 184.7,
+   "fy": 130.2,
+   "in_tok": 1406,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows blurred list text near bottom; no OK readable; lower area and right side unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 273.7,
+   "fy": 588.1,
+   "in_tok": 1448,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows blurred list text; no OK readable; right side and lower area unexplored.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 460,
+   "belief_present": 60,
+   "fx": 293.5,
+   "fy": 310.7,
+   "in_tok": 1492,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right side mid-screen blurred; no OK visible yet; orange box at top unexplored closely.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 352.8,
+   "fy": 472.2,
+   "in_tok": 1532,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near bottom; a button labelled OK appears centered at bottom, readable now.",
+   "decision": "found",
+   "x": 206,
+   "y": 660,
+   "belief_present": 95,
+   "fx": 164.2,
+   "fy": 686.5,
+   "in_tok": 1574,
+   "out_tok": 61
+  }
+ ]
+}

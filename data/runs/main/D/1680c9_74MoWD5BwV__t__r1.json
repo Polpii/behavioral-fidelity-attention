@@ -1,0 +1,209 @@
+{
+ "agent": "D",
+ "task_id": "1680c9_74MoWD5BwV",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:29:12+00:00",
+ "seconds": 19.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   206.0,
+   110.0
+  ],
+  [
+   206.0,
+   50.0
+  ],
+  [
+   206.0,
+   660.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   206.0,
+   610.0
+  ],
+  [
+   206.0,
+   690.0
+  ],
+  [
+   60.0,
+   50.0
+  ],
+  [
+   340.0,
+   50.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  340,
+  50
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text at center reads San Francisco Showplace, not the target; peripheral text unclear.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1238,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near Mid-Market text; periphery shows large blurred blocks, no UK weather label visible yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1293,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current fixation shows San Francisco - Soma text; no UK Weather label here. Periphery unclear, need to check other areas.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1339,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current fixation reads Mid-Market address; no UK Weather label; top and bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 300.0,
+   "in_tok": 1391,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows Ness Ave address and Map view button; no UK Weather label nearby; top area unchecked.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 50,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 110.0,
+   "in_tok": 1436,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top area near gaze shows red crosshair and blurred header; no UK Weather label seen; bottom area unchecked.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 50.0,
+   "in_tok": 1484,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze at bottom Soma card; no UK Weather label seen; remaining unchecked areas include lower list and nav area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 660.0,
+   "in_tok": 1533,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp text here is Showplace address; no UK Weather label; remaining unchecked areas are the lower list and nav area.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 610,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 1585,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Soma card; no UK Weather label seen. Bottom nav area and lower list remain unchecked.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 610.0,
+   "in_tok": 1635,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze at bottom nav area; lower list and nav area checked, no UK Weather label; remaining unchecked region is upper header area left side.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 50,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 690.0,
+   "in_tok": 1683,
+   "out_tok": 80
+  },
+  {
+   "observation": "All visible cards and nav checked; no UK Weather label found; upper-right area near 330,40 unchecked.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 50,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 50.0,
+   "in_tok": 1739,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze now at upper-right menu icon; no UK Weather label seen yet; upper-right area was the last unchecked region.",
+   "decision": "absent",
+   "x": 340,
+   "y": 50,
+   "belief_present": 15,
+   "fx": 340.0,
+   "fy": 50.0,
+   "in_tok": 1785,
+   "out_tok": 74
+  }
+ ]
+}

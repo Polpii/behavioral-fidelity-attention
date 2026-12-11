@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c711f0",
+  "patience": 20,
+  "speed": 0.039,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   200.0
+  ],
+  [
+   470.0,
+   290.0
+  ],
+  [
+   480.0,
+   430.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   880.0,
+   300.0
+  ],
+  [
+   880.0,
+   362.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   600.0,
+   580.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   860.0,
+   603.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:08:18+00:00",
+ "seconds": 26.5,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   438.0,
+   185.9
+  ],
+  [
+   474.0,
+   301.2
+  ],
+  [
+   486.7,
+   465.9
+  ],
+  [
+   693.7,
+   398.6
+  ],
+  [
+   924.9,
+   325.0
+  ],
+  [
+   873.2,
+   356.6
+  ],
+  [
+   387.1,
+   392.4
+  ],
+  [
+   149.7,
+   390.2
+  ],
+  [
+   206.7,
+   551.0
+  ],
+  [
+   626.4,
+   575.9
+  ],
+  [
+   880.7,
+   599.4
+  ],
+  [
+   856.8,
+   602.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  858,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred white canvas; top has blue band, no clear label visible near gaze yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1943,
+   "out_tok": 62
+  },
+  {
+   "observation": "Menu list visible near gaze shows Operation, notepad, Win: Toggle, Win: Opacity entries; no Monitor:Off yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 290,
+   "belief_present": 55,
+   "fx": 438.0,
+   "fy": 185.9,
+   "in_tok": 1994,
+   "out_tok": 88
+  },
+  {
+   "observation": "Menu list above shows Operation, notepad, Win entries; lower area blank white, no Monitor:Off seen.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 474.0,
+   "fy": 301.2,
+   "in_tok": 2053,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze area blank white; menu entries above checked, no Monitor:Off seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 486.7,
+   "fy": 465.9,
+   "in_tok": 2101,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on blank white area; right side has grey textured band, no label visible yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 693.7,
+   "fy": 398.6,
+   "in_tok": 2142,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on right panel showing Command, Key, Down text; no Monitor:Off visible yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 362,
+   "belief_present": 35,
+   "fx": 924.9,
+   "fy": 325.0,
+   "in_tok": 2178,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows Volume entries on right panel; no Monitor:Off visible yet, left area unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 873.2,
+   "fy": 356.6,
+   "in_tok": 2221,
+   "out_tok": 71
+  },
+  {
+   "observation": "Left side of canvas is blank white and unchecked; gaze area shows nothing relevant.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 387.1,
+   "fy": 392.4,
+   "in_tok": 2268,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze area on left is blank white; left canvas mostly checked, lower-left unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 149.7,
+   "fy": 390.2,
+   "in_tok": 2308,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze in lower-left canvas, blank white; lower-left and bottom areas remain unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 580,
+   "belief_present": 40,
+   "fx": 206.7,
+   "fy": 551.0,
+   "in_tok": 2350,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze in lower-middle blank white area; bottom-right region still unchecked, no label visible.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 626.4,
+   "fy": 575.9,
+   "in_tok": 2394,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near Monitor:Off text in right panel, appears to read Monitor: Off; verifying.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 603,
+   "belief_present": 70,
+   "fx": 880.7,
+   "fy": 599.4,
+   "in_tok": 2436,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near Monitor: Off text in right panel, which appears to be the target; confirming.",
+   "decision": "found",
+   "x": 858,
+   "y": 603,
+   "belief_present": 90,
+   "fx": 856.8,
+   "fy": 602.2,
+   "in_tok": 2480,
+   "out_tok": 67
+  }
+ ]
+}

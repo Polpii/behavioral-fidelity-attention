@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "81627a_PjpBzTIlgY__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c82cbb",
+  "patience": 17,
+  "speed": 0.413,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1100.0,
+   250.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   150.0,
+   250.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   400.0,
+   660.0
+  ],
+  [
+   600.0,
+   640.0
+  ],
+  [
+   880.0,
+   640.0
+  ],
+  [
+   1000.0,
+   640.0
+  ],
+  [
+   1140.0,
+   640.0
+  ],
+  [
+   1260.0,
+   640.0
+  ],
+  [
+   1305.0,
+   672.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:31:23+00:00",
+ "seconds": 33.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1113.8,
+   286.9
+  ],
+  [
+   294.5,
+   184.8
+  ],
+  [
+   176.0,
+   253.7
+  ],
+  [
+   306.9,
+   410.5
+  ],
+  [
+   690.1,
+   696.8
+  ],
+  [
+   414.0,
+   640.7
+  ],
+  [
+   605.7,
+   620.6
+  ],
+  [
+   873.3,
+   647.9
+  ],
+  [
+   1011.3,
+   663.6
+  ],
+  [
+   1133.0,
+   632.2
+  ],
+  [
+   1257.7,
+   647.0
+  ],
+  [
+   1300.5,
+   671.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1320,
+  671
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue central blob under gaze; periphery shows dark blue, red, and white regions; no readable label yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2657,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on a dark-clothed figure in red region; no readable label here; target not seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 1113.8,
+   "fy": 286.9,
+   "in_tok": 2719,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows a dark blue area with a 'Dell Technologies' label; no Electronics label seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 294.5,
+   "fy": 184.8,
+   "in_tok": 2760,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on Performance label with Dell Technologies text; no Electronics seen yet, left area unclear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 176.0,
+   "fy": 253.7,
+   "in_tok": 2808,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Sign Up button area; nearby Learn button cut off; no Electronics label seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 306.9,
+   "fy": 410.5,
+   "in_tok": 2854,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze near bottom-center shows partial word 'ations' under gaze; still unreadable target.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 690.1,
+   "fy": 696.8,
+   "in_tok": 2899,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Desktops icon; partial labels 'esktops' and 'ations' visible; no Electronics seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 414.0,
+   "fy": 640.7,
+   "in_tok": 2941,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Workstations; Desktops seen. No Electronics label yet; check the right side.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 605.7,
+   "fy": 620.6,
+   "in_tok": 2992,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Monitors; Electronics not seen. Right side of nav bar unchecked; check further right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 873.3,
+   "fy": 647.9,
+   "in_tok": 3033,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Servers & Storage; right nav area partly visible, no Electronics label readable yet.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 640,
+   "belief_present": 55,
+   "fx": 1011.3,
+   "fy": 663.6,
+   "in_tok": 3079,
+   "out_tok": 68
+  },
+  {
+   "observation": "Servers & Storage seen; nav bar right of it unchecked, no Electronics visible yet",
+   "decision": "fixate",
+   "x": 1260,
+   "y": 640,
+   "belief_present": 55,
+   "fx": 1133.0,
+   "fy": 632.2,
+   "in_tok": 3123,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze at right nav; 'Electronics' label appears partly visible near headphone icon, needs closer check.",
+   "decision": "fixate",
+   "x": 1305,
+   "y": 672,
+   "belief_present": 80,
+   "fx": 1257.7,
+   "fy": 647.0,
+   "in_tok": 3165,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze near Electronics label, text partly visible under gaze; label reads Electronics with headphone icon.",
+   "decision": "found",
+   "x": 1320,
+   "y": 671,
+   "belief_present": 92,
+   "fx": 1300.5,
+   "fy": 671.3,
+   "in_tok": 3213,
+   "out_tok": 73
+  }
+ ]
+}

@@ -1,0 +1,640 @@
+{
+ "agent": "C",
+ "task_id": "5e2ff9_TSPKrhBSV7",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:12+00:00",
+ "seconds": 98.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   140.0
+  ],
+  [
+   206.0,
+   60.0
+  ],
+  [
+   206.0,
+   250.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   60.0,
+   660.0
+  ],
+  [
+   206.0,
+   480.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   100.0,
+   130.0
+  ],
+  [
+   250.0,
+   400.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   120.0,
+   500.0
+  ],
+  [
+   80.0,
+   300.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   130.0
+  ],
+  [
+   300.0,
+   130.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   150.0,
+   100.0
+  ],
+  [
+   150.0,
+   100.0
+  ],
+  [
+   300.0,
+   100.0
+  ],
+  [
+   250.0,
+   45.0
+  ],
+  [
+   250.0,
+   45.0
+  ],
+  [
+   250.0,
+   45.0
+  ],
+  [
+   250.0,
+   45.0
+  ],
+  [
+   350.0,
+   110.0
+  ],
+  [
+   30.0,
+   50.0
+  ],
+  [
+   40.0,
+   20.0
+  ],
+  [
+   350.0,
+   420.0
+  ],
+  [
+   350.0,
+   420.0
+  ],
+  [
+   380.0,
+   180.0
+  ],
+  [
+   350.0,
+   300.0
+  ],
+  [
+   350.0,
+   300.0
+  ],
+  [
+   350.0,
+   420.0
+  ],
+  [
+   350.0,
+   420.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   350.0,
+   420.0
+  ],
+  [
+   350.0,
+   600.0
+  ],
+  [
+   350.0,
+   600.0
+  ],
+  [
+   80.0,
+   300.0
+  ],
+  [
+   40.0,
+   260.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  40,
+  260
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page; blue gradient at bottom, text blocks near top-left, nothing clear yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 140,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1214,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred form fields near top; sign-up text not yet clear; check upper area around login buttons.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 140.0,
+   "in_tok": 1270,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred top area shows Login with Facebook button; no clear sign-up text yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1311,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows blurred form field near center; no sign-up text readable yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 250.0,
+   "in_tok": 1349,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom blue bar blurred; button text unreadable; unchecked areas remain near bottom and right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1383,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blue bottom bar with blurred button text; gaze on plus icon, label unreadable.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 660,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 660.0,
+   "in_tok": 1427,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom bar checked; Done and check icon seen, no sign-up text. Upper-middle and lower-left unchecked.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 660.0,
+   "in_tok": 1467,
+   "out_tok": 75
+  },
+  {
+   "observation": "Center blurred; no sign-up text visible. Unchecked areas remain upper-middle and lower-left above bar.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 480.0,
+   "in_tok": 1518,
+   "out_tok": 77
+  },
+  {
+   "observation": "Center and bottom checked; upper-middle and lower-left remain unchecked; no sign-up text seen.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 130,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 300.0,
+   "in_tok": 1566,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Custom Location text; no sign-up text. Unchecked areas remain upper-middle and lower-left.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 130.0,
+   "in_tok": 1611,
+   "out_tok": 73
+  },
+  {
+   "observation": "Center and most areas checked; no sign-up text seen; upper-middle and lower-left unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 250.0,
+   "fy": 400.0,
+   "in_tok": 1660,
+   "out_tok": 67
+  },
+  {
+   "observation": "Center checked, no sign-up text; upper-middle and lower-left still unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 300.0,
+   "in_tok": 1703,
+   "out_tok": 62
+  },
+  {
+   "observation": "Lower-left and upper-middle remain unchecked; no sign-up text seen yet.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 120.0,
+   "fy": 500.0,
+   "in_tok": 1741,
+   "out_tok": 63
+  },
+  {
+   "observation": "Most areas checked; upper-middle region near Age and Custom Location still unverified, no sign-up text seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 80.0,
+   "fy": 300.0,
+   "in_tok": 1780,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows blurred Age and Custom Location area; no sign-up text visible; most regions checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 130,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1826,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows the Custom Location area; no sign-up text seen; most regions checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 130,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 130.0,
+   "in_tok": 1869,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Custom Location area; no sign-up text seen; most regions checked, upper-middle unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 130.0,
+   "in_tok": 1907,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top-right; upper-middle area near Login with Facebook still blurred, unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 60.0,
+   "in_tok": 1954,
+   "out_tok": 67
+  },
+  {
+   "observation": "Most areas checked; upper-middle near Login with Facebook still unverified; no sign-up text seen",
+   "decision": "fixate",
+   "x": 150,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 100.0,
+   "in_tok": 1997,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze still in upper-middle; Login with Facebook area unverified, most regions checked, no sign-up text seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 100.0,
+   "in_tok": 2040,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at Custom Location area; upper-middle near Login with Facebook still unverified; nothing readable yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 45,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 100.0,
+   "in_tok": 2089,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top area near Login with Facebook; nothing readable yet, upper-middle still unverified.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 45,
+   "belief_present": 60,
+   "fx": 250.0,
+   "fy": 45.0,
+   "in_tok": 2137,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at top area near Login with Facebook; still nothing readable; most regions checked, upper-middle unverified.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 45,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 45.0,
+   "in_tok": 2181,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze still at top near Login with Facebook; sign-up text unreadable; most regions checked, upper area unverified.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 45,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 45.0,
+   "in_tok": 2229,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze stuck at top near Login with Facebook; upper area unverified; try lower-left or top-right corner",
+   "decision": "fixate",
+   "x": 350,
+   "y": 110,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 45.0,
+   "in_tok": 2278,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at top-right area; still blurred, no sign-up text readable; top-left corner unchecked.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 50,
+   "belief_present": 40,
+   "fx": 350.0,
+   "fy": 110.0,
+   "in_tok": 2324,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze has covered most regions; top-left corner near back arrow unchecked, no sign-up text seen yet.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 20,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 50.0,
+   "in_tok": 2368,
+   "out_tok": 71
+  },
+  {
+   "observation": "Most regions checked; no sign-up text seen; lower-right and mid-right areas near 11 and 1 unverified.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 40.0,
+   "fy": 20.0,
+   "in_tok": 2415,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at right edge; mid-right and lower-right areas near 11 and 1 still unverified, nothing readable.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 350.0,
+   "fy": 420.0,
+   "in_tok": 2464,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at right edge; mid-right and lower-right areas still unverified, nothing readable; checking upper-right near 26.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 350.0,
+   "fy": 420.0,
+   "in_tok": 2513,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at right edge near plus icon; mid-right and lower-right still blurred, no sign-up text readable.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 180.0,
+   "in_tok": 2564,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at right-middle; mid-right and lower-right still blurred, no sign-up text readable yet.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 350.0,
+   "fy": 300.0,
+   "in_tok": 2611,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at right-middle; most regions checked, no sign-up text readable; lower-right near 20 unverified.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 350.0,
+   "fy": 300.0,
+   "in_tok": 2656,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at right edge repeatedly; most regions checked, no sign-up text readable; lower-right near 20 still blurred.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 350.0,
+   "fy": 420.0,
+   "in_tok": 2703,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze repeatedly at right edge; lower-right near 20 still blurred, no sign-up text readable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 350.0,
+   "fy": 420.0,
+   "in_tok": 2755,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom center; plus icon area blurred, no sign-up text readable; lower-right near 20 still unverified.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2801,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at right edge again; lower-right near 20 still blurred, no sign-up text readable.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 350.0,
+   "fy": 420.0,
+   "in_tok": 2852,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at lower-right plus icon area; still blurred, no sign-up text readable; most regions checked.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 350.0,
+   "fy": 600.0,
+   "in_tok": 2894,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze repeatedly stuck near lower-right; most regions checked, no sign-up text readable; try mid-left area.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 350.0,
+   "fy": 600.0,
+   "in_tok": 2939,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze repeatedly stuck at lower-right; most regions checked, no sign-up text readable; trying mid-left area.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 260,
+   "belief_present": 35,
+   "fx": 80.0,
+   "fy": 300.0,
+   "in_tok": 2989,
+   "out_tok": 75
+  },
+  {
+   "observation": "Repeated fixations across the whole screen show no sign-up text; most regions checked.",
+   "decision": "absent",
+   "x": 40,
+   "y": 260,
+   "belief_present": 10,
+   "fx": 40.0,
+   "fy": 260.0,
+   "in_tok": 3040,
+   "out_tok": 266
+  }
+ ]
+}

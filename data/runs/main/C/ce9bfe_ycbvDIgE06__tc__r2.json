@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "ce9bfe_ycbvDIgE06",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:06+00:00",
+ "seconds": 8.6,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   753.0,
+   530.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  753,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Sharp area shows Online Site Builder text; a 'Find a Pro' heading is visible lower right sidebar.",
+   "decision": "fixate",
+   "x": 753,
+   "y": 530,
+   "belief_present": 70,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2433,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Find a Pro heading inside red circle; text reads Find a Pro clearly.",
+   "decision": "found",
+   "x": 753,
+   "y": 530,
+   "belief_present": 97,
+   "fx": 753.0,
+   "fy": 530.0,
+   "in_tok": 2495,
+   "out_tok": 69
+  }
+ ]
+}

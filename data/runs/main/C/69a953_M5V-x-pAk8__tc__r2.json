@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "69a953_M5V-x-pAk8",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:53:01+00:00",
+ "seconds": 5.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   90.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  162,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dialog list of alarm sounds; current sharp area shows Argon, Barium; title blurred at top",
+   "decision": "fixate",
+   "x": 200,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1222,
+   "out_tok": 71
+  },
+  {
+   "observation": "Title Choose Ringtone is visible at top of dialog, sharp near gaze; need to confirm target location",
+   "decision": "found",
+   "x": 162,
+   "y": 72,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 90.0,
+   "in_tok": 1282,
+   "out_tok": 72
+  }
+ ]
+}

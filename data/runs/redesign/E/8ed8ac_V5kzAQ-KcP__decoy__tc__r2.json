@@ -1,0 +1,317 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f34813",
+  "patience": 28,
+  "speed": 0.152,
+  "hasty": 0.013,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   450.0,
+   400.0
+  ],
+  [
+   200.0,
+   500.0
+  ],
+  [
+   400.0,
+   580.0
+  ],
+  [
+   560.0,
+   600.0
+  ],
+  [
+   900.0,
+   300.0
+  ],
+  [
+   880.0,
+   305.0
+  ],
+  [
+   870.0,
+   357.0
+  ],
+  [
+   830.0,
+   470.0
+  ],
+  [
+   840.0,
+   540.0
+  ],
+  [
+   830.0,
+   603.0
+  ],
+  [
+   838.0,
+   603.0
+  ],
+  [
+   838.0,
+   603.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:36:01+00:00",
+ "seconds": 33.4,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   301.6,
+   214.8
+  ],
+  [
+   706.0,
+   434.6
+  ],
+  [
+   429.7,
+   361.5
+  ],
+  [
+   183.4,
+   521.5
+  ],
+  [
+   389.7,
+   609.8
+  ],
+  [
+   546.3,
+   605.5
+  ],
+  [
+   954.0,
+   321.2
+  ],
+  [
+   874.5,
+   287.0
+  ],
+  [
+   867.7,
+   366.9
+  ],
+  [
+   840.1,
+   464.0
+  ],
+  [
+   839.2,
+   548.7
+  ],
+  [
+   837.2,
+   601.1
+  ],
+  [
+   838.2,
+   602.9
+  ],
+  [
+   838.0,
+   603.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  830,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred white background; large light panels visible, no readable labels in periphery yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1938,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on a grey bar near top-left; text unreadable at this blur level, need more coverage.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 301.6,
+   "fy": 214.8,
+   "in_tok": 1987,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on right-side grey panel edge; text unreadable, no Monitor:Off label seen yet.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 706.0,
+   "fy": 434.6,
+   "in_tok": 2029,
+   "out_tok": 69
+  },
+  {
+   "observation": "Central white area inspected; no readable Monitor:Off label yet, need more coverage.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 500,
+   "belief_present": 50,
+   "fx": 429.7,
+   "fy": 361.5,
+   "in_tok": 2074,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on lower-left white area; no readable label yet, unexplored regions remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 580,
+   "belief_present": 50,
+   "fx": 183.4,
+   "fy": 521.5,
+   "in_tok": 2112,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze at bottom center; a grey bar and blue element appear at bottom edge, no label readable yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 389.7,
+   "fy": 609.8,
+   "in_tok": 2151,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom center gaze; no readable Monitor:Off label yet; right panel unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 546.3,
+   "fy": 605.5,
+   "in_tok": 2197,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right panel near gaze shows partial label 'and' but no Monitor:Off readable yet; check nearby text.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 305,
+   "belief_present": 45,
+   "fx": 954.0,
+   "fy": 321.2,
+   "in_tok": 2238,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on context menu; Send Key, Run Command, Send Text readable, no Monitor:Off yet",
+   "decision": "fixate",
+   "x": 870,
+   "y": 357,
+   "belief_present": 45,
+   "fx": 874.5,
+   "fy": 287.0,
+   "in_tok": 2285,
+   "out_tok": 71
+  },
+  {
+   "observation": "Context menu items visible: Volume Down/Up/Mute, Media Next; no Monitor:Off yet, check lower menu.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 867.7,
+   "fy": 366.9,
+   "in_tok": 2332,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows Media Next, Prev, Play/Pause; no Monitor:Off yet. Check lower menu.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 840.1,
+   "fy": 464.0,
+   "in_tok": 2385,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows Win: Opacity Up highlighted; Monitor: Off is visible just below, need to check it.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 603,
+   "belief_present": 70,
+   "fx": 839.2,
+   "fy": 548.7,
+   "in_tok": 2436,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze is near Monitor:Off text in the lower menu, which is just above the gaze point.",
+   "decision": "fixate",
+   "x": 838,
+   "y": 603,
+   "belief_present": 85,
+   "fx": 837.2,
+   "fy": 601.1,
+   "in_tok": 2485,
+   "out_tok": 66
+  },
+  {
+   "observation": "Monitor: Off label is at lower menu, just above current gaze point; needs closer check.",
+   "decision": "fixate",
+   "x": 838,
+   "y": 603,
+   "belief_present": 85,
+   "fx": 838.2,
+   "fy": 602.9,
+   "in_tok": 2527,
+   "out_tok": 63
+  },
+  {
+   "observation": "Monitor: Off label is visible just above gaze point in lower menu, reads 'Monitor: Off'.",
+   "decision": "found",
+   "x": 830,
+   "y": 603,
+   "belief_present": 95,
+   "fx": 838.0,
+   "fy": 603.0,
+   "in_tok": 2566,
+   "out_tok": 68
+  }
+ ]
+}

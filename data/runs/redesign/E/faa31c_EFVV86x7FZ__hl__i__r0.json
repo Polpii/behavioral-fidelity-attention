@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1040.0,
+   160.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:02+00:00",
+ "seconds": 5.4,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   1043.8,
+   149.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1018,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows a dielectric diagram; no obvious target glyph nearby, only blurred periphery.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1959,
+   "out_tok": 69
+  },
+  {
+   "observation": "Target '5' with X icon matches the second input field at top right.",
+   "decision": "found",
+   "x": 1018,
+   "y": 176,
+   "belief_present": 92,
+   "fx": 1043.8,
+   "fy": 149.0,
+   "in_tok": 2017,
+   "out_tok": 267
+  }
+ ]
+}

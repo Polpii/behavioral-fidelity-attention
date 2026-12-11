@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "b66ff3_7fPZHPr-gk__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   800.0,
+   300.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   985.0,
+   130.0
+  ],
+  [
+   1040.0,
+   55.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:03:29+00:00",
+ "seconds": 19.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   401.1,
+   311.7
+  ],
+  [
+   813.2,
+   375.3
+  ],
+  [
+   966.2,
+   204.9
+  ],
+  [
+   989.1,
+   261.8
+  ],
+  [
+   1011.7,
+   134.3
+  ],
+  [
+   1043.9,
+   69.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1052,
+  58
+ ],
+ "steps": [
+  {
+   "observation": "Center shows menu-like text list, not readable; blue panels around, need to check other areas.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2345,
+   "out_tok": 62
+  },
+  {
+   "observation": "Peripheral view shows LibreOffice panel and list text; no readable Tutorials label nearby yet.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 401.1,
+   "fy": 311.7,
+   "in_tok": 2396,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows AppMount text and compression tool description; no Tutorials label visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 813.2,
+   "fy": 375.3,
+   "in_tok": 2441,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right-side buttons NEWEST, MOST, BEST visible; no Tutorials label readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 966.2,
+   "fy": 204.9,
+   "in_tok": 2479,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right-side buttons NEWEST, MOST, BEST, SUBM visible; no Tutorials label readable yet, top button unclear.",
+   "decision": "fixate",
+   "x": 985,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 989.1,
+   "fy": 261.8,
+   "in_tok": 2524,
+   "out_tok": 80
+  },
+  {
+   "observation": "Top-right orange-highlighted button at top looks like Tutorials label, partly blurred.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 55,
+   "belief_present": 70,
+   "fx": 1011.7,
+   "fy": 134.3,
+   "in_tok": 2581,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on orange-highlighted button at top right; text reads TUTORIALS clearly within circle.",
+   "decision": "found",
+   "x": 1052,
+   "y": 58,
+   "belief_present": 95,
+   "fx": 1043.9,
+   "fy": 69.8,
+   "in_tok": 2622,
+   "out_tok": 67
+  }
+ ]
+}

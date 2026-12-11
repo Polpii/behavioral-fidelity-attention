@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "ba9a37",
+  "patience": 30,
+  "speed": -0.147,
+  "hasty": 0.464,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1180.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:43+00:00",
+ "seconds": 6.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1168.6,
+   503.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1168,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible but unreadable; blurry periphery, need to check other areas",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2646,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze near Search-like gray button at top right; label reads Search, clearly visible",
+   "decision": "found",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 90,
+   "fx": 1168.6,
+   "fy": 503.1,
+   "in_tok": 2695,
+   "out_tok": 60
+  }
+ ]
+}

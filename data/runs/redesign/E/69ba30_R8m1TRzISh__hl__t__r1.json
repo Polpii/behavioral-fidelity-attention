@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "69ba30_R8m1TRzISh__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b022c1",
+  "patience": 36,
+  "speed": 0.119,
+  "hasty": 0.137,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   180.0
+  ],
+  [
+   190.0,
+   150.0
+  ],
+  [
+   110.0,
+   90.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:29:46+00:00",
+ "seconds": 6.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   191.0,
+   197.6
+  ],
+  [
+   193.8,
+   158.3
+  ],
+  [
+   115.5,
+   88.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  115,
+  88
+ ],
+ "steps": [
+  {
+   "observation": "Central keypad with digits 2, 5, 8 visible; no label read yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 59
+  },
+  {
+   "observation": "Top area shows faint text near header, likely the prompt; need to read it closely",
+   "decision": "fixate",
+   "x": 190,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 191.0,
+   "fy": 197.6,
+   "in_tok": 1391,
+   "out_tok": 63
+  },
+  {
+   "observation": "Header area shows orange-highlighted text ending in 'Code'; likely the target label at top-left",
+   "decision": "fixate",
+   "x": 110,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 193.8,
+   "fy": 158.3,
+   "in_tok": 1425,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on top-left field; text reads 'Enter Pin Code' in orange highlight, matches target.",
+   "decision": "found",
+   "x": 115,
+   "y": 88,
+   "belief_present": 95,
+   "fx": 115.5,
+   "fy": 88.1,
+   "in_tok": 1466,
+   "out_tok": 67
+  }
+ ]
+}

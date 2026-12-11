@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "3eb8f9_LhFvLKu0tQ__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c20c91",
+  "patience": 22,
+  "speed": -0.289,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   580.0,
+   415.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   560.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:18+00:00",
+ "seconds": 12.6,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   564.8,
+   421.2
+  ],
+  [
+   667.7,
+   294.0
+  ],
+  [
+   733.1,
+   120.0
+  ],
+  [
+   554.2,
+   188.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  603,
+  174
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Uniform boot area; label 'Roots' nearby is blurred; need to check left label.",
+   "decision": "fixate",
+   "x": 580,
+   "y": 415,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2536,
+   "out_tok": 68
+  },
+  {
+   "observation": "Work Boots card is sharp here; label reads Work Boots, not LINKS.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 564.8,
+   "fy": 421.2,
+   "in_tok": 2593,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze on welcome heading; no LINKS label visible; peripheral nav area at top is blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 667.7,
+   "fy": 294.0,
+   "in_tok": 2630,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on header photo; nav labels PHOTOS and STORE visible, LINKS likely in blurred nav area left.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 175,
+   "belief_present": 60,
+   "fx": 733.1,
+   "fy": 120.0,
+   "in_tok": 2675,
+   "out_tok": 75
+  },
+  {
+   "observation": "Nav bar shows LINKS label sharp inside orange highlight box near current gaze.",
+   "decision": "found",
+   "x": 603,
+   "y": 174,
+   "belief_present": 92,
+   "fx": 554.2,
+   "fy": 188.5,
+   "in_tok": 2726,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "f9e25e_ALqv530YpX",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:42:13+00:00",
+ "seconds": 9.2,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   420.0,
+   135.0
+  ],
+  [
+   430.0,
+   224.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  425,
+  224
+ ],
+ "steps": [
+  {
+   "observation": "Blurred settings dialog; no legible 80 % label near gaze, right-side fields are blurry",
+   "decision": "fixate",
+   "x": 420,
+   "y": 135,
+   "belief_present": 45,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1187,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on 10% dropdown; 80% dropdown visible lower right, text blurred.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 224,
+   "belief_present": 60,
+   "fx": 420.0,
+   "fy": 135.0,
+   "in_tok": 1187,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Normal dropdown showing 80%, which matches the target label.",
+   "decision": "found",
+   "x": 425,
+   "y": 224,
+   "belief_present": 95,
+   "fx": 430.0,
+   "fy": 224.0,
+   "in_tok": 1187,
+   "out_tok": 57
+  }
+ ]
+}

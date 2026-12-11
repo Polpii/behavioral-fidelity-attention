@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "548c01__1TerKwucV__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d7085c",
+  "patience": 18,
+  "speed": 0.177,
+  "hasty": 0.091,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   400.0
+  ],
+  [
+   180.0,
+   405.0
+  ],
+  [
+   150.0,
+   405.0
+  ],
+  [
+   100.0,
+   405.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:53:20+00:00",
+ "seconds": 8.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.1,
+   400.0
+  ],
+  [
+   183.3,
+   402.4
+  ],
+  [
+   149.2,
+   405.0
+  ],
+  [
+   106.3,
+   409.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  149,
+  405
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows a highlighted row with partial text 'ntion' and 'nt and structure' nearby; need to verify.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1358,
+   "out_tok": 73
+  },
+  {
+   "observation": "Row 'nt and structure' with radio circle visible near gaze; target text matches but needs closer check",
+   "decision": "fixate",
+   "x": 180,
+   "y": 405,
+   "belief_present": 60,
+   "fx": 206.1,
+   "fy": 400.0,
+   "in_tok": 1420,
+   "out_tok": 71
+  },
+  {
+   "observation": "Row 'ntent and structure' with radio circle is near gaze; text partly blurred, needs closer look.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 405,
+   "belief_present": 70,
+   "fx": 183.3,
+   "fy": 402.4,
+   "in_tok": 1462,
+   "out_tok": 69
+  },
+  {
+   "observation": "Row 'Content and structure' with radio circle is near gaze, text seems to match target",
+   "decision": "fixate",
+   "x": 100,
+   "y": 405,
+   "belief_present": 85,
+   "fx": 149.2,
+   "fy": 405.0,
+   "in_tok": 1507,
+   "out_tok": 61
+  },
+  {
+   "observation": "Row 'Content and structure' with radio circle is at gaze area; text appears to match target.",
+   "decision": "found",
+   "x": 149,
+   "y": 405,
+   "belief_present": 92,
+   "fx": 106.3,
+   "fy": 409.1,
+   "in_tok": 1544,
+   "out_tok": 61
+  }
+ ]
+}

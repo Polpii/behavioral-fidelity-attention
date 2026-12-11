@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "2c9c76_6ecWykuqSJ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:40:09+00:00",
+ "seconds": 7.6,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   640.0,
+   350.0
+  ],
+  [
+   640.0,
+   430.0
+  ],
+  [
+   640.0,
+   503.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  652,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows Google logo at centre; no readable Settings label yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 350,
+   "belief_present": 50,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1602,
+   "out_tok": 61
+  },
+  {
+   "observation": "Menu items visible on right: Import favorites, Themes, Tiles; Settings not yet readable, likely lower menu item.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 430,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 350.0,
+   "in_tok": 1652,
+   "out_tok": 75
+  },
+  {
+   "observation": "Menu items visible; Settings not yet readable, likely near bottom of menu list.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 503,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 430.0,
+   "in_tok": 1703,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze near Remove ads; Settings label visible just below at bottom of menu.",
+   "decision": "found",
+   "x": 652,
+   "y": 541,
+   "belief_present": 95,
+   "fx": 640.0,
+   "fy": 503.0,
+   "in_tok": 1740,
+   "out_tok": 59
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "578bc6",
+  "patience": 26,
+  "speed": 0.279,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   180.0
+  ],
+  [
+   700.0,
+   130.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1020.0,
+   610.0
+  ],
+  [
+   1016.0,
+   611.0
+  ],
+  [
+   1040.0,
+   605.0
+  ],
+  [
+   1090.0,
+   620.0
+  ],
+  [
+   1060.0,
+   600.0
+  ],
+  [
+   1150.0,
+   600.0
+  ],
+  [
+   1130.0,
+   620.0
+  ],
+  [
+   1140.0,
+   640.0
+  ],
+  [
+   1138.0,
+   606.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1050.0,
+   250.0
+  ],
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   200.0,
+   540.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   640.0,
+   560.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1150.0,
+   600.0
+  ],
+  [
+   1140.0,
+   600.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   380.0,
+   60.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   120.0,
+   62.0
+  ],
+  [
+   65.0,
+   62.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:00:25+00:00",
+ "seconds": 70.5,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   294.7,
+   181.4
+  ],
+  [
+   718.7,
+   100.7
+  ],
+  [
+   258.4,
+   460.3
+  ],
+  [
+   999.6,
+   667.0
+  ],
+  [
+   1016.3,
+   611.2
+  ],
+  [
+   1016.0,
+   611.0
+  ],
+  [
+   1042.9,
+   607.9
+  ],
+  [
+   1095.2,
+   624.7
+  ],
+  [
+   1061.4,
+   600.7
+  ],
+  [
+   1169.8,
+   606.7
+  ],
+  [
+   1123.9,
+   621.2
+  ],
+  [
+   1140.0,
+   646.2
+  ],
+  [
+   1146.8,
+   605.3
+  ],
+  [
+   980.0,
+   259.2
+  ],
+  [
+   1050.6,
+   251.2
+  ],
+  [
+   977.6,
+   119.4
+  ],
+  [
+   274.5,
+   421.7
+  ],
+  [
+   112.1,
+   303.3
+  ],
+  [
+   214.4,
+   568.9
+  ],
+  [
+   321.7,
+   509.0
+  ],
+  [
+   687.7,
+   581.9
+  ],
+  [
+   1018.3,
+   610.5
+  ],
+  [
+   1115.9,
+   579.6
+  ],
+  [
+   1143.6,
+   596.7
+  ],
+  [
+   670.9,
+   161.1
+  ],
+  [
+   303.8,
+   8.0
+  ],
+  [
+   145.0,
+   26.6
+  ],
+  [
+   124.1,
+   62.3
+  ],
+  [
+   67.3,
+   59.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  107,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Blurred scene with a white cross-shaped window frame; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1965,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp text here reads 'per during a' and 'her mother sets', not 'Information'; target not seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 130,
+   "belief_present": 60,
+   "fx": 294.7,
+   "fy": 181.4,
+   "in_tok": 2016,
+   "out_tok": 71
+  },
+  {
+   "observation": "Sharp text here reads 'k Heist' in large white font; not Information yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 718.7,
+   "fy": 100.7,
+   "in_tok": 2063,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred periphery; sharp text so far is movie-style captions, no 'Information' yet. Check other areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 258.4,
+   "fy": 460.3,
+   "in_tok": 2099,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze at bottom-right; orange outlined box there, text unreadable in periphery; check it.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 610,
+   "belief_present": 30,
+   "fx": 999.6,
+   "fy": 667.0,
+   "in_tok": 2146,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at bottom-right orange box; text unreadable in periphery, needs checking.",
+   "decision": "fixate",
+   "x": 1016,
+   "y": 611,
+   "belief_present": 40,
+   "fx": 1016.3,
+   "fy": 611.2,
+   "in_tok": 2189,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom-right orange box; text still unreadable, the orange box region unchecked closely.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 605,
+   "belief_present": 40,
+   "fx": 1016.0,
+   "fy": 611.0,
+   "in_tok": 2229,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at orange box bottom-right still unreadable; text near right edge partially visible, need closer check.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 1042.9,
+   "fy": 607.9,
+   "in_tok": 2273,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom-right orange box; text still unreadable, the box region needs closer check.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1095.2,
+   "fy": 624.7,
+   "in_tok": 2318,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-right orange box still unreadable; gaze near its center, text blurred around edges.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1061.4,
+   "fy": 600.7,
+   "in_tok": 2359,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-right orange box still unreadable; gaze at its edge, text blurred; target not confirmed yet.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 1169.8,
+   "fy": 606.7,
+   "in_tok": 2400,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-right orange box still unreadable; gaze at its edge, text blurred; target not confirmed.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 1123.9,
+   "fy": 621.2,
+   "in_tok": 2448,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right orange box still unreadable; gaze near edge; target not confirmed, need other areas.",
+   "decision": "fixate",
+   "x": 1138,
+   "y": 606,
+   "belief_present": 45,
+   "fx": 1140.0,
+   "fy": 646.2,
+   "in_tok": 2494,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-right orange box still unreadable; gaze at edge, no Information text confirmed yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1146.8,
+   "fy": 605.3,
+   "in_tok": 2539,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-right orange box still unreadable after many fixations; upper-right area unchecked, try there.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 980.0,
+   "fy": 259.2,
+   "in_tok": 2582,
+   "out_tok": 68
+  },
+  {
+   "observation": "Upper-right area sharp now; no Information text visible, only jacket and furniture.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 1050.6,
+   "fy": 251.2,
+   "in_tok": 2626,
+   "out_tok": 62
+  },
+  {
+   "observation": "Upper-right sharp area shows jacket, no Information text; unchecked areas remain on left and center.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 977.6,
+   "fy": 119.4,
+   "in_tok": 2663,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left side text partly readable; bottom-right box still unreadable; left and center areas unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 274.5,
+   "fy": 421.7,
+   "in_tok": 2706,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left edge visible but no Information text; the orange box bottom-right still unread; check center-left area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 112.1,
+   "fy": 303.3,
+   "in_tok": 2747,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-right orange box still unreadable; center-left and lower-center areas unchecked, moving to lower-left region.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 214.4,
+   "fy": 568.9,
+   "in_tok": 2788,
+   "out_tok": 73
+  },
+  {
+   "observation": "Lower-left sharp area shows no Information text; center-bottom region still unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 321.7,
+   "fy": 509.0,
+   "in_tok": 2837,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at center-bottom; playback controls sharp, no Information text; bottom-right box still unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 687.7,
+   "fy": 581.9,
+   "in_tok": 2875,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-right orange box still unreadable; gaze is near its left part, text blurred; checking its remaining right side.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1018.3,
+   "fy": 610.5,
+   "in_tok": 2920,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-right orange box still unreadable; gaze near its right edge, text blurred.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1115.9,
+   "fy": 579.6,
+   "in_tok": 2969,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-right orange box still unreadable after many fixations; remaining unchecked areas are upper-left and top center.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 1143.6,
+   "fy": 596.7,
+   "in_tok": 3009,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-right orange box still unreadable; upper-left and top-center areas remain unchecked, so I'll look there.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 670.9,
+   "fy": 161.1,
+   "in_tok": 3057,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at top-left edge of red arc; top area sharp shows only red circle, no Information text yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 303.8,
+   "fy": 8.0,
+   "in_tok": 3106,
+   "out_tok": 68
+  },
+  {
+   "observation": "Red circle shows partial word 'formation' at top-left; need to confirm the full label.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 62,
+   "belief_present": 80,
+   "fx": 145.0,
+   "fy": 26.6,
+   "in_tok": 3150,
+   "out_tok": 263
+  },
+  {
+   "observation": "Red circle shows partial word 'formation' at top-left; the 'In' prefix is just left of the circle edge.",
+   "decision": "fixate",
+   "x": 65,
+   "y": 62,
+   "belief_present": 85,
+   "fx": 124.1,
+   "fy": 62.3,
+   "in_tok": 3188,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red circle sharply shows the label 'Information' at top-left.",
+   "decision": "found",
+   "x": 107,
+   "y": 60,
+   "belief_present": 97,
+   "fx": 67.3,
+   "fy": 59.3,
+   "in_tok": 3235,
+   "out_tok": 219
+  }
+ ]
+}

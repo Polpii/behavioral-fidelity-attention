@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4e7346",
+  "patience": 24,
+  "speed": 0.063,
+  "hasty": 0.025,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   860.0,
+   230.0
+  ],
+  [
+   840.0,
+   280.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:33:01+00:00",
+ "seconds": 8.6,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   850.7,
+   216.3
+  ],
+  [
+   839.1,
+   280.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  839,
+  280
+ ],
+ "steps": [
+  {
+   "observation": "Center shows faint menu text; orange blob upper right may be target area; need to check it.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2278,
+   "out_tok": 61
+  },
+  {
+   "observation": "Orange box upper right reads 'Solutions for Home' and 'Business'; Business label is likely the target, needs closer check.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 280,
+   "belief_present": 70,
+   "fx": 850.7,
+   "fy": 216.3,
+   "in_tok": 2328,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze on the 'My Business' orange box; text reads Energy Solutions for My Business, matching target.",
+   "decision": "found",
+   "x": 839,
+   "y": 280,
+   "belief_present": 95,
+   "fx": 839.1,
+   "fy": 280.7,
+   "in_tok": 2379,
+   "out_tok": 73
+  }
+ ]
+}

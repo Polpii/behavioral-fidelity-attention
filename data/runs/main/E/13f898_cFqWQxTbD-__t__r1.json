@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   130.0,
+   345.0
+  ],
+  [
+   110.0,
+   262.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:33+00:00",
+ "seconds": 5.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   126.6,
+   341.4
+  ],
+  [
+   123.5,
+   261.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  123,
+  261
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred text fragments on left; target not yet seen; check text at left.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 345,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 61
+  },
+  {
+   "observation": "Row at top shows blurred text ending in 'ruary 2', possibly the target.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 262,
+   "belief_present": 70,
+   "fx": 126.6,
+   "fy": 341.4,
+   "in_tok": 1377,
+   "out_tok": 157
+  },
+  {
+   "observation": "Gaze on row reading 'sday, February 2' inside circle; text appears to match target.",
+   "decision": "found",
+   "x": 123,
+   "y": 261,
+   "belief_present": 90,
+   "fx": 123.5,
+   "fy": 261.3,
+   "in_tok": 1414,
+   "out_tok": 66
+  }
+ ]
+}

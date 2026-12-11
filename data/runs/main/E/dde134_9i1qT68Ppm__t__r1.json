@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "56f999",
+  "patience": 16,
+  "speed": -0.318,
+  "hasty": 0.496,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   720.0,
+   260.0
+  ],
+  [
+   1200.0,
+   270.0
+  ],
+  [
+   1200.0,
+   265.0
+  ],
+  [
+   885.0,
+   265.0
+  ],
+  [
+   470.0,
+   270.0
+  ],
+  [
+   200.0,
+   265.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:17:28+00:00",
+ "seconds": 21.0,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   690.7,
+   274.8
+  ],
+  [
+   1205.5,
+   294.5
+  ],
+  [
+   1198.6,
+   269.5
+  ],
+  [
+   885.4,
+   287.5
+  ],
+  [
+   478.5,
+   265.3
+  ],
+  [
+   181.6,
+   271.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  265
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a dark photo in center-bottom; no readable text yet, top bands look like colored blobs.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2653,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on yellow pill button; text inside is unreadable; nearby teal and tan pills blurred.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 270,
+   "belief_present": 40,
+   "fx": 690.7,
+   "fy": 274.8,
+   "in_tok": 2714,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Women's Wellness pill; text readable but not target; other pills blurred",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 265,
+   "belief_present": 60,
+   "fx": 1205.5,
+   "fy": 294.5,
+   "in_tok": 2760,
+   "out_tok": 63
+  },
+  {
+   "observation": "Women's Wellness pill read; target not here. Teal pill in middle top unread.",
+   "decision": "fixate",
+   "x": 885,
+   "y": 265,
+   "belief_present": 60,
+   "fx": 1198.6,
+   "fy": 269.5,
+   "in_tok": 2799,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on Parenthood pill; text reads PARENTHOOD, not target; need other pills.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 270,
+   "belief_present": 60,
+   "fx": 885.4,
+   "fy": 287.5,
+   "in_tok": 2836,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Nutrition pill; text partly hidden, not target; left teal pill unread",
+   "decision": "fixate",
+   "x": 200,
+   "y": 265,
+   "belief_present": 60,
+   "fx": 478.5,
+   "fy": 265.3,
+   "in_tok": 2879,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on Coronavirus pill, text partly readable as CORONAVIR; checking its full label.",
+   "decision": "found",
+   "x": 200,
+   "y": 265,
+   "belief_present": 85,
+   "fx": 181.6,
+   "fy": 271.0,
+   "in_tok": 2919,
+   "out_tok": 67
+  }
+ ]
+}

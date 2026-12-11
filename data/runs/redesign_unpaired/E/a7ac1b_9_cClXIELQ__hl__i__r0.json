@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7da9c0",
+  "patience": 16,
+  "speed": -0.404,
+  "hasty": 0.059,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   130.0
+  ],
+  [
+   180.0,
+   25.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:24+00:00",
+ "seconds": 4.4,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   188.3,
+   101.7
+  ],
+  [
+   173.9,
+   21.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  183,
+  25
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text reads 'Windows start' and 'Node'; no Help visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1408,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp text shows 'nooze' and 'play sound'; a Help-like item sits at top, partly blurred.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 25,
+   "belief_present": 60,
+   "fx": 188.3,
+   "fy": 101.7,
+   "in_tok": 1460,
+   "out_tok": 72
+  },
+  {
+   "observation": "Help-like orange highlighted item at top near gaze, sharp now.",
+   "decision": "found",
+   "x": 183,
+   "y": 25,
+   "belief_present": 92,
+   "fx": 173.9,
+   "fy": 21.7,
+   "in_tok": 1508,
+   "out_tok": 55
+  }
+ ]
+}

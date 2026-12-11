@@ -1,0 +1,67 @@
+{
+ "agent": "B",
+ "task_id": "e643f8__-uST7wNPi",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:19:59+00:00",
+ "seconds": 47.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   1234.0,
+   580.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1234,
+  578
+ ],
+ "steps": [
+  {
+   "observation": "Blurred promotional banner with sample dozen text; no clear red 'more' link yet",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2455,
+   "out_tok": 68
+  },
+  {
+   "observation": "Small red underlined 'more' link at right of sidebar, near gaze point",
+   "decision": "fixate",
+   "x": 1234,
+   "y": 580,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 600.0,
+   "in_tok": 2456,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red 'more' link under customer service excellence, inside gaze circle; appears to match target.",
+   "decision": "found",
+   "x": 1234,
+   "y": 578,
+   "belief_present": 92,
+   "fx": 1234.0,
+   "fy": 580.0,
+   "in_tok": 2456,
+   "out_tok": 62
+  }
+ ]
+}

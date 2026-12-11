@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "b02217_ltSXhNj4ik",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b840f",
+  "patience": 38,
+  "speed": 0.539,
+  "hasty": 0.474,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   150.0,
+   530.0
+  ],
+  [
+   135.0,
+   528.0
+  ],
+  [
+   133.0,
+   528.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:31:57+00:00",
+ "seconds": 11.3,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   154.7,
+   579.1
+  ],
+  [
+   124.2,
+   520.1
+  ],
+  [
+   131.9,
+   527.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  131,
+  527
+ ],
+ "steps": [
+  {
+   "observation": "Central red card with small text; green area visible at left, lower-left blurred.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 530,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2360,
+   "out_tok": 57
+  },
+  {
+   "observation": "Green button at left labelled partly 'Learn More' near gaze; need to read it clearly.",
+   "decision": "fixate",
+   "x": 135,
+   "y": 528,
+   "belief_present": 60,
+   "fx": 154.7,
+   "fy": 579.1,
+   "in_tok": 2406,
+   "out_tok": 64
+  },
+  {
+   "observation": "Green Learn More button under gaze appears to read Learn More; checking exact label",
+   "decision": "fixate",
+   "x": 133,
+   "y": 528,
+   "belief_present": 60,
+   "fx": 124.2,
+   "fy": 520.1,
+   "in_tok": 2446,
+   "out_tok": 59
+  },
+  {
+   "observation": "Green Learn More button under gaze reads clearly as Learn More, matching target label.",
+   "decision": "found",
+   "x": 131,
+   "y": 527,
+   "belief_present": 92,
+   "fx": 131.9,
+   "fy": 527.1,
+   "in_tok": 2481,
+   "out_tok": 64
+  }
+ ]
+}

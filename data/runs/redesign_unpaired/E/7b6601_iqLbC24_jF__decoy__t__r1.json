@@ -1,0 +1,355 @@
+{
+ "agent": "E",
+ "task_id": "7b6601_iqLbC24_jF__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a68870",
+  "patience": 18,
+  "speed": 0.101,
+  "hasty": 0.228,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   700.0,
+   640.0
+  ],
+  [
+   675.0,
+   726.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   700.0,
+   760.0
+  ],
+  [
+   700.0,
+   740.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1090.0,
+   650.0
+  ],
+  [
+   1105.0,
+   650.0
+  ],
+  [
+   1103.0,
+   648.0
+  ],
+  [
+   1000.0,
+   675.0
+  ],
+  [
+   1040.0,
+   647.0
+  ],
+  [
+   830.0,
+   650.0
+  ],
+  [
+   870.0,
+   167.0
+  ],
+  [
+   790.0,
+   167.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:57:58+00:00",
+ "seconds": 57.7,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   295.5,
+   335.3
+  ],
+  [
+   993.4,
+   153.9
+  ],
+  [
+   657.5,
+   664.9
+  ],
+  [
+   674.8,
+   724.9
+  ],
+  [
+   1005.9,
+   279.8
+  ],
+  [
+   642.2,
+   801.3
+  ],
+  [
+   712.0,
+   736.9
+  ],
+  [
+   1050.2,
+   576.3
+  ],
+  [
+   1106.0,
+   679.9
+  ],
+  [
+   1103.5,
+   648.7
+  ],
+  [
+   1103.0,
+   647.9
+  ],
+  [
+   994.5,
+   663.8
+  ],
+  [
+   1038.6,
+   653.3
+  ],
+  [
+   768.4,
+   649.4
+  ],
+  [
+   860.6,
+   184.1
+  ],
+  [
+   790.3,
+   167.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  760,
+  167
+ ],
+ "steps": [
+  {
+   "observation": "Sharp circle shows dark text on grey button, unreadable as target yet; peripheral layout unclear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2650,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows dark blurred bar at left; no readable target text yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 295.5,
+   "fy": 335.3,
+   "in_tok": 2708,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp view shows nav buttons NEWS and CONTACT; no 'the collection' text yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 993.4,
+   "fy": 153.9,
+   "in_tok": 2743,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current fixation shows text 'inspired by mixing over the world', not the target; an orange button below.",
+   "decision": "fixate",
+   "x": 675,
+   "y": 726,
+   "belief_present": 55,
+   "fx": 657.5,
+   "fy": 664.9,
+   "in_tok": 2787,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange button below text is sharp but reads blank; no 'the collection' label visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 674.8,
+   "fy": 724.9,
+   "in_tok": 2828,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp view shows empty grey area; orange button below text still unlabelled; target not seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 760,
+   "belief_present": 60,
+   "fx": 1005.9,
+   "fy": 279.8,
+   "in_tok": 2868,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows blank white area; orange button above unlabelled; need to check lower region.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 740,
+   "belief_present": 50,
+   "fx": 642.2,
+   "fy": 801.3,
+   "in_tok": 2910,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on orange button shows blank label; text 'the collection' not visible yet; check lower region.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 712.0,
+   "fy": 736.9,
+   "in_tok": 2949,
+   "out_tok": 68
+  },
+  {
+   "observation": "Peripheral text line near right reads 'This coll' partially; likely target text nearby, need to check.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 1050.2,
+   "fy": 576.3,
+   "in_tok": 2993,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows 'This collection is' text right of center; target phrase likely nearby on the line.",
+   "decision": "fixate",
+   "x": 1105,
+   "y": 650,
+   "belief_present": 70,
+   "fx": 1106.0,
+   "fy": 679.9,
+   "in_tok": 3036,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows 'This collection is' text; target phrase 'the collection' appears on the line above, near 'the'.",
+   "decision": "fixate",
+   "x": 1103,
+   "y": 648,
+   "belief_present": 70,
+   "fx": 1103.5,
+   "fy": 648.7,
+   "in_tok": 3079,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows 'This collection is' text; target phrase 'the collection' seems to be on the earlier line.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 675,
+   "belief_present": 60,
+   "fx": 1103.0,
+   "fy": 647.9,
+   "in_tok": 3129,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows 'modern forms. This collection is' text; target phrase not clearly read yet",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 647,
+   "belief_present": 60,
+   "fx": 994.5,
+   "fy": 663.8,
+   "in_tok": 3174,
+   "out_tok": 67
+  },
+  {
+   "observation": "Text line 'This collection is' seen; middle of first line unchecked for 'the collection'.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 650,
+   "belief_present": 55,
+   "fx": 1038.6,
+   "fy": 653.3,
+   "in_tok": 3217,
+   "out_tok": 469
+  },
+  {
+   "observation": "Nav bar has a faded unchecked button left of DRY; could read 'the collection'.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 167,
+   "belief_present": 45,
+   "fx": 768.4,
+   "fy": 649.4,
+   "in_tok": 3257,
+   "out_tok": 758
+  },
+  {
+   "observation": "Gaze on nav bar; faded button left of 'THE STORY' still unchecked; 'the collection' phrase not yet read.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 167,
+   "belief_present": 45,
+   "fx": 860.6,
+   "fy": 184.1,
+   "in_tok": 3296,
+   "out_tok": 77
+  },
+  {
+   "observation": "Sharp view reads 'COLLECTION' on nav button, with 'THE' at its left edge.",
+   "decision": "found",
+   "x": 760,
+   "y": 167,
+   "belief_present": 88,
+   "fx": 790.3,
+   "fy": 167.1,
+   "in_tok": 3349,
+   "out_tok": 259
+  }
+ ]
+}

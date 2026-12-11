@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "2cb6b4_JagSyhR1-T",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:52:09+00:00",
+ "seconds": 6.7,
+ "W": 1069,
+ "H": 666,
+ "fixations": [
+  [
+   534.5,
+   333.0
+  ],
+  [
+   534.0,
+   120.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  547,
+  91
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows Add clause and a percentage text; no Close icon visible yet.",
+   "decision": "fixate",
+   "x": 534,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 534.5,
+   "fy": 333.0,
+   "in_tok": 1798,
+   "out_tok": 60
+  },
+  {
+   "observation": "Close button with X icon visible in sharp view at top of red circle.",
+   "decision": "found",
+   "x": 547,
+   "y": 91,
+   "belief_present": 97,
+   "fx": 534.0,
+   "fy": 120.0,
+   "in_tok": 1847,
+   "out_tok": 53
+  }
+ ]
+}

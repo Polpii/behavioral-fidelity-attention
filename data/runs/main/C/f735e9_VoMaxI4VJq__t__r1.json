@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "f735e9_VoMaxI4VJq",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:46+00:00",
+ "seconds": 5.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   200.0,
+   52.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Blurred article page; top has logo bar, text blocks; target label not yet visible.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1212,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows CSN logo at top; logo appears to be the target-like element but needs sharp check",
+   "decision": "fixate",
+   "x": 200,
+   "y": 52,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1262,
+   "out_tok": 72
+  },
+  {
+   "observation": "CSN logo sharp under gaze at top; text reads CSN clearly in center of logo.",
+   "decision": "found",
+   "x": 200,
+   "y": 52,
+   "belief_present": 92,
+   "fx": 200.0,
+   "fy": 52.0,
+   "in_tok": 1305,
+   "out_tok": 62
+  }
+ ]
+}

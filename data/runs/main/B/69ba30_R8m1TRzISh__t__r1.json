@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "69ba30_R8m1TRzISh",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:22+00:00",
+ "seconds": 11.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   230.0
+  ],
+  [
+   206.0,
+   237.0
+  ],
+  [
+   206.0,
+   237.0
+  ],
+  [
+   206.0,
+   237.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  237
+ ],
+ "steps": [
+  {
+   "observation": "Keypad with digits; blurred top box likely display; no clear 'Enter Pin Code' text yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1141,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred PIN entry screen; the input box sits under gaze but text is unclear.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 237,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 230.0,
+   "in_tok": 1141,
+   "out_tok": 67
+  },
+  {
+   "observation": "Pin entry field centered near top; likely the target input box under gaze.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 237,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 237.0,
+   "in_tok": 1141,
+   "out_tok": 56
+  },
+  {
+   "observation": "Gaze on a text input field with a red cursor; likely the PIN entry box, not yet confirmed.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 237,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 237.0,
+   "in_tok": 1141,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on a pin entry field at top; text above looks like a pin prompt, likely target.",
+   "decision": "found",
+   "x": 206,
+   "y": 237,
+   "belief_present": 85,
+   "fx": 206.0,
+   "fy": 237.0,
+   "in_tok": 1141,
+   "out_tok": 67
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   150.0
+  ],
+  [
+   200.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:15+00:00",
+ "seconds": 5.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.1,
+   146.4
+  ],
+  [
+   200.1,
+   48.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  48
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows banded layout; center is blank white; no readable text yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 61
+  },
+  {
+   "observation": "Top shows a colorful logo-like element near 'CSN' area; current gaze sees time text, not CSN label.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 206.1,
+   "fy": 146.4,
+   "in_tok": 1372,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows the CSN logo at top; the label appears to read CSN clearly here.",
+   "decision": "found",
+   "x": 200,
+   "y": 48,
+   "belief_present": 95,
+   "fx": 200.1,
+   "fy": 48.8,
+   "in_tok": 1419,
+   "out_tok": 62
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "578bc6",
+  "patience": 26,
+  "speed": 0.279,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   100.0,
+   175.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   88.0,
+   345.0
+  ],
+  [
+   1000.0,
+   180.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:23:24+00:00",
+ "seconds": 18.3,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   330.7,
+   241.6
+  ],
+  [
+   169.9,
+   108.1
+  ],
+  [
+   103.2,
+   179.5
+  ],
+  [
+   93.1,
+   418.3
+  ],
+  [
+   99.7,
+   367.2
+  ],
+  [
+   936.9,
+   167.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  975,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Center shows dielectric diagram; peripheral clutter, no readable labels nearby yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1964,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows a 'Design' menu item and a checkmark; no digit 5 visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 330.7,
+   "fy": 241.6,
+   "in_tok": 2018,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on title 'Capaci' area; no digit 5 seen; left menu items unreadable in periphery.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 169.9,
+   "fy": 108.1,
+   "in_tok": 2060,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Capacitor Code item; no digit 5 visible; left menu checked, others unread.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 103.2,
+   "fy": 179.5,
+   "in_tok": 2107,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on lower-left empty area; no digit 5 seen; thumbnail at bottom left unread.",
+   "decision": "fixate",
+   "x": 88,
+   "y": 345,
+   "belief_present": 60,
+   "fx": 93.1,
+   "fy": 418.3,
+   "in_tok": 2150,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Series item and dielectric diagram; no label 5 found yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 55,
+   "fx": 99.7,
+   "fy": 367.2,
+   "in_tok": 2195,
+   "out_tok": 507
+  },
+  {
+   "observation": "Sharp '5' in the value field right of the dielectric diagram, inside the red circle.",
+   "decision": "found",
+   "x": 975,
+   "y": 176,
+   "belief_present": 85,
+   "fx": 936.9,
+   "fy": 167.3,
+   "in_tok": 2231,
+   "out_tok": 311
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "a42b4e_6gdMoA549Q",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:45:11+00:00",
+ "seconds": 3.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   60.0,
+   300.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  33,
+  294
+ ],
+ "steps": [
+  {
+   "observation": "Blurred list rows on left; blue overlay covers center; no clear label visible yet",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1136,
+   "out_tok": 66
+  },
+  {
+   "observation": "Beans label is sharp inside red circle at gaze point",
+   "decision": "found",
+   "x": 33,
+   "y": 294,
+   "belief_present": 97,
+   "fx": 60.0,
+   "fy": 300.0,
+   "in_tok": 1136,
+   "out_tok": 55
+  }
+ ]
+}

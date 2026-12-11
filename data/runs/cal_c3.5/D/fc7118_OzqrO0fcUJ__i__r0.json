@@ -1,0 +1,224 @@
+{
+ "agent": "D",
+ "task_id": "fc7118_OzqrO0fcUJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:53:04+00:00",
+ "seconds": 25.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   150.0,
+   270.0
+  ],
+  [
+   270.0,
+   120.0
+  ],
+  [
+   270.0,
+   300.0
+  ],
+  [
+   270.0,
+   420.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   60.0,
+   50.0
+  ],
+  [
+   340.0,
+   48.0
+  ],
+  [
+   390.0,
+   48.0
+  ],
+  [
+   390.0,
+   48.0
+  ],
+  [
+   380.0,
+   50.0
+  ],
+  [
+   380.0,
+   50.0
+  ],
+  [
+   340.0,
+   470.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  370,
+  500
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view; green and blue blob near top-left, possibly a button; need to inspect.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 270,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1244,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows a Minecraft-style character image with small caption; no Options text readable yet.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 270.0,
+   "in_tok": 1300,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows a red-circled blank white area near top; no Options text readable.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 270.0,
+   "fy": 120.0,
+   "in_tok": 1339,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current view shows blank white card area; no Options button readable yet.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 270.0,
+   "fy": 300.0,
+   "in_tok": 1373,
+   "out_tok": 54
+  },
+  {
+   "observation": "Gaze on checkmark button in white card; no Options text readable here, header area unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 270.0,
+   "fy": 420.0,
+   "in_tok": 1403,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on Manage Printers header; no Options text readable, left header area unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 50,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 60.0,
+   "in_tok": 1442,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on header; Options label not seen. Right header and lower areas unexplored; the target is small text.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 48,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 50.0,
+   "in_tok": 1481,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on right header gear icon; Options text not clearly readable yet, overflow menu nearby.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 48,
+   "belief_present": 40,
+   "fx": 340.0,
+   "fy": 48.0,
+   "in_tok": 1524,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gear icon and red plus in header; overflow menu area near top-right not yet read clearly.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 48,
+   "belief_present": 40,
+   "fx": 390.0,
+   "fy": 48.0,
+   "in_tok": 1567,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at header right; gear icon and red dot visible. Overflow menu area near top-right unread; Options text likely in a dropdown, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 50,
+   "belief_present": 45,
+   "fx": 390.0,
+   "fy": 48.0,
+   "in_tok": 1607,
+   "out_tok": 93
+  },
+  {
+   "observation": "Gaze still at header right; overflow menu area unread. Target likely in unexplored lower or header-adjacent region.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 50,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 50.0,
+   "in_tok": 1671,
+   "out_tok": 72
+  },
+  {
+   "observation": "Header right explored; overflow menu unread. Lower blue and white regions unexplored, Options may be there.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 380.0,
+   "fy": 50.0,
+   "in_tok": 1719,
+   "out_tok": 73
+  },
+  {
+   "observation": "Options button text is visible in the lower right, inside the gaze circle.",
+   "decision": "found",
+   "x": 370,
+   "y": 500,
+   "belief_present": 95,
+   "fx": 340.0,
+   "fy": 470.0,
+   "in_tok": 1763,
+   "out_tok": 196
+  }
+ ]
+}

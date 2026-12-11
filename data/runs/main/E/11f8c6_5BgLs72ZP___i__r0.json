@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "11f8c6_5BgLs72ZP_",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   520.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   60.0,
+   470.0
+  ],
+  [
+   30.0,
+   300.0
+  ],
+  [
+   14.0,
+   248.0
+  ],
+  [
+   14.0,
+   155.0
+  ],
+  [
+   1100.0,
+   560.0
+  ],
+  [
+   1060.0,
+   490.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:10:47+00:00",
+ "seconds": 19.6,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   337.6,
+   505.1
+  ],
+  [
+   143.8,
+   604.1
+  ],
+  [
+   72.0,
+   442.9
+  ],
+  [
+   26.9,
+   302.0
+  ],
+  [
+   11.8,
+   249.1
+  ],
+  [
+   14.1,
+   144.7
+  ],
+  [
+   1137.5,
+   475.6
+  ],
+  [
+   1048.1,
+   480.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Lips-shaped black mark in center looks like a kiss icon, not the undo arrow target.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 25,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1991,
+   "out_tok": 65
+  },
+  {
+   "observation": "Foliage tree cluster at lower left, not an undo arrow; left side and bottom-left green area unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 337.6,
+   "fy": 505.1,
+   "in_tok": 2045,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows grey bottom-left panel with D2 E2 F2 labels, no undo icon visible.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 143.8,
+   "fy": 604.1,
+   "in_tok": 2092,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows foliage and a grey panel; no undo arrow visible near gaze yet.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 72.0,
+   "fy": 442.9,
+   "in_tok": 2137,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at left toolbar; red circle covers icons but none is an undo arrow yet.",
+   "decision": "fixate",
+   "x": 14,
+   "y": 248,
+   "belief_present": 40,
+   "fx": 26.9,
+   "fy": 302.0,
+   "in_tok": 2177,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left toolbar icons visible in periphery; undo-like icon may be near top-left toolbar, needs checking.",
+   "decision": "fixate",
+   "x": 14,
+   "y": 155,
+   "belief_present": 40,
+   "fx": 11.8,
+   "fy": 249.1,
+   "in_tok": 2217,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on top-left toolbar; no undo arrow seen yet; bottom-right region unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 14.1,
+   "fy": 144.7,
+   "in_tok": 2264,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on radial menu; undo icon not seen yet; check the lower-right area near the menu.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 490,
+   "belief_present": 40,
+   "fx": 1137.5,
+   "fy": 475.6,
+   "in_tok": 2310,
+   "out_tok": 68
+  },
+  {
+   "observation": "Radial menu item at lower left shows the undo arrow icon labelled Undo.",
+   "decision": "found",
+   "x": 1066,
+   "y": 492,
+   "belief_present": 92,
+   "fx": 1048.1,
+   "fy": 480.4,
+   "in_tok": 2354,
+   "out_tok": 257
+  }
+ ]
+}

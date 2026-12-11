@@ -1,0 +1,130 @@
+{
+ "agent": "C",
+ "task_id": "b66ff3_7fPZHPr-gk",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:46:37+00:00",
+ "seconds": 23.8,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   280.0
+  ],
+  [
+   160.0,
+   100.0
+  ],
+  [
+   700.0,
+   190.0
+  ],
+  [
+   470.0,
+   190.0
+  ],
+  [
+   1050.0,
+   200.0
+  ],
+  [
+   1050.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1050,
+  58
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with columns of content; no clear Tutorials label visible yet; top-left area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2235,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred page; sidebar and top-left unexplored; no clear Tutorials label seen yet.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 280.0,
+   "in_tok": 2292,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top-left logo and search box visible; no Tutorials label here; nav area unclear.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 190,
+   "belief_present": 45,
+   "fx": 160.0,
+   "fy": 100.0,
+   "in_tok": 2335,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top nav bar area is blurred; faint menu items near center-top, no clear Tutorials label yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 190,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 190.0,
+   "in_tok": 2373,
+   "out_tok": 73
+  },
+  {
+   "observation": "Featured header visible; no Tutorials label seen; right sidebar and bottom area unexplored.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 470.0,
+   "fy": 190.0,
+   "in_tok": 2417,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right sidebar nav shows NEW DOWNLOADS, MOST POPULAR, BEST RATED, SUBMIT; no Tutorials seen yet.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1050.0,
+   "fy": 200.0,
+   "in_tok": 2460,
+   "out_tok": 91
+  },
+  {
+   "observation": "Current gaze shows TUTORIALS label in sharp view at top-right nav, inside red circle",
+   "decision": "found",
+   "x": 1050,
+   "y": 58,
+   "belief_present": 97,
+   "fx": 1050.0,
+   "fy": 60.0,
+   "in_tok": 2527,
+   "out_tok": 70
+  }
+ ]
+}

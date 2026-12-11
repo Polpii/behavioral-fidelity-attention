@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "2c9c76_6ecWykuqSJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:58+00:00",
+ "seconds": 18.7,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   655.0,
+   200.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   640.0,
+   470.0
+  ],
+  [
+   650.0,
+   540.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  650,
+  540
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google homepage with a faint sidebar menu on the right; no clear target yet.",
+   "decision": "fixate",
+   "x": 655,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1516,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred menu panel with actions list; no settings gear visible yet in sharp region.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 655.0,
+   "fy": 200.0,
+   "in_tok": 1516,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred side menu with Downloads, Sync favorites, Themes; no clear settings icon yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 300.0,
+   "in_tok": 1516,
+   "out_tok": 68
+  },
+  {
+   "observation": "Menu visible with Language, About, Remove ads; Settings item at bottom edge, blurred.",
+   "decision": "fixate",
+   "x": 650,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 640.0,
+   "fy": 470.0,
+   "in_tok": 1516,
+   "out_tok": 66
+  },
+  {
+   "observation": "Settings item with gear icon sharp under gaze at Settings row; matches target.",
+   "decision": "found",
+   "x": 650,
+   "y": 540,
+   "belief_present": 95,
+   "fx": 650.0,
+   "fy": 540.0,
+   "in_tok": 1516,
+   "out_tok": 58
+  }
+ ]
+}

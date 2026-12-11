@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "ce9bfe_ycbvDIgE06__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0ebc10",
+  "patience": 14,
+  "speed": -0.14,
+  "hasty": 0.311,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   760.0,
+   240.0
+  ],
+  [
+   700.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:04:46+00:00",
+ "seconds": 7.3,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   782.0,
+   212.4
+  ],
+  [
+   703.6,
+   554.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  752,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible, blurred; no readable Find a Pro yet. Need to check other areas.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2556,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Do-it-Yourself panel; no Find a Pro text visible here; check the lower text area",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 782.0,
+   "fy": 212.4,
+   "in_tok": 2610,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze now on Find a Pro panel; title text appears in the sharp circle nearby.",
+   "decision": "found",
+   "x": 752,
+   "y": 530,
+   "belief_present": 90,
+   "fx": 703.6,
+   "fy": 554.6,
+   "in_tok": 2655,
+   "out_tok": 62
+  }
+ ]
+}

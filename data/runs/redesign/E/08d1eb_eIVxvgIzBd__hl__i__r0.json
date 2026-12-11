@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "08d1eb_eIVxvgIzBd__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   593.0,
+   200.0
+  ],
+  [
+   1020.0,
+   320.0
+  ],
+  [
+   1020.0,
+   319.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:19:51+00:00",
+ "seconds": 7.4,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   606.3,
+   192.1
+  ],
+  [
+   1047.0,
+   364.3
+  ],
+  [
+   1022.5,
+   312.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1022,
+  318
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on grey-white band with blue stripes; no readable button in fovea yet.",
+   "decision": "fixate",
+   "x": 593,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1962,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current fovea shows blue stripe with no readable Disconnect button; periphery unclear.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 606.3,
+   "fy": 192.1,
+   "in_tok": 2013,
+   "out_tok": 70
+  },
+  {
+   "observation": "Button labeled Disconnect visible at upper right, orange outline, within periphery",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 319,
+   "belief_present": 85,
+   "fx": 1047.0,
+   "fy": 364.3,
+   "in_tok": 2054,
+   "out_tok": 61
+  },
+  {
+   "observation": "Disconnect button visible in fovea under gaze with orange outline, matches target text.",
+   "decision": "found",
+   "x": 1022,
+   "y": 318,
+   "belief_present": 95,
+   "fx": 1022.5,
+   "fy": 312.3,
+   "in_tok": 2091,
+   "out_tok": 60
+  }
+ ]
+}

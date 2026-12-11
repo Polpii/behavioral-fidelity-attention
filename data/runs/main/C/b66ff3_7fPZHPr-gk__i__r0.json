@@ -1,0 +1,190 @@
+{
+ "agent": "C",
+ "task_id": "b66ff3_7fPZHPr-gk",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:44+00:00",
+ "seconds": 64.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   150.0
+  ],
+  [
+   150.0,
+   400.0
+  ],
+  [
+   150.0,
+   620.0
+  ],
+  [
+   300.0,
+   850.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   1050.0,
+   300.0
+  ],
+  [
+   620.0,
+   60.0
+  ],
+  [
+   1060.0,
+   200.0
+  ],
+  [
+   1060.0,
+   100.0
+  ],
+  [
+   1060.0,
+   58.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1055,
+  58
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with text columns; no clear tutorials-style blue button visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2241,
+   "out_tok": 62
+  },
+  {
+   "observation": "Search box and logo visible at top; no tutorials button here; check left nav and lower areas",
+   "decision": "fixate",
+   "x": 150,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 150.0,
+   "in_tok": 2292,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows featured software blocks; no tutorials button visible in sharp region.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 400.0,
+   "in_tok": 2330,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows download category list; no tutorials button here; check lower-left and right nav areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 850,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 620.0,
+   "in_tok": 2366,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze near lower Zero Install area; no tutorials button sharp here yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 850.0,
+   "in_tok": 2407,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on right nav area; sharp region shows Programs label, no tutorials button yet.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 600.0,
+   "in_tok": 2444,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on right nav near Submit and Categories; no tutorials button sharp here yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 1050.0,
+   "fy": 300.0,
+   "in_tok": 2485,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top header; no tutorials button sharp here; right nav and lower areas unchecked.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 620.0,
+   "fy": 60.0,
+   "in_tok": 2525,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right nav buttons visible; no TUTORIALS button seen yet; top nav area above Scripts unchecked.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 1060.0,
+   "fy": 200.0,
+   "in_tok": 2568,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows SCRIPTS and DRIVERS; TUTORIALS button sits just above, partly visible in blur.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 58,
+   "belief_present": 85,
+   "fx": 1060.0,
+   "fy": 100.0,
+   "in_tok": 2617,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze is on TUTORIALS button area in the red circle; the target label appears to match here.",
+   "decision": "found",
+   "x": 1055,
+   "y": 58,
+   "belief_present": 90,
+   "fx": 1060.0,
+   "fy": 58.0,
+   "in_tok": 2671,
+   "out_tok": 68
+  }
+ ]
+}

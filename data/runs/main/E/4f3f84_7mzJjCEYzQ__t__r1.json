@@ -1,0 +1,450 @@
+{
+ "agent": "E",
+ "task_id": "4f3f84_7mzJjCEYzQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "e1d506",
+  "patience": 23,
+  "speed": 0.187,
+  "hasty": 0.255,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   210.0,
+   640.0
+  ],
+  [
+   320.0,
+   250.0
+  ],
+  [
+   80.0,
+   420.0
+  ],
+  [
+   340.0,
+   200.0
+  ],
+  [
+   330.0,
+   500.0
+  ],
+  [
+   200.0,
+   180.0
+  ],
+  [
+   100.0,
+   560.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   150.0,
+   470.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   360.0,
+   330.0
+  ],
+  [
+   340.0,
+   590.0
+  ],
+  [
+   300.0,
+   450.0
+  ],
+  [
+   60.0,
+   250.0
+  ],
+  [
+   47.0,
+   227.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   120.0,
+   130.0
+  ],
+  [
+   300.0,
+   130.0
+  ],
+  [
+   360.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:29:36+00:00",
+ "seconds": 32.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   227.2,
+   101.9
+  ],
+  [
+   210.1,
+   518.0
+  ],
+  [
+   207.8,
+   630.4
+  ],
+  [
+   240.5,
+   256.3
+  ],
+  [
+   77.7,
+   413.9
+  ],
+  [
+   316.5,
+   241.3
+  ],
+  [
+   358.3,
+   490.4
+  ],
+  [
+   156.6,
+   181.4
+  ],
+  [
+   132.5,
+   603.6
+  ],
+  [
+   313.7,
+   304.5
+  ],
+  [
+   160.2,
+   480.3
+  ],
+  [
+   274.1,
+   403.9
+  ],
+  [
+   361.6,
+   328.8
+  ],
+  [
+   376.4,
+   596.5
+  ],
+  [
+   282.2,
+   456.3
+  ],
+  [
+   47.4,
+   227.3
+  ],
+  [
+   47.0,
+   227.0
+  ],
+  [
+   62.3,
+   289.6
+  ],
+  [
+   120.1,
+   118.0
+  ],
+  [
+   307.3,
+   151.2
+  ],
+  [
+   340.0,
+   64.9
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  340,
+  64
+ ],
+ "steps": [
+  {
+   "observation": "Blurred centre shows text fragment 'phone had been connec'; no services heading visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top shows 'connected dev' heading; peripheral layout has no services text yet; search lower part.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 227.2,
+   "fy": 101.9,
+   "in_tok": 1394,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at lower centre; peripheral area is dark blank panel, no services text visible",
+   "decision": "fixate",
+   "x": 210,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 210.1,
+   "fy": 518.0,
+   "in_tok": 1436,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows dark blank panel near bottom; no services text visible in periphery yet.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 207.8,
+   "fy": 630.4,
+   "in_tok": 1474,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows blurred center; no services heading visible; left and right edges unexplored.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 240.5,
+   "fy": 256.3,
+   "in_tok": 1514,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left edge area is dark blank panel; no services text visible in periphery.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 77.7,
+   "fy": 413.9,
+   "in_tok": 1553,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current gaze shows blank panel on right; no services text visible in periphery yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 316.5,
+   "fy": 241.3,
+   "in_tok": 1586,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows blank dark panel on right; no services text visible in periphery yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 358.3,
+   "fy": 490.4,
+   "in_tok": 1622,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on blank dark panel top-left; no services text in periphery.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 156.6,
+   "fy": 181.4,
+   "in_tok": 1660,
+   "out_tok": 156
+  },
+  {
+   "observation": "Gaze at lower left; periphery shows blank dark panel, no services text yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 132.5,
+   "fy": 603.6,
+   "in_tok": 1693,
+   "out_tok": 60
+  },
+  {
+   "observation": "Ten fixations covered the panel; no services heading seen; unexplored areas remain mid-right and centre-left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 313.7,
+   "fy": 304.5,
+   "in_tok": 1729,
+   "out_tok": 71
+  },
+  {
+   "observation": "Ten fixations covered the dark panel; no services heading seen yet; mid-right and centre-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 160.2,
+   "fy": 480.3,
+   "in_tok": 1776,
+   "out_tok": 71
+  },
+  {
+   "observation": "Central area shows only the no-phone message; right-centre and top-right remain unchecked for services text.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 274.1,
+   "fy": 403.9,
+   "in_tok": 1823,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right-centre and top-right checked; no services heading visible; remaining unexplored area is bottom-right.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 590,
+   "belief_present": 30,
+   "fx": 361.6,
+   "fy": 328.8,
+   "in_tok": 1864,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-right area is blank dark panel; no services text visible in periphery yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 450,
+   "belief_present": 25,
+   "fx": 376.4,
+   "fy": 596.5,
+   "in_tok": 1908,
+   "out_tok": 61
+  },
+  {
+   "observation": "Most of the dark panel explored; no services heading seen yet, left-middle unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 282.2,
+   "fy": 456.3,
+   "in_tok": 1945,
+   "out_tok": 240
+  },
+  {
+   "observation": "Gaze at upper-left; periphery shows dark panel, no services heading; left-middle area near here unchecked.",
+   "decision": "fixate",
+   "x": 47,
+   "y": 227,
+   "belief_present": 25,
+   "fx": 47.4,
+   "fy": 227.3,
+   "in_tok": 1984,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at upper-left; periphery shows dark panel, no services heading seen anywhere yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 47.0,
+   "fy": 227.0,
+   "in_tok": 2031,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows blank dark panel; no services heading seen anywhere yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 130,
+   "belief_present": 30,
+   "fx": 62.3,
+   "fy": 289.6,
+   "in_tok": 2074,
+   "out_tok": 314
+  },
+  {
+   "observation": "Upper-left region inside circle is dark blank panel; no services text seen, top area near header unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 130,
+   "belief_present": 30,
+   "fx": 120.1,
+   "fy": 118.0,
+   "in_tok": 2111,
+   "out_tok": 67
+  },
+  {
+   "observation": "Upper-right area inside circle is blank dark panel; no services heading seen anywhere yet.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 307.3,
+   "fy": 151.2,
+   "in_tok": 2154,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top-right header; all dark panel explored, no services text seen; target not found yet.",
+   "decision": "absent",
+   "x": 340,
+   "y": 64,
+   "belief_present": 15,
+   "fx": 340.0,
+   "fy": 64.9,
+   "in_tok": 2195,
+   "out_tok": 63
+  }
+ ]
+}

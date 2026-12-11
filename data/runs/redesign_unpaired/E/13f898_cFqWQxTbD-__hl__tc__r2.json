@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d7085c",
+  "patience": 18,
+  "speed": 0.177,
+  "hasty": 0.091,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   150.0,
+   345.0
+  ],
+  [
+   110.0,
+   262.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:30+00:00",
+ "seconds": 5.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   151.8,
+   341.3
+  ],
+  [
+   117.9,
+   253.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  117,
+  262
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows faint text fragments on left; orange banner at top; nothing clearly legible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 345,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1335,
+   "out_tok": 66
+  },
+  {
+   "observation": "Partial 'ary 2' label sits in the orange banner above; need a closer look.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 262,
+   "belief_present": 60,
+   "fx": 151.8,
+   "fy": 341.3,
+   "in_tok": 1390,
+   "out_tok": 164
+  },
+  {
+   "observation": "Current gaze shows 'Thursday, February 2' clearly inside the red circle on the orange banner.",
+   "decision": "found",
+   "x": 117,
+   "y": 262,
+   "belief_present": 96,
+   "fx": 117.9,
+   "fy": 253.3,
+   "in_tok": 1427,
+   "out_tok": 71
+  }
+ ]
+}

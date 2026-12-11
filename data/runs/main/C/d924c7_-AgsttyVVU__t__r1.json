@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "d924c7_-AgsttyVVU",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:37:10+00:00",
+ "seconds": 22.9,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   560.0,
+   300.0
+  ],
+  [
+   1230.0,
+   40.0
+  ],
+  [
+   1100.0,
+   40.0
+  ],
+  [
+   1340.0,
+   700.0
+  ],
+  [
+   1210.0,
+   690.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1130,
+  788
+ ],
+ "steps": [
+  {
+   "observation": "Blurred poster cards and a header; no readable text near gaze yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2525,
+   "out_tok": 57
+  },
+  {
+   "observation": "Blurred header and poster cards; no readable target text near gaze yet.",
+   "decision": "fixate",
+   "x": 1230,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 560.0,
+   "fy": 300.0,
+   "in_tok": 2571,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at top nav Login/Register; blurred nav items, no Vault label seen yet nearby.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 1230.0,
+   "fy": 40.0,
+   "in_tok": 2605,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blurred nav bar; Trending, Browse Movies visible but no Vault label seen yet.",
+   "decision": "fixate",
+   "x": 1340,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 40.0,
+   "in_tok": 2650,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows the right edge of The Vault poster, text partly visible but blurred; need to confirm.",
+   "decision": "fixate",
+   "x": 1210,
+   "y": 690,
+   "belief_present": 85,
+   "fx": 1340.0,
+   "fy": 700.0,
+   "in_tok": 2693,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on The Vault poster; title text appears sharp in red circle, label below poster blurred.",
+   "decision": "found",
+   "x": 1130,
+   "y": 788,
+   "belief_present": 95,
+   "fx": 1210.0,
+   "fy": 690.0,
+   "in_tok": 2739,
+   "out_tok": 65
+  }
+ ]
+}

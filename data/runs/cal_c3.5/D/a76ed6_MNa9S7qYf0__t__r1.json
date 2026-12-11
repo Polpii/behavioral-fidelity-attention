@@ -1,0 +1,149 @@
+{
+ "agent": "D",
+ "task_id": "a76ed6_MNa9S7qYf0",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:54:04+00:00",
+ "seconds": 30.9,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   600.0,
+   400.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   390.0
+  ],
+  [
+   440.0,
+   390.0
+  ],
+  [
+   200.0,
+   385.0
+  ],
+  [
+   700.0,
+   400.0
+  ],
+  [
+   725.0,
+   458.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  725,
+  458
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows 'caring' text and a photo; no FULL COLOR label here.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2186,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows Protective & Marine heading and blank grey panel; no FULL COLOR here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 600.0,
+   "fy": 400.0,
+   "in_tok": 2238,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows Team panel with Fortune text; no FULL COLOR label here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 390,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 2282,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows Professional & Commercial Coatings; no FULL COLOR label visible here.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 390,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 390.0,
+   "in_tok": 2321,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows Product Finishes heading; no FULL COLOR label visible here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 385,
+   "belief_present": 60,
+   "fx": 440.0,
+   "fy": 390.0,
+   "in_tok": 2362,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on Homeowner Paints heading; no FULL COLOR label visible; remaining unchecked areas are the lower-right and blank regions.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 385.0,
+   "in_tok": 2399,
+   "out_tok": 83
+  },
+  {
+   "observation": "Partial 'caring in FULL COL' banner text sits right of center; label may be there.",
+   "decision": "fixate",
+   "x": 725,
+   "y": 458,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 400.0,
+   "in_tok": 2458,
+   "out_tok": 164
+  },
+  {
+   "observation": "Current gaze shows 'caring in FULL COLOR' banner; the FULL COLOR text is sharp here at center.",
+   "decision": "found",
+   "x": 725,
+   "y": 458,
+   "belief_present": 90,
+   "fx": 725.0,
+   "fy": 458.0,
+   "in_tok": 2496,
+   "out_tok": 77
+  }
+ ]
+}

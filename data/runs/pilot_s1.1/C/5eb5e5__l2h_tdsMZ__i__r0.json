@@ -1,0 +1,172 @@
+{
+ "agent": "C",
+ "task_id": "5eb5e5__l2h_tdsMZ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "recorded_at": "2026-12-10T11:21:07+00:00",
+ "seconds": 104.4,
+ "W": 1305,
+ "H": 666,
+ "fixations": [
+  [
+   652.5,
+   333.0
+  ],
+  [
+   400.0,
+   250.0
+  ],
+  [
+   652.0,
+   453.0
+  ],
+  [
+   1100.0,
+   570.0
+  ],
+  [
+   700.0,
+   570.0
+  ],
+  [
+   200.0,
+   30.0
+  ],
+  [
+   400.0,
+   120.0
+  ],
+  [
+   180.0,
+   115.0
+  ],
+  [
+   400.0,
+   118.0
+  ],
+  [
+   60.0,
+   115.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  115
+ ],
+ "steps": [
+  {
+   "observation": "Current gaze on pink band; green panels with smile text visible, target is a pink gradient strip with text, none sharp yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 652.5,
+   "fy": 333.0,
+   "in_tok": 2033,
+   "out_tok": 74
+  },
+  {
+   "observation": "Target is a pink gradient strip with text; candidates are pink bands, need to check the lower green panel text",
+   "decision": "fixate",
+   "x": 652,
+   "y": 453,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 250.0,
+   "in_tok": 2096,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on lower green panel with smile text; no target match sharp yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 570,
+   "belief_present": 40,
+   "fx": 652.0,
+   "fy": 453.0,
+   "in_tok": 2139,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze on green bottom bar area; no match seen; pink gradient strips are peripheral candidates.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 570,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 570.0,
+   "in_tok": 2175,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on green bar; target strip with Smile text not yet matched; check top-left pink region.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 30,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 570.0,
+   "in_tok": 2220,
+   "out_tok": 66
+  },
+  {
+   "observation": "Target is a thin gradient strip with small text; top-left pink region still unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 30.0,
+   "in_tok": 2262,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze on top input bar with faint Smile text; target strip resembles it but unclear.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 115,
+   "belief_present": 55,
+   "fx": 400.0,
+   "fy": 120.0,
+   "in_tok": 2299,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top input bar shows faint Smile text on pink gradient; target strip resembles it but unclear, need sharper check.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 118,
+   "belief_present": 55,
+   "fx": 180.0,
+   "fy": 115.0,
+   "in_tok": 2339,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top input bar at gaze shows faint Smile text on pink gradient, resembling target; still unclear.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 115,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 118.0,
+   "in_tok": 2387,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows input bar with Smile text on pink gradient; target looks like it matches here, check left edge.",
+   "decision": "found",
+   "x": 60,
+   "y": 115,
+   "belief_present": 80,
+   "fx": 60.0,
+   "fy": 115.0,
+   "in_tok": 2431,
+   "out_tok": 68
+  }
+ ]
+}

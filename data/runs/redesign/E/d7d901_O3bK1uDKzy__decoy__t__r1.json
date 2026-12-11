@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "faa402",
+  "patience": 20,
+  "speed": -0.051,
+  "hasty": 0.37,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   640.0,
+   420.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   640.0,
+   520.0
+  ],
+  [
+   620.0,
+   527.0
+  ],
+  [
+   700.0,
+   527.0
+  ],
+  [
+   880.0,
+   300.0
+  ],
+  [
+   830.0,
+   280.0
+  ],
+  [
+   833.0,
+   283.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:26:09+00:00",
+ "seconds": 24.1,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   640.2,
+   429.4
+  ],
+  [
+   283.8,
+   464.8
+  ],
+  [
+   602.7,
+   606.6
+  ],
+  [
+   619.7,
+   530.6
+  ],
+  [
+   707.7,
+   523.8
+  ],
+  [
+   850.2,
+   314.4
+  ],
+  [
+   833.7,
+   283.7
+  ],
+  [
+   832.9,
+   283.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  832,
+  283
+ ],
+ "steps": [
+  {
+   "observation": "Center shows fragments of menu text; 'Popular' and 'Understand' links nearby, target not yet read.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2285,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows 'Popular energy tos' links; target not readable yet, need other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 640.2,
+   "fy": 429.4,
+   "in_tok": 2344,
+   "out_tok": 63
+  },
+  {
+   "observation": "Left panel shows Sign in to My Account text; target not readable yet, check lower-right links.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 283.8,
+   "fy": 464.8,
+   "in_tok": 2383,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows orange links in right panel; 'Our commitment' and 'Together' near center, target not readable yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 527,
+   "belief_present": 60,
+   "fx": 602.7,
+   "fy": 606.6,
+   "in_tok": 2423,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows orange links 'Leap easy ways to...' in right panel; target not yet legible.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 527,
+   "belief_present": 55,
+   "fx": 619.7,
+   "fy": 530.6,
+   "in_tok": 2470,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right panel orange links visible; 'Energy solutions' not yet legible, check upper-right area.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 707.7,
+   "fy": 523.8,
+   "in_tok": 2514,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on orange banner reading 'My Business' under 'Energy solutions for'; the text is partly visible, likely the target.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 280,
+   "belief_present": 70,
+   "fx": 850.2,
+   "fy": 314.4,
+   "in_tok": 2556,
+   "out_tok": 82
+  },
+  {
+   "observation": "Orange banner reads 'Energy Solutions for My Business' under gaze; looks like target, confirming.",
+   "decision": "fixate",
+   "x": 833,
+   "y": 283,
+   "belief_present": 80,
+   "fx": 833.7,
+   "fy": 283.7,
+   "in_tok": 2609,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange banner under gaze reads Energy Solutions for My Business, matching target closely.",
+   "decision": "found",
+   "x": 832,
+   "y": 283,
+   "belief_present": 92,
+   "fx": 832.9,
+   "fy": 283.1,
+   "in_tok": 2654,
+   "out_tok": 61
+  }
+ ]
+}

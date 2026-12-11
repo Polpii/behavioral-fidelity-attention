@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "de271c_7X-d99jX1u__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   270.0,
+   630.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:52+00:00",
+ "seconds": 3.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   269.7,
+   635.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  276,
+  634
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view shows orange blobs top and green patch bottom right; target green button may be there.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 630,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1337,
+   "out_tok": 67
+  },
+  {
+   "observation": "Green play button sits at bottom right, inside the red circle now; matches target.",
+   "decision": "found",
+   "x": 276,
+   "y": 634,
+   "belief_present": 95,
+   "fx": 269.7,
+   "fy": 635.7,
+   "in_tok": 1393,
+   "out_tok": 61
+  }
+ ]
+}

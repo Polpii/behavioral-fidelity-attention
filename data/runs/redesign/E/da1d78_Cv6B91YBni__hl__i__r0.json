@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "da1d78_Cv6B91YBni__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   330.0,
+   520.0
+  ],
+  [
+   330.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:39+00:00",
+ "seconds": 6.1,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   297.9,
+   513.1
+  ],
+  [
+   332.6,
+   493.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  332,
+  493
+ ],
+ "steps": [
+  {
+   "observation": "Central cartoon character visible; no grey Continue button seen in periphery yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1508,
+   "out_tok": 60
+  },
+  {
+   "observation": "Grey Continue button visible near gaze, overlapped by orange scribble; needs closer check.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 492,
+   "belief_present": 70,
+   "fx": 297.9,
+   "fy": 513.1,
+   "in_tok": 1557,
+   "out_tok": 226
+  },
+  {
+   "observation": "Grey Continue button sits under my gaze, matching the target label and shape.",
+   "decision": "found",
+   "x": 332,
+   "y": 493,
+   "belief_present": 85,
+   "fx": 332.6,
+   "fy": 493.3,
+   "in_tok": 1598,
+   "out_tok": 269
+  }
+ ]
+}

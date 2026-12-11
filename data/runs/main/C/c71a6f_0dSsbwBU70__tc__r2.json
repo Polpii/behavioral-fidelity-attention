@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "c71a6f_0dSsbwBU70",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:50:59+00:00",
+ "seconds": 17.9,
+ "W": 1186,
+ "H": 666,
+ "fixations": [
+  [
+   593.0,
+   333.0
+  ],
+  [
+   300.0,
+   80.0
+  ],
+  [
+   1100.0,
+   30.0
+  ],
+  [
+   1000.0,
+   20.0
+  ],
+  [
+   560.0,
+   20.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  560,
+  20
+ ],
+ "steps": [
+  {
+   "observation": "Blurred video scene with Watch Live label; no clear Search button visible in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 80,
+   "belief_present": 40,
+   "fx": 593.0,
+   "fy": 333.0,
+   "in_tok": 1845,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-left shows a small blurred card; left sidebar and top bar unclear, search likely elsewhere",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 30,
+   "belief_present": 50,
+   "fx": 300.0,
+   "fy": 80.0,
+   "in_tok": 1896,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-right icons visible, sharp at gaze; no Search label here. Search may be in top bar center or left.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 20,
+   "belief_present": 60,
+   "fx": 1100.0,
+   "fy": 30.0,
+   "in_tok": 1941,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top bar center and left sidebar remain unchecked; blurred periphery shows no clear search field yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 20,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 20.0,
+   "in_tok": 1987,
+   "out_tok": 68
+  },
+  {
+   "observation": "Search field at top center is now sharp under gaze; label reads Search with plus icon.",
+   "decision": "found",
+   "x": 560,
+   "y": 20,
+   "belief_present": 95,
+   "fx": 560.0,
+   "fy": 20.0,
+   "in_tok": 2031,
+   "out_tok": 59
+  }
+ ]
+}

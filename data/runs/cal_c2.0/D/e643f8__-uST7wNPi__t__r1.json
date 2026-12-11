@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "e643f8__-uST7wNPi",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:53:09+00:00",
+ "seconds": 18.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   720.0,
+   600.0
+  ],
+  [
+   720.0,
+   690.0
+  ],
+  [
+   700.0,
+   800.0
+  ],
+  [
+   738.0,
+   884.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  738,
+  882
+ ],
+ "steps": [
+  {
+   "observation": "Center shows QUALITY heading and sample dozen text; no 'more' visible yet, need to check nearby buttons.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2543,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on free shipping and find out area; no 'more' text readable yet, check lower banner.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 600.0,
+   "in_tok": 2605,
+   "out_tok": 65
+  },
+  {
+   "observation": "Brand list visible with DG Eyewear and Xloop; lower items blurred, need check below",
+   "decision": "fixate",
+   "x": 700,
+   "y": 800,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 690.0,
+   "in_tok": 2646,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red faint text 'more' visible near bottom center under Pegasus Eyewear, partially readable.",
+   "decision": "fixate",
+   "x": 738,
+   "y": 884,
+   "belief_present": 80,
+   "fx": 700.0,
+   "fy": 800.0,
+   "in_tok": 2686,
+   "out_tok": 67
+  },
+  {
+   "observation": "Red circled text reads 'more' under Pegasus Eyewear, gaze already near it.",
+   "decision": "found",
+   "x": 738,
+   "y": 882,
+   "belief_present": 95,
+   "fx": 738.0,
+   "fy": 884.0,
+   "in_tok": 2729,
+   "out_tok": 62
+  }
+ ]
+}

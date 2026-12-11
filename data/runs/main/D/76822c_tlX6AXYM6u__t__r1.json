@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "76822c_tlX6AXYM6u",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:24:52+00:00",
+ "seconds": 7.2,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   330.0,
+   260.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   270.0,
+   324.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  262,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows horizontal stripes and blobs; no readable text near gaze center.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1502,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows 'intervals per day' with value near gaze; target '25 minutes' not yet seen; check the row below.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 260.0,
+   "in_tok": 1556,
+   "out_tok": 73
+  },
+  {
+   "observation": "Row below shows 'minutes' label; value '25' likely left of it, check row near y=324.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 324,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 300.0,
+   "in_tok": 1605,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on '25 minutes' field; text reads 'Work Interval 25 minutes' clearly in red circle.",
+   "decision": "found",
+   "x": 262,
+   "y": 324,
+   "belief_present": 97,
+   "fx": 270.0,
+   "fy": 324.0,
+   "in_tok": 1645,
+   "out_tok": 76
+  }
+ ]
+}

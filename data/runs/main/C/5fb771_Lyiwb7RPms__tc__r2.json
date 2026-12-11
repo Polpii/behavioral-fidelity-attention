@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "5fb771_Lyiwb7RPms",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:01+00:00",
+ "seconds": 23.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   700.0,
+   208.0
+  ],
+  [
+   480.0,
+   208.0
+  ],
+  [
+   300.0,
+   208.0
+  ],
+  [
+   228.0,
+   208.0
+  ],
+  [
+   227.0,
+   208.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  227,
+  208
+ ],
+ "steps": [
+  {
+   "observation": "Center shows Capito article; red nav bar below header may contain sports link.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 208,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2429,
+   "out_tok": 57
+  },
+  {
+   "observation": "Nav bar shows ENTERTAINMENT and CLASSIFIEDS; sports label not yet seen, nav items to the left are blurred.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 208,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 208.0,
+   "in_tok": 2475,
+   "out_tok": 88
+  },
+  {
+   "observation": "Nav bar left side blurred; FEATURES and CALENDAR sharp but not sports. Check left nav items.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 208,
+   "belief_present": 55,
+   "fx": 480.0,
+   "fy": 208.0,
+   "in_tok": 2534,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows OBITS in red nav; SPORTS label at left is visible but unverified sharp.",
+   "decision": "fixate",
+   "x": 228,
+   "y": 208,
+   "belief_present": 70,
+   "fx": 300.0,
+   "fy": 208.0,
+   "in_tok": 2582,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows SPORTS label in red nav bar, appears sharp enough to confirm.",
+   "decision": "fixate",
+   "x": 227,
+   "y": 208,
+   "belief_present": 85,
+   "fx": 228.0,
+   "fy": 208.0,
+   "in_tok": 2627,
+   "out_tok": 66
+  },
+  {
+   "observation": "SPORTS label in red nav bar appears sharp at current gaze point.",
+   "decision": "found",
+   "x": 227,
+   "y": 208,
+   "belief_present": 95,
+   "fx": 227.0,
+   "fy": 208.0,
+   "in_tok": 2669,
+   "out_tok": 56
+  }
+ ]
+}

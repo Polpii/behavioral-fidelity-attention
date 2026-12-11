@@ -1,0 +1,100 @@
+{
+ "agent": "B",
+ "task_id": "2cb6b4_JagSyhR1-T",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "cal_s4",
+ "periphery_slope": 4.0,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:24:18+00:00",
+ "seconds": 43.7,
+ "W": 1069,
+ "H": 666,
+ "fixations": [
+  [
+   534.5,
+   333.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   700.0,
+   180.0
+  ],
+  [
+   560.0,
+   90.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  525,
+  90
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows Add clause and a plus-symbol area; no Close button visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 534.5,
+   "fy": 333.0,
+   "in_tok": 1701,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred panel with a plus icon at gaze; no close X visible yet nearby.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 700.0,
+   "fy": 120.0,
+   "in_tok": 1701,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred dialog with participation text; no close X visible near gaze yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 300.0,
+   "in_tok": 1701,
+   "out_tok": 58
+  },
+  {
+   "observation": "Blurred panel with trash icon and red plus; no Close button visible nearby.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 180.0,
+   "in_tok": 1701,
+   "out_tok": 60
+  },
+  {
+   "observation": "Close button with X icon visible near gaze point, top center of modal.",
+   "decision": "found",
+   "x": 525,
+   "y": 90,
+   "belief_present": 95,
+   "fx": 560.0,
+   "fy": 90.0,
+   "in_tok": 1701,
+   "out_tok": 53
+  }
+ ]
+}

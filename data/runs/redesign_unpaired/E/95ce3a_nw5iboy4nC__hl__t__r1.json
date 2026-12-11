@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "95ce3a_nw5iboy4nC__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a03819",
+  "patience": 18,
+  "speed": -0.287,
+  "hasty": 0.343,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   620.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1085.0,
+   592.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   1060.0,
+   800.0
+  ],
+  [
+   1290.0,
+   800.0
+  ],
+  [
+   1280.0,
+   860.0
+  ],
+  [
+   1000.0,
+   860.0
+  ],
+  [
+   1100.0,
+   800.0
+  ],
+  [
+   1092.0,
+   700.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   300.0,
+   820.0
+  ],
+  [
+   120.0,
+   820.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   1000.0,
+   880.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:55:07+00:00",
+ "seconds": 46.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   420.7,
+   657.0
+  ],
+  [
+   1111.8,
+   512.4
+  ],
+  [
+   1101.6,
+   590.5
+  ],
+  [
+   642.2,
+   764.8
+  ],
+  [
+   986.8,
+   782.9
+  ],
+  [
+   1327.2,
+   759.5
+  ],
+  [
+   1289.4,
+   878.0
+  ],
+  [
+   997.0,
+   892.8
+  ],
+  [
+   1092.1,
+   830.2
+  ],
+  [
+   1098.7,
+   713.1
+  ],
+  [
+   702.8,
+   899.0
+  ],
+  [
+   282.2,
+   807.3
+  ],
+  [
+   145.3,
+   816.8
+  ],
+  [
+   309.0,
+   682.5
+  ],
+  [
+   669.7,
+   735.4
+  ],
+  [
+   677.3,
+   864.4
+  ],
+  [
+   1000.8,
+   879.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1000,
+  879
+ ],
+ "steps": [
+  {
+   "observation": "Dark band with orange blurred shapes; no readable text in periphery yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2647,
+   "out_tok": 59
+  },
+  {
+   "observation": "Sharp text 'Hear what's' near gaze; no 'learn more' visible; blurred text above.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 420.7,
+   "fy": 657.0,
+   "in_tok": 2695,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze sits near an orange button reading 'add your own'; no 'learn more' readable yet.",
+   "decision": "fixate",
+   "x": 1085,
+   "y": 592,
+   "belief_present": 40,
+   "fx": 1111.8,
+   "fy": 512.4,
+   "in_tok": 2740,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows 'Upload your own' button; no 'learn more' seen yet. Check other areas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 1101.6,
+   "fy": 590.5,
+   "in_tok": 2784,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on album thumbnail; no readable 'learn more' nearby; check lower-right cards.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 642.2,
+   "fy": 764.8,
+   "in_tok": 2827,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Lil Tjay album card; no readable 'learn more' here; check lower area.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 986.8,
+   "fy": 782.9,
+   "in_tok": 2870,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on right card art; no readable 'learn more' here; check lower area below cards.",
+   "decision": "fixate",
+   "x": 1280,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 1327.2,
+   "fy": 759.5,
+   "in_tok": 2912,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on right card art; no readable learn more here; lower area still unchecked",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 1289.4,
+   "fy": 878.0,
+   "in_tok": 2952,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze at lower card area; no readable 'learn more' yet; lower region below cards unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 997.0,
+   "fy": 892.8,
+   "in_tok": 2987,
+   "out_tok": 73
+  },
+  {
+   "observation": "Lower card area still unchecked; no learn more readable yet; gaze near bottom edge.",
+   "decision": "fixate",
+   "x": 1092,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1092.1,
+   "fy": 830.2,
+   "in_tok": 3031,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on lower card area; no readable learn more; lower edge of page unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 55,
+   "fx": 1098.7,
+   "fy": 713.1,
+   "in_tok": 3072,
+   "out_tok": 62
+  },
+  {
+   "observation": "Cards at bottom edge still unclear; gaze near bottom, no learn more readable yet; check lower-left region.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 702.8,
+   "fy": 899.0,
+   "in_tok": 3110,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-left card area near gaze unchecked; blurred shapes, no readable learn more yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 282.2,
+   "fy": 807.3,
+   "in_tok": 3158,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower-left card area checked; no readable learn more. Lower page below cards unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 145.3,
+   "fy": 816.8,
+   "in_tok": 3200,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at left edge near blurred text; no learn more readable; lower page below cards unexplored",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 309.0,
+   "fy": 682.5,
+   "in_tok": 3239,
+   "out_tok": 65
+  },
+  {
+   "observation": "Cards extend below the viewport; lower page region still unexplored, no learn more seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 669.7,
+   "fy": 735.4,
+   "in_tok": 3280,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at card bottom edge; lower page below cards still unexplored, no learn more seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 677.3,
+   "fy": 864.4,
+   "in_tok": 3320,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower page below cards still unexplored; no learn more seen after 17 fixations.",
+   "decision": "absent",
+   "x": 1000,
+   "y": 879,
+   "belief_present": 15,
+   "fx": 1000.8,
+   "fy": 879.0,
+   "in_tok": 3362,
+   "out_tok": 61
+  }
+ ]
+}

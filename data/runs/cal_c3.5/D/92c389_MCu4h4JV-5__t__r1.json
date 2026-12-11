@@ -1,0 +1,224 @@
+{
+ "agent": "D",
+ "task_id": "92c389_MCu4h4JV-5",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:54:36+00:00",
+ "seconds": 38.7,
+ "W": 1187,
+ "H": 667,
+ "fixations": [
+  [
+   593.5,
+   333.5
+  ],
+  [
+   300.0,
+   280.0
+  ],
+  [
+   700.0,
+   590.0
+  ],
+  [
+   250.0,
+   420.0
+  ],
+  [
+   120.0,
+   600.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   820.0,
+   560.0
+  ],
+  [
+   960.0,
+   330.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   230.0
+  ],
+  [
+   1040.0,
+   160.0
+  ],
+  [
+   1040.0,
+   125.0
+  ],
+  [
+   960.0,
+   45.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1000,
+  45
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a card with text near center, no readable Keyboard label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.5,
+   "in_tok": 1863,
+   "out_tok": 61
+  },
+  {
+   "observation": "Blurred cards; top-left card title readable area near gaze, no Keyboard label seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 590,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 280.0,
+   "in_tok": 1913,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows a card with icons; no Keyboard label readable here; left-bottom area unexplored.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 590.0,
+   "in_tok": 1955,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on bottom-left building image; no Keyboard label readable here; left-bottom text area unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 250.0,
+   "fy": 420.0,
+   "in_tok": 2000,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left card text is blurred; TechCrunch source line visible, no Keyboard label readable yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 120.0,
+   "fy": 600.0,
+   "in_tok": 2046,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left card text sharp near gaze; no Keyboard label; unexplored areas remain at right and top.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 560.0,
+   "in_tok": 2092,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right edge card partially visible; unexplored right side and top-right region remain unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 820.0,
+   "fy": 560.0,
+   "in_tok": 2139,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows a side panel with keyboard shortcut list; Keyboard label not yet readable here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 960.0,
+   "fy": 330.0,
+   "in_tok": 2177,
+   "out_tok": 70
+  },
+  {
+   "observation": "Side panel shows shortcut list; Keyboard label not visible yet; upper panel items unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 300.0,
+   "in_tok": 2223,
+   "out_tok": 72
+  },
+  {
+   "observation": "Side panel shortcut list visible; upper panel items near top unread, Keyboard not seen yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 160,
+   "belief_present": 50,
+   "fx": 1000.0,
+   "fy": 230.0,
+   "in_tok": 2266,
+   "out_tok": 68
+  },
+  {
+   "observation": "Side panel top items blurred; upper panel header area near 'View' still unread, Keyboard not seen.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 125,
+   "belief_present": 60,
+   "fx": 1040.0,
+   "fy": 160.0,
+   "in_tok": 2310,
+   "out_tok": 69
+  },
+  {
+   "observation": "Side panel header near 'View' blurred; top-right title area 'Board' partly visible, Keyboard unread.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 45,
+   "belief_present": 55,
+   "fx": 1040.0,
+   "fy": 125.0,
+   "in_tok": 2355,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at panel header shows 'Keyboard' title in red circle, clearly readable.",
+   "decision": "found",
+   "x": 1000,
+   "y": 45,
+   "belief_present": 97,
+   "fx": 960.0,
+   "fy": 45.0,
+   "in_tok": 2402,
+   "out_tok": 68
+  }
+ ]
+}

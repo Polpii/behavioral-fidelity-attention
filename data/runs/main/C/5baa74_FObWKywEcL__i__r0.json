@@ -1,0 +1,115 @@
+{
+ "agent": "C",
+ "task_id": "5baa74_FObWKywEcL",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:38+00:00",
+ "seconds": 34.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1240.0,
+   42.0
+  ],
+  [
+   240.0,
+   300.0
+  ],
+  [
+   1100.0,
+   115.0
+  ],
+  [
+   1100.0,
+   560.0
+  ],
+  [
+   1168.0,
+   465.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1168,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with article text and sidebar; no clear search button visible yet",
+   "decision": "fixate",
+   "x": 1240,
+   "y": 42,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2549,
+   "out_tok": 63
+  },
+  {
+   "observation": "Red Apply Now button at top right; target is a grey Search button, not seen yet",
+   "decision": "fixate",
+   "x": 240,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 1240.0,
+   "fy": 42.0,
+   "in_tok": 2596,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred page; no grey Search button visible near current gaze; check top-right header area or sidebar.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 115,
+   "belief_present": 60,
+   "fx": 240.0,
+   "fy": 300.0,
+   "in_tok": 2632,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Portal nav item; grey Search button not visible in periphery yet",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 1100.0,
+   "fy": 115.0,
+   "in_tok": 2675,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sidebar shows a grey Search button in periphery near (1168,465); not yet inspected sharply.",
+   "decision": "fixate",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 70,
+   "fx": 1100.0,
+   "fy": 560.0,
+   "in_tok": 2712,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze now sits on the grey Search button in sidebar, appears to match target.",
+   "decision": "found",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 92,
+   "fx": 1168.0,
+   "fy": 465.0,
+   "in_tok": 2757,
+   "out_tok": 59
+  }
+ ]
+}

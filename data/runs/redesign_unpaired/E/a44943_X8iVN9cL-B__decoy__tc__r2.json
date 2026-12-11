@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de1b9f",
+  "patience": 37,
+  "speed": 0.484,
+  "hasty": 0.492,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1110.0,
+   260.0
+  ],
+  [
+   1275.0,
+   265.0
+  ],
+  [
+   1000.0,
+   380.0
+  ],
+  [
+   1090.0,
+   180.0
+  ],
+  [
+   1070.0,
+   150.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:06:50+00:00",
+ "seconds": 22.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1020.5,
+   297.6
+  ],
+  [
+   1006.0,
+   331.5
+  ],
+  [
+   1135.6,
+   238.0
+  ],
+  [
+   1277.5,
+   251.0
+  ],
+  [
+   1003.5,
+   348.1
+  ],
+  [
+   1097.2,
+   186.8
+  ],
+  [
+   1065.9,
+   142.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1065,
+  142
+ ],
+ "steps": [
+  {
+   "observation": "Sharp area shows a person sitting with legs, no readable text; periphery blurred multicolour.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2670,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows a poster with 'AMAZON' and 'PRIME' text, but Good Omens not legible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 1020.5,
+   "fy": 297.6,
+   "in_tok": 2726,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows Amazon Prime posters; Good Omens not yet legible, nearby tiles unread.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 1006.0,
+   "fy": 331.5,
+   "in_tok": 2778,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Prime Original 'The Grand Tour' tile; Good Omens not legible yet, nearby tile to right unread.",
+   "decision": "fixate",
+   "x": 1275,
+   "y": 265,
+   "belief_present": 60,
+   "fx": 1135.6,
+   "fy": 238.0,
+   "in_tok": 2826,
+   "out_tok": 79
+  },
+  {
+   "observation": "Jack Ryan tile sharp now; reads Prime Original, not Good Omens. Other tiles unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 1277.5,
+   "fy": 251.0,
+   "in_tok": 2881,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows Sneaky Pete tile with ORIGINAL label; Good Omens not legible yet, American Gods nearby.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 1003.5,
+   "fy": 348.1,
+   "in_tok": 2929,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze on text 'Omens' above Grand Tour tile; reads Good Omens partly, likely target top tile.",
+   "decision": "fixate",
+   "x": 1070,
+   "y": 150,
+   "belief_present": 70,
+   "fx": 1097.2,
+   "fy": 186.8,
+   "in_tok": 2986,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze sits on Good Omens header text; 'AMAZON ORIGINAL' label and 'Omens' visible, matches target.",
+   "decision": "found",
+   "x": 1065,
+   "y": 142,
+   "belief_present": 92,
+   "fx": 1065.9,
+   "fy": 142.7,
+   "in_tok": 3037,
+   "out_tok": 79
+  }
+ ]
+}

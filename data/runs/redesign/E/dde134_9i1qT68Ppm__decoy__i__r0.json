@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "104fea",
+  "patience": 12,
+  "speed": -0.212,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1200.0,
+   260.0
+  ],
+  [
+   300.0,
+   260.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   1200.0,
+   580.0
+  ],
+  [
+   1150.0,
+   630.0
+  ],
+  [
+   1131.0,
+   640.0
+  ],
+  [
+   1170.0,
+   600.0
+  ],
+  [
+   1150.0,
+   470.0
+  ],
+  [
+   1200.0,
+   540.0
+  ],
+  [
+   1200.0,
+   520.0
+  ],
+  [
+   1215.0,
+   525.0
+  ],
+  [
+   1236.0,
+   545.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:17:22+00:00",
+ "seconds": 40.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1252.9,
+   259.4
+  ],
+  [
+   243.0,
+   440.7
+  ],
+  [
+   453.8,
+   593.1
+  ],
+  [
+   1131.1,
+   667.7
+  ],
+  [
+   1151.4,
+   635.0
+  ],
+  [
+   1135.3,
+   641.9
+  ],
+  [
+   1170.2,
+   590.1
+  ],
+  [
+   1142.0,
+   483.2
+  ],
+  [
+   1194.1,
+   541.3
+  ],
+  [
+   1202.6,
+   517.8
+  ],
+  [
+   1214.4,
+   525.3
+  ],
+  [
+   1235.9,
+   548.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1214,
+  525
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; blurred colorful blobs in upper and lower bands, a brown photo below center.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2679,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current fixation shows 'WELLNESS' card top right; target is Coronavirus 2021 banner, not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 1252.9,
+   "fy": 259.4,
+   "in_tok": 2736,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current fixation shows 'R'S PICK' label; no coronavirus banner here. Lower row cards blurred.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 243.0,
+   "fy": 440.7,
+   "in_tok": 2787,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current fixation shows a meditation photo card with a red circle; no coronavirus banner visible here.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 453.8,
+   "fy": 593.1,
+   "in_tok": 2835,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current fixation shows a Coronavirus Updates card with orange highlight; text partially readable, likely target banner nearby.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 630,
+   "belief_present": 70,
+   "fx": 1131.1,
+   "fy": 667.7,
+   "in_tok": 2878,
+   "out_tok": 75
+  },
+  {
+   "observation": "Coronavirus Updates card under gaze shows text, but banner text not clearly confirmed as 2021 banner.",
+   "decision": "fixate",
+   "x": 1131,
+   "y": 640,
+   "belief_present": 70,
+   "fx": 1151.4,
+   "fy": 635.0,
+   "in_tok": 2929,
+   "out_tok": 73
+  },
+  {
+   "observation": "Coronavirus Updates card under gaze; banner text unclear, the target banner may be the card image.",
+   "decision": "fixate",
+   "x": 1170,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 1135.3,
+   "fy": 641.9,
+   "in_tok": 2978,
+   "out_tok": 67
+  },
+  {
+   "observation": "Coronavirus Updates card under gaze shows figure and text; target banner text not confirmed yet",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 1170.2,
+   "fy": 590.1,
+   "in_tok": 3021,
+   "out_tok": 67
+  },
+  {
+   "observation": "Coronavirus Updates card is under gaze; banner text still unclear, card image may hold target.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 540,
+   "belief_present": 70,
+   "fx": 1142.0,
+   "fy": 483.2,
+   "in_tok": 3064,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on Coronavirus Updates card; banner text on card image still not clearly read.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 520,
+   "belief_present": 70,
+   "fx": 1194.1,
+   "fy": 541.3,
+   "in_tok": 3106,
+   "out_tok": 65
+  },
+  {
+   "observation": "Coronavirus Updates card image shows figure and banner, text still unclear; banner on card likely target.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 525,
+   "belief_present": 70,
+   "fx": 1202.6,
+   "fy": 517.8,
+   "in_tok": 3147,
+   "out_tok": 68
+  },
+  {
+   "observation": "Coronavirus Updates card image shows banner with text, still not clearly legible; need closer look",
+   "decision": "fixate",
+   "x": 1236,
+   "y": 545,
+   "belief_present": 70,
+   "fx": 1214.4,
+   "fy": 525.3,
+   "in_tok": 3191,
+   "out_tok": 65
+  },
+  {
+   "observation": "Coronavirus Updates card image shows a banner resembling target; text still unclear at this gaze.",
+   "decision": "found",
+   "x": 1214,
+   "y": 525,
+   "belief_present": 85,
+   "fx": 1235.9,
+   "fy": 548.1,
+   "in_tok": 3232,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,580 @@
+{
+ "agent": "C",
+ "task_id": "f63992_AnUjJ8mGKz",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:46:28+00:00",
+ "seconds": 75.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   100.0,
+   200.0
+  ],
+  [
+   60.0,
+   45.0
+  ],
+  [
+   60.0,
+   45.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   200.0,
+   690.0
+  ],
+  [
+   80.0,
+   650.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   360.0,
+   60.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   130.0,
+   230.0
+  ],
+  [
+   60.0,
+   500.0
+  ],
+  [
+   30.0,
+   600.0
+  ],
+  [
+   150.0,
+   640.0
+  ],
+  [
+   150.0,
+   560.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   150.0,
+   640.0
+  ],
+  [
+   60.0,
+   500.0
+  ],
+  [
+   60.0,
+   500.0
+  ],
+  [
+   60.0,
+   640.0
+  ],
+  [
+   30.0,
+   690.0
+  ],
+  [
+   110.0,
+   600.0
+  ],
+  [
+   120.0,
+   520.0
+  ],
+  [
+   150.0,
+   560.0
+  ],
+  [
+   60.0,
+   500.0
+  ],
+  [
+   60.0,
+   500.0
+  ],
+  [
+   40.0,
+   620.0
+  ],
+  [
+   40.0,
+   650.0
+  ],
+  [
+   150.0,
+   620.0
+  ],
+  [
+   60.0,
+   640.0
+  ],
+  [
+   90.0,
+   660.0
+  ],
+  [
+   110.0,
+   600.0
+  ],
+  [
+   130.0,
+   540.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   120.0,
+   520.0
+  ],
+  [
+   60.0,
+   690.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  60,
+  690
+ ],
+ "steps": [
+  {
+   "observation": "Blurred portrait and pink text panel; no clear alabama label visible in periphery.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1212,
+   "out_tok": 62
+  },
+  {
+   "observation": "Face and pink text panel visible; small text top-left corner unreadable; no alabama label seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 45,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 200.0,
+   "in_tok": 1263,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-left red circle shows small text, likely needs checking; gaze already near it.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 45,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 45.0,
+   "in_tok": 1306,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top-left small text reads a name and tagline, not alabama; no alabama seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 60.0,
+   "fy": 45.0,
+   "in_tok": 1342,
+   "out_tok": 63
+  },
+  {
+   "observation": "Pink panel with script text; no alabama label visible; unexplored lower areas remain",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 1381,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on lower pink panel; Avon logo and tagline visible, no alabama label in sharp view",
+   "decision": "fixate",
+   "x": 200,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 620.0,
+   "in_tok": 1418,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows lower-left dark area with small text, not alabama; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 690.0,
+   "in_tok": 1462,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows small text in lower-left QR area, not alabama; upper-right and middle areas unexplored closely.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 80.0,
+   "fy": 650.0,
+   "in_tok": 1504,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on script headline; no alabama label here. Upper-right and lower-middle areas unexplored.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1553,
+   "out_tok": 68
+  },
+  {
+   "observation": "Upper-right area near red circle is blank pink; target label not seen in any sharp region yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 360.0,
+   "fy": 60.0,
+   "in_tok": 1597,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at upper-right headline area; no alabama label seen; left face region and lower areas partly checked.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 120.0,
+   "in_tok": 1637,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on face center; no alabama label visible; small text regions mostly checked, left-lower dark area unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 130.0,
+   "fy": 230.0,
+   "in_tok": 1681,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-left dark clothing area visible in periphery; small text unchecked there, no alabama seen yet.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 500.0,
+   "in_tok": 1729,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower-left dark clothing area with small text unchecked; no alabama seen after many fixations",
+   "decision": "fixate",
+   "x": 150,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 600.0,
+   "in_tok": 1774,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many regions checked; lower-left dark clothing text and middle-left areas remain unverified; no alabama seen.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 640.0,
+   "in_tok": 1814,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; no alabama label seen; middle-left and lower-left text remain unverified",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 560.0,
+   "in_tok": 1861,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many regions checked; no alabama label seen; remaining unverified text near lower-left and middle-left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 1901,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many regions checked; lower-left clothing text and middle-left areas still unverified; no alabama seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 640.0,
+   "in_tok": 1944,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; no alabama label seen; lower-left text near dark clothing still unverified.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 500.0,
+   "in_tok": 1988,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many regions checked; lower-left clothing text and middle-left areas still unverified; no alabama label seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 500.0,
+   "in_tok": 2029,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many regions checked; lower-left QR and clothing text still blurry; middle-left unverified",
+   "decision": "fixate",
+   "x": 30,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 640.0,
+   "in_tok": 2074,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-left QR and clothing text still blurry; middle-left area unverified, few regions remain.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 30.0,
+   "fy": 690.0,
+   "in_tok": 2114,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; lower-left clothing text and middle-left still blurry; no alabama label seen.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 110.0,
+   "fy": 600.0,
+   "in_tok": 2156,
+   "out_tok": 67
+  },
+  {
+   "observation": "Many regions checked; middle-left and lower-left text still blurry; no alabama label seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 520.0,
+   "in_tok": 2199,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; middle-left and lower-left text still blurry; no alabama label seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 560.0,
+   "in_tok": 2241,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; middle-left and lower-left text still blurry; no alabama label seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 500.0,
+   "in_tok": 2283,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; middle-left and lower-left text still blurry; no alabama label seen yet.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 500.0,
+   "in_tok": 2325,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; lower-left text still blurry; upper-right and face areas seen; no alabama label found yet.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 650,
+   "belief_present": 35,
+   "fx": 40.0,
+   "fy": 620.0,
+   "in_tok": 2367,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; lower-left text still blurry; no alabama label seen after 28 fixations.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 40.0,
+   "fy": 650.0,
+   "in_tok": 2414,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; lower-left text still blurry; no alabama label seen after 29 fixations.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 640,
+   "belief_present": 25,
+   "fx": 150.0,
+   "fy": 620.0,
+   "in_tok": 2456,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; lower-left text still blurry; unverified small text near QR code and middle-left remains.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 640.0,
+   "in_tok": 2498,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many regions checked; lower-left QR text blurry; middle-left and clothing text unverified, no alabama seen",
+   "decision": "fixate",
+   "x": 110,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 90.0,
+   "fy": 660.0,
+   "in_tok": 2542,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many regions checked; lower-left text still blurry; no alabama label seen after 32 fixations.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 540,
+   "belief_present": 25,
+   "fx": 110.0,
+   "fy": 600.0,
+   "in_tok": 2589,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; no alabama label seen; lower-left and middle-left text still blurry near dark clothing.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 25,
+   "fx": 130.0,
+   "fy": 540.0,
+   "in_tok": 2631,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many regions checked; lower-left text blurry; right pink panel and dark clothing mostly sampled; no alabama seen.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 520,
+   "belief_present": 25,
+   "fx": 200.0,
+   "fy": 640.0,
+   "in_tok": 2677,
+   "out_tok": 80
+  },
+  {
+   "observation": "Many regions checked; lower-left text still blurry; no alabama label seen after 35 fixations.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 690,
+   "belief_present": 25,
+   "fx": 120.0,
+   "fy": 520.0,
+   "in_tok": 2728,
+   "out_tok": 66
+  },
+  {
+   "observation": "Many regions checked; lower-left text still blurry; no alabama label seen after 36 fixations.",
+   "decision": "absent",
+   "x": 60,
+   "y": 690,
+   "belief_present": 8,
+   "fx": 60.0,
+   "fy": 690.0,
+   "in_tok": 2770,
+   "out_tok": 70
+  }
+ ]
+}

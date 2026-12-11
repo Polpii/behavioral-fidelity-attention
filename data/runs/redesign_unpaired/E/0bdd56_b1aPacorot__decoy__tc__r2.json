@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "0bdd56_b1aPacorot__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:11:04+00:00",
+ "seconds": 4.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   199.6,
+   193.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  209,
+  227
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows Nursing and Pumping labels; no Measurements visible yet, search elsewhere.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1323,
+   "out_tok": 70
+  },
+  {
+   "observation": "Measurements label is sharp inside the red circle near center-top area.",
+   "decision": "found",
+   "x": 209,
+   "y": 227,
+   "belief_present": 97,
+   "fx": 199.6,
+   "fy": 193.1,
+   "in_tok": 1382,
+   "out_tok": 53
+  }
+ ]
+}

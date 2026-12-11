@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "1680c9_74MoWD5BwV",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   221.0,
+   240.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   205.0,
+   690.0
+  ],
+  [
+   90.0,
+   700.0
+  ],
+  [
+   322.0,
+   705.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:44:21+00:00",
+ "seconds": 13.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   234.9,
+   103.9
+  ],
+  [
+   221.1,
+   598.5
+  ],
+  [
+   252.0,
+   285.0
+  ],
+  [
+   259.0,
+   122.5
+  ],
+  [
+   247.6,
+   633.4
+  ],
+  [
+   279.8,
+   271.7
+  ],
+  [
+   214.7,
+   731.0
+  ],
+  [
+   80.8,
+   695.6
+  ],
+  [
+   333.4,
+   669.9
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  333,
+  669
+ ],
+ "steps": [
+  {
+   "observation": "Sharp text here reads San Francisco Showplace, not UK Weather; scanning elsewhere.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1332,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows address text near top; no UK Weather forecast label visible here, scanning lower area.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 234.9,
+   "fy": 103.9,
+   "in_tok": 1389,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current sharp view shows Soma address text; no UK Weather label here, checking remaining areas.",
+   "decision": "fixate",
+   "x": 221,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 221.1,
+   "fy": 598.5,
+   "in_tok": 1430,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp view shows Mid-Market address text; no UK Weather label here. Remaining areas unchecked at top and bottom.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 252.0,
+   "fy": 285.0,
+   "in_tok": 1471,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on top address bar; no UK Weather label visible; remaining unchecked areas are bottom and edges.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 259.0,
+   "fy": 122.5,
+   "in_tok": 1523,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current sharp view shows Soma address text; no UK Weather label. Bottom icons and edges remain unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 247.6,
+   "fy": 633.4,
+   "in_tok": 1570,
+   "out_tok": 72
+  },
+  {
+   "observation": "Mid-Market and Showplace results checked; no UK Weather label; bottom icons unchecked.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 279.8,
+   "fy": 271.7,
+   "in_tok": 1618,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom bar icons visible at edges; no UK Weather label seen yet; checking bottom-left area.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 214.7,
+   "fy": 731.0,
+   "in_tok": 1661,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-left icons checked; no UK Weather label seen; bottom-right area unchecked",
+   "decision": "fixate",
+   "x": 322,
+   "y": 705,
+   "belief_present": 25,
+   "fx": 80.8,
+   "fy": 695.6,
+   "in_tok": 1706,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-right; nothing matching UK Weather label seen; remaining unchecked areas are sparse, leaning absent.",
+   "decision": "absent",
+   "x": 333,
+   "y": 669,
+   "belief_present": 15,
+   "fx": 333.4,
+   "fy": 669.9,
+   "in_tok": 1747,
+   "out_tok": 78
+  }
+ ]
+}

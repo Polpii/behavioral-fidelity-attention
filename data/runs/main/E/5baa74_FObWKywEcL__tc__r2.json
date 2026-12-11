@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a3b27",
+  "patience": 30,
+  "speed": -0.062,
+  "hasty": 0.077,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   520.0
+  ],
+  [
+   250.0,
+   620.0
+  ],
+  [
+   900.0,
+   380.0
+  ],
+  [
+   1180.0,
+   200.0
+  ],
+  [
+   1300.0,
+   240.0
+  ],
+  [
+   1100.0,
+   240.0
+  ],
+  [
+   1120.0,
+   325.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1100.0,
+   380.0
+  ],
+  [
+   1150.0,
+   430.0
+  ],
+  [
+   1166.0,
+   465.0
+  ],
+  [
+   1166.0,
+   465.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:33:06+00:00",
+ "seconds": 42.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   428.9,
+   490.2
+  ],
+  [
+   232.6,
+   614.9
+  ],
+  [
+   939.9,
+   290.2
+  ],
+  [
+   1194.6,
+   195.9
+  ],
+  [
+   1297.6,
+   242.3
+  ],
+  [
+   1104.4,
+   253.8
+  ],
+  [
+   1130.7,
+   325.1
+  ],
+  [
+   1025.8,
+   541.1
+  ],
+  [
+   1086.2,
+   356.2
+  ],
+  [
+   1156.6,
+   402.9
+  ],
+  [
+   1166.9,
+   463.9
+  ],
+  [
+   1165.9,
+   465.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1166,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible but unreadable; target Search not yet seen; check the grey area left side.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2634,
+   "out_tok": 63
+  },
+  {
+   "observation": "Text block in center is blurred; no Search button readable near gaze; check upper-left grey area.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 428.9,
+   "fy": 490.2,
+   "in_tok": 2686,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fixation shows bullet text about MRU Nodal Centre; no Search element visible yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 232.6,
+   "fy": 614.9,
+   "in_tok": 2726,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows nav tabs and dark blue bar; no readable Search yet, check right side.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 939.9,
+   "fy": 290.2,
+   "in_tok": 2768,
+   "out_tok": 65
+  },
+  {
+   "observation": "Nav tabs visible but Search label not readable; right side tabs blurred, check far right top area.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 1194.6,
+   "fy": 195.9,
+   "in_tok": 2809,
+   "out_tok": 66
+  },
+  {
+   "observation": "Nav tabs near top right; right end of nav bar still unread, Search may be there.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 1297.6,
+   "fy": 242.3,
+   "in_tok": 2851,
+   "out_tok": 62
+  },
+  {
+   "observation": "Blurred label reading Search Cours on dark bar near right; needs closer check.",
+   "decision": "fixate",
+   "x": 1120,
+   "y": 325,
+   "belief_present": 60,
+   "fx": 1104.4,
+   "fy": 253.8,
+   "in_tok": 2889,
+   "out_tok": 162
+  },
+  {
+   "observation": "Gaze on dark bar reading Search Courses; target Search on grey background not confirmed yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 1130.7,
+   "fy": 325.1,
+   "in_tok": 2926,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Admission button area; no readable Search label on grey background yet",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 1025.8,
+   "fy": 541.1,
+   "in_tok": 2968,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on Search Courses dark bar; grey area below with All Programs dropdown, unclear Search button",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 1086.2,
+   "fy": 356.2,
+   "in_tok": 3002,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Search Courses panel; grey Search button below All Degrees is blurred but likely target.",
+   "decision": "fixate",
+   "x": 1166,
+   "y": 465,
+   "belief_present": 70,
+   "fx": 1156.6,
+   "fy": 402.9,
+   "in_tok": 3048,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near grey Search button under All Degrees; label appears blurred but readable-looking at center.",
+   "decision": "fixate",
+   "x": 1166,
+   "y": 465,
+   "belief_present": 85,
+   "fx": 1166.9,
+   "fy": 463.9,
+   "in_tok": 3092,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on grey Search button under All Degrees; label reads Search, matching target.",
+   "decision": "found",
+   "x": 1166,
+   "y": 465,
+   "belief_present": 92,
+   "fx": 1165.9,
+   "fy": 465.1,
+   "in_tok": 3135,
+   "out_tok": 60
+  }
+ ]
+}

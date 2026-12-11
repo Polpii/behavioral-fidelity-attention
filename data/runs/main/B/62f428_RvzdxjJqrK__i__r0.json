@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "62f428_RvzdxjJqrK",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:03+00:00",
+ "seconds": 6.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   100.0
+  ],
+  [
+   60.0,
+   52.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  60,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Blurred white screen with yellow top bar; center is empty white, no target visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 100,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1171,
+   "out_tok": 62
+  },
+  {
+   "observation": "Yellow header bar with blurred title text at top; target likely in header, left side hamburger area.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 52,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 100.0,
+   "in_tok": 1171,
+   "out_tok": 64
+  },
+  {
+   "observation": "Yellow app bar with title and menu icon; target text is at gaze area, seems present.",
+   "decision": "found",
+   "x": 60,
+   "y": 52,
+   "belief_present": 92,
+   "fx": 60.0,
+   "fy": 52.0,
+   "in_tok": 1171,
+   "out_tok": 60
+  }
+ ]
+}

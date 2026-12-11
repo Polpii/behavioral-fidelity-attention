@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "5620ab_QpDeJUlboz",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:45:02+00:00",
+ "seconds": 10.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   290.0
+  ],
+  [
+   200.0,
+   440.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   200.0,
+   220.0
+  ],
+  [
+   200.0,
+   90.0
+  ],
+  [
+   200.0,
+   640.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  200,
+  640
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows 'seen WiFi networks' text; target 'Color picker' not here, periphery shows list items",
+   "decision": "fixate",
+   "x": 200,
+   "y": 290,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1240,
+   "out_tok": 77
+  },
+  {
+   "observation": "Sharp view shows WiFi radio row; no Color picker here, list continues below.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 440,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 290.0,
+   "in_tok": 1301,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp view shows 'with usernames' row; no Color picker here, list continues below.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 440.0,
+   "in_tok": 1338,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows a UUID-like row; no Color picker visible yet, list may continue above.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 220,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 560.0,
+   "in_tok": 1376,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Network usage row; not Color picker. Top area above still unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 90,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 220.0,
+   "in_tok": 1417,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at top red circle shows plus icon row; no Color picker here; list below unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 55,
+   "fx": 200.0,
+   "fy": 90.0,
+   "in_tok": 1456,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows a plus icon on blank area; no Color picker label visible; top and middle checked.",
+   "decision": "absent",
+   "x": 200,
+   "y": 640,
+   "belief_present": 10,
+   "fx": 200.0,
+   "fy": 640.0,
+   "in_tok": 1497,
+   "out_tok": 66
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d8c8aa",
+  "patience": 61,
+  "speed": -0.246,
+  "hasty": 0.087,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   520.0,
+   340.0
+  ],
+  [
+   480.0,
+   340.0
+  ],
+  [
+   470.0,
+   330.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   407.0,
+   311.0
+  ],
+  [
+   300.0,
+   320.0
+  ],
+  [
+   215.0,
+   322.0
+  ],
+  [
+   200.0,
+   345.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:51:28+00:00",
+ "seconds": 17.9,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   519.9,
+   347.3
+  ],
+  [
+   484.6,
+   333.7
+  ],
+  [
+   465.6,
+   330.8
+  ],
+  [
+   407.4,
+   311.5
+  ],
+  [
+   407.0,
+   311.0
+  ],
+  [
+   283.1,
+   322.3
+  ],
+  [
+   213.4,
+   327.0
+  ],
+  [
+   199.7,
+   345.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  190,
+  340
+ ],
+ "steps": [
+  {
+   "observation": "Central dark red area; an orange face-like element at left, possible target nearby.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 340,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 2035,
+   "out_tok": 58
+  },
+  {
+   "observation": "Orange face-like element at left with eye, looks like Dexter promo; checking it closely",
+   "decision": "fixate",
+   "x": 480,
+   "y": 340,
+   "belief_present": 60,
+   "fx": 519.9,
+   "fy": 347.3,
+   "in_tok": 2082,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange-framed face with eyes at left looks like Dexter promo; verifying the logo nearby.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 330,
+   "belief_present": 70,
+   "fx": 484.6,
+   "fy": 333.7,
+   "in_tok": 2120,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange face thumbnail with eyes at left; the Dexter logo part not yet verified.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 465.6,
+   "fy": 330.8,
+   "in_tok": 2163,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on face thumbnail with eyes; Dexter logo part not verified yet, red blood on forehead matches.",
+   "decision": "fixate",
+   "x": 407,
+   "y": 311,
+   "belief_present": 70,
+   "fx": 407.4,
+   "fy": 311.5,
+   "in_tok": 2203,
+   "out_tok": 74
+  },
+  {
+   "observation": "Orange-framed Dexter promo face visible; logo part is unverified, lies left of the face.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 320,
+   "belief_present": 70,
+   "fx": 407.0,
+   "fy": 311.0,
+   "in_tok": 2253,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on teal area; Dexter logo partly visible left of orange-framed face, needs verification.",
+   "decision": "fixate",
+   "x": 215,
+   "y": 322,
+   "belief_present": 85,
+   "fx": 283.1,
+   "fy": 322.3,
+   "in_tok": 2294,
+   "out_tok": 68
+  },
+  {
+   "observation": "Dexter logo appears left of orange-framed face, red letters; current gaze near it, verifying logo.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 345,
+   "belief_present": 85,
+   "fx": 213.4,
+   "fy": 327.0,
+   "in_tok": 2338,
+   "out_tok": 68
+  },
+  {
+   "observation": "Dexter logo appears left of orange-framed face; logo region is partly verified.",
+   "decision": "found",
+   "x": 190,
+   "y": 340,
+   "belief_present": 92,
+   "fx": 199.7,
+   "fy": 345.7,
+   "in_tok": 2382,
+   "out_tok": 58
+  }
+ ]
+}

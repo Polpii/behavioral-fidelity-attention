@@ -1,0 +1,194 @@
+{
+ "agent": "D",
+ "task_id": "8b14c2_BCmCEB_74x",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:57:05+00:00",
+ "seconds": 37.2,
+ "W": 1184,
+ "H": 665,
+ "fixations": [
+  [
+   592.0,
+   332.5
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   860.0,
+   230.0
+  ],
+  [
+   870.0,
+   330.0
+  ],
+  [
+   870.0,
+   375.0
+  ],
+  [
+   960.0,
+   395.0
+  ],
+  [
+   1010.0,
+   370.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   120.0,
+   120.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  120,
+  85
+ ],
+ "steps": [
+  {
+   "observation": "Blurred scene with a person on left, blue sky center; no readable text nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 592.0,
+   "fy": 332.5,
+   "in_tok": 1872,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred person on left, blue sky center, dark panel on right; no readable target yet.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1921,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows MAVERICK description text on dark panel; target SELECT RIDER not yet seen; likely a button below text.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 860.0,
+   "fy": 230.0,
+   "in_tok": 1959,
+   "out_tok": 77
+  },
+  {
+   "observation": "Dark panel with MAVERICK text; a button likely sits below the description.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 375,
+   "belief_present": 70,
+   "fx": 870.0,
+   "fy": 330.0,
+   "in_tok": 2012,
+   "out_tok": 121
+  },
+  {
+   "observation": "Dark panel lower area near gaze shows no readable button; text SELECT RIDER not visible yet.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 395,
+   "belief_present": 60,
+   "fx": 870.0,
+   "fy": 375.0,
+   "in_tok": 2046,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows UPGRADE button partially visible; SELECT RIDER not yet readable nearby.",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 370,
+   "belief_present": 60,
+   "fx": 960.0,
+   "fy": 395.0,
+   "in_tok": 2090,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows UPGRADE button; SELECT RIDER not seen. Unexplored areas: lower-left, bottom, top-right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 1010.0,
+   "fy": 370.0,
+   "in_tok": 2137,
+   "out_tok": 88
+  },
+  {
+   "observation": "Gaze on stat bars; no readable SELECT RIDER text here, bottom-right area unclear.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 520.0,
+   "in_tok": 2196,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on bottom bar with speed; SELECT RIDER not seen, unexplored top-left and bottom-left areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2240,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on bottom-left boot and NAME/RATROD bar; no SELECT RIDER text visible yet; top-left unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 120,
+   "belief_present": 55,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2295,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze is on the SELECT RIDER banner area in top-left, text partly readable at edge",
+   "decision": "found",
+   "x": 120,
+   "y": 85,
+   "belief_present": 92,
+   "fx": 120.0,
+   "fy": 120.0,
+   "in_tok": 2352,
+   "out_tok": 64
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "08d1eb_eIVxvgIzBd__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d325c0",
+  "patience": 20,
+  "speed": 0.143,
+  "hasty": 0.028,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   200.0
+  ],
+  [
+   260.0,
+   255.0
+  ],
+  [
+   150.0,
+   345.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   900.0,
+   130.0
+  ],
+  [
+   1020.0,
+   300.0
+  ],
+  [
+   1010.0,
+   318.0
+  ],
+  [
+   1008.0,
+   319.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:50:45+00:00",
+ "seconds": 22.2,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   413.6,
+   233.8
+  ],
+  [
+   259.4,
+   283.2
+  ],
+  [
+   151.5,
+   352.6
+  ],
+  [
+   750.5,
+   587.8
+  ],
+  [
+   703.5,
+   396.1
+  ],
+  [
+   927.7,
+   142.4
+  ],
+  [
+   996.4,
+   303.2
+  ],
+  [
+   1008.6,
+   317.0
+  ],
+  [
+   1007.8,
+   318.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1007,
+  318
+ ],
+ "steps": [
+  {
+   "observation": "Center shows blue and grey horizontal bands; no readable text visible in periphery yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1962,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows blue band with partial text 'niche, but if it's functional'; no Disconnect button seen yet.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 255,
+   "belief_present": 40,
+   "fx": 413.6,
+   "fy": 233.8,
+   "in_tok": 2014,
+   "out_tok": 78
+  },
+  {
+   "observation": "Left area shows blank white and a small dark text cursor; orange blob at far left edge.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 345,
+   "belief_present": 40,
+   "fx": 259.4,
+   "fy": 283.2,
+   "in_tok": 2063,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows orange button with plus sign; not Disconnect text; other bands unchecked",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 151.5,
+   "fy": 352.6,
+   "in_tok": 2101,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at bottom-right; periphery shows blurred bands, no clear button near here yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 750.5,
+   "fy": 587.8,
+   "in_tok": 2142,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on blue band; text here unreadable, no Disconnect seen yet; right side unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 703.5,
+   "fy": 396.1,
+   "in_tok": 2183,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on blank blue bar; right side panels blurred, no readable Disconnect button yet.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 927.7,
+   "fy": 142.4,
+   "in_tok": 2228,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near Stranger 2 panel; grey Disconnect button visible just below plus sign, needs verification.",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 318,
+   "belief_present": 70,
+   "fx": 996.4,
+   "fy": 303.2,
+   "in_tok": 2271,
+   "out_tok": 72
+  },
+  {
+   "observation": "Disconnect button sits just below gaze point, inside red circle; looks matching grey button.",
+   "decision": "fixate",
+   "x": 1008,
+   "y": 319,
+   "belief_present": 85,
+   "fx": 1008.6,
+   "fy": 317.0,
+   "in_tok": 2319,
+   "out_tok": 69
+  },
+  {
+   "observation": "Disconnect button visible under gaze inside red circle, matching target text.",
+   "decision": "found",
+   "x": 1007,
+   "y": 318,
+   "belief_present": 92,
+   "fx": 1007.8,
+   "fy": 318.9,
+   "in_tok": 2359,
+   "out_tok": 56
+  }
+ ]
+}

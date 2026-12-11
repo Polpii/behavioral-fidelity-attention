@@ -1,0 +1,70 @@
+{
+ "agent": "B",
+ "task_id": "93527f_HUAGYbA73h",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:58+00:00",
+ "seconds": 12.3,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   320.0,
+   300.0
+  ],
+  [
+   315.0,
+   384.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  315,
+  384
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue button-like stacks left and right; target is a blue Lookup button, not yet confirmed.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1774,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Password Gen; Lookup button visible below, blurred but matching blue style.",
+   "decision": "fixate",
+   "x": 315,
+   "y": 384,
+   "belief_present": 60,
+   "fx": 320.0,
+   "fy": 300.0,
+   "in_tok": 1774,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Lookup button inside red circle; text reads Lookup, matches target.",
+   "decision": "found",
+   "x": 315,
+   "y": 384,
+   "belief_present": 95,
+   "fx": 315.0,
+   "fy": 384.0,
+   "in_tok": 1774,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "015f21",
+  "patience": 30,
+  "speed": -0.008,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   300.0,
+   238.0
+  ],
+  [
+   490.0,
+   238.0
+  ],
+  [
+   595.0,
+   238.0
+  ],
+  [
+   690.0,
+   238.0
+  ],
+  [
+   795.0,
+   237.0
+  ],
+  [
+   880.0,
+   238.0
+  ],
+  [
+   1000.0,
+   240.0
+  ],
+  [
+   1140.0,
+   240.0
+  ],
+  [
+   1170.0,
+   325.0
+  ],
+  [
+   1100.0,
+   325.0
+  ],
+  [
+   1100.0,
+   326.0
+  ],
+  [
+   1100.0,
+   395.0
+  ],
+  [
+   1095.0,
+   465.0
+  ],
+  [
+   1165.0,
+   466.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:06:21+00:00",
+ "seconds": 43.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   376.8,
+   289.0
+  ],
+  [
+   308.5,
+   233.0
+  ],
+  [
+   481.6,
+   229.1
+  ],
+  [
+   601.4,
+   242.0
+  ],
+  [
+   687.7,
+   229.8
+  ],
+  [
+   797.0,
+   246.6
+  ],
+  [
+   891.1,
+   241.3
+  ],
+  [
+   1006.4,
+   243.0
+  ],
+  [
+   1107.2,
+   246.3
+  ],
+  [
+   1184.1,
+   320.5
+  ],
+  [
+   1094.9,
+   330.2
+  ],
+  [
+   1099.1,
+   326.3
+  ],
+  [
+   1095.5,
+   400.7
+  ],
+  [
+   1097.9,
+   467.4
+  ],
+  [
+   1155.7,
+   465.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1168,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible but unreadable; target Search not yet seen; check upper-left area.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2634,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Programs tab area; nav bar at top-left unreadable beyond Programs; check left nav items.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 238,
+   "belief_present": 50,
+   "fx": 376.8,
+   "fy": 289.0,
+   "in_tok": 2685,
+   "out_tok": 71
+  },
+  {
+   "observation": "Nav bar shows About MRU, Programs, and a faded item at right; no Search readable yet.",
+   "decision": "fixate",
+   "x": 490,
+   "y": 238,
+   "belief_present": 60,
+   "fx": 308.5,
+   "fy": 233.0,
+   "in_tok": 2732,
+   "out_tok": 66
+  },
+  {
+   "observation": "Nav bar items About MRU, Programs, Academics visible; faded item at right near x=595 unreadable",
+   "decision": "fixate",
+   "x": 595,
+   "y": 238,
+   "belief_present": 60,
+   "fx": 481.6,
+   "fy": 229.1,
+   "in_tok": 2774,
+   "out_tok": 69
+  },
+  {
+   "observation": "Nav bar items read; Search not seen yet; right end of nav near Admission is faded.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 238,
+   "belief_present": 60,
+   "fx": 601.4,
+   "fy": 242.0,
+   "in_tok": 2819,
+   "out_tok": 63
+  },
+  {
+   "observation": "Nav bar right end past Admissions looks faded; a possible Search item near x=790.",
+   "decision": "fixate",
+   "x": 795,
+   "y": 237,
+   "belief_present": 60,
+   "fx": 687.7,
+   "fy": 229.8,
+   "in_tok": 2858,
+   "out_tok": 178
+  },
+  {
+   "observation": "Current gaze on Ph.D tab; nav items past Ph.D faded; Search not clearly readable yet",
+   "decision": "fixate",
+   "x": 880,
+   "y": 238,
+   "belief_present": 55,
+   "fx": 797.0,
+   "fy": 246.6,
+   "in_tok": 2896,
+   "out_tok": 75
+  },
+  {
+   "observation": "Nav bar right end past Placements is faded; Search may be beyond it at far right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 891.1,
+   "fy": 241.3,
+   "in_tok": 2942,
+   "out_tok": 62
+  },
+  {
+   "observation": "Nav bar right end shows Contact and a faded Research item; Search not seen yet",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 1006.4,
+   "fy": 243.0,
+   "in_tok": 2980,
+   "out_tok": 67
+  },
+  {
+   "observation": "Nav bar ends with Research & Innovation; no Search seen yet, check the right-side search bar.",
+   "decision": "fixate",
+   "x": 1170,
+   "y": 325,
+   "belief_present": 45,
+   "fx": 1107.2,
+   "fy": 246.3,
+   "in_tok": 3018,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right sidebar shows 'Search Courses' bar, currently sharp under gaze; target Search not clearly confirmed yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 325,
+   "belief_present": 45,
+   "fx": 1184.1,
+   "fy": 320.5,
+   "in_tok": 3062,
+   "out_tok": 83
+  },
+  {
+   "observation": "Search Courses bar under gaze is sharp; text reads Search Courses, not clearly the target Search button.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 326,
+   "belief_present": 60,
+   "fx": 1094.9,
+   "fy": 330.2,
+   "in_tok": 3116,
+   "out_tok": 70
+  },
+  {
+   "observation": "Search Courses bar sharp; no plain grey Search button confirmed yet; check sidebar below",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 395,
+   "belief_present": 45,
+   "fx": 1099.1,
+   "fy": 326.3,
+   "in_tok": 3162,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sidebar Search Courses panel with All Programs and All Degrees dropdowns; grey button area below unclear",
+   "decision": "fixate",
+   "x": 1095,
+   "y": 465,
+   "belief_present": 45,
+   "fx": 1095.5,
+   "fy": 400.7,
+   "in_tok": 3205,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on sidebar; grey button with 'Search' text appears at right of red circle, now readable",
+   "decision": "fixate",
+   "x": 1165,
+   "y": 466,
+   "belief_present": 80,
+   "fx": 1097.9,
+   "fy": 467.4,
+   "in_tok": 3253,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on grey Search button in sidebar, text readable and matching target.",
+   "decision": "found",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 95,
+   "fx": 1155.7,
+   "fy": 465.4,
+   "in_tok": 3296,
+   "out_tok": 57
+  }
+ ]
+}

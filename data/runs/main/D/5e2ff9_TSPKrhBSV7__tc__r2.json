@@ -1,0 +1,704 @@
+{
+ "agent": "D",
+ "task_id": "5e2ff9_TSPKrhBSV7",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:45:32+00:00",
+ "seconds": 65.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   560.0
+  ],
+  [
+   206.0,
+   660.0
+  ],
+  [
+   206.0,
+   640.0
+  ],
+  [
+   206.0,
+   680.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   206.0,
+   520.0
+  ],
+  [
+   150.0,
+   645.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   330.0,
+   600.0
+  ],
+  [
+   370.0,
+   660.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   200.0,
+   120.0
+  ],
+  [
+   130.0,
+   50.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   206.0,
+   460.0
+  ],
+  [
+   206.0,
+   230.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   60.0,
+   280.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   330.0,
+   120.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   360.0,
+   520.0
+  ],
+  [
+   330.0,
+   600.0
+  ],
+  [
+   200.0,
+   650.0
+  ],
+  [
+   60.0,
+   660.0
+  ],
+  [
+   30.0,
+   60.0
+  ],
+  [
+   330.0,
+   400.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   250.0,
+   520.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   206.0,
+   680.0
+  ],
+  [
+   206.0,
+   620.0
+  ],
+  [
+   206.0,
+   540.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   60.0,
+   150.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   350.0,
+   300.0
+  ],
+  [
+   380.0,
+   180.0
+  ],
+  [
+   380.0,
+   60.0
+  ],
+  [
+   60.0,
+   20.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  60,
+  20
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; mostly white center, dark textured bands top and bottom, no clear target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1240,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred periphery; green background not evident; bottom blue-green band may be a button area.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 560.0,
+   "in_tok": 1296,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on blue-green band near bottom; text unreadable, target green button not yet confirmed.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 660.0,
+   "in_tok": 1334,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blue-green band near bottom; current gaze inside it, text unreadable; target not yet confirmed.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 680,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 640.0,
+   "in_tok": 1377,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on bottom bar area; blue-green band still unreadable, no green button confirmed.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 680.0,
+   "in_tok": 1421,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blue-green band near bottom still unreadable; green background not confirmed; try upper area of band.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 600.0,
+   "in_tok": 1462,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blue-green band near bottom still unreadable; green button not confirmed; try band upper part left side.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 645,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 520.0,
+   "in_tok": 1503,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue-green band near bottom still blurred; current gaze at left of band, text unreadable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 150.0,
+   "fy": 645.0,
+   "in_tok": 1545,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on blue-green band right side; text still unreadable, no green button confirmed.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 660.0,
+   "in_tok": 1585,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue-green band near bottom right still blurred; white glyph at right edge unreadable, no green button confirmed.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 600.0,
+   "in_tok": 1624,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on blue band right side; white check glyph visible but no readable text yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 370.0,
+   "fy": 660.0,
+   "in_tok": 1671,
+   "out_tok": 61
+  },
+  {
+   "observation": "Top area unexplored; large dark textured bands and white center, no green seen yet; try upper region.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 1708,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top area near gaze shows blurred text fragments; the upper-left region has dark textured bands, no green seen yet.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 50,
+   "belief_present": 50,
+   "fx": 200.0,
+   "fy": 120.0,
+   "in_tok": 1749,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top sign-in area shows Facebook button text; green sign up button not seen yet, try lower-middle area",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 130.0,
+   "fy": 50.0,
+   "in_tok": 1797,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at center; blurred periphery, Facebook sign-in text at top, no green button seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 460,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1841,
+   "out_tok": 68
+  },
+  {
+   "observation": "Center region is white and blurred; no green button seen yet; upper-left Facebook text already checked.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 460.0,
+   "in_tok": 1885,
+   "out_tok": 70
+  },
+  {
+   "observation": "Center region blurred; green sign-up button not seen; unexplored areas remain at mid-left and lower-right.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 230.0,
+   "in_tok": 1926,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze in white mid-left area; unexplored mid-left and lower-right remain, no green button seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 100.0,
+   "fy": 400.0,
+   "in_tok": 1972,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze in left-middle area; lower-right region and mid-right unexplored, no green button seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 60.0,
+   "fy": 280.0,
+   "in_tok": 2017,
+   "out_tok": 69
+  },
+  {
+   "observation": "Mid-right area near gaze is white and blurred; lower-right and upper-right unexplored, no green button seen.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 300.0,
+   "in_tok": 2062,
+   "out_tok": 71
+  },
+  {
+   "observation": "Upper-right area is blank white with red circle; no green button visible here yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 120.0,
+   "in_tok": 2109,
+   "out_tok": 58
+  },
+  {
+   "observation": "Mid-right area blurred; lower-right region near (330,600) and right edge unexplored; no green button seen yet.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 330.0,
+   "fy": 300.0,
+   "in_tok": 2143,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-right region near (330,600) and right edge still unexplored; current gaze blank white area.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 360.0,
+   "fy": 520.0,
+   "in_tok": 2191,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze at lower-right; blue-green band still blurred, no green sign-up button confirmed yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 330.0,
+   "fy": 600.0,
+   "in_tok": 2232,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blue-green band still blurred; unexplored green-ish areas remain; try lower-left band edge near bottom left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 200.0,
+   "fy": 650.0,
+   "in_tok": 2277,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-left blue button is blurred; target green button not confirmed; top area with Facebook text seen earlier.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 660.0,
+   "in_tok": 2325,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top-left area near gaze shows Facebook text; sign up button not seen; unexplored regions remain mid-right and lower-middle.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 30.0,
+   "fy": 60.0,
+   "in_tok": 2372,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at mid-right; bottom band still blurred, no green sign-up button confirmed; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 400.0,
+   "in_tok": 2426,
+   "out_tok": 74
+  },
+  {
+   "observation": "Mid-screen remains blurred white; unexplored areas include center-right and lower-middle; no green button seen after 28 fixations.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 2476,
+   "out_tok": 77
+  },
+  {
+   "observation": "Mid-screen still blurred white; many regions checked, no green sign-up button seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 470.0,
+   "in_tok": 2529,
+   "out_tok": 64
+  },
+  {
+   "observation": "Mid-screen blurred white; many regions checked, no green sign-up button seen; try lower-left area near bottom bar.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 2569,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at lower-left red circle area; surrounding blurred, Done button text unreadable; no green button confirmed after many fixations.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 100.0,
+   "fy": 600.0,
+   "in_tok": 2619,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at lower-right blurred area; no green sign-up button seen after many fixations; try bottom-middle unexplored area.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 2673,
+   "out_tok": 76
+  },
+  {
+   "observation": "Center region blurred white; many regions checked, no green sign-up button seen; unexplored bottom-middle remains.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 520.0,
+   "in_tok": 2725,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom area still blurred; green sign-up button not seen after many fixations; try bottom-middle unexplored area near lower band.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 680,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 600.0,
+   "in_tok": 2772,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom blue band still blurred; many regions checked; no green sign-up button confirmed yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 680.0,
+   "in_tok": 2824,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom blue band still blurred; many regions checked, no green sign-up button seen yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 620.0,
+   "in_tok": 2866,
+   "out_tok": 64
+  },
+  {
+   "observation": "Still blurred periphery around center; bottom band checked repeatedly; no green sign-up button seen after many fixations.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 540.0,
+   "in_tok": 2906,
+   "out_tok": 72
+  },
+  {
+   "observation": "Still blurred center; many regions checked without green sign-up button; try unexplored upper-left area near 'Login' text",
+   "decision": "fixate",
+   "x": 60,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 300.0,
+   "in_tok": 2954,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at upper-left Custom Location area; blurred periphery, no green sign-up button seen after many fixations.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 150.0,
+   "in_tok": 3001,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on central red circle showing white blank area with blue dots; green sign-up button still not seen after many fixations.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 420.0,
+   "in_tok": 3049,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on white area near mid-right; many regions checked, no green sign-up button seen; try unexplored upper-right region.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 350.0,
+   "fy": 300.0,
+   "in_tok": 3096,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at upper-right white area; still no green sign-up button seen; right side near header unexplored.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 180.0,
+   "in_tok": 3146,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at upper-right plus sign area; blurred, no green sign-up button seen after many fixations. Remaining unexplored areas are sparse; try the top-left header near Login.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 20,
+   "belief_present": 35,
+   "fx": 380.0,
+   "fy": 60.0,
+   "in_tok": 3188,
+   "out_tok": 93
+  },
+  {
+   "observation": "Gaze at top-left header; Facebook text only, no green sign-up button seen after many fixations.",
+   "decision": "absent",
+   "x": 60,
+   "y": 20,
+   "belief_present": 12,
+   "fx": 60.0,
+   "fy": 20.0,
+   "in_tok": 3257,
+   "out_tok": 65
+  }
+ ]
+}

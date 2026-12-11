@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "08d1eb_eIVxvgIzBd__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   700.0,
+   440.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   150.0,
+   180.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   640.0,
+   400.0
+  ],
+  [
+   400.0,
+   390.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   318.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:27:50+00:00",
+ "seconds": 21.1,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   303.6,
+   171.4
+  ],
+  [
+   694.0,
+   488.8
+  ],
+  [
+   393.6,
+   606.1
+  ],
+  [
+   127.5,
+   164.8
+  ],
+  [
+   201.8,
+   302.8
+  ],
+  [
+   619.4,
+   416.8
+  ],
+  [
+   353.3,
+   374.0
+  ],
+  [
+   934.2,
+   344.4
+  ],
+  [
+   1010.1,
+   315.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1010,
+  318
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue striped bands; center gaze shows grey bar, no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1951,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows a notification-like card reading Gimmicky; no disconnect label visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 440,
+   "belief_present": 50,
+   "fx": 303.6,
+   "fy": 171.4,
+   "in_tok": 2003,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows a blank grey bar; no readable disconnect label here yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 694.0,
+   "fy": 488.8,
+   "in_tok": 2044,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows blank white area; no disconnect label nearby; top-left blue card unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 180,
+   "belief_present": 45,
+   "fx": 393.6,
+   "fy": 606.1,
+   "in_tok": 2081,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on blue avatar card top-left; no readable disconnect label here.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 127.5,
+   "fy": 164.8,
+   "in_tok": 2124,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on stranger avatar card; text nearby unreadable. Unchecked blue bars remain mid-right.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 201.8,
+   "fy": 302.8,
+   "in_tok": 2160,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on blue bar mid-center; text unreadable, no disconnect label seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 390,
+   "belief_present": 60,
+   "fx": 619.4,
+   "fy": 416.8,
+   "in_tok": 2208,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on Haha bubble; text partly readable, no disconnect label visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 353.3,
+   "fy": 374.0,
+   "in_tok": 2250,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange-highlighted button at right partially reads Disconnect, near gaze; verify it.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 318,
+   "belief_present": 85,
+   "fx": 934.2,
+   "fy": 344.4,
+   "in_tok": 2290,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze is on the Disconnect button; text appears readable in sharp zone.",
+   "decision": "found",
+   "x": 1010,
+   "y": 318,
+   "belief_present": 95,
+   "fx": 1010.1,
+   "fy": 315.6,
+   "in_tok": 2331,
+   "out_tok": 59
+  }
+ ]
+}

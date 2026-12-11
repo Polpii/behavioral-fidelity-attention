@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "faa31c_EFVV86x7FZ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:09:36+00:00",
+ "seconds": 8.1,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   200.0,
+   500.0
+  ],
+  [
+   900.0,
+   180.0
+  ],
+  [
+   1040.0,
+   180.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  975,
+  177
+ ],
+ "steps": [
+  {
+   "observation": "Current view shows a dielectric layered structure; no target-like 5 with cross nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1870,
+   "out_tok": 63
+  },
+  {
+   "observation": "Peripheral view shows colored blobs and layout; no target-like glyph visible yet; checking other areas.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 200.0,
+   "fy": 500.0,
+   "in_tok": 1922,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on red-circled area with partial text; no target-like 5 with cross here yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 180,
+   "belief_present": 55,
+   "fx": 900.0,
+   "fy": 180.0,
+   "in_tok": 1967,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on field with a '5' and cross in the red circle; matches target glyph",
+   "decision": "found",
+   "x": 975,
+   "y": 177,
+   "belief_present": 92,
+   "fx": 1040.0,
+   "fy": 180.0,
+   "in_tok": 2007,
+   "out_tok": 58
+  }
+ ]
+}

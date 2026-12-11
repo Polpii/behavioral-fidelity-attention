@@ -1,0 +1,55 @@
+{
+ "agent": "B",
+ "task_id": "ef9433_0NejYkR3Za",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:32:40+00:00",
+ "seconds": 8.7,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   455.0,
+   330.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  455,
+  330
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grid of posters; a face with eyes appears at left-center, possibly target.",
+   "decision": "fixate",
+   "x": 455,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1849,
+   "out_tok": 62
+  },
+  {
+   "observation": "Center shows a face with blood spatter, likely Dexter poster; the red logo is blurred but the image matches.",
+   "decision": "found",
+   "x": 455,
+   "y": 330,
+   "belief_present": 85,
+   "fx": 455.0,
+   "fy": 330.0,
+   "in_tok": 1849,
+   "out_tok": 68
+  }
+ ]
+}

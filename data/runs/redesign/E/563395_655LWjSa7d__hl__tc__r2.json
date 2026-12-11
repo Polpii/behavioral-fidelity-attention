@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "563395_655LWjSa7d__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "99d753",
+  "patience": 30,
+  "speed": 0.088,
+  "hasty": 0.048,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   560.0,
+   490.0
+  ],
+  [
+   598.0,
+   573.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:33:17+00:00",
+ "seconds": 12.3,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   566.5,
+   486.4
+  ],
+  [
+   599.9,
+   550.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  599,
+  572
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on central area; nav bar shows Calendar and News nearby, a green-ish bar. Need to check left side of nav for Welcome.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 490,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2536,
+   "out_tok": 81
+  },
+  {
+   "observation": "Nav bar shows Get Involved, Calendar, News; a Welcome label sits below on orange outline.",
+   "decision": "fixate",
+   "x": 598,
+   "y": 573,
+   "belief_present": 70,
+   "fx": 566.5,
+   "fy": 486.4,
+   "in_tok": 2606,
+   "out_tok": 69
+  },
+  {
+   "observation": "Welcome label with orange outline is inside the gaze circle, clearly readable at center.",
+   "decision": "found",
+   "x": 599,
+   "y": 572,
+   "belief_present": 95,
+   "fx": 599.9,
+   "fy": 550.4,
+   "in_tok": 2651,
+   "out_tok": 65
+  }
+ ]
+}

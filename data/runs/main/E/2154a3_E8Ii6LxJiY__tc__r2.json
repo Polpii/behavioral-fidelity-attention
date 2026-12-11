@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "2154a3_E8Ii6LxJiY",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "ba9a37",
+  "patience": 30,
+  "speed": -0.147,
+  "hasty": 0.464,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   470.0,
+   170.0
+  ],
+  [
+   575.0,
+   170.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:30:49+00:00",
+ "seconds": 13.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   344.5,
+   285.8
+  ],
+  [
+   472.3,
+   193.2
+  ],
+  [
+   568.2,
+   179.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  568,
+  170
+ ],
+ "steps": [
+  {
+   "observation": "Centre shows fragments of text, blurry; blue background regions top and left; need to check blue areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2357,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue bar with Daily Links heading; links like Top 100 Books nearby, none read as Reviews yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 170,
+   "belief_present": 50,
+   "fx": 344.5,
+   "fy": 285.8,
+   "in_tok": 2412,
+   "out_tok": 71
+  },
+  {
+   "observation": "Nav bar shows Archives in sharp view; partial 'Rev...' label just right of it, cut by blur.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 170,
+   "belief_present": 70,
+   "fx": 472.3,
+   "fy": 193.2,
+   "in_tok": 2459,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Reviews label in nav bar, sharp within circle, on blue background.",
+   "decision": "found",
+   "x": 568,
+   "y": 170,
+   "belief_present": 95,
+   "fx": 568.2,
+   "fy": 179.5,
+   "in_tok": 2506,
+   "out_tok": 62
+  }
+ ]
+}

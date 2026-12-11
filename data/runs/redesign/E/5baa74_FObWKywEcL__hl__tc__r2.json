@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a3b27",
+  "patience": 30,
+  "speed": -0.062,
+  "hasty": 0.077,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1180.0,
+   600.0
+  ],
+  [
+   1190.0,
+   455.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:33:48+00:00",
+ "seconds": 8.1,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1222.6,
+   556.0
+  ],
+  [
+   1181.6,
+   452.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1168,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Center shows blurred text lines like Rachna College; no Search label visible yet; peripheral layout unclear.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2634,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on right menu; Notification and Events labels visible, no Search yet; orange item above.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 455,
+   "belief_present": 60,
+   "fx": 1222.6,
+   "fy": 556.0,
+   "in_tok": 2694,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange highlighted item at center-right reads Search, inside red circle now.",
+   "decision": "found",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 92,
+   "fx": 1181.6,
+   "fy": 452.5,
+   "in_tok": 2736,
+   "out_tok": 57
+  }
+ ]
+}

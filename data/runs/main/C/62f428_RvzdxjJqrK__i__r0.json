@@ -1,0 +1,55 @@
+{
+ "agent": "C",
+ "task_id": "62f428_RvzdxjJqrK",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:36:01+00:00",
+ "seconds": 4.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Blurred white screen with yellow header bar at top; center is empty white.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1247,
+   "out_tok": 57
+  },
+  {
+   "observation": "Yellow header with title text at top; the target appears to be the header title, currently under gaze.",
+   "decision": "found",
+   "x": 206,
+   "y": 52,
+   "belief_present": 90,
+   "fx": 206.0,
+   "fy": 60.0,
+   "in_tok": 1293,
+   "out_tok": 60
+  }
+ ]
+}

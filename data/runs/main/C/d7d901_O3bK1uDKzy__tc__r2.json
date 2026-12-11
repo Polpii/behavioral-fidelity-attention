@@ -1,0 +1,70 @@
+{
+ "agent": "C",
+ "task_id": "d7d901_O3bK1uDKzy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:47:30+00:00",
+ "seconds": 14.0,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   860.0,
+   235.0
+  ],
+  [
+   850.0,
+   280.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  820,
+  270
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows an orange box top right; target text likely on it.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 235,
+   "belief_present": 60,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2173,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current gaze shows My Home orange box; My Business box below is still unread.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 280,
+   "belief_present": 70,
+   "fx": 860.0,
+   "fy": 235.0,
+   "in_tok": 2219,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on My Business box; text reads Energy Solutions for My Business, matches target.",
+   "decision": "found",
+   "x": 820,
+   "y": 270,
+   "belief_present": 92,
+   "fx": 850.0,
+   "fy": 280.0,
+   "in_tok": 2253,
+   "out_tok": 66
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_7LpZoYafha",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f8af58",
+  "patience": 17,
+  "speed": -0.36,
+  "hasty": 0.413,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   290.0
+  ],
+  [
+   206.0,
+   216.0
+  ],
+  [
+   206.0,
+   140.0
+  ],
+  [
+   150.0,
+   60.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   140.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:53+00:00",
+ "seconds": 11.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   292.8
+  ],
+  [
+   214.5,
+   209.5
+  ],
+  [
+   216.6,
+   139.5
+  ],
+  [
+   155.6,
+   65.7
+  ],
+  [
+   216.1,
+   512.7
+  ],
+  [
+   137.1,
+   475.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  137,
+  492
+ ],
+ "steps": [
+  {
+   "observation": "Center shows 'seen WiFi networks' text; peripheral list items like 'radio', 'usernames' visible; no target read yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 290,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 78
+  },
+  {
+   "observation": "Center shows 'WiFi radio' text; target not read yet; list items above and below unread.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 216,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 292.8,
+   "in_tok": 1407,
+   "out_tok": 68
+  },
+  {
+   "observation": "Center shows 'Network usage' text; no Popwifi Connect yet; list items above unread.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 140,
+   "belief_present": 50,
+   "fx": 214.5,
+   "fy": 209.5,
+   "in_tok": 1446,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current center reads 'op wifi places' with a plus icon; not the target label yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 216.6,
+   "fy": 139.5,
+   "in_tok": 1487,
+   "out_tok": 61
+  },
+  {
+   "observation": "Title bar reads 'Connect' with partial 'fi' text; list items below are unread, target not yet confirmed.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 155.6,
+   "fy": 65.7,
+   "in_tok": 1524,
+   "out_tok": 72
+  },
+  {
+   "observation": "Item at y~490 shows 'Connect' and 'the app'; left word still unread.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 492,
+   "belief_present": 60,
+   "fx": 216.1,
+   "fy": 512.7,
+   "in_tok": 1572,
+   "out_tok": 231
+  },
+  {
+   "observation": "Current gaze shows 'Popwifi Connect' item text partially; left word obscured, likely the target row.",
+   "decision": "found",
+   "x": 137,
+   "y": 492,
+   "belief_present": 85,
+   "fx": 137.1,
+   "fy": 475.4,
+   "in_tok": 1610,
+   "out_tok": 67
+  }
+ ]
+}

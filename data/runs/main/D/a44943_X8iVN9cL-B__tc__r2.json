@@ -1,0 +1,884 @@
+{
+ "agent": "D",
+ "task_id": "a44943_X8iVN9cL-B",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:36:37+00:00",
+ "seconds": 220.0,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   400.0,
+   470.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1100.0,
+   330.0
+  ],
+  [
+   960.0,
+   300.0
+  ],
+  [
+   1190.0,
+   250.0
+  ],
+  [
+   1140.0,
+   240.0
+  ],
+  [
+   960.0,
+   370.0
+  ],
+  [
+   955.0,
+   375.0
+  ],
+  [
+   962.0,
+   300.0
+  ],
+  [
+   945.0,
+   395.0
+  ],
+  [
+   960.0,
+   420.0
+  ],
+  [
+   960.0,
+   440.0
+  ],
+  [
+   960.0,
+   480.0
+  ],
+  [
+   960.0,
+   520.0
+  ],
+  [
+   960.0,
+   520.0
+  ],
+  [
+   960.0,
+   560.0
+  ],
+  [
+   960.0,
+   600.0
+  ],
+  [
+   960.0,
+   640.0
+  ],
+  [
+   960.0,
+   640.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   940.0,
+   330.0
+  ],
+  [
+   1030.0,
+   640.0
+  ],
+  [
+   1040.0,
+   690.0
+  ],
+  [
+   1060.0,
+   690.0
+  ],
+  [
+   1080.0,
+   700.0
+  ],
+  [
+   1100.0,
+   700.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   950.0,
+   700.0
+  ],
+  [
+   940.0,
+   705.0
+  ],
+  [
+   930.0,
+   600.0
+  ],
+  [
+   900.0,
+   350.0
+  ],
+  [
+   925.0,
+   325.0
+  ],
+  [
+   945.0,
+   320.0
+  ],
+  [
+   1000.0,
+   290.0
+  ],
+  [
+   1300.0,
+   420.0
+  ],
+  [
+   1300.0,
+   600.0
+  ],
+  [
+   1300.0,
+   685.0
+  ],
+  [
+   1300.0,
+   700.0
+  ],
+  [
+   800.0,
+   620.0
+  ],
+  [
+   900.0,
+   640.0
+  ],
+  [
+   880.0,
+   660.0
+  ],
+  [
+   830.0,
+   690.0
+  ],
+  [
+   700.0,
+   680.0
+  ],
+  [
+   640.0,
+   780.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1310.0,
+   270.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   950.0,
+   600.0
+  ],
+  [
+   900.0,
+   690.0
+  ],
+  [
+   850.0,
+   640.0
+  ],
+  [
+   1300.0,
+   500.0
+  ],
+  [
+   1300.0,
+   680.0
+  ],
+  [
+   1300.0,
+   600.0
+  ],
+  [
+   1110.0,
+   490.0
+  ],
+  [
+   1110.0,
+   500.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1110,
+  500
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows a person sitting with legs, not a text label; scene is blurred elsewhere.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2565,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp view shows blue rectangle with no readable text; the person image was not the target.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 400.0,
+   "fy": 470.0,
+   "in_tok": 2621,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows Good Omens-like poster fragments at gaze; text partly legible but target label not confirmed.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 2659,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows American Gods poster with Prime Original; Good Omens label not yet confirmed nearby.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 1100.0,
+   "fy": 330.0,
+   "in_tok": 2706,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on The Wall poster; Good Omens label not visible here, other posters blurred.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 960.0,
+   "fy": 300.0,
+   "in_tok": 2753,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on poster at top-right showing Original label; text not yet clearly readable here.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 1190.0,
+   "fy": 250.0,
+   "in_tok": 2794,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Grand Tour poster; Good Omens poster partly visible left at x~960, y~370 with Sneaky text",
+   "decision": "fixate",
+   "x": 960,
+   "y": 370,
+   "belief_present": 70,
+   "fx": 1140.0,
+   "fy": 240.0,
+   "in_tok": 2833,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze shows Good Omens poster partly; Sneaky text visible, label not confirmed as target yet.",
+   "decision": "fixate",
+   "x": 955,
+   "y": 375,
+   "belief_present": 60,
+   "fx": 960.0,
+   "fy": 370.0,
+   "in_tok": 2885,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Good Omens-like poster with Sneaky text; label still not clearly confirmed.",
+   "decision": "fixate",
+   "x": 962,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 955.0,
+   "fy": 375.0,
+   "in_tok": 2932,
+   "out_tok": 69
+  },
+  {
+   "observation": "Good Omens poster partly seen at left; label area around x~960 y~370 still unclear.",
+   "decision": "fixate",
+   "x": 945,
+   "y": 395,
+   "belief_present": 70,
+   "fx": 962.0,
+   "fy": 300.0,
+   "in_tok": 2977,
+   "out_tok": 64
+  },
+  {
+   "observation": "Good Omens poster under gaze shows Sneaky text; label still unconfirmed, try lower poster area",
+   "decision": "fixate",
+   "x": 960,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 945.0,
+   "fy": 395.0,
+   "in_tok": 3017,
+   "out_tok": 69
+  },
+  {
+   "observation": "Good Omens poster under gaze has Sneaky text; label still unconfirmed, check lower poster area",
+   "decision": "fixate",
+   "x": 960,
+   "y": 440,
+   "belief_present": 60,
+   "fx": 960.0,
+   "fy": 420.0,
+   "in_tok": 3062,
+   "out_tok": 68
+  },
+  {
+   "observation": "Good Omens poster region under gaze still unconfirmed; lower poster area remains unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 960.0,
+   "fy": 440.0,
+   "in_tok": 3106,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Good Omens poster center; label text still unreadable, lower poster area unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 960.0,
+   "fy": 480.0,
+   "in_tok": 3148,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Good Omens poster center; label unreadable, lower poster area near fire unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 960.0,
+   "fy": 520.0,
+   "in_tok": 3190,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Good Omens poster center; label still unreadable, lower poster area near fire unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 960.0,
+   "fy": 520.0,
+   "in_tok": 3233,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Good Omens poster fire area; label still unreadable, lower poster unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 960.0,
+   "fy": 560.0,
+   "in_tok": 3277,
+   "out_tok": 66
+  },
+  {
+   "observation": "Good Omens poster lower area under gaze still unreadable; fire region near bottom unchecked",
+   "decision": "fixate",
+   "x": 960,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 960.0,
+   "fy": 600.0,
+   "in_tok": 3319,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on lower Good Omens poster fire area; label still unreadable, bottom edge unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 640,
+   "belief_present": 55,
+   "fx": 960.0,
+   "fy": 640.0,
+   "in_tok": 3360,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on lower Good Omens poster fire area; label still unreadable, bottom edge unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 960.0,
+   "fy": 640.0,
+   "in_tok": 3405,
+   "out_tok": 70
+  },
+  {
+   "observation": "Good Omens poster fragments seen repeatedly; label still unreadable. Check the Sneaky poster label near top-left area.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 3451,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on Good Omens poster area still unreadable; the Sneaky poster label near top-left is unchecked.",
+   "decision": "fixate",
+   "x": 1030,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 940.0,
+   "fy": 330.0,
+   "in_tok": 3503,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Guava poster; bottom edge shows partial 'AMAZ' text, not the target label.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 690,
+   "belief_present": 55,
+   "fx": 1030.0,
+   "fy": 640.0,
+   "in_tok": 3552,
+   "out_tok": 589
+  },
+  {
+   "observation": "Gaze on Guava poster bottom; AMAZON text partly visible below it, Good Omens label still unconfirmed.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 1040.0,
+   "fy": 690.0,
+   "in_tok": 3598,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on Guava Island poster bottom; AMAZON ORIGINAL text partly visible, Good Omens label not confirmed.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 1060.0,
+   "fy": 690.0,
+   "in_tok": 3650,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on Guava Island poster bottom; AMAZON ORIGINAL text visible but Good Omens label not confirmed.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 1080.0,
+   "fy": 700.0,
+   "in_tok": 3707,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze shows Guava Island poster bottom with AMAZON ORIGINAL text; Good Omens label still not confirmed.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 1100.0,
+   "fy": 700.0,
+   "in_tok": 3762,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on Good Omens poster top area still unreadable; bottom edge AMAZON ORIGINAL text seen but no Good Omens label confirmed.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 3818,
+   "out_tok": 88
+  },
+  {
+   "observation": "Good Omens poster bottom edge near x~950, y~700 is still unchecked.",
+   "decision": "fixate",
+   "x": 950,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 3882,
+   "out_tok": 371
+  },
+  {
+   "observation": "Gaze at Good Omens poster bottom edge; text still unreadable, bottom area near x~950 unchecked.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 705,
+   "belief_present": 60,
+   "fx": 950.0,
+   "fy": 700.0,
+   "in_tok": 3920,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at Good Omens poster bottom edge; label still unreadable, the lower-left poster corner remains unchecked.",
+   "decision": "fixate",
+   "x": 930,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 940.0,
+   "fy": 705.0,
+   "in_tok": 3969,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on Good Omens poster center still unreadable; lower-left corner unchecked, Sneaky poster label top-left unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 930.0,
+   "fy": 600.0,
+   "in_tok": 4020,
+   "out_tok": 80
+  },
+  {
+   "observation": "Good Omens label still unreadable; check the small ORIGINAL text under The Wall poster.",
+   "decision": "fixate",
+   "x": 925,
+   "y": 325,
+   "belief_present": 50,
+   "fx": 900.0,
+   "fy": 350.0,
+   "in_tok": 4076,
+   "out_tok": 401
+  },
+  {
+   "observation": "Good Omens poster under gaze still unreadable; checking the Sneaky poster label top-left area.",
+   "decision": "fixate",
+   "x": 945,
+   "y": 320,
+   "belief_present": 60,
+   "fx": 925.0,
+   "fy": 325.0,
+   "in_tok": 4117,
+   "out_tok": 67
+  },
+  {
+   "observation": "Good Omens poster under gaze still unreadable; lower-left corner and Sneaky label unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 290,
+   "belief_present": 55,
+   "fx": 945.0,
+   "fy": 320.0,
+   "in_tok": 4160,
+   "out_tok": 75
+  },
+  {
+   "observation": "Good Omens label still unreadable near the central poster; right-side posters remain unchecked.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 290.0,
+   "in_tok": 4206,
+   "out_tok": 425
+  },
+  {
+   "observation": "Gaze on HWN poster at right; Good Omens label not here, right-side posters unchecked.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1300.0,
+   "fy": 420.0,
+   "in_tok": 4246,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp view shows AMAZON ORIGINAL text on right poster; title below still unclear.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 685,
+   "belief_present": 60,
+   "fx": 1300.0,
+   "fy": 600.0,
+   "in_tok": 4289,
+   "out_tok": 419
+  },
+  {
+   "observation": "Current gaze shows Man in the High Castle poster with AMAZON ORIGINAL text; not Good Omens.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 1300.0,
+   "fy": 685.0,
+   "in_tok": 4332,
+   "out_tok": 74
+  },
+  {
+   "observation": "Good Omens art panel spans left-center; its lower-left title area remains unchecked.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 1300.0,
+   "fy": 700.0,
+   "in_tok": 4382,
+   "out_tok": 403
+  },
+  {
+   "observation": "Good Omens poster center seen repeatedly, title still unreadable; lower-left title area unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 800.0,
+   "fy": 620.0,
+   "in_tok": 4420,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Good Omens poster center; title still unreadable, lower-left title area unchecked.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 640.0,
+   "in_tok": 4464,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Good Omens poster center; title still unreadable, lower-left title area unchecked.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 880.0,
+   "fy": 660.0,
+   "in_tok": 4506,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on lower-left of Good Omens art; title still unreadable, moving to unexplored bottom-left area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 680,
+   "belief_present": 55,
+   "fx": 830.0,
+   "fy": 690.0,
+   "in_tok": 4548,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at lower-left of globe art; no readable Good Omens title here, bottom-left area still blurry.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 680.0,
+   "in_tok": 4596,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-center light blue area; nothing relevant here, Good Omens label still unconfirmed.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 640.0,
+   "fy": 780.0,
+   "in_tok": 4642,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right-top poster at (1310,270) is unchecked; Good Omens label not seen yet.",
+   "decision": "fixate",
+   "x": 1310,
+   "y": 270,
+   "belief_present": 45,
+   "fx": 1000.0,
+   "fy": 330.0,
+   "in_tok": 4690,
+   "out_tok": 568
+  },
+  {
+   "observation": "Gaze on Jack Ryan poster; Good Omens label not here. Good Omens art is left-center, label unchecked at lower area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1310.0,
+   "fy": 270.0,
+   "in_tok": 4732,
+   "out_tok": 80
+  },
+  {
+   "observation": "Good Omens poster centre-left still unreadable; its lower title area unchecked, gaze moves down there.",
+   "decision": "fixate",
+   "x": 950,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 1000.0,
+   "fy": 500.0,
+   "in_tok": 4788,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Good Omens art center; title still unreadable, lower-left title area unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 950.0,
+   "fy": 600.0,
+   "in_tok": 4833,
+   "out_tok": 70
+  },
+  {
+   "observation": "Good Omens art seen repeatedly but title unreadable; lower-left title area unchecked, gaze moves there",
+   "decision": "fixate",
+   "x": 850,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 690.0,
+   "in_tok": 4874,
+   "out_tok": 71
+  },
+  {
+   "observation": "Good Omens art seen repeatedly, title unreadable; unexplored areas remain, e.g. Prime posters at right-middle.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 850.0,
+   "fy": 640.0,
+   "in_tok": 4921,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on right-middle Prime poster; title unreadable, remaining unchecked posters at bottom-right area.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 680,
+   "belief_present": 35,
+   "fx": 1300.0,
+   "fy": 500.0,
+   "in_tok": 4976,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Man in the High Castle poster; bottom-right remains; Good Omens not seen clearly yet.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1300.0,
+   "fy": 680.0,
+   "in_tok": 5025,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Man in High Castle; the Amazon Original poster mid-right (around 1110,500) is unchecked.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 490,
+   "belief_present": 40,
+   "fx": 1300.0,
+   "fy": 600.0,
+   "in_tok": 5074,
+   "out_tok": 626
+  },
+  {
+   "observation": "Gaze is now on the Good Omens poster at center-right; the label is within the red circle but still hard to read.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 500,
+   "belief_present": 70,
+   "fx": 1110.0,
+   "fy": 490.0,
+   "in_tok": 5125,
+   "out_tok": 70
+  },
+  {
+   "observation": "Good Omens poster with AMAZON ORIGINAL label sits under the red circle at center-right.",
+   "decision": "found",
+   "x": 1110,
+   "y": 500,
+   "belief_present": 85,
+   "fx": 1110.0,
+   "fy": 500.0,
+   "in_tok": 5171,
+   "out_tok": 278
+  }
+ ]
+}

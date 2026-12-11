@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "104fea",
+  "patience": 12,
+  "speed": -0.212,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   130.0
+  ],
+  [
+   240.0,
+   60.0
+  ],
+  [
+   120.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:50:23+00:00",
+ "seconds": 12.1,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   281.9,
+   189.3
+  ],
+  [
+   305.8,
+   132.9
+  ],
+  [
+   244.0,
+   33.6
+  ],
+  [
+   101.3,
+   65.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  101,
+  65
+ ],
+ "steps": [
+  {
+   "observation": "Blurred interior scene with window frame; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1969,
+   "out_tok": 56
+  },
+  {
+   "observation": "Sharp text near gaze reads 'her mother sets' and blurred text above; target 'Information' not yet seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 281.9,
+   "fy": 189.3,
+   "in_tok": 2014,
+   "out_tok": 72
+  },
+  {
+   "observation": "Text near gaze reads 'per during a a' above 'her mother sets'; no Information yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 305.8,
+   "fy": 132.9,
+   "in_tok": 2062,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp text near gaze shows a red-tinted label box at top-left, not Information yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 244.0,
+   "fy": 33.6,
+   "in_tok": 2103,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows red-outlined Information label at top-left, matching target text.",
+   "decision": "found",
+   "x": 101,
+   "y": 65,
+   "belief_present": 95,
+   "fx": 101.3,
+   "fy": 65.6,
+   "in_tok": 2143,
+   "out_tok": 57
+  }
+ ]
+}

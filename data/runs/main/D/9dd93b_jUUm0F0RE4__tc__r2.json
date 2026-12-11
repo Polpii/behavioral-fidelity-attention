@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "9dd93b_jUUm0F0RE4",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:40:14+00:00",
+ "seconds": 5.7,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   200.0,
+   200.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  222,
+  184
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; periphery shows dark blobs top and left, colour patches bottom.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1867,
+   "out_tok": 63
+  },
+  {
+   "observation": "Green Travels label on image card at top-left, under gaze; target text visible.",
+   "decision": "found",
+   "x": 222,
+   "y": 184,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 200.0,
+   "in_tok": 1919,
+   "out_tok": 56
+  }
+ ]
+}

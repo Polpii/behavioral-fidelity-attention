@@ -1,0 +1,355 @@
+{
+ "agent": "C",
+ "task_id": "49fc6a_0cnrj9RbTt",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:35:28+00:00",
+ "seconds": 104.1,
+ "W": 1024,
+ "H": 769,
+ "fixations": [
+  [
+   512.0,
+   384.5
+  ],
+  [
+   300.0,
+   150.0
+  ],
+  [
+   150.0,
+   420.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   150.0,
+   705.0
+  ],
+  [
+   400.0,
+   520.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   750.0,
+   180.0
+  ],
+  [
+   800.0,
+   450.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   960.0,
+   300.0
+  ],
+  [
+   980.0,
+   120.0
+  ],
+  [
+   1000.0,
+   40.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   960.0,
+   650.0
+  ],
+  [
+   990.0,
+   690.0
+  ],
+  [
+   1000.0,
+   720.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1000,
+  720
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with a sidebar list and a red-circled Open item; no clear target match yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 512.0,
+   "fy": 384.5,
+   "in_tok": 1879,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred search results list; left items unclear, no NFC Tag match visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 150.0,
+   "in_tok": 1933,
+   "out_tok": 66
+  },
+  {
+   "observation": "Search results list visible; no NFC Tag On item seen yet; lower list items unexamined.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 150.0,
+   "fy": 420.0,
+   "in_tok": 1970,
+   "out_tok": 64
+  },
+  {
+   "observation": "Search results list blurred; lower area and Apps section unexamined, no NFC Tag match seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 150.0,
+   "fy": 600.0,
+   "in_tok": 2010,
+   "out_tok": 68
+  },
+  {
+   "observation": "Search results show power settings items; no NFC Tag On visible; Apps section unexamined at bottom.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 705,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 300.0,
+   "in_tok": 2054,
+   "out_tok": 67
+  },
+  {
+   "observation": "Search results are power-related; Apps section at bottom unexamined, no NFC Tag match seen.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 150.0,
+   "fy": 705.0,
+   "in_tok": 2097,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows power search results; no NFC Tag On seen. Apps section near bottom unexamined.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 400.0,
+   "fy": 520.0,
+   "in_tok": 2139,
+   "out_tok": 67
+  },
+  {
+   "observation": "Search results are power-related; Apps section and lower-right area still unexamined, no NFC Tag match seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 640.0,
+   "in_tok": 2182,
+   "out_tok": 69
+  },
+  {
+   "observation": "Search results are power-related; no NFC Tag On seen; right pane unexamined.",
+   "decision": "fixate",
+   "x": 750,
+   "y": 180,
+   "belief_present": 30,
+   "fx": 300.0,
+   "fy": 660.0,
+   "in_tok": 2227,
+   "out_tok": 61
+  },
+  {
+   "observation": "Right pane mostly unexamined; power results shown, no NFC Tag On seen yet.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 450,
+   "belief_present": 40,
+   "fx": 750.0,
+   "fy": 180.0,
+   "in_tok": 2264,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right pane mostly blurred; lower-right area unexamined, no NFC Tag On seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 800.0,
+   "fy": 450.0,
+   "in_tok": 2304,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right pane lower area blurred; no NFC Tag On seen yet; search results all power-related.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 900.0,
+   "fy": 600.0,
+   "in_tok": 2348,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right pane lower area and bottom-left unexamined; no NFC Tag match seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 700.0,
+   "fy": 600.0,
+   "in_tok": 2389,
+   "out_tok": 65
+  },
+  {
+   "observation": "Searched most regions; power results dominate; top-right and far-right strip unexamined.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 400.0,
+   "in_tok": 2430,
+   "out_tok": 61
+  },
+  {
+   "observation": "Searched most regions; no NFC Tag On seen; top-right and far-right strip unexamined.",
+   "decision": "fixate",
+   "x": 980,
+   "y": 120,
+   "belief_present": 25,
+   "fx": 960.0,
+   "fy": 300.0,
+   "in_tok": 2467,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-right corner area near gaze is unexamined; searched most regions, no NFC Tag On seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 40,
+   "belief_present": 25,
+   "fx": 980.0,
+   "fy": 120.0,
+   "in_tok": 2509,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-right corner; most regions searched, no NFC Tag On seen; far-right strip remains.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 40.0,
+   "in_tok": 2554,
+   "out_tok": 71
+  },
+  {
+   "observation": "Far-right strip mid-height unexamined; current gaze region shows only red circle, no target seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 30,
+   "fx": 1000.0,
+   "fy": 400.0,
+   "in_tok": 2601,
+   "out_tok": 67
+  },
+  {
+   "observation": "Far-right strip mostly searched; remaining unexamined area is bottom-right corner near taskbar.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 650,
+   "belief_present": 25,
+   "fx": 1000.0,
+   "fy": 200.0,
+   "in_tok": 2644,
+   "out_tok": 68
+  },
+  {
+   "observation": "Most regions searched; bottom-right corner near taskbar remains unexamined, no NFC Tag On seen.",
+   "decision": "fixate",
+   "x": 990,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 960.0,
+   "fy": 650.0,
+   "in_tok": 2688,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-right near taskbar is the last unexamined area; gaze currently there with no target seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 720,
+   "belief_present": 25,
+   "fx": 990.0,
+   "fy": 690.0,
+   "in_tok": 2735,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-right corner near taskbar is the last unexamined area; red circle present but no target seen yet.",
+   "decision": "absent",
+   "x": 1000,
+   "y": 720,
+   "belief_present": 8,
+   "fx": 1000.0,
+   "fy": 720.0,
+   "in_tok": 2778,
+   "out_tok": 68
+  }
+ ]
+}

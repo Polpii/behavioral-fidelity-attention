@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "0bdd56_b1aPacorot__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "aa5b0c",
+  "patience": 34,
+  "speed": 0.148,
+  "hasty": 0.044,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   215.0
+  ],
+  [
+   180.0,
+   230.0
+  ],
+  [
+   70.0,
+   225.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:52:53+00:00",
+ "seconds": 6.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   241.2,
+   231.6
+  ],
+  [
+   174.5,
+   235.2
+  ],
+  [
+   81.4,
+   225.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  66,
+  228
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Nursing text area; pink labels visible but target not confirmed; peripheral pink text near top.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 215,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1366,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Measurements label, text partly visible; looks like target but needs confirmation with icon.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 241.2,
+   "fy": 231.6,
+   "in_tok": 1425,
+   "out_tok": 71
+  },
+  {
+   "observation": "Measurements label visible at gaze; target has giraffe icon left of text, icon not yet confirmed",
+   "decision": "fixate",
+   "x": 70,
+   "y": 225,
+   "belief_present": 70,
+   "fx": 174.5,
+   "fy": 235.2,
+   "in_tok": 1467,
+   "out_tok": 67
+  },
+  {
+   "observation": "Giraffe icon with Measurements text is at gaze; matches target closely.",
+   "decision": "found",
+   "x": 66,
+   "y": 228,
+   "belief_present": 92,
+   "fx": 81.4,
+   "fy": 225.5,
+   "in_tok": 1510,
+   "out_tok": 57
+  }
+ ]
+}

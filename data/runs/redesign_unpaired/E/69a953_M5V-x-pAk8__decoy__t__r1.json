@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "69a953_M5V-x-pAk8__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b840f",
+  "patience": 38,
+  "speed": 0.539,
+  "hasty": 0.474,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   180.0,
+   80.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:37+00:00",
+ "seconds": 4.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   201.7,
+   188.6
+  ],
+  [
+   184.3,
+   84.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  184,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Central list shows Argon, Barium, Alarm items; no 'Choose Ringtone' read yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1343,
+   "out_tok": 76
+  },
+  {
+   "observation": "Dialog list of alarm sounds visible; current gaze shows None and 02bd2Alarm, no Choose Ringtone title read yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 80,
+   "belief_present": 35,
+   "fx": 201.7,
+   "fy": 188.6,
+   "in_tok": 1408,
+   "out_tok": 86
+  },
+  {
+   "observation": "Current gaze shows the title area; 'Choose Ringtone' appears at top, reading it clearly now.",
+   "decision": "found",
+   "x": 184,
+   "y": 72,
+   "belief_present": 95,
+   "fx": 184.3,
+   "fy": 84.0,
+   "in_tok": 1465,
+   "out_tok": 67
+  }
+ ]
+}

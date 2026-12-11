@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "862bf5_YQDZjKEFs9",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:44:05+00:00",
+ "seconds": 3.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   455.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  455
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on instruction text; orange button below reads something like 'INSTALL' blurred",
+   "decision": "fixate",
+   "x": 206,
+   "y": 455,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1238,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange button at center reads INSTALL clearly within gaze circle; matches target.",
+   "decision": "found",
+   "x": 206,
+   "y": 455,
+   "belief_present": 92,
+   "fx": 206.0,
+   "fy": 455.0,
+   "in_tok": 1290,
+   "out_tok": 59
+  }
+ ]
+}

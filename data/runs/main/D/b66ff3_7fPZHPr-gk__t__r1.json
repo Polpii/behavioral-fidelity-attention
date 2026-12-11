@@ -1,0 +1,659 @@
+{
+ "agent": "D",
+ "task_id": "b66ff3_7fPZHPr-gk",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:17:11+00:00",
+ "seconds": 110.6,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   300.0,
+   380.0
+  ],
+  [
+   300.0,
+   260.0
+  ],
+  [
+   470.0,
+   260.0
+  ],
+  [
+   760.0,
+   270.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   950.0,
+   540.0
+  ],
+  [
+   950.0,
+   620.0
+  ],
+  [
+   950.0,
+   700.0
+  ],
+  [
+   980.0,
+   470.0
+  ],
+  [
+   980.0,
+   380.0
+  ],
+  [
+   470.0,
+   640.0
+  ],
+  [
+   470.0,
+   700.0
+  ],
+  [
+   400.0,
+   770.0
+  ],
+  [
+   150.0,
+   720.0
+  ],
+  [
+   110.0,
+   770.0
+  ],
+  [
+   60.0,
+   655.0
+  ],
+  [
+   60.0,
+   580.0
+  ],
+  [
+   480.0,
+   555.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   600.0,
+   605.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   760.0,
+   560.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   260.0,
+   460.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   120.0,
+   620.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   200.0,
+   380.0
+  ],
+  [
+   1000.0,
+   580.0
+  ],
+  [
+   600.0,
+   380.0
+  ],
+  [
+   130.0,
+   420.0
+  ],
+  [
+   100.0,
+   470.0
+  ],
+  [
+   60.0,
+   500.0
+  ],
+  [
+   600.0,
+   240.0
+  ],
+  [
+   900.0,
+   250.0
+  ],
+  [
+   955.0,
+   215.0
+  ],
+  [
+   1000.0,
+   190.0
+  ],
+  [
+   1000.0,
+   125.0
+  ],
+  [
+   1010.0,
+   60.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1010,
+  57
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text block center; menu-like items on right, nothing readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2250,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze at left text block; no Tutorials label readable yet; try top-left cards area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 380.0,
+   "in_tok": 2297,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on card edge; left card region blurred, no Tutorials label readable yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 300.0,
+   "fy": 260.0,
+   "in_tok": 2336,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on LibreOffice card; no Tutorials label readable here, try right card area.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 270,
+   "belief_present": 60,
+   "fx": 470.0,
+   "fy": 260.0,
+   "in_tok": 2374,
+   "out_tok": 63
+  },
+  {
+   "observation": "WinMount card sharp; no Tutorials label visible; remaining unseen areas are lower and right regions.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 760.0,
+   "fy": 270.0,
+   "in_tok": 2413,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on right menu edge; menu items partly readable, no Tutorials label yet.",
+   "decision": "fixate",
+   "x": 950,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 600.0,
+   "in_tok": 2458,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right menu partly readable; Tutorials not visible yet; check lower menu items.",
+   "decision": "fixate",
+   "x": 950,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 950.0,
+   "fy": 540.0,
+   "in_tok": 2497,
+   "out_tok": 61
+  },
+  {
+   "observation": "Right menu items readable: Economics, Games, Graphics, Internet, Live Commun, Mobiles, Mozilla; lower items unread.",
+   "decision": "fixate",
+   "x": 950,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 950.0,
+   "fy": 620.0,
+   "in_tok": 2534,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current view shows lower menu items Privacy, Security, Screen Savers, Sys Utils, Web Design; no Tutorials yet.",
+   "decision": "fixate",
+   "x": 980,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 950.0,
+   "fy": 700.0,
+   "in_tok": 2592,
+   "out_tok": 85
+  },
+  {
+   "observation": "Right menu items read; no Tutorials label visible; top menu items blurred, check upper menu entries.",
+   "decision": "fixate",
+   "x": 980,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 980.0,
+   "fy": 470.0,
+   "in_tok": 2648,
+   "out_tok": 72
+  },
+  {
+   "observation": "Right menu items read; Audio, Coding, Computer Network sharp, no Tutorials; remaining unseen areas are left cards and bottom.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 980.0,
+   "fy": 380.0,
+   "in_tok": 2691,
+   "out_tok": 87
+  },
+  {
+   "observation": "Center list shows Windows Themes, Puzzle solving, Converting, Ad Stoppers; no Tutorials readable yet",
+   "decision": "fixate",
+   "x": 470,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 640.0,
+   "in_tok": 2749,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current view shows center list items around gaze; Tutorials not readable, bottom-left unseen",
+   "decision": "fixate",
+   "x": 400,
+   "y": 770,
+   "belief_present": 40,
+   "fx": 470.0,
+   "fy": 700.0,
+   "in_tok": 2802,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom row sharp here: Codecs, Conversion, Televis; no Tutorials. Left-bottom area still unread.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 720,
+   "belief_present": 35,
+   "fx": 400.0,
+   "fy": 770.0,
+   "in_tok": 2842,
+   "out_tok": 81
+  },
+  {
+   "observation": "Bottom-left links blurred; left-bottom area unread, Tutorials may be there",
+   "decision": "fixate",
+   "x": 110,
+   "y": 770,
+   "belief_present": 35,
+   "fx": 150.0,
+   "fy": 720.0,
+   "in_tok": 2894,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left links blurred; current gaze region read, no Tutorials label visible yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 655,
+   "belief_present": 40,
+   "fx": 110.0,
+   "fy": 770.0,
+   "in_tok": 2932,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze region shows left list items; Tutorials not readable here yet. Upper-middle list area unread.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 580,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 655.0,
+   "in_tok": 2972,
+   "out_tok": 74
+  },
+  {
+   "observation": "Left list sharp near gaze; no Tutorials. Upper-middle center list area still unread around y=555.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 555,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 580.0,
+   "in_tok": 3017,
+   "out_tok": 74
+  },
+  {
+   "observation": "Center list top area around y=555 partly read; Tutorials not seen yet, check upper-middle list.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 480.0,
+   "fy": 555.0,
+   "in_tok": 3062,
+   "out_tok": 67
+  },
+  {
+   "observation": "Center list top row partly read; Tutorials not seen. Upper-middle list around y=600 at x=600 unread.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 605,
+   "belief_present": 40,
+   "fx": 400.0,
+   "fy": 600.0,
+   "in_tok": 3105,
+   "out_tok": 72
+  },
+  {
+   "observation": "Center list around gaze partly read; Tutorials not seen. Unread area near x=600,y=555 to 700.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 600.0,
+   "fy": 605.0,
+   "in_tok": 3153,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows Antivirus and Internet Download Managers sharp; Tutorials not visible; unread area near x=700,y=555.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 650.0,
+   "in_tok": 3200,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current view around gaze shows center list items; Tutorials still not readable, unread area near x=700,y=555 remains",
+   "decision": "fixate",
+   "x": 760,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 700.0,
+   "fy": 560.0,
+   "in_tok": 3254,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows center list items; Tutorials not readable; unread areas remain in upper-middle list and left cards.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 760.0,
+   "fy": 560.0,
+   "in_tok": 3301,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows Antivirus and nearby list items; Tutorials not readable; left cards region still unread.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 460,
+   "belief_present": 35,
+   "fx": 640.0,
+   "fy": 700.0,
+   "in_tok": 3349,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on left card area; card text blurred, no Tutorials label readable; unread regions remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 260.0,
+   "fy": 460.0,
+   "in_tok": 3395,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows Audio & Mp3 downloads row; no Tutorials label readable; unread areas remain around left cards.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 560.0,
+   "in_tok": 3437,
+   "out_tok": 76
+  },
+  {
+   "observation": "Many regions read, no Tutorials label seen; left cards region mostly blurred, bottom-left partly unread.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 560.0,
+   "in_tok": 3489,
+   "out_tok": 76
+  },
+  {
+   "observation": "Many regions read; no Tutorials label seen; left cards area still blurred, unread.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 120.0,
+   "fy": 620.0,
+   "in_tok": 3536,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on left card area; card text blurred, no Tutorials label readable; left cards unread.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 420.0,
+   "in_tok": 3574,
+   "out_tok": 70
+  },
+  {
+   "observation": "Left card region still blurred; Tutorials not readable yet, unread areas remain near top-left cards and bottom-left.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 580,
+   "belief_present": 35,
+   "fx": 200.0,
+   "fy": 380.0,
+   "in_tok": 3615,
+   "out_tok": 79
+  },
+  {
+   "observation": "Right menu read; Tutorials not present; many regions checked, left cards blurred and unread.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 1000.0,
+   "fy": 580.0,
+   "in_tok": 3665,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many regions checked; no Tutorials label seen; left cards area still blurred and unread.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 600.0,
+   "fy": 380.0,
+   "in_tok": 3705,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; Tutorials not seen; left card text still blurred and unread near gaze.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 130.0,
+   "fy": 420.0,
+   "in_tok": 3744,
+   "out_tok": 65
+  },
+  {
+   "observation": "Many regions checked; left card area near gaze still blurred, no Tutorials label seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 470.0,
+   "in_tok": 3785,
+   "out_tok": 63
+  },
+  {
+   "observation": "Many regions checked; Tutorials not seen; top-right menu and top area unexamined",
+   "decision": "fixate",
+   "x": 600,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 60.0,
+   "fy": 500.0,
+   "in_tok": 3824,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at top-middle; top header area unexamined, no Tutorials label seen after many fixations.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 25,
+   "fx": 600.0,
+   "fy": 240.0,
+   "in_tok": 3862,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at top-right corner; top-right menu buttons blurred, unexamined area near header buttons.",
+   "decision": "fixate",
+   "x": 955,
+   "y": 215,
+   "belief_present": 30,
+   "fx": 900.0,
+   "fy": 250.0,
+   "in_tok": 3905,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-right menu buttons blurred; gaze near NEW/MOST/BEST buttons, Tutorials label not readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 190,
+   "belief_present": 35,
+   "fx": 955.0,
+   "fy": 215.0,
+   "in_tok": 3949,
+   "out_tok": 84
+  },
+  {
+   "observation": "Top-right menu buttons blurred; header buttons DRIVE, NEW DOWN, MOST POP, BEST... unread; Tutorials not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 125,
+   "belief_present": 40,
+   "fx": 1000.0,
+   "fy": 190.0,
+   "in_tok": 4004,
+   "out_tok": 90
+  },
+  {
+   "observation": "Gaze on DRIVERS button; top button labelled Tutorials at top-right appears partially visible, need to read it.",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 125.0,
+   "in_tok": 4070,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on DRIVERS button; the TUTORIALS button sits just above, at top-right, within the red circle.",
+   "decision": "found",
+   "x": 1010,
+   "y": 57,
+   "belief_present": 92,
+   "fx": 1010.0,
+   "fy": 60.0,
+   "in_tok": 4120,
+   "out_tok": 71
+  }
+ ]
+}

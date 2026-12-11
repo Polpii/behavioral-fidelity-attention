@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "0bdd56_b1aPacorot",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:27:40+00:00",
+ "seconds": 3.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   197.7,
+   213.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  210,
+  228
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Nursing/Pumping labels; peripheral blur, no Measurements visible yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1323,
+   "out_tok": 67
+  },
+  {
+   "observation": "Measurements label is sharp inside the red circle, centered near the gaze point.",
+   "decision": "found",
+   "x": 210,
+   "y": 228,
+   "belief_present": 97,
+   "fx": 197.7,
+   "fy": 213.5,
+   "in_tok": 1379,
+   "out_tok": 127
+  }
+ ]
+}

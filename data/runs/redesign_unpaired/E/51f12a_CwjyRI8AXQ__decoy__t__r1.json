@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "51f12a_CwjyRI8AXQ__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a68870",
+  "patience": 18,
+  "speed": 0.101,
+  "hasty": 0.228,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   120.0
+  ],
+  [
+   380.0,
+   125.0
+  ],
+  [
+   371.0,
+   129.0
+  ],
+  [
+   380.0,
+   122.0
+  ],
+  [
+   389.0,
+   52.0
+  ],
+  [
+   390.0,
+   52.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   208.0,
+   555.0
+  ],
+  [
+   209.0,
+   555.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   120.0,
+   400.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   307.0,
+   470.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   175.0
+  ],
+  [
+   215.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:02:49+00:00",
+ "seconds": 25.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   321.1,
+   142.7
+  ],
+  [
+   371.7,
+   129.7
+  ],
+  [
+   371.0,
+   129.0
+  ],
+  [
+   376.6,
+   119.7
+  ],
+  [
+   375.6,
+   53.6
+  ],
+  [
+   388.5,
+   50.2
+  ],
+  [
+   220.6,
+   627.2
+  ],
+  [
+   209.6,
+   555.3
+  ],
+  [
+   209.0,
+   555.0
+  ],
+  [
+   335.2,
+   659.8
+  ],
+  [
+   91.7,
+   363.0
+  ],
+  [
+   307.7,
+   318.9
+  ],
+  [
+   295.3,
+   481.4
+  ],
+  [
+   324.5,
+   305.5
+  ],
+  [
+   297.0,
+   194.2
+  ],
+  [
+   299.8,
+   175.9
+  ],
+  [
+   215.2,
+   175.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  207,
+  175
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view shows only large textured blobs; no readable label yet near center.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1339,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows a small white button-like element at top right, text unreadable; need closer look",
+   "decision": "fixate",
+   "x": 380,
+   "y": 125,
+   "belief_present": 35,
+   "fx": 321.1,
+   "fy": 142.7,
+   "in_tok": 1390,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows a small white icon-like button at top right; label unreadable up close.",
+   "decision": "fixate",
+   "x": 371,
+   "y": 129,
+   "belief_present": 40,
+   "fx": 371.7,
+   "fy": 129.7,
+   "in_tok": 1428,
+   "out_tok": 61
+  },
+  {
+   "observation": "Small white icon button at top right under gaze; label still unreadable, needs closer check",
+   "decision": "fixate",
+   "x": 380,
+   "y": 122,
+   "belief_present": 35,
+   "fx": 371.0,
+   "fy": 129.0,
+   "in_tok": 1465,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on small icon button at top right; label still unreadable, need to check other candidates",
+   "decision": "fixate",
+   "x": 389,
+   "y": 52,
+   "belief_present": 30,
+   "fx": 376.6,
+   "fy": 119.7,
+   "in_tok": 1501,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on top-right icon area; small button labels still unreadable; checking the bar's dark overflow region",
+   "decision": "fixate",
+   "x": 390,
+   "y": 52,
+   "belief_present": 40,
+   "fx": 375.6,
+   "fy": 53.6,
+   "in_tok": 1538,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at top-right icon area; small buttons still unreadable; lower-left and bottom regions unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 388.5,
+   "fy": 50.2,
+   "in_tok": 1582,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near a FILL button; the orange-outlined box above is unexplored and may hold VIEW.",
+   "decision": "fixate",
+   "x": 208,
+   "y": 555,
+   "belief_present": 45,
+   "fx": 220.6,
+   "fy": 627.2,
+   "in_tok": 1629,
+   "out_tok": 167
+  },
+  {
+   "observation": "Current gaze on orange-outlined box in center; its label is small, reading a plus sign, not VIEW clearly.",
+   "decision": "fixate",
+   "x": 209,
+   "y": 555,
+   "belief_present": 35,
+   "fx": 209.6,
+   "fy": 555.3,
+   "in_tok": 1673,
+   "out_tok": 77
+  },
+  {
+   "observation": "Orange-outlined box under gaze reads a plus sign, not VIEW; bottom FILL button partly seen; need other candidates.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 209.0,
+   "fy": 555.0,
+   "in_tok": 1721,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze on FILL AND SIGN button; its label is not VIEW, and the remaining unexplored areas are the mid-screen and lower-left.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 335.2,
+   "fy": 659.8,
+   "in_tok": 1775,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze on central-left red circle area; large blank dark region, no readable VIEW label yet; unexplored mid-screen remains.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 91.7,
+   "fy": 363.0,
+   "in_tok": 1834,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze mid-screen shows dark blank area; no readable VIEW label; unexplored regions remain.",
+   "decision": "fixate",
+   "x": 307,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 307.7,
+   "fy": 318.9,
+   "in_tok": 1887,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze mid-screen shows dark blank area; unexplored regions remain, including upper-middle and right side.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 295.3,
+   "fy": 481.4,
+   "in_tok": 1933,
+   "out_tok": 71
+  },
+  {
+   "observation": "Mid-screen and top-right checked; upper-middle and right side remain unexplored, no VIEW label seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 324.5,
+   "fy": 305.5,
+   "in_tok": 1980,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze mid-top; the grey band near top shows a faint label area; unexplored upper-middle remains, no VIEW seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 175,
+   "belief_present": 45,
+   "fx": 297.0,
+   "fy": 194.2,
+   "in_tok": 2029,
+   "out_tok": 79
+  },
+  {
+   "observation": "Grey band near gaze shows a partial label fragment at left, possibly VIEW; needs close check.",
+   "decision": "fixate",
+   "x": 215,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 299.8,
+   "fy": 175.9,
+   "in_tok": 2084,
+   "out_tok": 175
+  },
+  {
+   "observation": "Gaze at grey band; the VIEW label is visible at the left of the grey band, now sharp in red circle.",
+   "decision": "found",
+   "x": 207,
+   "y": 175,
+   "belief_present": 90,
+   "fx": 215.2,
+   "fy": 175.1,
+   "in_tok": 2127,
+   "out_tok": 73
+  }
+ ]
+}

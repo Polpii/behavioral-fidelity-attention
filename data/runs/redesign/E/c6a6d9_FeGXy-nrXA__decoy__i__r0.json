@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "f34813",
+  "patience": 28,
+  "speed": 0.152,
+  "hasty": 0.013,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   120.0
+  ],
+  [
+   150.0,
+   620.0
+  ],
+  [
+   600.0,
+   180.0
+  ],
+  [
+   100.0,
+   330.0
+  ],
+  [
+   150.0,
+   380.0
+  ],
+  [
+   147.0,
+   378.0
+  ],
+  [
+   60.0,
+   340.0
+  ],
+  [
+   60.0,
+   290.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   120.0,
+   700.0
+  ],
+  [
+   120.0,
+   800.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   640.0,
+   840.0
+  ],
+  [
+   600.0,
+   870.0
+  ],
+  [
+   60.0,
+   872.0
+  ],
+  [
+   60.0,
+   871.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:17:07+00:00",
+ "seconds": 41.8,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   218.2,
+   121.5
+  ],
+  [
+   256.0,
+   601.9
+  ],
+  [
+   628.3,
+   184.4
+  ],
+  [
+   121.8,
+   343.3
+  ],
+  [
+   147.8,
+   378.5
+  ],
+  [
+   146.9,
+   378.0
+  ],
+  [
+   68.3,
+   341.5
+  ],
+  [
+   63.0,
+   286.1
+  ],
+  [
+   213.4,
+   376.8
+  ],
+  [
+   201.7,
+   465.5
+  ],
+  [
+   99.7,
+   695.8
+  ],
+  [
+   118.7,
+   802.8
+  ],
+  [
+   430.7,
+   761.7
+  ],
+  [
+   693.8,
+   815.7
+  ],
+  [
+   596.3,
+   872.5
+  ],
+  [
+   84.5,
+   852.6
+  ],
+  [
+   56.7,
+   867.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  56,
+  870
+ ],
+ "steps": [
+  {
+   "observation": "Blurred crowd photo with red circle; no visible blue-dot-style target yet, periphery shows large colour blocks only.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1886,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows a photo with a red circle; no blue dot icon seen clearly yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 218.2,
+   "fy": 121.5,
+   "in_tok": 1950,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows graduation photo with Apply Today text; no clear target icon seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 256.0,
+   "fy": 601.9,
+   "in_tok": 1989,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on check photo; circle shows Finalist text, no target icon seen yet",
+   "decision": "fixate",
+   "x": 100,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 628.3,
+   "fy": 184.4,
+   "in_tok": 2028,
+   "out_tok": 61
+  },
+  {
+   "observation": "Magenta panel with partially readable text on left; target icon not yet confirmed there.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 121.8,
+   "fy": 343.3,
+   "in_tok": 2065,
+   "out_tok": 61
+  },
+  {
+   "observation": "Magenta panel left shows partial text; target 'How Do I?' not yet seen clearly; check menu items.",
+   "decision": "fixate",
+   "x": 147,
+   "y": 378,
+   "belief_present": 55,
+   "fx": 147.8,
+   "fy": 378.5,
+   "in_tok": 2102,
+   "out_tok": 70
+  },
+  {
+   "observation": "Magenta panel left shows partial menu text; target chevron-style 'How Do I?' not yet confirmed.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 340,
+   "belief_present": 45,
+   "fx": 146.9,
+   "fy": 378.0,
+   "in_tok": 2148,
+   "out_tok": 71
+  },
+  {
+   "observation": "Magenta panel text is partly readable; no How Do I chevron seen yet near left menu.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 290,
+   "belief_present": 40,
+   "fx": 68.3,
+   "fy": 341.5,
+   "in_tok": 2195,
+   "out_tok": 64
+  },
+  {
+   "observation": "Magenta panel menu visible; no How Do I chevron seen yet; top-left area unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 63.0,
+   "fy": 286.1,
+   "in_tok": 2235,
+   "out_tok": 67
+  },
+  {
+   "observation": "Magenta panel left side partly read; no How Do I chevron yet, lower-left unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 213.4,
+   "fy": 376.8,
+   "in_tok": 2278,
+   "out_tok": 66
+  },
+  {
+   "observation": "Magenta panel menu seen; no How Do I chevron yet. Lower-left of panel and lower screen unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 201.7,
+   "fy": 465.5,
+   "in_tok": 2320,
+   "out_tok": 74
+  },
+  {
+   "observation": "Lower-left area sharp now; no How Do I chevron visible; unexplored lower-left blue region and right side remain",
+   "decision": "fixate",
+   "x": 120,
+   "y": 800,
+   "belief_present": 30,
+   "fx": 99.7,
+   "fy": 695.8,
+   "in_tok": 2370,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze in lower footer area; Research list visible, no How Do I chevron seen yet near bottom.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 118.7,
+   "fy": 802.8,
+   "in_tok": 2418,
+   "out_tok": 68
+  },
+  {
+   "observation": "Footer research list visible; no How Do I chevron seen yet; footer right and lower areas unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 840,
+   "belief_present": 45,
+   "fx": 430.7,
+   "fy": 761.7,
+   "in_tok": 2462,
+   "out_tok": 68
+  },
+  {
+   "observation": "Footer right side is blurred; lower-right and bottom-center areas remain unchecked for the How Do I chevron.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 870,
+   "belief_present": 40,
+   "fx": 693.8,
+   "fy": 815.7,
+   "in_tok": 2506,
+   "out_tok": 72
+  },
+  {
+   "observation": "Footer left list shows a 'Do I?' item near bottom; checking it closely.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 872,
+   "belief_present": 55,
+   "fx": 596.3,
+   "fy": 872.5,
+   "in_tok": 2554,
+   "out_tok": 234
+  },
+  {
+   "observation": "Footer list shows 'How Do I?' item near bottom-left, at my gaze region; checking closely",
+   "decision": "fixate",
+   "x": 60,
+   "y": 871,
+   "belief_present": 70,
+   "fx": 84.5,
+   "fy": 852.6,
+   "in_tok": 2591,
+   "out_tok": 67
+  },
+  {
+   "observation": "Footer list shows 'How Do I?' item with chevron near bottom-left, under my gaze.",
+   "decision": "found",
+   "x": 56,
+   "y": 870,
+   "belief_present": 92,
+   "fx": 56.7,
+   "fy": 867.7,
+   "in_tok": 2634,
+   "out_tok": 64
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "51f12a_CwjyRI8AXQ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d3f231",
+  "patience": 21,
+  "speed": 0.078,
+  "hasty": 0.312,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   100.0,
+   600.0
+  ],
+  [
+   330.0,
+   470.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   205.0,
+   178.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:11+00:00",
+ "seconds": 6.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   57.9,
+   634.7
+  ],
+  [
+   350.0,
+   498.8
+  ],
+  [
+   191.1,
+   228.8
+  ],
+  [
+   204.2,
+   182.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  204,
+  176
+ ],
+ "steps": [
+  {
+   "observation": "Central area is plain dark grey; no button visible near gaze; noisy bands at top and bottom.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows plain dark grey; no button visible; bottom-right has noisy texture",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 57.9,
+   "fy": 634.7,
+   "in_tok": 1396,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze area is plain dark grey; no button visible; noisy bands top and bottom-right.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 350.0,
+   "fy": 498.8,
+   "in_tok": 1436,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze shows a grey VIEW-like button at top edge of the circle; needs closer check.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 178,
+   "belief_present": 55,
+   "fx": 191.1,
+   "fy": 228.8,
+   "in_tok": 1477,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze shows a grey VIEW button under the red circle, matching target text.",
+   "decision": "found",
+   "x": 204,
+   "y": 176,
+   "belief_present": 92,
+   "fx": 204.2,
+   "fy": 182.4,
+   "in_tok": 1518,
+   "out_tok": 57
+  }
+ ]
+}

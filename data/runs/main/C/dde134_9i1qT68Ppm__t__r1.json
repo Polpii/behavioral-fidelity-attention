@@ -1,0 +1,85 @@
+{
+ "agent": "C",
+ "task_id": "dde134_9i1qT68Ppm",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:38:09+00:00",
+ "seconds": 15.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   340.0,
+   690.0
+  ],
+  [
+   1000.0,
+   690.0
+  ],
+  [
+   1215.0,
+   690.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1215,
+  690
+ ],
+ "steps": [
+  {
+   "observation": "Blurred page with card grid; center shows a portrait card, text too blurry to read.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 690,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2530,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on first card title; text reads 'Boost Immunity After COVID-19 Vaccination', not target.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 340.0,
+   "fy": 690.0,
+   "in_tok": 2580,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on Cottagecore card; not target. Rightmost card title looks like Coronavirus Updates, unread.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 1000.0,
+   "fy": 690.0,
+   "in_tok": 2628,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on rightmost card; title reads Coronavirus Outbreak: Daily Updates, close match.",
+   "decision": "found",
+   "x": 1215,
+   "y": 690,
+   "belief_present": 90,
+   "fx": 1215.0,
+   "fy": 690.0,
+   "in_tok": 2679,
+   "out_tok": 69
+  }
+ ]
+}

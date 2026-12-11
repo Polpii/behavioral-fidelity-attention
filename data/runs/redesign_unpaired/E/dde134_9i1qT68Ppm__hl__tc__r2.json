@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a6d924",
+  "patience": 32,
+  "speed": -0.142,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   250.0
+  ],
+  [
+   1200.0,
+   260.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   870.0,
+   265.0
+  ],
+  [
+   560.0,
+   270.0
+  ],
+  [
+   200.0,
+   260.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:04:39+00:00",
+ "seconds": 17.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   417.3,
+   281.5
+  ],
+  [
+   1219.6,
+   300.9
+  ],
+  [
+   1023.7,
+   276.5
+  ],
+  [
+   874.6,
+   286.1
+  ],
+  [
+   602.7,
+   231.5
+  ],
+  [
+   188.5,
+   273.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  240,
+  265
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows colour blobs; no readable text near centre yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2646,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on orange-highlighted button in top bar; text unreadable; target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 417.3,
+   "fy": 281.5,
+   "in_tok": 2694,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Men's Wellness card in top bar; text readable but not the target.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 1219.6,
+   "fy": 300.9,
+   "in_tok": 2739,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on teal card in top bar; text partly hidden, not the target yet.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 265,
+   "belief_present": 60,
+   "fx": 1023.7,
+   "fy": 276.5,
+   "in_tok": 2776,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze on Parenthood card; text readable, not target. Left card and middle orange card unchecked up close.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 270,
+   "belief_present": 60,
+   "fx": 874.6,
+   "fy": 286.1,
+   "in_tok": 2813,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Nutrition card; text partly obscured. Left card still unchecked closely.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 602.7,
+   "fy": 231.5,
+   "in_tok": 2859,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Coronavirus card text, reads CORONAVIRUS 2021 partly; matches target label.",
+   "decision": "found",
+   "x": 240,
+   "y": 265,
+   "belief_present": 92,
+   "fx": 188.5,
+   "fy": 273.5,
+   "in_tok": 2899,
+   "out_tok": 69
+  }
+ ]
+}

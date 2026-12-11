@@ -1,0 +1,317 @@
+{
+ "agent": "E",
+ "task_id": "08d1eb_eIVxvgIzBd__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "25e98b",
+  "patience": 18,
+  "speed": -0.142,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   593.0,
+   180.0
+  ],
+  [
+   594.0,
+   400.0
+  ],
+  [
+   520.0,
+   560.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   820.0,
+   300.0
+  ],
+  [
+   700.0,
+   130.0
+  ],
+  [
+   600.0,
+   400.0
+  ],
+  [
+   541.0,
+   512.0
+  ],
+  [
+   400.0,
+   320.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   306.0,
+   233.0
+  ],
+  [
+   150.0,
+   180.0
+  ],
+  [
+   1020.0,
+   320.0
+  ],
+  [
+   1020.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:01+00:00",
+ "seconds": 32.1,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   594.7,
+   166.3
+  ],
+  [
+   591.1,
+   423.8
+  ],
+  [
+   516.9,
+   563.0
+  ],
+  [
+   683.4,
+   238.8
+  ],
+  [
+   821.8,
+   302.8
+  ],
+  [
+   690.3,
+   137.9
+  ],
+  [
+   541.4,
+   379.9
+  ],
+  [
+   527.6,
+   521.0
+  ],
+  [
+   433.9,
+   311.9
+  ],
+  [
+   306.8,
+   233.3
+  ],
+  [
+   306.0,
+   232.9
+  ],
+  [
+   165.9,
+   182.5
+  ],
+  [
+   1017.5,
+   170.1
+  ],
+  [
+   1015.4,
+   296.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1020,
+  319
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue striped bands with grey and orange patches; no readable text in periphery.",
+   "decision": "fixate",
+   "x": 593,
+   "y": 180,
+   "belief_present": 45,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1951,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows 'Do you think about Window' text in a blue band; target not readable yet.",
+   "decision": "fixate",
+   "x": 594,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 594.7,
+   "fy": 166.3,
+   "in_tok": 2002,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows grey band with partial text 'ts like.' near bottom; target not readable yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 591.1,
+   "fy": 423.8,
+   "in_tok": 2041,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows blurred bands; no readable disconnect text near gaze yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 516.9,
+   "fy": 563.0,
+   "in_tok": 2082,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows blue band with no readable text; the other bands remain unchecked.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 683.4,
+   "fy": 238.8,
+   "in_tok": 2118,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze on blue band right side; no readable text; checking remaining bands.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 821.8,
+   "fy": 302.8,
+   "in_tok": 2155,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze on top band text about Windows 8; no disconnect label visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 690.3,
+   "fy": 137.9,
+   "in_tok": 2190,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows blue band with partial text 'I think'; no disconnect label readable yet.",
+   "decision": "fixate",
+   "x": 541,
+   "y": 512,
+   "belief_present": 50,
+   "fx": 541.4,
+   "fy": 379.9,
+   "in_tok": 2227,
+   "out_tok": 65
+  },
+  {
+   "observation": "Checked most bands; no disconnect label readable; grey band at left-middle unchecked",
+   "decision": "fixate",
+   "x": 400,
+   "y": 320,
+   "belief_present": 45,
+   "fx": 527.6,
+   "fy": 521.0,
+   "in_tok": 2268,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on 'There's a Windows 8?' band; no disconnect label visible; left-middle band unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 433.9,
+   "fy": 311.9,
+   "in_tok": 2306,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gimmicky and Looks very niche bands checked only partially; target text not readable yet here.",
+   "decision": "fixate",
+   "x": 306,
+   "y": 233,
+   "belief_present": 45,
+   "fx": 306.8,
+   "fy": 233.3,
+   "in_tok": 2355,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gimmicky and Looks very niche bands checked; no disconnect label readable; left blue block unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 180,
+   "belief_present": 45,
+   "fx": 306.0,
+   "fy": 232.9,
+   "in_tok": 2395,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on stranger avatar area; no disconnect label visible; remaining unchecked areas are the right and left periphery elements.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 320,
+   "belief_present": 45,
+   "fx": 165.9,
+   "fy": 182.5,
+   "in_tok": 2441,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on Stranger 2 avatar; no disconnect label seen; unchecked bottom-right and lower periphery remain.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1017.5,
+   "fy": 170.1,
+   "in_tok": 2494,
+   "out_tok": 78
+  },
+  {
+   "observation": "Disconnect button visible in red circle near gaze, label readable now.",
+   "decision": "found",
+   "x": 1020,
+   "y": 319,
+   "belief_present": 97,
+   "fx": 1015.4,
+   "fy": 296.1,
+   "in_tok": 2548,
+   "out_tok": 55
+  }
+ ]
+}

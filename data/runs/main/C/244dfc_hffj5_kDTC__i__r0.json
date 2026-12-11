@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "244dfc_hffj5_kDTC",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:31:50+00:00",
+ "seconds": 23.2,
+ "W": 1185,
+ "H": 669,
+ "fixations": [
+  [
+   592.5,
+   334.5
+  ],
+  [
+   300.0,
+   90.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   130.0,
+   590.0
+  ],
+  [
+   480.0,
+   592.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  480,
+  592
+ ],
+ "steps": [
+  {
+   "observation": "Central figure with pipe and magnifier; no clear Spy label visible yet in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 592.5,
+   "fy": 334.5,
+   "in_tok": 1847,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blurred periphery; central figure seen earlier, no Spy label found yet; check the title and lower area",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 90.0,
+   "in_tok": 1900,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on bottom caption of left card; text is blurred, no Spy label visible.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 600.0,
+   "in_tok": 1943,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Chat caption; no Spy label seen. Central card bottom-left has a small unchecked mark.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 592,
+   "belief_present": 60,
+   "fx": 130.0,
+   "fy": 590.0,
+   "in_tok": 1982,
+   "out_tok": 202
+  },
+  {
+   "observation": "Current gaze shows Spy label text in sharp view at bottom of central card.",
+   "decision": "found",
+   "x": 480,
+   "y": 592,
+   "belief_present": 95,
+   "fx": 480.0,
+   "fy": 592.0,
+   "in_tok": 2029,
+   "out_tok": 62
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "5baa74_FObWKywEcL",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:18:00+00:00",
+ "seconds": 11.8,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   720.0,
+   300.0
+  ],
+  [
+   1080.0,
+   240.0
+  ],
+  [
+   1100.0,
+   325.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1100,
+  325
+ ],
+ "steps": [
+  {
+   "observation": "Central text is blurred academic names; no readable Search button yet, need to check nearby areas.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2544,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blurred nav items Admissions and Pn near top; dark bar under gaze; no readable Search yet.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 240,
+   "belief_present": 55,
+   "fx": 720.0,
+   "fy": 300.0,
+   "in_tok": 2596,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp nav reads Research & Innovation; a dark bar at right shows blurred Search Ce text below.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 325,
+   "belief_present": 70,
+   "fx": 1080.0,
+   "fy": 240.0,
+   "in_tok": 2642,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Search Courses button; text reads Search Courses, matching target label.",
+   "decision": "found",
+   "x": 1100,
+   "y": 325,
+   "belief_present": 90,
+   "fx": 1100.0,
+   "fy": 325.0,
+   "in_tok": 2689,
+   "out_tok": 64
+  }
+ ]
+}

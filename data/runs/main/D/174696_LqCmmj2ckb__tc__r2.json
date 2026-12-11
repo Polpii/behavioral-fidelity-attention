@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "174696_LqCmmj2ckb",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:43:57+00:00",
+ "seconds": 8.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   200.0
+  ],
+  [
+   206.0,
+   440.0
+  ],
+  [
+   206.0,
+   90.0
+  ],
+  [
+   206.0,
+   46.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  46
+ ],
+ "steps": [
+  {
+   "observation": "Central text about route planning and traffic info; no clear target yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1247,
+   "out_tok": 61
+  },
+  {
+   "observation": "Central text about better experience; no Disclaimer of Privacy visible yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 440,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 200.0,
+   "in_tok": 1297,
+   "out_tok": 71
+  },
+  {
+   "observation": "Central text about anonymous data and consent; no Disclaimer of Privacy label clearly visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 440.0,
+   "in_tok": 1339,
+   "out_tok": 73
+  },
+  {
+   "observation": "Header bar at top appears to read 'isclaimer of Privacy' in periphery; needs a sharp check",
+   "decision": "fixate",
+   "x": 206,
+   "y": 46,
+   "belief_present": 85,
+   "fx": 206.0,
+   "fy": 90.0,
+   "in_tok": 1383,
+   "out_tok": 274
+  },
+  {
+   "observation": "Gaze on header reads 'Disclaimer of Privacy' clearly in red circle, matching target label.",
+   "decision": "found",
+   "x": 206,
+   "y": 46,
+   "belief_present": 95,
+   "fx": 206.0,
+   "fy": 46.0,
+   "in_tok": 1428,
+   "out_tok": 67
+  }
+ ]
+}

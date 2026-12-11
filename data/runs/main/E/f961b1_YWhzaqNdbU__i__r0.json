@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "f961b1_YWhzaqNdbU",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "e1d506",
+  "patience": 23,
+  "speed": 0.187,
+  "hasty": 0.255,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   410.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   700.0,
+   620.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   920.0,
+   330.0
+  ],
+  [
+   921.0,
+   640.0
+  ],
+  [
+   931.0,
+   656.0
+  ],
+  [
+   931.0,
+   690.0
+  ],
+  [
+   920.0,
+   690.0
+  ],
+  [
+   928.0,
+   693.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:08:15+00:00",
+ "seconds": 29.9,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   393.3,
+   393.5
+  ],
+  [
+   652.1,
+   306.2
+  ],
+  [
+   701.4,
+   618.5
+  ],
+  [
+   706.2,
+   284.1
+  ],
+  [
+   1025.4,
+   331.4
+  ],
+  [
+   921.4,
+   324.3
+  ],
+  [
+   931.1,
+   656.7
+  ],
+  [
+   931.1,
+   656.1
+  ],
+  [
+   928.7,
+   693.6
+  ],
+  [
+   919.3,
+   690.3
+  ],
+  [
+   928.4,
+   693.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  922,
+  690
+ ],
+ "steps": [
+  {
+   "observation": "Sharp area shows link text 'Development, Site Promo...' and 'Reviews'; target is a small link with icon, not confirmed here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 410,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2558,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current view shows Perl reference links; target icon not seen yet; check other areas.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 393.3,
+   "fy": 393.5,
+   "in_tok": 2627,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current fixation shows intro paragraph text; no target icon visible here yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 652.1,
+   "fy": 306.2,
+   "in_tok": 2663,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current fixation shows blurred links near bottom; no target icon confirmed yet, unexplored regions remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 701.4,
+   "fy": 618.5,
+   "in_tok": 2698,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred periphery; top header area and right side unchecked; target icon not seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 706.2,
+   "fy": 284.1,
+   "in_tok": 2744,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right sidebar dark blue box with orange button in periphery; target icon small, unclear. Need to check sidebar area.",
+   "decision": "fixate",
+   "x": 920,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 1025.4,
+   "fy": 331.4,
+   "in_tok": 2783,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right sidebar ad box is visible but target icon not confirmed; checking lower sidebar and bottom links next.",
+   "decision": "fixate",
+   "x": 921,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 921.4,
+   "fy": 324.3,
+   "in_tok": 2832,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Pay Per Click ad with small orange badge; target icon resembles it, needs closer check",
+   "decision": "fixate",
+   "x": 931,
+   "y": 656,
+   "belief_present": 45,
+   "fx": 931.1,
+   "fy": 656.7,
+   "in_tok": 2879,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange badge near Pay Per Click ad resembles target but not clearly confirmed; checking nearby sidebar text.",
+   "decision": "fixate",
+   "x": 931,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 931.1,
+   "fy": 656.1,
+   "in_tok": 2925,
+   "out_tok": 74
+  },
+  {
+   "observation": "Orange badge near Pay Per Click ad resembles target; needs closer look at it.",
+   "decision": "fixate",
+   "x": 920,
+   "y": 690,
+   "belief_present": 45,
+   "fx": 928.7,
+   "fy": 693.6,
+   "in_tok": 2975,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange badge near Pay Per Click ad resembles target; current gaze close but still unconfirmed",
+   "decision": "fixate",
+   "x": 928,
+   "y": 693,
+   "belief_present": 60,
+   "fx": 919.3,
+   "fy": 690.3,
+   "in_tok": 3013,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange badge near Pay Per Click ad resembles target; still unconfirmed at this gaze.",
+   "decision": "found",
+   "x": 922,
+   "y": 690,
+   "belief_present": 70,
+   "fx": 928.4,
+   "fy": 693.2,
+   "in_tok": 3056,
+   "out_tok": 65
+  }
+ ]
+}

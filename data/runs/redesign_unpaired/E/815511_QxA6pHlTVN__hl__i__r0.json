@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "815511_QxA6pHlTVN__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b840f",
+  "patience": 38,
+  "speed": 0.539,
+  "hasty": 0.474,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   470.0,
+   360.0
+  ],
+  [
+   340.0,
+   400.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   520.0,
+   560.0
+  ],
+  [
+   260.0,
+   560.0
+  ],
+  [
+   100.0,
+   400.0
+  ],
+  [
+   70.0,
+   475.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:51:15+00:00",
+ "seconds": 20.3,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   458.9,
+   376.7
+  ],
+  [
+   326.5,
+   422.4
+  ],
+  [
+   181.4,
+   379.7
+  ],
+  [
+   589.5,
+   577.6
+  ],
+  [
+   229.4,
+   539.8
+  ],
+  [
+   99.7,
+   400.1
+  ],
+  [
+   56.0,
+   485.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  70,
+  475
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center-right dark area; a small Studies-like label near left panel at (510,358) partially visible.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 360,
+   "belief_present": 30,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1974,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on book card reading The Machinery of the Universe; not Studies. Left panel partially hidden.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 400,
+   "belief_present": 30,
+   "fx": 458.9,
+   "fy": 376.7,
+   "in_tok": 2032,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Space, Time and Gravitation card; label text not clearly Studies; left edge partly hidden.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 326.5,
+   "fy": 422.4,
+   "in_tok": 2077,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current card reads The Algebra of Logic; no Studies label visible; need to check other areas",
+   "decision": "fixate",
+   "x": 520,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 181.4,
+   "fy": 379.7,
+   "in_tok": 2124,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze in empty dark area lower-right; peripheral shapes show no Studies label nearby",
+   "decision": "fixate",
+   "x": 260,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 589.5,
+   "fy": 577.6,
+   "in_tok": 2163,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Code card; text labels here unreadable, need check other cards near left.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 229.4,
+   "fy": 539.8,
+   "in_tok": 2204,
+   "out_tok": 60
+  },
+  {
+   "observation": "Orange-outlined Studies-like label sits just below the Principia card, lower left.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 475,
+   "belief_present": 70,
+   "fx": 99.7,
+   "fy": 400.1,
+   "in_tok": 2240,
+   "out_tok": 221
+  },
+  {
+   "observation": "Orange-outlined Studies label sits just below the Principia card, inside red circle now",
+   "decision": "found",
+   "x": 70,
+   "y": 475,
+   "belief_present": 92,
+   "fx": 56.0,
+   "fy": 485.7,
+   "in_tok": 2277,
+   "out_tok": 59
+  }
+ ]
+}

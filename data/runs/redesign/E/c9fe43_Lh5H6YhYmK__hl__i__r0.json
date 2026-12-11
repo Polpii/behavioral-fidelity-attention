@@ -1,0 +1,336 @@
+{
+ "agent": "E",
+ "task_id": "c9fe43_Lh5H6YhYmK__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   510.0,
+   195.0
+  ],
+  [
+   700.0,
+   90.0
+  ],
+  [
+   400.0,
+   60.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   120.0,
+   15.0
+  ],
+  [
+   600.0,
+   400.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   960.0,
+   300.0
+  ],
+  [
+   900.0,
+   540.0
+  ],
+  [
+   990.0,
+   600.0
+  ],
+  [
+   1010.0,
+   60.0
+  ],
+  [
+   1000.0,
+   30.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:22+00:00",
+ "seconds": 31.6,
+ "W": 1043,
+ "H": 658,
+ "fixations": [
+  [
+   521.5,
+   329.0
+  ],
+  [
+   521.7,
+   197.2
+  ],
+  [
+   674.5,
+   89.2
+  ],
+  [
+   363.4,
+   0.0
+  ],
+  [
+   251.7,
+   55.9
+  ],
+  [
+   130.7,
+   7.9
+  ],
+  [
+   477.3,
+   378.9
+  ],
+  [
+   718.3,
+   575.3
+  ],
+  [
+   198.1,
+   657.0
+  ],
+  [
+   408.8,
+   627.9
+  ],
+  [
+   929.1,
+   407.2
+  ],
+  [
+   953.0,
+   300.9
+  ],
+  [
+   893.0,
+   515.0
+  ],
+  [
+   1003.2,
+   594.9
+  ],
+  [
+   1030.3,
+   123.6
+  ],
+  [
+   1002.6,
+   39.8
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  1002,
+  39
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a dropdown-like element near center-left with text 'ope', no clear target yet.",
+   "decision": "fixate",
+   "x": 510,
+   "y": 195,
+   "belief_present": 30,
+   "fx": 521.5,
+   "fy": 329.0,
+   "in_tok": 1847,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows dropdown reading Shift and Tap to unlock; no Blender.exe text yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 521.7,
+   "fy": 197.2,
+   "in_tok": 1904,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows a slider-like bar near top; no Blender.exe text readable yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 674.5,
+   "fy": 89.2,
+   "in_tok": 1948,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top edge; blurred periphery shows dark UI and white band, no readable Blender.exe yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 363.4,
+   "fy": 0.0,
+   "in_tok": 1988,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze near Activate preset; text here is readable but no Blender.exe visible; periphery unclear",
+   "decision": "fixate",
+   "x": 120,
+   "y": 15,
+   "belief_present": 35,
+   "fx": 251.7,
+   "fy": 55.9,
+   "in_tok": 2035,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top-left; title bar text partly visible but no Blender.exe seen yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 130.7,
+   "fy": 7.9,
+   "in_tok": 2078,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze at center; blurred periphery shows dark panels, no Blender.exe text visible; lower areas unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 477.3,
+   "fy": 378.9,
+   "in_tok": 2127,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at help button; lower-left and bottom-center areas still unexplored, no Blender.exe seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 718.3,
+   "fy": 575.3,
+   "in_tok": 2177,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at bottom edge; lower-left region with red circle and Tablet Pro text, no Blender.exe seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 198.1,
+   "fy": 657.0,
+   "in_tok": 2225,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze at bottom center near Power; no Blender.exe visible yet, right side unexplored.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 408.8,
+   "fy": 627.9,
+   "in_tok": 2277,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right side near red circle shows dropdown and partial text; no Blender.exe readable yet; unexplored areas remain on right.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 929.1,
+   "fy": 407.2,
+   "in_tok": 2320,
+   "out_tok": 75
+  },
+  {
+   "observation": "Right side near red circle shows dropdowns; no Blender.exe seen, lower-right unexplored",
+   "decision": "fixate",
+   "x": 900,
+   "y": 540,
+   "belief_present": 35,
+   "fx": 953.0,
+   "fy": 300.9,
+   "in_tok": 2371,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right side near red circle shows dropdowns; lower-right corner and top-right unexplored, no Blender.exe seen.",
+   "decision": "fixate",
+   "x": 990,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 893.0,
+   "fy": 515.0,
+   "in_tok": 2414,
+   "out_tok": 74
+  },
+  {
+   "observation": "Explored most regions; no Blender.exe seen; top-right corner still unexplored",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 1003.2,
+   "fy": 594.9,
+   "in_tok": 2465,
+   "out_tok": 62
+  },
+  {
+   "observation": "Right side near red circle shows slider arrow; top-right corner area still unchecked, no Blender.exe seen",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 30,
+   "belief_present": 25,
+   "fx": 1030.3,
+   "fy": 123.6,
+   "in_tok": 2503,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top-right corner explored near close button; no Blender.exe seen; remaining unchecked areas are sparse, target likely absent.",
+   "decision": "absent",
+   "x": 1002,
+   "y": 39,
+   "belief_present": 15,
+   "fx": 1002.6,
+   "fy": 39.8,
+   "in_tok": 2550,
+   "out_tok": 76
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "563395_655LWjSa7d__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "148945",
+  "patience": 10,
+  "speed": -0.182,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   600.0,
+   490.0
+  ],
+  [
+   595.0,
+   575.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:05:24+00:00",
+ "seconds": 7.8,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   600.5,
+   485.6
+  ],
+  [
+   591.9,
+   580.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  591,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Central nav bar visible with Calendar and News; green band below header, need to check left part of nav.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 490,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2541,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange-outlined stylized 'Welcome' text sits on green band just below nav bar, likely target.",
+   "decision": "fixate",
+   "x": 595,
+   "y": 575,
+   "belief_present": 85,
+   "fx": 600.5,
+   "fy": 485.6,
+   "in_tok": 2594,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange-outlined Welcome text is in the sharp region; it reads as Welcome on green.",
+   "decision": "found",
+   "x": 591,
+   "y": 575,
+   "belief_present": 92,
+   "fx": 591.9,
+   "fy": 580.5,
+   "in_tok": 2638,
+   "out_tok": 63
+  }
+ ]
+}

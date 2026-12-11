@@ -1,0 +1,134 @@
+{
+ "agent": "D",
+ "task_id": "95ce3a_nw5iboy4nC",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:30:59+00:00",
+ "seconds": 20.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   760.0,
+   620.0
+  ],
+  [
+   760.0,
+   300.0
+  ],
+  [
+   1050.0,
+   400.0
+  ],
+  [
+   1100.0,
+   480.0
+  ],
+  [
+   1090.0,
+   590.0
+  ],
+  [
+   560.0,
+   330.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  560,
+  344
+ ],
+ "steps": [
+  {
+   "observation": "Black region with orange bar above; gaze on dark area, no readable text yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2550,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on white text fragment 'in the Sou'; black background not here, likely a dark button elsewhere.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 760.0,
+   "fy": 620.0,
+   "in_tok": 2598,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on 'Listen offline' text; black hero area, no 'learn more' visible yet.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 760.0,
+   "fy": 300.0,
+   "in_tok": 2644,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on dark hero area right side; no readable 'learn more' yet, black background visible here.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 480,
+   "belief_present": 55,
+   "fx": 1050.0,
+   "fy": 400.0,
+   "in_tok": 2687,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on dark hero right side; no readable text; orange bar lower right unexplored.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 590,
+   "belief_present": 55,
+   "fx": 1100.0,
+   "fy": 480.0,
+   "in_tok": 2729,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on orange Upload button; white background here, not black. Target likely on black hero area left.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 1090.0,
+   "fy": 590.0,
+   "in_tok": 2769,
+   "out_tok": 64
+  },
+  {
+   "observation": "Learn more button is inside red circle, text readable and matches target.",
+   "decision": "found",
+   "x": 560,
+   "y": 344,
+   "belief_present": 97,
+   "fx": 560.0,
+   "fy": 330.0,
+   "in_tok": 2809,
+   "out_tok": 57
+  }
+ ]
+}

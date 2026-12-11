@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c93c52",
+  "patience": 24,
+  "speed": -0.213,
+  "hasty": 0.068,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   130.0,
+   345.0
+  ],
+  [
+   124.0,
+   262.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:25+00:00",
+ "seconds": 5.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   124.9,
+   340.6
+  ],
+  [
+   121.9,
+   252.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  80,
+  262
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with text fragments on left side near gaze; no clear target yet.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 345,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1357,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows date list items; February 3 and 5 visible but blurred; target text not seen yet.",
+   "decision": "fixate",
+   "x": 124,
+   "y": 262,
+   "belief_present": 50,
+   "fx": 124.9,
+   "fy": 340.6,
+   "in_tok": 1406,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp text inside circle reads 'Thursday, February 2' on the list row.",
+   "decision": "found",
+   "x": 80,
+   "y": 262,
+   "belief_present": 92,
+   "fx": 121.9,
+   "fy": 252.0,
+   "in_tok": 1448,
+   "out_tok": 289
+  }
+ ]
+}

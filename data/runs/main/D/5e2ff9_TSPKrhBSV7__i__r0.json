@@ -1,0 +1,329 @@
+{
+ "agent": "D",
+ "task_id": "5e2ff9_TSPKrhBSV7",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:14:53+00:00",
+ "seconds": 26.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   600.0
+  ],
+  [
+   206.0,
+   250.0
+  ],
+  [
+   100.0,
+   420.0
+  ],
+  [
+   330.0,
+   200.0
+  ],
+  [
+   330.0,
+   420.0
+  ],
+  [
+   330.0,
+   560.0
+  ],
+  [
+   250.0,
+   500.0
+  ],
+  [
+   250.0,
+   300.0
+  ],
+  [
+   330.0,
+   100.0
+  ],
+  [
+   120.0,
+   60.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   60.0,
+   140.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   360.0,
+   480.0
+  ],
+  [
+   330.0,
+   620.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   100.0,
+   540.0
+  ],
+  [
+   60.0,
+   650.0
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  60,
+  650
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view shows mostly white space; no green button visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1258,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze near top; sharp area shows 'cation' and 'ook' text, no green button visible.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 120.0,
+   "in_tok": 1306,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom area is blurred blue and white; no green button visible yet in periphery.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 600.0,
+   "in_tok": 1348,
+   "out_tok": 60
+  },
+  {
+   "observation": "Central region blurred; no green button visible in periphery, mostly white space.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 206.0,
+   "fy": 250.0,
+   "in_tok": 1384,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze at left-middle; periphery mostly white, no green button visible yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 100.0,
+   "fy": 420.0,
+   "in_tok": 1417,
+   "out_tok": 60
+  },
+  {
+   "observation": "Right-side area sharp shows only grey lines and blank space; no green button seen.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 200.0,
+   "in_tok": 1453,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows blank white area; no green button in sharp region; remaining unexplored areas include lower middle and bottom right.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 330.0,
+   "fy": 420.0,
+   "in_tok": 1489,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows blank white area; no green button visible; unexplored lower middle remains.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 560.0,
+   "in_tok": 1540,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze in lower middle shows blank white; no green button seen; unexplored areas remain near top-right and center.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 250.0,
+   "fy": 500.0,
+   "in_tok": 1579,
+   "out_tok": 71
+  },
+  {
+   "observation": "Center region sharp shows blank white; top-right and center unexplored, no green button seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 100,
+   "belief_present": 35,
+   "fx": 250.0,
+   "fy": 300.0,
+   "in_tok": 1626,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at top-right; sharp area shows only grey lines, no green button; top-left unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 100.0,
+   "in_tok": 1666,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows 'gin with Facebook' button edge; no green Sign up button seen; top-left and center-left unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 120.0,
+   "fy": 60.0,
+   "in_tok": 1709,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows Facebook button edge; top-left and center-left areas remain unexplored, no green button seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 140,
+   "belief_present": 45,
+   "fx": 60.0,
+   "fy": 200.0,
+   "in_tok": 1762,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at left-middle; top-left and center-left explored; no green button seen yet, remaining area unexplored near center-right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 60.0,
+   "fy": 140.0,
+   "in_tok": 1809,
+   "out_tok": 75
+  },
+  {
+   "observation": "Center-right region around current gaze is blank; unexplored areas remain near bottom-right and center-right edges.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 300.0,
+   "fy": 300.0,
+   "in_tok": 1860,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-right region near current gaze is blank; unexplored area remains around lower right and center-right edge.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 360.0,
+   "fy": 480.0,
+   "in_tok": 1905,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze at bottom-right shows checkmark button; no green Sign up button seen yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 620.0,
+   "in_tok": 1949,
+   "out_tok": 74
+  },
+  {
+   "observation": "Most of the screen explored; no green button seen. Bottom-left area remains unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 540,
+   "belief_present": 30,
+   "fx": 200.0,
+   "fy": 300.0,
+   "in_tok": 1999,
+   "out_tok": 288
+  },
+  {
+   "observation": "Bottom-left area remains unchecked; gaze is at left-middle, no green button seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 100.0,
+   "fy": 540.0,
+   "in_tok": 2038,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze at Done button; bottom-left explored, no green Sign up button seen; most screen checked.",
+   "decision": "absent",
+   "x": 60,
+   "y": 650,
+   "belief_present": 15,
+   "fx": 60.0,
+   "fy": 650.0,
+   "in_tok": 2080,
+   "out_tok": 67
+  }
+ ]
+}

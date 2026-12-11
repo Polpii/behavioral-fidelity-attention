@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "faa31c_EFVV86x7FZ__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "43e551",
+  "patience": 23,
+  "speed": -0.264,
+  "hasty": 0.097,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   180.0
+  ],
+  [
+   1060.0,
+   176.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:20:05+00:00",
+ "seconds": 5.8,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   1003.4,
+   170.0
+  ],
+  [
+   1062.7,
+   183.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1062,
+  180
+ ],
+ "steps": [
+  {
+   "observation": "Central diagram with Dielectric label; no visible '5 X' glyph pattern nearby, periphery is blurred colour blobs.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1959,
+   "out_tok": 79
+  },
+  {
+   "observation": "Red circle shows input box with '5' and an X button near target-like glyph; verifying.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 176,
+   "belief_present": 70,
+   "fx": 1003.4,
+   "fy": 170.0,
+   "in_tok": 2027,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows input box with '5' and X glyph, matching target closely.",
+   "decision": "found",
+   "x": 1062,
+   "y": 180,
+   "belief_present": 90,
+   "fx": 1062.7,
+   "fy": 183.3,
+   "in_tok": 2066,
+   "out_tok": 63
+  }
+ ]
+}

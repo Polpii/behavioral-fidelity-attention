@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "b2165e_92xbTLliPA__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "56f999",
+  "patience": 16,
+  "speed": -0.318,
+  "hasty": 0.496,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   900.0,
+   250.0
+  ],
+  [
+   240.0,
+   470.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   640.0,
+   440.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   1000.0,
+   90.0
+  ],
+  [
+   1140.0,
+   105.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:08:15+00:00",
+ "seconds": 19.4,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   937.3,
+   255.4
+  ],
+  [
+   119.7,
+   441.5
+  ],
+  [
+   277.0,
+   568.0
+  ],
+  [
+   620.9,
+   414.8
+  ],
+  [
+   278.3,
+   125.3
+  ],
+  [
+   1119.5,
+   65.9
+  ],
+  [
+   1133.7,
+   107.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1140,
+  105
+ ],
+ "steps": [
+  {
+   "observation": "Blurred multi-background; sharp centre shows a white cross window frame, no readable text yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1968,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows a bright wall and wooden door edge; no readable text here.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 937.3,
+   "fy": 255.4,
+   "in_tok": 2022,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blurred periphery; left area shows dark panel, no readable text yet; checking lower left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 119.7,
+   "fy": 441.5,
+   "in_tok": 2058,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp view shows grey floor and dark step; no readable Information label here.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 440,
+   "belief_present": 35,
+   "fx": 277.0,
+   "fy": 568.0,
+   "in_tok": 2098,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp centre shows a man's head; no Information label visible yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 620.9,
+   "fy": 414.8,
+   "in_tok": 2132,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows subtitle text about a mother, not the Information label.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 278.3,
+   "fy": 125.3,
+   "in_tok": 2171,
+   "out_tok": 223
+  },
+  {
+   "observation": "Gaze at top-right shows an info button in the red circle, likely the Information element.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 105,
+   "belief_present": 70,
+   "fx": 1119.5,
+   "fy": 65.9,
+   "in_tok": 2205,
+   "out_tok": 61
+  },
+  {
+   "observation": "Pink info button at right edge looks like the Information element, matching earlier glimpse.",
+   "decision": "found",
+   "x": 1140,
+   "y": 105,
+   "belief_present": 85,
+   "fx": 1133.7,
+   "fy": 107.8,
+   "in_tok": 2242,
+   "out_tok": 60
+  }
+ ]
+}

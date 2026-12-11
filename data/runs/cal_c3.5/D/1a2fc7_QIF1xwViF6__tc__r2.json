@@ -1,0 +1,104 @@
+{
+ "agent": "D",
+ "task_id": "1a2fc7_QIF1xwViF6",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c3.5",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:58:28+00:00",
+ "seconds": 8.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   130.0,
+   378.0
+  ],
+  [
+   130.0,
+   160.0
+  ],
+  [
+   130.0,
+   245.0
+  ],
+  [
+   100.0,
+   247.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  247
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text fragments 'Policy' and 'ring' near center; likely 'Privacy Policy' link area, need check nearby.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 378,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1240,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current view shows 'Privacy Policy' and 'Tracking' text; no User Agreement visible yet.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 130.0,
+   "fy": 378.0,
+   "in_tok": 1307,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows Feedback, Policy, and Privacy Policy rows; no User Agreement yet.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 245,
+   "belief_present": 60,
+   "fx": 130.0,
+   "fy": 160.0,
+   "in_tok": 1353,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows 'Agreement' text in row near y=245, partly readable, likely User Agreement row",
+   "decision": "fixate",
+   "x": 100,
+   "y": 247,
+   "belief_present": 80,
+   "fx": 130.0,
+   "fy": 245.0,
+   "in_tok": 1397,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows 'User Agreement' text clearly in the row at y=247, matching target.",
+   "decision": "found",
+   "x": 100,
+   "y": 247,
+   "belief_present": 95,
+   "fx": 100.0,
+   "fy": 247.0,
+   "in_tok": 1442,
+   "out_tok": 63
+  }
+ ]
+}

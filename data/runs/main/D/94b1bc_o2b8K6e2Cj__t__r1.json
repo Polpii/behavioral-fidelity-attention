@@ -1,0 +1,59 @@
+{
+ "agent": "D",
+ "task_id": "94b1bc_o2b8K6e2Cj",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:28:27+00:00",
+ "seconds": 3.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.0,
+   455.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  205,
+  456
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on Download Vice City Zombie Mod ad; faint text near center-lower area, target not readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 455,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1242,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Cheats GTA VC ad text; reads Cheats GTA VC - Player, matches target.",
+   "decision": "found",
+   "x": 205,
+   "y": 456,
+   "belief_present": 95,
+   "fx": 200.0,
+   "fy": 455.0,
+   "in_tok": 1303,
+   "out_tok": 74
+  }
+ ]
+}

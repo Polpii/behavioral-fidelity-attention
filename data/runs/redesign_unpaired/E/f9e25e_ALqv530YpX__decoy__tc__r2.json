@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7f761a",
+  "patience": 36,
+  "speed": 0.414,
+  "hasty": 0.173,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   200.0
+  ],
+  [
+   430.0,
+   225.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:09:00+00:00",
+ "seconds": 5.1,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   388.9,
+   183.7
+  ],
+  [
+   426.4,
+   230.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  426,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows dropdown-like controls; no readable 80 % visible yet, peripheral blur only.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1395,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows 10%, 20%, 80% percentage boxes; 80% visible near right edge, at about (430,225) but needs closer check.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 225,
+   "belief_present": 70,
+   "fx": 388.9,
+   "fy": 183.7,
+   "in_tok": 1452,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze shows 80% box inside red circle; text appears to read 80%.",
+   "decision": "found",
+   "x": 426,
+   "y": 225,
+   "belief_present": 92,
+   "fx": 426.4,
+   "fy": 230.9,
+   "in_tok": 1509,
+   "out_tok": 58
+  }
+ ]
+}

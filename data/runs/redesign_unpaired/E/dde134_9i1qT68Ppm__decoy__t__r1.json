@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "dde134_9i1qT68Ppm__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a02b6",
+  "patience": 21,
+  "speed": -0.197,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   260.0,
+   260.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:56:04+00:00",
+ "seconds": 5.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   313.5,
+   224.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  313,
+  224
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows colored blobs; center has a dark image panel below gaze; no readable text yet.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2640,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows blurred 'VIRUS 2021' button at top-left; text partly visible, likely the target.",
+   "decision": "found",
+   "x": 313,
+   "y": 224,
+   "belief_present": 90,
+   "fx": 313.5,
+   "fy": 224.2,
+   "in_tok": 2698,
+   "out_tok": 70
+  }
+ ]
+}

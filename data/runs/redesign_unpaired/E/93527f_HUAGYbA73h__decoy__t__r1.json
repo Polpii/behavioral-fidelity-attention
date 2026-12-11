@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "93527f_HUAGYbA73h__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7b840f",
+  "patience": 38,
+  "speed": 0.539,
+  "hasty": 0.474,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   320.0,
+   330.0
+  ],
+  [
+   318.0,
+   384.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:00:52+00:00",
+ "seconds": 5.7,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   343.9,
+   306.8
+  ],
+  [
+   316.8,
+   377.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Center is empty dark; blurred blue clusters left and right, orange patch upper right.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1967,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Password Gen and Whois; Lookup button below is blurred, text unreadable.",
+   "decision": "fixate",
+   "x": 318,
+   "y": 384,
+   "belief_present": 60,
+   "fx": 343.9,
+   "fy": 306.8,
+   "in_tok": 2018,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Whois and Lookup area; Lookup button text appears within sharp zone, reading 'Lookup'.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 92,
+   "fx": 316.8,
+   "fy": 377.5,
+   "in_tok": 2062,
+   "out_tok": 77
+  }
+ ]
+}

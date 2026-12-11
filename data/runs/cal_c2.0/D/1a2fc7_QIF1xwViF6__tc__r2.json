@@ -1,0 +1,89 @@
+{
+ "agent": "D",
+ "task_id": "1a2fc7_QIF1xwViF6",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "cal_c2.0",
+ "periphery_slope": 2.5,
+ "crowding": 2.0,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T14:57:28+00:00",
+ "seconds": 7.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.0,
+   250.0
+  ],
+  [
+   110.0,
+   180.0
+  ],
+  [
+   90.0,
+   247.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  90,
+  247
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text rows visible; sharp text 'Policy' and 'king' nearby, not yet 'User Agreement'.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1240,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sharp text here reads 'nt' at left; row above looks like blurred list item, not clearly User Agreement yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 250.0,
+   "in_tok": 1304,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view shows Privacy Policy sharp; the row below at y=246 is blurred 'Agreement' text, partly seen.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 247,
+   "belief_present": 60,
+   "fx": 110.0,
+   "fy": 180.0,
+   "in_tok": 1353,
+   "out_tok": 81
+  },
+  {
+   "observation": "User Agreement text sharp in red circle at current gaze, row at y=247 readable.",
+   "decision": "found",
+   "x": 90,
+   "y": 247,
+   "belief_present": 95,
+   "fx": 90.0,
+   "fy": 247.0,
+   "in_tok": 1405,
+   "out_tok": 65
+  }
+ ]
+}

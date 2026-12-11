@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "dbdad5",
+  "patience": 21,
+  "speed": -0.058,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   680.0,
+   330.0
+  ],
+  [
+   396.0,
+   330.0
+  ],
+  [
+   240.0,
+   200.0
+  ],
+  [
+   180.0,
+   470.0
+  ],
+  [
+   170.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:23:42+00:00",
+ "seconds": 15.9,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   679.5,
+   326.0
+  ],
+  [
+   407.7,
+   354.6
+  ],
+  [
+   230.6,
+   200.2
+  ],
+  [
+   250.9,
+   432.4
+  ],
+  [
+   186.9,
+   333.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  186,
+  333
+ ],
+ "steps": [
+  {
+   "observation": "Central dark red column; a small blurred element with text 'Hota' to the right of gaze, possibly relevant.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 330,
+   "belief_present": 30,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1961,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Hotel Transylvania poster; text reads Hotel Transylvania, not dexter. Other posters blurred.",
+   "decision": "fixate",
+   "x": 396,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 679.5,
+   "fy": 326.0,
+   "in_tok": 2020,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current fixation shows a face image with eye; no readable dexter label yet; left poster unchecked text.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 407.7,
+   "fy": 354.6,
+   "in_tok": 2073,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows Big Bang Theory poster; no dexter label. Lower-left and bottom posters unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 230.6,
+   "fy": 200.2,
+   "in_tok": 2116,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current fixation shows Suits poster; Dexter poster above is blurred, label unreadable",
+   "decision": "fixate",
+   "x": 170,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 250.9,
+   "fy": 432.4,
+   "in_tok": 2166,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Dexter poster; red DEXTER logo visible, label reads Dexter below.",
+   "decision": "found",
+   "x": 186,
+   "y": 333,
+   "belief_present": 85,
+   "fx": 186.9,
+   "fy": 333.2,
+   "in_tok": 2206,
+   "out_tok": 64
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "51f12a_CwjyRI8AXQ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:44:50+00:00",
+ "seconds": 11.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   385.0,
+   655.0
+  ],
+  [
+   100.0,
+   660.0
+  ],
+  [
+   110.0,
+   120.0
+  ],
+  [
+   206.0,
+   175.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  175
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark screen; bottom-right has a greenish button-like element, possibly the target.",
+   "decision": "fixate",
+   "x": 385,
+   "y": 655,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1213,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-right button reads PILL AND SIGN, not VIEW; need to check other areas.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 385.0,
+   "fy": 655.0,
+   "in_tok": 1266,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom-left area is navigation bar region; no VIEW label visible here, only blurred shapes.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 100.0,
+   "fy": 660.0,
+   "in_tok": 1308,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gray bar with a VIEW-like label sits just below the red circle, centre near 206,175.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 175,
+   "belief_present": 60,
+   "fx": 110.0,
+   "fy": 120.0,
+   "in_tok": 1351,
+   "out_tok": 160
+  },
+  {
+   "observation": "Current gaze shows VIEW label clearly in centre of gray button at top; target found.",
+   "decision": "found",
+   "x": 206,
+   "y": 175,
+   "belief_present": 97,
+   "fx": 206.0,
+   "fy": 175.0,
+   "in_tok": 1392,
+   "out_tok": 60
+  }
+ ]
+}

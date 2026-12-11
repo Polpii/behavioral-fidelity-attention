@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "95ce3a_nw5iboy4nC",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7a2012",
+  "patience": 21,
+  "speed": -0.037,
+  "hasty": 0.066,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   620.0,
+   600.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   600.0,
+   250.0
+  ],
+  [
+   610.0,
+   345.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:31:03+00:00",
+ "seconds": 24.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   998.0,
+   386.6
+  ],
+  [
+   1105.9,
+   422.7
+  ],
+  [
+   675.6,
+   604.1
+  ],
+  [
+   334.0,
+   645.2
+  ],
+  [
+   301.8,
+   178.8
+  ],
+  [
+   625.7,
+   287.6
+  ],
+  [
+   614.2,
+   348.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  610,
+  345
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on dark area; small white dots and circle nearby, no readable text yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2634,
+   "out_tok": 62
+  },
+  {
+   "observation": "Dark area with orange blobs; the sharp circle shows only dark background and hands, no readable text.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 998.0,
+   "fy": 386.6,
+   "in_tok": 2684,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current sharp area shows dark background with dark jacket; no readable text. Check lower-left dark area next.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1105.9,
+   "fy": 422.7,
+   "in_tok": 2727,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze on light area with faint text; no black-background learn more visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 675.6,
+   "fy": 604.1,
+   "in_tok": 2771,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on light text area with faint search field; no black learn more button visible here yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 334.0,
+   "fy": 645.2,
+   "in_tok": 2806,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on dark photo top-left; no readable learn more here, dark area lower-middle unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 301.8,
+   "fy": 178.8,
+   "in_tok": 2842,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near 'learn more' outline button; text partly visible but needs direct check.",
+   "decision": "fixate",
+   "x": 610,
+   "y": 345,
+   "belief_present": 70,
+   "fx": 625.7,
+   "fy": 287.6,
+   "in_tok": 2886,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on the outlined 'learn more' button; text appears to read learn more, sharp enough to confirm.",
+   "decision": "found",
+   "x": 610,
+   "y": 345,
+   "belief_present": 92,
+   "fx": 614.2,
+   "fy": 348.2,
+   "in_tok": 2923,
+   "out_tok": 68
+  }
+ ]
+}

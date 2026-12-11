@@ -1,0 +1,164 @@
+{
+ "agent": "D",
+ "task_id": "b2165e_92xbTLliPA",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "e99a107b6d",
+ "landing_sd": 0,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": null,
+ "intended": [],
+ "recorded_at": "2026-12-10T15:39:10+00:00",
+ "seconds": 21.0,
+ "W": 1187,
+ "H": 668,
+ "fixations": [
+  [
+   593.5,
+   334.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   820.0,
+   120.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   180.0,
+   300.0
+  ],
+  [
+   200.0,
+   130.0
+  ],
+  [
+   120.0,
+   62.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  110,
+  60
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows a white cross-shaped window pane and dark shapes; no readable text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 334.0,
+   "in_tok": 1866,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp view shows partial text 'mother sets' near left; no 'Information' label yet.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 300.0,
+   "fy": 200.0,
+   "in_tok": 1919,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows a woman in dark coat near doorway; no Information label here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 820.0,
+   "fy": 120.0,
+   "in_tok": 1959,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows a white pillar and a dark figure; no Information label nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 400.0,
+   "fy": 560.0,
+   "in_tok": 1995,
+   "out_tok": 59
+  },
+  {
+   "observation": "Blurred scene with partial text fragments; no Information label visible yet in sharp regions.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 200.0,
+   "fy": 400.0,
+   "in_tok": 2030,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows Bank Heist title and window; no Information label here yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 640.0,
+   "fy": 120.0,
+   "in_tok": 2069,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on left text fragments; 'Information' not yet seen; text at top-left partially readable.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 130,
+   "belief_present": 60,
+   "fx": 180.0,
+   "fy": 300.0,
+   "in_tok": 2104,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on left text; faded 'Information' heading visible at top-left, partially blurred.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 62,
+   "belief_present": 85,
+   "fx": 200.0,
+   "fy": 130.0,
+   "in_tok": 2146,
+   "out_tok": 64
+  },
+  {
+   "observation": "Faded Information heading is visible at top-left under current gaze, partly blurred but matches target.",
+   "decision": "found",
+   "x": 110,
+   "y": 60,
+   "belief_present": 92,
+   "fx": 120.0,
+   "fy": 62.0,
+   "in_tok": 2186,
+   "out_tok": 62
+  }
+ ]
+}

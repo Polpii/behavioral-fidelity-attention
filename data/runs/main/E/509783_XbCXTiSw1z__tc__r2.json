@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "509783_XbCXTiSw1z",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "85d8f6",
+  "patience": 36,
+  "speed": 0.321,
+  "hasty": 0.587,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   254.0,
+   370.0
+  ],
+  [
+   263.0,
+   370.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:44:11+00:00",
+ "seconds": 4.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   263.2,
+   370.1
+  ],
+  [
+   263.0,
+   370.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  263,
+  369
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; right window shows 'Happy Birthday' card, likely target.",
+   "decision": "fixate",
+   "x": 254,
+   "y": 370,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1346,
+   "out_tok": 61
+  },
+  {
+   "observation": "Happy Birthday card visible in the right window near gaze; checking it closely.",
+   "decision": "fixate",
+   "x": 263,
+   "y": 370,
+   "belief_present": 80,
+   "fx": 263.2,
+   "fy": 370.1,
+   "in_tok": 1396,
+   "out_tok": 59
+  },
+  {
+   "observation": "Happy Birthday card sits near gaze; text reads clearly in sharp region.",
+   "decision": "found",
+   "x": 263,
+   "y": 369,
+   "belief_present": 95,
+   "fx": 263.0,
+   "fy": 370.0,
+   "in_tok": 1431,
+   "out_tok": 59
+  }
+ ]
+}

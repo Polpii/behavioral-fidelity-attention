@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "2c9c76_6ecWykuqSJ",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "e1d506",
+  "patience": 23,
+  "speed": 0.187,
+  "hasty": 0.255,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   120.0,
+   40.0
+  ],
+  [
+   700.0,
+   60.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   690.0,
+   430.0
+  ],
+  [
+   660.0,
+   480.0
+  ],
+  [
+   610.0,
+   541.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:10:12+00:00",
+ "seconds": 13.6,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   284.7,
+   140.5
+  ],
+  [
+   99.6,
+   48.0
+  ],
+  [
+   707.6,
+   166.7
+  ],
+  [
+   690.7,
+   320.1
+  ],
+  [
+   684.3,
+   420.8
+  ],
+  [
+   664.4,
+   482.9
+  ],
+  [
+   605.5,
+   534.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  651,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Google logo centred in blurred page; target is a small settings gear icon with label, not yet seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1718,
+   "out_tok": 65
+  },
+  {
+   "observation": "Top bar blurred; gaze in upper-left blank area; no settings icon visible yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 40,
+   "belief_present": 50,
+   "fx": 284.7,
+   "fy": 140.5,
+   "in_tok": 1772,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-left toolbar sharp: back, forward, reload, home, new tab icons; no settings gear here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 99.6,
+   "fy": 48.0,
+   "in_tok": 1812,
+   "out_tok": 74
+  },
+  {
+   "observation": "Right panel shows actions and favorites tabs; settings gear not yet seen clearly",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 707.6,
+   "fy": 166.7,
+   "in_tok": 1857,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right panel lists actions menu items; a settings gear may be lower in the panel.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 690.7,
+   "fy": 320.1,
+   "in_tok": 1895,
+   "out_tok": 60
+  },
+  {
+   "observation": "Right panel menu lower items blurred; Language and About visible, settings gear not confirmed yet.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 684.3,
+   "fy": 420.8,
+   "in_tok": 1931,
+   "out_tok": 71
+  },
+  {
+   "observation": "Settings item visible at bottom of right menu with gear icon, inside red circle",
+   "decision": "fixate",
+   "x": 610,
+   "y": 541,
+   "belief_present": 80,
+   "fx": 664.4,
+   "fy": 482.9,
+   "in_tok": 1973,
+   "out_tok": 64
+  },
+  {
+   "observation": "Settings item with gear icon visible at bottom of right menu, inside red circle",
+   "decision": "found",
+   "x": 651,
+   "y": 541,
+   "belief_present": 92,
+   "fx": 605.5,
+   "fy": 534.7,
+   "in_tok": 2008,
+   "out_tok": 57
+  }
+ ]
+}

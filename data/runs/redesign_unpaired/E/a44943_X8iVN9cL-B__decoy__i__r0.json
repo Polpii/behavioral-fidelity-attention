@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a03819",
+  "patience": 18,
+  "speed": -0.287,
+  "hasty": 0.343,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   470.0
+  ],
+  [
+   1000.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:49:11+00:00",
+ "seconds": 7.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   298.8,
+   562.2
+  ],
+  [
+   1059.8,
+   197.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1059,
+  160
+ ],
+ "steps": [
+  {
+   "observation": "Blurred centre shows a person sitting on a bench; no text visible; periphery is dark and blurry.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 10,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2688,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blue free trial button and price text here; no Good Omens branding visible nearby",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 298.8,
+   "fy": 562.2,
+   "in_tok": 2745,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze near top-right card showing Amazon Original and Good Omens title text, likely target",
+   "decision": "found",
+   "x": 1059,
+   "y": 160,
+   "belief_present": 85,
+   "fx": 1059.8,
+   "fy": 197.4,
+   "in_tok": 2781,
+   "out_tok": 62
+  }
+ ]
+}

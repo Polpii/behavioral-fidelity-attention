@@ -1,0 +1,100 @@
+{
+ "agent": "C",
+ "task_id": "d924c7_-AgsttyVVU",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "d976e0ce0c",
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "recorded_at": "2026-12-10T11:30:10+00:00",
+ "seconds": 31.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   880.0,
+   560.0
+  ],
+  [
+   220.0,
+   560.0
+  ],
+  [
+   550.0,
+   520.0
+  ],
+  [
+   1215.0,
+   580.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1215,
+  580
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen with movie poster cards; current gaze on dark area between cards, no target visible yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2646,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Thelma-like poster card; target is a dark movie poster with three faces, not here; check left card area.",
+   "decision": "fixate",
+   "x": 220,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 880.0,
+   "fy": 560.0,
+   "in_tok": 2702,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on The Marksman poster; target is a dark poster with three faces, not visible here.",
+   "decision": "fixate",
+   "x": 550,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 220.0,
+   "fy": 560.0,
+   "in_tok": 2749,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on The Dissident poster; target poster has three faces, not this one. Check the far-right blurred card.",
+   "decision": "fixate",
+   "x": 1215,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 550.0,
+   "fy": 520.0,
+   "in_tok": 2790,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on The Vault poster center; it matches the target with three faces and title text.",
+   "decision": "found",
+   "x": 1215,
+   "y": 580,
+   "belief_present": 97,
+   "fx": 1215.0,
+   "fy": 580.0,
+   "in_tok": 2837,
+   "out_tok": 59
+  }
+ ]
+}

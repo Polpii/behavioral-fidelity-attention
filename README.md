@@ -96,6 +96,12 @@ How to read this honestly:
   The AI almost never does. That is the next thing to fix.
 - The personalities come from the same 84 people, measured on other screens. So this shows that a person's habits
   carry over to new screens, not to new people.
+- **Correction (December 2026):** the habits were meant to use only searches on non-test screens, but a bug in
+  [pipeline/personas.py](pipeline/personas.py) removed only the `.png` extension before comparing image names. So 354
+  searches on test screens whose images are `.jpg` or `.jpeg` (out of 9,538) were counted too. Fixing it changes the
+  patience of 35 of the 84 participants (by one look for 16 of them, by up to 27 for one person); speed and care barely
+  move. `data/processed/personas.json` is now fixed. The results above were computed before the fix, and the final AI
+  has not been rerun yet. The bug was found by a reader.
 
 ### Two extra experiments (in the web app)
 

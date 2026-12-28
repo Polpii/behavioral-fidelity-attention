@@ -20,7 +20,7 @@ def build():
     h = pd.read_csv(PROCESSED / "human_trials_all.csv")
     tasks = json.loads((PROCESSED / "tasks.json").read_text())
     eval_imgs = {t["img"] for t in tasks if t["split"] == "eval"}
-    h["img"] = h.img_name.str.replace(".png", "", regex=False)
+    h["img"] = h.img_name.map(lambda s: pathlib.Path(s).stem)   # .png, .jpg and .jpeg, as in data.py
     tr = h[~h.img.isin(eval_imgs)]
     p = tr[~tr.absent].copy()
     key = p.img + "_" + p.tgt_id

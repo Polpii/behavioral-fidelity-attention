@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "015f21",
-  "patience": 30,
+  "patience": 31,
   "speed": -0.008,
-  "hasty": 0.108,
+  "hasty": 0.11,
   "hasty_above_median": false
  },
  "intended": [
@@ -24,24 +24,16 @@
    300.0
   ],
   [
-   1000.0,
-   260.0
-  ],
-  [
    700.0,
-   178.0
+   180.0
   ],
   [
-   470.0,
+   600.0,
    175.0
-  ],
-  [
-   603.0,
-   176.0
   ]
  ],
- "recorded_at": "2026-12-10T15:32:16+00:00",
- "seconds": 16.2,
+ "recorded_at": "2026-12-30T16:09:54+00:00",
+ "seconds": 10.0,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -54,30 +46,22 @@
    256.5
   ],
   [
-   995.2,
-   181.8
+   697.6,
+   140.0
   ],
   [
-   709.2,
-   185.1
-  ],
-  [
-   510.9,
-   186.3
-  ],
-  [
-   605.0,
-   175.3
+   603.2,
+   177.5
   ]
  ],
  "decision": "found",
  "answer": [
   603,
-  175
+  174
  ],
  "steps": [
   {
-   "observation": "Central cluster shows Roots and Uniform labels; no LINKS label visible yet nearby.",
+   "observation": "Current view shows Roots and Uniform labels near centre; LINKS not visible yet.",
    "decision": "fixate",
    "x": 400,
    "y": 300,
@@ -85,62 +69,40 @@
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2537,
-   "out_tok": 66
+   "out_tok": 63
   },
   {
-   "observation": "Gray header band at top shows blurred text, possibly ARTICLES; no LINKS visible yet.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 260,
-   "belief_present": 60,
-   "fx": 405.7,
-   "fy": 256.5,
-   "in_tok": 2592,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze at top-right social icons on grey bar; no LINKS label readable here, need to check nav bar.",
+   "observation": "Top-left grey bar shows blurred 'ARTICLES' text; LINKS not yet seen nearby.",
    "decision": "fixate",
    "x": 700,
-   "y": 178,
-   "belief_present": 60,
-   "fx": 995.2,
-   "fy": 181.8,
-   "in_tok": 2636,
-   "out_tok": 69
-  },
-  {
-   "observation": "Nav bar shows PHOTOS and STORE sharp; LINKS not seen yet, check left nav area.",
-   "decision": "fixate",
-   "x": 470,
-   "y": 175,
-   "belief_present": 55,
-   "fx": 709.2,
-   "fy": 185.1,
-   "in_tok": 2681,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 405.7,
+   "fy": 256.5,
+   "in_tok": 2589,
    "out_tok": 71
   },
   {
-   "observation": "Nav bar shows METRO EVENTS sharp; a partly visible LINKS label sits right of it, near x=600.",
+   "observation": "Grey nav bar shows PHOTOS and STORE; LINKS may be blurred nearby to the left.",
    "decision": "fixate",
-   "x": 603,
-   "y": 176,
+   "x": 600,
+   "y": 175,
    "belief_present": 60,
-   "fx": 510.9,
-   "fy": 186.3,
-   "in_tok": 2728,
-   "out_tok": 74
+   "fx": 697.6,
+   "fy": 140.0,
+   "in_tok": 2636,
+   "out_tok": 70
   },
   {
-   "observation": "LINKS label appears sharp inside red circle on grey nav bar, near gaze point",
+   "observation": "LINKS label is visible in the sharp region within the nav bar at gaze point.",
    "decision": "found",
    "x": 603,
-   "y": 175,
+   "y": 174,
    "belief_present": 95,
-   "fx": 605.0,
-   "fy": 175.3,
-   "in_tok": 2778,
-   "out_tok": 65
+   "fx": 603.2,
+   "fy": 177.5,
+   "in_tok": 2682,
+   "out_tok": 58
   }
  ]
 }

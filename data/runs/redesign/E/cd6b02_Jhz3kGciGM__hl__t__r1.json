@@ -13,39 +13,51 @@
  "max_steps": 70,
  "persona": {
   "pid": "c711f0",
-  "patience": 20,
-  "speed": 0.039,
-  "hasty": 0.139,
+  "patience": 16,
+  "speed": 0.035,
+  "hasty": 0.147,
   "hasty_above_median": true
  },
  "intended": [
   [
-   400.0,
+   760.0,
    200.0
   ],
   [
-   640.0,
-   180.0
+   230.0,
+   90.0
   ],
   [
    900.0,
-   420.0
+   120.0
+  ],
+  [
+   1060.0,
+   60.0
+  ],
+  [
+   600.0,
+   500.0
+  ],
+  [
+   600.0,
+   500.0
   ],
   [
    400.0,
-   520.0
+   600.0
   ],
   [
-   420.0,
-   650.0
-  ],
-  [
-   200.0,
+   180.0,
    560.0
+  ],
+  [
+   190.0,
+   600.0
   ]
  ],
- "recorded_at": "2026-12-10T16:28:23+00:00",
- "seconds": 16.2,
+ "recorded_at": "2026-12-30T16:06:41+00:00",
+ "seconds": 21.8,
  "W": 1188,
  "H": 667,
  "fixations": [
@@ -54,112 +66,157 @@
    333.5
   ],
   [
-   385.5,
-   238.7
+   746.9,
+   235.0
   ],
   [
-   626.3,
-   151.8
+   201.9,
+   32.1
   ],
   [
-   892.8,
-   366.2
+   886.8,
+   21.3
   ],
   [
-   421.0,
-   650.6
+   1067.2,
+   104.9
   ],
   [
-   420.2,
-   649.7
+   687.9,
+   354.3
   ],
   [
-   239.1,
-   556.2
+   628.0,
+   497.3
+  ],
+  [
+   391.2,
+   586.0
+  ],
+  [
+   199.3,
+   548.6
+  ],
+  [
+   189.9,
+   604.9
   ]
  ],
  "decision": "found",
  "answer": [
-  220,
-  598
+  180,
+  600
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows vehicles on a road; cannot read text yet; gaze on car area.",
+   "observation": "Blurred periphery shows vehicles on a road; no readable text near gaze.",
    "decision": "fixate",
-   "x": 400,
+   "x": 760,
    "y": 200,
    "belief_present": 50,
    "fx": 594.0,
    "fy": 333.5,
    "in_tok": 1961,
-   "out_tok": 66
+   "out_tok": 60
   },
   {
-   "observation": "Current view shows a railway crossing and vehicles; no readable text near gaze yet",
+   "observation": "Blurred road scene with vehicles; no readable text near gaze; upper-left and right areas unexamined.",
    "decision": "fixate",
-   "x": 640,
-   "y": 180,
-   "belief_present": 50,
-   "fx": 385.5,
-   "fy": 238.7,
-   "in_tok": 2016,
-   "out_tok": 66
+   "x": 230,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 746.9,
+   "fy": 235.0,
+   "in_tok": 2010,
+   "out_tok": 74
   },
   {
-   "observation": "Gaze on yellow barrier area; text unreadable in periphery; no target-like label seen yet.",
+   "observation": "Gaze at top-left; sharp area shows a red badge and a green building, no target text.",
    "decision": "fixate",
    "x": 900,
-   "y": 420,
-   "belief_present": 50,
-   "fx": 626.3,
-   "fy": 151.8,
-   "in_tok": 2053,
-   "out_tok": 67
+   "y": 120,
+   "belief_present": 40,
+   "fx": 201.9,
+   "fy": 32.1,
+   "in_tok": 2055,
+   "out_tok": 62
   },
   {
-   "observation": "Gaze on dark striped road area; no readable text; target not seen yet",
+   "observation": "Gaze at top-right; sharp area shows only a red circle and crosshair, no target text.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 886.8,
+   "fy": 21.3,
+   "in_tok": 2093,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at top-right pause button area; text reads LIVE and timer, no target yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1067.2,
+   "fy": 104.9,
+   "in_tok": 2134,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on black car on road; no readable INSTARAM text here; lower areas unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 687.9,
+   "fy": 354.3,
+   "in_tok": 2173,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows red car on road; no INSTARAM text readable here; lower areas unchecked.",
    "decision": "fixate",
    "x": 400,
-   "y": 520,
-   "belief_present": 60,
-   "fx": 892.8,
-   "fy": 366.2,
-   "in_tok": 2096,
-   "out_tok": 57
-  },
-  {
-   "observation": "Gaze at bottom-left edge; a dark vehicle-like object and yellow barrier, no readable text yet.",
-   "decision": "fixate",
-   "x": 420,
-   "y": 650,
-   "belief_present": 50,
-   "fx": 421.0,
-   "fy": 650.6,
-   "in_tok": 2129,
-   "out_tok": 72
-  },
-  {
-   "observation": "Five fixations so far; no readable INSTARAM label seen; bottom-left area still unchecked.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 560,
+   "y": 600,
    "belief_present": 40,
-   "fx": 420.2,
-   "fy": 649.7,
-   "in_tok": 2177,
+   "fx": 628.0,
+   "fy": 497.3,
+   "in_tok": 2214,
    "out_tok": 67
   },
   {
-   "observation": "Gaze near bottom-left label; partial text 'TARAM' visible in orange box, likely INSTARAM",
-   "decision": "found",
-   "x": 220,
-   "y": 598,
-   "belief_present": 92,
-   "fx": 239.1,
-   "fy": 556.2,
-   "in_tok": 2220,
+   "observation": "Current gaze shows yellow vehicle edge and orange badge; no readable INSTARAM text yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 391.2,
+   "fy": 586.0,
+   "in_tok": 2257,
    "out_tok": 69
+  },
+  {
+   "observation": "Bottom-left badge reads partly as STARAM; need to check its full text.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 199.3,
+   "fy": 548.6,
+   "in_tok": 2302,
+   "out_tok": 212
+  },
+  {
+   "observation": "Orange bottom-left badge reads INSTARAM under the gaze point, matching the target text.",
+   "decision": "found",
+   "x": 180,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 189.9,
+   "fy": 604.9,
+   "in_tok": 2337,
+   "out_tok": 312
   }
  ]
 }

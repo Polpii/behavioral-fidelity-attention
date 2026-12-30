@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "4fa6c3",
-  "patience": 41,
-  "speed": 0.059,
-  "hasty": 0.16,
+  "patience": 40,
+  "speed": 0.054,
+  "hasty": 0.162,
   "hasty_above_median": true
  },
  "intended": [
   [
    120.0,
-   300.0
+   345.0
   ],
   [
    100.0,
    262.0
   ]
  ],
- "recorded_at": "2026-12-10T15:43:48+00:00",
- "seconds": 5.2,
+ "recorded_at": "2026-12-30T16:18:16+00:00",
+ "seconds": 5.0,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,12 +38,12 @@
    366.0
   ],
   [
-   128.4,
-   300.6
+   126.8,
+   345.5
   ],
   [
-   100.5,
-   254.6
+   101.0,
+   248.5
   ]
  ],
  "decision": "found",
@@ -53,37 +53,37 @@
  ],
  "steps": [
   {
-   "observation": "Gaze at center; sharp region shows faint lines, partial text 'y' and 'S' at left, no clear target yet.",
+   "observation": "Blurred text rows visible at left near gaze; need to inspect other areas for the date label.",
    "decision": "fixate",
    "x": 120,
-   "y": 300,
+   "y": 345,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1340,
-   "out_tok": 74
+   "out_tok": 63
   },
   {
-   "observation": "Current gaze shows 'February 3' text sharp; target 'Thursday, February 2' is just above at left.",
+   "observation": "Row above shows partially blurred February 2 label; inspect it.",
    "decision": "fixate",
    "x": 100,
    "y": 262,
    "belief_present": 70,
-   "fx": 128.4,
-   "fy": 300.6,
-   "in_tok": 1403,
-   "out_tok": 70
+   "fx": 126.8,
+   "fy": 345.5,
+   "in_tok": 1392,
+   "out_tok": 155
   },
   {
-   "observation": "Current gaze shows 'Thursday, February 2' sharp inside the red circle, matching target text.",
+   "observation": "Gaze on row reading Thursday, February 2, label appears sharp and matches target.",
    "decision": "found",
    "x": 100,
    "y": 262,
-   "belief_present": 95,
-   "fx": 100.5,
-   "fy": 254.6,
-   "in_tok": 1449,
-   "out_tok": 65
+   "belief_present": 92,
+   "fx": 101.0,
+   "fy": 248.5,
+   "in_tok": 1423,
+   "out_tok": 60
   }
  ]
 }

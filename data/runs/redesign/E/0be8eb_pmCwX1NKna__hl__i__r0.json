@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
@@ -24,16 +24,16 @@
    560.0
   ],
   [
-   206.0,
-   655.0
+   205.0,
+   660.0
   ],
   [
    206.0,
-   660.0
+   655.0
   ]
  ],
- "recorded_at": "2026-12-10T16:21:51+00:00",
- "seconds": 5.8,
+ "recorded_at": "2026-12-30T15:56:22+00:00",
+ "seconds": 6.2,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -46,22 +46,22 @@
    571.5
   ],
   [
-   197.3,
-   672.1
+   195.8,
+   678.1
   ],
   [
-   201.9,
-   659.6
+   199.0,
+   654.3
   ]
  ],
  "decision": "found",
  "answer": [
   206,
-  659
+  660
  ],
  "steps": [
   {
-   "observation": "Blurred UI with text lines; no OK button visible near center; checking lower area.",
+   "observation": "Blurred centre shows list text; no OK button visible yet, dark bars top and bottom.",
    "decision": "fixate",
    "x": 206,
    "y": 560,
@@ -69,40 +69,40 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1333,
-   "out_tok": 60
+   "out_tok": 64
   },
   {
-   "observation": "Gray button with OK-like label at bottom near y=655, partially visible in periphery.",
+   "observation": "Orange-outlined button at bottom looks like OK button, needs closer check",
+   "decision": "fixate",
+   "x": 205,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 200.3,
+   "fy": 571.5,
+   "in_tok": 1386,
+   "out_tok": 63
+  },
+  {
+   "observation": "Orange-outlined button at bottom looks like OK; gaze near it, verifying text.",
    "decision": "fixate",
    "x": 206,
    "y": 655,
-   "belief_present": 70,
-   "fx": 200.3,
-   "fy": 571.5,
-   "in_tok": 1382,
-   "out_tok": 62
-  },
-  {
-   "observation": "Orange-outlined OK button visible at bottom center, gaze near it; verify label.",
-   "decision": "fixate",
-   "x": 206,
-   "y": 660,
-   "belief_present": 85,
-   "fx": 197.3,
-   "fy": 672.1,
+   "belief_present": 80,
+   "fx": 195.8,
+   "fy": 678.1,
    "in_tok": 1420,
-   "out_tok": 62
+   "out_tok": 63
   },
   {
-   "observation": "Orange-outlined OK button at bottom center appears to match target label.",
+   "observation": "Gaze near orange-outlined OK button at bottom; text appears to read OK, matching target.",
    "decision": "found",
    "x": 206,
-   "y": 659,
-   "belief_present": 92,
-   "fx": 201.9,
-   "fy": 659.6,
-   "in_tok": 1458,
-   "out_tok": 54
+   "y": 660,
+   "belief_present": 90,
+   "fx": 199.0,
+   "fy": 654.3,
+   "in_tok": 1459,
+   "out_tok": 68
   }
  ]
 }

@@ -14,22 +14,98 @@
  "persona": {
   "pid": "b65a82",
   "patience": 30,
-  "speed": -0.107,
-  "hasty": 0.112,
+  "speed": -0.1,
+  "hasty": 0.115,
   "hasty_above_median": false
  },
  "intended": [
   [
-   653.0,
-   275.0
+   640.0,
+   120.0
   ],
   [
-   654.0,
+   300.0,
+   120.0
+  ],
+  [
+   200.0,
+   330.0
+  ],
+  [
+   200.0,
    200.0
+  ],
+  [
+   560.0,
+   52.0
+  ],
+  [
+   300.0,
+   50.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   560.0,
+   640.0
+  ],
+  [
+   300.0,
+   630.0
+  ],
+  [
+   640.0,
+   60.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   200.0,
+   100.0
+  ],
+  [
+   120.0,
+   330.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   1200.0,
+   120.0
+  ],
+  [
+   1250.0,
+   250.0
   ]
  ],
- "recorded_at": "2026-12-10T15:12:03+00:00",
- "seconds": 6.8,
+ "recorded_at": "2026-12-30T15:55:53+00:00",
+ "seconds": 43.1,
  "W": 1306,
  "H": 668,
  "fixations": [
@@ -38,52 +114,337 @@
    334.0
   ],
   [
-   654.2,
-   272.8
+   644.4,
+   111.9
   ],
   [
-   649.8,
-   206.0
+   280.0,
+   148.4
+  ],
+  [
+   199.5,
+   320.4
+  ],
+  [
+   207.6,
+   188.3
+  ],
+  [
+   501.4,
+   45.9
+  ],
+  [
+   321.4,
+   34.3
+  ],
+  [
+   940.2,
+   249.2
+  ],
+  [
+   1113.4,
+   417.3
+  ],
+  [
+   1012.5,
+   269.1
+  ],
+  [
+   972.9,
+   479.1
+  ],
+  [
+   1003.8,
+   612.2
+  ],
+  [
+   602.6,
+   564.2
+  ],
+  [
+   549.6,
+   629.9
+  ],
+  [
+   266.1,
+   587.7
+  ],
+  [
+   623.7,
+   92.0
+  ],
+  [
+   400.9,
+   373.3
+  ],
+  [
+   197.0,
+   138.8
+  ],
+  [
+   73.4,
+   340.4
+  ],
+  [
+   74.5,
+   227.3
+  ],
+  [
+   1184.4,
+   220.4
+  ],
+  [
+   1250.5,
+   270.2
   ]
  ],
- "decision": "found",
+ "decision": "absent",
  "answer": [
-  649,
-  206
+  1250,
+  270
  ],
  "steps": [
   {
-   "observation": "Blurred periphery; a faint light search-like bar near top center, nothing clear yet.",
+   "observation": "Central white area, no search box visible; blurred top bar with colors, nothing clear.",
    "decision": "fixate",
-   "x": 653,
-   "y": 275,
-   "belief_present": 40,
+   "x": 640,
+   "y": 120,
+   "belief_present": 30,
    "fx": 653.0,
    "fy": 334.0,
-   "in_tok": 2079,
-   "out_tok": 63
+   "in_tok": 2074,
+   "out_tok": 61
   },
   {
-   "observation": "Light search-like bar near top center, blurred; text unreadable from here",
+   "observation": "Top bar shows blurred logos; no search box visible near gaze; center-left area unexplored.",
    "decision": "fixate",
-   "x": 654,
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 644.4,
+   "fy": 111.9,
+   "in_tok": 2124,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bing logo area sharp; no search box here, bar is at top. Search field likely lower-left or mid.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 30,
+   "fx": 280.0,
+   "fy": 148.4,
+   "in_tok": 2165,
+   "out_tok": 68
+  },
+  {
+   "observation": "Search box likely near top-left bar region, blurred; checking left area below logos.",
+   "decision": "fixate",
+   "x": 200,
    "y": 200,
+   "belief_present": 50,
+   "fx": 199.5,
+   "fy": 320.4,
+   "in_tok": 2209,
+   "out_tok": 59
+  },
+  {
+   "observation": "Search bar with typed text near gaze; faint bar at top center unexplored.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 52,
+   "belief_present": 40,
+   "fx": 207.6,
+   "fy": 188.3,
+   "in_tok": 2244,
+   "out_tok": 357
+  },
+  {
+   "observation": "Current gaze shows search box with typed text 'Mudassar Yamin', not the placeholder target.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 50,
+   "belief_present": 35,
+   "fx": 501.4,
+   "fy": 45.9,
+   "in_tok": 2279,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-center search box shows typed text; target placeholder search field not yet seen clearly",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 321.4,
+   "fy": 34.3,
+   "in_tok": 2322,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right side near gaze is blank white area; search bar with typed text seen elsewhere, no placeholder yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 940.2,
+   "fy": 249.2,
+   "in_tok": 2359,
+   "out_tok": 76
+  },
+  {
+   "observation": "Right side is blank white; the target search placeholder not seen yet, unexplored right-middle area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
    "belief_present": 45,
-   "fx": 654.2,
-   "fy": 272.8,
-   "in_tok": 2131,
+   "fx": 1113.4,
+   "fy": 417.3,
+   "in_tok": 2406,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right-middle area blank; no placeholder search box seen yet; lower-right unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 1012.5,
+   "fy": 269.1,
+   "in_tok": 2448,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-right and bottom areas still unexplored; no placeholder search box seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 972.9,
+   "fy": 479.1,
+   "in_tok": 2488,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-right area near gaze is blurred white; bottom edge unexplored, target search box not seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1003.8,
+   "fy": 612.2,
+   "in_tok": 2528,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower-left and bottom-center areas remain unexplored; a dark bar appears at bottom edge.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 602.6,
+   "fy": 564.2,
+   "in_tok": 2573,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom edge near gaze shows a dark bar; target search placeholder not yet seen, bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 630,
+   "belief_present": 45,
+   "fx": 549.6,
+   "fy": 629.9,
+   "in_tok": 2617,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows results list and search bar with typed text; no placeholder search box seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 266.1,
+   "fy": 587.7,
+   "in_tok": 2667,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central top search bar shows typed text; no placeholder visible yet; unexplored areas remain at left and bottom-right.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 623.7,
+   "fy": 92.0,
+   "in_tok": 2705,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows search results text; target placeholder search field not seen yet in this area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 100,
+   "belief_present": 40,
+   "fx": 400.9,
+   "fy": 373.3,
+   "in_tok": 2754,
    "out_tok": 61
   },
   {
-   "observation": "Search bar visible at center under the logo, with magnifier icon; looks like target search field.",
-   "decision": "found",
-   "x": 649,
-   "y": 206,
-   "belief_present": 85,
-   "fx": 649.8,
-   "fy": 206.0,
-   "in_tok": 2163,
-   "out_tok": 61
+   "observation": "Gaze on Google logo area; no placeholder search box seen yet; left-middle unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 197.0,
+   "fy": 138.8,
+   "in_tok": 2791,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze is at left edge showing results text; target search icon-field not yet seen clearly.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 73.4,
+   "fy": 340.4,
+   "in_tok": 2833,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at left edge; target search icon field not seen; unexplored areas remain at right top and bottom-left.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 74.5,
+   "fy": 227.3,
+   "in_tok": 2873,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top-right; sharp area shows Google apps icon and sign-in, no target search field.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 1184.4,
+   "fy": 220.4,
+   "in_tok": 2920,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at top-right; red circle shows settings gear and plus, no search field with magnifier icon.",
+   "decision": "absent",
+   "x": 1250,
+   "y": 270,
+   "belief_present": 10,
+   "fx": 1250.5,
+   "fy": 270.2,
+   "in_tok": 2963,
+   "out_tok": 67
   }
  ]
 }

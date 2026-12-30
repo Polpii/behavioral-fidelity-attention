@@ -13,75 +13,39 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
    600.0,
-   185.0
-  ],
-  [
-   400.0,
-   380.0
-  ],
-  [
-   210.0,
-   200.0
-  ],
-  [
-   455.0,
-   180.0
-  ],
-  [
-   452.0,
-   129.0
+   260.0
   ],
   [
    300.0,
-   470.0
+   120.0
   ],
   [
-   560.0,
-   300.0
+   240.0,
+   48.0
   ],
   [
-   880.0,
-   430.0
+   150.0,
+   48.0
   ],
   [
-   700.0,
-   440.0
+   120.0,
+   48.0
   ],
   [
-   1000.0,
-   200.0
-  ],
-  [
-   1060.0,
-   200.0
-  ],
-  [
-   900.0,
-   230.0
-  ],
-  [
-   700.0,
-   540.0
-  ],
-  [
-   400.0,
-   560.0
-  ],
-  [
-   260.0,
-   560.0
+   40.0,
+   48.0
   ]
  ],
- "recorded_at": "2026-12-10T15:24:05+00:00",
- "seconds": 29.4,
+ "recorded_at": "2026-12-30T16:03:18+00:00",
+ "seconds": 14.4,
  "W": 1163,
  "H": 666,
  "fixations": [
@@ -90,247 +54,112 @@
    333.0
   ],
   [
-   596.3,
-   192.5
+   598.1,
+   263.8
   ],
   [
-   403.1,
-   370.6
+   303.8,
+   108.5
   ],
   [
-   244.3,
-   178.7
+   251.7,
+   40.7
   ],
   [
-   452.1,
-   129.7
+   148.6,
+   23.7
   ],
   [
-   452.0,
-   129.0
+   118.3,
+   46.9
   ],
   [
-   260.9,
-   385.7
-  ],
-  [
-   624.0,
-   349.8
-  ],
-  [
-   850.7,
-   418.7
-  ],
-  [
-   716.7,
-   435.5
-  ],
-  [
-   990.9,
-   283.4
-  ],
-  [
-   1075.1,
-   214.1
-  ],
-  [
-   888.6,
-   230.8
-  ],
-  [
-   673.2,
-   596.0
-  ],
-  [
-   397.6,
-   520.1
-  ],
-  [
-   276.4,
-   552.8
+   31.8,
+   30.3
   ]
  ],
- "decision": "absent",
+ "decision": "found",
  "answer": [
-  276,
-  552
+  37,
+  48
  ],
  "steps": [
   {
-   "observation": "Central sharp view shows a District Market image, not a File label; a Download label sits above.",
+   "observation": "Central element is a market image with circle; text under it unreadable; need to check nearby labels",
    "decision": "fixate",
    "x": 600,
-   "y": 185,
-   "belief_present": 15,
+   "y": 260,
+   "belief_present": 40,
    "fx": 581.5,
    "fy": 333.0,
    "in_tok": 1937,
-   "out_tok": 66
-  },
-  {
-   "observation": "Central view shows Downloads folder icon with PDF; no File label visible yet",
-   "decision": "fixate",
-   "x": 400,
-   "y": 380,
-   "belief_present": 50,
-   "fx": 596.3,
-   "fy": 192.5,
-   "in_tok": 1987,
-   "out_tok": 59
-  },
-  {
-   "observation": "Current view shows Bangkok Street image with cloud icon; no File label visible; peripheral labels blurred.",
-   "decision": "fixate",
-   "x": 210,
-   "y": 200,
-   "belief_present": 40,
-   "fx": 403.1,
-   "fy": 370.6,
-   "in_tok": 2022,
-   "out_tok": 70
-  },
-  {
-   "observation": "Current view shows Desktop folder icon with blurred label; no File label readable yet.",
-   "decision": "fixate",
-   "x": 455,
-   "y": 180,
-   "belief_present": 60,
-   "fx": 244.3,
-   "fy": 178.7,
-   "in_tok": 2068,
    "out_tok": 61
   },
   {
-   "observation": "Current view shows a folder icon with blurred label; no File label readable yet.",
-   "decision": "fixate",
-   "x": 452,
-   "y": 129,
-   "belief_present": 40,
-   "fx": 452.1,
-   "fy": 129.7,
-   "in_tok": 2105,
-   "out_tok": 58
-  },
-  {
-   "observation": "Folder icon at top center has blurred label; no readable File label yet.",
+   "observation": "Central area shows Downloads icon and market thumbnail; no readable File label yet",
    "decision": "fixate",
    "x": 300,
-   "y": 470,
+   "y": 120,
    "belief_present": 50,
-   "fx": 452.0,
-   "fy": 129.0,
-   "in_tok": 2139,
-   "out_tok": 56
+   "fx": 598.1,
+   "fy": 263.8,
+   "in_tok": 1987,
+   "out_tok": 60
   },
   {
-   "observation": "Pages folder under gaze; label reads Pages, not File. Other labels blurred in periphery.",
+   "observation": "Top-left shows blurred menu text 'New' and 'Cloud Drive'; File label not readable yet.",
    "decision": "fixate",
-   "x": 560,
-   "y": 300,
-   "belief_present": 35,
-   "fx": 260.9,
-   "fy": 385.7,
-   "in_tok": 2171,
-   "out_tok": 66
-  },
-  {
-   "observation": "Center shows District Market image; peripheral labels blurred, no readable File label yet.",
-   "decision": "fixate",
-   "x": 880,
-   "y": 430,
-   "belief_present": 45,
-   "fx": 624.0,
-   "fy": 349.8,
-   "in_tok": 2213,
-   "out_tok": 66
-  },
-  {
-   "observation": "Current view shows Novel document label, not File; blurred labels remain unchecked on left-center.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 440,
-   "belief_present": 40,
-   "fx": 850.7,
-   "fy": 418.7,
-   "in_tok": 2250,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gaze on Kitchen stories; label reads Kitchen stories, not File. Unchecked labels remain at top-right and bottom.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 200,
-   "belief_present": 40,
-   "fx": 716.7,
-   "fy": 435.5,
-   "in_tok": 2290,
-   "out_tok": 80
-  },
-  {
-   "observation": "Gaze on Numbers area; top-right labels blurred; no File label seen yet",
-   "decision": "fixate",
-   "x": 1060,
-   "y": 200,
-   "belief_present": 45,
-   "fx": 990.9,
-   "fy": 283.4,
-   "in_tok": 2345,
-   "out_tok": 62
-  },
-  {
-   "observation": "Gaze on Numbers; top-right labels Keynote and folder blurred; bottom row unchecked.",
-   "decision": "fixate",
-   "x": 900,
-   "y": 230,
-   "belief_present": 40,
-   "fx": 1075.1,
-   "fy": 214.1,
-   "in_tok": 2383,
-   "out_tok": 69
-  },
-  {
-   "observation": "Keynote folder under gaze; label reads Keynote. Bottom row and top-left blurred, unchecked.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 540,
+   "x": 240,
+   "y": 48,
    "belief_present": 60,
-   "fx": 888.6,
-   "fy": 230.8,
-   "in_tok": 2428,
-   "out_tok": 71
+   "fx": 303.8,
+   "fy": 108.5,
+   "in_tok": 2023,
+   "out_tok": 70
   },
   {
-   "observation": "Gaze on Yellow label bottom; Whitestone label read; no File label seen yet, bottom-left unchecked",
+   "observation": "Top-left toolbar area blurred; menu labels like Share and View visible, File not yet readable.",
    "decision": "fixate",
-   "x": 400,
-   "y": 560,
-   "belief_present": 45,
-   "fx": 673.2,
-   "fy": 596.0,
-   "in_tok": 2475,
-   "out_tok": 73
-  },
-  {
-   "observation": "Gaze on Ukraine-style document label bottom-left; no File label read yet; top-left and centre unchecked.",
-   "decision": "fixate",
-   "x": 260,
-   "y": 560,
-   "belief_present": 40,
-   "fx": 397.6,
-   "fy": 520.1,
-   "in_tok": 2524,
-   "out_tok": 72
-  },
-  {
-   "observation": "Gaze on Skateboard Deck label; no File label visible yet, remaining areas unchecked.",
-   "decision": "absent",
-   "x": 276,
-   "y": 552,
-   "belief_present": 15,
-   "fx": 276.4,
-   "fy": 552.8,
-   "in_tok": 2572,
+   "x": 150,
+   "y": 48,
+   "belief_present": 60,
+   "fx": 251.7,
+   "fy": 40.7,
+   "in_tok": 2069,
    "out_tok": 66
+  },
+  {
+   "observation": "Current gaze at top-left toolbar; menu labels Home, Share, View visible, no File label yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 48,
+   "belief_present": 60,
+   "fx": 148.6,
+   "fy": 23.7,
+   "in_tok": 2111,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-left ribbon shows a blue tab at left that may read File, partly blurred.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 48,
+   "belief_present": 70,
+   "fx": 118.3,
+   "fy": 46.9,
+   "in_tok": 2155,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue tab at top-left labelled File is visible under current gaze, appears to be the target.",
+   "decision": "found",
+   "x": 37,
+   "y": 48,
+   "belief_present": 92,
+   "fx": 31.8,
+   "fy": 30.3,
+   "in_tok": 2193,
+   "out_tok": 61
   }
  ]
 }

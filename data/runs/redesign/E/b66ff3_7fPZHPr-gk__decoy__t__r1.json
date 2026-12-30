@@ -14,70 +14,46 @@
  "persona": {
   "pid": "b65a82",
   "patience": 30,
-  "speed": -0.107,
-  "hasty": 0.112,
+  "speed": -0.1,
+  "hasty": 0.115,
   "hasty_above_median": false
  },
  "intended": [
   [
-   600.0,
-   250.0
-  ],
-  [
-   480.0,
-   370.0
-  ],
-  [
-   240.0,
-   300.0
-  ],
-  [
-   700.0,
-   280.0
-  ],
-  [
    400.0,
+   380.0
+  ],
+  [
+   800.0,
+   330.0
+  ],
+  [
+   300.0,
    200.0
   ],
   [
-   180.0,
-   120.0
+   150.0,
+   300.0
   ],
   [
-   700.0,
-   60.0
-  ],
-  [
-   880.0,
-   110.0
+   1000.0,
+   200.0
   ],
   [
    960.0,
-   160.0
+   190.0
   ],
   [
-   960.0,
-   194.0
-  ],
-  [
-   966.0,
-   226.0
+   975.0,
+   130.0
   ],
   [
    968.0,
-   257.0
-  ],
-  [
-   969.0,
-   60.0
-  ],
-  [
-   1020.0,
-   58.0
+   62.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:55+00:00",
- "seconds": 36.5,
+ "recorded_at": "2026-12-30T15:57:24+00:00",
+ "seconds": 21.6,
  "W": 1200,
  "H": 900,
  "fixations": [
@@ -86,232 +62,142 @@
    450.0
   ],
   [
-   609.8,
-   245.5
+   410.4,
+   375.3
   ],
   [
-   448.0,
-   367.3
+   730.3,
+   324.2
   ],
   [
-   284.2,
-   290.4
+   390.4,
+   180.3
   ],
   [
-   662.4,
-   316.7
+   125.7,
+   323.7
   ],
   [
-   371.3,
-   197.9
+   911.8,
+   193.6
   ],
   [
-   205.3,
-   98.9
+   965.9,
+   185.1
   ],
   [
-   646.6,
-   115.5
+   969.0,
+   136.2
   ],
   [
-   928.5,
-   123.2
-  ],
-  [
-   946.1,
-   161.1
-  ],
-  [
-   956.1,
-   196.7
-  ],
-  [
-   968.2,
-   227.9
-  ],
-  [
-   969.9,
-   263.0
-  ],
-  [
-   967.4,
-   57.8
-  ],
-  [
-   1014.6,
-   55.1
+   983.4,
+   66.2
   ]
  ],
  "decision": "found",
  "answer": [
-  1050,
+  1025,
   58
  ],
  "steps": [
   {
-   "observation": "Central area shows blurred menu-like text; no clear Tutorials label yet, check top nav.",
+   "observation": "Blurred UI with text blocks; center area has menu-like text, nothing readable yet.",
    "decision": "fixate",
-   "x": 600,
-   "y": 250,
+   "x": 400,
+   "y": 380,
    "belief_present": 50,
    "fx": 600.0,
    "fy": 450.0,
-   "in_tok": 2339,
-   "out_tok": 65
-  },
-  {
-   "observation": "Blurred central panel with text lines; no readable Tutorials label near gaze; check left panel area.",
-   "decision": "fixate",
-   "x": 480,
-   "y": 370,
-   "belief_present": 40,
-   "fx": 609.8,
-   "fy": 245.5,
-   "in_tok": 2393,
-   "out_tok": 71
-  },
-  {
-   "observation": "Current view shows LibreOffice description text; no Tutorials label readable yet.",
-   "decision": "fixate",
-   "x": 240,
-   "y": 300,
-   "belief_present": 45,
-   "fx": 448.0,
-   "fy": 367.3,
-   "in_tok": 2435,
-   "out_tok": 65
-  },
-  {
-   "observation": "Left card shows FreeBSD-like label partly; no Tutorials text readable yet nearby.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 280,
-   "belief_present": 60,
-   "fx": 284.2,
-   "fy": 290.4,
-   "in_tok": 2471,
-   "out_tok": 66
-  },
-  {
-   "observation": "Current view shows WinMount card text, no Tutorials label readable nearby.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 200,
-   "belief_present": 40,
-   "fx": 662.4,
-   "fy": 316.7,
-   "in_tok": 2513,
-   "out_tok": 59
-  },
-  {
-   "observation": "Gaze on faded FEATURED heading; no Tutorials label visible; top-left area unchecked.",
-   "decision": "fixate",
-   "x": 180,
-   "y": 120,
-   "belief_present": 60,
-   "fx": 371.3,
-   "fy": 197.9,
-   "in_tok": 2548,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze on top-left logo area; no Tutorials label visible; nav bar region unchecked",
-   "decision": "fixate",
-   "x": 700,
-   "y": 60,
-   "belief_present": 55,
-   "fx": 205.3,
-   "fy": 98.9,
-   "in_tok": 2592,
-   "out_tok": 65
-  },
-  {
-   "observation": "Top-right area is blurred; nav bar region on right side unchecked, possible Tutorials link.",
-   "decision": "fixate",
-   "x": 880,
-   "y": 110,
-   "belief_present": 45,
-   "fx": 646.6,
-   "fy": 115.5,
-   "in_tok": 2633,
-   "out_tok": 71
-  },
-  {
-   "observation": "Right nav buttons are blurred; current gaze on a button, text unreadable; check the next button down.",
-   "decision": "fixate",
-   "x": 960,
-   "y": 160,
-   "belief_present": 60,
-   "fx": 928.5,
-   "fy": 123.2,
-   "in_tok": 2675,
-   "out_tok": 66
-  },
-  {
-   "observation": "Right nav buttons are partly visible; the button below current gaze may be Tutorials.",
-   "decision": "fixate",
-   "x": 960,
-   "y": 194,
-   "belief_present": 60,
-   "fx": 946.1,
-   "fy": 161.1,
-   "in_tok": 2717,
-   "out_tok": 62
-  },
-  {
-   "observation": "Right nav buttons partly readable: NEW, MORE, RE... Tutorials not yet seen; check button below.",
-   "decision": "fixate",
-   "x": 966,
-   "y": 226,
-   "belief_present": 60,
-   "fx": 956.1,
-   "fy": 196.7,
-   "in_tok": 2755,
-   "out_tok": 72
-  },
-  {
-   "observation": "Right nav buttons partly readable; BEST at gaze, button below is cut off, check it",
-   "decision": "fixate",
-   "x": 968,
-   "y": 257,
-   "belief_present": 45,
-   "fx": 968.2,
-   "fy": 227.9,
-   "in_tok": 2803,
+   "in_tok": 2334,
    "out_tok": 63
   },
   {
-   "observation": "Gaze on right nav; button above shows SUB..., unreadable; remaining nav buttons unchecked at top",
+   "observation": "Peripheral view shows LibreOffice logo and text; no readable Tutorials label yet.",
    "decision": "fixate",
-   "x": 969,
-   "y": 60,
-   "belief_present": 55,
-   "fx": 969.9,
-   "fy": 263.0,
-   "in_tok": 2842,
+   "x": 800,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 410.4,
+   "fy": 375.3,
+   "in_tok": 2386,
+   "out_tok": 70
+  },
+  {
+   "observation": "WinMount label and description visible; no Tutorials label nearby yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 730.3,
+   "fy": 324.2,
+   "in_tok": 2427,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze on FEATURES heading; no Tutorials label visible; unexplored left and right regions remain.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 390.4,
+   "fy": 180.3,
+   "in_tok": 2460,
+   "out_tok": 69
+  },
+  {
+   "observation": "Genie Timeline label visible at gaze; no Tutorials label here, check other areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 125.7,
+   "fy": 323.7,
+   "in_tok": 2505,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right-side vertical menu buttons are blurred; one may be Tutorials, need closer look.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 190,
+   "belief_present": 60,
+   "fx": 911.8,
+   "fy": 193.6,
+   "in_tok": 2544,
+   "out_tok": 150
+  },
+  {
+   "observation": "Right-side menu buttons partly visible; labels like NEW, MOST, BEST; need closer look at top button.",
+   "decision": "fixate",
+   "x": 975,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 965.9,
+   "fy": 185.1,
+   "in_tok": 2585,
    "out_tok": 71
   },
   {
-   "observation": "Gaze on top nav button reading TUTO partly visible; need to verify its label closely.",
+   "observation": "Right menu buttons visible; top button partly obscured near y=60, label unreadable, check it",
    "decision": "fixate",
-   "x": 1020,
-   "y": 58,
-   "belief_present": 70,
-   "fx": 967.4,
-   "fy": 57.8,
-   "in_tok": 2889,
-   "out_tok": 64
+   "x": 968,
+   "y": 62,
+   "belief_present": 45,
+   "fx": 969.0,
+   "fy": 136.2,
+   "in_tok": 2632,
+   "out_tok": 69
   },
   {
-   "observation": "Gaze on TUTORIALS button region; label appears readable in sharp circle, matches target text.",
+   "observation": "Gaze on button labelled TUTORI... partly visible at top right; appears to read Tutorials.",
    "decision": "found",
-   "x": 1050,
+   "x": 1025,
    "y": 58,
-   "belief_present": 92,
-   "fx": 1014.6,
-   "fy": 55.1,
-   "in_tok": 2929,
-   "out_tok": 70
+   "belief_present": 90,
+   "fx": 983.4,
+   "fy": 66.2,
+   "in_tok": 2672,
+   "out_tok": 71
   }
  ]
 }

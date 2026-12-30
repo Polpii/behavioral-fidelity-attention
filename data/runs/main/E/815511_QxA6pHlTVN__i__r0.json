@@ -13,71 +13,63 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
-   500.0,
+   510.0,
    358.0
   ],
   [
+   300.0,
+   480.0
+  ],
+  [
+   640.0,
+   200.0
+  ],
+  [
    330.0,
-   120.0
+   90.0
   ],
   [
-   200.0,
+   180.0,
    160.0
   ],
   [
-   95.0,
+   80.0,
    160.0
   ],
   [
-   14.0,
-   130.0
+   30.0,
+   300.0
   ],
   [
    12.0,
-   184.0
+   283.0
   ],
   [
-   1000.0,
-   400.0
-  ],
-  [
-   1000.0,
-   450.0
-  ],
-  [
-   600.0,
-   580.0
+   120.0,
+   540.0
   ],
   [
    200.0,
    560.0
   ],
   [
-   60.0,
-   600.0
+   240.0,
+   500.0
   ],
   [
-   510.0,
-   358.0
-  ],
-  [
-   510.0,
-   358.0
-  ],
-  [
-   200.0,
-   380.0
+   80.0,
+   475.0
   ]
  ],
- "recorded_at": "2026-12-10T15:10:15+00:00",
- "seconds": 29.7,
+ "recorded_at": "2026-12-30T15:55:10+00:00",
+ "seconds": 25.0,
  "W": 1185,
  "H": 666,
  "fixations": [
@@ -86,232 +78,202 @@
    333.0
   ],
   [
-   477.6,
-   356.6
+   489.8,
+   356.8
   ],
   [
-   316.3,
-   118.5
+   288.9,
+   478.8
   ],
   [
-   195.1,
-   155.6
+   622.3,
+   184.1
   ],
   [
-   85.9,
-   153.9
+   302.0,
+   71.4
   ],
   [
-   21.8,
-   130.0
+   195.5,
+   160.1
   ],
   [
-   13.9,
-   183.1
+   83.9,
+   158.1
   ],
   [
-   805.3,
-   287.1
+   0.7,
+   283.0
   ],
   [
-   977.0,
-   486.8
+   11.0,
+   284.6
   ],
   [
-   621.1,
-   542.1
+   135.1,
+   512.9
   ],
   [
-   201.2,
-   509.7
+   200.2,
+   550.4
   ],
   [
-   70.7,
-   562.5
+   244.1,
+   485.7
   ],
   [
-   567.1,
-   377.1
-  ],
-  [
-   509.3,
-   357.3
-  ],
-  [
-   139.1,
-   388.6
+   99.4,
+   481.5
   ]
  ],
- "decision": "absent",
+ "decision": "found",
  "answer": [
-  139,
-  388
+  55,
+  475
  ],
  "steps": [
   {
-   "observation": "Gaze at center-right dark area; text label near left panel at (510,358) looks like target-like text.",
+   "observation": "Gaze on empty dark area; a faint text-like label sits near left button at 510,358.",
    "decision": "fixate",
-   "x": 500,
+   "x": 510,
    "y": 358,
    "belief_present": 40,
    "fx": 592.5,
    "fy": 333.0,
    "in_tok": 1971,
-   "out_tok": 66
+   "out_tok": 63
   },
   {
-   "observation": "Gaze on a book card reading 'The Machinery of the Universe'; target is 'Studies' text, not seen yet.",
+   "observation": "Current gaze shows a book titled 'The Machinery of the Universe', not 'Studies'; need to check other areas.",
    "decision": "fixate",
-   "x": 330,
-   "y": 120,
-   "belief_present": 35,
-   "fx": 477.6,
-   "fy": 356.6,
-   "in_tok": 2026,
-   "out_tok": 79
-  },
-  {
-   "observation": "Gaze on Sketches card; text unreadable nearby; Studies label not seen yet.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 160,
+   "x": 300,
+   "y": 480,
    "belief_present": 40,
-   "fx": 316.3,
-   "fy": 118.5,
-   "in_tok": 2076,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gaze on Quick Notes card; target 'Studies' not here. Left card partially hidden text, check it.",
-   "decision": "fixate",
-   "x": 95,
-   "y": 160,
-   "belief_present": 55,
-   "fx": 195.1,
-   "fy": 155.6,
-   "in_tok": 2116,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze on All pages card; text reads '# All pages', not Studies. Left edge icons remain unchecked.",
-   "decision": "fixate",
-   "x": 14,
-   "y": 130,
-   "belief_present": 40,
-   "fx": 85.9,
-   "fy": 153.9,
-   "in_tok": 2162,
-   "out_tok": 71
-  },
-  {
-   "observation": "Left edge icon column is near gaze; remaining unchecked areas are the right and lower panels",
-   "decision": "fixate",
-   "x": 12,
-   "y": 184,
-   "belief_present": 35,
-   "fx": 21.8,
-   "fy": 130.0,
-   "in_tok": 2209,
-   "out_tok": 64
-  },
-  {
-   "observation": "Left icon column checked; remaining unchecked areas are right panel and lower region.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 400,
-   "belief_present": 35,
-   "fx": 13.9,
-   "fy": 183.1,
-   "in_tok": 2249,
-   "out_tok": 66
-  },
-  {
-   "observation": "Right panel and lower region still unchecked; gaze in empty dark area, nothing target-like nearby.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 450,
-   "belief_present": 35,
-   "fx": 805.3,
-   "fy": 287.1,
-   "in_tok": 2285,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze in empty lower-right dark area; no Studies label visible nearby; lower region unchecked.",
-   "decision": "fixate",
-   "x": 600,
-   "y": 580,
-   "belief_present": 25,
-   "fx": 977.0,
-   "fy": 486.8,
-   "in_tok": 2329,
+   "fx": 489.8,
+   "fy": 356.8,
+   "in_tok": 2023,
    "out_tok": 73
   },
   {
-   "observation": "Lower-left and bottom regions still unchecked; nothing target-like in current sharp area.",
+   "observation": "Gaze on a dark panel with a small button; no Studies label visible nearby.",
    "decision": "fixate",
-   "x": 200,
-   "y": 560,
-   "belief_present": 35,
-   "fx": 621.1,
-   "fy": 542.1,
-   "in_tok": 2373,
-   "out_tok": 64
+   "x": 640,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 288.9,
+   "fy": 478.8,
+   "in_tok": 2072,
+   "out_tok": 60
   },
   {
-   "observation": "Code card under red circle; bottom-left region unchecked, no Studies label visible yet nearby.",
+   "observation": "Current gaze on 'Drafts' card; not 'Studies'. Other cards remain unchecked on left and top.",
    "decision": "fixate",
-   "x": 60,
-   "y": 600,
-   "belief_present": 30,
-   "fx": 201.2,
-   "fy": 509.7,
-   "in_tok": 2413,
-   "out_tok": 71
+   "x": 330,
+   "y": 90,
+   "belief_present": 45,
+   "fx": 622.3,
+   "fy": 184.1,
+   "in_tok": 2108,
+   "out_tok": 77
   },
   {
-   "observation": "Gaze on Homeworks card; the 'Studies' label not seen here; check the Machinery card area again.",
+   "observation": "Gaze at top-left card area; blurred cards, no readable Studies label yet near gaze",
    "decision": "fixate",
-   "x": 510,
-   "y": 358,
+   "x": 180,
+   "y": 160,
    "belief_present": 35,
-   "fx": 70.7,
-   "fy": 562.5,
-   "in_tok": 2455,
+   "fx": 302.0,
+   "fy": 71.4,
+   "in_tok": 2156,
    "out_tok": 69
   },
   {
-   "observation": "Gaze on Machinery card area; target-like label not clearly confirmed yet, text at left panel unclear.",
+   "observation": "Current gaze on Quick Notes card; left red card partly hidden, label unreadable; check left red card",
    "decision": "fixate",
-   "x": 510,
-   "y": 358,
-   "belief_present": 35,
-   "fx": 567.1,
-   "fy": 377.1,
-   "in_tok": 2500,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze on Machinery card; the Studies label is not visible here, so I check the left-middle cards.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 380,
-   "belief_present": 30,
-   "fx": 509.3,
-   "fy": 357.3,
-   "in_tok": 2546,
+   "x": 80,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 195.5,
+   "fy": 160.1,
+   "in_tok": 2196,
    "out_tok": 67
   },
   {
-   "observation": "Current gaze on Philosophiae Naturalis card; target 'Studies' label not clearly readable here yet.",
-   "decision": "absent",
-   "x": 139,
-   "y": 388,
-   "belief_present": 20,
-   "fx": 139.1,
-   "fy": 388.6,
-   "in_tok": 2589,
-   "out_tok": 70
+   "observation": "Current gaze on All pages card; label reads '# All pages', not Studies; check left strip.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 83.9,
+   "fy": 158.1,
+   "in_tok": 2239,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at left edge; the left toolbar area is near, Annotations label visible but not Studies.",
+   "decision": "fixate",
+   "x": 12,
+   "y": 283,
+   "belief_present": 35,
+   "fx": 0.7,
+   "fy": 283.0,
+   "in_tok": 2279,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left toolbar edge checked; no Studies label seen yet; remaining unchecked areas are bottom-left and right.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 11.0,
+   "fy": 284.6,
+   "in_tok": 2321,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on Monoworks card; bottom-left label area unclear, 'Studies' label partly visible near section header",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 135.1,
+   "fy": 512.9,
+   "in_tok": 2370,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-left section header partly visible; Code card under red circle, label not Studies yet",
+   "decision": "fixate",
+   "x": 240,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 200.2,
+   "fy": 550.4,
+   "in_tok": 2418,
+   "out_tok": 62
+  },
+  {
+   "observation": "Section header near bottom-left partly hidden; 'Studies' label likely there, needs closer look.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 475,
+   "belief_present": 60,
+   "fx": 244.1,
+   "fy": 485.7,
+   "in_tok": 2456,
+   "out_tok": 66
+  },
+  {
+   "observation": "Studies label visible in red circle near gaze at bottom-left section header",
+   "decision": "found",
+   "x": 55,
+   "y": 475,
+   "belief_present": 92,
+   "fx": 99.4,
+   "fy": 481.5,
+   "in_tok": 2498,
+   "out_tok": 54
   }
  ]
 }

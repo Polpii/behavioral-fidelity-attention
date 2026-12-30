@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "69a953_M5V-x-pAk8",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "782607",
+  "patience": 21,
+  "speed": -0.051,
+  "hasty": 0.551,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   190.0,
+   115.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:23+00:00",
+ "seconds": 5.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   194.3,
+   204.6
+  ],
+  [
+   171.5,
+   103.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  163,
+  71
+ ],
+ "steps": [
+  {
+   "observation": "Central list shows Argon, Barium, Alarm options; no Choose Ringtone visible yet, peripheral text unreadable.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1335,
+   "out_tok": 77
+  },
+  {
+   "observation": "Ringtone list visible; 02bd2Alarm under gaze, not the target; title area blurred at top",
+   "decision": "fixate",
+   "x": 190,
+   "y": 115,
+   "belief_present": 40,
+   "fx": 194.3,
+   "fy": 204.6,
+   "in_tok": 1401,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Default alarm row; title 'Choose Ringtone' is at top, appears to be the header text nearby",
+   "decision": "found",
+   "x": 163,
+   "y": 71,
+   "belief_present": 85,
+   "fx": 171.5,
+   "fy": 103.0,
+   "in_tok": 1445,
+   "out_tok": 70
+  }
+ ]
+}

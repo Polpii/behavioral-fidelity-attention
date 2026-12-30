@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b65a82",
+  "patience": 30,
+  "speed": -0.107,
+  "hasty": 0.112,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   200.0
+  ],
+  [
+   430.0,
+   225.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:36:20+00:00",
+ "seconds": 4.5,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   392.6,
+   206.2
+  ],
+  [
+   426.8,
+   220.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  426,
+  222
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows dropdown Microsoft Sans Serif and checkbox; no 80 % visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1379,
+   "out_tok": 70
+  },
+  {
+   "observation": "Element labelled 80% is highlighted with orange box near gaze; reading it clearly now.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 225,
+   "belief_present": 85,
+   "fx": 392.6,
+   "fy": 206.2,
+   "in_tok": 1438,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on the 80% dropdown inside orange box; text reads 80% clearly.",
+   "decision": "found",
+   "x": 426,
+   "y": 222,
+   "belief_present": 97,
+   "fx": 426.8,
+   "fy": 220.6,
+   "in_tok": 1478,
+   "out_tok": 61
+  }
+ ]
+}

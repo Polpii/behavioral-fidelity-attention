@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "de271c_7X-d99jX1u__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de66b5",
+  "patience": 15,
+  "speed": -0.15,
+  "hasty": 0.153,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   270.0,
+   630.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:08+00:00",
+ "seconds": 3.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   278.0,
+   656.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  276,
+  633
+ ],
+ "steps": [
+  {
+   "observation": "Green blob in lower right area near bottom; need to check it",
+   "decision": "fixate",
+   "x": 270,
+   "y": 630,
+   "belief_present": 55,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1338,
+   "out_tok": 52
+  },
+  {
+   "observation": "Green play button sits near bottom right, gaze close; label appears to read play.",
+   "decision": "found",
+   "x": 276,
+   "y": 633,
+   "belief_present": 92,
+   "fx": 278.0,
+   "fy": 656.5,
+   "in_tok": 1379,
+   "out_tok": 56
+  }
+ ]
+}

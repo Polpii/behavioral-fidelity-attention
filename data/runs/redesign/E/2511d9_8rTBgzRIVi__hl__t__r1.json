@@ -13,35 +13,127 @@
  "max_steps": 70,
  "persona": {
   "pid": "015f21",
-  "patience": 30,
+  "patience": 31,
   "speed": -0.008,
-  "hasty": 0.108,
+  "hasty": 0.11,
   "hasty_above_median": false
  },
  "intended": [
   [
-   400.0,
-   300.0
+   300.0,
+   250.0
   ],
   [
-   730.0,
-   385.0
+   400.0,
+   200.0
+  ],
+  [
+   470.0,
+   120.0
+  ],
+  [
+   560.0,
+   60.0
+  ],
+  [
+   700.0,
+   20.0
+  ],
+  [
+   400.0,
+   330.0
+  ],
+  [
+   640.0,
+   600.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   300.0,
+   820.0
+  ],
+  [
+   287.0,
+   870.0
+  ],
+  [
+   200.0,
+   860.0
+  ],
+  [
+   420.0,
+   880.0
+  ],
+  [
+   600.0,
+   880.0
   ],
   [
    1000.0,
-   300.0
+   870.0
   ],
   [
-   1150.0,
-   420.0
+   1060.0,
+   880.0
+  ],
+  [
+   1100.0,
+   870.0
+  ],
+  [
+   1110.0,
+   885.0
+  ],
+  [
+   1110.0,
+   870.0
+  ],
+  [
+   1111.0,
+   871.0
+  ],
+  [
+   1111.0,
+   871.0
+  ],
+  [
+   1180.0,
+   880.0
+  ],
+  [
+   1171.0,
+   870.0
+  ],
+  [
+   1110.0,
+   884.0
   ],
   [
    1190.0,
-   325.0
+   300.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1100.0,
+   330.0
+  ],
+  [
+   1200.0,
+   335.0
   ]
  ],
- "recorded_at": "2026-12-10T16:23:32+00:00",
- "seconds": 16.0,
+ "recorded_at": "2026-12-30T15:59:36+00:00",
+ "seconds": 81.2,
  "W": 1355,
  "H": 900,
  "fixations": [
@@ -50,97 +142,442 @@
    450.0
   ],
   [
-   393.5,
-   325.7
+   291.3,
+   284.8
   ],
   [
-   728.1,
-   401.6
+   399.2,
+   206.7
   ],
   [
-   1008.1,
-   329.4
+   473.1,
+   131.4
   ],
   [
-   1148.3,
-   402.8
+   558.9,
+   48.5
   ],
   [
-   1191.5,
-   334.6
+   702.4,
+   35.6
+  ],
+  [
+   372.4,
+   374.1
+  ],
+  [
+   610.5,
+   559.2
+  ],
+  [
+   317.9,
+   480.5
+  ],
+  [
+   667.0,
+   795.0
+  ],
+  [
+   287.1,
+   884.4
+  ],
+  [
+   288.2,
+   869.2
+  ],
+  [
+   196.6,
+   851.8
+  ],
+  [
+   452.4,
+   889.5
+  ],
+  [
+   589.1,
+   871.1
+  ],
+  [
+   1024.5,
+   898.1
+  ],
+  [
+   1061.6,
+   880.7
+  ],
+  [
+   1093.3,
+   866.5
+  ],
+  [
+   1111.8,
+   888.6
+  ],
+  [
+   1111.1,
+   871.7
+  ],
+  [
+   1111.1,
+   871.0
+  ],
+  [
+   1111.0,
+   871.0
+  ],
+  [
+   1171.3,
+   882.4
+  ],
+  [
+   1171.5,
+   870.0
+  ],
+  [
+   1113.7,
+   896.4
+  ],
+  [
+   1283.3,
+   435.6
+  ],
+  [
+   1023.0,
+   305.5
+  ],
+  [
+   1099.4,
+   320.4
+  ],
+  [
+   1195.0,
+   345.2
   ]
  ],
  "decision": "found",
  "answer": [
-  1191,
-  334
+  1200,
+  345
  ],
  "steps": [
   {
-   "observation": "Blurred scene with a red sign-like structure at centre; no readable text yet.",
+   "observation": "Red circle over a sign-like structure; peripheral blur shows large shapes only, no readable text yet.",
    "decision": "fixate",
-   "x": 400,
-   "y": 300,
+   "x": 300,
+   "y": 250,
    "belief_present": 50,
    "fx": 677.5,
    "fy": 450.0,
    "in_tok": 2545,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blue menu panel top-left shows Tickets Only items; target text not yet readable nearby.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 291.3,
+   "fy": 284.8,
+   "in_tok": 2602,
    "out_tok": 65
   },
   {
-   "observation": "Sharp view shows a building wall and small green awning; no readable target text here.",
+   "observation": "Blue booking panel with Check In field; no readable Disney California Adventure label nearby yet.",
    "decision": "fixate",
-   "x": 730,
-   "y": 385,
-   "belief_present": 50,
-   "fx": 393.5,
-   "fy": 325.7,
-   "in_tok": 2594,
-   "out_tok": 58
+   "x": 470,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 399.2,
+   "fy": 206.7,
+   "in_tok": 2643,
+   "out_tok": 65
   },
   {
-   "observation": "Gaze on BUENA VISTA sign; target text not yet seen, sign reads Buena Vista not Disney California Adventure.",
+   "observation": "Gaze on Places to Stay tab; top nav shows partial text, no Disney California Adventure label visible yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 473.1,
+   "fy": 131.4,
+   "in_tok": 2684,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top nav shows LIVE EVENTS, GAMES, partial labels; no Disney label readable yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 20,
+   "belief_present": 60,
+   "fx": 558.9,
+   "fy": 48.5,
+   "in_tok": 2732,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top nav shows BOOKS, VIDEOS, GAMES; no Disney California Adventure label readable yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 702.4,
+   "fy": 35.6,
+   "in_tok": 2778,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view shows a peach building and red torii sign; no readable Disney California Adventure label yet, periphery unreadable.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 372.4,
+   "fy": 374.1,
+   "in_tok": 2827,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on red-circled structure; no readable Disney label yet; left and lower areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 610.5,
+   "fy": 559.2,
+   "in_tok": 2876,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows a building with CALIFORNIA-like signage in periphery; text still unreadable, lower areas unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 55,
+   "fx": 317.9,
+   "fy": 480.5,
+   "in_tok": 2919,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on lower tram area; text 'One with new shops' readable, no Disney label yet; lower-left unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 667.0,
+   "fy": 795.0,
+   "in_tok": 2970,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze at bottom-left edge shows a blue sign partly visible; lower-left still unchecked, target not yet readable.",
+   "decision": "fixate",
+   "x": 287,
+   "y": 870,
+   "belief_present": 60,
+   "fx": 287.1,
+   "fy": 884.4,
+   "in_tok": 3020,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom-left blue sign partly visible; lower-left and bottom edge still unchecked, target not readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 860,
+   "belief_present": 60,
+   "fx": 288.2,
+   "fy": 869.2,
+   "in_tok": 3071,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-left area near gaze still unreadable; bottom edge partly unchecked, bottom-right blue bar unexamined.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 196.6,
+   "fy": 851.8,
+   "in_tok": 3119,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze at bottom edge; blue bar at bottom-left partly readable, text unclear; bottom-right area unexamined.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 452.4,
+   "fy": 889.5,
+   "in_tok": 3171,
+   "out_tok": 81
+  },
+  {
+   "observation": "Bottom edge shows blue bar with partial text; bottom-right area still unexamined.",
    "decision": "fixate",
    "x": 1000,
-   "y": 300,
-   "belief_present": 40,
-   "fx": 728.1,
-   "fy": 401.6,
-   "in_tok": 2628,
-   "out_tok": 79
-  },
-  {
-   "observation": "Gaze on right-side building and pole; no readable Disney text seen here yet.",
-   "decision": "fixate",
-   "x": 1150,
-   "y": 420,
+   "y": 870,
    "belief_present": 45,
-   "fx": 1008.1,
-   "fy": 329.4,
-   "in_tok": 2683,
-   "out_tok": 61
+   "fx": 589.1,
+   "fy": 871.1,
+   "in_tok": 3223,
+   "out_tok": 64
   },
   {
-   "observation": "Sharp view shows BUENA VISTA sign; top-right partial 'Disney CALIFORNIA' sign text visible above it",
+   "observation": "Bottom-right blue bar partly visible near gaze; text unreadable, bottom-right area unexamined.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 1024.5,
+   "fy": 898.1,
+   "in_tok": 3263,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom-right edge; bottom-right blue bar partly visible but text unreadable; need to check nearby bar text.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 1061.6,
+   "fy": 880.7,
+   "in_tok": 3310,
+   "out_tok": 78
+  },
+  {
+   "observation": "Bottom-right blue bar partly visible near gaze; text still unreadable, bar label needs closer look.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 885,
+   "belief_present": 45,
+   "fx": 1093.3,
+   "fy": 866.5,
+   "in_tok": 3364,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right blue bar with pink text still unreadable; checking its label closer.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 1111.8,
+   "fy": 888.6,
+   "in_tok": 3410,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom-right blue bar with pink text still unreadable; bottom-left and bottom-center bars partly checked.",
+   "decision": "fixate",
+   "x": 1111,
+   "y": 871,
+   "belief_present": 60,
+   "fx": 1111.1,
+   "fy": 871.7,
+   "in_tok": 3448,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-right blue bar with pink text still unreadable; gaze hovering there without clear label.",
+   "decision": "fixate",
+   "x": 1111,
+   "y": 871,
+   "belief_present": 40,
+   "fx": 1111.1,
+   "fy": 871.0,
+   "in_tok": 3497,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-right pink text still unreadable; bar label near gaze unclear, other areas partly checked.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 1111.0,
+   "fy": 871.0,
+   "in_tok": 3540,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on bottom-right pink text, still unreadable; bottom bars partly checked, target not seen yet.",
+   "decision": "fixate",
+   "x": 1171,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 1171.3,
+   "fy": 882.4,
+   "in_tok": 3585,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-right pink text still unreadable at gaze; bottom bars partly checked, target not seen.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 884,
+   "belief_present": 55,
+   "fx": 1171.5,
+   "fy": 870.0,
+   "in_tok": 3633,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze stuck on bottom-right pink text; bottom bars partly checked, target still unreadable.",
    "decision": "fixate",
    "x": 1190,
-   "y": 325,
-   "belief_present": 70,
-   "fx": 1148.3,
-   "fy": 402.8,
-   "in_tok": 2720,
-   "out_tok": 79
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1113.7,
+   "fy": 896.4,
+   "in_tok": 3678,
+   "out_tok": 69
   },
   {
-   "observation": "Gaze on the Disney California Adventure sign; text is readable within the red circle.",
+   "observation": "Gaze on right dark structure; no readable Disney label nearby. Bottom bars and top nav checked, mid-right region unexamined.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 1283.3,
+   "fy": 435.6,
+   "in_tok": 3723,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on mid-right sign structure; no readable Disney label; bottom bars checked, lower-left partly unexamined.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 1023.0,
+   "fy": 305.5,
+   "in_tok": 3779,
+   "out_tok": 76
+  },
+  {
+   "observation": "Red-circled sign at upper right reads Disney California Adventure; confirming with a closer look.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 335,
+   "belief_present": 85,
+   "fx": 1099.4,
+   "fy": 320.4,
+   "in_tok": 3831,
+   "out_tok": 267
+  },
+  {
+   "observation": "Red-circled sign at upper right clearly reads Disney California Adventure; gaze already on it.",
    "decision": "found",
-   "x": 1191,
-   "y": 334,
-   "belief_present": 97,
-   "fx": 1191.5,
-   "fy": 334.6,
-   "in_tok": 2775,
-   "out_tok": 60
+   "x": 1200,
+   "y": 345,
+   "belief_present": 95,
+   "fx": 1195.0,
+   "fy": 345.2,
+   "in_tok": 3873,
+   "out_tok": 70
   }
  ]
 }

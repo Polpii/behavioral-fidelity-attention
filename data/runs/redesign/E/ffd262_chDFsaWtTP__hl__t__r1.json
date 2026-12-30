@@ -14,86 +14,42 @@
  "persona": {
   "pid": "0a02de",
   "patience": 25,
-  "speed": 0.087,
-  "hasty": 0.1,
+  "speed": 0.115,
+  "hasty": 0.105,
   "hasty_above_median": false
  },
  "intended": [
   [
-   400.0,
+   300.0,
    300.0
   ],
   [
-   900.0,
+   700.0,
    330.0
+  ],
+  [
+   900.0,
+   340.0
+  ],
+  [
+   877.0,
+   440.0
   ],
   [
    1000.0,
-   540.0
-  ],
-  [
-   1040.0,
-   330.0
-  ],
-  [
-   1010.0,
    400.0
   ],
   [
    1000.0,
-   700.0
-  ],
-  [
-   300.0,
-   620.0
-  ],
-  [
-   400.0,
-   735.0
-  ],
-  [
-   560.0,
-   790.0
-  ],
-  [
-   600.0,
-   870.0
-  ],
-  [
-   700.0,
-   860.0
-  ],
-  [
-   780.0,
-   870.0
-  ],
-  [
-   880.0,
-   870.0
-  ],
-  [
-   905.0,
-   790.0
-  ],
-  [
-   899.0,
-   787.0
-  ],
-  [
-   1000.0,
-   870.0
-  ],
-  [
-   1100.0,
-   860.0
+   470.0
   ],
   [
    640.0,
    600.0
   ]
  ],
- "recorded_at": "2026-12-10T16:25:44+00:00",
- "seconds": 49.7,
+ "recorded_at": "2026-12-30T16:01:10+00:00",
+ "seconds": 20.7,
  "W": 1200,
  "H": 900,
  "fixations": [
@@ -102,292 +58,127 @@
    450.0
   ],
   [
-   372.6,
-   333.7
+   263.3,
+   345.2
   ],
   [
-   878.6,
-   250.0
+   682.3,
+   263.8
   ],
   [
-   969.9,
-   579.9
+   877.9,
+   369.3
   ],
   [
-   1044.7,
-   330.7
+   878.3,
+   440.2
   ],
   [
-   997.4,
-   405.2
+   979.2,
+   408.5
   ],
   [
-   947.4,
-   687.6
+   988.4,
+   467.3
   ],
   [
-   344.8,
-   681.0
-  ],
-  [
-   403.0,
-   737.4
-  ],
-  [
-   544.6,
-   775.8
-  ],
-  [
-   617.6,
-   860.0
-  ],
-  [
-   702.4,
-   859.7
-  ],
-  [
-   792.9,
-   868.9
-  ],
-  [
-   873.6,
-   867.4
-  ],
-  [
-   900.0,
-   787.8
-  ],
-  [
-   899.1,
-   787.0
-  ],
-  [
-   999.7,
-   861.2
-  ],
-  [
-   1095.7,
-   863.9
-  ],
-  [
-   585.0,
-   667.9
+   665.6,
+   635.0
   ]
  ],
  "decision": "found",
  "answer": [
-  590,
-  643
+  665,
+  640
  ],
  "steps": [
   {
-   "observation": "Red notification box with 'Severe storms' text; target not readable yet.",
+   "observation": "Red notification card with 'Severe storm' text; target not yet seen clearly.",
    "decision": "fixate",
-   "x": 400,
+   "x": 300,
    "y": 300,
    "belief_present": 50,
    "fx": 600.0,
    "fy": 450.0,
-   "in_tok": 2338,
+   "in_tok": 2346,
+   "out_tok": 60
+  },
+  {
+   "observation": "Navigation bar with Sports, A&E, Lifestyles, Member, Obituaries; no target text readable yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 263.3,
+   "fy": 345.2,
+   "in_tok": 2395,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blurred header area with logo and nav; no readable target text near gaze.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 340,
+   "belief_present": 60,
+   "fx": 682.3,
+   "fy": 263.8,
+   "in_tok": 2444,
    "out_tok": 57
   },
   {
-   "observation": "Nav bar visible with Business, Lifestyles, e-Newsletter; no 'Honor for pops' readable yet.",
+   "observation": "Gaze on Special Reports nav; black banner nearby partly readable, target not seen yet.",
    "decision": "fixate",
-   "x": 900,
-   "y": 330,
-   "belief_present": 50,
-   "fx": 372.6,
-   "fy": 333.7,
-   "in_tok": 2384,
-   "out_tok": 75
-  },
-  {
-   "observation": "Search box and TribLIVE radio visible up top; no Honor label readable here.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 540,
-   "belief_present": 45,
-   "fx": 878.6,
-   "fy": 250.0,
-   "in_tok": 2435,
-   "out_tok": 66
-  },
-  {
-   "observation": "Current gaze shows Family Vacation ad, text not the target; need to check other areas.",
-   "decision": "fixate",
-   "x": 1040,
-   "y": 330,
-   "belief_present": 50,
-   "fx": 969.9,
-   "fy": 579.9,
-   "in_tok": 2471,
-   "out_tok": 63
-  },
-  {
-   "observation": "Gaze on Trib Store nav area; right-side black box with 'NOW' text, not target yet.",
-   "decision": "fixate",
-   "x": 1010,
-   "y": 400,
-   "belief_present": 55,
-   "fx": 1044.7,
-   "fy": 330.7,
-   "in_tok": 2510,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze on On Air Now box; Ken Laird discussion text, no Honor label visible yet.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 700,
-   "belief_present": 40,
-   "fx": 997.4,
-   "fy": 405.2,
-   "in_tok": 2553,
-   "out_tok": 68
-  },
-  {
-   "observation": "Family vacation ad checked; no Honor label visible. Lower-left area unexplored.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 620,
-   "belief_present": 45,
-   "fx": 947.4,
-   "fy": 687.6,
-   "in_tok": 2596,
-   "out_tok": 63
-  },
-  {
-   "observation": "Lower-left area shows a photo and partial 'Who' heading; no Honor label readable yet.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 735,
-   "belief_present": 40,
-   "fx": 344.8,
-   "fy": 681.0,
-   "in_tok": 2635,
-   "out_tok": 66
-  },
-  {
-   "observation": "Gaze on 'What's In' heading area; a small image below, no Honor label readable yet",
-   "decision": "fixate",
-   "x": 560,
-   "y": 790,
-   "belief_present": 45,
-   "fx": 403.0,
-   "fy": 737.4,
-   "in_tok": 2677,
-   "out_tok": 63
-  },
-  {
-   "observation": "Current gaze shows What's Inside thumbnails; the right thumbnail is a woman's photo, no label readable.",
-   "decision": "fixate",
-   "x": 600,
-   "y": 870,
-   "belief_present": 40,
-   "fx": 544.6,
-   "fy": 775.8,
-   "in_tok": 2716,
-   "out_tok": 72
-  },
-  {
-   "observation": "Current gaze shows thumbnail captions; 'Honor' label not readable yet, bottom captions partly visible.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 860,
-   "belief_present": 45,
-   "fx": 617.6,
-   "fy": 860.0,
-   "in_tok": 2764,
-   "out_tok": 72
-  },
-  {
-   "observation": "Current gaze on 'Idiot brothers' caption; bottom captions partly visible, Honor label not yet readable.",
-   "decision": "fixate",
-   "x": 780,
-   "y": 870,
+   "x": 877,
+   "y": 440,
    "belief_present": 60,
-   "fx": 702.4,
-   "fy": 859.7,
-   "in_tok": 2812,
-   "out_tok": 73
-  },
-  {
-   "observation": "Current gaze on Idiot brothers caption; MOST RECENT section at bottom right unexplored.",
-   "decision": "fixate",
-   "x": 880,
-   "y": 870,
-   "belief_present": 60,
-   "fx": 792.9,
-   "fy": 868.9,
-   "in_tok": 2861,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze at Most Recent Video heading; text partly readable, no Honor label seen yet.",
-   "decision": "fixate",
-   "x": 905,
-   "y": 790,
-   "belief_present": 45,
-   "fx": 873.6,
-   "fy": 867.4,
-   "in_tok": 2905,
+   "fx": 877.9,
+   "fy": 369.3,
+   "in_tok": 2477,
    "out_tok": 65
   },
   {
-   "observation": "Current gaze shows Most Recent Video heading; the video thumbnail is blurred, no Honor label seen yet.",
-   "decision": "fixate",
-   "x": 899,
-   "y": 787,
-   "belief_present": 45,
-   "fx": 900.0,
-   "fy": 787.8,
-   "in_tok": 2946,
-   "out_tok": 73
-  },
-  {
-   "observation": "Current view shows video thumbnail at bottom right, still blurred; no Honor label readable yet.",
+   "observation": "Gaze on SportsTalk radio ad; black banner text partly readable, no target yet.",
    "decision": "fixate",
    "x": 1000,
-   "y": 870,
-   "belief_present": 35,
-   "fx": 899.1,
-   "fy": 787.0,
-   "in_tok": 2995,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze at Most Recent Video area; thumbnail below still blurred, no Honor label readable yet.",
-   "decision": "fixate",
-   "x": 1100,
-   "y": 860,
-   "belief_present": 45,
-   "fx": 999.7,
-   "fy": 861.2,
-   "in_tok": 3037,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 878.3,
+   "fy": 440.2,
+   "in_tok": 2518,
    "out_tok": 70
   },
   {
-   "observation": "Gaze at More Videos link; caption under thumbnails still unreadable; target not seen yet.",
+   "observation": "Gaze on ON AIR NOW banner; text still unreadable, need closer check of Ken Laird area.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 979.2,
+   "fy": 408.5,
+   "in_tok": 2558,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on Listen Now button; radio ad text readable, no 'Honor for pops' seen yet.",
    "decision": "fixate",
    "x": 640,
    "y": 600,
-   "belief_present": 45,
-   "fx": 1095.7,
-   "fy": 863.9,
-   "in_tok": 3083,
-   "out_tok": 66
+   "belief_present": 60,
+   "fx": 988.4,
+   "fy": 467.3,
+   "in_tok": 2604,
+   "out_tok": 70
   },
   {
-   "observation": "Current gaze shows an orange-highlighted link reading 'Honor for Pops' in the center.",
+   "observation": "Gaze on orange-highlighted item reading 'or for Pops' partially; likely the target, needs confirmation.",
    "decision": "found",
-   "x": 590,
-   "y": 643,
-   "belief_present": 95,
-   "fx": 585.0,
-   "fy": 667.9,
-   "in_tok": 3125,
-   "out_tok": 64
+   "x": 665,
+   "y": 640,
+   "belief_present": 85,
+   "fx": 665.6,
+   "fy": 635.0,
+   "in_tok": 2650,
+   "out_tok": 70
   }
  ]
 }

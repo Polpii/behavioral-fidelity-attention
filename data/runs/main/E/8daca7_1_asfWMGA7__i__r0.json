@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "02c45e",
-  "patience": 22,
+  "patience": 23,
   "speed": -0.042,
   "hasty": 0.067,
   "hasty_above_median": false
  },
  "intended": [
   [
-   400.0,
-   200.0
+   480.0,
+   220.0
   ],
   [
-   420.0,
-   190.0
+   484.0,
+   208.0
   ]
  ],
- "recorded_at": "2026-12-10T15:09:12+00:00",
- "seconds": 6.0,
+ "recorded_at": "2026-12-30T15:54:08+00:00",
+ "seconds": 5.9,
  "W": 1184,
  "H": 667,
  "fixations": [
@@ -38,52 +38,52 @@
    333.5
   ],
   [
-   406.2,
-   183.6
+   484.2,
+   208.8
   ],
   [
-   421.9,
-   191.3
+   484.1,
+   208.1
   ]
  ],
  "decision": "found",
  "answer": [
-  445,
-  190
+  484,
+  208
  ],
  "steps": [
   {
-   "observation": "Central region shows a blue bar and vertical line; no capacitor symbol visible yet, periphery blurred.",
+   "observation": "Gaze at center; blurred periphery shows no capacitor-like symbol yet; dark blob lower-left.",
    "decision": "fixate",
-   "x": 400,
-   "y": 200,
+   "x": 480,
+   "y": 220,
    "belief_present": 50,
    "fx": 592.0,
    "fy": 333.5,
    "in_tok": 2014,
-   "out_tok": 70
+   "out_tok": 76
   },
   {
-   "observation": "Inside gaze circle there is a capacitor-like symbol near upper left; checking it closely.",
+   "observation": "Current fixation shows a capacitor-like symbol in top-left panel; need to verify it matches target.",
    "decision": "fixate",
-   "x": 420,
-   "y": 190,
-   "belief_present": 45,
-   "fx": 406.2,
-   "fy": 183.6,
-   "in_tok": 2073,
-   "out_tok": 70
+   "x": 484,
+   "y": 208,
+   "belief_present": 60,
+   "fx": 484.2,
+   "fy": 208.8,
+   "in_tok": 2074,
+   "out_tok": 67
   },
   {
-   "observation": "Capacitor-like symbol inside gaze circle, near upper left; appears to match target shape.",
+   "observation": "Sharp capacitor symbol inside red circle matches target shape closely.",
    "decision": "found",
-   "x": 445,
-   "y": 190,
-   "belief_present": 92,
-   "fx": 421.9,
-   "fy": 191.3,
-   "in_tok": 2114,
-   "out_tok": 63
+   "x": 484,
+   "y": 208,
+   "belief_present": 95,
+   "fx": 484.1,
+   "fy": 208.1,
+   "in_tok": 2117,
+   "out_tok": 56
   }
  ]
 }

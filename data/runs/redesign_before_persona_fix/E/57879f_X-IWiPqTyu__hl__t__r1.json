@@ -1,0 +1,526 @@
+{
+ "agent": "E",
+ "task_id": "57879f_X-IWiPqTyu__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb40c6",
+  "patience": 72,
+  "speed": 0.329,
+  "hasty": 0.167,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   900.0,
+   300.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   340.0,
+   420.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   640.0,
+   540.0
+  ],
+  [
+   440.0,
+   700.0
+  ],
+  [
+   330.0,
+   800.0
+  ],
+  [
+   560.0,
+   830.0
+  ],
+  [
+   640.0,
+   880.0
+  ],
+  [
+   300.0,
+   862.0
+  ],
+  [
+   230.0,
+   700.0
+  ],
+  [
+   520.0,
+   470.0
+  ],
+  [
+   600.0,
+   380.0
+  ],
+  [
+   640.0,
+   520.0
+  ],
+  [
+   700.0,
+   590.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   690.0,
+   760.0
+  ],
+  [
+   640.0,
+   830.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   400.0,
+   880.0
+  ],
+  [
+   200.0,
+   860.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   120.0,
+   800.0
+  ],
+  [
+   100.0,
+   795.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:27:20+00:00",
+ "seconds": 68.8,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   881.6,
+   245.5
+  ],
+  [
+   354.7,
+   641.0
+  ],
+  [
+   300.1,
+   439.8
+  ],
+  [
+   297.4,
+   399.1
+  ],
+  [
+   603.7,
+   593.1
+  ],
+  [
+   444.9,
+   685.8
+  ],
+  [
+   310.3,
+   804.8
+  ],
+  [
+   559.9,
+   842.5
+  ],
+  [
+   629.3,
+   868.9
+  ],
+  [
+   320.6,
+   852.1
+  ],
+  [
+   250.1,
+   669.9
+  ],
+  [
+   542.3,
+   490.8
+  ],
+  [
+   601.7,
+   380.6
+  ],
+  [
+   648.6,
+   517.7
+  ],
+  [
+   699.4,
+   587.0
+  ],
+  [
+   649.1,
+   695.0
+  ],
+  [
+   691.4,
+   750.7
+  ],
+  [
+   645.6,
+   815.7
+  ],
+  [
+   691.4,
+   862.4
+  ],
+  [
+   700.4,
+   877.8
+  ],
+  [
+   345.8,
+   892.7
+  ],
+  [
+   209.1,
+   872.6
+  ],
+  [
+   163.1,
+   787.0
+  ],
+  [
+   119.5,
+   803.4
+  ],
+  [
+   100.7,
+   797.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  797
+ ],
+ "steps": [
+  {
+   "observation": "Central card with small text; no clear 'shop secure online' visible yet; checking nearby text.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2355,
+   "out_tok": 69
+  },
+  {
+   "observation": "Peripheral view shows grey empty area top-right; no readable target near gaze; text card centre-left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 50,
+   "fx": 881.6,
+   "fy": 245.5,
+   "in_tok": 2408,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on left text block; 'Guaranteed' visible but no 'shop secure online' yet; check lower text.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 354.7,
+   "fy": 641.0,
+   "in_tok": 2451,
+   "out_tok": 72
+  },
+  {
+   "observation": "Left card text read; no 'shop secure online' yet; check upper-left links area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 300.1,
+   "fy": 439.8,
+   "in_tok": 2499,
+   "out_tok": 60
+  },
+  {
+   "observation": "Upper-left links read; no 'shop secure online' yet; check lower-right card text.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 540,
+   "belief_present": 55,
+   "fx": 297.4,
+   "fy": 399.1,
+   "in_tok": 2535,
+   "out_tok": 62
+  },
+  {
+   "observation": "Lower-right card text read; no 'shop secure online' yet; check bottom text area.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 603.7,
+   "fy": 593.1,
+   "in_tok": 2573,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at bottom text area; no 'shop secure online' readable yet; lower text unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 444.9,
+   "fy": 685.8,
+   "in_tok": 2611,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze at lower-left text; no 'shop secure online' readable yet; bottom-right text area unchecked.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 830,
+   "belief_present": 55,
+   "fx": 310.3,
+   "fy": 804.8,
+   "in_tok": 2654,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at lower text; bottom area near 'Provide the solution' unchecked; no target read yet",
+   "decision": "fixate",
+   "x": 640,
+   "y": 880,
+   "belief_present": 50,
+   "fx": 559.9,
+   "fy": 842.5,
+   "in_tok": 2702,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at bottom text; no 'shop secure online' readable yet; check bottom-left text area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 862,
+   "belief_present": 45,
+   "fx": 629.3,
+   "fy": 868.9,
+   "in_tok": 2745,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at bottom-left text; target not readable yet; bottom-left area near 'Get Inline' unchecked.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 320.6,
+   "fy": 852.1,
+   "in_tok": 2788,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at left text; no readable 'shop secure online' yet; upper-middle text unchecked.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 250.1,
+   "fy": 669.9,
+   "in_tok": 2837,
+   "out_tok": 67
+  },
+  {
+   "observation": "Central card text still unreadable at gaze; upper-middle text area near header unchecked",
+   "decision": "fixate",
+   "x": 600,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 542.3,
+   "fy": 490.8,
+   "in_tok": 2880,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at header card; no readable 'shop secure online' yet; unchecked text remains in middle-right area.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 601.7,
+   "fy": 380.6,
+   "in_tok": 2917,
+   "out_tok": 70
+  },
+  {
+   "observation": "Central card text still unreadable; middle-right area near 'Web-Based Virtual Training' unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 648.6,
+   "fy": 517.7,
+   "in_tok": 2963,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows red-circled text region; no readable 'shop secure online' yet; unchecked areas remain on right side of card.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 699.4,
+   "fy": 587.0,
+   "in_tok": 3008,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on mid-right text; no readable target yet; unchecked lower-right text remains.",
+   "decision": "fixate",
+   "x": 690,
+   "y": 760,
+   "belief_present": 55,
+   "fx": 649.1,
+   "fy": 695.0,
+   "in_tok": 3060,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows mid-right text; target not readable; lower-right text near Register Now unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 830,
+   "belief_present": 40,
+   "fx": 691.4,
+   "fy": 750.7,
+   "in_tok": 3100,
+   "out_tok": 67
+  },
+  {
+   "observation": "Lower-right text near Register Now still unreadable; no target seen yet; checking remaining area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 645.6,
+   "fy": 815.7,
+   "in_tok": 3143,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower-right text near Register Now still unreadable; remaining unchecked area is bottom-right corner near the red circle.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 691.4,
+   "fy": 862.4,
+   "in_tok": 3184,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-right corner near red circle checked; no target text readable; remaining unchecked area is bottom-left and lower middle.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 700.4,
+   "fy": 877.8,
+   "in_tok": 3233,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom-left text near gaze unreadable; remaining unchecked area is bottom-left and lower middle, no target seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 345.8,
+   "fy": 892.7,
+   "in_tok": 3284,
+   "out_tok": 77
+  },
+  {
+   "observation": "Bottom-left text near gaze still unreadable; left edge area around red circle unchecked, no target seen.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 209.1,
+   "fy": 872.6,
+   "in_tok": 3337,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange-outlined button at left edge partly readable; text ends in 're', could be target.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 800,
+   "belief_present": 50,
+   "fx": 163.1,
+   "fy": 787.0,
+   "in_tok": 3382,
+   "out_tok": 237
+  },
+  {
+   "observation": "Orange-outlined button at left edge near gaze shows 'Secure' and 'Online' text; likely target.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 795,
+   "belief_present": 70,
+   "fx": 119.5,
+   "fy": 803.4,
+   "in_tok": 3420,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange button at left edge reads 'Shop Secure Online' near gaze; matches target.",
+   "decision": "found",
+   "x": 100,
+   "y": 797,
+   "belief_present": 92,
+   "fx": 100.7,
+   "fy": 797.7,
+   "in_tok": 3466,
+   "out_tok": 67
+  }
+ ]
+}

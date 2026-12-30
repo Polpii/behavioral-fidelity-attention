@@ -13,43 +13,83 @@
  "max_steps": 70,
  "persona": {
   "pid": "192583",
-  "patience": 45,
-  "speed": 0.303,
-  "hasty": 0.132,
+  "patience": 47,
+  "speed": 0.302,
+  "hasty": 0.135,
   "hasty_above_median": true
  },
  "intended": [
   [
    300.0,
-   200.0
-  ],
-  [
-   1000.0,
-   200.0
-  ],
-  [
-   300.0,
-   600.0
-  ],
-  [
-   640.0,
    700.0
   ],
   [
+   1100.0,
+   300.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   450.0,
+   700.0
+  ],
+  [
+   420.0,
+   820.0
+  ],
+  [
+   600.0,
+   820.0
+  ],
+  [
+   700.0,
+   830.0
+  ],
+  [
+   500.0,
+   700.0
+  ],
+  [
+   620.0,
+   690.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   300.0,
+   380.0
+  ],
+  [
    400.0,
-   650.0
+   200.0
+  ],
+  [
+   700.0,
+   160.0
+  ],
+  [
+   1040.0,
+   330.0
   ],
   [
    1100.0,
-   420.0
-  ],
-  [
-   1100.0,
-   560.0
+   600.0
   ]
  ],
- "recorded_at": "2026-12-10T16:18:41+00:00",
- "seconds": 23.9,
+ "recorded_at": "2026-12-30T15:52:44+00:00",
+ "seconds": 50.1,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -59,126 +99,276 @@
   ],
   [
    241.2,
-   129.7
+   629.7
   ],
   [
-   1034.0,
-   151.1
+   1141.0,
+   240.9
   ],
   [
-   216.1,
-   595.6
+   969.5,
+   518.4
   ],
   [
-   648.3,
-   699.8
+   1005.0,
+   779.9
   ],
   [
-   400.8,
-   723.4
+   302.5,
+   572.5
   ],
   [
-   1145.0,
-   306.6
+   461.5,
+   671.0
   ],
   [
-   1060.5,
-   545.7
+   396.3,
+   811.4
+  ],
+  [
+   570.9,
+   795.0
+  ],
+  [
+   702.2,
+   841.6
+  ],
+  [
+   484.0,
+   707.5
+  ],
+  [
+   610.7,
+   722.1
+  ],
+  [
+   114.2,
+   230.8
+  ],
+  [
+   299.6,
+   383.8
+  ],
+  [
+   427.3,
+   221.7
+  ],
+  [
+   728.2,
+   128.0
+  ],
+  [
+   1018.7,
+   340.3
+  ],
+  [
+   1102.4,
+   608.5
   ]
  ],
  "decision": "found",
  "answer": [
-  1060,
-  580
+  1102,
+  608
  ],
  "steps": [
   {
-   "observation": "Blurred text block in center with a red circle; no bridge image visible yet, peripheral only colours.",
+   "observation": "Sharp text block in center reads holiday information, not a bridge image; need to check other areas for a countryside photo with bridge.",
    "decision": "fixate",
    "x": 300,
-   "y": 200,
+   "y": 700,
    "belief_present": 40,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2647,
-   "out_tok": 66
+   "out_tok": 74
   },
   {
-   "observation": "Coastal rocky scene top-left in red circle; no stone bridge visible; target is a bridge over river.",
+   "observation": "Left blue menu with text links; no bridge photo visible near gaze; large image-like blobs at right and top.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 200,
-   "belief_present": 30,
+   "x": 1100,
+   "y": 300,
+   "belief_present": 40,
    "fx": 241.2,
-   "fy": 129.7,
-   "in_tok": 2702,
+   "fy": 629.7,
+   "in_tok": 2710,
    "out_tok": 70
   },
   {
-   "observation": "Current view shows a ruined tower on grass with sky; not a bridge. Target is a stone arch bridge over river, likely lower-left or elsewhere.",
+   "observation": "Gaze at top-right planning image showing ruin, not bridge; peripheral blobs unclear; large image areas remain unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1141.0,
+   "fy": 240.9,
+   "in_tok": 2756,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze on hiker photo; no bridge visible. Lower-right and bottom areas unchecked; target is a stone bridge over water.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 969.5,
+   "fy": 518.4,
+   "in_tok": 2810,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on stone circle photo bottom-right; no bridge visible. Left and lower-left image areas unchecked.",
    "decision": "fixate",
    "x": 300,
-   "y": 600,
-   "belief_present": 30,
-   "fx": 1034.0,
-   "fy": 151.1,
-   "in_tok": 2748,
-   "out_tok": 90
-  },
-  {
-   "observation": "Gaze on left menu; menu text only, no bridge image here; target is a photo of stone bridge.",
-   "decision": "fixate",
-   "x": 640,
-   "y": 700,
-   "belief_present": 60,
-   "fx": 216.1,
-   "fy": 595.6,
-   "in_tok": 2809,
-   "out_tok": 67
-  },
-  {
-   "observation": "Green Award box in lower center with blurred text; no bridge image visible here, only colour blocks in periphery.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 650,
+   "y": 330,
    "belief_present": 45,
-   "fx": 648.3,
-   "fy": 699.8,
-   "in_tok": 2852,
-   "out_tok": 69
-  },
-  {
-   "observation": "Current gaze on green-box link area; no bridge visible. Unchecked areas include right side photo and lower-left water.",
-   "decision": "fixate",
-   "x": 1100,
-   "y": 420,
-   "belief_present": 40,
-   "fx": 400.8,
-   "fy": 723.4,
-   "in_tok": 2897,
+   "fx": 1005.0,
+   "fy": 779.9,
+   "in_tok": 2867,
    "out_tok": 73
   },
   {
-   "observation": "Current gaze on right photo of coastal cliffs; no bridge seen. Unchecked: lower-right brown area and right-side photos.",
+   "observation": "Current gaze on left menu; bridge-like photo not seen. Remaining unchecked: lower-left and bottom-middle areas.",
    "decision": "fixate",
-   "x": 1100,
-   "y": 560,
+   "x": 450,
+   "y": 700,
    "belief_present": 40,
-   "fx": 1145.0,
-   "fy": 306.6,
-   "in_tok": 2946,
+   "fx": 302.5,
+   "fy": 572.5,
+   "in_tok": 2916,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Late Availability box; no bridge visible. Unchecked: lower-left and bottom-middle regions.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 820,
+   "belief_present": 35,
+   "fx": 461.5,
+   "fy": 671.0,
+   "in_tok": 2970,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze on empty green area; lower-left and bottom-middle still unchecked, no bridge seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 396.3,
+   "fy": 811.4,
+   "in_tok": 3019,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on empty area near bottom-middle; no bridge photo seen yet; green box and blobs unclear.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 830,
+   "belief_present": 35,
+   "fx": 570.9,
+   "fy": 795.0,
+   "in_tok": 3064,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-middle and lower-left remain unchecked; green box and blobs unclear, no bridge seen yet.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 702.2,
+   "fy": 841.6,
+   "in_tok": 3111,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on Late Availability box; green box and blobs unclear; no bridge seen yet, unchecked areas remain.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 690,
+   "belief_present": 30,
+   "fx": 484.0,
+   "fy": 707.5,
+   "in_tok": 3159,
    "out_tok": 80
   },
   {
-   "observation": "Sharp view of stone arch bridge over water with trees, matching target photo.",
+   "observation": "Gaze on green voluntary award box; no bridge photo visible; large unchecked areas remain at left and top-left.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 610.7,
+   "fy": 722.1,
+   "in_tok": 3210,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top-left sea/rock photo; no bridge seen yet; unchecked areas remain at left and top-left.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 114.2,
+   "fy": 230.8,
+   "in_tok": 3258,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on logo area; top-left and left regions still unchecked, no bridge photo seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 299.6,
+   "fy": 383.8,
+   "in_tok": 3308,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on top-middle photo of coastline; no bridge visible; large unchecked areas remain at top-left and right.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 160,
+   "belief_present": 30,
+   "fx": 427.3,
+   "fy": 221.7,
+   "in_tok": 3351,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on top-middle sea photo; no bridge seen. Unchecked: top-right ruin area edges and lower-left blurred regions.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 330,
+   "belief_present": 30,
+   "fx": 728.2,
+   "fy": 128.0,
+   "in_tok": 3400,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current gaze on hiker photo; no bridge. Unchecked areas remain at lower-left and left blurred image regions.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 1018.7,
+   "fy": 340.3,
+   "in_tok": 3458,
+   "out_tok": 80
+  },
+  {
+   "observation": "Sharp view shows the stone arch bridge over water matching the target photo.",
    "decision": "found",
-   "x": 1060,
-   "y": 580,
+   "x": 1102,
+   "y": 608,
    "belief_present": 92,
-   "fx": 1060.5,
-   "fy": 545.7,
-   "in_tok": 3002,
-   "out_tok": 295
+   "fx": 1102.4,
+   "fy": 608.5,
+   "in_tok": 3509,
+   "out_tok": 292
   }
  ]
 }

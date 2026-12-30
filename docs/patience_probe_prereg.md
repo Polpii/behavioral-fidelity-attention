@@ -1,6 +1,6 @@
 # Patience probe: pre-registration (written 2026-12-30, before any run)
 
-Question (from YaJie Yin): if only the patience number in agent E's persona changes, for the same persona and the same
+Question (from Yajie Yin): if only the patience number in agent E's persona changes, for the same persona and the same
 screen, does even the first place the model chooses to look change?
 
 Code: `pipeline/patience_probe.py`. Personas: `data/processed/personas.json` after the extension fix (commit be31cca).

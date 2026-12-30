@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "192583",
-  "patience": 45,
-  "speed": 0.303,
-  "hasty": 0.132,
+  "patience": 47,
+  "speed": 0.302,
+  "hasty": 0.135,
   "hasty_above_median": true
  },
  "intended": [
@@ -24,72 +24,20 @@
    300.0
   ],
   [
-   300.0,
-   120.0
+   200.0,
+   560.0
   ],
   [
-   1000.0,
+   1150.0,
    300.0
   ],
   [
-   1000.0,
-   120.0
-  ],
-  [
-   1000.0,
-   600.0
-  ],
-  [
-   400.0,
-   700.0
-  ],
-  [
-   180.0,
-   560.0
-  ],
-  [
-   380.0,
-   790.0
-  ],
-  [
-   600.0,
-   800.0
-  ],
-  [
-   700.0,
-   650.0
-  ],
-  [
-   240.0,
-   330.0
-  ],
-  [
-   200.0,
-   790.0
-  ],
-  [
-   400.0,
-   830.0
-  ],
-  [
-   1100.0,
-   830.0
-  ],
-  [
-   1000.0,
-   560.0
-  ],
-  [
    1040.0,
-   600.0
-  ],
-  [
-   1035.0,
-   600.0
+   640.0
   ]
  ],
- "recorded_at": "2026-12-10T16:19:25+00:00",
- "seconds": 55.9,
+ "recorded_at": "2026-12-30T15:52:09+00:00",
+ "seconds": 12.9,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -102,273 +50,78 @@
    237.0
   ],
   [
-   305.7,
-   111.8
+   214.6,
+   539.0
   ],
   [
-   929.9,
-   296.3
+   1055.9,
+   295.0
   ],
   [
-   1003.6,
-   119.9
-  ],
-  [
-   1001.4,
-   739.2
-  ],
-  [
-   435.6,
-   610.3
-  ],
-  [
-   140.0,
-   545.5
-  ],
-  [
-   331.1,
-   748.0
-  ],
-  [
-   604.5,
-   823.9
-  ],
-  [
-   687.2,
-   656.1
-  ],
-  [
-   202.6,
-   459.5
-  ],
-  [
-   151.8,
-   751.2
-  ],
-  [
-   399.5,
-   834.1
-  ],
-  [
-   1191.3,
-   899.0
-  ],
-  [
-   1039.2,
-   515.5
-  ],
-  [
-   1035.2,
-   602.4
-  ],
-  [
-   1035.0,
-   600.1
+   1046.5,
+   639.8
   ]
  ],
  "decision": "found",
  "answer": [
-  1035,
-  600
+  1046,
+  639
  ],
  "steps": [
   {
-   "observation": "Central blurred text block visible; a stone bridge image with blue-green tones not yet seen; need to check other areas",
+   "observation": "Current view shows blurred text block in centre; no bridge image visible yet; target is a stone bridge photo with blue-green scenery.",
    "decision": "fixate",
    "x": 300,
    "y": 300,
-   "belief_present": 40,
+   "belief_present": 50,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2647,
-   "out_tok": 70
-  },
-  {
-   "observation": "Left top shows a thumbnail-like image near Accommodation menu, not clearly the bridge; need closer look",
-   "decision": "fixate",
-   "x": 300,
-   "y": 120,
-   "belief_present": 30,
-   "fx": 247.3,
-   "fy": 237.0,
-   "in_tok": 2706,
-   "out_tok": 70
-  },
-  {
-   "observation": "Current view shows a coastal beach thumbnail at top-left, not the bridge; no bridge seen yet.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 300,
-   "belief_present": 40,
-   "fx": 305.7,
-   "fy": 111.8,
-   "in_tok": 2752,
-   "out_tok": 71
-  },
-  {
-   "observation": "Right thumbnail shows coastal sea and cliffs, not a stone bridge; other areas still unchecked.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 120,
-   "belief_present": 40,
-   "fx": 929.9,
-   "fy": 296.3,
-   "in_tok": 2798,
-   "out_tok": 72
-  },
-  {
-   "observation": "Current view shows a castle-like ruin thumbnail at top-right, not the stone bridge; bottom areas unchecked.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 600,
-   "belief_present": 35,
-   "fx": 1003.6,
-   "fy": 119.9,
-   "in_tok": 2846,
-   "out_tok": 76
-  },
-  {
-   "observation": "Current gaze shows a standing-stone landscape thumbnail bottom-right; no stone bridge seen. Left-bottom and center-bottom areas unchecked.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 700,
-   "belief_present": 40,
-   "fx": 1001.4,
-   "fy": 739.2,
-   "in_tok": 2898,
-   "out_tok": 89
-  },
-  {
-   "observation": "Current gaze on Late Available button; left-bottom and center-bottom areas remain unchecked, blue water-like region at left.",
-   "decision": "fixate",
-   "x": 180,
-   "y": 560,
-   "belief_present": 25,
-   "fx": 435.6,
-   "fy": 610.3,
-   "in_tok": 2963,
-   "out_tok": 80
-  },
-  {
-   "observation": "Left menu area visible; bottom-left and center-bottom still unchecked; no bridge seen yet.",
-   "decision": "fixate",
-   "x": 380,
-   "y": 790,
-   "belief_present": 40,
-   "fx": 140.0,
-   "fy": 545.5,
-   "in_tok": 3014,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze at bottom-left menu area; no stone bridge visible yet; bottom-center unchecked.",
-   "decision": "fixate",
-   "x": 600,
-   "y": 800,
-   "belief_present": 40,
-   "fx": 331.1,
-   "fy": 748.0,
-   "in_tok": 3058,
-   "out_tok": 69
-  },
-  {
-   "observation": "Current gaze at bottom-center; no bridge seen yet; left-bottom menu and center-bottom unchecked, bottom-right area unchecked.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 650,
-   "belief_present": 40,
-   "fx": 604.5,
-   "fy": 823.9,
-   "in_tok": 3103,
-   "out_tok": 84
-  },
-  {
-   "observation": "Green Acorn panel under gaze; no stone bridge seen. Left-bottom menu area and left thumbnails remain unchecked.",
-   "decision": "fixate",
-   "x": 240,
-   "y": 330,
-   "belief_present": 40,
-   "fx": 687.2,
-   "fy": 656.1,
-   "in_tok": 3163,
-   "out_tok": 79
-  },
-  {
-   "observation": "Gaze on left menu; no stone bridge seen yet; bottom-left thumbnail area and lower-left unchecked.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 790,
-   "belief_present": 30,
-   "fx": 202.6,
-   "fy": 459.5,
-   "in_tok": 3218,
-   "out_tok": 75
-  },
-  {
-   "observation": "Left menu explored; bottom-left and center-bottom unchecked; no stone bridge seen yet.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 830,
-   "belief_present": 35,
-   "fx": 151.8,
-   "fy": 751.2,
-   "in_tok": 3269,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze at bottom-left empty area; no stone bridge seen; right and bottom-right thumbnails checked, bottom-right corner unchecked.",
-   "decision": "fixate",
-   "x": 1100,
-   "y": 830,
-   "belief_present": 35,
-   "fx": 399.5,
-   "fy": 834.1,
-   "in_tok": 3313,
-   "out_tok": 85
-  },
-  {
-   "observation": "Gaze at bottom-right corner shows horses and standing stones; no stone bridge visible yet; unchecked areas remain.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 560,
-   "belief_present": 35,
-   "fx": 1191.3,
-   "fy": 899.0,
-   "in_tok": 3374,
    "out_tok": 77
   },
   {
-   "observation": "Gaze on a leafy thumbnail; the image below it may be the stone bridge scene.",
+   "observation": "Sharp view shows a beach/coastal thumbnail and ACCOMMODATION menu; not the stone bridge target.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 247.3,
+   "fy": 237.0,
+   "in_tok": 2713,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sharp view shows menu items on blue sidebar; no stone bridge visible yet; target likely an image elsewhere.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 214.6,
+   "fy": 539.0,
+   "in_tok": 2764,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows coastal rocky image at top right; no stone bridge visible; left side has beach thumbnail.",
    "decision": "fixate",
    "x": 1040,
-   "y": 600,
-   "belief_present": 60,
-   "fx": 1039.2,
-   "fy": 515.5,
-   "in_tok": 3427,
-   "out_tok": 470
+   "y": 640,
+   "belief_present": 40,
+   "fx": 1055.9,
+   "fy": 295.0,
+   "in_tok": 2815,
+   "out_tok": 71
   },
   {
-   "observation": "Current gaze on leafy thumbnail; the red-circled image below looks like a stone bridge over water, matching target.",
-   "decision": "fixate",
-   "x": 1035,
-   "y": 600,
-   "belief_present": 80,
-   "fx": 1035.2,
-   "fy": 602.4,
-   "in_tok": 3468,
-   "out_tok": 73
-  },
-  {
-   "observation": "Red-circled thumbnail under gaze shows a stone arch bridge over water, matching target closely.",
+   "observation": "Gaze on a bridge thumbnail in right panel that resembles the target stone bridge; checking it closely.",
    "decision": "found",
-   "x": 1035,
-   "y": 600,
-   "belief_present": 92,
-   "fx": 1035.0,
-   "fy": 600.1,
-   "in_tok": 3517,
-   "out_tok": 66
+   "x": 1046,
+   "y": 639,
+   "belief_present": 85,
+   "fx": 1046.5,
+   "fy": 639.8,
+   "in_tok": 2862,
+   "out_tok": 69
   }
  ]
 }

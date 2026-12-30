@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "b66ff3_7fPZHPr-gk__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "02c45e",
+  "patience": 22,
+  "speed": -0.042,
+  "hasty": 0.067,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   900.0,
+   400.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   960.0,
+   420.0
+  ],
+  [
+   960.0,
+   540.0
+  ],
+  [
+   960.0,
+   714.0
+  ],
+  [
+   960.0,
+   300.0
+  ],
+  [
+   1040.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:31:17+00:00",
+ "seconds": 23.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   902.6,
+   393.7
+  ],
+  [
+   1001.5,
+   622.4
+  ],
+  [
+   960.4,
+   390.0
+  ],
+  [
+   961.4,
+   527.4
+  ],
+  [
+   945.5,
+   709.4
+  ],
+  [
+   1011.8,
+   190.5
+  ],
+  [
+   1035.8,
+   71.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1050,
+  58
+ ],
+ "steps": [
+  {
+   "observation": "Central text blocks visible but unreadable; blurred periphery, no clear Tutorials label yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2340,
+   "out_tok": 67
+  },
+  {
+   "observation": "Right menu list shows Audio, Coding, Compute, Desktop, DVD; no Tutorials read yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 902.6,
+   "fy": 393.7,
+   "in_tok": 2396,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right menu lists Mobiles, Mozilla Extensions, Privacy; no Tutorials read yet in sharp view.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 1001.5,
+   "fy": 622.4,
+   "in_tok": 2445,
+   "out_tok": 81
+  },
+  {
+   "observation": "Right menu items visible; Tutorials not yet read; lower menu entries still blurred.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 960.4,
+   "fy": 390.0,
+   "in_tok": 2497,
+   "out_tok": 63
+  },
+  {
+   "observation": "Menu list continues below Security with blurred unread entries near the bottom.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 714,
+   "belief_present": 60,
+   "fx": 961.4,
+   "fy": 527.4,
+   "in_tok": 2536,
+   "out_tok": 207
+  },
+  {
+   "observation": "Gaze on lower menu; Security, Screen Saver, Sys Utils readable, no Tutorials seen yet.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 945.5,
+   "fy": 709.4,
+   "in_tok": 2569,
+   "out_tok": 79
+  },
+  {
+   "observation": "Top-right buttons DRIVER, NEW DOWNLOADS, MOST POPULAR, BEST RATED visible; Tutorials not seen yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 1011.8,
+   "fy": 190.5,
+   "in_tok": 2620,
+   "out_tok": 89
+  },
+  {
+   "observation": "Gaze is on the top menu; TUTORIALS label in orange highlight is sharp and readable near here.",
+   "decision": "found",
+   "x": 1050,
+   "y": 58,
+   "belief_present": 95,
+   "fx": 1035.8,
+   "fy": 71.1,
+   "in_tok": 2685,
+   "out_tok": 73
+  }
+ ]
+}

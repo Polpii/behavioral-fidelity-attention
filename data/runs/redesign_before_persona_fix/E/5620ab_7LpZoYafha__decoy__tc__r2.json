@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_7LpZoYafha__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a03819",
+  "patience": 18,
+  "speed": -0.287,
+  "hasty": 0.343,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   150.0,
+   300.0
+  ],
+  [
+   200.0,
+   215.0
+  ],
+  [
+   100.0,
+   140.0
+  ],
+  [
+   99.0,
+   60.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:45+00:00",
+ "seconds": 6.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   140.9,
+   288.9
+  ],
+  [
+   187.0,
+   215.1
+  ],
+  [
+   99.7,
+   130.2
+  ],
+  [
+   96.7,
+   65.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  96,
+  52
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a list item reading 'seen WiFi networks'; other items blurred nearby, no clear target yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1345,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows 'Saver' and 'Finder' items; top item 'Popwifi Network' partially visible, target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 215,
+   "belief_present": 60,
+   "fx": 140.9,
+   "fy": 288.9,
+   "in_tok": 1406,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current view shows 'Popwifi Network usage' text, not the exact target label yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 140,
+   "belief_present": 55,
+   "fx": 187.0,
+   "fy": 215.1,
+   "in_tok": 1463,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows Welcome Messages item; the header 'Popwifi Connect' is blurred at top, not yet read clearly.",
+   "decision": "fixate",
+   "x": 99,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 99.7,
+   "fy": 130.2,
+   "in_tok": 1501,
+   "out_tok": 76
+  },
+  {
+   "observation": "Header at top reads Popwifi Connect, within the red circle now; it appears to match target.",
+   "decision": "found",
+   "x": 96,
+   "y": 52,
+   "belief_present": 85,
+   "fx": 96.7,
+   "fy": 65.7,
+   "in_tok": 1553,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "bf2da8_uBe3LPidUH",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b65a82",
+  "patience": 30,
+  "speed": -0.107,
+  "hasty": 0.112,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   653.0,
+   275.0
+  ],
+  [
+   654.0,
+   200.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:12:03+00:00",
+ "seconds": 6.8,
+ "W": 1306,
+ "H": 668,
+ "fixations": [
+  [
+   653.0,
+   334.0
+  ],
+  [
+   654.2,
+   272.8
+  ],
+  [
+   649.8,
+   206.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  649,
+  206
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a faint light search-like bar near top center, nothing clear yet.",
+   "decision": "fixate",
+   "x": 653,
+   "y": 275,
+   "belief_present": 40,
+   "fx": 653.0,
+   "fy": 334.0,
+   "in_tok": 2079,
+   "out_tok": 63
+  },
+  {
+   "observation": "Light search-like bar near top center, blurred; text unreadable from here",
+   "decision": "fixate",
+   "x": 654,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 654.2,
+   "fy": 272.8,
+   "in_tok": 2131,
+   "out_tok": 61
+  },
+  {
+   "observation": "Search bar visible at center under the logo, with magnifier icon; looks like target search field.",
+   "decision": "found",
+   "x": 649,
+   "y": 206,
+   "belief_present": 85,
+   "fx": 649.8,
+   "fy": 206.0,
+   "in_tok": 2163,
+   "out_tok": 61
+  }
+ ]
+}

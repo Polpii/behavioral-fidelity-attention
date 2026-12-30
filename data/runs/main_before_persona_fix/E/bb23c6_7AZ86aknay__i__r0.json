@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "bb23c6_7AZ86aknay",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   560.0
+  ],
+  [
+   170.0,
+   577.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:43+00:00",
+ "seconds": 5.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   170.9,
+   605.8
+  ],
+  [
+   170.6,
+   573.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  175,
+  576
+ ],
+ "steps": [
+  {
+   "observation": "Blurred image of a person in plaid dress with title text 'HIDDEN'; no button visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1351,
+   "out_tok": 68
+  },
+  {
+   "observation": "Green-blue GET TICKETS button sits just above the hashtag, inside the red circle area; text looks similar to target.",
+   "decision": "fixate",
+   "x": 170,
+   "y": 577,
+   "belief_present": 70,
+   "fx": 170.9,
+   "fy": 605.8,
+   "in_tok": 1408,
+   "out_tok": 73
+  },
+  {
+   "observation": "GET TICKETS button under gaze appears to match target text; confirming with current fixation.",
+   "decision": "found",
+   "x": 175,
+   "y": 576,
+   "belief_present": 90,
+   "fx": 170.6,
+   "fy": 573.4,
+   "in_tok": 1457,
+   "out_tok": 60
+  }
+ ]
+}

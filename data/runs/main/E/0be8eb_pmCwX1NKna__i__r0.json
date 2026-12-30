@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
@@ -25,11 +25,11 @@
   ],
   [
    200.0,
-   640.0
+   650.0
   ]
  ],
- "recorded_at": "2026-12-10T15:13:08+00:00",
- "seconds": 4.6,
+ "recorded_at": "2026-12-30T15:56:40+00:00",
+ "seconds": 4.1,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,8 +42,8 @@
    571.5
   ],
   [
-   192.9,
-   654.0
+   191.9,
+   666.0
   ]
  ],
  "decision": "found",
@@ -53,7 +53,7 @@
  ],
  "steps": [
   {
-   "observation": "Blurred dialog-like list with text rows; no OK button visible yet in center",
+   "observation": "Blurred dialog-like list with text lines; no OK button visible in periphery yet.",
    "decision": "fixate",
    "x": 206,
    "y": 560,
@@ -61,29 +61,29 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1333,
-   "out_tok": 59
+   "out_tok": 62
   },
   {
-   "observation": "Blurred text rows in lower area; a dark grey rectangle near bottom may be a button.",
+   "observation": "Peripheral text list; no gray OK button visible near current gaze; check lower area",
    "decision": "fixate",
    "x": 200,
-   "y": 640,
-   "belief_present": 40,
+   "y": 650,
+   "belief_present": 30,
    "fx": 200.3,
    "fy": 571.5,
-   "in_tok": 1381,
-   "out_tok": 64
+   "in_tok": 1384,
+   "out_tok": 65
   },
   {
-   "observation": "Gaze on dark grey bottom bar; OK label appears sharp at this spot, matching target.",
+   "observation": "Gray OK button visible at bottom center under current gaze, matching target appearance.",
    "decision": "found",
    "x": 206,
    "y": 660,
-   "belief_present": 92,
-   "fx": 192.9,
-   "fy": 654.0,
-   "in_tok": 1421,
-   "out_tok": 64
+   "belief_present": 95,
+   "fx": 191.9,
+   "fy": 666.0,
+   "in_tok": 1420,
+   "out_tok": 58
   }
  ]
 }

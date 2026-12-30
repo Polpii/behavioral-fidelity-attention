@@ -13,23 +13,39 @@
  "max_steps": 70,
  "persona": {
   "pid": "02c45e",
-  "patience": 22,
+  "patience": 23,
   "speed": -0.042,
   "hasty": 0.067,
   "hasty_above_median": false
  },
  "intended": [
   [
-   400.0,
+   900.0,
    200.0
   ],
   [
-   430.0,
-   180.0
+   680.0,
+   200.0
+  ],
+  [
+   480.0,
+   420.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   700.0,
+   440.0
+  ],
+  [
+   470.0,
+   200.0
   ]
  ],
- "recorded_at": "2026-12-10T16:19:44+00:00",
- "seconds": 6.3,
+ "recorded_at": "2026-12-30T15:53:25+00:00",
+ "seconds": 15.0,
  "W": 1184,
  "H": 667,
  "fixations": [
@@ -38,52 +54,112 @@
    333.5
   ],
   [
-   406.2,
-   183.6
+   908.9,
+   176.5
   ],
   [
-   433.0,
-   182.1
+   708.5,
+   220.1
+  ],
+  [
+   504.9,
+   411.3
+  ],
+  [
+   996.3,
+   371.0
+  ],
+  [
+   716.1,
+   378.5
+  ],
+  [
+   454.7,
+   182.6
   ]
  ],
  "decision": "found",
  "answer": [
-  432,
+  472,
   182
  ],
  "steps": [
   {
-   "observation": "Central crosshair region with orange highlight; peripheral layout shows no capacitor symbol yet",
+   "observation": "Central crosshair area blurred; upper-left orange region and quadrants show no clear capacitor symbol yet.",
    "decision": "fixate",
-   "x": 400,
+   "x": 900,
    "y": 200,
    "belief_present": 50,
    "fx": 592.0,
    "fy": 333.5,
    "in_tok": 2014,
-   "out_tok": 66
+   "out_tok": 71
   },
   {
-   "observation": "Current circle shows a capacitor-like symbol at upper-left cell, resembling target; needs closer check.",
+   "observation": "Gaze on a 555 timer symbol in top-right; not a capacitor. Other quadrants blurred, need checking.",
    "decision": "fixate",
-   "x": 430,
-   "y": 180,
-   "belief_present": 60,
-   "fx": 406.2,
-   "fy": 183.6,
-   "in_tok": 2069,
-   "out_tok": 69
+   "x": 680,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 908.9,
+   "fy": 176.5,
+   "in_tok": 2074,
+   "out_tok": 79
   },
   {
-   "observation": "Current gaze shows a capacitor-like symbol in upper-left cell, matching target shape.",
+   "observation": "Current gaze shows an inductor-like sine symbol, not a capacitor; bottom quadrants still unchecked.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 708.5,
+   "fy": 220.1,
+   "in_tok": 2124,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze shows an LED diode symbol, not a capacitor; left and right regions blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 504.9,
+   "fy": 411.3,
+   "in_tok": 2173,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows a resistor symbol in bottom-right; not a capacitor. Remaining areas blurred.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 440,
+   "belief_present": 55,
+   "fx": 996.3,
+   "fy": 371.0,
+   "in_tok": 2215,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows op-amp symbol; no capacitor seen. Upper-left orange region and left blurred area unchecked.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 716.1,
+   "fy": 378.5,
+   "in_tok": 2263,
+   "out_tok": 76
+  },
+  {
+   "observation": "Capacitor symbol sharp in red circle, matching target in orange-highlighted tile.",
    "decision": "found",
-   "x": 432,
+   "x": 472,
    "y": 182,
-   "belief_present": 92,
-   "fx": 433.0,
-   "fy": 182.1,
-   "in_tok": 2114,
-   "out_tok": 63
+   "belief_present": 97,
+   "fx": 454.7,
+   "fy": 182.6,
+   "in_tok": 2315,
+   "out_tok": 189
   }
  ]
 }

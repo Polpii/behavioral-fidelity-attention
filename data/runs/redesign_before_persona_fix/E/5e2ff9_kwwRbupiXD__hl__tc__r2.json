@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "5e2ff9_kwwRbupiXD__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "015f21",
+  "patience": 30,
+  "speed": -0.008,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   60.0,
+   220.0
+  ],
+  [
+   46.0,
+   225.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:41+00:00",
+ "seconds": 4.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   42.5,
+   196.8
+  ],
+  [
+   46.6,
+   225.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  46,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Centre of screen is blank light grey; peripheral blobs at top and bottom, orange at left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange-highlighted element at left near gaze looks like Age label; verifying it closely.",
+   "decision": "fixate",
+   "x": 46,
+   "y": 225,
+   "belief_present": 85,
+   "fx": 42.5,
+   "fy": 196.8,
+   "in_tok": 1377,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on orange-highlighted element reading Age; text appears to match target label.",
+   "decision": "found",
+   "x": 46,
+   "y": 225,
+   "belief_present": 95,
+   "fx": 46.6,
+   "fy": 225.1,
+   "in_tok": 1416,
+   "out_tok": 63
+  }
+ ]
+}

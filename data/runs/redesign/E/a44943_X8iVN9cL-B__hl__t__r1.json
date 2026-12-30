@@ -13,55 +13,79 @@
  "max_steps": 70,
  "persona": {
   "pid": "953b55",
-  "patience": 34,
-  "speed": 0.03,
-  "hasty": 0.53,
+  "patience": 35,
+  "speed": 0.028,
+  "hasty": 0.537,
   "hasty_above_median": true
  },
  "intended": [
   [
-   720.0,
+   1000.0,
    300.0
   ],
   [
-   620.0,
+   1150.0,
+   270.0
+  ],
+  [
+   1260.0,
    250.0
   ],
   [
-   300.0,
-   240.0
+   920.0,
+   360.0
   ],
   [
-   400.0,
-   318.0
+   900.0,
+   340.0
   ],
   [
-   560.0,
-   520.0
+   940.0,
+   380.0
   ],
   [
-   300.0,
-   400.0
+   1010.0,
+   260.0
   ],
   [
-   180.0,
-   560.0
+   900.0,
+   340.0
+  ],
+  [
+   890.0,
+   420.0
   ],
   [
    900.0,
    400.0
   ],
   [
-   1100.0,
-   420.0
+   900.0,
+   470.0
   ],
   [
-   1150.0,
+   905.0,
    470.0
+  ],
+  [
+   900.0,
+   560.0
+  ],
+  [
+   880.0,
+   610.0
+  ],
+  [
+   960.0,
+   330.0
+  ],
+  [
+   960.0,
+   120.0
   ]
  ],
- "recorded_at": "2026-12-10T16:26:23+00:00",
- "seconds": 36.6,
+ "recorded_at": "2026-12-30T16:02:32+00:00",
+ "seconds": 51.4,
  "W": 1440,
  "H": 900,
  "fixations": [
@@ -70,172 +94,262 @@
    450.0
   ],
   [
-   707.1,
-   288.2
+   972.6,
+   275.0
   ],
   [
-   620.6,
-   237.5
+   1151.1,
+   246.7
   ],
   [
-   304.7,
-   228.6
+   1261.6,
+   246.1
   ],
   [
-   396.7,
-   299.6
+   911.0,
+   309.2
   ],
   [
-   537.4,
-   555.8
+   897.3,
+   344.3
   ],
   [
-   329.2,
-   425.5
+   945.7,
+   385.0
   ],
   [
-   185.2,
-   552.9
+   1013.6,
+   255.1
   ],
   [
-   849.4,
-   431.1
+   890.2,
+   346.0
   ],
   [
-   1073.3,
-   439.6
+   882.1,
+   425.8
   ],
   [
-   1161.6,
-   474.7
+   904.4,
+   401.8
+  ],
+  [
+   913.2,
+   457.2
+  ],
+  [
+   906.4,
+   471.9
+  ],
+  [
+   895.8,
+   562.7
+  ],
+  [
+   883.2,
+   608.9
+  ],
+  [
+   953.6,
+   369.6
+  ],
+  [
+   972.6,
+   102.9
   ]
  ],
  "decision": "found",
  "answer": [
-  1161,
-  490
+  975,
+  130
  ],
  "steps": [
   {
-   "observation": "Blurred periphery; sharp area shows a person sitting with legs, no readable text yet.",
+   "observation": "Blurred periphery; central region shows a person sitting with legs, possibly a poster image.",
    "decision": "fixate",
-   "x": 720,
+   "x": 1000,
    "y": 300,
-   "belief_present": 50,
+   "belief_present": 40,
    "fx": 720.0,
    "fy": 450.0,
    "in_tok": 2656,
    "out_tok": 64
   },
   {
-   "observation": "Sharp area shows a seated person and dark background; partial text 'NS' at left periphery, no target yet.",
+   "observation": "Sharp view shows a poster reading THE WALL ORIGINAL, not Good Omens; checking nearby tiles.",
    "decision": "fixate",
-   "x": 620,
+   "x": 1150,
+   "y": 270,
+   "belief_present": 40,
+   "fx": 972.6,
+   "fy": 275.0,
+   "in_tok": 2708,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view shows The Grand Tour tile; no Good Omens label readable yet; check tile to the right.",
+   "decision": "fixate",
+   "x": 1260,
    "y": 250,
    "belief_present": 40,
-   "fx": 707.1,
-   "fy": 288.2,
-   "in_tok": 2709,
+   "fx": 1151.1,
+   "fy": 246.7,
+   "in_tok": 2760,
    "out_tok": 69
   },
   {
-   "observation": "Sharp area shows 'shows' text; peripheral text at left unreadable, no Good Omens label yet.",
+   "observation": "Gaze on Jack Ryan tile; Good Omens not visible here, text unreadable in periphery.",
    "decision": "fixate",
-   "x": 300,
-   "y": 240,
-   "belief_present": 50,
-   "fx": 620.6,
-   "fy": 237.5,
-   "in_tok": 2754,
-   "out_tok": 70
-  },
-  {
-   "observation": "Sharp area shows 'movies and shows' text; small label 'Amazon Original' faint below, need to check it",
-   "decision": "fixate",
-   "x": 400,
-   "y": 318,
-   "belief_present": 55,
-   "fx": 304.7,
-   "fy": 228.6,
-   "in_tok": 2800,
-   "out_tok": 70
-  },
-  {
-   "observation": "Current sharp area shows 'Originals as well' and 'Prime Video' text; no Good Omens label yet.",
-   "decision": "fixate",
-   "x": 560,
-   "y": 520,
+   "x": 920,
+   "y": 360,
    "belief_present": 45,
-   "fx": 396.7,
-   "fy": 299.6,
-   "in_tok": 2846,
-   "out_tok": 71
+   "fx": 1261.6,
+   "fy": 246.1,
+   "in_tok": 2805,
+   "out_tok": 69
   },
   {
-   "observation": "Current view shows empty black area left; target label not visible yet; right side is blurred artwork tiles.",
+   "observation": "Gaze on Good Omens-like poster partly visible; label text not readable yet, checking below-left tile",
    "decision": "fixate",
-   "x": 300,
-   "y": 400,
+   "x": 900,
+   "y": 340,
    "belief_present": 55,
-   "fx": 537.4,
-   "fy": 555.8,
-   "in_tok": 2893,
-   "out_tok": 66
+   "fx": 911.0,
+   "fy": 309.2,
+   "in_tok": 2850,
+   "out_tok": 73
   },
   {
-   "observation": "Current sharp area shows Free trial button and text; no Good Omens label visible yet.",
+   "observation": "Current poster shows a man in sunglasses; label under it still unreadable, likely the Good Omens tile.",
    "decision": "fixate",
-   "x": 180,
-   "y": 560,
-   "belief_present": 45,
-   "fx": 329.2,
-   "fy": 425.5,
-   "in_tok": 2935,
-   "out_tok": 67
+   "x": 940,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 897.3,
+   "fy": 344.3,
+   "in_tok": 2894,
+   "out_tok": 69
   },
   {
-   "observation": "Sharp area shows renewal text near button; no Good Omens label, right artwork blurred.",
+   "observation": "Current view shows Sneaky Pete-like poster with ORIGINAL label; Good Omens not yet confirmed; check tile above-right area",
+   "decision": "fixate",
+   "x": 1010,
+   "y": 260,
+   "belief_present": 55,
+   "fx": 945.7,
+   "fy": 385.0,
+   "in_tok": 2939,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze on Grand Tour tile; the man-with-sunglasses poster left of gaze may be Good Omens, needs checking",
+   "decision": "fixate",
+   "x": 900,
+   "y": 340,
+   "belief_present": 45,
+   "fx": 1013.6,
+   "fy": 255.1,
+   "in_tok": 2997,
+   "out_tok": 82
+  },
+  {
+   "observation": "Man-with-sunglasses poster is near gaze but label still unreadable; need closer check below.",
+   "decision": "fixate",
+   "x": 890,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 890.2,
+   "fy": 346.0,
+   "in_tok": 3050,
+   "out_tok": 65
+  },
+  {
+   "observation": "Man-with-sunglasses poster is at gaze; label still unreadable, likely the Good Omens tile below.",
    "decision": "fixate",
    "x": 900,
    "y": 400,
-   "belief_present": 40,
-   "fx": 185.2,
-   "fy": 552.9,
-   "in_tok": 2973,
-   "out_tok": 64
+   "belief_present": 60,
+   "fx": 882.1,
+   "fy": 425.8,
+   "in_tok": 3091,
+   "out_tok": 71
   },
   {
-   "observation": "Current sharp area shows a seated couple artwork; no readable Good Omens label yet, right side blurred tiles.",
+   "observation": "Man-in-sunglasses poster at gaze; label below still unreadable, Good Omens tile likely lower on poster.",
    "decision": "fixate",
-   "x": 1100,
-   "y": 420,
-   "belief_present": 55,
-   "fx": 849.4,
-   "fy": 431.1,
-   "in_tok": 3013,
-   "out_tok": 73
-  },
-  {
-   "observation": "Current sharp area shows American Gods poster with Amazon Original; need to check neighboring tile for Good Omens.",
-   "decision": "fixate",
-   "x": 1150,
+   "x": 900,
    "y": 470,
-   "belief_present": 45,
-   "fx": 1073.3,
-   "fy": 439.6,
-   "in_tok": 3062,
+   "belief_present": 55,
+   "fx": 904.4,
+   "fy": 401.8,
+   "in_tok": 3138,
+   "out_tok": 79
+  },
+  {
+   "observation": "Man-in-sunglasses poster is at gaze; label at bottom still unreadable, likely Good Omens tile.",
+   "decision": "fixate",
+   "x": 905,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 913.2,
+   "fy": 457.2,
+   "in_tok": 3188,
    "out_tok": 73
   },
   {
-   "observation": "Current gaze shows Good Omens poster with Amazon Original label, appears to match target.",
+   "observation": "Man-in-sunglasses poster at gaze; bottom label still unreadable, likely Good Omens tile.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 906.4,
+   "fy": 471.9,
+   "in_tok": 3237,
+   "out_tok": 71
+  },
+  {
+   "observation": "Man-in-sunglasses poster still unreadable; label may sit lower on the globe artwork.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 610,
+   "belief_present": 60,
+   "fx": 895.8,
+   "fy": 562.7,
+   "in_tok": 3284,
+   "out_tok": 545
+  },
+  {
+   "observation": "Good Omens poster artwork is the globe image; its label is not readable yet, lower area unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 883.2,
+   "fy": 608.9,
+   "in_tok": 3326,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Sneaky Pete poster; the man-in-sunglasses poster is Good Omens artwork, label unreadable; check top banner.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 953.6,
+   "fy": 369.6,
+   "in_tok": 3369,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze now on top banner; sharp view shows AMAZON Good Omens label, matching target.",
    "decision": "found",
-   "x": 1161,
-   "y": 490,
+   "x": 975,
+   "y": 130,
    "belief_present": 92,
-   "fx": 1161.6,
-   "fy": 474.7,
-   "in_tok": 3111,
-   "out_tok": 62
+   "fx": 972.6,
+   "fy": 102.9,
+   "in_tok": 3428,
+   "out_tok": 64
   }
  ]
 }

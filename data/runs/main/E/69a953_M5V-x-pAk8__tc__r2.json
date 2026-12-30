@@ -13,27 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "de1b9f",
-  "patience": 37,
-  "speed": 0.484,
-  "hasty": 0.492,
+  "patience": 38,
+  "speed": 0.495,
+  "hasty": 0.508,
   "hasty_above_median": true
  },
  "intended": [
   [
-   200.0,
+   206.0,
    200.0
   ],
   [
-   270.0,
-   120.0
+   225.0,
+   115.0
   ],
   [
-   200.0,
+   190.0,
    72.0
   ]
  ],
- "recorded_at": "2026-12-10T15:43:43+00:00",
- "seconds": 6.4,
+ "recorded_at": "2026-12-30T16:18:04+00:00",
+ "seconds": 5.6,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,67 +42,67 @@
    366.0
   ],
   [
-   219.8,
+   225.8,
    213.3
   ],
   [
-   267.3,
-   138.0
+   222.5,
+   131.7
   ],
   [
-   214.9,
-   77.2
+   200.8,
+   75.8
   ]
  ],
  "decision": "found",
  "answer": [
-  214,
+  180,
   72
  ],
  "steps": [
   {
-   "observation": "Central fixation shows Argon and Barium text; target Choose Ringtone not seen yet.",
+   "observation": "Gaze on list items Argon and Barium; no Choose Ringtone text readable yet.",
    "decision": "fixate",
-   "x": 200,
+   "x": 206,
    "y": 200,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1348,
-   "out_tok": 65
+   "out_tok": 64
   },
   {
-   "observation": "Current view shows ringtone list items; no Choose Ringtone header read yet; top header area blurred.",
+   "observation": "Current gaze shows 02bd2Alarm; list header at top is blurred, possibly the title area.",
    "decision": "fixate",
-   "x": 270,
-   "y": 120,
+   "x": 225,
+   "y": 115,
    "belief_present": 40,
-   "fx": 219.8,
+   "fx": 225.8,
    "fy": 213.3,
-   "in_tok": 1402,
+   "in_tok": 1401,
    "out_tok": 67
   },
   {
-   "observation": "Current view shows alarm sound list items; header near top at y~72 is blurred.",
+   "observation": "Header at top reads Ringtone; title likely Choose Ringtone at top-left, needs check",
    "decision": "fixate",
-   "x": 200,
+   "x": 190,
    "y": 72,
-   "belief_present": 55,
-   "fx": 267.3,
-   "fy": 138.0,
-   "in_tok": 1445,
-   "out_tok": 158
+   "belief_present": 60,
+   "fx": 222.5,
+   "fy": 131.7,
+   "in_tok": 1444,
+   "out_tok": 65
   },
   {
-   "observation": "Header text near top reads 'ose Ringtone' under gaze; appears to be the target header",
+   "observation": "Current gaze at header; title reads 'hoose Ringtone' partially, likely the target at top.",
    "decision": "found",
-   "x": 214,
+   "x": 180,
    "y": 72,
    "belief_present": 92,
-   "fx": 214.9,
-   "fy": 77.2,
-   "in_tok": 1481,
-   "out_tok": 61
+   "fx": 200.8,
+   "fy": 75.8,
+   "in_tok": 1485,
+   "out_tok": 64
   }
  ]
 }

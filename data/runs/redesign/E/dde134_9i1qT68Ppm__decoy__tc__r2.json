@@ -13,35 +13,39 @@
  "max_steps": 70,
  "persona": {
   "pid": "55d636",
-  "patience": 18,
-  "speed": 0.49,
-  "hasty": 0.113,
+  "patience": 15,
+  "speed": 0.495,
+  "hasty": 0.117,
   "hasty_above_median": false
  },
  "intended": [
   [
-   400.0,
+   300.0,
    260.0
   ],
   [
-   1100.0,
+   250.0,
+   265.0
+  ],
+  [
+   247.0,
    260.0
   ],
   [
-   575.0,
-   255.0
+   250.0,
+   262.0
   ],
   [
-   870.0,
-   265.0
+   262.0,
+   264.0
   ],
   [
-   240.0,
-   265.0
+   285.0,
+   264.0
   ]
  ],
- "recorded_at": "2026-12-10T16:32:36+00:00",
- "seconds": 16.2,
+ "recorded_at": "2026-12-30T16:14:12+00:00",
+ "seconds": 20.4,
  "W": 1440,
  "H": 900,
  "fixations": [
@@ -50,97 +54,112 @@
    450.0
   ],
   [
-   411.3,
-   196.2
+   314.0,
+   181.0
   ],
   [
-   1086.4,
-   227.4
+   247.9,
+   260.0
   ],
   [
-   594.6,
-   192.2
+   247.0,
+   259.9
   ],
   [
-   880.3,
-   295.2
+   250.1,
+   262.4
   ],
   [
-   256.1,
-   275.7
+   262.3,
+   264.2
+  ],
+  [
+   289.9,
+   264.2
   ]
  ],
  "decision": "found",
  "answer": [
-  256,
-  265
+  262,
+  264
  ],
  "steps": [
   {
-   "observation": "Center shows white space and a dark photo; no readable blue element nearby yet.",
+   "observation": "Blurred periphery shows colourful blobs and a central photo; no readable text yet.",
    "decision": "fixate",
-   "x": 400,
+   "x": 300,
    "y": 260,
    "belief_present": 50,
    "fx": 720.0,
    "fy": 450.0,
    "in_tok": 2649,
-   "out_tok": 59
+   "out_tok": 62
   },
   {
-   "observation": "Top-left shows blurred teal and orange blocks with partial text; target not readable yet.",
+   "observation": "Gaze near HEALTH TOPICS header; blue tile at left shows partial text 'CORONAVIRUS 2021' blurred.",
    "decision": "fixate",
-   "x": 1100,
-   "y": 260,
-   "belief_present": 50,
-   "fx": 411.3,
-   "fy": 196.2,
-   "in_tok": 2697,
-   "out_tok": 64
-  },
-  {
-   "observation": "Current gaze shows tan button with WOMEN text; not the target. Need to check other buttons.",
-   "decision": "fixate",
-   "x": 575,
-   "y": 255,
-   "belief_present": 45,
-   "fx": 1086.4,
-   "fy": 227.4,
-   "in_tok": 2737,
-   "out_tok": 70
-  },
-  {
-   "observation": "Current gaze shows orange button with blurred text; target label not readable yet, check teal button right.",
-   "decision": "fixate",
-   "x": 870,
+   "x": 250,
    "y": 265,
-   "belief_present": 55,
-   "fx": 594.6,
-   "fy": 192.2,
-   "in_tok": 2778,
+   "belief_present": 70,
+   "fx": 314.0,
+   "fy": 181.0,
+   "in_tok": 2700,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on blue tile showing partial text 'CORONAVIRUS 202' but last character unclear; need closer check.",
+   "decision": "fixate",
+   "x": 247,
+   "y": 260,
+   "belief_present": 85,
+   "fx": 247.9,
+   "fy": 260.0,
+   "in_tok": 2757,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blue tile at left shows CORONAVIRUS 202 partially; last character unclear, need closer look.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 262,
+   "belief_present": 70,
+   "fx": 247.0,
+   "fy": 259.9,
+   "in_tok": 2807,
    "out_tok": 69
   },
   {
-   "observation": "Gaze on PARENTHOOD teal button; text is readable and not the target. Left teal button partly unread.",
+   "observation": "Blue tile at left reads CORONAVIRUS 202 with last character still unclear.",
    "decision": "fixate",
-   "x": 240,
-   "y": 265,
-   "belief_present": 60,
-   "fx": 880.3,
-   "fy": 295.2,
-   "in_tok": 2818,
-   "out_tok": 70
+   "x": 262,
+   "y": 264,
+   "belief_present": 75,
+   "fx": 250.1,
+   "fy": 262.4,
+   "in_tok": 2852,
+   "out_tok": 63
   },
   {
-   "observation": "Gaze on the Coronavirus button; text reads ORONAVIRUS 2021, matching target label on teal background.",
+   "observation": "Blue tile reads CORONAVIRUS 202 with last character still unclear; target likely here.",
+   "decision": "fixate",
+   "x": 285,
+   "y": 264,
+   "belief_present": 85,
+   "fx": 262.3,
+   "fy": 264.2,
+   "in_tok": 2891,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue tile at left reads CORONAVIRUS 202 with last character still unclear; text appears to be 2021.",
    "decision": "found",
-   "x": 256,
-   "y": 265,
-   "belief_present": 95,
-   "fx": 256.1,
-   "fy": 275.7,
-   "in_tok": 2864,
-   "out_tok": 71
+   "x": 262,
+   "y": 264,
+   "belief_present": 85,
+   "fx": 289.9,
+   "fy": 264.2,
+   "in_tok": 2933,
+   "out_tok": 70
   }
  ]
 }

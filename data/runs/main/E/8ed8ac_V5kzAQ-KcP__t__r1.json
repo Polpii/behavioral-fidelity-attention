@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "c82cbb",
-  "patience": 17,
-  "speed": 0.413,
-  "hasty": 0.355,
+  "patience": 16,
+  "speed": 0.411,
+  "hasty": 0.363,
   "hasty_above_median": true
  },
  "intended": [
@@ -25,11 +25,11 @@
   ],
   [
    700.0,
-   420.0
+   200.0
   ],
   [
    880.0,
-   300.0
+   330.0
   ],
   [
    830.0,
@@ -37,19 +37,15 @@
   ],
   [
    820.0,
-   490.0
+   520.0
   ],
   [
    830.0,
-   560.0
-  ],
-  [
-   828.0,
    603.0
   ]
  ],
- "recorded_at": "2026-12-10T15:22:39+00:00",
- "seconds": 17.5,
+ "recorded_at": "2026-12-30T16:02:49+00:00",
+ "seconds": 16.6,
  "W": 1151,
  "H": 667,
  "fixations": [
@@ -62,38 +58,34 @@
    214.8
   ],
   [
-   690.1,
-   427.9
+   690.9,
+   207.3
   ],
   [
-   854.5,
-   306.2
+   854.9,
+   336.1
   ],
   [
-   821.0,
-   412.0
+   823.6,
+   408.5
   ],
   [
-   818.9,
-   489.0
+   818.5,
+   518.6
   ],
   [
-   834.6,
-   565.9
-  ],
-  [
-   828.0,
-   606.0
+   835.4,
+   610.0
   ]
  ],
  "decision": "found",
  "answer": [
   828,
-  603
+  604
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows a large white panel and blue top bar; no readable labels yet.",
+   "observation": "Blurred periphery shows large white panels and blue header; no readable text yet.",
    "decision": "fixate",
    "x": 300,
    "y": 120,
@@ -101,84 +93,73 @@
    "fx": 575.5,
    "fy": 333.5,
    "in_tok": 1946,
-   "out_tok": 63
+   "out_tok": 64
   },
   {
-   "observation": "Gaze near Up/Down spinner control at top left; text 'Up' and 'Down' visible, no Monitor:Off yet.",
+   "observation": "Gaze near Up/Down spinner control at top-left; text partially readable, no Monitor:Off seen yet.",
    "decision": "fixate",
    "x": 700,
-   "y": 420,
+   "y": 200,
    "belief_present": 60,
    "fx": 238.1,
    "fy": 214.8,
-   "in_tok": 1998,
-   "out_tok": 78
+   "in_tok": 1994,
+   "out_tok": 72
   },
   {
-   "observation": "Current periphery shows large white panel, no readable Monitor:Off label; right side has grey strip.",
+   "observation": "Gaze on slider bar at right; no readable Monitor:Off here yet, periphery shows large panels.",
    "decision": "fixate",
    "x": 880,
-   "y": 300,
-   "belief_present": 50,
-   "fx": 690.1,
-   "fy": 427.9,
-   "in_tok": 2052,
-   "out_tok": 66
+   "y": 330,
+   "belief_present": 60,
+   "fx": 690.9,
+   "fy": 207.3,
+   "in_tok": 2042,
+   "out_tok": 69
   },
   {
-   "observation": "Current gaze shows Send Key/Run Command menu; no Monitor:Off here, check lower menu items.",
+   "observation": "Current gaze shows Send Key/Run Command menu; Monitor:Off not visible yet, menu continues below.",
    "decision": "fixate",
    "x": 830,
    "y": 400,
-   "belief_present": 45,
-   "fx": 854.5,
-   "fy": 306.2,
-   "in_tok": 2094,
-   "out_tok": 70
+   "belief_present": 60,
+   "fx": 854.9,
+   "fy": 336.1,
+   "in_tok": 2087,
+   "out_tok": 72
   },
   {
-   "observation": "Current gaze shows Volume and Media menu items; no Monitor:Off visible yet, Media: Play below.",
+   "observation": "Current gaze shows Volume and Media menu items; Monitor:Off not visible, list continues below.",
    "decision": "fixate",
    "x": 820,
-   "y": 490,
+   "y": 520,
    "belief_present": 60,
-   "fx": 821.0,
-   "fy": 412.0,
-   "in_tok": 2140,
-   "out_tok": 71
+   "fx": 823.6,
+   "fy": 408.5,
+   "in_tok": 2135,
+   "out_tok": 67
   },
   {
-   "observation": "Current gaze shows Media and Win opacity items; Monitor:Off not visible, check the lower menu items.",
+   "observation": "Current gaze shows Win: Opacity Down/Up menu; a blurred item near bottom-right resembles Monitor: Off.",
    "decision": "fixate",
    "x": 830,
-   "y": 560,
-   "belief_present": 55,
-   "fx": 818.9,
-   "fy": 489.0,
-   "in_tok": 2187,
-   "out_tok": 70
-  },
-  {
-   "observation": "Monitor: Off appears in the lower menu, just below Win: Toggle Topmost, within the red circle",
-   "decision": "fixate",
-   "x": 828,
    "y": 603,
-   "belief_present": 85,
-   "fx": 834.6,
-   "fy": 565.9,
-   "in_tok": 2233,
-   "out_tok": 74
+   "belief_present": 60,
+   "fx": 818.5,
+   "fy": 518.6,
+   "in_tok": 2178,
+   "out_tok": 78
   },
   {
-   "observation": "Monitor: Off label visible in red circle near gaze, below Win: Toggle Topmost.",
+   "observation": "Current gaze near Monitor:Off text; it appears in red circle at bottom-right menu.",
    "decision": "found",
    "x": 828,
-   "y": 603,
+   "y": 604,
    "belief_present": 92,
-   "fx": 828.0,
-   "fy": 606.0,
-   "in_tok": 2278,
-   "out_tok": 64
+   "fx": 835.4,
+   "fy": 610.0,
+   "in_tok": 2232,
+   "out_tok": 63
   }
  ]
 }

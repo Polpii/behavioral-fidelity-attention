@@ -13,23 +13,55 @@
  "max_steps": 70,
  "persona": {
   "pid": "4a02b6",
-  "patience": 21,
-  "speed": -0.197,
-  "hasty": 0.07,
+  "patience": 20,
+  "speed": -0.202,
+  "hasty": 0.073,
   "hasty_above_median": false
  },
  "intended": [
   [
    265.0,
-   380.0
+   160.0
+  ],
+  [
+   300.0,
+   360.0
+  ],
+  [
+   300.0,
+   425.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   200.0,
+   300.0
   ],
   [
    400.0,
-   200.0
+   400.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   470.0,
+   300.0
+  ],
+  [
+   485.0,
+   222.0
+  ],
+  [
+   455.0,
+   224.0
   ]
  ],
- "recorded_at": "2026-12-10T16:19:57+00:00",
- "seconds": 6.4,
+ "recorded_at": "2026-12-30T15:53:56+00:00",
+ "seconds": 17.6,
  "W": 530,
  "H": 667,
  "fixations": [
@@ -38,52 +70,172 @@
    333.5
   ],
   [
-   269.7,
-   375.0
+   282.5,
+   141.2
   ],
   [
-   416.8,
-   208.1
+   316.9,
+   368.1
+  ],
+  [
+   301.1,
+   427.7
+  ],
+  [
+   303.5,
+   547.1
+  ],
+  [
+   192.2,
+   274.8
+  ],
+  [
+   402.6,
+   396.4
+  ],
+  [
+   393.2,
+   571.3
+  ],
+  [
+   529.0,
+   275.9
+  ],
+  [
+   485.9,
+   218.6
+  ],
+  [
+   449.9,
+   229.4
   ]
  ],
  "decision": "found",
  "answer": [
-  455,
-  225
+  449,
+  229
  ],
  "steps": [
   {
-   "observation": "Central dropdown labeled Microsoft Sans Serif visible; a checkbox nearby; target 80% dropdown not seen yet",
+   "observation": "Central dialog with checkbox and font dropdown; target looks like a small dropdown with 80% text, not clearly seen yet.",
    "decision": "fixate",
    "x": 265,
-   "y": 380,
-   "belief_present": 35,
+   "y": 160,
+   "belief_present": 40,
    "fx": 265.0,
    "fy": 333.5,
    "in_tok": 1386,
-   "out_tok": 84
+   "out_tok": 76
   },
   {
-   "observation": "Current view shows Microsoft Sans Serif and seconds dropdowns; no 80% dropdown seen yet",
+   "observation": "Dialog shows checkboxes and a font dropdown; no 80% dropdown seen yet nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 360,
+   "belief_present": 50,
+   "fx": 282.5,
+   "fy": 141.2,
+   "in_tok": 1451,
+   "out_tok": 69
+  },
+  {
+   "observation": "Font dropdown visible at center; a second dropdown below it, but no 80% text readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 425,
+   "belief_present": 40,
+   "fx": 316.9,
+   "fy": 368.1,
+   "in_tok": 1496,
+   "out_tok": 65
+  },
+  {
+   "observation": "Second dropdown near gaze shows 'Bounds' not 80%; check other areas of dialog.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 301.1,
+   "fy": 427.7,
+   "in_tok": 1537,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows lower-left text block and blurred areas; no 80% dropdown seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 303.5,
+   "fy": 547.1,
+   "in_tok": 1580,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows System button and color swatches; no 80% dropdown visible; right side unchecked yet",
    "decision": "fixate",
    "x": 400,
-   "y": 200,
-   "belief_present": 60,
-   "fx": 269.7,
-   "fy": 375.0,
-   "in_tok": 1454,
-   "out_tok": 72
+   "y": 400,
+   "belief_present": 45,
+   "fx": 192.2,
+   "fy": 274.8,
+   "in_tok": 1621,
+   "out_tok": 66
   },
   {
-   "observation": "80% dropdown with chevron sits near gaze, inside the sharp region, highlighted orange",
-   "decision": "found",
+   "observation": "Current view shows Size dropdown with 11 point; right side and lower areas unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 402.6,
+   "fy": 396.4,
+   "in_tok": 1663,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows Size dropdown and lower-right area; right side still unchecked, Rate this link visible",
+   "decision": "fixate",
+   "x": 470,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 393.2,
+   "fy": 571.3,
+   "in_tok": 1702,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange-highlighted dropdown with chevron near upper right, possibly the 80% control; needs a closer look.",
+   "decision": "fixate",
+   "x": 485,
+   "y": 222,
+   "belief_present": 60,
+   "fx": 529.0,
+   "fy": 275.9,
+   "in_tok": 1745,
+   "out_tok": 211
+  },
+  {
+   "observation": "Orange-highlighted 80% dropdown sits right of gaze, matching target appearance; verify closely.",
+   "decision": "fixate",
    "x": 455,
-   "y": 225,
+   "y": 224,
+   "belief_present": 85,
+   "fx": 485.9,
+   "fy": 218.6,
+   "in_tok": 1792,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze is near the orange-highlighted 80% dropdown; the target looks matched but needs closer verification.",
+   "decision": "found",
+   "x": 449,
+   "y": 229,
    "belief_present": 90,
-   "fx": 416.8,
-   "fy": 208.1,
-   "in_tok": 1502,
-   "out_tok": 282
+   "fx": 449.9,
+   "fy": 229.4,
+   "in_tok": 1837,
+   "out_tok": 74
   }
  ]
 }

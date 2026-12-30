@@ -13,39 +13,55 @@
  "max_steps": 70,
  "persona": {
   "pid": "c82cbb",
-  "patience": 17,
-  "speed": 0.413,
-  "hasty": 0.355,
+  "patience": 16,
+  "speed": 0.411,
+  "hasty": 0.363,
   "hasty_above_median": true
  },
  "intended": [
   [
-   700.0,
-   120.0
-  ],
-  [
-   730.0,
-   110.0
-  ],
-  [
-   820.0,
+   200.0,
    300.0
   ],
   [
-   700.0,
-   320.0
+   120.0,
+   540.0
   ],
   [
-   640.0,
-   430.0
+   400.0,
+   540.0
+  ],
+  [
+   790.0,
+   60.0
+  ],
+  [
+   760.0,
+   60.0
+  ],
+  [
+   820.0,
+   200.0
+  ],
+  [
+   700.0,
+   300.0
   ],
   [
    600.0,
-   542.0
+   620.0
+  ],
+  [
+   700.0,
+   400.0
+  ],
+  [
+   660.0,
+   510.0
   ]
  ],
- "recorded_at": "2026-12-10T15:23:55+00:00",
- "seconds": 12.7,
+ "recorded_at": "2026-12-30T16:03:38+00:00",
+ "seconds": 20.0,
  "W": 887,
  "H": 667,
  "fixations": [
@@ -54,28 +70,44 @@
    333.5
   ],
   [
-   695.3,
-   166.4
+   196.5,
+   334.1
   ],
   [
-   717.3,
-   107.0
+   77.8,
+   530.0
   ],
   [
-   801.6,
-   287.4
+   372.8,
+   521.5
   ],
   [
-   676.8,
-   330.4
+   654.6,
+   120.6
   ],
   [
-   641.7,
-   440.5
+   761.9,
+   72.0
   ],
   [
-   602.5,
-   540.0
+   823.3,
+   197.4
+  ],
+  [
+   710.9,
+   312.8
+  ],
+  [
+   631.9,
+   655.5
+  ],
+  [
+   710.9,
+   422.1
+  ],
+  [
+   632.7,
+   501.8
   ]
  ],
  "decision": "found",
@@ -85,10 +117,10 @@
  ],
  "steps": [
   {
-   "observation": "Blurred Google logo at centre; peripheral layout shows no clear Settings link yet",
+   "observation": "Blurred Google logo at centre; periphery shows large light areas, no readable text yet.",
    "decision": "fixate",
-   "x": 700,
-   "y": 120,
+   "x": 200,
+   "y": 300,
    "belief_present": 50,
    "fx": 443.5,
    "fy": 333.5,
@@ -96,70 +128,114 @@
    "out_tok": 63
   },
   {
-   "observation": "Sidebar shows Actions/favorites tabs, Close all tabs, Hide tabs, Downloads; no Settings visible yet",
+   "observation": "Left area is blank white; Google logo centre-right, no Settings visible yet",
    "decision": "fixate",
-   "x": 730,
-   "y": 110,
-   "belief_present": 40,
-   "fx": 695.3,
-   "fy": 166.4,
+   "x": 120,
+   "y": 540,
+   "belief_present": 50,
+   "fx": 196.5,
+   "fy": 334.1,
    "in_tok": 1753,
-   "out_tok": 84
+   "out_tok": 64
   },
   {
-   "observation": "Sidebar tabs visible; right edge partly cut off with blurred icons, no Settings read yet",
+   "observation": "Bottom-left corner shows blurred grey shapes; no readable Settings yet, periphery unclear.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 77.8,
+   "fy": 530.0,
+   "in_tok": 1788,
+   "out_tok": 69
+  },
+  {
+   "observation": "Search box area visible; Settings link not seen yet, likely top-right corner nearby.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 372.8,
+   "fy": 521.5,
+   "in_tok": 1833,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows Actions panel with Close all tabs; no Settings label seen yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 654.6,
+   "fy": 120.6,
+   "in_tok": 1871,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right panel shows Actions, Favorites, history; no Settings label seen yet near top-right.",
    "decision": "fixate",
    "x": 820,
-   "y": 300,
+   "y": 200,
    "belief_present": 40,
-   "fx": 717.3,
-   "fy": 107.0,
-   "in_tok": 1808,
+   "fx": 761.9,
+   "fy": 72.0,
+   "in_tok": 1911,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right panel shows Close all tabs and Nicke tabs; no Settings label visible yet nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 823.3,
+   "fy": 197.4,
+   "in_tok": 1952,
+   "out_tok": 68
+  },
+  {
+   "observation": "Actions panel items visible; Import favorites and Themes read, no Settings label yet",
+   "decision": "fixate",
+   "x": 600,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 710.9,
+   "fy": 312.8,
+   "in_tok": 1996,
+   "out_tok": 66
+  },
+  {
+   "observation": "Red circle at bottom-right over a plus button; Actions panel items read, Settings not yet seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 631.9,
+   "fy": 655.5,
+   "in_tok": 2033,
    "out_tok": 67
   },
   {
-   "observation": "Gaze on empty right area; sidebar items left of it blurred, lower sidebar entries still unread",
+   "observation": "Actions panel items read down to Language and About; Settings not visible yet, lower items blurred.",
    "decision": "fixate",
-   "x": 700,
-   "y": 320,
-   "belief_present": 45,
-   "fx": 801.6,
-   "fy": 287.4,
-   "in_tok": 1851,
-   "out_tok": 72
+   "x": 660,
+   "y": 510,
+   "belief_present": 60,
+   "fx": 710.9,
+   "fy": 422.1,
+   "in_tok": 2076,
+   "out_tok": 64
   },
   {
-   "observation": "Sidebar list continues downward; lower entries like Tiles and a blurred item near y=430 still unread.",
-   "decision": "fixate",
-   "x": 640,
-   "y": 430,
-   "belief_present": 55,
-   "fx": 676.8,
-   "fy": 330.4,
-   "in_tok": 1894,
-   "out_tok": 74
-  },
-  {
-   "observation": "Sidebar list read down to Language and About; bottom entry near y=540 still blurred and unread.",
-   "decision": "fixate",
-   "x": 600,
-   "y": 542,
-   "belief_present": 45,
-   "fx": 641.7,
-   "fy": 440.5,
-   "in_tok": 1939,
-   "out_tok": 202
-  },
-  {
-   "observation": "Gaze near bottom sidebar entry at y=540; Settings label appears right there, readable within red circle.",
+   "observation": "Red circle now shows Remove ads and Settings label just below, readable at gaze; Settings visible.",
    "decision": "found",
    "x": 651,
    "y": 541,
    "belief_present": 95,
-   "fx": 602.5,
-   "fy": 540.0,
-   "in_tok": 1981,
-   "out_tok": 67
+   "fx": 632.7,
+   "fy": 501.8,
+   "in_tok": 2116,
+   "out_tok": 70
   }
  ]
 }

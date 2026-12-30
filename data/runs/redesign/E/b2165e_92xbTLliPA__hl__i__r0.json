@@ -13,23 +13,31 @@
  "max_steps": 70,
  "persona": {
   "pid": "c711f0",
-  "patience": 20,
-  "speed": 0.039,
-  "hasty": 0.139,
+  "patience": 16,
+  "speed": 0.035,
+  "hasty": 0.147,
   "hasty_above_median": true
  },
  "intended": [
   [
    300.0,
-   200.0
+   150.0
   ],
   [
-   150.0,
+   330.0,
+   165.0
+  ],
+  [
+   200.0,
    120.0
+  ],
+  [
+   100.0,
+   60.0
   ]
  ],
- "recorded_at": "2026-12-10T16:19:33+00:00",
- "seconds": 5.5,
+ "recorded_at": "2026-12-30T15:53:09+00:00",
+ "seconds": 9.9,
  "W": 1187,
  "H": 668,
  "fixations": [
@@ -38,52 +46,82 @@
    334.0
   ],
   [
-   309.7,
-   272.0
+   310.5,
+   227.3
   ],
   [
-   107.6,
-   87.6
+   317.4,
+   155.4
+  ],
+  [
+   214.1,
+   111.6
+  ],
+  [
+   87.4,
+   39.8
   ]
  ],
  "decision": "found",
  "answer": [
-  107,
+  98,
   60
  ],
  "steps": [
   {
-   "observation": "Blurred dark scene with a white cross-shaped window frame; no text visible near gaze.",
+   "observation": "Blurred dark scene with white window cross; no readable text near gaze.",
    "decision": "fixate",
    "x": 300,
-   "y": 200,
+   "y": 150,
    "belief_present": 40,
    "fx": 593.5,
    "fy": 334.0,
    "in_tok": 1977,
-   "out_tok": 64
+   "out_tok": 62
   },
   {
-   "observation": "Current gaze shows a blurred grey door frame; no text readable here yet.",
+   "observation": "Red-circled area shows 'other sets' text nearby, not the target 'Information'; checking nearby text.",
    "decision": "fixate",
-   "x": 150,
+   "x": 330,
+   "y": 165,
+   "belief_present": 25,
+   "fx": 310.5,
+   "fy": 227.3,
+   "in_tok": 2023,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current sharp text reads 'during a a' and 'mother sets', not Information; scanning left text.",
+   "decision": "fixate",
+   "x": 200,
    "y": 120,
    "belief_present": 40,
-   "fx": 309.7,
-   "fy": 272.0,
-   "in_tok": 2030,
-   "out_tok": 59
+   "fx": 317.4,
+   "fy": 155.4,
+   "in_tok": 2068,
+   "out_tok": 66
   },
   {
-   "observation": "Current gaze shows the orange-outlined Information label with red text, matching the target.",
+   "observation": "Sharp text reads 'kidnapper during' and 'mother sets'; no Information yet. Orange box top-left shows 'vision'.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 214.1,
+   "fy": 111.6,
+   "in_tok": 2110,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze is on the orange box top-left; its label appears to read Information in red.",
    "decision": "found",
-   "x": 107,
+   "x": 98,
    "y": 60,
    "belief_present": 92,
-   "fx": 107.6,
-   "fy": 87.6,
-   "in_tok": 2065,
-   "out_tok": 58
+   "fx": 87.4,
+   "fy": 39.8,
+   "in_tok": 2166,
+   "out_tok": 57
   }
  ]
 }

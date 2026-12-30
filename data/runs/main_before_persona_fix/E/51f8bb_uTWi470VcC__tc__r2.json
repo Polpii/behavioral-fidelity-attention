@@ -1,0 +1,621 @@
+{
+ "agent": "E",
+ "task_id": "51f8bb_uTWi470VcC",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   390.0,
+   170.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   620.0,
+   200.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   180.0,
+   420.0
+  ],
+  [
+   155.0,
+   470.0
+  ],
+  [
+   160.0,
+   300.0
+  ],
+  [
+   80.0,
+   345.0
+  ],
+  [
+   78.0,
+   470.0
+  ],
+  [
+   92.0,
+   620.0
+  ],
+  [
+   80.0,
+   700.0
+  ],
+  [
+   60.0,
+   600.0
+  ],
+  [
+   60.0,
+   780.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   400.0,
+   700.0
+  ],
+  [
+   600.0,
+   740.0
+  ],
+  [
+   512.0,
+   700.0
+  ],
+  [
+   300.0,
+   745.0
+  ],
+  [
+   130.0,
+   770.0
+  ],
+  [
+   129.0,
+   600.0
+  ],
+  [
+   131.0,
+   700.0
+  ],
+  [
+   60.0,
+   770.0
+  ],
+  [
+   60.0,
+   790.0
+  ],
+  [
+   200.0,
+   790.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   850.0,
+   500.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   300.0,
+   790.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:42:25+00:00",
+ "seconds": 69.3,
+ "W": 1024,
+ "H": 819,
+ "fixations": [
+  [
+   512.0,
+   409.5
+  ],
+  [
+   411.9,
+   130.9
+  ],
+  [
+   319.8,
+   281.0
+  ],
+  [
+   666.7,
+   255.8
+  ],
+  [
+   373.6,
+   208.1
+  ],
+  [
+   310.3,
+   318.6
+  ],
+  [
+   206.2,
+   402.6
+  ],
+  [
+   160.7,
+   466.5
+  ],
+  [
+   138.8,
+   302.8
+  ],
+  [
+   78.6,
+   351.4
+  ],
+  [
+   92.4,
+   480.6
+  ],
+  [
+   105.4,
+   618.8
+  ],
+  [
+   73.4,
+   718.7
+  ],
+  [
+   40.5,
+   612.6
+  ],
+  [
+   40.9,
+   782.2
+  ],
+  [
+   552.1,
+   568.8
+  ],
+  [
+   711.4,
+   661.8
+  ],
+  [
+   337.5,
+   660.4
+  ],
+  [
+   599.3,
+   727.0
+  ],
+  [
+   511.5,
+   711.2
+  ],
+  [
+   268.0,
+   738.4
+  ],
+  [
+   129.4,
+   760.9
+  ],
+  [
+   131.1,
+   624.6
+  ],
+  [
+   132.6,
+   694.0
+  ],
+  [
+   76.3,
+   751.5
+  ],
+  [
+   59.7,
+   787.1
+  ],
+  [
+   199.3,
+   806.6
+  ],
+  [
+   672.4,
+   818.0
+  ],
+  [
+   811.6,
+   509.1
+  ],
+  [
+   629.9,
+   734.0
+  ],
+  [
+   309.4,
+   799.6
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  309,
+  799
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows blurred grid with bluish tones; no yellow target visible nearby except a yellow patch top-center",
+   "decision": "fixate",
+   "x": 390,
+   "y": 170,
+   "belief_present": 35,
+   "fx": 512.0,
+   "fy": 409.5,
+   "in_tok": 2054,
+   "out_tok": 76
+  },
+  {
+   "observation": "Yellow button labelled E at top-left panel; not Brooklyn. Checking the left panel area below.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 411.9,
+   "fy": 130.9,
+   "in_tok": 2114,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on spreadsheet numbers; no Brooklyn label visible; yellow tab E at top only.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 319.8,
+   "fy": 281.0,
+   "in_tok": 2158,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows spreadsheet numbers; no Brooklyn label seen yet; yellow tab E at top only.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 666.7,
+   "fy": 255.8,
+   "in_tok": 2204,
+   "out_tok": 72
+  },
+  {
+   "observation": "Spreadsheet visible; no Brooklyn label seen yet; checking left column area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 373.6,
+   "fy": 208.1,
+   "in_tok": 2252,
+   "out_tok": 63
+  },
+  {
+   "observation": "Spreadsheet grid visible; no Brooklyn label seen; yellow tab only at column E header.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 310.3,
+   "fy": 318.6,
+   "in_tok": 2291,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left column of grid has dark node images; no readable Brooklyn label near gaze yet.",
+   "decision": "fixate",
+   "x": 155,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 206.2,
+   "fy": 402.6,
+   "in_tok": 2335,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left column shows dark node images; no readable Brooklyn label near current gaze yet.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 160.7,
+   "fy": 466.5,
+   "in_tok": 2374,
+   "out_tok": 62
+  },
+  {
+   "observation": "Left column labels are blurred; the gaze is on a node image, Brooklyn not readable yet.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 345,
+   "belief_present": 50,
+   "fx": 138.8,
+   "fy": 302.8,
+   "in_tok": 2412,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left column labels blurred; rows below quickflow unread, Brooklyn not yet seen.",
+   "decision": "fixate",
+   "x": 78,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 78.6,
+   "fy": 351.4,
+   "in_tok": 2454,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left column labels remain unreadable; no Brooklyn seen; lower rows unchecked.",
+   "decision": "fixate",
+   "x": 92,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 92.4,
+   "fy": 480.6,
+   "in_tok": 2495,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower left rows still unread; checking bottom of left label column for Brooklyn.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 105.4,
+   "fy": 618.8,
+   "in_tok": 2536,
+   "out_tok": 61
+  },
+  {
+   "observation": "Lower left rows still unreadable; gaze at bottom labels, no Brooklyn seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 73.4,
+   "fy": 718.7,
+   "in_tok": 2573,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left column labels still unreadable; lower rows near bottom unchecked; tab bar at bottom-left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 40.5,
+   "fy": 612.6,
+   "in_tok": 2617,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower-left rows still unreadable; right side of grid unchecked; no yellow Brooklyn seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 40.9,
+   "fy": 782.2,
+   "in_tok": 2662,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right side of grid and lower rows unchecked; no Brooklyn seen yet, gaze at grid center.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 552.1,
+   "fy": 568.8,
+   "in_tok": 2708,
+   "out_tok": 75
+  },
+  {
+   "observation": "Right side of grid and lower rows still unchecked; current view shows only numbers, no Brooklyn label.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 711.4,
+   "fy": 661.8,
+   "in_tok": 2754,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows spreadsheet numbers; no Brooklyn label seen; rows 15+ still unchecked near bottom.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 740,
+   "belief_present": 40,
+   "fx": 337.5,
+   "fy": 660.4,
+   "in_tok": 2799,
+   "out_tok": 76
+  },
+  {
+   "observation": "Lower rows and bottom-left labels remain unreadable; top toolbar area checked; rows below 15 unseen.",
+   "decision": "fixate",
+   "x": 512,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 599.3,
+   "fy": 727.0,
+   "in_tok": 2851,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows spreadsheet row 14 numbers; no Brooklyn label visible; rows below unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 745,
+   "belief_present": 40,
+   "fx": 511.5,
+   "fy": 711.2,
+   "in_tok": 2900,
+   "out_tok": 74
+  },
+  {
+   "observation": "Lower rows and bottom labels still unreadable; the bottom-left label column unchecked near row 16.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 770,
+   "belief_present": 40,
+   "fx": 268.0,
+   "fy": 738.4,
+   "in_tok": 2950,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows dark node thumbnails at bottom-left; labels unreadable, rows below 15 unchecked.",
+   "decision": "fixate",
+   "x": 129,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 129.4,
+   "fy": 760.9,
+   "in_tok": 2994,
+   "out_tok": 74
+  },
+  {
+   "observation": "Left label column still unreadable; rows below 15 unchecked near bottom; no yellow Brooklyn seen.",
+   "decision": "fixate",
+   "x": 131,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 131.1,
+   "fy": 624.6,
+   "in_tok": 3044,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower rows still unreadable; row labels near bottom unchecked, gaze moving down-left to rows 16+.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 770,
+   "belief_present": 40,
+   "fx": 132.6,
+   "fy": 694.0,
+   "in_tok": 3092,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-left rows still unreadable; rows below 15 unchecked, no yellow Brooklyn seen.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 790,
+   "belief_present": 35,
+   "fx": 76.3,
+   "fy": 751.5,
+   "in_tok": 3140,
+   "out_tok": 72
+  },
+  {
+   "observation": "Bottom-left rows still unreadable; rows 16+ unchecked, no yellow Brooklyn label seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 59.7,
+   "fy": 787.1,
+   "in_tok": 3188,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom rows still blurred; right and lower regions unchecked; no Brooklyn seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 199.3,
+   "fy": 806.6,
+   "in_tok": 3239,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom-right area near scrollbar unchecked; rows 16+ and right columns still blurred, no Brooklyn seen.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 672.4,
+   "fy": 818.0,
+   "in_tok": 3283,
+   "out_tok": 77
+  },
+  {
+   "observation": "Right region near gaze shows numbers 46815, 1841, 54230; no Brooklyn label visible; rows 16+ unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 25,
+   "fx": 811.6,
+   "fy": 509.1,
+   "in_tok": 3336,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current gaze shows row 14-15 numbers; no yellow Brooklyn label visible; many areas unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 790,
+   "belief_present": 35,
+   "fx": 629.9,
+   "fy": 734.0,
+   "in_tok": 3392,
+   "out_tok": 73
+  },
+  {
+   "observation": "Many regions checked; no yellow Brooklyn label seen; rows 16+ and right area remain unchecked.",
+   "decision": "absent",
+   "x": 309,
+   "y": 799,
+   "belief_present": 15,
+   "fx": 309.4,
+   "fy": 799.6,
+   "in_tok": 3441,
+   "out_tok": 70
+  }
+ ]
+}

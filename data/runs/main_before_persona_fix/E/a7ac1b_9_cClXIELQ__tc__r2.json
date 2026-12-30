@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   271.0,
+   220.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   180.0,
+   425.0
+  ],
+  [
+   250.0,
+   580.0
+  ],
+  [
+   150.0,
+   630.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:41:09+00:00",
+ "seconds": 9.3,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   262.0,
+   234.8
+  ],
+  [
+   205.2,
+   457.2
+  ],
+  [
+   178.5,
+   424.6
+  ],
+  [
+   278.9,
+   587.1
+  ],
+  [
+   134.0,
+   636.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  134,
+  628
+ ],
+ "steps": [
+  {
+   "observation": "Sharp area shows 'Windows start' and 'Code' text; no Language label visible yet.",
+   "decision": "fixate",
+   "x": 271,
+   "y": 220,
+   "belief_present": 60,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1409,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp area shows 'lock in floating' text; no Language label here yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 262.0,
+   "fy": 234.8,
+   "in_tok": 1463,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current sharp area shows 'ngle line' and 'ange by' text; 'Toggle line' likely above, not yet confirmed.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 425,
+   "belief_present": 40,
+   "fx": 205.2,
+   "fy": 457.2,
+   "in_tok": 1498,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current sharp area shows 'Single line' and 'Range by'; no Language label yet, check lower region.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 580,
+   "belief_present": 60,
+   "fx": 178.5,
+   "fy": 424.6,
+   "in_tok": 1552,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current sharp area shows 'on Top' and a line; no Language label here yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 630,
+   "belief_present": 60,
+   "fx": 278.9,
+   "fy": 587.1,
+   "in_tok": 1596,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on bottom item reads 'Language' clearly inside the red circle.",
+   "decision": "found",
+   "x": 134,
+   "y": 628,
+   "belief_present": 95,
+   "fx": 134.0,
+   "fy": 636.0,
+   "in_tok": 1632,
+   "out_tok": 58
+  }
+ ]
+}

@@ -13,75 +13,55 @@
  "max_steps": 70,
  "persona": {
   "pid": "a68870",
-  "patience": 18,
-  "speed": 0.101,
-  "hasty": 0.228,
+  "patience": 17,
+  "speed": 0.102,
+  "hasty": 0.235,
   "hasty_above_median": true
  },
  "intended": [
   [
-   430.0,
-   320.0
-  ],
-  [
-   640.0,
-   450.0
-  ],
-  [
-   400.0,
-   455.0
-  ],
-  [
-   600.0,
-   600.0
-  ],
-  [
-   450.0,
-   150.0
-  ],
-  [
-   640.0,
-   200.0
-  ],
-  [
-   300.0,
-   250.0
-  ],
-  [
-   80.0,
-   60.0
-  ],
-  [
-   150.0,
-   60.0
-  ],
-  [
-   400.0,
-   540.0
+   440.0,
+   330.0
   ],
   [
    700.0,
+   320.0
+  ],
+  [
+   900.0,
+   320.0
+  ],
+  [
+   700.0,
+   470.0
+  ],
+  [
+   470.0,
+   455.0
+  ],
+  [
+   300.0,
+   460.0
+  ],
+  [
+   560.0,
    560.0
   ],
   [
    900.0,
-   400.0
+   455.0
   ],
   [
-   889.0,
-   385.0
+   908.0,
+   300.0
   ],
   [
-   1000.0,
-   180.0
-  ],
-  [
-   1020.0,
+   1040.0,
    320.0
   ]
  ],
- "recorded_at": "2026-12-10T15:39:46+00:00",
- "seconds": 36.2,
+ "recorded_at": "2026-12-30T16:15:40+00:00",
+ "seconds": 21.5,
  "W": 1187,
  "H": 668,
  "fixations": [
@@ -90,247 +70,172 @@
    334.0
   ],
   [
-   392.3,
-   325.0
+   404.7,
+   334.6
   ],
   [
-   591.6,
-   453.4
+   648.4,
+   323.6
   ],
   [
-   384.3,
-   423.7
+   879.4,
+   278.8
   ],
   [
-   569.0,
-   592.9
+   670.9,
+   463.3
   ],
   [
-   371.4,
-   105.9
+   435.5,
+   435.7
   ],
   [
-   625.6,
-   183.9
+   293.0,
+   452.2
   ],
   [
-   233.1,
-   213.9
+   502.0,
+   528.7
   ],
   [
-   70.7,
-   77.5
+   882.7,
+   487.6
   ],
   [
-   137.6,
-   60.5
+   879.2,
+   301.3
   ],
   [
-   408.8,
-   622.2
-  ],
-  [
-   688.1,
-   560.7
-  ],
-  [
-   889.4,
-   385.5
-  ],
-  [
-   889.0,
-   384.9
-  ],
-  [
-   1023.5,
-   189.7
-  ],
-  [
-   1013.7,
-   306.2
+   1042.6,
+   344.3
   ]
  ],
  "decision": "found",
  "answer": [
   1020,
-  319
+  318
  ],
  "steps": [
   {
-   "observation": "Gaze on grey horizontal band; text not readable in center; checking nearby grey bands.",
+   "observation": "Gaze on grey horizontal stripe with blue bands; text unreadable, need to check nearby elements.",
    "decision": "fixate",
-   "x": 430,
-   "y": 320,
+   "x": 440,
+   "y": 330,
    "belief_present": 50,
    "fx": 593.5,
    "fy": 334.0,
    "in_tok": 1973,
-   "out_tok": 64
-  },
-  {
-   "observation": "Current gaze shows a grey message bubble reading 'There's a Windows...', not disconnect; checking other grey bands.",
-   "decision": "fixate",
-   "x": 640,
-   "y": 450,
-   "belief_present": 60,
-   "fx": 392.3,
-   "fy": 325.0,
-   "in_tok": 2026,
    "out_tok": 74
   },
   {
-   "observation": "Current gaze on grey bubble with blurred text; no disconnect readable yet; check lower grey bands.",
+   "observation": "Current gaze shows grey box with 'There's a Windows' text, not disconnect; check other grey areas.",
    "decision": "fixate",
-   "x": 400,
-   "y": 455,
+   "x": 700,
+   "y": 320,
    "belief_present": 40,
-   "fx": 591.6,
-   "fy": 453.4,
-   "in_tok": 2076,
+   "fx": 404.7,
+   "fy": 334.6,
+   "in_tok": 2031,
    "out_tok": 69
   },
   {
-   "observation": "Current gaze on grey bubble 'Hm, guess I'll see...'; no disconnect text. Other grey bands above and below unchecked.",
+   "observation": "Gaze on grey box with red circle; text near it is 'There's a Windows 8' not disconnect; check other grey bands.",
    "decision": "fixate",
-   "x": 600,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 384.3,
-   "fy": 423.7,
-   "in_tok": 2121,
-   "out_tok": 81
-  },
-  {
-   "observation": "Gaze at bottom; no grey band here, only white space. Check remaining grey bands, e.g. upper-left grey area.",
-   "decision": "fixate",
-   "x": 450,
-   "y": 150,
-   "belief_present": 40,
-   "fx": 569.0,
-   "fy": 592.9,
-   "in_tok": 2178,
+   "x": 900,
+   "y": 320,
+   "belief_present": 50,
+   "fx": 648.4,
+   "fy": 323.6,
+   "in_tok": 2076,
    "out_tok": 75
   },
   {
-   "observation": "Current gaze on blue bubble area; no grey band with disconnect here; checking upper grey bands.",
+   "observation": "Current gaze shows white area; grey bands at lower region unexplored; text unreadable in periphery.",
    "decision": "fixate",
-   "x": 640,
-   "y": 200,
-   "belief_present": 40,
-   "fx": 371.4,
-   "fy": 105.9,
-   "in_tok": 2229,
+   "x": 700,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 879.4,
+   "fy": 278.8,
+   "in_tok": 2127,
    "out_tok": 67
   },
   {
-   "observation": "Current gaze on blue bubble; grey bands checked; upper-left grey area unchecked.",
+   "observation": "Current gaze on grey box below blue bar; text unreadable, check other grey areas.",
    "decision": "fixate",
-   "x": 300,
-   "y": 250,
-   "belief_present": 40,
-   "fx": 625.6,
-   "fy": 183.9,
-   "in_tok": 2272,
-   "out_tok": 65
+   "x": 470,
+   "y": 455,
+   "belief_present": 50,
+   "fx": 670.9,
+   "fy": 463.3,
+   "in_tok": 2170,
+   "out_tok": 62
   },
   {
-   "observation": "Current gaze on blue bubble near avatar; upper-left grey area unchecked, no disconnect seen yet.",
+   "observation": "Current gaze on grey box with 'Hm, guess I'll see' text; target not read yet; check other grey areas.",
    "decision": "fixate",
-   "x": 80,
-   "y": 60,
+   "x": 300,
+   "y": 460,
    "belief_present": 40,
-   "fx": 233.1,
-   "fy": 213.9,
-   "in_tok": 2313,
+   "fx": 435.5,
+   "fy": 435.7,
+   "in_tok": 2208,
    "out_tok": 72
   },
   {
-   "observation": "Gaze at top-left near back arrow; upper-left grey area unchecked, no disconnect seen yet.",
+   "observation": "Gaze on empty white area left; grey boxes seen elsewhere, none read as disconnect yet.",
    "decision": "fixate",
-   "x": 150,
-   "y": 60,
-   "belief_present": 40,
-   "fx": 70.7,
-   "fy": 77.5,
-   "in_tok": 2361,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze at top-left; no disconnect visible; upper-left grey area unchecked, lower-right area blank.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 540,
-   "belief_present": 35,
-   "fx": 137.6,
-   "fy": 60.5,
-   "in_tok": 2407,
-   "out_tok": 71
-  },
-  {
-   "observation": "Current gaze on empty bottom area; no disconnect text visible; remaining grey areas unchecked on lower screen.",
-   "decision": "fixate",
-   "x": 700,
+   "x": 560,
    "y": 560,
-   "belief_present": 40,
-   "fx": 408.8,
-   "fy": 622.2,
-   "in_tok": 2454,
-   "out_tok": 73
+   "belief_present": 60,
+   "fx": 293.0,
+   "fy": 452.2,
+   "in_tok": 2256,
+   "out_tok": 68
   },
   {
-   "observation": "Gaze at empty lower-right area; no disconnect text visible nearby, grey region right side unchecked.",
+   "observation": "Current gaze on grey box 'Hm, guess I'll see'; no disconnect text visible; other grey areas unexplored.",
    "decision": "fixate",
    "x": 900,
-   "y": 400,
-   "belief_present": 35,
-   "fx": 688.1,
-   "fy": 560.7,
-   "in_tok": 2503,
-   "out_tok": 69
+   "y": 455,
+   "belief_present": 40,
+   "fx": 502.0,
+   "fy": 528.7,
+   "in_tok": 2300,
+   "out_tok": 76
   },
   {
-   "observation": "Current gaze on empty grey-right area; red circle shows blank grey band, no text readable yet.",
+   "observation": "Gaze on empty white area right of grey box; no disconnect text visible nearby.",
    "decision": "fixate",
-   "x": 889,
-   "y": 385,
-   "belief_present": 35,
-   "fx": 889.4,
-   "fy": 385.5,
-   "in_tok": 2548,
+   "x": 908,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 882.7,
+   "fy": 487.6,
+   "in_tok": 2352,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on white area near right grey box; grey regions left unchecked, nothing readable yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 320,
+   "belief_present": 45,
+   "fx": 879.2,
+   "fy": 301.3,
+   "in_tok": 2389,
    "out_tok": 66
   },
   {
-   "observation": "Right grey area blank; no disconnect text readable; upper-right grey region unchecked.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 180,
-   "belief_present": 30,
-   "fx": 889.0,
-   "fy": 384.9,
-   "in_tok": 2590,
-   "out_tok": 64
-  },
-  {
-   "observation": "Current gaze on grey avatar area; no disconnect text readable; lower-right grey button region unchecked.",
-   "decision": "fixate",
-   "x": 1020,
-   "y": 320,
-   "belief_present": 40,
-   "fx": 1023.5,
-   "fy": 189.7,
-   "in_tok": 2630,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze now on Disconnect button in red circle; label reads Disconnect on grey background.",
+   "observation": "Gaze is on the Disconnect button in the red circle, which reads clearly as the target.",
    "decision": "found",
    "x": 1020,
-   "y": 319,
+   "y": 318,
    "belief_present": 95,
-   "fx": 1013.7,
-   "fy": 306.2,
-   "in_tok": 2676,
-   "out_tok": 63
+   "fx": 1042.6,
+   "fy": 344.3,
+   "in_tok": 2431,
+   "out_tok": 67
   }
  ]
 }

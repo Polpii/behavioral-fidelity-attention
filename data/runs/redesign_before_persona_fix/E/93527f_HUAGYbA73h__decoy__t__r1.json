@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "93527f_HUAGYbA73h__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "916ea3",
+  "patience": 38,
+  "speed": 0.032,
+  "hasty": 0.115,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   380.0
+  ],
+  [
+   316.0,
+   385.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:52+00:00",
+ "seconds": 5.8,
+ "W": 1186,
+ "H": 665,
+ "fixations": [
+  [
+   593.0,
+   332.5
+  ],
+  [
+   286.8,
+   414.5
+  ],
+  [
+   309.3,
+   381.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  316,
+  385
+ ],
+ "steps": [
+  {
+   "observation": "Center view shows only dark background; blurred clusters left and right, text unreadable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 332.5,
+   "in_tok": 1946,
+   "out_tok": 60
+  },
+  {
+   "observation": "Red circle covers buttons; 'Lookup' button visible just above WakeOnLan, near gaze.",
+   "decision": "fixate",
+   "x": 316,
+   "y": 385,
+   "belief_present": 70,
+   "fx": 286.8,
+   "fy": 414.5,
+   "in_tok": 1995,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lookup button is inside the red circle at current gaze, text readable.",
+   "decision": "found",
+   "x": 316,
+   "y": 385,
+   "belief_present": 95,
+   "fx": 309.3,
+   "fy": 381.4,
+   "in_tok": 2040,
+   "out_tok": 54
+  }
+ ]
+}

@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "d485f4",
-  "patience": 33,
-  "speed": -0.061,
-  "hasty": 0.271,
+  "patience": 31,
+  "speed": -0.069,
+  "hasty": 0.28,
   "hasty_above_median": true
  },
  "intended": [
   [
-   400.0,
-   200.0
+   300.0,
+   240.0
   ],
   [
    430.0,
-   225.0
+   215.0
   ]
  ],
- "recorded_at": "2026-12-10T16:27:54+00:00",
- "seconds": 4.4,
+ "recorded_at": "2026-12-30T16:06:15+00:00",
+ "seconds": 4.6,
  "W": 530,
  "H": 667,
  "fixations": [
@@ -38,52 +38,52 @@
    333.5
   ],
   [
-   377.5,
-   196.0
+   288.2,
+   237.9
   ],
   [
-   435.0,
-   223.1
+   442.1,
+   210.5
   ]
  ],
  "decision": "found",
  "answer": [
-  435,
-  223
+  442,
+  224
  ],
  "steps": [
   {
-   "observation": "Central area shows dropdown-like controls; no readable 80 % yet; peripheral text blurred.",
+   "observation": "Central area shows dropdown-like controls; no readable 80 % yet, check nearby right side.",
    "decision": "fixate",
-   "x": 400,
-   "y": 200,
+   "x": 300,
+   "y": 240,
    "belief_present": 50,
    "fx": 265.0,
    "fy": 333.5,
    "in_tok": 1381,
-   "out_tok": 67
+   "out_tok": 65
   },
   {
-   "observation": "Current gaze shows 20% and 40% fields; an orange-highlighted 80% box is visible at right, likely the target.",
+   "observation": "Peripheral view shows color bars, checkboxes, and a dropdown; no readable 80 % yet.",
    "decision": "fixate",
    "x": 430,
-   "y": 225,
-   "belief_present": 85,
-   "fx": 377.5,
-   "fy": 196.0,
-   "in_tok": 1437,
-   "out_tok": 74
+   "y": 215,
+   "belief_present": 60,
+   "fx": 288.2,
+   "fy": 237.9,
+   "in_tok": 1435,
+   "out_tok": 69
   },
   {
-   "observation": "Current gaze is on the orange box at right reading 80%, matching the target.",
+   "observation": "Gaze near the 80% dropdown in the orange box; label appears to read 80%, checking to confirm.",
    "decision": "found",
-   "x": 435,
-   "y": 223,
-   "belief_present": 95,
-   "fx": 435.0,
-   "fy": 223.1,
-   "in_tok": 1487,
-   "out_tok": 56
+   "x": 442,
+   "y": 224,
+   "belief_present": 92,
+   "fx": 442.1,
+   "fy": 210.5,
+   "in_tok": 1480,
+   "out_tok": 67
   }
  ]
 }

@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "3b43f3",
-  "patience": 50,
-  "speed": 0.159,
-  "hasty": 0.322,
+  "patience": 56,
+  "speed": 0.155,
+  "hasty": 0.321,
   "hasty_above_median": true
  },
  "intended": [
@@ -29,19 +29,51 @@
   ],
   [
    200.0,
-   420.0
+   300.0
   ],
   [
-   900.0,
-   150.0
+   200.0,
+   560.0
   ],
   [
-   1200.0,
-   600.0
+   120.0,
+   680.0
+  ],
+  [
+   260.0,
+   684.0
+  ],
+  [
+   400.0,
+   660.0
+  ],
+  [
+   600.0,
+   640.0
+  ],
+  [
+   800.0,
+   640.0
+  ],
+  [
+   1000.0,
+   640.0
+  ],
+  [
+   1080.0,
+   640.0
+  ],
+  [
+   1220.0,
+   640.0
+  ],
+  [
+   1320.0,
+   625.0
   ]
  ],
- "recorded_at": "2026-12-10T15:01:56+00:00",
- "seconds": 21.1,
+ "recorded_at": "2026-12-30T15:51:10+00:00",
+ "seconds": 38.2,
  "W": 1440,
  "H": 900,
  "fixations": [
@@ -58,26 +90,58 @@
    349.3
   ],
   [
-   219.3,
-   378.1
+   218.9,
+   259.0
   ],
   [
-   809.0,
-   175.4
+   161.8,
+   570.7
   ],
   [
-   1254.9,
-   623.0
+   131.1,
+   684.7
+  ],
+  [
+   257.7,
+   675.4
+  ],
+  [
+   410.0,
+   648.5
+  ],
+  [
+   585.5,
+   627.7
+  ],
+  [
+   826.4,
+   622.3
+  ],
+  [
+   999.4,
+   636.7
+  ],
+  [
+   1085.3,
+   646.1
+  ],
+  [
+   1212.7,
+   649.4
+  ],
+  [
+   1309.5,
+   598.4
   ]
  ],
  "decision": "found",
  "answer": [
-  1318,
-  636
+  1319,
+  630
  ],
  "steps": [
   {
-   "observation": "Blurred blue and red field; gaze on a blue blob, no clear icon visible yet.",
+   "observation": "Blurry blue and red mosaic; center shows a blue blob, no clear icon or label.",
    "decision": "fixate",
    "x": 1100,
    "y": 300,
@@ -88,59 +152,147 @@
    "out_tok": 65
   },
   {
-   "observation": "Current view shows a person in dark clothing with red blur; no headphone icon visible here.",
+   "observation": "Periphery shows a person in dark clothing with red blur; no headphone icon visible.",
    "decision": "fixate",
    "x": 300,
    "y": 300,
-   "belief_present": 45,
+   "belief_present": 40,
    "fx": 1102.6,
    "fy": 296.0,
    "in_tok": 2729,
-   "out_tok": 67
+   "out_tok": 62
   },
   {
-   "observation": "Gaze on Learn More button and banner text; no headphone icon here, periphery shows large blue banner.",
+   "observation": "Center shows Learn More button and event text; no headphone icon visible nearby.",
    "decision": "fixate",
    "x": 200,
-   "y": 420,
+   "y": 300,
    "belief_present": 40,
    "fx": 436.1,
    "fy": 349.3,
    "in_tok": 2767,
-   "out_tok": 68
+   "out_tok": 59
   },
   {
-   "observation": "Gaze on Sign Up button area; banner text visible, no headphone icon nearby.",
+   "observation": "Current view shows Dell Technologies event text; no headphone icon nearby, left area unexplored.",
    "decision": "fixate",
-   "x": 900,
-   "y": 150,
+   "x": 200,
+   "y": 560,
    "belief_present": 40,
-   "fx": 219.3,
-   "fy": 378.1,
-   "in_tok": 2811,
-   "out_tok": 63
-  },
-  {
-   "observation": "Current gaze on blue banner area; no headphone icon visible; text unreadable in periphery.",
-   "decision": "fixate",
-   "x": 1200,
-   "y": 600,
-   "belief_present": 30,
-   "fx": 809.0,
-   "fy": 175.4,
-   "in_tok": 2850,
+   "fx": 218.9,
+   "fy": 259.0,
+   "in_tok": 2802,
    "out_tok": 66
   },
   {
-   "observation": "Headphone icon with Electronics label visible near gaze, right of crosshair; looks like target.",
-   "decision": "found",
-   "x": 1318,
-   "y": 636,
-   "belief_present": 90,
-   "fx": 1254.9,
-   "fy": 623.0,
-   "in_tok": 2892,
+   "observation": "Small dark icon with label near bottom-left, possibly a laptop icon; not headphones yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 680,
+   "belief_present": 40,
+   "fx": 161.8,
+   "fy": 570.7,
+   "in_tok": 2844,
+   "out_tok": 66
+  },
+  {
+   "observation": "Laptops category visible at bottom-left; no headphone icon seen yet, rest of row unexplored.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 684,
+   "belief_present": 60,
+   "fx": 131.1,
+   "fy": 684.7,
+   "in_tok": 2886,
+   "out_tok": 68
+  },
+  {
+   "observation": "Category row shows Laptops and a partly hidden label; the next category to the right is unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 257.7,
+   "fy": 675.4,
+   "in_tok": 2930,
    "out_tok": 64
+  },
+  {
+   "observation": "Category row shows Laptops and Desktops; Electronics icon not seen yet, check right of Desktops.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 410.0,
+   "fy": 648.5,
+   "in_tok": 2970,
+   "out_tok": 69
+  },
+  {
+   "observation": "Category row shows Laptops, Desktops, Workstations; Electronics may lie further right, unexplored.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 640,
+   "belief_present": 55,
+   "fx": 585.5,
+   "fy": 627.7,
+   "in_tok": 3015,
+   "out_tok": 69
+  },
+  {
+   "observation": "Category row shows Laptops, Desktops, Workstations, Monitors; Electronics may lie further right.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 826.4,
+   "fy": 622.3,
+   "in_tok": 3060,
+   "out_tok": 70
+  },
+  {
+   "observation": "Category row shows Monitors and Servers; Electronics may be past Servers, right edge unexplored.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 999.4,
+   "fy": 636.7,
+   "in_tok": 3105,
+   "out_tok": 68
+  },
+  {
+   "observation": "Servers & Storage is in the category row; Electronics likely lies further right, unexplored.",
+   "decision": "fixate",
+   "x": 1220,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 1085.3,
+   "fy": 646.1,
+   "in_tok": 3149,
+   "out_tok": 69
+  },
+  {
+   "observation": "Category row continues right; partly visible last icon at right edge, label unclear.",
+   "decision": "fixate",
+   "x": 1320,
+   "y": 625,
+   "belief_present": 60,
+   "fx": 1212.7,
+   "fy": 649.4,
+   "in_tok": 3189,
+   "out_tok": 59
+  },
+  {
+   "observation": "Headphone icon with Electronics label sits under the red circle at right edge.",
+   "decision": "found",
+   "x": 1319,
+   "y": 630,
+   "belief_present": 95,
+   "fx": 1309.5,
+   "fy": 598.4,
+   "in_tok": 3224,
+   "out_tok": 57
   }
  ]
 }

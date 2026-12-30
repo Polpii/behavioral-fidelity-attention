@@ -13,31 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "fdbc2d",
-  "patience": 26,
+  "patience": 34,
   "speed": 0.389,
-  "hasty": 0.103,
+  "hasty": 0.088,
   "hasty_above_median": false
  },
  "intended": [
   [
    206.0,
-   200.0
+   220.0
   ],
   [
-   199.0,
-   110.0
+   200.0,
+   140.0
   ],
   [
    150.0,
-   92.0
-  ],
-  [
-   130.0,
-   92.0
+   95.0
   ]
  ],
- "recorded_at": "2026-12-10T15:43:11+00:00",
- "seconds": 8.1,
+ "recorded_at": "2026-12-30T16:17:41+00:00",
+ "seconds": 5.6,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -46,81 +42,66 @@
    366.0
   ],
   [
-   199.5,
-   179.5
+   200.3,
+   202.0
   ],
   [
-   185.6,
-   118.9
+   188.0,
+   147.9
   ],
   [
-   153.4,
-   89.8
-  ],
-  [
-   135.3,
-   91.9
+   154.9,
+   91.8
   ]
  ],
  "decision": "found",
  "answer": [
-  120,
+  132,
   92
  ],
  "steps": [
   {
-   "observation": "Central dial with digits 2, 5, 8 visible; no 'Enter Pin Code' text readable yet.",
+   "observation": "Central keypad with digits 2, 5, 8 visible; no clear 'Enter Pin Code' text yet",
    "decision": "fixate",
    "x": 206,
-   "y": 200,
-   "belief_present": 50,
+   "y": 220,
+   "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1336,
-   "out_tok": 71
+   "out_tok": 76
   },
   {
-   "observation": "Blurred text near top reads 'your initial pin code' and 'FotoX'; header area above may hold target label.",
+   "observation": "Gaze at password field area; text above field is blurred, cannot read label yet.",
    "decision": "fixate",
-   "x": 199,
-   "y": 110,
-   "belief_present": 45,
-   "fx": 199.5,
-   "fy": 179.5,
+   "x": 200,
+   "y": 140,
+   "belief_present": 50,
+   "fx": 200.3,
+   "fy": 202.0,
    "in_tok": 1396,
-   "out_tok": 70
+   "out_tok": 59
   },
   {
-   "observation": "Current gaze shows partial header text 'Pin Code' near top-left; label appears to be there.",
+   "observation": "Current gaze shows 'Code' header and 'Enter your initial pin code' text; target label not yet confirmed.",
    "decision": "fixate",
    "x": 150,
-   "y": 92,
-   "belief_present": 75,
-   "fx": 185.6,
-   "fy": 118.9,
-   "in_tok": 1442,
-   "out_tok": 65
+   "y": 95,
+   "belief_present": 60,
+   "fx": 188.0,
+   "fy": 147.9,
+   "in_tok": 1431,
+   "out_tok": 72
   },
   {
-   "observation": "Header text 'Pin Code' visible near top-left, partially readable; likely the target label.",
-   "decision": "fixate",
-   "x": 130,
-   "y": 92,
-   "belief_present": 80,
-   "fx": 153.4,
-   "fy": 89.8,
-   "in_tok": 1483,
-   "out_tok": 63
-  },
-  {
-   "observation": "Header text 'ter Pin Code' readable at top-left, matching target label; confirming exact element.",
+   "observation": "Current gaze shows 'Pin Code' header text at top, matching target label closely.",
    "decision": "found",
-   "x": 120,
+   "x": 132,
    "y": 92,
-   "belief_present": 92,
-   "fx": 135.3,
-   "fy": 91.9,
-   "in_tok": 1522,
+   "belief_present": 90,
+   "fx": 154.9,
+   "fy": 91.8,
+   "in_tok": 1479,
    "out_tok": 64
   }
  ]

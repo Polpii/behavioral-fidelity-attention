@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "05c574",
-  "patience": 18,
-  "speed": -0.174,
-  "hasty": 0.063,
+  "patience": 19,
+  "speed": -0.181,
+  "hasty": 0.056,
   "hasty_above_median": false
  },
  "intended": [
@@ -24,20 +24,24 @@
    200.0
   ],
   [
-   205.0,
+   200.0,
    440.0
   ],
   [
    200.0,
-   90.0
+   110.0
   ],
   [
-   228.0,
-   40.0
+   230.0,
+   45.0
+  ],
+  [
+   200.0,
+   45.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:12+00:00",
- "seconds": 9.0,
+ "recorded_at": "2026-12-30T15:56:40+00:00",
+ "seconds": 8.7,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -50,22 +54,26 @@
    210.1
   ],
   [
-   190.4,
+   185.4,
    461.7
   ],
   [
-   228.4,
-   105.2
+   226.9,
+   124.4
   ],
   [
-   222.5,
-   30.6
+   223.3,
+   33.5
+  ],
+  [
+   201.5,
+   42.6
   ]
  ],
  "decision": "found",
  "answer": [
-  208,
-  46
+  201,
+  42
  ],
  "steps": [
   {
@@ -80,48 +88,59 @@
    "out_tok": 62
   },
   {
-   "observation": "Center shows body text about process and experience; no Disclaimer heading visible yet.",
+   "observation": "Text paragraphs visible; no Disclaimer of Privacy heading seen yet near gaze.",
    "decision": "fixate",
-   "x": 205,
+   "x": 200,
    "y": 440,
-   "belief_present": 40,
+   "belief_present": 45,
    "fx": 205.3,
    "fy": 210.1,
    "in_tok": 1392,
-   "out_tok": 65
+   "out_tok": 72
   },
   {
-   "observation": "Current fixation shows body text about anonymous data; no disclaimer heading seen yet.",
+   "observation": "Blurred paragraphs; current gaze shows privacy-related text but no clear heading yet.",
    "decision": "fixate",
    "x": 200,
-   "y": 90,
-   "belief_present": 40,
-   "fx": 190.4,
+   "y": 110,
+   "belief_present": 45,
+   "fx": 185.4,
    "fy": 461.7,
-   "in_tok": 1428,
-   "out_tok": 63
+   "in_tok": 1435,
+   "out_tok": 70
   },
   {
-   "observation": "Current view shows body text under a grey header; header top area blurred, no clear target yet.",
+   "observation": "Gray heading near top edge partially visible, possibly privacy-related; needs closer look.",
    "decision": "fixate",
-   "x": 228,
-   "y": 40,
-   "belief_present": 40,
-   "fx": 228.4,
-   "fy": 105.2,
-   "in_tok": 1467,
-   "out_tok": 61
+   "x": 230,
+   "y": 45,
+   "belief_present": 55,
+   "fx": 226.9,
+   "fy": 124.4,
+   "in_tok": 1476,
+   "out_tok": 197
   },
   {
-   "observation": "Header text in sharp circle reads 'sclaimer of Privacy', matching target heading",
+   "observation": "Gaze at top header; heading text 'laimer of Privacy' partly visible, likely the target at top.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 45,
+   "belief_present": 80,
+   "fx": 223.3,
+   "fy": 33.5,
+   "in_tok": 1515,
+   "out_tok": 68
+  },
+  {
+   "observation": "Header text 'Disclaimer of Privacy' at top matches target, centered near gaze.",
    "decision": "found",
-   "x": 208,
-   "y": 46,
+   "x": 201,
+   "y": 42,
    "belief_present": 92,
-   "fx": 222.5,
-   "fy": 30.6,
-   "in_tok": 1504,
-   "out_tok": 266
+   "fx": 201.5,
+   "fy": 42.6,
+   "in_tok": 1559,
+   "out_tok": 62
   }
  ]
 }

@@ -13,39 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "d485f4",
-  "patience": 33,
-  "speed": -0.061,
-  "hasty": 0.271,
+  "patience": 31,
+  "speed": -0.069,
+  "hasty": 0.28,
   "hasty_above_median": true
  },
  "intended": [
   [
-   100.0,
-   150.0
+   80.0,
+   120.0
+  ],
+  [
+   200.0,
+   130.0
   ],
   [
    120.0,
-   420.0
-  ],
-  [
-   200.0,
    260.0
-  ],
-  [
-   200.0,
-   200.0
-  ],
-  [
-   200.0,
-   300.0
-  ],
-  [
-   60.0,
-   250.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:16+00:00",
- "seconds": 9.2,
+ "recorded_at": "2026-12-30T15:56:46+00:00",
+ "seconds": 5.8,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -54,112 +42,67 @@
    366.0
   ],
   [
-   90.9,
-   123.7
+   69.6,
+   89.8
   ],
   [
-   146.0,
-   466.9
+   211.9,
+   151.5
   ],
   [
-   184.3,
-   258.0
-  ],
-  [
-   196.0,
-   209.1
-  ],
-  [
-   175.9,
-   296.8
-  ],
-  [
-   86.9,
-   260.3
+   109.5,
+   258.6
   ]
  ],
  "decision": "found",
  "answer": [
-  46,
-  232
+  47,
+  225
  ],
  "steps": [
   {
-   "observation": "Center area is blank white; periphery shows dark textured bands top and bottom, orange blob right.",
+   "observation": "Center is blank white; peripheral clutter at top, bottom, and right orange blob; no text visible yet.",
    "decision": "fixate",
-   "x": 100,
-   "y": 150,
+   "x": 80,
+   "y": 120,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1339,
-   "out_tok": 65
+   "out_tok": 69
   },
   {
-   "observation": "Current view shows Custom Location and LOCATION header; target Age not seen yet",
+   "observation": "Current gaze shows Login with Facebook and LOCATION text; target 'Age' not seen yet, check Custom Location area",
+   "decision": "fixate",
+   "x": 200,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 69.6,
+   "fy": 89.8,
+   "in_tok": 1397,
+   "out_tok": 75
+  },
+  {
+   "observation": "Custom Location row visible sharply; no Age label here, check lower screen area",
    "decision": "fixate",
    "x": 120,
-   "y": 420,
-   "belief_present": 40,
-   "fx": 90.9,
-   "fy": 123.7,
-   "in_tok": 1393,
-   "out_tok": 65
-  },
-  {
-   "observation": "Current view shows empty white center; no Age label visible in periphery.",
-   "decision": "fixate",
-   "x": 200,
    "y": 260,
    "belief_present": 40,
-   "fx": 146.0,
-   "fy": 466.9,
-   "in_tok": 1429,
-   "out_tok": 55
-  },
-  {
-   "observation": "Current view shows faded BASIC header and blurred field near center; no Age label readable yet.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 200,
-   "belief_present": 45,
-   "fx": 184.3,
-   "fy": 258.0,
-   "in_tok": 1460,
-   "out_tok": 63
-  },
-  {
-   "observation": "Current view shows faded BASIC header and blurred field; no Age label readable yet.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 300,
-   "belief_present": 60,
-   "fx": 196.0,
-   "fy": 209.1,
-   "in_tok": 1499,
-   "out_tok": 61
-  },
-  {
-   "observation": "Center still blurry; no Age label readable; left side near BASIC header unexplored.",
-   "decision": "fixate",
-   "x": 60,
-   "y": 250,
-   "belief_present": 45,
-   "fx": 175.9,
-   "fy": 296.8,
-   "in_tok": 1536,
-   "out_tok": 61
-  },
-  {
-   "observation": "Age label with May 09 2017 is sharp at gaze point; matches target text.",
-   "decision": "found",
-   "x": 46,
-   "y": 232,
-   "belief_present": 92,
-   "fx": 86.9,
-   "fy": 260.3,
-   "in_tok": 1573,
+   "fx": 211.9,
+   "fy": 151.5,
+   "in_tok": 1448,
    "out_tok": 58
+  },
+  {
+   "observation": "Sharp 'Age' label with 'May 09 2017' beneath it, inside the red circle",
+   "decision": "found",
+   "x": 47,
+   "y": 225,
+   "belief_present": 90,
+   "fx": 109.5,
+   "fy": 258.6,
+   "in_tok": 1482,
+   "out_tok": 179
   }
  ]
 }

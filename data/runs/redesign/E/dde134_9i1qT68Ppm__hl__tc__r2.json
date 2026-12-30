@@ -13,83 +13,87 @@
  "max_steps": 70,
  "persona": {
   "pid": "55d636",
-  "patience": 18,
-  "speed": 0.49,
-  "hasty": 0.113,
+  "patience": 15,
+  "speed": 0.495,
+  "hasty": 0.117,
   "hasty_above_median": false
  },
  "intended": [
   [
+   300.0,
+   260.0
+  ],
+  [
+   270.0,
+   262.0
+  ],
+  [
+   268.0,
+   257.0
+  ],
+  [
    240.0,
+   262.0
+  ],
+  [
+   250.0,
+   262.0
+  ],
+  [
+   250.0,
+   262.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   1000.0,
    260.0
   ],
   [
    1200.0,
-   260.0
-  ],
-  [
-   255.0,
    265.0
   ],
   [
-   250.0,
+   870.0,
+   265.0
+  ],
+  [
+   560.0,
    270.0
   ],
   [
+   1200.0,
+   400.0
+  ],
+  [
    700.0,
-   280.0
+   600.0
   ],
   [
-   900.0,
-   265.0
+   300.0,
+   600.0
   ],
   [
-   1181.0,
-   266.0
+   470.0,
+   600.0
   ],
   [
    1000.0,
-   500.0
-  ],
-  [
-   1032.0,
-   300.0
-  ],
-  [
-   1240.0,
-   560.0
-  ],
-  [
-   400.0,
    600.0
   ],
   [
-   190.0,
-   570.0
-  ],
-  [
-   600.0,
+   1190.0,
    560.0
   ],
   [
-   720.0,
+   1260.0,
    600.0
-  ],
-  [
-   400.0,
-   420.0
-  ],
-  [
-   444.0,
-   300.0
-  ],
-  [
-   700.0,
-   400.0
   ]
  ],
- "recorded_at": "2026-12-10T16:33:05+00:00",
- "seconds": 45.3,
+ "recorded_at": "2026-12-30T16:13:55+00:00",
+ "seconds": 51.1,
  "W": 1440,
  "H": 900,
  "fixations": [
@@ -98,277 +102,292 @@
    450.0
   ],
   [
-   255.7,
-   171.5
+   314.0,
+   181.0
   ],
   [
-   1181.3,
-   215.3
+   268.2,
+   257.7
   ],
   [
-   290.4,
-   151.3
+   268.0,
+   256.9
   ],
   [
-   254.5,
-   283.3
+   241.0,
+   265.0
   ],
   [
-   711.2,
-   287.4
+   250.2,
+   262.2
   ],
   [
-   940.8,
-   266.9
+   250.1,
+   262.0
   ],
   [
-   1159.8,
-   260.0
+   652.3,
+   546.5
   ],
   [
-   1032.2,
-   509.8
+   1050.3,
+   275.3
   ],
   [
-   1030.5,
-   313.9
+   1198.9,
+   274.9
   ],
   [
-   1253.7,
-   579.8
+   883.9,
+   285.2
   ],
   [
-   416.2,
-   561.9
+   566.1,
+   255.5
   ],
   [
-   206.0,
-   553.9
+   1245.8,
+   353.7
   ],
   [
-   512.9,
-   530.5
+   567.6,
+   555.1
   ],
   [
-   729.8,
-   617.5
+   312.2,
+   621.8
   ],
   [
-   444.4,
-   435.9
+   488.4,
+   606.6
   ],
   [
-   443.9,
-   313.3
+   999.5,
+   650.2
   ],
   [
-   695.4,
-   426.3
+   1186.4,
+   580.5
+  ],
+  [
+   1252.2,
+   606.6
   ]
  ],
  "decision": "absent",
  "answer": [
-  695,
-  426
+  1252,
+  606
  ],
  "steps": [
   {
-   "observation": "Center shows white space and a brown photo; no readable blue label yet.",
+   "observation": "Gaze at center; peripheral blobs of color, no readable text yet.",
    "decision": "fixate",
-   "x": 240,
+   "x": 300,
    "y": 260,
-   "belief_present": 40,
+   "belief_present": 50,
    "fx": 720.0,
    "fy": 450.0,
    "in_tok": 2649,
-   "out_tok": 56
+   "out_tok": 58
   },
   {
-   "observation": "Gaze on header area; peripheral blobs show orange, teal, tan bands; no clear blue label here.",
+   "observation": "Top-left tile shows blurred text resembling 'Coronavirus 2021' on blue-ish card; need closer look.",
    "decision": "fixate",
-   "x": 1200,
-   "y": 260,
+   "x": 270,
+   "y": 262,
    "belief_present": 60,
-   "fx": 255.7,
-   "fy": 171.5,
-   "in_tok": 2694,
-   "out_tok": 70
-  },
-  {
-   "observation": "Current gaze on Women's Wellness card; no blue label here. Coronavirus card at left is partly visible.",
-   "decision": "fixate",
-   "x": 255,
-   "y": 265,
-   "belief_present": 60,
-   "fx": 1181.3,
-   "fy": 215.3,
-   "in_tok": 2740,
-   "out_tok": 70
-  },
-  {
-   "observation": "Coronavirus card at left is partly visible but its label is blurred; need closer look.",
-   "decision": "fixate",
-   "x": 250,
-   "y": 270,
-   "belief_present": 55,
-   "fx": 290.4,
-   "fy": 151.3,
-   "in_tok": 2786,
-   "out_tok": 61
-  },
-  {
-   "observation": "Coronavirus 2021 card label is now sharp under gaze but reads on a grey-green card, not blue.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 280,
-   "belief_present": 25,
-   "fx": 254.5,
-   "fy": 283.3,
-   "in_tok": 2823,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze on teal card center; label partly hidden, text unreadable here, not clearly the target yet.",
-   "decision": "fixate",
-   "x": 900,
-   "y": 265,
-   "belief_present": 35,
-   "fx": 711.2,
-   "fy": 287.4,
-   "in_tok": 2869,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze on teal Parenthood card; label partly unreadable; Coronavirus card already checked, not blue.",
-   "decision": "fixate",
-   "x": 1181,
-   "y": 266,
-   "belief_present": 35,
-   "fx": 940.8,
-   "fy": 266.9,
-   "in_tok": 2912,
-   "out_tok": 72
-  },
-  {
-   "observation": "Women's Wellness card is sharp under gaze; no blue background target seen so far.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 500,
-   "belief_present": 35,
-   "fx": 1159.8,
-   "fy": 260.0,
-   "in_tok": 2960,
-   "out_tok": 62
-  },
-  {
-   "observation": "Current gaze on a photo card in lower row; no blue label visible here, rest is blurred.",
-   "decision": "fixate",
-   "x": 1032,
-   "y": 300,
-   "belief_present": 40,
-   "fx": 1032.2,
-   "fy": 509.8,
-   "in_tok": 2998,
-   "out_tok": 65
-  },
-  {
-   "observation": "Current gaze on lower photo card; teal Parenthood card and Women's Wellness checked; blue-background target not found yet.",
-   "decision": "fixate",
-   "x": 1240,
-   "y": 560,
-   "belief_present": 55,
-   "fx": 1030.5,
-   "fy": 313.9,
-   "in_tok": 3039,
-   "out_tok": 76
-  },
-  {
-   "observation": "Gaze on bottom-right illustrated card; no blue label visible; remaining unchecked areas include lower-left photos.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 600,
-   "belief_present": 45,
-   "fx": 1253.7,
-   "fy": 579.8,
-   "in_tok": 3091,
+   "fx": 314.0,
+   "fy": 181.0,
+   "in_tok": 2696,
    "out_tok": 74
   },
   {
-   "observation": "Lower-left photo card unchecked; the blue-background target may be there, so fixate it.",
+   "observation": "Gaze on top-left tile showing 'RONAVIRUS 2021' partly visible; need to confirm label and blue background.",
    "decision": "fixate",
-   "x": 190,
-   "y": 570,
-   "belief_present": 40,
-   "fx": 416.2,
-   "fy": 561.9,
-   "in_tok": 3141,
-   "out_tok": 63
+   "x": 268,
+   "y": 257,
+   "belief_present": 70,
+   "fx": 268.2,
+   "fy": 257.7,
+   "in_tok": 2746,
+   "out_tok": 76
   },
   {
-   "observation": "Gaze on lower-left photo card with people in red circle; no blue label visible; remaining unchecked areas are the middle photo and bottom-left.",
+   "observation": "Top-left tile shows 'RONAVIRUS 2021' with a grey-green background, partly readable; need to confirm label.",
    "decision": "fixate",
-   "x": 600,
+   "x": 240,
+   "y": 262,
+   "belief_present": 85,
+   "fx": 268.0,
+   "fy": 256.9,
+   "in_tok": 2798,
+   "out_tok": 76
+  },
+  {
+   "observation": "Top-left tile reads CORONAVIRUS 2021 but background looks grey-green, not clearly blue; confirming label",
+   "decision": "fixate",
+   "x": 250,
+   "y": 262,
+   "belief_present": 85,
+   "fx": 241.0,
+   "fy": 265.0,
+   "in_tok": 2850,
+   "out_tok": 75
+  },
+  {
+   "observation": "Tile reads CORONAVIRUS 2021 but background looks grey-green, not clearly blue; checking further.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 262,
+   "belief_present": 70,
+   "fx": 250.2,
+   "fy": 262.2,
+   "in_tok": 2901,
+   "out_tok": 72
+  },
+  {
+   "observation": "Tile reads CORONAVIRUS 2021 but background is grey-green, not clearly blue; checking other tiles.",
+   "decision": "fixate",
+   "x": 700,
    "y": 560,
    "belief_present": 35,
-   "fx": 206.0,
-   "fy": 553.9,
-   "in_tok": 3180,
-   "out_tok": 82
+   "fx": 250.1,
+   "fy": 262.0,
+   "in_tok": 2949,
+   "out_tok": 74
   },
   {
-   "observation": "Gaze on middle photo card; no blue label visible; the card at the top-left was already checked.",
+   "observation": "Coronavirus tile seen repeatedly but background grey-green, not blue; other tiles still unchecked",
    "decision": "fixate",
-   "x": 720,
+   "x": 1000,
+   "y": 260,
+   "belief_present": 45,
+   "fx": 652.3,
+   "fy": 546.5,
+   "in_tok": 2999,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on far-right tan tile partly reading WOMEN; Coronavirus tile background grey-green, not blue.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 265,
+   "belief_present": 35,
+   "fx": 1050.3,
+   "fy": 275.3,
+   "in_tok": 3045,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current tile reads WOMEN'S WELLNESS on tan background; Coronavirus tile is grey-green, not blue. Checking middle teal tile.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 265,
+   "belief_present": 25,
+   "fx": 1198.9,
+   "fy": 274.9,
+   "in_tok": 3096,
+   "out_tok": 91
+  },
+  {
+   "observation": "Parenthood tile is teal; the middle orange tile is unchecked, Coronavirus tile background is grey-green not blue.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 270,
+   "belief_present": 35,
+   "fx": 883.9,
+   "fy": 285.2,
+   "in_tok": 3158,
+   "out_tok": 81
+  },
+  {
+   "observation": "Nutrition tile checked from afar is orange-yellow; Coronavirus tile was grey-green, not blue. Still unsure.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 566.1,
+   "fy": 255.5,
+   "in_tok": 3210,
+   "out_tok": 79
+  },
+  {
+   "observation": "Coronavirus tile has grey-green background, not blue; other tiles checked, none blue match.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 1245.8,
+   "fy": 353.7,
+   "in_tok": 3265,
+   "out_tok": 65
+  },
+  {
+   "observation": "Coronavirus tile has grey-green background, not blue; remaining areas unchecked, lower images unread.",
+   "decision": "fixate",
+   "x": 300,
    "y": 600,
    "belief_present": 35,
-   "fx": 512.9,
-   "fy": 530.5,
-   "in_tok": 3238,
+   "fx": 567.6,
+   "fy": 555.1,
+   "in_tok": 3306,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower-left tile reads Community, partly visible; remaining lower tiles unchecked.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 312.2,
+   "fy": 621.8,
+   "in_tok": 3351,
    "out_tok": 64
   },
   {
-   "observation": "Lower-middle photo card under gaze shows a brown photo with a caption; no blue-background label seen yet.",
+   "observation": "Lower-right tile area is blurred; the lower-right image cluster remains unchecked, text unreadable from afar.",
    "decision": "fixate",
-   "x": 400,
-   "y": 420,
+   "x": 1000,
+   "y": 600,
    "belief_present": 35,
-   "fx": 729.8,
-   "fy": 617.5,
-   "in_tok": 3278,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze on empty white area; many elements checked, no blue-background Coronavirus 2021 label found except grey-green card",
-   "decision": "fixate",
-   "x": 444,
-   "y": 300,
-   "belief_present": 25,
-   "fx": 444.4,
-   "fy": 435.9,
-   "in_tok": 3324,
-   "out_tok": 73
-  },
-  {
-   "observation": "Gaze on orange-bordered Coronavirus card area; the label is sharp but background is grey-green, not blue; second card checked too.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 400,
-   "belief_present": 35,
-   "fx": 443.9,
-   "fy": 313.3,
-   "in_tok": 3373,
+   "fx": 488.4,
+   "fy": 606.6,
+   "in_tok": 3391,
    "out_tok": 78
   },
   {
-   "observation": "Coronavirus 2021 card checked closely; background grey-green, not blue; other cards checked.",
+   "observation": "Lower-right tile text reads 'ore: The Whimsical' still unclear; far-right lower tile unchecked.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 999.5,
+   "fy": 650.2,
+   "in_tok": 3439,
+   "out_tok": 74
+  },
+  {
+   "observation": "Far-right lower tile and bottom-right image remain unchecked; no blue-background Coronavirus element confirmed yet.",
+   "decision": "fixate",
+   "x": 1260,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1186.4,
+   "fy": 580.5,
+   "in_tok": 3489,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze on bottom-right illustration tile; its text 'Outbreak' is unreadable, remaining area unchecked.",
    "decision": "absent",
-   "x": 695,
-   "y": 426,
-   "belief_present": 12,
-   "fx": 695.4,
-   "fy": 426.3,
-   "in_tok": 3427,
-   "out_tok": 65
+   "x": 1252,
+   "y": 606,
+   "belief_present": 8,
+   "fx": 1252.2,
+   "fy": 606.6,
+   "in_tok": 3541,
+   "out_tok": 81
   }
  ]
 }

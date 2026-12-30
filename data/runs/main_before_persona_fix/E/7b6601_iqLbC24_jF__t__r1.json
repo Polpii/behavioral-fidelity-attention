@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "7b6601_iqLbC24_jF",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de66b5",
+  "patience": 15,
+  "speed": -0.15,
+  "hasty": 0.153,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   719.0,
+   450.0
+  ],
+  [
+   720.0,
+   448.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1100.0,
+   640.0
+  ],
+  [
+   1000.0,
+   760.0
+  ],
+  [
+   1040.0,
+   650.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:18:24+00:00",
+ "seconds": 19.3,
+ "W": 1439,
+ "H": 900,
+ "fixations": [
+  [
+   719.5,
+   450.0
+  ],
+  [
+   718.9,
+   450.1
+  ],
+  [
+   719.9,
+   448.2
+  ],
+  [
+   999.0,
+   340.4
+  ],
+  [
+   1067.1,
+   669.9
+  ],
+  [
+   979.3,
+   766.2
+  ],
+  [
+   1022.0,
+   647.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1100,
+  647
+ ],
+ "steps": [
+  {
+   "observation": "Sharp circle shows dark text-like label on grey button; hard to read clearly yet.",
+   "decision": "fixate",
+   "x": 719,
+   "y": 450,
+   "belief_present": 30,
+   "fx": 719.5,
+   "fy": 450.0,
+   "in_tok": 2647,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows dark blotchy glyphs on grey button, still unreadable; checking nearby.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 448,
+   "belief_present": 30,
+   "fx": 718.9,
+   "fy": 450.1,
+   "in_tok": 2699,
+   "out_tok": 68
+  },
+  {
+   "observation": "Still unreadable glyphs on grey button; blurred periphery shows large panels, no clear match.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 719.9,
+   "fy": 448.2,
+   "in_tok": 2743,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on empty grey panel; prior button text unreadable; right panel looks blank, checking elsewhere.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 999.0,
+   "fy": 340.4,
+   "in_tok": 2785,
+   "out_tok": 72
+  },
+  {
+   "observation": "Text block visible at gaze; reads 'This collection' and 'the 60s and 70s' but not the target label.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 760,
+   "belief_present": 40,
+   "fx": 1067.1,
+   "fy": 669.9,
+   "in_tok": 2833,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on white panel; text 'This collection' seen earlier but target label not confirmed; checking nearby text.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 979.3,
+   "fy": 766.2,
+   "in_tok": 2879,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view shows 'This collection' text fragment; target phrase 'the collection' seems to appear here, near 'collection' word.",
+   "decision": "found",
+   "x": 1100,
+   "y": 647,
+   "belief_present": 80,
+   "fx": 1022.0,
+   "fy": 647.5,
+   "in_tok": 2927,
+   "out_tok": 76
+  }
+ ]
+}

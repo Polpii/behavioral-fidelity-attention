@@ -13,31 +13,31 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
   [
-   200.0,
+   300.0,
    200.0
   ],
   [
-   300.0,
-   520.0
+   150.0,
+   400.0
   ],
   [
    1000.0,
-   520.0
+   450.0
   ],
   [
-   1050.0,
-   490.0
+   1070.0,
+   500.0
   ]
  ],
- "recorded_at": "2026-12-10T16:38:15+00:00",
- "seconds": 11.3,
+ "recorded_at": "2026-12-30T16:19:33+00:00",
+ "seconds": 10.8,
  "W": 1230,
  "H": 667,
  "fixations": [
@@ -46,82 +46,82 @@
    333.5
   ],
   [
-   228.3,
-   171.8
+   322.2,
+   177.9
   ],
   [
-   316.6,
-   516.1
+   163.1,
+   396.9
   ],
   [
-   987.2,
-   508.4
+   984.3,
+   435.8
   ],
   [
-   1053.0,
-   493.4
+   1074.9,
+   505.6
   ]
  ],
  "decision": "found",
  "answer": [
-  1066,
-  493
+  1068,
+  497
  ],
  "steps": [
   {
-   "observation": "Central lips image in red circle; blurred periphery shows no readable text yet.",
+   "observation": "Blurred periphery shows a lip-print blob at centre; no readable Undo label seen yet.",
    "decision": "fixate",
-   "x": 200,
+   "x": 300,
    "y": 200,
    "belief_present": 50,
    "fx": 615.0,
    "fy": 333.5,
    "in_tok": 1980,
-   "out_tok": 59
+   "out_tok": 66
   },
   {
-   "observation": "Left region blurred grey; no readable Undo seen yet; checking lower-left grey area.",
+   "observation": "Gaze on grey blurred patch upper left; no readable Undo label nearby, periphery shows grey areas.",
    "decision": "fixate",
-   "x": 300,
-   "y": 520,
-   "belief_present": 40,
-   "fx": 228.3,
-   "fy": 171.8,
-   "in_tok": 2028,
-   "out_tok": 69
+   "x": 150,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 322.2,
+   "fy": 177.9,
+   "in_tok": 2035,
+   "out_tok": 71
   },
   {
-   "observation": "Gaze on lower-left trees; periphery shows no readable Undo label yet.",
+   "observation": "Current gaze on grey patch left; no readable Undo label; other grey areas unchecked.",
    "decision": "fixate",
    "x": 1000,
-   "y": 520,
-   "belief_present": 40,
-   "fx": 316.6,
-   "fy": 516.1,
-   "in_tok": 2068,
-   "out_tok": 62
-  },
-  {
-   "observation": "Right-side tool panel with orange highlight nearby; small text unreadable in periphery.",
-   "decision": "fixate",
-   "x": 1050,
-   "y": 490,
+   "y": 450,
    "belief_present": 45,
-   "fx": 987.2,
-   "fy": 508.4,
-   "in_tok": 2105,
-   "out_tok": 64
+   "fx": 163.1,
+   "fy": 396.9,
+   "in_tok": 2082,
+   "out_tok": 70
   },
   {
-   "observation": "Orange-highlighted Undo icon sits in the tool panel under my gaze, label readable nearby.",
+   "observation": "Current gaze shows a colour wheel menu; no Undo label readable nearby; orange blob to lower right unchecked.",
+   "decision": "fixate",
+   "x": 1070,
+   "y": 500,
+   "belief_present": 55,
+   "fx": 984.3,
+   "fy": 435.8,
+   "in_tok": 2122,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze lands on the orange-boxed Undo icon region; label appears to read Undo.",
    "decision": "found",
-   "x": 1066,
-   "y": 493,
-   "belief_present": 95,
-   "fx": 1053.0,
-   "fy": 493.4,
-   "in_tok": 2145,
-   "out_tok": 67
+   "x": 1068,
+   "y": 497,
+   "belief_present": 92,
+   "fx": 1074.9,
+   "fy": 505.6,
+   "in_tok": 2173,
+   "out_tok": 64
   }
  ]
 }

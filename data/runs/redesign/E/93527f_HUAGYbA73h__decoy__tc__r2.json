@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "953b55",
-  "patience": 34,
-  "speed": 0.03,
-  "hasty": 0.53,
+  "patience": 35,
+  "speed": 0.028,
+  "hasty": 0.537,
   "hasty_above_median": true
  },
  "intended": [
@@ -24,12 +24,12 @@
    360.0
   ],
   [
-   334.0,
+   316.0,
    385.0
   ]
  ],
- "recorded_at": "2026-12-10T16:37:27+00:00",
- "seconds": 6.2,
+ "recorded_at": "2026-12-30T16:19:12+00:00",
+ "seconds": 6.0,
  "W": 1186,
  "H": 665,
  "fixations": [
@@ -42,48 +42,48 @@
    348.0
   ],
   [
-   333.0,
-   383.8
+   314.9,
+   383.6
   ]
  ],
  "decision": "found",
  "answer": [
-  333,
-  383
+  316,
+  385
  ],
  "steps": [
   {
-   "observation": "Center is empty dark; blurred blue clusters left and right, orange patch upper right.",
+   "observation": "Center sharp view shows only dark background; blue blobs left and right in periphery.",
    "decision": "fixate",
    "x": 320,
    "y": 360,
-   "belief_present": 35,
+   "belief_present": 50,
    "fx": 593.0,
    "fy": 332.5,
    "in_tok": 1965,
-   "out_tok": 67
+   "out_tok": 60
   },
   {
-   "observation": "Current gaze shows Whois button; Lookup button is just below, need to check it",
+   "observation": "Whois button sharp; Lookup button visible just below, likely target.",
    "decision": "fixate",
-   "x": 334,
+   "x": 316,
    "y": 385,
-   "belief_present": 60,
+   "belief_present": 80,
    "fx": 335.0,
    "fy": 348.0,
-   "in_tok": 2016,
-   "out_tok": 64
+   "in_tok": 2014,
+   "out_tok": 61
   },
   {
-   "observation": "Gaze on Lookup button region; label appears to read Lookup in sharp view.",
+   "observation": "Lookup button is sharp under gaze at center of red circle, matches target label.",
    "decision": "found",
-   "x": 333,
-   "y": 383,
-   "belief_present": 92,
-   "fx": 333.0,
-   "fy": 383.8,
-   "in_tok": 2051,
-   "out_tok": 59
+   "x": 316,
+   "y": 385,
+   "belief_present": 95,
+   "fx": 314.9,
+   "fy": 383.6,
+   "in_tok": 2046,
+   "out_tok": 57
   }
  ]
 }

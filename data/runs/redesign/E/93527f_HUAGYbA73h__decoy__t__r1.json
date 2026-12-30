@@ -15,21 +15,17 @@
   "pid": "916ea3",
   "patience": 38,
   "speed": 0.032,
-  "hasty": 0.115,
-  "hasty_above_median": false
+  "hasty": 0.121,
+  "hasty_above_median": true
  },
  "intended": [
   [
    300.0,
-   380.0
-  ],
-  [
-   316.0,
-   385.0
+   350.0
   ]
  ],
- "recorded_at": "2026-12-10T16:28:52+00:00",
- "seconds": 5.8,
+ "recorded_at": "2026-12-30T16:07:01+00:00",
+ "seconds": 3.8,
  "W": 1186,
  "H": 665,
  "fixations": [
@@ -38,12 +34,8 @@
    332.5
   ],
   [
-   286.8,
-   414.5
-  ],
-  [
-   309.3,
-   381.4
+   286.9,
+   384.1
   ]
  ],
  "decision": "found",
@@ -53,37 +45,26 @@
  ],
  "steps": [
   {
-   "observation": "Center view shows only dark background; blurred clusters left and right, text unreadable.",
+   "observation": "Blurred peripheral blobs of colour; no readable text near centre; top-left has faint texture.",
    "decision": "fixate",
    "x": 300,
-   "y": 380,
-   "belief_present": 50,
+   "y": 350,
+   "belief_present": 45,
    "fx": 593.0,
    "fy": 332.5,
-   "in_tok": 1946,
-   "out_tok": 60
+   "in_tok": 1959,
+   "out_tok": 71
   },
   {
-   "observation": "Red circle covers buttons; 'Lookup' button visible just above WakeOnLan, near gaze.",
-   "decision": "fixate",
-   "x": 316,
-   "y": 385,
-   "belief_present": 70,
-   "fx": 286.8,
-   "fy": 414.5,
-   "in_tok": 1995,
-   "out_tok": 69
-  },
-  {
-   "observation": "Lookup button is inside the red circle at current gaze, text readable.",
+   "observation": "Gaze on Whois/Lookup button column; Lookup button appears under gaze, text reads Lookup.",
    "decision": "found",
    "x": 316,
    "y": 385,
-   "belief_present": 95,
-   "fx": 309.3,
-   "fy": 381.4,
-   "in_tok": 2040,
-   "out_tok": 54
+   "belief_present": 92,
+   "fx": 286.9,
+   "fy": 384.1,
+   "in_tok": 2014,
+   "out_tok": 68
   }
  ]
 }

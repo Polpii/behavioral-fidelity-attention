@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "a192ba",
-  "patience": 48,
-  "speed": 0.383,
-  "hasty": 0.107,
+  "patience": 49,
+  "speed": 0.386,
+  "hasty": 0.096,
   "hasty_above_median": false
  },
  "intended": [
   [
    206.0,
-   60.0
+   40.0
   ],
   [
-   120.0,
+   150.0,
    50.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:00+00:00",
- "seconds": 3.9,
+ "recorded_at": "2026-12-30T15:56:31+00:00",
+ "seconds": 5.1,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +38,52 @@
    366.0
   ],
   [
-   269.7,
-   101.2
+   273.9,
+   83.9
   ],
   [
-   100.0,
-   59.9
+   133.8,
+   58.0
   ]
  ],
  "decision": "found",
  "answer": [
-  29,
-  52
+  133,
+  58
  ],
  "steps": [
   {
-   "observation": "Blank white center; yellow textured band at top, brown band at bottom; nothing target-like yet.",
+   "observation": "Blank white center; yellow header band at top, brown texture at bottom.",
    "decision": "fixate",
    "x": 206,
-   "y": 60,
+   "y": 40,
    "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1360,
-   "out_tok": 66
+   "out_tok": 57
   },
   {
-   "observation": "Yellow header band at top with partial text 'arches' near gaze; target likely the header bar text",
+   "observation": "Yellow header with blurred text near top; gaze on header right side, text partly visible",
    "decision": "fixate",
-   "x": 120,
+   "x": 150,
    "y": 50,
-   "belief_present": 60,
-   "fx": 269.7,
-   "fy": 101.2,
-   "in_tok": 1415,
-   "out_tok": 69
+   "belief_present": 45,
+   "fx": 273.9,
+   "fy": 83.9,
+   "in_tok": 1406,
+   "out_tok": 65
   },
   {
-   "observation": "Header bar at top shows 'Recent flight searches' with menu icon near gaze; matches target.",
+   "observation": "Current gaze sees header text 'Recent flight searches' clearly in yellow header; matches target. Target appears at top.",
    "decision": "found",
-   "x": 29,
-   "y": 52,
+   "x": 133,
+   "y": 58,
    "belief_present": 92,
-   "fx": 100.0,
-   "fy": 59.9,
-   "in_tok": 1455,
-   "out_tok": 64
+   "fx": 133.8,
+   "fy": 58.0,
+   "in_tok": 1442,
+   "out_tok": 71
   }
  ]
 }

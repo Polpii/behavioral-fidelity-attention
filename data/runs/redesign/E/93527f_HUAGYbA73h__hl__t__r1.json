@@ -15,17 +15,21 @@
   "pid": "916ea3",
   "patience": 38,
   "speed": 0.032,
-  "hasty": 0.115,
-  "hasty_above_median": false
+  "hasty": 0.121,
+  "hasty_above_median": true
  },
  "intended": [
   [
-   300.0,
-   360.0
+   330.0,
+   330.0
+  ],
+  [
+   316.0,
+   385.0
   ]
  ],
- "recorded_at": "2026-12-10T16:28:49+00:00",
- "seconds": 3.9,
+ "recorded_at": "2026-12-30T16:07:01+00:00",
+ "seconds": 5.2,
  "W": 1186,
  "H": 665,
  "fixations": [
@@ -34,37 +38,52 @@
    332.5
   ],
   [
-   286.9,
-   394.2
+   318.3,
+   360.5
+  ],
+  [
+   312.0,
+   382.9
   ]
  ],
  "decision": "found",
  "answer": [
   316,
-  385
+  384
  ],
  "steps": [
   {
-   "observation": "Center view shows empty dark area; blurred blue clusters left and right, no readable text.",
+   "observation": "Blurred blobs of blue clusters left and right; center empty; nothing readable yet.",
    "decision": "fixate",
-   "x": 300,
-   "y": 360,
+   "x": 330,
+   "y": 330,
    "belief_present": 50,
    "fx": 593.0,
    "fy": 332.5,
-   "in_tok": 1946,
-   "out_tok": 62
+   "in_tok": 1959,
+   "out_tok": 63
   },
   {
-   "observation": "Red circle shows Lookup button highlighted in orange at current gaze; text reads Lookup.",
-   "decision": "found",
+   "observation": "Button column visible; Lookup button sits just below current gaze, text unclear.",
+   "decision": "fixate",
    "x": 316,
    "y": 385,
-   "belief_present": 95,
-   "fx": 286.9,
-   "fy": 394.2,
-   "in_tok": 1997,
-   "out_tok": 64
+   "belief_present": 60,
+   "fx": 318.3,
+   "fy": 360.5,
+   "in_tok": 2011,
+   "out_tok": 59
+  },
+  {
+   "observation": "Lookup button is under current gaze, text appears to read Lookup, highlighted orange.",
+   "decision": "found",
+   "x": 316,
+   "y": 384,
+   "belief_present": 92,
+   "fx": 312.0,
+   "fy": 382.9,
+   "in_tok": 2046,
+   "out_tok": 61
   }
  ]
 }

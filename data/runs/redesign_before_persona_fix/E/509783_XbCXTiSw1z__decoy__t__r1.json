@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "509783_XbCXTiSw1z__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3ddd24",
+  "patience": 31,
+  "speed": -0.244,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   254.0,
+   370.0
+  ],
+  [
+   258.0,
+   368.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:50+00:00",
+ "seconds": 4.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   259.6,
+   360.7
+  ],
+  [
+   259.6,
+   367.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  259,
+  367
+ ],
+ "steps": [
+  {
+   "observation": "Birthday-themed image cluster in centre; right card looks like Happy Birthday text.",
+   "decision": "fixate",
+   "x": 254,
+   "y": 370,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1337,
+   "out_tok": 63
+  },
+  {
+   "observation": "Happy Birthday card is centered at gaze; text appears to read Happy Birthday, verifying closely.",
+   "decision": "fixate",
+   "x": 258,
+   "y": 368,
+   "belief_present": 75,
+   "fx": 259.6,
+   "fy": 360.7,
+   "in_tok": 1389,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on Happy Birthday card; text reads Happy Birthday clearly, matching target.",
+   "decision": "found",
+   "x": 259,
+   "y": 367,
+   "belief_present": 95,
+   "fx": 259.6,
+   "fy": 367.5,
+   "in_tok": 1434,
+   "out_tok": 64
+  }
+ ]
+}

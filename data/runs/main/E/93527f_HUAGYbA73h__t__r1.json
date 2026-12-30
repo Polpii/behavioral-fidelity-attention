@@ -15,29 +15,17 @@
   "pid": "916ea3",
   "patience": 38,
   "speed": 0.032,
-  "hasty": 0.115,
-  "hasty_above_median": false
+  "hasty": 0.121,
+  "hasty_above_median": true
  },
  "intended": [
   [
    300.0,
-   120.0
-  ],
-  [
-   318.0,
-   255.0
-  ],
-  [
-   315.0,
-   343.0
-  ],
-  [
-   316.0,
-   385.0
+   360.0
   ]
  ],
- "recorded_at": "2026-12-10T15:23:55+00:00",
- "seconds": 9.3,
+ "recorded_at": "2026-12-30T16:03:42+00:00",
+ "seconds": 4.1,
  "W": 1186,
  "H": 665,
  "fixations": [
@@ -46,20 +34,8 @@
    332.5
   ],
   [
-   283.9,
-   162.0
-  ],
-  [
-   302.0,
-   246.5
-  ],
-  [
-   312.3,
-   335.7
-  ],
-  [
-   316.5,
-   379.8
+   286.9,
+   394.2
   ]
  ],
  "decision": "found",
@@ -69,59 +45,26 @@
  ],
  "steps": [
   {
-   "observation": "Center view shows only dark background and blue blobs; no readable text nearby.",
+   "observation": "Center sharp area empty; blurred blue clusters left and right, top-left grey texture.",
    "decision": "fixate",
    "x": 300,
-   "y": 120,
+   "y": 360,
    "belief_present": 50,
    "fx": 593.0,
    "fy": 332.5,
-   "in_tok": 1946,
-   "out_tok": 58
+   "in_tok": 1959,
+   "out_tok": 63
   },
   {
-   "observation": "Gaze at top-left; blue bar below circle may hold text; blurred blobs elsewhere, no readable label yet.",
-   "decision": "fixate",
-   "x": 318,
-   "y": 255,
-   "belief_present": 45,
-   "fx": 283.9,
-   "fy": 162.0,
-   "in_tok": 1993,
-   "out_tok": 79
-  },
-  {
-   "observation": "Current view shows Information and Password Gen buttons; Lookup not visible yet, check blue bar below.",
-   "decision": "fixate",
-   "x": 315,
-   "y": 343,
-   "belief_present": 55,
-   "fx": 302.0,
-   "fy": 246.5,
-   "in_tok": 2043,
-   "out_tok": 73
-  },
-  {
-   "observation": "Gaze on Whois button; Lookup button visible just below, label readable in periphery.",
-   "decision": "fixate",
-   "x": 316,
-   "y": 385,
-   "belief_present": 80,
-   "fx": 312.3,
-   "fy": 335.7,
-   "in_tok": 2087,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze now on Lookup button; label readable and matches target text.",
+   "observation": "Gaze near Lookup button; text 'Lookup' is visible at this location in sharp view.",
    "decision": "found",
    "x": 316,
    "y": 385,
-   "belief_present": 97,
-   "fx": 316.5,
-   "fy": 379.8,
-   "in_tok": 2125,
-   "out_tok": 58
+   "belief_present": 95,
+   "fx": 286.9,
+   "fy": 394.2,
+   "in_tok": 2011,
+   "out_tok": 68
   }
  ]
 }

@@ -1,0 +1,241 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "953b55",
+  "patience": 34,
+  "speed": 0.03,
+  "hasty": 0.53,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   720.0,
+   300.0
+  ],
+  [
+   620.0,
+   250.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   400.0,
+   318.0
+  ],
+  [
+   560.0,
+   520.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   180.0,
+   560.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   1100.0,
+   420.0
+  ],
+  [
+   1150.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:26:23+00:00",
+ "seconds": 36.6,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   707.1,
+   288.2
+  ],
+  [
+   620.6,
+   237.5
+  ],
+  [
+   304.7,
+   228.6
+  ],
+  [
+   396.7,
+   299.6
+  ],
+  [
+   537.4,
+   555.8
+  ],
+  [
+   329.2,
+   425.5
+  ],
+  [
+   185.2,
+   552.9
+  ],
+  [
+   849.4,
+   431.1
+  ],
+  [
+   1073.3,
+   439.6
+  ],
+  [
+   1161.6,
+   474.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1161,
+  490
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; sharp area shows a person sitting with legs, no readable text yet.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2656,
+   "out_tok": 64
+  },
+  {
+   "observation": "Sharp area shows a seated person and dark background; partial text 'NS' at left periphery, no target yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 707.1,
+   "fy": 288.2,
+   "in_tok": 2709,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp area shows 'shows' text; peripheral text at left unreadable, no Good Omens label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 620.6,
+   "fy": 237.5,
+   "in_tok": 2754,
+   "out_tok": 70
+  },
+  {
+   "observation": "Sharp area shows 'movies and shows' text; small label 'Amazon Original' faint below, need to check it",
+   "decision": "fixate",
+   "x": 400,
+   "y": 318,
+   "belief_present": 55,
+   "fx": 304.7,
+   "fy": 228.6,
+   "in_tok": 2800,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp area shows 'Originals as well' and 'Prime Video' text; no Good Omens label yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 396.7,
+   "fy": 299.6,
+   "in_tok": 2846,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows empty black area left; target label not visible yet; right side is blurred artwork tiles.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 537.4,
+   "fy": 555.8,
+   "in_tok": 2893,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current sharp area shows Free trial button and text; no Good Omens label visible yet.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 329.2,
+   "fy": 425.5,
+   "in_tok": 2935,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp area shows renewal text near button; no Good Omens label, right artwork blurred.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 185.2,
+   "fy": 552.9,
+   "in_tok": 2973,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current sharp area shows a seated couple artwork; no readable Good Omens label yet, right side blurred tiles.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 849.4,
+   "fy": 431.1,
+   "in_tok": 3013,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current sharp area shows American Gods poster with Amazon Original; need to check neighboring tile for Good Omens.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 1073.3,
+   "fy": 439.6,
+   "in_tok": 3062,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows Good Omens poster with Amazon Original label, appears to match target.",
+   "decision": "found",
+   "x": 1161,
+   "y": 490,
+   "belief_present": 92,
+   "fx": 1161.6,
+   "fy": 474.7,
+   "in_tok": 3111,
+   "out_tok": 62
+  }
+ ]
+}

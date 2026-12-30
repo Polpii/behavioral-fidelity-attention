@@ -13,27 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "fdbc2d",
-  "patience": 26,
+  "patience": 34,
   "speed": 0.389,
-  "hasty": 0.103,
+  "hasty": 0.088,
   "hasty_above_median": false
  },
  "intended": [
   [
    206.0,
-   200.0
+   540.0
   ],
   [
-   200.0,
-   530.0
-  ],
-  [
-   200.0,
-   476.0
+   205.0,
+   477.0
   ]
  ],
- "recorded_at": "2026-12-10T15:13:01+00:00",
- "seconds": 6.5,
+ "recorded_at": "2026-12-30T15:56:30+00:00",
+ "seconds": 4.2,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,67 +38,52 @@
    366.0
   ],
   [
-   196.6,
-   216.4
+   196.1,
+   557.2
   ],
   [
-   218.0,
-   548.9
-  ],
-  [
-   192.6,
-   491.7
+   209.6,
+   481.9
   ]
  ],
  "decision": "found",
  "answer": [
-  206,
+  209,
   477
  ],
  "steps": [
   {
-   "observation": "Central text reads 'lose close game' with byline; target 'Share' not visible yet in fixation.",
+   "observation": "Current view shows article title and byline; no Share button visible near center.",
    "decision": "fixate",
    "x": 206,
-   "y": 200,
+   "y": 540,
    "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1338,
+   "out_tok": 54
+  },
+  {
+   "observation": "Blurred Share-like text visible near upper middle at around y=477; needs closer look",
+   "decision": "fixate",
+   "x": 205,
+   "y": 477,
+   "belief_present": 45,
+   "fx": 196.1,
+   "fy": 557.2,
+   "in_tok": 1381,
    "out_tok": 66
   },
   {
-   "observation": "Gaze on logo area; no Share text visible; body text blurred in periphery",
-   "decision": "fixate",
-   "x": 200,
-   "y": 530,
-   "belief_present": 40,
-   "fx": 196.6,
-   "fy": 216.4,
-   "in_tok": 1393,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gaze on body text; 'Share' label visible faintly near y=476 above, not yet clear",
-   "decision": "fixate",
-   "x": 200,
-   "y": 476,
-   "belief_present": 60,
-   "fx": 218.0,
-   "fy": 548.9,
-   "in_tok": 1428,
-   "out_tok": 65
-  },
-  {
-   "observation": "Gaze now on Share button region; label reads Share inside red circle, matching target.",
+   "observation": "Gaze on Share button region; text reads Share clearly inside red circle.",
    "decision": "found",
-   "x": 206,
+   "x": 209,
    "y": 477,
-   "belief_present": 95,
-   "fx": 192.6,
-   "fy": 491.7,
-   "in_tok": 1469,
-   "out_tok": 63
+   "belief_present": 92,
+   "fx": 209.6,
+   "fy": 481.9,
+   "in_tok": 1418,
+   "out_tok": 56
   }
  ]
 }

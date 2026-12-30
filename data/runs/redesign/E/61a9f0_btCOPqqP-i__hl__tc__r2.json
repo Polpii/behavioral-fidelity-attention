@@ -13,91 +13,123 @@
  "max_steps": 70,
  "persona": {
   "pid": "a03819",
-  "patience": 18,
-  "speed": -0.287,
+  "patience": 16,
+  "speed": -0.284,
   "hasty": 0.343,
   "hasty_above_median": true
  },
  "intended": [
   [
    570.0,
-   400.0
+   200.0
   ],
   [
-   640.0,
-   180.0
+   300.0,
+   480.0
   ],
   [
-   400.0,
-   120.0
+   300.0,
+   490.0
   ],
   [
-   620.0,
+   300.0,
    470.0
+  ],
+  [
+   240.0,
+   510.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   202.0,
+   470.0
+  ],
+  [
+   200.0,
+   520.0
+  ],
+  [
+   250.0,
+   560.0
   ],
   [
    300.0,
    520.0
   ],
   [
-   150.0,
-   300.0
-  ],
-  [
-   200.0,
+   340.0,
    515.0
   ],
   [
-   880.0,
-   420.0
-  ],
-  [
-   760.0,
-   300.0
-  ],
-  [
-   400.0,
-   260.0
-  ],
-  [
-   300.0,
-   200.0
-  ],
-  [
-   200.0,
+   344.0,
    470.0
   ],
   [
-   330.0,
-   300.0
+   240.0,
+   440.0
   ],
   [
-   200.0,
-   420.0
+   260.0,
+   470.0
   ],
   [
-   1000.0,
-   600.0
+   250.0,
+   440.0
   ],
   [
-   1000.0,
-   600.0
-  ],
-  [
-   700.0,
+   300.0,
    620.0
   ],
   [
-   60.0,
-   490.0
+   620.0,
+   330.0
   ],
   [
-   40.0,
-   490.0
+   900.0,
+   330.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   120.0,
+   440.0
+  ],
+  [
+   180.0,
+   400.0
+  ],
+  [
+   240.0,
+   385.0
+  ],
+  [
+   300.0,
+   440.0
+  ],
+  [
+   200.0,
+   500.0
+  ],
+  [
+   150.0,
+   470.0
+  ],
+  [
+   120.0,
+   470.0
   ]
  ],
- "recorded_at": "2026-12-10T16:35:35+00:00",
- "seconds": 43.7,
+ "recorded_at": "2026-12-30T16:17:44+00:00",
+ "seconds": 63.6,
  "W": 1141,
  "H": 663,
  "fixations": [
@@ -106,307 +138,427 @@
    331.5
   ],
   [
-   570.8,
-   390.7
+   571.6,
+   182.2
   ],
   [
-   672.1,
-   191.8
+   358.3,
+   501.4
   ],
   [
-   428.9,
-   111.0
+   306.1,
+   488.1
   ],
   [
-   547.1,
-   468.8
+   296.6,
+   469.9
   ],
   [
-   284.1,
-   480.3
+   235.6,
+   499.1
   ],
   [
-   164.3,
-   300.4
+   202.9,
+   470.1
   ],
   [
-   223.0,
-   521.3
+   202.1,
+   470.0
   ],
   [
-   983.0,
-   537.6
+   207.7,
+   528.8
   ],
   [
-   801.8,
-   308.4
+   256.7,
+   561.4
   ],
   [
-   386.8,
-   246.3
+   298.1,
+   518.0
   ],
   [
-   302.9,
-   200.2
+   341.3,
+   515.1
   ],
   [
-   261.9,
-   478.7
+   353.7,
+   471.4
   ],
   [
-   303.9,
-   297.4
+   223.9,
+   438.4
   ],
   [
-   214.6,
-   427.6
+   264.4,
+   472.3
   ],
   [
-   1140.0,
-   538.3
+   256.2,
+   437.3
   ],
   [
-   994.4,
-   588.1
+   293.1,
+   605.4
   ],
   [
-   686.6,
-   618.1
+   600.7,
+   327.2
   ],
   [
-   131.4,
-   600.4
+   933.4,
+   381.7
   ],
   [
-   38.8,
-   494.7
+   697.4,
+   209.8
+  ],
+  [
+   635.7,
+   285.3
+  ],
+  [
+   207.6,
+   416.8
+  ],
+  [
+   178.4,
+   403.4
+  ],
+  [
+   244.0,
+   387.6
+  ],
+  [
+   301.4,
+   439.5
+  ],
+  [
+   216.3,
+   508.6
+  ],
+  [
+   154.4,
+   460.6
+  ],
+  [
+   117.9,
+   469.8
   ]
  ],
  "decision": "found",
  "answer": [
-  40,
-  491
+  42,
+  490
  ],
  "steps": [
   {
-   "observation": "Gaze on a dense list of rows with small text; nearby labels are unreadable, target not yet identified.",
+   "observation": "Central region shows rows of text, one reads 'Wind Bikes', another 'Childrens'; no Opacity seen yet.",
    "decision": "fixate",
    "x": 570,
-   "y": 400,
-   "belief_present": 50,
+   "y": 200,
+   "belief_present": 40,
    "fx": 570.5,
    "fy": 331.5,
    "in_tok": 1922,
-   "out_tok": 68
+   "out_tok": 81
   },
   {
-   "observation": "Dense list of rows with small text; no Opacity label readable yet near gaze.",
+   "observation": "Current view shows table rows with order dates and names; no Opacity label visible yet.",
    "decision": "fixate",
-   "x": 640,
-   "y": 180,
-   "belief_present": 50,
-   "fx": 570.8,
-   "fy": 390.7,
-   "in_tok": 1979,
+   "x": 300,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 571.6,
+   "fy": 182.2,
+   "in_tok": 1987,
    "out_tok": 60
   },
   {
-   "observation": "Gaze on Order Amount row; text here is readable but not Opacity; other areas blurred.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 120,
-   "belief_present": 40,
-   "fx": 672.1,
-   "fy": 191.8,
-   "in_tok": 2015,
-   "out_tok": 65
-  },
-  {
-   "observation": "Gaze on toolbar icons; no Opacity label readable here, other areas blurred.",
-   "decision": "fixate",
-   "x": 620,
-   "y": 470,
-   "belief_present": 45,
-   "fx": 428.9,
-   "fy": 111.0,
-   "in_tok": 2056,
-   "out_tok": 63
-  },
-  {
-   "observation": "Dense list of date rows around gaze; no Opacity label readable here yet.",
+   "observation": "Gray panel with a slider near gaze; label text unreadable in periphery, possibly Opacity.",
    "decision": "fixate",
    "x": 300,
-   "y": 520,
+   "y": 490,
    "belief_present": 45,
-   "fx": 547.1,
-   "fy": 468.8,
-   "in_tok": 2095,
-   "out_tok": 59
+   "fx": 358.3,
+   "fy": 501.4,
+   "in_tok": 2023,
+   "out_tok": 231
   },
   {
-   "observation": "Gaze on left panel edge with blue slider; no Opacity label readable nearby yet.",
-   "decision": "fixate",
-   "x": 150,
-   "y": 300,
-   "belief_present": 40,
-   "fx": 284.1,
-   "fy": 480.3,
-   "in_tok": 2130,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gaze on color picker; no Opacity label visible; slider area at bottom left unexplored.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 515,
-   "belief_present": 45,
-   "fx": 164.3,
-   "fy": 300.4,
-   "in_tok": 2170,
-   "out_tok": 65
-  },
-  {
-   "observation": "Gaze on slider area bottom-left; no Opacity label readable nearby; right side unexplored.",
-   "decision": "fixate",
-   "x": 880,
-   "y": 420,
-   "belief_present": 40,
-   "fx": 223.0,
-   "fy": 521.3,
-   "in_tok": 2211,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze on empty right area; right side mostly blank, no Opacity label seen yet.",
-   "decision": "fixate",
-   "x": 760,
-   "y": 300,
-   "belief_present": 60,
-   "fx": 983.0,
-   "fy": 537.6,
-   "in_tok": 2254,
-   "out_tok": 63
-  },
-  {
-   "observation": "Gaze on empty canvas area; no Opacity label seen; upper-left panel region unexplored.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 260,
-   "belief_present": 45,
-   "fx": 801.8,
-   "fy": 308.4,
-   "in_tok": 2293,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze on order rows near red circle; text unreadable, upper-left panel unexplored, Opacity not seen yet.",
+   "observation": "Gray panel near gaze with slider; label text unreadable, current gaze on it, no clear Opacity yet.",
    "decision": "fixate",
    "x": 300,
-   "y": 200,
-   "belief_present": 40,
-   "fx": 386.8,
-   "fy": 246.3,
-   "in_tok": 2336,
-   "out_tok": 74
-  },
-  {
-   "observation": "Upper-left panel region near color picker still unexplored; Opacity label not yet seen.",
-   "decision": "fixate",
-   "x": 200,
    "y": 470,
    "belief_present": 45,
-   "fx": 302.9,
-   "fy": 200.2,
-   "in_tok": 2386,
-   "out_tok": 63
-  },
-  {
-   "observation": "Gaze on slider area; no Opacity label visible nearby; upper-left and lower-right still unchecked.",
-   "decision": "fixate",
-   "x": 330,
-   "y": 300,
-   "belief_present": 45,
-   "fx": 261.9,
-   "fy": 478.7,
-   "in_tok": 2425,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze on color picker top edge; no Opacity label seen; lower-left panel region unchecked.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 420,
-   "belief_present": 45,
-   "fx": 303.9,
-   "fy": 297.4,
-   "in_tok": 2471,
-   "out_tok": 67
-  },
-  {
-   "observation": "Many areas checked; no Opacity label seen yet; lower-right panel and bottom area unexplored",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 214.6,
-   "fy": 427.6,
-   "in_tok": 2514,
-   "out_tok": 68
-  },
-  {
-   "observation": "Right edge has a red circle; lower-right panel area unexplored, no Opacity label seen yet.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 1140.0,
-   "fy": 538.3,
-   "in_tok": 2558,
-   "out_tok": 68
-  },
-  {
-   "observation": "Many areas checked; no Opacity label seen; bottom-left and lower-right unexplored, gaze at right panel.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 620,
-   "belief_present": 40,
-   "fx": 994.4,
-   "fy": 588.1,
-   "in_tok": 2601,
-   "out_tok": 73
-  },
-  {
-   "observation": "Gaze on order rows near bottom right; no Opacity label readable; bottom-left orange area unchecked.",
-   "decision": "fixate",
-   "x": 60,
-   "y": 490,
-   "belief_present": 30,
-   "fx": 686.6,
-   "fy": 618.1,
-   "in_tok": 2650,
-   "out_tok": 70
-  },
-  {
-   "observation": "Many areas checked; no Opacity label seen; orange area bottom-left unchecked, nearby grey patch.",
-   "decision": "fixate",
-   "x": 40,
-   "y": 490,
-   "belief_present": 35,
-   "fx": 131.4,
-   "fy": 600.4,
-   "in_tok": 2696,
+   "fx": 306.1,
+   "fy": 488.1,
+   "in_tok": 2066,
    "out_tok": 71
   },
   {
-   "observation": "Orange-outlined label reading Opacity visible at bottom-left, near current gaze.",
+   "observation": "Gray panel with slider at lower left; label near gaze still unreadable, no Opacity confirmed.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 510,
+   "belief_present": 45,
+   "fx": 296.6,
+   "fy": 469.9,
+   "in_tok": 2113,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gray panel at lower left with sliders; current gaze is on it, label still unreadable.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 235.6,
+   "fy": 499.1,
+   "in_tok": 2157,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gray panel at lower left has sliders; current gaze area shows no readable Opacity label yet.",
+   "decision": "fixate",
+   "x": 202,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 202.9,
+   "fy": 470.1,
+   "in_tok": 2196,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gray panel at lower left has sliders; labels still unreadable, Opacity not confirmed.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 202.1,
+   "fy": 470.0,
+   "in_tok": 2238,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gray panel at lower left still unreadable; gaze already there, labels not clear.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 207.7,
+   "fy": 528.8,
+   "in_tok": 2280,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gray panel at lower left still unreadable; gaze is on it, labels not clear yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 256.7,
+   "fy": 561.4,
+   "in_tok": 2317,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gray panel at lower left still unreadable; gaze already there, labels unclear.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 515,
+   "belief_present": 45,
+   "fx": 298.1,
+   "fy": 518.0,
+   "in_tok": 2357,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gray panel at lower left still unreadable; gaze at slider area, labels not clear.",
+   "decision": "fixate",
+   "x": 344,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 341.3,
+   "fy": 515.1,
+   "in_tok": 2394,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gray panel at lower left has sliders; labels still unreadable, the panel's upper area unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 440,
+   "belief_present": 45,
+   "fx": 353.7,
+   "fy": 471.4,
+   "in_tok": 2433,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gray panel lower left still unreadable; upper area of panel near (250,440) unchecked",
+   "decision": "fixate",
+   "x": 260,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 223.9,
+   "fy": 438.4,
+   "in_tok": 2477,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gray panel lower left still unreadable; upper area near (250,440) unchecked, trying there.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 440,
+   "belief_present": 55,
+   "fx": 264.4,
+   "fy": 472.3,
+   "in_tok": 2517,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gray panel at lower left still unreadable; upper area unchecked, gaze near it.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 256.2,
+   "fy": 437.3,
+   "in_tok": 2559,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gray panel lower left still unreadable after many fixations; right side of screen unchecked.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 293.1,
+   "fy": 605.4,
+   "in_tok": 2598,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gray panel lower left still unreadable after many fixations; right side unchecked, trying far right area.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 600.7,
+   "fy": 327.2,
+   "in_tok": 2637,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right side of screen is blurred; large empty area, no readable label near gaze.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 933.4,
+   "fy": 381.7,
+   "in_tok": 2679,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at order table; right side blurred, no Opacity label readable here; checking nearby region.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 697.4,
+   "fy": 209.8,
+   "in_tok": 2714,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at order table; panel near left still unreadable; upper left panel area near sliders unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 635.7,
+   "fy": 285.3,
+   "in_tok": 2755,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gray panel lower left still unreadable; upper-left sliders area near (230,380) unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 207.6,
+   "fy": 416.8,
+   "in_tok": 2798,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on gray panel upper-left sliders area; label still unreadable, upper-left unchecked near color picker.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 385,
+   "belief_present": 45,
+   "fx": 178.4,
+   "fy": 403.4,
+   "in_tok": 2841,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on gray panel left side; labels still unreadable, upper-left near color picker unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 440,
+   "belief_present": 45,
+   "fx": 244.0,
+   "fy": 387.6,
+   "in_tok": 2889,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gray panel near gaze still unreadable; upper-left color picker area unchecked, moving toward lower-left panel labels.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 301.4,
+   "fy": 439.5,
+   "in_tok": 2932,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gray panel labels still unreadable at lower left; many fixations spent there without finding Opacity.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 216.3,
+   "fy": 508.6,
+   "in_tok": 2983,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gray panel labels remain unreadable; many fixations spent at lower left without finding Opacity.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 154.4,
+   "fy": 460.6,
+   "in_tok": 3025,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange-outlined label near lower left reads Opacity, just inside the fovea edge.",
    "decision": "found",
-   "x": 40,
-   "y": 491,
-   "belief_present": 95,
-   "fx": 38.8,
-   "fy": 494.7,
-   "in_tok": 2743,
-   "out_tok": 61
+   "x": 42,
+   "y": 490,
+   "belief_present": 85,
+   "fx": 117.9,
+   "fy": 469.8,
+   "in_tok": 3067,
+   "out_tok": 286
   }
  ]
 }

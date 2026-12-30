@@ -13,39 +13,55 @@
  "max_steps": 70,
  "persona": {
   "pid": "c82cbb",
-  "patience": 17,
-  "speed": 0.413,
-  "hasty": 0.355,
+  "patience": 16,
+  "speed": 0.411,
+  "hasty": 0.363,
   "hasty_above_median": true
  },
  "intended": [
   [
-   180.0,
-   330.0
+   200.0,
+   120.0
+  ],
+  [
+   245.0,
+   125.0
+  ],
+  [
+   300.0,
+   60.0
   ],
   [
    640.0,
-   340.0
+   60.0
   ],
   [
-   610.0,
-   300.0
+   655.0,
+   95.0
   ],
   [
-   604.0,
-   390.0
+   700.0,
+   200.0
+  ],
+  [
+   700.0,
+   280.0
+  ],
+  [
+   640.0,
+   350.0
   ],
   [
    620.0,
-   466.0
+   430.0
   ],
   [
-   650.0,
-   541.0
+   620.0,
+   540.0
   ]
  ],
- "recorded_at": "2026-12-10T16:28:56+00:00",
- "seconds": 13.0,
+ "recorded_at": "2026-12-30T16:07:12+00:00",
+ "seconds": 17.9,
  "W": 887,
  "H": 667,
  "fixations": [
@@ -54,112 +70,172 @@
    333.5
   ],
   [
-   176.3,
-   366.6
+   195.4,
+   165.0
   ],
   [
-   550.7,
-   318.9
+   232.8,
+   122.1
   ],
   [
-   604.8,
-   296.4
+   292.3,
+   54.7
   ],
   [
-   583.6,
-   399.1
+   564.3,
+   93.9
   ],
   [
-   621.2,
-   473.5
+   656.4,
+   104.0
   ],
   [
-   651.7,
-   539.6
+   702.4,
+   198.0
+  ],
+  [
+   705.6,
+   286.5
+  ],
+  [
+   648.9,
+   359.9
+  ],
+  [
+   623.1,
+   436.3
+  ],
+  [
+   592.1,
+   531.6
   ]
  ],
  "decision": "found",
  "answer": [
-  651,
+  652,
   541
  ],
  "steps": [
   {
-   "observation": "Blurred Google logo at centre; peripheral layout shows no readable Settings label yet.",
+   "observation": "Blurred Google logo at centre; peripheral layout shows large shapes, no readable text yet.",
    "decision": "fixate",
-   "x": 180,
-   "y": 330,
+   "x": 200,
+   "y": 120,
    "belief_present": 50,
    "fx": 443.5,
    "fy": 333.5,
    "in_tok": 1701,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange highlighted button at top-left, text not readable yet; need to check it.",
+   "decision": "fixate",
+   "x": 245,
+   "y": 125,
+   "belief_present": 30,
+   "fx": 195.4,
+   "fy": 165.0,
+   "in_tok": 1756,
    "out_tok": 64
   },
   {
-   "observation": "Left area is blank white; the Google logo is at centre, no Settings label visible nearby.",
+   "observation": "Orange highlighted box at top-left under gaze, text unreadable; browser bar and Google logo visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 30,
+   "fx": 232.8,
+   "fy": 122.1,
+   "in_tok": 1791,
+   "out_tok": 69
+  },
+  {
+   "observation": "Browser address bar at top; Google logo centre; no Settings text seen yet in periphery.",
    "decision": "fixate",
    "x": 640,
-   "y": 340,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 292.3,
+   "fy": 54.7,
+   "in_tok": 1836,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze at top-right near browser controls; no readable Settings text yet in periphery.",
+   "decision": "fixate",
+   "x": 655,
+   "y": 95,
    "belief_present": 45,
-   "fx": 176.3,
-   "fy": 366.6,
-   "in_tok": 1754,
+   "fx": 564.3,
+   "fy": 93.9,
+   "in_tok": 1876,
    "out_tok": 68
   },
   {
-   "observation": "Right side has a vertical toolbar of icons with small labels; need to read them.",
+   "observation": "Current gaze shows Actions and favorites panel; no Settings label visible yet nearby.",
    "decision": "fixate",
-   "x": 610,
-   "y": 300,
-   "belief_present": 40,
-   "fx": 550.7,
-   "fy": 318.9,
-   "in_tok": 1793,
-   "out_tok": 59
+   "x": 700,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 656.4,
+   "fy": 104.0,
+   "in_tok": 1915,
+   "out_tok": 64
   },
   {
-   "observation": "Right toolbar labels visible: Downloads, Sync favorites, Import, Themes; Settings likely lower in column.",
+   "observation": "Actions panel with Close all tabs, Hide tabs, Downloads, Favorites; no Settings label seen yet.",
    "decision": "fixate",
-   "x": 604,
-   "y": 390,
-   "belief_present": 55,
-   "fx": 604.8,
-   "fy": 296.4,
-   "in_tok": 1828,
+   "x": 700,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 702.4,
+   "fy": 198.0,
+   "in_tok": 1955,
    "out_tok": 74
   },
   {
-   "observation": "Right toolbar column; Tiles and Languages sharp near gaze, Settings not yet seen; lower items remain unread.",
+   "observation": "Actions panel items visible; Sync and Import favorites read, no Settings label yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 350,
+   "belief_present": 45,
+   "fx": 705.6,
+   "fy": 286.5,
+   "in_tok": 2005,
+   "out_tok": 62
+  },
+  {
+   "observation": "Actions panel items read so far; Themes and Tiles visible, no Settings label yet; lower panel items blurred.",
    "decision": "fixate",
    "x": 620,
-   "y": 466,
-   "belief_present": 55,
-   "fx": 583.6,
-   "fy": 399.1,
-   "in_tok": 1878,
-   "out_tok": 80
+   "y": 430,
+   "belief_present": 45,
+   "fx": 648.9,
+   "fy": 359.9,
+   "in_tok": 2043,
+   "out_tok": 77
   },
   {
-   "observation": "Gaze near About; Settings label visible at bottom of right menu, lower periphery, not yet sharp.",
+   "observation": "Lower panel items Remove and bottom icon remain blurred; no Settings label read yet.",
    "decision": "fixate",
-   "x": 650,
-   "y": 541,
-   "belief_present": 85,
-   "fx": 621.2,
-   "fy": 473.5,
-   "in_tok": 1929,
-   "out_tok": 74
+   "x": 620,
+   "y": 540,
+   "belief_present": 55,
+   "fx": 623.1,
+   "fy": 436.3,
+   "in_tok": 2091,
+   "out_tok": 64
   },
   {
-   "observation": "Gaze on Remove ads; Settings label sits just below, at the menu bottom, with a red circle around it.",
+   "observation": "Current gaze near Remove/Settings area; Settings label appears at lower panel, readable within circle.",
    "decision": "found",
-   "x": 651,
+   "x": 652,
    "y": 541,
-   "belief_present": 95,
-   "fx": 651.7,
-   "fy": 539.6,
-   "in_tok": 1974,
-   "out_tok": 68
+   "belief_present": 92,
+   "fx": 592.1,
+   "fy": 531.6,
+   "in_tok": 2131,
+   "out_tok": 65
   }
  ]
 }

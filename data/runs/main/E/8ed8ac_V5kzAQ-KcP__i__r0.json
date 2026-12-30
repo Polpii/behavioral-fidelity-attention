@@ -13,39 +13,51 @@
  "max_steps": 70,
  "persona": {
   "pid": "05c574",
-  "patience": 18,
-  "speed": -0.174,
-  "hasty": 0.063,
+  "patience": 19,
+  "speed": -0.181,
+  "hasty": 0.056,
   "hasty_above_median": false
  },
  "intended": [
   [
    300.0,
-   560.0
+   520.0
   ],
   [
    900.0,
    400.0
   ],
   [
-   866.0,
-   386.0
+   927.0,
+   240.0
   ],
   [
    880.0,
-   465.0
+   300.0
   ],
   [
-   870.0,
-   540.0
+   880.0,
+   130.0
   ],
   [
-   840.0,
+   900.0,
+   280.0
+  ],
+  [
+   850.0,
+   470.0
+  ],
+  [
+   800.0,
+   520.0
+  ],
+  [
+   806.0,
    603.0
   ]
  ],
- "recorded_at": "2026-12-10T15:09:06+00:00",
- "seconds": 14.0,
+ "recorded_at": "2026-12-30T15:53:56+00:00",
+ "seconds": 19.6,
  "W": 1151,
  "H": 667,
  "fixations": [
@@ -54,28 +66,40 @@
    333.5
   ],
   [
-   310.2,
-   523.0
+   309.5,
+   485.5
   ],
   [
-   927.4,
-   393.8
+   927.2,
+   393.9
   ],
   [
-   867.3,
-   378.6
+   930.2,
+   221.7
   ],
   [
-   885.5,
-   473.9
+   885.9,
+   309.5
   ],
   [
-   868.5,
-   541.5
+   875.9,
+   134.1
   ],
   [
-   842.6,
-   595.6
+   905.8,
+   263.9
+  ],
+  [
+   807.7,
+   451.0
+  ],
+  [
+   798.6,
+   522.1
+  ],
+  [
+   810.3,
+   595.4
   ]
  ],
  "decision": "found",
@@ -85,81 +109,114 @@
  ],
  "steps": [
   {
-   "observation": "Central area is blank white; blurred periphery shows blue band at top, nothing target-like yet.",
+   "observation": "Mostly blank white area with blue band at top; no visible target-like element near center.",
    "decision": "fixate",
    "x": 300,
-   "y": 560,
+   "y": 520,
    "belief_present": 40,
    "fx": 575.5,
    "fy": 333.5,
    "in_tok": 1935,
-   "out_tok": 65
+   "out_tok": 59
   },
   {
-   "observation": "Lower-left area blank white; blurred periphery shows no target-like element yet.",
+   "observation": "Mostly blank white area; large blank regions, no target-like element visible in periphery.",
    "decision": "fixate",
    "x": 900,
    "y": 400,
    "belief_present": 40,
-   "fx": 310.2,
-   "fy": 523.0,
-   "in_tok": 1989,
-   "out_tok": 60
+   "fx": 309.5,
+   "fy": 485.5,
+   "in_tok": 1983,
+   "out_tok": 66
   },
   {
-   "observation": "Current view shows a menu with Down, Up, Mute, Next items; target text unclear here.",
+   "observation": "Current view shows a menu with Down, Up, Mute, Next; no Monitor Off yet.",
    "decision": "fixate",
-   "x": 866,
-   "y": 386,
+   "x": 927,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 927.2,
+   "fy": 393.9,
+   "in_tok": 2020,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows menu items like Win_Wheel Up, Volume Up, Down, Up, Mute; no Monitor Off visible yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
    "belief_present": 45,
-   "fx": 927.4,
-   "fy": 393.8,
-   "in_tok": 2025,
+   "fx": 930.2,
+   "fy": 221.7,
+   "in_tok": 2062,
+   "out_tok": 86
+  },
+  {
+   "observation": "Current view shows Command, Key, Text items in the menu; no Monitor Off visible yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 885.9,
+   "fy": 309.5,
+   "in_tok": 2119,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Enable and Win WheelUp; menu items below unchecked, target not seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 280,
+   "belief_present": 45,
+   "fx": 875.9,
+   "fy": 134.1,
+   "in_tok": 2160,
    "out_tok": 69
   },
   {
-   "observation": "Menu items Volume Down/Up/Mute visible; Monitor Off not seen yet, likely lower in menu list.",
+   "observation": "Menu list on right visible but Monitor Off text not seen; lower menu items still blurred.",
    "decision": "fixate",
-   "x": 880,
-   "y": 465,
-   "belief_present": 60,
-   "fx": 867.3,
-   "fy": 378.6,
-   "in_tok": 2065,
-   "out_tok": 74
+   "x": 850,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 905.8,
+   "fy": 263.9,
+   "in_tok": 2205,
+   "out_tok": 69
   },
   {
-   "observation": "Menu visible with Media and Opacity items; Monitor Off not seen yet, check lower menu area.",
+   "observation": "Current fovea shows Media Next/Prev/Play, not Monitor Off; lower menu items still unread.",
    "decision": "fixate",
-   "x": 870,
-   "y": 540,
-   "belief_present": 60,
-   "fx": 885.5,
-   "fy": 473.9,
-   "in_tok": 2115,
-   "out_tok": 73
+   "x": 800,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 807.7,
+   "fy": 451.0,
+   "in_tok": 2245,
+   "out_tok": 75
   },
   {
-   "observation": "Menu list visible; Monitor: Off appears just below Win: Toggle Topmost, near gaze.",
+   "observation": "Win: Opacity items sharp; Monitor text partly visible at bottom of menu, need closer check.",
    "decision": "fixate",
-   "x": 840,
+   "x": 806,
    "y": 603,
-   "belief_present": 80,
-   "fx": 868.5,
-   "fy": 541.5,
-   "in_tok": 2159,
-   "out_tok": 74
+   "belief_present": 60,
+   "fx": 798.6,
+   "fy": 522.1,
+   "in_tok": 2291,
+   "out_tok": 68
   },
   {
-   "observation": "Gaze near Monitor: Off line in menu; text appears sharp, matching target",
+   "observation": "Current fovea shows Monitor: Off text sharp at bottom of menu, matching target.",
    "decision": "found",
    "x": 830,
    "y": 603,
    "belief_present": 95,
-   "fx": 842.6,
-   "fy": 595.6,
-   "in_tok": 2204,
-   "out_tok": 59
+   "fx": 810.3,
+   "fy": 595.4,
+   "in_tok": 2335,
+   "out_tok": 67
   }
  ]
 }

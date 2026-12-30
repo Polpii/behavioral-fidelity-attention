@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "cc4b02",
+  "patience": 32,
+  "speed": -0.455,
+  "hasty": 0.348,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   180.0
+  ],
+  [
+   565.0,
+   225.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   480.0,
+   240.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   330.0,
+   590.0
+  ],
+  [
+   285.0,
+   598.0
+  ],
+  [
+   250.0,
+   600.0
+  ],
+  [
+   225.0,
+   598.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:40:01+00:00",
+ "seconds": 26.7,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   600.3,
+   177.0
+  ],
+  [
+   562.3,
+   223.2
+  ],
+  [
+   281.2,
+   406.0
+  ],
+  [
+   458.2,
+   242.4
+  ],
+  [
+   603.8,
+   300.1
+  ],
+  [
+   691.1,
+   418.4
+  ],
+  [
+   359.2,
+   554.2
+  ],
+  [
+   323.8,
+   591.4
+  ],
+  [
+   282.9,
+   592.4
+  ],
+  [
+   250.9,
+   598.4
+  ],
+  [
+   221.2,
+   594.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  215,
+  598
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows vehicles and colored blobs; no readable orange text yet. Checking the orange area upper-middle.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1972,
+   "out_tok": 76
+  },
+  {
+   "observation": "Yellow barrier at gaze point; orange-ish element near (565,225) looks like a sign, text unreadable.",
+   "decision": "fixate",
+   "x": 565,
+   "y": 225,
+   "belief_present": 40,
+   "fx": 600.3,
+   "fy": 177.0,
+   "in_tok": 2037,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows a striped sign near center-left; text still unreadable, orange area unclear.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 562.3,
+   "fy": 223.2,
+   "in_tok": 2085,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on a striped green-grey structure; no readable orange text nearby, need to check other areas",
+   "decision": "fixate",
+   "x": 480,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 281.2,
+   "fy": 406.0,
+   "in_tok": 2126,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on a striped barrier sign; text unreadable, no clear INSTARAM label visible yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 458.2,
+   "fy": 242.4,
+   "in_tok": 2168,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on the car area; still no readable INSTARAM label, orange region unclear.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 603.8,
+   "fy": 300.1,
+   "in_tok": 2213,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on red car area; no readable INSTARAM label, periphery shows no orange sign nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 691.1,
+   "fy": 418.4,
+   "in_tok": 2251,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows an orange-yellow sign with a number 9 near bottom-left; text not yet readable.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 590,
+   "belief_present": 40,
+   "fx": 359.2,
+   "fy": 554.2,
+   "in_tok": 2295,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on bottom-left orange sign; partial letters 'M' visible, text near edge still unclear.",
+   "decision": "fixate",
+   "x": 285,
+   "y": 598,
+   "belief_present": 60,
+   "fx": 323.8,
+   "fy": 591.4,
+   "in_tok": 2341,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left orange sign shows partial letters 'ARAM' near gaze; likely INSTARAM, text partly readable.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 600,
+   "belief_present": 80,
+   "fx": 282.9,
+   "fy": 592.4,
+   "in_tok": 2387,
+   "out_tok": 77
+  },
+  {
+   "observation": "Orange sign bottom-left shows partial letters 'ARAM'; likely INSTARAM, needs clearer look.",
+   "decision": "fixate",
+   "x": 225,
+   "y": 598,
+   "belief_present": 85,
+   "fx": 250.9,
+   "fy": 598.4,
+   "in_tok": 2440,
+   "out_tok": 74
+  },
+  {
+   "observation": "Orange bottom-left sign reads 'STARAM' near gaze; likely INSTARAM, text partly obscured by blur.",
+   "decision": "found",
+   "x": 215,
+   "y": 598,
+   "belief_present": 85,
+   "fx": 221.2,
+   "fy": 594.5,
+   "in_tok": 2490,
+   "out_tok": 75
+  }
+ ]
+}

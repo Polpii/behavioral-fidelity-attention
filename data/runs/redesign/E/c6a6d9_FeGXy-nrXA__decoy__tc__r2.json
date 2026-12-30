@@ -13,27 +13,39 @@
  "max_steps": 70,
  "persona": {
   "pid": "de1b9f",
-  "patience": 37,
-  "speed": 0.484,
-  "hasty": 0.492,
+  "patience": 38,
+  "speed": 0.495,
+  "hasty": 0.508,
   "hasty_above_median": true
  },
  "intended": [
   [
    150.0,
+   150.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   300.0,
+   790.0
+  ],
+  [
+   120.0,
    800.0
   ],
   [
-   100.0,
-   820.0
+   110.0,
+   840.0
   ],
   [
-   67.0,
+   60.0,
    871.0
   ]
  ],
- "recorded_at": "2026-12-10T16:32:15+00:00",
- "seconds": 8.0,
+ "recorded_at": "2026-12-30T16:13:04+00:00",
+ "seconds": 16.3,
  "W": 810,
  "H": 900,
  "fixations": [
@@ -42,67 +54,112 @@
    450.0
   ],
   [
-   229.3,
-   769.8
+   222.1,
+   122.5
   ],
   [
-   99.6,
-   839.4
+   148.6,
+   667.4
   ],
   [
-   65.8,
-   871.0
+   294.7,
+   790.0
+  ],
+  [
+   131.4,
+   806.6
+  ],
+  [
+   112.2,
+   838.4
+  ],
+  [
+   63.2,
+   873.6
   ]
  ],
  "decision": "found",
  "answer": [
-  65,
+  67,
   871
  ],
  "steps": [
   {
-   "observation": "Central photo of people; no blue button with text visible; periphery shows large blobs of pink, blue, white.",
+   "observation": "Central photo of people; no blue-background button visible yet; periphery blurred.",
    "decision": "fixate",
    "x": 150,
-   "y": 800,
-   "belief_present": 35,
+   "y": 150,
+   "belief_present": 50,
    "fx": 405.0,
    "fy": 450.0,
    "in_tok": 1898,
-   "out_tok": 73
+   "out_tok": 64
   },
   {
-   "observation": "Current gaze shows blue button with text reading Breakthrough; not the target yet, need other blue buttons.",
+   "observation": "Current view shows a photo with a check; no blue 'How Do I?' button visible yet",
    "decision": "fixate",
-   "x": 100,
-   "y": 820,
+   "x": 150,
+   "y": 600,
    "belief_present": 40,
-   "fx": 229.3,
-   "fy": 769.8,
-   "in_tok": 1955,
-   "out_tok": 69
+   "fx": 222.1,
+   "fy": 122.5,
+   "in_tok": 1946,
+   "out_tok": 67
   },
   {
-   "observation": "Sharp list in blue panel; items read Another Day, Explore Our Institutes, How Do I? not yet target match",
+   "observation": "Gaze on a dark photo near bottom-left; peripheral blue areas at bottom-left and right, no readable text yet.",
    "decision": "fixate",
-   "x": 67,
-   "y": 871,
-   "belief_present": 60,
-   "fx": 99.6,
-   "fy": 839.4,
-   "in_tok": 2000,
+   "x": 300,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 148.6,
+   "fy": 667.4,
+   "in_tok": 1984,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on a blue-gloved hand over a lab photo; bottom-left is a large blue area, no readable text.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 294.7,
+   "fy": 790.0,
+   "in_tok": 2035,
    "out_tok": 72
   },
   {
-   "observation": "Gaze near 'How Do I?' item in blue panel; text appears to read How Do I? at this spot.",
-   "decision": "found",
-   "x": 65,
+   "observation": "Current view shows blue menu panel with links; 'How Do I?' not readable yet, check remaining text items.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 840,
+   "belief_present": 45,
+   "fx": 131.4,
+   "fy": 806.6,
+   "in_tok": 2083,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blue menu panel visible; current gaze shows links, 'How Do I?' appears near y=871 but needs checking.",
+   "decision": "fixate",
+   "x": 60,
    "y": 871,
-   "belief_present": 90,
-   "fx": 65.8,
-   "fy": 871.0,
-   "in_tok": 2048,
-   "out_tok": 67
+   "belief_present": 70,
+   "fx": 112.2,
+   "fy": 838.4,
+   "in_tok": 2128,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze near 'How Do I?' link at bottom-left menu, text appears slightly readable, needs confirmation.",
+   "decision": "found",
+   "x": 67,
+   "y": 871,
+   "belief_present": 85,
+   "fx": 63.2,
+   "fy": 873.6,
+   "in_tok": 2177,
+   "out_tok": 76
   }
  ]
 }

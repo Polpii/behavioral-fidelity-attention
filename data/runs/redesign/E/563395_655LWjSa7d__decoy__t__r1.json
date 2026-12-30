@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "0ebc10",
-  "patience": 14,
-  "speed": -0.14,
-  "hasty": 0.311,
+  "patience": 17,
+  "speed": -0.136,
+  "hasty": 0.279,
   "hasty_above_median": true
  },
  "intended": [
   [
-   600.0,
+   590.0,
    490.0
   ],
   [
-   597.0,
+   596.0,
    575.0
   ]
  ],
- "recorded_at": "2026-12-10T16:24:47+00:00",
- "seconds": 11.9,
+ "recorded_at": "2026-12-30T16:00:41+00:00",
+ "seconds": 8.4,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -38,52 +38,52 @@
    450.0
   ],
   [
-   597.8,
-   499.8
+   587.6,
+   500.9
   ],
   [
-   590.4,
-   593.5
+   589.4,
+   593.4
   ]
  ],
  "decision": "found",
  "answer": [
-  590,
-  574
+  589,
+  575
  ],
  "steps": [
   {
-   "observation": "Navigation bar visible with Calendar and News; a partly hidden label left of Calendar, possibly Welcome.",
+   "observation": "Navigation bar with Calendar and News visible; a partially hidden word left of Calendar, possibly Welcome.",
    "decision": "fixate",
-   "x": 600,
+   "x": 590,
    "y": 490,
-   "belief_present": 45,
+   "belief_present": 55,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2549,
    "out_tok": 72
   },
   {
-   "observation": "Nav bar with Get Involved, Calendar, News; Welcome text appears just below, likely the target.",
+   "observation": "Gaze on nav bar; a large 'Welcome' heading sits just below at left-center, readable as target-like.",
    "decision": "fixate",
-   "x": 597,
+   "x": 596,
    "y": 575,
    "belief_present": 70,
-   "fx": 597.8,
-   "fy": 499.8,
+   "fx": 587.6,
+   "fy": 500.9,
    "in_tok": 2610,
-   "out_tok": 68
+   "out_tok": 76
   },
   {
-   "observation": "Welcome text is sharp inside the circle at center, matching target label.",
+   "observation": "Large 'Welcome' heading is readable under my current gaze, matching the target text.",
    "decision": "found",
-   "x": 590,
-   "y": 574,
-   "belief_present": 95,
-   "fx": 590.4,
-   "fy": 593.5,
-   "in_tok": 2654,
-   "out_tok": 54
+   "x": 589,
+   "y": 575,
+   "belief_present": 92,
+   "fx": 589.4,
+   "fy": 593.4,
+   "in_tok": 2657,
+   "out_tok": 64
   }
  ]
 }

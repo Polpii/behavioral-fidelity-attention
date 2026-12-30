@@ -13,19 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "4a02b6",
-  "patience": 21,
-  "speed": -0.197,
-  "hasty": 0.07,
+  "patience": 20,
+  "speed": -0.202,
+  "hasty": 0.073,
   "hasty_above_median": false
  },
  "intended": [
   [
    600.0,
-   420.0
+   450.0
   ],
   [
-   600.0,
-   490.0
+   590.0,
+   470.0
   ],
   [
    600.0,
@@ -33,91 +33,79 @@
   ],
   [
    600.0,
-   520.0
+   515.0
   ],
   [
    600.0,
-   525.0
-  ],
-  [
-   600.0,
-   545.0
-  ],
-  [
-   640.0,
    600.0
   ],
   [
+   640.0,
+   700.0
+  ],
+  [
    700.0,
-   608.0
-  ],
-  [
-   693.0,
-   660.0
-  ],
-  [
-   640.0,
-   730.0
-  ],
-  [
-   640.0,
-   800.0
-  ],
-  [
-   660.0,
-   840.0
-  ],
-  [
-   663.0,
-   880.0
-  ],
-  [
-   664.0,
-   880.0
-  ],
-  [
-   664.0,
-   870.0
-  ],
-  [
-   664.0,
-   860.0
-  ],
-  [
-   662.0,
-   890.0
-  ],
-  [
-   657.0,
-   894.0
-  ],
-  [
-   640.0,
-   880.0
-  ],
-  [
-   640.0,
-   870.0
-  ],
-  [
-   640.0,
-   860.0
+   780.0
   ],
   [
    620.0,
-   893.0
+   820.0
   ],
   [
-   628.0,
+   720.0,
+   840.0
+  ],
+  [
+   719.0,
+   859.0
+  ],
+  [
+   800.0,
+   830.0
+  ],
+  [
+   760.0,
+   885.0
+  ],
+  [
+   640.0,
    880.0
   ],
   [
-   660.0,
+   620.0,
+   880.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   700.0,
    885.0
+  ],
+  [
+   700.0,
+   870.0
+  ],
+  [
+   700.0,
+   895.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   700.0,
+   840.0
   ]
  ],
- "recorded_at": "2026-12-10T15:18:04+00:00",
- "seconds": 74.8,
+ "recorded_at": "2026-12-30T16:00:23+00:00",
+ "seconds": 59.4,
  "W": 1200,
  "H": 900,
  "fixations": [
@@ -126,382 +114,337 @@
    450.0
   ],
   [
-   598.2,
-   413.7
+   600.0,
+   450.0
   ],
   [
-   594.8,
-   491.0
-  ],
-  [
-   601.2,
-   503.9
+   588.5,
+   470.3
   ],
   [
    603.0,
-   519.7
+   502.2
   ],
   [
-   600.5,
-   525.4
+   602.4,
+   514.8
   ],
   [
-   601.6,
-   542.8
+   607.2,
+   605.2
   ],
   [
-   642.0,
-   599.2
+   648.4,
+   688.5
   ],
   [
-   693.2,
-   609.9
+   703.1,
+   778.8
   ],
   [
-   692.9,
-   668.7
+   609.2,
+   823.0
   ],
   [
-   646.3,
-   727.0
+   719.7,
+   859.4
   ],
   [
-   645.5,
-   806.3
+   719.1,
+   859.0
   ],
   [
-   663.3,
-   846.7
+   806.4,
+   837.4
   ],
   [
-   664.8,
-   883.8
+   765.9,
+   897.2
   ],
   [
-   664.0,
-   879.7
+   646.8,
+   894.4
   ],
   [
-   664.3,
-   871.3
+   620.2,
+   877.8
   ],
   [
-   662.8,
-   860.1
+   702.2,
+   891.1
   ],
   [
-   657.7,
-   894.9
-  ],
-  [
-   657.0,
-   894.3
-  ],
-  [
-   639.8,
-   881.0
-  ],
-  [
-   641.9,
-   870.2
-  ],
-  [
-   641.2,
-   861.4
-  ],
-  [
-   621.4,
-   893.7
-  ],
-  [
-   629.9,
-   878.4
-  ],
-  [
-   656.3,
+   699.3,
    885.1
+  ],
+  [
+   697.8,
+   872.5
+  ],
+  [
+   700.1,
+   899.0
+  ],
+  [
+   699.7,
+   861.7
+  ],
+  [
+   703.2,
+   880.4
+  ],
+  [
+   704.5,
+   845.3
   ]
  ],
- "decision": "found",
+ "decision": "absent",
  "answer": [
-  657,
-  894
+  704,
+  845
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows a red advertisement-like card in center; no readable text yet.",
+   "observation": "Blurred periphery shows a red poster-like panel near center; no readable text yet.",
    "decision": "fixate",
    "x": 600,
-   "y": 420,
+   "y": 450,
    "belief_present": 50,
    "fx": 600.0,
    "fy": 450.0,
    "in_tok": 2339,
-   "out_tok": 62
+   "out_tok": 61
   },
   {
-   "observation": "Red card with small text; the lower area of card has text lines, possibly a link near bottom.",
+   "observation": "Red poster-like panel with small text near center; target text not yet readable.",
    "decision": "fixate",
-   "x": 600,
-   "y": 490,
-   "belief_present": 35,
-   "fx": 598.2,
-   "fy": 413.7,
-   "in_tok": 2390,
-   "out_tok": 67
+   "x": 590,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2389,
+   "out_tok": 56
   },
   {
-   "observation": "Red card with small text; lower area has text lines, possibly a link; target not yet read.",
+   "observation": "Red poster panel with small text near gaze; bottom text unreadable, possible link below logo",
    "decision": "fixate",
    "x": 600,
    "y": 505,
-   "belief_present": 45,
-   "fx": 594.8,
-   "fy": 491.0,
-   "in_tok": 2428,
-   "out_tok": 66
+   "belief_present": 40,
+   "fx": 588.5,
+   "fy": 470.3,
+   "in_tok": 2421,
+   "out_tok": 68
   },
   {
-   "observation": "Red card with small text lines; lower area near bottom has a link-like line, not yet readable.",
+   "observation": "Red poster panel with small text near gaze; link text below logo still unreadable.",
    "decision": "fixate",
    "x": 600,
-   "y": 520,
+   "y": 515,
    "belief_present": 60,
-   "fx": 601.2,
-   "fy": 503.9,
-   "in_tok": 2465,
-   "out_tok": 63
-  },
-  {
-   "observation": "Red card text remains unreadable; lower area has link-like lines near bottom.",
-   "decision": "fixate",
-   "x": 600,
-   "y": 525,
-   "belief_present": 50,
    "fx": 603.0,
-   "fy": 519.7,
-   "in_tok": 2504,
+   "fy": 502.2,
+   "in_tok": 2460,
    "out_tok": 59
   },
   {
-   "observation": "Red card text still unreadable; bottom link-like lines near card bottom edge.",
+   "observation": "Red poster panel near center; small text below logo still unreadable; possible link near bottom of poster.",
    "decision": "fixate",
    "x": 600,
-   "y": 545,
-   "belief_present": 55,
-   "fx": 600.5,
-   "fy": 525.4,
-   "in_tok": 2539,
-   "out_tok": 60
-  },
-  {
-   "observation": "Gaze on red card lower area; text still unreadable, Offer Manager button visible below.",
-   "decision": "fixate",
-   "x": 640,
    "y": 600,
-   "belief_present": 45,
-   "fx": 601.6,
-   "fy": 542.8,
-   "in_tok": 2575,
-   "out_tok": 63
-  },
-  {
-   "observation": "Offer Manager button read; right-hand adjacent button text still unreadable in periphery.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 608,
-   "belief_present": 40,
-   "fx": 642.0,
-   "fy": 599.2,
-   "in_tok": 2614,
-   "out_tok": 176
-  },
-  {
-   "observation": "Acquire & Manage button under gaze, not target; red card text unreadable; Learn More not seen yet.",
-   "decision": "fixate",
-   "x": 693,
-   "y": 660,
    "belief_present": 60,
-   "fx": 693.2,
-   "fy": 609.9,
-   "in_tok": 2653,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze on central white box; text below is blurred; faint text at bottom right region unread",
-   "decision": "fixate",
-   "x": 640,
-   "y": 730,
-   "belief_present": 45,
-   "fx": 692.9,
-   "fy": 668.7,
-   "in_tok": 2698,
-   "out_tok": 66
-  },
-  {
-   "observation": "Testimonial box text read partly; Learn More not seen, likely lower in the white box area.",
-   "decision": "fixate",
-   "x": 640,
-   "y": 800,
-   "belief_present": 60,
-   "fx": 646.3,
-   "fy": 727.0,
-   "in_tok": 2735,
-   "out_tok": 63
-  },
-  {
-   "observation": "Testimonial text read; Learn More likely below signature in lower box area.",
-   "decision": "fixate",
-   "x": 660,
-   "y": 840,
-   "belief_present": 60,
-   "fx": 645.5,
-   "fy": 806.3,
-   "in_tok": 2774,
-   "out_tok": 57
-  },
-  {
-   "observation": "Current gaze at testimonial box bottom; red-outlined button text at bottom edge partly visible, need to read it.",
-   "decision": "fixate",
-   "x": 663,
-   "y": 880,
-   "belief_present": 60,
-   "fx": 663.3,
-   "fy": 846.7,
-   "in_tok": 2807,
-   "out_tok": 72
-  },
-  {
-   "observation": "Red-outlined button at bottom edge partly visible; text cut off, likely Learn More.",
-   "decision": "fixate",
-   "x": 664,
-   "y": 880,
-   "belief_present": 75,
-   "fx": 664.8,
-   "fy": 883.8,
-   "in_tok": 2855,
-   "out_tok": 64
-  },
-  {
-   "observation": "Red button text at bottom edge still cut off; need to fixate slightly higher to read it.",
-   "decision": "fixate",
-   "x": 664,
-   "y": 870,
-   "belief_present": 70,
-   "fx": 664.0,
-   "fy": 879.7,
-   "in_tok": 2895,
-   "out_tok": 63
-  },
-  {
-   "observation": "Red button at bottom edge partly visible, text cut off; likely Learn More, need higher fixation",
-   "decision": "fixate",
-   "x": 664,
-   "y": 860,
-   "belief_present": 75,
-   "fx": 664.3,
-   "fy": 871.3,
-   "in_tok": 2934,
-   "out_tok": 66
-  },
-  {
-   "observation": "Red button at bottom edge partly cut off; text likely Learn More, need to fixate lower",
-   "decision": "fixate",
-   "x": 662,
-   "y": 890,
-   "belief_present": 70,
-   "fx": 662.8,
-   "fy": 860.1,
-   "in_tok": 2976,
-   "out_tok": 64
-  },
-  {
-   "observation": "Red button at bottom edge partly visible, text cut off; need to read it closer.",
-   "decision": "fixate",
-   "x": 657,
-   "y": 894,
-   "belief_present": 70,
-   "fx": 657.7,
-   "fy": 894.9,
-   "in_tok": 3016,
-   "out_tok": 60
-  },
-  {
-   "observation": "Red-outlined button at bottom edge, text cut off; still cannot read it clearly.",
-   "decision": "fixate",
-   "x": 640,
-   "y": 880,
-   "belief_present": 70,
-   "fx": 657.0,
-   "fy": 894.3,
-   "in_tok": 3052,
-   "out_tok": 63
-  },
-  {
-   "observation": "Red-outlined button at bottom edge, text partly cut off; gaze near it",
-   "decision": "fixate",
-   "x": 640,
-   "y": 870,
-   "belief_present": 70,
-   "fx": 639.8,
-   "fy": 881.0,
-   "in_tok": 3091,
-   "out_tok": 60
-  },
-  {
-   "observation": "Red-outlined button at bottom edge still cut off; text partly readable as Learn Mo...",
-   "decision": "fixate",
-   "x": 640,
-   "y": 860,
-   "belief_present": 70,
-   "fx": 641.9,
-   "fy": 870.2,
-   "in_tok": 3127,
+   "fx": 602.4,
+   "fy": 514.8,
+   "in_tok": 2495,
    "out_tok": 65
   },
   {
-   "observation": "Red button at bottom edge reads partly as Learn Mo..., text cut off near bottom",
+   "observation": "Gaze on Offer Manager button; text readable but not Learn More; poster links unread",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 607.2,
+   "fy": 605.2,
+   "in_tok": 2536,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on speech-quote area; text around 'have to say' is unreadable, no Learn More visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 648.4,
+   "fy": 688.5,
+   "in_tok": 2574,
+   "out_tok": 70
+  },
+  {
+   "observation": "Quote card text near gaze readable; no Learn More link here; check poster bottom area next",
    "decision": "fixate",
    "x": 620,
-   "y": 893,
-   "belief_present": 85,
-   "fx": 641.2,
-   "fy": 861.4,
-   "in_tok": 3168,
+   "y": 820,
+   "belief_present": 60,
+   "fx": 703.1,
+   "fy": 778.8,
+   "in_tok": 2620,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on quote card bottom-left; name and title readable, no Learn More link here yet.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 840,
+   "belief_present": 55,
+   "fx": 609.2,
+   "fy": 823.0,
+   "in_tok": 2658,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze near bottom card; text below 'Latest Wishes' cut off, Learn More not yet seen",
+   "decision": "fixate",
+   "x": 719,
+   "y": 859,
+   "belief_present": 55,
+   "fx": 719.7,
+   "fy": 859.4,
+   "in_tok": 2698,
    "out_tok": 69
   },
   {
-   "observation": "Red button at bottom edge reads partly as Learn Mo..., cut off; gaze at bottom edge",
+   "observation": "Bottom card text cut off near Latest Wishes; a red arrow-like element at right side unclear",
    "decision": "fixate",
-   "x": 628,
-   "y": 880,
-   "belief_present": 85,
-   "fx": 621.4,
-   "fy": 893.7,
-   "in_tok": 3208,
-   "out_tok": 69
+   "x": 800,
+   "y": 830,
+   "belief_present": 45,
+   "fx": 719.1,
+   "fy": 859.0,
+   "in_tok": 2743,
+   "out_tok": 71
   },
   {
-   "observation": "Red button at bottom edge reads partly as Learn Mo..., still cut off; gaze near it",
+   "observation": "Bottom area below Latest Wishes is cut off; Learn More not yet seen there.",
    "decision": "fixate",
-   "x": 660,
+   "x": 760,
    "y": 885,
-   "belief_present": 90,
-   "fx": 629.9,
-   "fy": 878.4,
-   "in_tok": 3253,
-   "out_tok": 66
+   "belief_present": 55,
+   "fx": 806.4,
+   "fy": 837.4,
+   "in_tok": 2785,
+   "out_tok": 258
   },
   {
-   "observation": "Red-outlined bottom button reads partly as Learn Mo..., matching target text.",
-   "decision": "found",
-   "x": 657,
-   "y": 894,
-   "belief_present": 92,
-   "fx": 656.3,
+   "observation": "Bottom edge shows Latest Wishes heading cut off; Learn More may lie just below",
+   "decision": "fixate",
+   "x": 640,
+   "y": 880,
+   "belief_present": 45,
+   "fx": 765.9,
+   "fy": 897.2,
+   "in_tok": 2824,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at bottom edge; text under red circle partly visible, likely Learn More button cut off",
+   "decision": "fixate",
+   "x": 620,
+   "y": 880,
+   "belief_present": 60,
+   "fx": 646.8,
+   "fy": 894.4,
+   "in_tok": 2864,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom edge text under gaze partly visible, likely Learn More cut off; need closer look",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 60,
+   "fx": 620.2,
+   "fy": 877.8,
+   "in_tok": 2905,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom edge text near gaze is cut off; a button-like label under Latest Wishes may be Learn More",
+   "decision": "fixate",
+   "x": 700,
+   "y": 885,
+   "belief_present": 60,
+   "fx": 702.2,
+   "fy": 891.1,
+   "in_tok": 2945,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom edge text under Latest Wishes still cut off; Learn More may be below",
+   "decision": "fixate",
+   "x": 700,
+   "y": 870,
+   "belief_present": 60,
+   "fx": 699.3,
    "fy": 885.1,
-   "in_tok": 3295,
-   "out_tok": 293
+   "in_tok": 2990,
+   "out_tok": 61
+  },
+  {
+   "observation": "Bottom edge below Latest Wishes is cut off; button-like label still unreadable near bottom.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 895,
+   "belief_present": 60,
+   "fx": 697.8,
+   "fy": 872.5,
+   "in_tok": 3027,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom edge text under Latest Wishes still cut off; gaze at bottom, need to look lower.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 60,
+   "fx": 700.1,
+   "fy": 899.0,
+   "in_tok": 3070,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom edge under Latest Wishes still cut off; Learn More likely just below visible area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 70,
+   "fx": 699.7,
+   "fy": 861.7,
+   "in_tok": 3114,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom edge text under Latest Wishes still cut off; Learn More likely just below visible area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 840,
+   "belief_present": 55,
+   "fx": 703.2,
+   "fy": 880.4,
+   "in_tok": 3155,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom edge under Latest Wishes stays cut off; no Learn More readable after many fixations.",
+   "decision": "absent",
+   "x": 704,
+   "y": 845,
+   "belief_present": 30,
+   "fx": 704.5,
+   "fy": 845.3,
+   "in_tok": 3197,
+   "out_tok": 436
   }
  ]
 }

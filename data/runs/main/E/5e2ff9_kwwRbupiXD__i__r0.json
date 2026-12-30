@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "d485f4",
-  "patience": 33,
-  "speed": -0.061,
-  "hasty": 0.271,
+  "patience": 31,
+  "speed": -0.069,
+  "hasty": 0.28,
   "hasty_above_median": true
  },
  "intended": [
@@ -24,20 +24,60 @@
    120.0
   ],
   [
-   150.0,
-   250.0
+   196.0,
+   280.0
   ],
   [
-   164.0,
+   200.0,
    180.0
   ],
   [
-   100.0,
-   245.0
+   190.0,
+   260.0
+  ],
+  [
+   184.0,
+   470.0
+  ],
+  [
+   300.0,
+   230.0
+  ],
+  [
+   300.0,
+   130.0
+  ],
+  [
+   300.0,
+   139.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   200.0,
+   540.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   340.0,
+   600.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   60.0,
+   180.0
   ]
  ],
- "recorded_at": "2026-12-10T15:13:40+00:00",
- "seconds": 6.6,
+ "recorded_at": "2026-12-30T15:57:18+00:00",
+ "seconds": 20.4,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -50,16 +90,56 @@
    93.2
   ],
   [
-   164.3,
-   275.8
+   212.3,
+   309.4
   ],
   [
-   157.0,
-   179.1
+   190.4,
+   178.8
   ],
   [
-   94.2,
-   258.2
+   184.6,
+   272.3
+  ],
+  [
+   131.7,
+   463.1
+  ],
+  [
+   361.8,
+   253.8
+  ],
+  [
+   300.3,
+   139.1
+  ],
+  [
+   300.0,
+   139.0
+  ],
+  [
+   308.2,
+   309.4
+  ],
+  [
+   218.4,
+   552.6
+  ],
+  [
+   279.9,
+   424.3
+  ],
+  [
+   372.0,
+   596.5
+  ],
+  [
+   156.8,
+   302.6
+  ],
+  [
+   71.9,
+   202.7
   ]
  ],
  "decision": "found",
@@ -69,7 +149,7 @@
  ],
  "steps": [
   {
-   "observation": "Blurred peripheral layout; dark textured bands top and bottom, nothing text-like at centre.",
+   "observation": "Blurred periphery shows only dark textured bands top and bottom; center is empty white.",
    "decision": "fixate",
    "x": 206,
    "y": 120,
@@ -77,51 +157,161 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1339,
-   "out_tok": 67
+   "out_tok": 62
   },
   {
-   "observation": "Current view shows 'cebook' and 'cation' text near top; target 'Age' not seen yet",
+   "observation": "Sharp region shows 'cebook' and 'cation' text rows; target 'Age' not seen yet here.",
    "decision": "fixate",
-   "x": 150,
-   "y": 250,
+   "x": 196,
+   "y": 280,
    "belief_present": 30,
    "fx": 196.7,
    "fy": 93.2,
-   "in_tok": 1395,
-   "out_tok": 71
+   "in_tok": 1390,
+   "out_tok": 75
   },
   {
-   "observation": "Centre shows blurred area near '2017' text; no 'Age' seen yet, scanning upward.",
+   "observation": "Center region blank white; text rows at top show Facebook and cation, no Age seen.",
    "decision": "fixate",
-   "x": 164,
+   "x": 200,
    "y": 180,
-   "belief_present": 55,
-   "fx": 164.3,
-   "fy": 275.8,
-   "in_tok": 1437,
-   "out_tok": 67
+   "belief_present": 50,
+   "fx": 212.3,
+   "fy": 309.4,
+   "in_tok": 1436,
+   "out_tok": 61
   },
   {
-   "observation": "Current view shows 'Location' and '2017' near centre; no 'Age' label seen yet.",
+   "observation": "Current view shows Facebook and cation rows; no Age label visible nearby.",
    "decision": "fixate",
-   "x": 100,
-   "y": 245,
+   "x": 190,
+   "y": 260,
    "belief_present": 45,
-   "fx": 157.0,
-   "fy": 179.1,
-   "in_tok": 1480,
+   "fx": 190.4,
+   "fy": 178.8,
+   "in_tok": 1473,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows Facebook and cation rows again; no Age label visible.",
+   "decision": "fixate",
+   "x": 184,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 184.6,
+   "fy": 272.3,
+   "in_tok": 1508,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current view shows blank white lower area; no Age label visible; top rows already checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 230,
+   "belief_present": 45,
+   "fx": 131.7,
+   "fy": 463.1,
+   "in_tok": 1541,
    "out_tok": 65
   },
   {
-   "observation": "Current gaze shows 'Age' label with 'May 09 2017' value inside red circle, matching target.",
+   "observation": "Current gaze shows empty right-side row; blurred periphery, no Age label visible near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 361.8,
+   "fy": 253.8,
+   "in_tok": 1577,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Facebook and location rows; no Age label visible in sharp region.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 139,
+   "belief_present": 40,
+   "fx": 300.3,
+   "fy": 139.1,
+   "in_tok": 1619,
+   "out_tok": 60
+  },
+  {
+   "observation": "Sharp view shows Facebook and location rows; no Age label; lower screen still unchecked",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 300.0,
+   "fy": 139.0,
+   "in_tok": 1655,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows empty white center; lower screen area still unchecked, nothing like Age seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 308.2,
+   "fy": 309.4,
+   "in_tok": 1695,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower screen area around current gaze is blank white; unchecked regions remain near bottom and right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 218.4,
+   "fy": 552.6,
+   "in_tok": 1735,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows blank white area; unchecked regions remain at right-lower and upper-right; no Age label seen.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 279.9,
+   "fy": 424.3,
+   "in_tok": 1776,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows only the bottom-right button area; no Age label seen; upper-left unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 372.0,
+   "fy": 596.5,
+   "in_tok": 1824,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows blank white center; upper-left area near 'cebook' row unchecked, lower-left unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 156.8,
+   "fy": 302.6,
+   "in_tok": 1867,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red circle shows BASIC section with Age label just below; target Age appears at gaze area",
    "decision": "found",
    "x": 47,
    "y": 225,
    "belief_present": 92,
-   "fx": 94.2,
-   "fy": 258.2,
-   "in_tok": 1521,
-   "out_tok": 66
+   "fx": 71.9,
+   "fy": 202.7,
+   "in_tok": 1914,
+   "out_tok": 60
   }
  ]
 }

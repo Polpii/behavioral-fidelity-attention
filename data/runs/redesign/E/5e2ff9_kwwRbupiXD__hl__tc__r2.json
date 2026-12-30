@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "015f21",
-  "patience": 30,
+  "patience": 31,
   "speed": -0.008,
-  "hasty": 0.108,
+  "hasty": 0.11,
   "hasty_above_median": false
  },
  "intended": [
   [
-   60.0,
-   220.0
+   100.0,
+   200.0
   ],
   [
    46.0,
    225.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:41+00:00",
- "seconds": 4.3,
+ "recorded_at": "2026-12-30T16:20:57+00:00",
+ "seconds": 4.2,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +38,52 @@
    366.0
   ],
   [
-   42.5,
-   196.8
+   83.3,
+   177.8
   ],
   [
-   46.6,
-   225.1
+   47.3,
+   225.3
   ]
  ],
  "decision": "found",
  "answer": [
-  46,
+  47,
   225
  ],
  "steps": [
   {
-   "observation": "Centre of screen is blank light grey; peripheral blobs at top and bottom, orange at left.",
+   "observation": "Center region shows blank light grey; no readable labels visible in periphery yet.",
    "decision": "fixate",
-   "x": 60,
-   "y": 220,
+   "x": 100,
+   "y": 200,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1322,
-   "out_tok": 66
+   "out_tok": 59
   },
   {
-   "observation": "Orange-highlighted element at left near gaze looks like Age label; verifying it closely.",
+   "observation": "Orange-highlighted box near left shows label Age at upper-left area, consistent with target",
    "decision": "fixate",
    "x": 46,
    "y": 225,
    "belief_present": 85,
-   "fx": 42.5,
-   "fy": 196.8,
-   "in_tok": 1377,
-   "out_tok": 63
+   "fx": 83.3,
+   "fy": 177.8,
+   "in_tok": 1370,
+   "out_tok": 67
   },
   {
-   "observation": "Gaze on orange-highlighted element reading Age; text appears to match target label.",
+   "observation": "Gaze is on the orange-highlighted box reading Age; it appears clearly within the red circle.",
    "decision": "found",
-   "x": 46,
+   "x": 47,
    "y": 225,
-   "belief_present": 95,
-   "fx": 46.6,
-   "fy": 225.1,
-   "in_tok": 1416,
-   "out_tok": 63
+   "belief_present": 97,
+   "fx": 47.3,
+   "fy": 225.3,
+   "in_tok": 1408,
+   "out_tok": 64
   }
  ]
 }

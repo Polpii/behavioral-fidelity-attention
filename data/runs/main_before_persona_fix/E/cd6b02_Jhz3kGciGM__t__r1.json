@@ -1,0 +1,279 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c711f0",
+  "patience": 20,
+  "speed": 0.039,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   260.0
+  ],
+  [
+   760.0,
+   180.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   560.0,
+   520.0
+  ],
+  [
+   575.0,
+   614.0
+  ],
+  [
+   250.0,
+   500.0
+  ],
+  [
+   320.0,
+   560.0
+  ],
+  [
+   250.0,
+   598.0
+  ],
+  [
+   225.0,
+   598.0
+  ],
+  [
+   160.0,
+   590.0
+  ],
+  [
+   128.0,
+   598.0
+  ],
+  [
+   110.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:23:36+00:00",
+ "seconds": 28.0,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   387.2,
+   294.1
+  ],
+  [
+   739.6,
+   137.9
+  ],
+  [
+   894.3,
+   356.9
+  ],
+  [
+   575.1,
+   614.1
+  ],
+  [
+   575.0,
+   614.0
+  ],
+  [
+   306.6,
+   494.6
+  ],
+  [
+   317.7,
+   556.3
+  ],
+  [
+   257.2,
+   593.7
+  ],
+  [
+   224.9,
+   601.0
+  ],
+  [
+   166.1,
+   602.2
+  ],
+  [
+   132.3,
+   596.1
+  ],
+  [
+   105.6,
+   606.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  105,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows vehicles and road; no legible text near gaze yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1961,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp view shows only track and road; no legible INSTARAM text here, need other areas",
+   "decision": "fixate",
+   "x": 760,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 387.2,
+   "fy": 294.1,
+   "in_tok": 2011,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current sharp view shows only road and tracks; no legible INSTARAM text here.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 739.6,
+   "fy": 137.9,
+   "in_tok": 2049,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp view shows a striped hatched road area; no legible INSTARAM text here.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 894.3,
+   "fy": 356.9,
+   "in_tok": 2086,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view near bottom shows only a small red marking; no legible INSTARAM text yet.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 614,
+   "belief_present": 35,
+   "fx": 575.1,
+   "fy": 614.1,
+   "in_tok": 2124,
+   "out_tok": 65
+  },
+  {
+   "observation": "Five fixations on road and vegetation; no legible INSTARAM text found yet, periphery unclear.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 575.0,
+   "fy": 614.0,
+   "in_tok": 2165,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows blurred building and blue sign at bottom left; no legible INSTARAM text yet.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 306.6,
+   "fy": 494.6,
+   "in_tok": 2209,
+   "out_tok": 69
+  },
+  {
+   "observation": "Faded text fragment near bottom-left HUD bar, possibly part of the label; need a closer look.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 598,
+   "belief_present": 45,
+   "fx": 317.7,
+   "fy": 556.3,
+   "in_tok": 2254,
+   "out_tok": 183
+  },
+  {
+   "observation": "Gaze on bottom-left HUD bar showing partial 'ARAM' text; the label looks like INSTARAM, cut off on the left.",
+   "decision": "fixate",
+   "x": 225,
+   "y": 598,
+   "belief_present": 80,
+   "fx": 257.2,
+   "fy": 593.7,
+   "in_tok": 2297,
+   "out_tok": 81
+  },
+  {
+   "observation": "Partial 'ARAM' text visible on bottom-left HUD; label appears cut off on left, need to check the left portion.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 590,
+   "belief_present": 85,
+   "fx": 224.9,
+   "fy": 601.0,
+   "in_tok": 2354,
+   "out_tok": 74
+  },
+  {
+   "observation": "HUD label at bottom-left reads INSTARAM partially; left portion still unclear, need closer look.",
+   "decision": "fixate",
+   "x": 128,
+   "y": 598,
+   "belief_present": 85,
+   "fx": 166.1,
+   "fy": 602.2,
+   "in_tok": 2404,
+   "out_tok": 68
+  },
+  {
+   "observation": "HUD label at bottom-left reads INSTARAM partially; left portion still unclear, need closer look.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 132.3,
+   "fy": 596.1,
+   "in_tok": 2448,
+   "out_tok": 68
+  },
+  {
+   "observation": "HUD label at bottom-left reads INSTARAM, left portion still partly unclear",
+   "decision": "found",
+   "x": 105,
+   "y": 600,
+   "belief_present": 92,
+   "fx": 105.6,
+   "fy": 606.4,
+   "in_tok": 2492,
+   "out_tok": 60
+  }
+ ]
+}

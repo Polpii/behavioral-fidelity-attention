@@ -13,26 +13,26 @@
  "max_steps": 70,
  "persona": {
   "pid": "3b43f3",
-  "patience": 50,
-  "speed": 0.159,
-  "hasty": 0.322,
+  "patience": 56,
+  "speed": 0.155,
+  "hasty": 0.321,
   "hasty_above_median": true
  },
  "intended": [
   [
-   120.0,
-   200.0
+   200.0,
+   452.0
   ],
   [
-   113.0,
-   170.0
-  ],
-  [
-   60.0,
+   90.0,
    300.0
+  ],
+  [
+   40.0,
+   294.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:48+00:00",
+ "recorded_at": "2026-12-30T16:08:11+00:00",
  "seconds": 6.0,
  "W": 412,
  "H": 732,
@@ -42,67 +42,67 @@
    366.0
   ],
   [
-   113.2,
-   229.1
+   196.8,
+   465.4
   ],
   [
-   121.2,
-   168.0
+   117.4,
+   293.3
   ],
   [
-   58.8,
-   301.7
+   39.4,
+   294.9
   ]
  ],
  "decision": "found",
  "answer": [
-  32,
+  39,
   294
  ],
  "steps": [
   {
-   "observation": "Blurred blue screen with white and green regions; text near center unreadable; target not yet seen.",
+   "observation": "Blurred peripheral view; a text-like blob near center-lower reads faintly, nothing clearly legible yet.",
    "decision": "fixate",
-   "x": 120,
-   "y": 200,
+   "x": 200,
+   "y": 452,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1338,
-   "out_tok": 64
-  },
-  {
-   "observation": "Current fixation shows a word like 'banana' on left, not Beans; need to check other items",
-   "decision": "fixate",
-   "x": 113,
-   "y": 170,
-   "belief_present": 30,
-   "fx": 113.2,
-   "fy": 229.1,
-   "in_tok": 1391,
-   "out_tok": 67
-  },
-  {
-   "observation": "Left list shows fragments like 'aqua' and 'con', 'banana'; Beans not seen yet, check list below",
-   "decision": "fixate",
-   "x": 60,
-   "y": 300,
-   "belief_present": 45,
-   "fx": 121.2,
-   "fy": 168.0,
-   "in_tok": 1429,
    "out_tok": 77
   },
   {
-   "observation": "Current fixation shows Beans label in red circle, appears to match target.",
-   "decision": "found",
-   "x": 32,
+   "observation": "Current view shows text fragments 'items to your' and 'items that don't'; no 'Beans' seen yet.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 196.8,
+   "fy": 465.4,
+   "in_tok": 1399,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows 'eans' text on left edge near gaze; likely Beans label, needs closer check.",
+   "decision": "fixate",
+   "x": 40,
    "y": 294,
-   "belief_present": 92,
-   "fx": 58.8,
-   "fy": 301.7,
-   "in_tok": 1477,
-   "out_tok": 54
+   "belief_present": 60,
+   "fx": 117.4,
+   "fy": 293.3,
+   "in_tok": 1445,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze already near Beans label at left; text 'Beans' visible in red circle.",
+   "decision": "found",
+   "x": 39,
+   "y": 294,
+   "belief_present": 95,
+   "fx": 39.4,
+   "fy": 294.9,
+   "in_tok": 1488,
+   "out_tok": 59
   }
  ]
 }

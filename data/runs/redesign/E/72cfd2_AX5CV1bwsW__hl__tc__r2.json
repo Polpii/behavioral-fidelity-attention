@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "05c574",
-  "patience": 18,
-  "speed": -0.174,
-  "hasty": 0.063,
+  "patience": 19,
+  "speed": -0.181,
+  "hasty": 0.056,
   "hasty_above_median": false
  },
  "intended": [
@@ -24,56 +24,72 @@
    335.0
   ],
   [
-   660.0,
-   345.0
-  ],
-  [
    380.0,
-   430.0
-  ],
-  [
-   375.0,
-   640.0
-  ],
-  [
-   390.0,
-   545.0
-  ],
-  [
-   700.0,
-   480.0
-  ],
-  [
-   880.0,
-   460.0
-  ],
-  [
-   1000.0,
-   330.0
-  ],
-  [
-   1040.0,
-   560.0
-  ],
-  [
-   300.0,
-   120.0
-  ],
-  [
-   478.0,
    420.0
   ],
   [
-   250.0,
-   220.0
+   375.0,
+   550.0
   ],
   [
-   140.0,
+   370.0,
+   562.0
+  ],
+  [
+   700.0,
    300.0
+  ],
+  [
+   950.0,
+   330.0
+  ],
+  [
+   1080.0,
+   300.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1120.0,
+   470.0
+  ],
+  [
+   1040.0,
+   600.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   695.0,
+   485.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   240.0,
+   470.0
+  ],
+  [
+   200.0,
+   430.0
+  ],
+  [
+   250.0,
+   322.0
   ]
  ],
- "recorded_at": "2026-12-10T16:36:51+00:00",
- "seconds": 37.5,
+ "recorded_at": "2026-12-30T16:18:41+00:00",
+ "seconds": 36.3,
  "W": 1185,
  "H": 666,
  "fixations": [
@@ -86,62 +102,78 @@
    323.3
   ],
   [
-   672.1,
-   365.9
+   389.1,
+   435.9
   ],
   [
-   367.1,
-   461.6
+   370.0,
+   562.2
   ],
   [
-   398.9,
-   665.0
+   370.0,
+   562.0
   ],
   [
-   400.8,
-   546.5
+   737.9,
+   305.3
   ],
   [
-   722.5,
-   444.4
+   965.7,
+   305.2
   ],
   [
-   914.6,
-   491.1
+   1105.0,
+   322.5
   ],
   [
-   1011.3,
-   321.7
+   1013.8,
+   509.8
   ],
   [
-   1053.1,
-   552.9
+   1004.9,
+   417.3
   ],
   [
-   371.2,
-   192.1
+   1130.4,
+   480.5
   ],
   [
-   453.2,
-   443.9
+   1025.2,
+   614.2
   ],
   [
-   246.3,
-   207.4
+   695.8,
+   485.6
   ],
   [
-   165.1,
-   294.4
+   695.2,
+   485.0
+  ],
+  [
+   390.0,
+   599.4
+  ],
+  [
+   244.4,
+   491.5
+  ],
+  [
+   194.6,
+   425.4
+  ],
+  [
+   236.6,
+   333.1
   ]
  ],
  "decision": "found",
  "answer": [
-  165,
-  300
+  236,
+  333
  ],
  "steps": [
   {
-   "observation": "Gaze on dark-blue panel edge; left side shows partial text 'ia' near a dark panel; need to check left text.",
+   "observation": "Gaze at center; blurred periphery shows a red flag button and dark text near right; text at left edge reads faintly",
    "decision": "fixate",
    "x": 470,
    "y": 335,
@@ -149,149 +181,193 @@
    "fx": 592.5,
    "fy": 333.0,
    "in_tok": 1956,
-   "out_tok": 74
+   "out_tok": 71
   },
   {
-   "observation": "Gaze on Kids Pedia panel; text is not the target. Need to check other panels, e.g. the TuTiTu panel on the right.",
+   "observation": "Sharp view shows Kids Pedia label; not appu series. Need to check other tiles.",
    "decision": "fixate",
-   "x": 660,
-   "y": 345,
+   "x": 380,
+   "y": 420,
    "belief_present": 50,
    "fx": 478.9,
    "fy": 323.3,
-   "in_tok": 2019,
-   "out_tok": 80
+   "in_tok": 2016,
+   "out_tok": 64
   },
   {
-   "observation": "Gaze on TuTiTu Language panel; text is not 'appu series'. Other panels remain unchecked.",
-   "decision": "fixate",
-   "x": 380,
-   "y": 430,
-   "belief_present": 45,
-   "fx": 672.1,
-   "fy": 365.9,
-   "in_tok": 2075,
-   "out_tok": 76
-  },
-  {
-   "observation": "Current gaze on a panel with a green box icon; label partly hidden, not readable yet.",
+   "observation": "Sharp view shows eLearn Box tile; not appu series. Check tile below.",
    "decision": "fixate",
    "x": 375,
-   "y": 640,
+   "y": 550,
    "belief_present": 45,
-   "fx": 367.1,
-   "fy": 461.6,
-   "in_tok": 2122,
-   "out_tok": 63
+   "fx": 389.1,
+   "fy": 435.9,
+   "in_tok": 2056,
+   "out_tok": 66
   },
   {
-   "observation": "Gaze at bottom edge; panels above show Kids Pedia, TuTiTu, green box; third tile unread",
+   "observation": "Current view shows Hopscotch-like kids tile with unclear label; need check other tiles.",
    "decision": "fixate",
-   "x": 390,
-   "y": 545,
-   "belief_present": 55,
-   "fx": 398.9,
-   "fy": 665.0,
-   "in_tok": 2161,
-   "out_tok": 72
+   "x": 370,
+   "y": 562,
+   "belief_present": 45,
+   "fx": 370.0,
+   "fy": 562.2,
+   "in_tok": 2093,
+   "out_tok": 64
   },
   {
-   "observation": "Hoopla Kidz tile under gaze; text reads Hoopla Kidz, not target. Other panels unchecked on right.",
+   "observation": "Current tile reads Hopscotch-like label, not appu series; right side has TuTiTu English tile.",
    "decision": "fixate",
    "x": 700,
-   "y": 480,
+   "y": 300,
    "belief_present": 60,
-   "fx": 400.8,
-   "fy": 546.5,
-   "in_tok": 2209,
-   "out_tok": 77
+   "fx": 370.0,
+   "fy": 562.0,
+   "in_tok": 2133,
+   "out_tok": 68
   },
   {
-   "observation": "Current gaze on music-note icon tile at right; label not readable yet; other right-side tiles unchecked.",
+   "observation": "Current gaze on TuTiTu tile; no appu series label seen yet, right side unexplored beyond tile.",
    "decision": "fixate",
-   "x": 880,
-   "y": 460,
-   "belief_present": 45,
-   "fx": 722.5,
-   "fy": 444.4,
-   "in_tok": 2262,
+   "x": 950,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 737.9,
+   "fy": 305.3,
+   "in_tok": 2177,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows TuTiTu Spanish tile; no appu series label read yet, right side unexplored.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 965.7,
+   "fy": 305.2,
+   "in_tok": 2224,
    "out_tok": 69
   },
   {
-   "observation": "Gaze on TuTiTu tile at right; label partly visible but not yet read clearly.",
+   "observation": "Current view shows TuTiTu Spanish tile with Toy text; no appu series label yet; right edge unexplored.",
    "decision": "fixate",
    "x": 1000,
-   "y": 330,
-   "belief_present": 40,
-   "fx": 914.6,
-   "fy": 491.1,
-   "in_tok": 2307,
-   "out_tok": 65
+   "y": 520,
+   "belief_present": 45,
+   "fx": 1105.0,
+   "fy": 322.5,
+   "in_tok": 2269,
+   "out_tok": 74
   },
   {
-   "observation": "Gaze on TuTiTu Spanish tile; label reads TuTiTu Language Spanish, not target. Unchecked: top-left area and bottom-right tiles.",
+   "observation": "Current view shows TuTiTu Specials tile at bottom right; label partly readable, no appu series yet.",
    "decision": "fixate",
-   "x": 1040,
-   "y": 560,
-   "belief_present": 40,
-   "fx": 1011.3,
-   "fy": 321.7,
-   "in_tok": 2348,
-   "out_tok": 92
-  },
-  {
-   "observation": "Current gaze on TuTiTu Specials Sweets tile; label not the target. Remaining unchecked: top-left area.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 120,
+   "x": 1000,
+   "y": 420,
    "belief_present": 35,
-   "fx": 1053.1,
-   "fy": 552.9,
-   "in_tok": 2416,
+   "fx": 1013.8,
+   "fy": 509.8,
+   "in_tok": 2319,
    "out_tok": 75
   },
   {
-   "observation": "Gaze on Kids TV tile; label reads Kids TV, not appu series. Top-left area checked.",
+   "observation": "Gaze on Specials tile; right edge and lower-left tiles unexplored, no appu series seen yet.",
    "decision": "fixate",
-   "x": 478,
-   "y": 420,
+   "x": 1120,
+   "y": 470,
    "belief_present": 35,
-   "fx": 371.2,
-   "fy": 192.1,
-   "in_tok": 2467,
-   "out_tok": 69
+   "fx": 1004.9,
+   "fy": 417.3,
+   "in_tok": 2365,
+   "out_tok": 76
   },
   {
-   "observation": "Most tiles checked; faint text remains at upper-left dark area near (250,220).",
+   "observation": "Current gaze on TuTiTu Specials tile; right edge partially cut off, unexplored tiles remain",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1130.4,
+   "fy": 480.5,
+   "in_tok": 2412,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows empty dark area at bottom right; lower-left tiles and bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 1025.2,
+   "fy": 614.2,
+   "in_tok": 2459,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current tile is TuTiTu Songs; label partly hidden; appu series not yet seen; check left bottom area",
+   "decision": "fixate",
+   "x": 695,
+   "y": 485,
+   "belief_present": 40,
+   "fx": 695.8,
+   "fy": 485.6,
+   "in_tok": 2503,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current tile is TuTiTu Songs; appu series label not seen, lower-left area unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 695.2,
+   "fy": 485.0,
+   "in_tok": 2550,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at bottom-left tile area; Hopscotch tile already seen; no appu series label found yet",
+   "decision": "fixate",
+   "x": 240,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 390.0,
+   "fy": 599.4,
+   "in_tok": 2593,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Vidz 4 Kids tile; the left column tiles remain unread, Nursery Day and Vidz still unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 244.4,
+   "fy": 491.5,
+   "in_tok": 2637,
+   "out_tok": 80
+  },
+  {
+   "observation": "Top-left orange tile shows partial label ending in 'Series', unread yet.",
    "decision": "fixate",
    "x": 250,
-   "y": 220,
-   "belief_present": 35,
-   "fx": 453.2,
-   "fy": 443.9,
-   "in_tok": 2512,
-   "out_tok": 333
+   "y": 322,
+   "belief_present": 60,
+   "fx": 194.6,
+   "fy": 425.4,
+   "in_tok": 2693,
+   "out_tok": 200
   },
   {
-   "observation": "Gaze on TuTiTu TV tile; label reads TuTiTu TV, not appu series. Orange-framed tile left unchecked.",
-   "decision": "fixate",
-   "x": 140,
-   "y": 300,
-   "belief_present": 40,
-   "fx": 246.3,
-   "fy": 207.4,
-   "in_tok": 2549,
-   "out_tok": 81
-  },
-  {
-   "observation": "Gaze now on orange-framed tile with elephant icon; label partly readable as Appu Series.",
+   "observation": "Gaze is on the orange-outlined tile whose label reads Appu Series, clearly visible now.",
    "decision": "found",
-   "x": 165,
-   "y": 300,
-   "belief_present": 92,
-   "fx": 165.1,
-   "fy": 294.4,
-   "in_tok": 2606,
+   "x": 236,
+   "y": 333,
+   "belief_present": 97,
+   "fx": 236.6,
+   "fy": 333.1,
+   "in_tok": 2729,
    "out_tok": 65
   }
  ]

@@ -13,51 +13,75 @@
  "max_steps": 70,
  "persona": {
   "pid": "bb1eec",
-  "patience": 31,
+  "patience": 33,
   "speed": -0.033,
-  "hasty": 0.098,
+  "hasty": 0.1,
   "hasty_above_median": false
  },
  "intended": [
   [
    400.0,
-   160.0
+   200.0
   ],
   [
    880.0,
-   120.0
+   180.0
   ],
   [
    930.0,
-   70.0
+   75.0
   ],
   [
-   1000.0,
-   450.0
+   1040.0,
+   300.0
   ],
   [
-   760.0,
-   420.0
-  ],
-  [
-   300.0,
+   640.0,
    520.0
   ],
   [
-   250.0,
-   470.0
+   300.0,
+   560.0
   ],
   [
-   325.0,
-   598.0
+   330.0,
+   590.0
   ],
   [
-   250.0,
-   595.0
+   240.0,
+   590.0
+  ],
+  [
+   213.0,
+   596.0
+  ],
+  [
+   216.0,
+   592.0
+  ],
+  [
+   180.0,
+   596.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   115.0,
+   603.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   95.0,
+   603.0
   ]
  ],
- "recorded_at": "2026-12-10T16:20:31+00:00",
- "seconds": 26.5,
+ "recorded_at": "2026-12-30T15:54:34+00:00",
+ "seconds": 32.1,
  "W": 1188,
  "H": 667,
  "fixations": [
@@ -66,157 +90,247 @@
    333.5
   ],
   [
-   419.2,
-   220.3
+   417.4,
+   254.5
   ],
   [
-   836.2,
-   81.6
+   836.5,
+   141.9
   ],
   [
-   933.8,
-   64.0
+   934.6,
+   67.7
   ],
   [
-   1025.2,
-   526.9
+   1056.4,
+   350.1
   ],
   [
-   776.6,
-   416.1
+   666.1,
+   513.9
   ],
   [
-   408.6,
-   579.3
+   382.1,
+   604.8
   ],
   [
-   240.9,
-   434.6
+   327.5,
+   580.0
   ],
   [
-   327.8,
-   601.2
+   241.3,
+   591.5
   ],
   [
-   258.3,
-   584.6
+   216.0,
+   592.2
+  ],
+  [
+   216.0,
+   592.0
+  ],
+  [
+   181.3,
+   600.2
+  ],
+  [
+   145.5,
+   602.1
+  ],
+  [
+   112.7,
+   605.8
+  ],
+  [
+   97.6,
+   598.4
+  ],
+  [
+   95.2,
+   602.3
   ]
  ],
  "decision": "found",
  "answer": [
-  230,
-  590
+  180,
+  600
  ],
  "steps": [
   {
-   "observation": "Gaze on a dark car near road; periphery shows no orange INSTARAM banner nearby yet.",
+   "observation": "Gaze on a dark car near road; peripheral view shows colourful blurred texture, no text visible.",
    "decision": "fixate",
    "x": 400,
-   "y": 160,
+   "y": 200,
    "belief_present": 40,
    "fx": 594.0,
    "fy": 333.5,
    "in_tok": 1964,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze on a train track and bridge; no orange INSTARAM banner visible here.",
-   "decision": "fixate",
-   "x": 880,
-   "y": 120,
-   "belief_present": 30,
-   "fx": 419.2,
-   "fy": 220.3,
-   "in_tok": 2021,
    "out_tok": 67
   },
   {
-   "observation": "Gaze on road near top right; orange-red banner at upper right edge looks like possible target.",
+   "observation": "Gaze on rail crossing; blurred periphery shows no readable INSTARAM-style red banner yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 417.4,
+   "fy": 254.5,
+   "in_tok": 2020,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on rail track; periphery shows a white and orange banner top right, possibly text.",
    "decision": "fixate",
    "x": 930,
-   "y": 70,
-   "belief_present": 45,
-   "fx": 836.2,
-   "fy": 81.6,
-   "in_tok": 2059,
+   "y": 75,
+   "belief_present": 35,
+   "fx": 836.5,
+   "fy": 141.9,
+   "in_tok": 2066,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on top-right LIVE banner; it is red-orange with white, not INSTARAM text.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 934.6,
+   "fy": 67.7,
+   "in_tok": 2105,
    "out_tok": 68
   },
   {
-   "observation": "Gaze on LIVE banner top right; it reads LIVE, not INSTARAM. Need to check other areas.",
+   "observation": "Gaze on red-orange building at right; peripheral texture shows no readable INSTARAM banner yet.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 450,
-   "belief_present": 35,
-   "fx": 933.8,
-   "fy": 64.0,
-   "in_tok": 2098,
-   "out_tok": 73
+   "x": 640,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 1056.4,
+   "fy": 350.1,
+   "in_tok": 2149,
+   "out_tok": 69
   },
   {
-   "observation": "Gaze on orange-red rooftop at lower right; no INSTARAM text readable here.",
+   "observation": "Current gaze on road marking; no INSTARAM banner visible in periphery yet, unexplored left and bottom areas remain.",
    "decision": "fixate",
-   "x": 760,
-   "y": 420,
-   "belief_present": 40,
-   "fx": 1025.2,
-   "fy": 526.9,
-   "in_tok": 2147,
+   "x": 300,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 666.1,
+   "fy": 513.9,
+   "in_tok": 2194,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on orange-tinted banner bottom-left with number 9; text not yet readable.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 590,
+   "belief_present": 35,
+   "fx": 382.1,
+   "fy": 604.8,
+   "in_tok": 2246,
    "out_tok": 64
   },
   {
-   "observation": "Gaze on road center; no INSTARAM banner seen; unexplored areas remain left and bottom.",
+   "observation": "Bottom-left blue-orange banner with faint text near gaze; the INSTARAM-like label may be there, needs check.",
    "decision": "fixate",
-   "x": 300,
-   "y": 520,
+   "x": 240,
+   "y": 590,
    "belief_present": 40,
-   "fx": 776.6,
-   "fy": 416.1,
-   "in_tok": 2187,
-   "out_tok": 68
+   "fx": 327.5,
+   "fy": 580.0,
+   "in_tok": 2286,
+   "out_tok": 74
   },
   {
-   "observation": "Gaze on yellow-orange vehicle bottom left; no INSTARAM banner readable, unexplored left area remains.",
+   "observation": "Current gaze on bottom-left orange banner showing faint INSTARAM-like text, needs closer check.",
    "decision": "fixate",
-   "x": 250,
-   "y": 470,
-   "belief_present": 35,
-   "fx": 408.6,
-   "fy": 579.3,
-   "in_tok": 2231,
-   "out_tok": 80
-  },
-  {
-   "observation": "Orange tag at bottom left may be the banner; checking it closely.",
-   "decision": "fixate",
-   "x": 325,
-   "y": 598,
-   "belief_present": 40,
-   "fx": 240.9,
-   "fy": 434.6,
-   "in_tok": 2282,
-   "out_tok": 194
-  },
-  {
-   "observation": "Gaze on blue-orange banner near bottom left; partially reads 'AM', likely INSTARAM banner.",
-   "decision": "fixate",
-   "x": 250,
-   "y": 595,
+   "x": 213,
+   "y": 596,
    "belief_present": 70,
-   "fx": 327.8,
-   "fy": 601.2,
-   "in_tok": 2314,
+   "fx": 241.3,
+   "fy": 591.5,
+   "in_tok": 2336,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom-left orange banner shows STARAM-like text near gaze, possibly INSTARAM; checking closer.",
+   "decision": "fixate",
+   "x": 216,
+   "y": 592,
+   "belief_present": 60,
+   "fx": 216.0,
+   "fy": 592.2,
+   "in_tok": 2381,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-left banner reads STARAM with partial letters; INSTARAM likely there, verify the leading letters.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 596,
+   "belief_present": 80,
+   "fx": 216.0,
+   "fy": 592.0,
+   "in_tok": 2430,
    "out_tok": 72
   },
   {
-   "observation": "Current fixation shows the INSTARAM banner text partly readable at bottom left, matching target.",
+   "observation": "Bottom-left orange banner shows partial INSTARAM text; leading letters still need verification.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 181.3,
+   "fy": 600.2,
+   "in_tok": 2478,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom-left orange banner reads INSTARAM partially; leading letters still need verification.",
+   "decision": "fixate",
+   "x": 115,
+   "y": 603,
+   "belief_present": 85,
+   "fx": 145.5,
+   "fy": 602.1,
+   "in_tok": 2519,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-left orange banner reads INSTARAM with leading letters still unclear; verify closer.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 112.7,
+   "fy": 605.8,
+   "in_tok": 2559,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left orange banner reads INSTARAM; leading letters still need verification up close.",
+   "decision": "fixate",
+   "x": 95,
+   "y": 603,
+   "belief_present": 85,
+   "fx": 97.6,
+   "fy": 598.4,
+   "in_tok": 2602,
+   "out_tok": 64
+  },
+  {
+   "observation": "Bottom-left orange banner reads INSTARAM; target appears there, leading letters need closer check.",
    "decision": "found",
-   "x": 230,
-   "y": 590,
-   "belief_present": 92,
-   "fx": 258.3,
-   "fy": 584.6,
-   "in_tok": 2362,
-   "out_tok": 63
+   "x": 180,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 95.2,
+   "fy": 602.3,
+   "in_tok": 2642,
+   "out_tok": 65
   }
  ]
 }

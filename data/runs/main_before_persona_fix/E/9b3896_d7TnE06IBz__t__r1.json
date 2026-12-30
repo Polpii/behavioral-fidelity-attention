@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "9b3896_d7TnE06IBz",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "916ea3",
+  "patience": 38,
+  "speed": 0.032,
+  "hasty": 0.115,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   330.0
+  ],
+  [
+   289.0,
+   405.0
+  ],
+  [
+   260.0,
+   480.0
+  ],
+  [
+   260.0,
+   560.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   256.0,
+   640.0
+  ],
+  [
+   260.0,
+   645.0
+  ],
+  [
+   260.0,
+   646.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:26:39+00:00",
+ "seconds": 22.1,
+ "W": 1068,
+ "H": 667,
+ "fixations": [
+  [
+   534.0,
+   333.5
+  ],
+  [
+   289.4,
+   330.9
+  ],
+  [
+   284.0,
+   406.7
+  ],
+  [
+   264.8,
+   483.0
+  ],
+  [
+   256.5,
+   556.2
+  ],
+  [
+   298.2,
+   413.7
+  ],
+  [
+   251.1,
+   616.4
+  ],
+  [
+   260.7,
+   646.3
+  ],
+  [
+   260.1,
+   646.1
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  260,
+  646
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; a text label near left of gaze reads 'Poorest/Covid', not target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 534.0,
+   "fy": 333.5,
+   "in_tok": 1856,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on IMF Cancels Debt article; text is readable but not the target; check the item below",
+   "decision": "fixate",
+   "x": 289,
+   "y": 405,
+   "belief_present": 60,
+   "fx": 289.4,
+   "fy": 330.9,
+   "in_tok": 1914,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on 8 prosthetics article; text not target. Check remaining items below.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 284.0,
+   "fy": 406.7,
+   "in_tok": 1954,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Dow, S&P article; text not the target; remaining items below unseen.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 264.8,
+   "fy": 483.0,
+   "in_tok": 1991,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Minneapolis article thumbnail; title reads Minnesota Chauvin, not target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 256.5,
+   "fy": 556.2,
+   "in_tok": 2029,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on 8 prosthetics item; remaining lower items unseen, bottom article partly visible.",
+   "decision": "fixate",
+   "x": 256,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 298.2,
+   "fy": 413.7,
+   "in_tok": 2076,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Minneapolis item; bottom article below partly visible, text unread; need to check it.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 645,
+   "belief_present": 45,
+   "fx": 251.1,
+   "fy": 616.4,
+   "in_tok": 2120,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on bottom article 'Why Supr... Thomas' partly visible; target text not yet read.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 646,
+   "belief_present": 40,
+   "fx": 260.7,
+   "fy": 646.3,
+   "in_tok": 2162,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom article 'Why Supr... Thomas' read; not target. No Hot? Don't panic visible yet.",
+   "decision": "absent",
+   "x": 260,
+   "y": 646,
+   "belief_present": 8,
+   "fx": 260.1,
+   "fy": 646.1,
+   "in_tok": 2206,
+   "out_tok": 76
+  }
+ ]
+}

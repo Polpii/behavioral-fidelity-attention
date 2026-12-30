@@ -13,23 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
    600.0,
    512.0
-  ],
-  [
-   600.0,
-   516.0
   ]
  ],
- "recorded_at": "2026-12-10T16:24:46+00:00",
- "seconds": 6.9,
+ "recorded_at": "2026-12-30T16:00:45+00:00",
+ "seconds": 4.1,
  "W": 1200,
  "H": 900,
  "fixations": [
@@ -40,50 +36,35 @@
   [
    599.0,
    517.4
-  ],
-  [
-   599.9,
-   516.3
   ]
  ],
  "decision": "found",
  "answer": [
   599,
-  516
+  517
  ],
  "steps": [
   {
-   "observation": "Centre shows blurred text 'Translate this page' and an orange button below with 'ed Language'.",
+   "observation": "Centre shows blurred text 'Translate this page' and orange button below, likely language selector.",
    "decision": "fixate",
    "x": 600,
    "y": 512,
-   "belief_present": 40,
+   "belief_present": 60,
    "fx": 600.0,
    "fy": 450.0,
    "in_tok": 2349,
-   "out_tok": 66
+   "out_tok": 63
   },
   {
-   "observation": "Orange dropdown reads 'Select Language' just below gaze; looks like target, check closely.",
-   "decision": "fixate",
-   "x": 600,
-   "y": 516,
-   "belief_present": 80,
-   "fx": 599.0,
-   "fy": 517.4,
-   "in_tok": 2404,
-   "out_tok": 65
-  },
-  {
-   "observation": "Orange dropdown reads 'Select Language' near gaze; matches target label closely.",
+   "observation": "Orange select-language dropdown sits under gaze, reads 'Select Language' inside circle.",
    "decision": "found",
    "x": 599,
-   "y": 516,
+   "y": 517,
    "belief_present": 90,
-   "fx": 599.9,
-   "fy": 516.3,
-   "in_tok": 2445,
-   "out_tok": 60
+   "fx": 599.0,
+   "fy": 517.4,
+   "in_tok": 2401,
+   "out_tok": 63
   }
  ]
 }

@@ -13,51 +13,51 @@
  "max_steps": 70,
  "persona": {
   "pid": "05c574",
-  "patience": 18,
-  "speed": -0.174,
-  "hasty": 0.063,
+  "patience": 19,
+  "speed": -0.181,
+  "hasty": 0.056,
   "hasty_above_median": false
  },
  "intended": [
   [
-   430.0,
+   400.0,
    200.0
   ],
   [
    470.0,
-   240.0
+   165.0
   ],
   [
-   470.0,
-   110.0
+   620.0,
+   330.0
   ],
   [
-   490.0,
-   260.0
+   700.0,
+   480.0
   ],
   [
-   860.0,
-   420.0
+   830.0,
+   470.0
   ],
   [
-   851.0,
-   428.0
+   790.0,
+   560.0
   ],
   [
-   300.0,
-   450.0
+   835.0,
+   603.0
   ],
   [
-   300.0,
-   520.0
+   830.0,
+   603.0
   ],
   [
-   800.0,
-   600.0
+   829.0,
+   603.0
   ]
  ],
- "recorded_at": "2026-12-10T16:19:43+00:00",
- "seconds": 18.5,
+ "recorded_at": "2026-12-30T15:52:59+00:00",
+ "seconds": 19.9,
  "W": 1151,
  "H": 667,
  "fixations": [
@@ -66,157 +66,157 @@
    333.5
   ],
   [
-   435.7,
-   179.5
+   406.3,
+   177.1
   ],
   [
-   473.2,
-   239.3
+   473.0,
+   164.3
   ],
   [
-   472.7,
-   94.6
+   624.5,
+   303.6
   ],
   [
-   500.5,
-   276.9
+   712.1,
+   499.5
   ],
   [
-   851.2,
-   428.8
+   827.2,
+   472.8
   ],
   [
-   851.0,
-   427.9
+   793.7,
+   549.6
   ],
   [
-   190.8,
-   400.9
+   821.6,
+   597.0
   ],
   [
-   296.8,
-   524.9
+   829.8,
+   603.3
   ],
   [
-   827.0,
-   552.4
+   829.0,
+   602.9
   ]
  ],
  "decision": "found",
  "answer": [
-  832,
-  603
+  829,
+  602
  ],
  "steps": [
   {
-   "observation": "Blurred peripheral view; large white area, blue band at top, orange patch lower right.",
+   "observation": "Blurred periphery; large blue band at top, orange blob bottom right, no clear target shape yet.",
    "decision": "fixate",
-   "x": 430,
+   "x": 400,
    "y": 200,
    "belief_present": 50,
    "fx": 575.5,
    "fy": 333.5,
    "in_tok": 1935,
-   "out_tok": 62
+   "out_tok": 67
   },
   {
-   "observation": "Current view shows Key Map table text; target 'Monitor: Off' not seen yet nearby.",
+   "observation": "Current view shows Hotkey Map panel with list items; target text not yet seen clearly.",
    "decision": "fixate",
    "x": 470,
-   "y": 240,
+   "y": 165,
+   "belief_present": 50,
+   "fx": 406.3,
+   "fy": 177.1,
+   "in_tok": 1991,
+   "out_tok": 63
+  },
+  {
+   "observation": "Key Mapping tab and list visible; no Monitor: Off text seen yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 330,
    "belief_present": 40,
-   "fx": 435.7,
-   "fy": 179.5,
-   "in_tok": 1986,
-   "out_tok": 66
+   "fx": 473.0,
+   "fy": 164.3,
+   "in_tok": 2030,
+   "out_tok": 61
   },
   {
-   "observation": "Key Map table visible; list items read as Win commands, no Monitor Off yet",
+   "observation": "Hotkey Map panel visible; rows of Win operations, no Monitor: Off text seen yet",
    "decision": "fixate",
-   "x": 470,
-   "y": 110,
+   "x": 700,
+   "y": 480,
+   "belief_present": 50,
+   "fx": 624.5,
+   "fy": 303.6,
+   "in_tok": 2067,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at lower right; blurred grey list items near right edge, no clear target text yet.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 470,
    "belief_present": 45,
-   "fx": 473.2,
-   "fy": 239.3,
-   "in_tok": 2028,
-   "out_tok": 65
+   "fx": 712.1,
+   "fy": 499.5,
+   "in_tok": 2110,
+   "out_tok": 63
   },
   {
-   "observation": "Key Map table visible; Win commands listed, no Monitor Off yet seen clearly.",
+   "observation": "Current sharp view shows Media and Win opacity items; no Monitor: Off text yet.",
    "decision": "fixate",
-   "x": 490,
-   "y": 260,
+   "x": 790,
+   "y": 560,
    "belief_present": 40,
-   "fx": 472.7,
-   "fy": 94.6,
-   "in_tok": 2064,
+   "fx": 827.2,
+   "fy": 472.8,
+   "in_tok": 2149,
    "out_tok": 64
   },
   {
-   "observation": "Key Map table seen; Win commands listed, no Monitor Off yet; right side unexplored.",
+   "observation": "Orange-highlighted 'Monitor: Off' item appears near the lower right, just below my gaze.",
    "decision": "fixate",
-   "x": 860,
-   "y": 420,
-   "belief_present": 45,
-   "fx": 500.5,
-   "fy": 276.9,
-   "in_tok": 2104,
-   "out_tok": 66
-  },
-  {
-   "observation": "Right panel shows Volume and Media commands; no Monitor Off seen yet nearby.",
-   "decision": "fixate",
-   "x": 851,
-   "y": 428,
-   "belief_present": 40,
-   "fx": 851.2,
-   "fy": 428.8,
-   "in_tok": 2146,
-   "out_tok": 64
-  },
-  {
-   "observation": "Right panel checked; Volume and Media commands, no Monitor Off. Left lower area unexplored.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 450,
-   "belief_present": 45,
-   "fx": 851.0,
-   "fy": 427.9,
-   "in_tok": 2186,
-   "out_tok": 68
-  },
-  {
-   "observation": "Left lower area blank white; unexplored. Target not seen yet; checking lower left.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 520,
-   "belief_present": 35,
-   "fx": 190.8,
-   "fy": 400.9,
-   "in_tok": 2230,
-   "out_tok": 62
-  },
-  {
-   "observation": "Lower left area blank white; right panel checked; bottom right orange patch unexplored.",
-   "decision": "fixate",
-   "x": 800,
-   "y": 600,
-   "belief_present": 35,
-   "fx": 296.8,
-   "fy": 524.9,
-   "in_tok": 2268,
-   "out_tok": 62
-  },
-  {
-   "observation": "Orange-highlighted 'Monitor: Off' visible in lower right near current gaze, matches target.",
-   "decision": "found",
-   "x": 832,
+   "x": 835,
    "y": 603,
-   "belief_present": 97,
-   "fx": 827.0,
-   "fy": 552.4,
-   "in_tok": 2306,
-   "out_tok": 66
+   "belief_present": 85,
+   "fx": 793.7,
+   "fy": 549.6,
+   "in_tok": 2189,
+   "out_tok": 268
+  },
+  {
+   "observation": "Current sharp view shows Win: Opacity UP and nearby list; orange box Monitor: Off just below gaze.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 603,
+   "belief_present": 92,
+   "fx": 821.6,
+   "fy": 597.0,
+   "in_tok": 2233,
+   "out_tok": 73
+  },
+  {
+   "observation": "Orange-boxed Monitor: Off item is just below gaze; verifying its text.",
+   "decision": "fixate",
+   "x": 829,
+   "y": 603,
+   "belief_present": 90,
+   "fx": 829.8,
+   "fy": 603.3,
+   "in_tok": 2282,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-boxed 'Monitor: Off' item is visible at lower right, matching target text.",
+   "decision": "found",
+   "x": 829,
+   "y": 602,
+   "belief_present": 95,
+   "fx": 829.0,
+   "fy": 602.9,
+   "in_tok": 2320,
+   "out_tok": 63
   }
  ]
 }

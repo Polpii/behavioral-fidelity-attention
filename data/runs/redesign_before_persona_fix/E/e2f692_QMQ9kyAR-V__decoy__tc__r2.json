@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "e2f692_QMQ9kyAR-V__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d7085c",
+  "patience": 18,
+  "speed": 0.177,
+  "hasty": 0.091,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   700.0,
+   650.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   900.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:34:49+00:00",
+ "seconds": 15.1,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   724.2,
+   644.2
+  ],
+  [
+   696.8,
+   704.8
+  ],
+  [
+   897.2,
+   524.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  900,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible; green background regions at lower center and right; need closer look",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2544,
+   "out_tok": 56
+  },
+  {
+   "observation": "Green Acorn label visible near gaze; no Countryside text seen yet; green box lower-right of text block",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 724.2,
+   "fy": 644.2,
+   "in_tok": 2589,
+   "out_tok": 68
+  },
+  {
+   "observation": "Green Acorn box visible; still reading its text, Countryside not yet seen; check the other green area.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 696.8,
+   "fy": 704.8,
+   "in_tok": 2633,
+   "out_tok": 66
+  },
+  {
+   "observation": "Vertical green-background label reading 'ountryside' sits right of gaze, partially sharp inside circle",
+   "decision": "found",
+   "x": 900,
+   "y": 530,
+   "belief_present": 95,
+   "fx": 897.2,
+   "fy": 524.0,
+   "in_tok": 2675,
+   "out_tok": 71
+  }
+ ]
+}

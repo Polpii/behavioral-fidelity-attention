@@ -13,43 +13,43 @@
  "max_steps": 70,
  "persona": {
   "pid": "a68870",
-  "patience": 18,
-  "speed": 0.101,
-  "hasty": 0.228,
+  "patience": 17,
+  "speed": 0.102,
+  "hasty": 0.235,
   "hasty_above_median": true
  },
  "intended": [
   [
-   400.0,
-   330.0
+   300.0,
+   320.0
   ],
   [
-   420.0,
-   500.0
+   200.0,
+   350.0
+  ],
+  [
+   300.0,
+   450.0
   ],
   [
    620.0,
-   455.0
+   470.0
+  ],
+  [
+   480.0,
+   120.0
   ],
   [
    900.0,
+   120.0
+  ],
+  [
+   1030.0,
    330.0
-  ],
-  [
-   1000.0,
-   200.0
-  ],
-  [
-   968.0,
-   290.0
-  ],
-  [
-   1015.0,
-   319.0
   ]
  ],
- "recorded_at": "2026-12-10T16:36:16+00:00",
- "seconds": 15.1,
+ "recorded_at": "2026-12-30T16:18:12+00:00",
+ "seconds": 14.7,
  "W": 1187,
  "H": 668,
  "fixations": [
@@ -58,127 +58,127 @@
    334.0
   ],
   [
-   355.5,
-   335.8
+   232.5,
+   328.9
   ],
   [
-   389.2,
-   502.2
+   193.2,
+   350.5
   ],
   [
-   600.7,
-   416.5
+   288.0,
+   426.1
   ],
   [
-   865.4,
-   322.0
+   582.8,
+   461.4
   ],
   [
-   968.9,
-   182.5
+   418.9,
+   85.7
   ],
   [
-   962.6,
-   283.9
+   875.6,
+   92.6
   ],
   [
-   1002.3,
-   312.2
+   973.0,
+   299.3
   ]
  ],
  "decision": "found",
  "answer": [
   1020,
-  319
+  318
  ],
  "steps": [
   {
-   "observation": "Gaze on grey striped band; text not readable yet, peripheral grey bands visible.",
+   "observation": "Central grey stripe with blue bands; no legible text yet, only blurred periphery.",
    "decision": "fixate",
-   "x": 400,
-   "y": 330,
+   "x": 300,
+   "y": 320,
    "belief_present": 50,
    "fx": 593.5,
    "fy": 334.0,
    "in_tok": 1973,
-   "out_tok": 63
-  },
-  {
-   "observation": "Current fixation shows a message text with timestamp; no disconnect label visible yet, check other grey areas.",
-   "decision": "fixate",
-   "x": 420,
-   "y": 500,
-   "belief_present": 45,
-   "fx": 355.5,
-   "fy": 335.8,
-   "in_tok": 2025,
-   "out_tok": 73
-  },
-  {
-   "observation": "Current fixation shows Hm, guess message text; no disconnect label here yet.",
-   "decision": "fixate",
-   "x": 620,
-   "y": 455,
-   "belief_present": 50,
-   "fx": 389.2,
-   "fy": 502.2,
-   "in_tok": 2069,
-   "out_tok": 60
-  },
-  {
-   "observation": "Current fixation on blue message bubble; no disconnect label visible; check other grey areas.",
-   "decision": "fixate",
-   "x": 900,
-   "y": 330,
-   "belief_present": 40,
-   "fx": 600.7,
-   "fy": 416.5,
-   "in_tok": 2105,
-   "out_tok": 63
-  },
-  {
-   "observation": "Current gaze on grey bubble with a red plus icon; no disconnect label readable here.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 200,
-   "belief_present": 35,
-   "fx": 865.4,
-   "fy": 322.0,
-   "in_tok": 2144,
-   "out_tok": 64
-  },
-  {
-   "observation": "Current gaze on grey avatar panel; no readable disconnect label here, check nearby grey labels.",
-   "decision": "fixate",
-   "x": 968,
-   "y": 290,
-   "belief_present": 40,
-   "fx": 968.9,
-   "fy": 182.5,
-   "in_tok": 2183,
    "out_tok": 67
   },
   {
-   "observation": "Gaze near Stranger panel; a grey button labelled Disconnect appears at lower right.",
+   "observation": "Orange highlighted button at left edge, text unreadable; blue bands dominate, need check near it",
    "decision": "fixate",
-   "x": 1015,
-   "y": 319,
-   "belief_present": 85,
-   "fx": 962.6,
-   "fy": 283.9,
-   "in_tok": 2226,
+   "x": 200,
+   "y": 350,
+   "belief_present": 30,
+   "fx": 232.5,
+   "fy": 328.9,
+   "in_tok": 2024,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current fixation on orange highlighted button at left; text unreadable, other areas blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 450,
+   "belief_present": 50,
+   "fx": 193.2,
+   "fy": 350.5,
+   "in_tok": 2065,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows blue message bubble with 'Haha, yep' text; target not seen yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 288.0,
+   "fy": 426.1,
+   "in_tok": 2104,
    "out_tok": 66
   },
   {
-   "observation": "Disconnect button visible at lower right of Stranger panel, under my gaze.",
+   "observation": "Current gaze on grey bubble with text 'It's like.' ; no 'disconnect' read yet",
+   "decision": "fixate",
+   "x": 480,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 582.8,
+   "fy": 461.4,
+   "in_tok": 2146,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at top center over blue bar; no legible text nearby; upper-right and top areas unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 418.9,
+   "fy": 85.7,
+   "in_tok": 2189,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at top-right blue bar; text unreadable here, right side grey area unchecked.",
+   "decision": "fixate",
+   "x": 1030,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 875.6,
+   "fy": 92.6,
+   "in_tok": 2233,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze near Disconnect button on grey background; text appears to read Disconnect.",
    "decision": "found",
    "x": 1020,
-   "y": 319,
-   "belief_present": 95,
-   "fx": 1002.3,
-   "fy": 312.2,
-   "in_tok": 2268,
-   "out_tok": 59
+   "y": 318,
+   "belief_present": 92,
+   "fx": 973.0,
+   "fy": 299.3,
+   "in_tok": 2273,
+   "out_tok": 60
   }
  ]
 }

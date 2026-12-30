@@ -1,0 +1,298 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0ebc10",
+  "patience": 14,
+  "speed": -0.14,
+  "hasty": 0.311,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   150.0,
+   420.0
+  ],
+  [
+   330.0,
+   330.0
+  ],
+  [
+   330.0,
+   120.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   120.0,
+   395.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   370.0,
+   640.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   620.0,
+   560.0
+  ],
+  [
+   700.0,
+   640.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   700.0,
+   790.0
+  ],
+  [
+   560.0,
+   610.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:24:06+00:00",
+ "seconds": 29.5,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   157.7,
+   435.7
+  ],
+  [
+   361.6,
+   322.6
+  ],
+  [
+   346.0,
+   109.4
+  ],
+  [
+   223.8,
+   425.6
+  ],
+  [
+   108.3,
+   388.7
+  ],
+  [
+   423.2,
+   629.9
+  ],
+  [
+   365.4,
+   642.8
+  ],
+  [
+   295.5,
+   598.7
+  ],
+  [
+   654.5,
+   491.4
+  ],
+  [
+   710.1,
+   593.9
+  ],
+  [
+   706.6,
+   707.6
+  ],
+  [
+   703.1,
+   790.8
+  ],
+  [
+   595.3,
+   590.5
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  595,
+  590
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows people photo centre and pink blob left; no readable text yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1889,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on pink panel with menu items; text reads 21st Century Education, Graduate Programs, Medical Education, not How Do I.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 157.7,
+   "fy": 435.7,
+   "in_tok": 1940,
+   "out_tok": 84
+  },
+  {
+   "observation": "Top area near Health header and dots; no readable How Do I text yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 361.6,
+   "fy": 322.6,
+   "in_tok": 1995,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top photo area shows ABOUT THE SCHOOL label; no How Do I text readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 346.0,
+   "fy": 109.4,
+   "in_tok": 2026,
+   "out_tok": 67
+  },
+  {
+   "observation": "Pink panel menu visible but no How Do I text; left items partly seen.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 395,
+   "belief_present": 45,
+   "fx": 223.8,
+   "fy": 425.6,
+   "in_tok": 2069,
+   "out_tok": 58
+  },
+  {
+   "observation": "Pink Education panel items read; no How Do I label visible yet; lower screen unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 108.3,
+   "fy": 388.7,
+   "in_tok": 2103,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower area near gaze shows pink block and partial 'ay' text; no How Do I readable yet.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 423.2,
+   "fy": 629.9,
+   "in_tok": 2143,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower area shows pink arrow button and partial 'day' text; no How Do I label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 365.4,
+   "fy": 642.8,
+   "in_tok": 2186,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows Apply Today heading; no How Do I label seen yet; lower-right unexplored.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 295.5,
+   "fy": 598.7,
+   "in_tok": 2226,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on right-side photo of men; no readable How Do I label; lower-right area unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 654.5,
+   "fy": 491.4,
+   "in_tok": 2271,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right side shows laptop photo; no How Do I label visible; lower-right area still unseen closely.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 710.1,
+   "fy": 593.9,
+   "in_tok": 2313,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at laptop lower-right; faint text near bottom right reads unclear, possibly lower-right caption.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 790,
+   "belief_present": 55,
+   "fx": 706.6,
+   "fy": 707.6,
+   "in_tok": 2355,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at lower-right caption; text is faint and unclear, no How Do I label seen yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 610,
+   "belief_present": 40,
+   "fx": 703.1,
+   "fy": 790.8,
+   "in_tok": 2402,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower-right caption faint; no How Do I label seen; top-left and top unexplored closely.",
+   "decision": "absent",
+   "x": 595,
+   "y": 590,
+   "belief_present": 15,
+   "fx": 595.3,
+   "fy": 590.5,
+   "in_tok": 2444,
+   "out_tok": 64
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "9dd93b_jUUm0F0RE4__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "201918",
+  "patience": 21,
+  "speed": -0.148,
+  "hasty": 0.049,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1000.0,
+   120.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   1000.0,
+   280.0
+  ],
+  [
+   1100.0,
+   500.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   170.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:02+00:00",
+ "seconds": 20.3,
+ "W": 1186,
+ "H": 667,
+ "fixations": [
+  [
+   593.0,
+   333.5
+  ],
+  [
+   925.3,
+   71.3
+  ],
+  [
+   281.2,
+   602.4
+  ],
+  [
+   666.0,
+   422.4
+  ],
+  [
+   985.1,
+   285.8
+  ],
+  [
+   1085.9,
+   477.8
+  ],
+  [
+   688.9,
+   145.8
+  ],
+  [
+   320.2,
+   148.7
+  ],
+  [
+   183.4,
+   167.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  183,
+  167
+ ],
+ "steps": [
+  {
+   "observation": "Center is blank white; peripheral clutter of grey, orange, pink blobs; no green-banner image visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 593.0,
+   "fy": 333.5,
+   "in_tok": 1985,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on dark grey horizontal bar at top right; not the target image; no green banner seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 925.3,
+   "fy": 71.3,
+   "in_tok": 2046,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current fixation shows green flowers at bottom-left; no travel banner image visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 281.2,
+   "fy": 602.4,
+   "in_tok": 2089,
+   "out_tok": 63
+  },
+  {
+   "observation": "Center white area; peripheral blobs of grey, orange, pink, green; no travel banner seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 666.0,
+   "fy": 422.4,
+   "in_tok": 2128,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current fixation on white area right side; no green travel banner visible in periphery.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 985.1,
+   "fy": 285.8,
+   "in_tok": 2172,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right-bottom area shows grass and flowers; no travel banner visible yet in periphery.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1085.9,
+   "fy": 477.8,
+   "in_tok": 2207,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on white area near top; dark bar above; no travel banner visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 30,
+   "fx": 688.9,
+   "fy": 145.8,
+   "in_tok": 2247,
+   "out_tok": 60
+  },
+  {
+   "observation": "Orange-highlighted thumbnail at left shows a green band, possibly the travel banner.",
+   "decision": "fixate",
+   "x": 170,
+   "y": 175,
+   "belief_present": 60,
+   "fx": 320.2,
+   "fy": 148.7,
+   "in_tok": 2283,
+   "out_tok": 205
+  },
+  {
+   "observation": "Current gaze shows the Travels thumbnail with green banner, matching target image.",
+   "decision": "found",
+   "x": 183,
+   "y": 167,
+   "belief_present": 95,
+   "fx": 183.4,
+   "fy": 167.4,
+   "in_tok": 2323,
+   "out_tok": 58
+  }
+ ]
+}

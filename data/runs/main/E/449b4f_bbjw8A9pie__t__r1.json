@@ -13,35 +13,31 @@
  "max_steps": 70,
  "persona": {
   "pid": "a68870",
-  "patience": 18,
-  "speed": 0.101,
-  "hasty": 0.228,
+  "patience": 17,
+  "speed": 0.102,
+  "hasty": 0.235,
   "hasty_above_median": true
  },
  "intended": [
   [
-   236.0,
-   330.0
-  ],
-  [
-   120.0,
-   330.0
-  ],
-  [
-   124.0,
-   210.0
-  ],
-  [
    240.0,
-   160.0
+   200.0
   ],
   [
-   256.0,
+   233.0,
+   218.0
+  ],
+  [
+   262.0,
+   219.0
+  ],
+  [
+   300.0,
    219.0
   ]
  ],
- "recorded_at": "2026-12-10T15:28:21+00:00",
- "seconds": 9.0,
+ "recorded_at": "2026-12-30T16:05:36+00:00",
+ "seconds": 8.9,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -50,97 +46,82 @@
    366.0
   ],
   [
-   223.7,
-   328.0
+   195.6,
+   192.8
   ],
   [
-   124.8,
-   314.7
+   235.1,
+   211.4
   ],
   [
-   133.5,
-   209.9
+   264.5,
+   219.0
   ],
   [
-   256.2,
-   153.8
-  ],
-  [
-   255.1,
-   215.4
+   304.9,
+   217.1
   ]
  ],
  "decision": "found",
  "answer": [
-  262,
+  290,
   218
  ],
  "steps": [
   {
-   "observation": "Central cluster of colored tiles with partial labels; target text not readable yet, peripheral shows Stat... and Holida...",
+   "observation": "Center shows blurred tiles; text near gaze unreadable; need to check other tiles.",
    "decision": "fixate",
-   "x": 236,
-   "y": 330,
+   "x": 240,
+   "y": 200,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1339,
-   "out_tok": 74
+   "out_tok": 63
   },
   {
-   "observation": "Central tiles show Station and Holiday labels; Seat map not seen yet, check left-side labels.",
+   "observation": "Right-side tiles show icons; upper tiles unreadable; checking the blue icon tile near top-right.",
    "decision": "fixate",
-   "x": 120,
-   "y": 330,
-   "belief_present": 55,
-   "fx": 223.7,
-   "fy": 328.0,
-   "in_tok": 1402,
-   "out_tok": 67
-  },
-  {
-   "observation": "Left column labels Offline routes, Booking date, Budget hotels seen; no Seat map yet.",
-   "decision": "fixate",
-   "x": 124,
-   "y": 210,
+   "x": 233,
+   "y": 218,
    "belief_present": 40,
-   "fx": 124.8,
-   "fy": 314.7,
-   "in_tok": 1445,
-   "out_tok": 67
+   "fx": 195.6,
+   "fy": 192.8,
+   "in_tok": 1391,
+   "out_tok": 69
   },
   {
-   "observation": "Current gaze shows Station status; no Seat map label seen yet; right column top unchecked",
+   "observation": "Current gaze shows a briefcase-like icon tile beside 'Seat map' label, text still blurry",
    "decision": "fixate",
-   "x": 240,
-   "y": 160,
+   "x": 262,
+   "y": 219,
    "belief_present": 40,
-   "fx": 133.5,
-   "fy": 209.9,
-   "in_tok": 1488,
+   "fx": 235.1,
+   "fy": 211.4,
+   "in_tok": 1436,
    "out_tok": 68
   },
   {
-   "observation": "Right column row at y~219 appears to be Seat map label, partially visible but unreadable up close.",
+   "observation": "Label beside the blue icon at my gaze reads like 'Beat map' or 'Seat map'; verifying.",
    "decision": "fixate",
-   "x": 256,
+   "x": 300,
    "y": 219,
-   "belief_present": 70,
-   "fx": 256.2,
-   "fy": 153.8,
-   "in_tok": 1527,
-   "out_tok": 65
+   "belief_present": 55,
+   "fx": 264.5,
+   "fy": 219.0,
+   "in_tok": 1480,
+   "out_tok": 355
   },
   {
-   "observation": "Current gaze at (255,215) is near the Seat map row; label appears to read Seat map in the red circle.",
+   "observation": "Label beside seat icon reads 'eat map', likely 'Seat map'; gaze now near it",
    "decision": "found",
-   "x": 262,
+   "x": 290,
    "y": 218,
-   "belief_present": 92,
-   "fx": 255.1,
-   "fy": 215.4,
-   "in_tok": 1568,
-   "out_tok": 67
+   "belief_present": 85,
+   "fx": 304.9,
+   "fy": 217.1,
+   "in_tok": 1527,
+   "out_tok": 64
   }
  ]
 }

@@ -13,31 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "12a222",
-  "patience": 27,
-  "speed": 0.114,
-  "hasty": 0.146,
+  "patience": 31,
+  "speed": 0.115,
+  "hasty": 0.153,
   "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
-   120.0
+   100.0
+  ],
+  [
+   330.0,
+   45.0
   ],
   [
    60.0,
    20.0
-  ],
-  [
-   40.0,
-   48.0
-  ],
-  [
-   60.0,
-   48.0
   ]
  ],
- "recorded_at": "2026-12-10T16:21:52+00:00",
- "seconds": 8.5,
+ "recorded_at": "2026-12-30T15:56:03+00:00",
+ "seconds": 5.6,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -46,82 +42,67 @@
    366.0
   ],
   [
-   189.1,
-   119.3
+   187.7,
+   99.3
   ],
   [
-   48.8,
-   11.1
+   319.6,
+   36.7
   ],
   [
-   41.8,
-   48.4
-  ],
-  [
-   59.2,
-   47.9
+   72.6,
+   22.9
   ]
  ],
  "decision": "found",
  "answer": [
-  59,
+  40,
   47
  ],
  "steps": [
   {
-   "observation": "Blurred periphery; top shows brownish texture, bottom dark texture; center blank white.",
+   "observation": "Blurred periphery shows light center with dark textured bands at top and bottom; no clear target yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 120,
+   "y": 100,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1373,
-   "out_tok": 64
+   "out_tok": 71
   },
   {
-   "observation": "Current view shows a blurred header area with a red plus; target header bar is not yet seen clearly.",
+   "observation": "Gaze near top bar; a header-like bar with 'Options' text is visible at top, blurred",
    "decision": "fixate",
-   "x": 60,
-   "y": 20,
-   "belief_present": 40,
-   "fx": 189.1,
-   "fy": 119.3,
-   "in_tok": 1426,
+   "x": 330,
+   "y": 45,
+   "belief_present": 35,
+   "fx": 187.7,
+   "fy": 99.3,
+   "in_tok": 1428,
    "out_tok": 70
   },
   {
-   "observation": "Gaze at top-left; header bar with printer icon and back arrow visible, looks like target region.",
-   "decision": "fixate",
-   "x": 40,
-   "y": 48,
-   "belief_present": 70,
-   "fx": 48.8,
-   "fy": 11.1,
-   "in_tok": 1467,
-   "out_tok": 65
-  },
-  {
-   "observation": "Header bar with back arrow and printer icon near top-left, matching target; text blurred under gaze.",
+   "observation": "Top bar with 'Options' text and icons is in the sharp circle, but the target's printer icon is unclear.",
    "decision": "fixate",
    "x": 60,
-   "y": 48,
-   "belief_present": 60,
-   "fx": 41.8,
-   "fy": 48.4,
-   "in_tok": 1508,
-   "out_tok": 66
+   "y": 20,
+   "belief_present": 55,
+   "fx": 319.6,
+   "fy": 36.7,
+   "in_tok": 1469,
+   "out_tok": 70
   },
   {
-   "observation": "Header bar with back arrow and printer icon under gaze, text 'Printer Options' blurred but matches target.",
+   "observation": "Top bar shows printer icon and 'Printer Options' text near gaze; looks like target, verifying.",
    "decision": "found",
-   "x": 59,
+   "x": 40,
    "y": 47,
    "belief_present": 85,
-   "fx": 59.2,
-   "fy": 47.9,
-   "in_tok": 1550,
-   "out_tok": 68
+   "fx": 72.6,
+   "fy": 22.9,
+   "in_tok": 1515,
+   "out_tok": 66
   }
  ]
 }

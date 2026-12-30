@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "a68870",
-  "patience": 18,
-  "speed": 0.101,
-  "hasty": 0.228,
+  "patience": 17,
+  "speed": 0.102,
+  "hasty": 0.235,
   "hasty_above_median": true
  },
  "intended": [
@@ -25,19 +25,35 @@
   ],
   [
    700.0,
-   200.0
+   520.0
   ],
   [
-   790.0,
-   215.0
+   400.0,
+   300.0
   ],
   [
-   800.0,
-   275.0
+   900.0,
+   250.0
+  ],
+  [
+   900.0,
+   280.0
+  ],
+  [
+   880.0,
+   240.0
+  ],
+  [
+   860.0,
+   283.0
+  ],
+  [
+   861.0,
+   280.0
   ]
  ],
- "recorded_at": "2026-12-10T15:05:09+00:00",
- "seconds": 14.5,
+ "recorded_at": "2026-12-30T15:51:14+00:00",
+ "seconds": 20.2,
  "W": 1125,
  "H": 900,
  "fixations": [
@@ -50,26 +66,42 @@
    278.2
   ],
   [
-   718.8,
-   225.2
+   721.4,
+   548.7
   ],
   [
-   785.0,
-   219.0
+   371.7,
+   322.8
   ],
   [
-   804.4,
-   280.7
+   940.2,
+   302.0
+  ],
+  [
+   903.8,
+   274.3
+  ],
+  [
+   881.4,
+   239.3
+  ],
+  [
+   861.3,
+   278.1
+  ],
+  [
+   860.9,
+   279.8
   ]
  ],
  "decision": "found",
  "answer": [
-  812,
-  283
+  860,
+  279
  ],
  "steps": [
   {
-   "observation": "Center shows faded menu text; target is a blue-orange banner with white text, not seen clearly yet.",
+   "observation": "Center shows blurred menu text; target is blue-orange banner with white text, not yet seen clearly.",
    "decision": "fixate",
    "x": 300,
    "y": 300,
@@ -80,48 +112,92 @@
    "out_tok": 67
   },
   {
-   "observation": "Peripheral view shows PG&E SmartMeter image top-left; no clear banner text yet.",
+   "observation": "Peripheral view shows a smart meter image top-left; no clear orange banner seen yet.",
    "decision": "fixate",
    "x": 700,
-   "y": 200,
+   "y": 520,
    "belief_present": 40,
    "fx": 285.3,
    "fy": 278.2,
    "in_tok": 2378,
-   "out_tok": 66
+   "out_tok": 64
   },
   {
-   "observation": "Orange banner at top right with 'Energy' and 'My H' text, similar to target; needs closer check.",
+   "observation": "Current view shows orange text list in center; no Energy Solutions banner seen clearly yet.",
    "decision": "fixate",
-   "x": 790,
-   "y": 215,
-   "belief_present": 60,
-   "fx": 718.8,
-   "fy": 225.2,
-   "in_tok": 2420,
-   "out_tok": 68
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 721.4,
+   "fy": 548.7,
+   "in_tok": 2418,
+   "out_tok": 64
   },
   {
-   "observation": "Orange banner top right reads 'Energy Solutions for My Home'; below it 'My Busin...' banner partly visible.",
+   "observation": "Smart meter image top-left; no orange Energy Solutions banner visible yet; large orange blob top-right.",
    "decision": "fixate",
-   "x": 800,
-   "y": 275,
-   "belief_present": 60,
-   "fx": 785.0,
-   "fy": 219.0,
-   "in_tok": 2464,
-   "out_tok": 75
+   "x": 900,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 371.7,
+   "fy": 322.8,
+   "in_tok": 2458,
+   "out_tok": 70
   },
   {
-   "observation": "Current gaze shows 'My Business' banner partly; text looks like target, verify closely.",
-   "decision": "found",
-   "x": 812,
+   "observation": "Orange banner at top-right with partial 'ess' text; looks like target, needs closer check.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 280,
+   "belief_present": 70,
+   "fx": 940.2,
+   "fy": 302.0,
+   "in_tok": 2504,
+   "out_tok": 64
+  },
+  {
+   "observation": "Orange banner at top-right with partial white text under gaze; looks like target banner.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 240,
+   "belief_present": 75,
+   "fx": 903.8,
+   "fy": 274.3,
+   "in_tok": 2544,
+   "out_tok": 60
+  },
+  {
+   "observation": "Orange banner top-right reads Solutions for Business; target likely the Business banner, needs closer check.",
+   "decision": "fixate",
+   "x": 860,
    "y": 283,
+   "belief_present": 60,
+   "fx": 881.4,
+   "fy": 239.3,
+   "in_tok": 2580,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange My Business banner sits under gaze; looks like target, check closely.",
+   "decision": "fixate",
+   "x": 861,
+   "y": 280,
    "belief_present": 85,
-   "fx": 804.4,
-   "fy": 280.7,
-   "in_tok": 2515,
-   "out_tok": 61
+   "fx": 861.3,
+   "fy": 278.1,
+   "in_tok": 2623,
+   "out_tok": 58
+  },
+  {
+   "observation": "My Business banner under gaze matches target text and arrow closely.",
+   "decision": "found",
+   "x": 860,
+   "y": 279,
+   "belief_present": 92,
+   "fx": 860.9,
+   "fy": 279.8,
+   "in_tok": 2657,
+   "out_tok": 52
   }
  ]
 }

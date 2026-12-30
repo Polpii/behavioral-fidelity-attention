@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "ce9bfe_ycbvDIgE06__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d485f4",
+  "patience": 33,
+  "speed": -0.061,
+  "hasty": 0.271,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   730.0,
+   520.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:24:13+00:00",
+ "seconds": 5.5,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   728.9,
+   522.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  728,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible; cannot read 'Find a Pro' yet in periphery, need to check other areas.",
+   "decision": "fixate",
+   "x": 730,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2546,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on orange-outlined button reading 'Find a Pro' appears centered here; label legible in sharp region.",
+   "decision": "found",
+   "x": 728,
+   "y": 530,
+   "belief_present": 92,
+   "fx": 728.9,
+   "fy": 522.6,
+   "in_tok": 2603,
+   "out_tok": 70
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "81627a_PjpBzTIlgY",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3b43f3",
+  "patience": 50,
+  "speed": 0.159,
+  "hasty": 0.322,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   900.0,
+   150.0
+  ],
+  [
+   1200.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:01:56+00:00",
+ "seconds": 21.1,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1102.6,
+   296.0
+  ],
+  [
+   436.1,
+   349.3
+  ],
+  [
+   219.3,
+   378.1
+  ],
+  [
+   809.0,
+   175.4
+  ],
+  [
+   1254.9,
+   623.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1318,
+  636
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue and red field; gaze on a blue blob, no clear icon visible yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2675,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows a person in dark clothing with red blur; no headphone icon visible here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 1102.6,
+   "fy": 296.0,
+   "in_tok": 2729,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Learn More button and banner text; no headphone icon here, periphery shows large blue banner.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 436.1,
+   "fy": 349.3,
+   "in_tok": 2767,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Sign Up button area; banner text visible, no headphone icon nearby.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 219.3,
+   "fy": 378.1,
+   "in_tok": 2811,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on blue banner area; no headphone icon visible; text unreadable in periphery.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 809.0,
+   "fy": 175.4,
+   "in_tok": 2850,
+   "out_tok": 66
+  },
+  {
+   "observation": "Headphone icon with Electronics label visible near gaze, right of crosshair; looks like target.",
+   "decision": "found",
+   "x": 1318,
+   "y": 636,
+   "belief_present": 90,
+   "fx": 1254.9,
+   "fy": 623.0,
+   "in_tok": 2892,
+   "out_tok": 64
+  }
+ ]
+}

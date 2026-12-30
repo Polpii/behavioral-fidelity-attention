@@ -15,25 +15,25 @@
   "pid": "916ea3",
   "patience": 38,
   "speed": 0.032,
-  "hasty": 0.115,
-  "hasty_above_median": false
+  "hasty": 0.121,
+  "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
-   140.0
+   160.0
   ],
   [
-   130.0,
-   95.0
+   206.0,
+   92.0
   ],
   [
-   100.0,
+   140.0,
    92.0
   ]
  ],
- "recorded_at": "2026-12-10T16:21:47+00:00",
- "seconds": 7.6,
+ "recorded_at": "2026-12-30T15:55:43+00:00",
+ "seconds": 5.9,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,67 +42,67 @@
    366.0
   ],
   [
-   153.5,
-   142.3
+   158.1,
+   162.1
   ],
   [
-   125.4,
-   88.3
+   198.6,
+   81.2
   ],
   [
-   102.1,
-   94.5
+   144.9,
+   97.7
   ]
  ],
  "decision": "found",
  "answer": [
-  102,
-  94
+  144,
+  92
  ],
  "steps": [
   {
-   "observation": "Central keypad with digits 2, 5, 8 visible; no pin code text seen yet in periphery.",
+   "observation": "Pin-code keypad with digits 2, 5, 8 visible; no text reading 'Enter Pin Code' yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 140,
-   "belief_present": 40,
+   "y": 160,
+   "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
-   "in_tok": 1334,
-   "out_tok": 68
+   "in_tok": 1347,
+   "out_tok": 75
   },
   {
-   "observation": "Gaze near title area showing faint Pin Code text; target text likely here, need closer look.",
+   "observation": "Red circle shows partial text 'Code' and 'set your initial pin' near top; target not clearly seen yet.",
    "decision": "fixate",
-   "x": 130,
-   "y": 95,
-   "belief_present": 60,
-   "fx": 153.5,
-   "fy": 142.3,
-   "in_tok": 1391,
-   "out_tok": 63
-  },
-  {
-   "observation": "Current gaze shows faint 'nter Pin Code' text at top; matches target text, checking closer.",
-   "decision": "fixate",
-   "x": 100,
+   "x": 206,
    "y": 92,
-   "belief_present": 80,
-   "fx": 125.4,
-   "fy": 88.3,
-   "in_tok": 1430,
-   "out_tok": 67
+   "belief_present": 55,
+   "fx": 158.1,
+   "fy": 162.1,
+   "in_tok": 1411,
+   "out_tok": 76
   },
   {
-   "observation": "Current gaze shows 'Enter Pin Code' text at top matching target; checking closer.",
+   "observation": "Current fixation shows 'Pin Code' text near top; likely the target field, not fully read yet.",
+   "decision": "fixate",
+   "x": 140,
+   "y": 92,
+   "belief_present": 70,
+   "fx": 198.6,
+   "fy": 81.2,
+   "in_tok": 1458,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current fixation shows 'er Pin Code' text near top-left, matching target style.",
    "decision": "found",
-   "x": 102,
-   "y": 94,
-   "belief_present": 92,
-   "fx": 102.1,
-   "fy": 94.5,
-   "in_tok": 1473,
-   "out_tok": 62
+   "x": 144,
+   "y": 92,
+   "belief_present": 85,
+   "fx": 144.9,
+   "fy": 97.7,
+   "in_tok": 1500,
+   "out_tok": 59
   }
  ]
 }

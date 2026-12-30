@@ -13,23 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "12a222",
-  "patience": 27,
-  "speed": 0.114,
-  "hasty": 0.146,
+  "patience": 31,
+  "speed": 0.115,
+  "hasty": 0.153,
   "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
-   120.0
+   100.0
+  ],
+  [
+   200.0,
+   40.0
   ],
   [
    120.0,
-   50.0
+   45.0
   ]
  ],
- "recorded_at": "2026-12-10T15:13:04+00:00",
- "seconds": 4.6,
+ "recorded_at": "2026-12-30T15:56:36+00:00",
+ "seconds": 5.8,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +42,67 @@
    366.0
   ],
   [
-   189.1,
-   119.3
+   187.7,
+   99.3
   ],
   [
-   113.3,
-   44.7
+   195.8,
+   36.7
+  ],
+  [
+   123.7,
+   45.9
   ]
  ],
  "decision": "found",
  "answer": [
-  113,
-  44
+  123,
+  45
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows blue top band and dark noisy bottom; no clear target yet.",
+   "observation": "Blank white centre; blue textured header at top, dark noise at bottom.",
    "decision": "fixate",
    "x": 206,
-   "y": 120,
-   "belief_present": 10,
+   "y": 100,
+   "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1373,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on grey list row under header; text 'elected' visible, not target; header blue at top.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 187.7,
+   "fy": 99.3,
+   "in_tok": 1420,
    "out_tok": 64
   },
   {
-   "observation": "Current view shows a blue top band with partially visible text; target header not yet seen clearly",
+   "observation": "Top header area shows blue bar with a plus icon; target-like title not yet confirmed; need to check left header region.",
    "decision": "fixate",
    "x": 120,
-   "y": 50,
-   "belief_present": 45,
-   "fx": 189.1,
-   "fy": 119.3,
-   "in_tok": 1426,
-   "out_tok": 66
+   "y": 45,
+   "belief_present": 35,
+   "fx": 195.8,
+   "fy": 36.7,
+   "in_tok": 1460,
+   "out_tok": 75
   },
   {
-   "observation": "Red circle over 'Printer Options' header text at top, matching target; looks like the target.",
+   "observation": "Current gaze shows 'Printer Options' header text in blue bar, looks like target match.",
    "decision": "found",
-   "x": 113,
-   "y": 44,
-   "belief_present": 92,
-   "fx": 113.3,
-   "fy": 44.7,
-   "in_tok": 1463,
-   "out_tok": 60
+   "x": 123,
+   "y": 45,
+   "belief_present": 90,
+   "fx": 123.7,
+   "fy": 45.9,
+   "in_tok": 1506,
+   "out_tok": 61
   }
  ]
 }

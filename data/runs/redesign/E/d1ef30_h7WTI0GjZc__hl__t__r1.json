@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "a68870",
-  "patience": 18,
-  "speed": 0.101,
-  "hasty": 0.228,
+  "patience": 17,
+  "speed": 0.102,
+  "hasty": 0.235,
   "hasty_above_median": true
  },
  "intended": [
@@ -28,16 +28,16 @@
    358.0
   ],
   [
-   60.0,
-   360.0
+   105.0,
+   361.0
   ],
   [
-   80.0,
-   358.0
+   60.0,
+   360.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:37+00:00",
- "seconds": 8.4,
+ "recorded_at": "2026-12-30T16:08:04+00:00",
+ "seconds": 7.0,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -54,74 +54,74 @@
    361.1
   ],
   [
-   63.4,
-   371.1
+   105.1,
+   361.2
   ],
   [
-   78.4,
-   356.5
+   56.7,
+   356.7
   ]
  ],
  "decision": "found",
  "answer": [
-  105,
-  358
+  56,
+  356
  ],
  "steps": [
   {
-   "observation": "Gaze on orange-outlined field with faint '1212' text; need to verify label.",
+   "observation": "Gaze on orange-outlined box with faint text '1212' partially visible; likely a phone field",
    "decision": "fixate",
    "x": 150,
    "y": 358,
-   "belief_present": 60,
+   "belief_present": 55,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1343,
-   "out_tok": 61
+   "out_tok": 65
   },
   {
-   "observation": "Gaze on field with faint '555-1212' text; label partially readable, looks like target.",
+   "observation": "Phone field at gaze shows faint partial text resembling '(212) 555-1212', seems to match target",
    "decision": "fixate",
    "x": 110,
    "y": 358,
    "belief_present": 70,
    "fx": 145.3,
    "fy": 360.3,
-   "in_tok": 1393,
-   "out_tok": 62
+   "in_tok": 1397,
+   "out_tok": 67
   },
   {
-   "observation": "Field at center shows faint phone-number text; current gaze on it, label not clearly legible yet.",
+   "observation": "Current gaze on phone field; faint text resembles target but not clearly read yet.",
+   "decision": "fixate",
+   "x": 105,
+   "y": 361,
+   "belief_present": 70,
+   "fx": 105.7,
+   "fy": 361.1,
+   "in_tok": 1440,
+   "out_tok": 60
+  },
+  {
+   "observation": "Phone field shows faint text resembling target; need closer look at its full content.",
    "decision": "fixate",
    "x": 60,
    "y": 360,
-   "belief_present": 60,
-   "fx": 105.7,
-   "fy": 361.1,
-   "in_tok": 1431,
-   "out_tok": 65
-  },
-  {
-   "observation": "Current gaze on faint phone-number field; text partially readable, looks like target placeholder.",
-   "decision": "fixate",
-   "x": 80,
-   "y": 358,
    "belief_present": 70,
-   "fx": 63.4,
-   "fy": 371.1,
-   "in_tok": 1472,
-   "out_tok": 63
+   "fx": 105.1,
+   "fy": 361.2,
+   "in_tok": 1476,
+   "out_tok": 62
   },
   {
-   "observation": "Orange-outlined field with faint phone-number placeholder text; looks like target but not clearly legible yet.",
+   "observation": "Phone field at gaze shows faint text resembling target; current gaze near its left side.",
    "decision": "found",
-   "x": 105,
-   "y": 358,
-   "belief_present": 80,
-   "fx": 78.4,
-   "fy": 356.5,
-   "in_tok": 1511,
-   "out_tok": 72
+   "x": 56,
+   "y": 356,
+   "belief_present": 85,
+   "fx": 56.7,
+   "fy": 356.7,
+   "in_tok": 1509,
+   "out_tok": 59
   }
  ]
 }

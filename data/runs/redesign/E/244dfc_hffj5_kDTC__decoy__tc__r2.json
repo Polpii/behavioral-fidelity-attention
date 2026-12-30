@@ -15,37 +15,69 @@
   "pid": "916ea3",
   "patience": 38,
   "speed": 0.032,
-  "hasty": 0.115,
-  "hasty_above_median": false
+  "hasty": 0.121,
+  "hasty_above_median": true
  },
  "intended": [
   [
-   300.0,
-   250.0
-  ],
-  [
-   600.0,
+   400.0,
    200.0
   ],
   [
-   960.0,
+   1040.0,
    330.0
   ],
   [
-   1120.0,
+   700.0,
+   120.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   560.0,
+   200.0
+  ],
+  [
+   700.0,
+   85.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   760.0,
+   240.0
+  ],
+  [
+   730.0,
+   180.0
+  ],
+  [
+   620.0,
+   330.0
+  ],
+  [
+   470.0,
+   200.0
+  ],
+  [
+   520.0,
    420.0
   ],
   [
-   640.0,
-   560.0
-  ],
-  [
-   500.0,
-   610.0
+   470.0,
+   540.0
   ]
  ],
- "recorded_at": "2026-12-10T16:35:27+00:00",
- "seconds": 17.5,
+ "recorded_at": "2026-12-30T16:18:13+00:00",
+ "seconds": 31.7,
  "W": 1185,
  "H": 669,
  "fixations": [
@@ -54,112 +86,232 @@
    334.5
   ],
   [
-   280.9,
-   257.3
+   385.2,
+   205.6
   ],
   [
-   590.7,
-   202.6
+   1021.0,
+   335.4
   ],
   [
-   947.7,
-   363.7
+   687.9,
+   153.3
   ],
   [
-   1120.8,
-   425.7
+   701.5,
+   510.9
   ],
   [
-   597.1,
-   610.4
+   530.6,
+   234.5
   ],
   [
-   504.9,
-   614.7
+   711.3,
+   96.0
+  ],
+  [
+   657.2,
+   292.7
+  ],
+  [
+   696.5,
+   208.0
+  ],
+  [
+   761.1,
+   238.8
+  ],
+  [
+   733.6,
+   190.4
+  ],
+  [
+   633.2,
+   322.8
+  ],
+  [
+   497.3,
+   160.2
+  ],
+  [
+   504.2,
+   418.6
+  ],
+  [
+   475.2,
+   521.5
   ]
  ],
  "decision": "found",
  "answer": [
-  481,
+  480,
   591
  ],
  "steps": [
   {
-   "observation": "Central dark image shows a man in suit; no readable Spy label yet, peripheral text unreadable.",
+   "observation": "Central figure in suit with blurred dark background; no readable label yet, need closer look.",
    "decision": "fixate",
-   "x": 300,
-   "y": 250,
-   "belief_present": 50,
-   "fx": 592.5,
-   "fy": 334.5,
-   "in_tok": 1950,
-   "out_tok": 67
-  },
-  {
-   "observation": "Woman portrait on left in sharp focus; no Spy label visible here; checking the dark central image.",
-   "decision": "fixate",
-   "x": 600,
+   "x": 400,
    "y": 200,
    "belief_present": 40,
-   "fx": 280.9,
-   "fy": 257.3,
-   "in_tok": 2006,
-   "out_tok": 71
+   "fx": 592.5,
+   "fy": 334.5,
+   "in_tok": 1963,
+   "out_tok": 61
   },
   {
-   "observation": "Man in hat on dark background; no Spy label visible near gaze; checking the right side.",
+   "observation": "Peripheral view shows blurred figures; no readable Spy label near gaze, still searching elsewhere.",
    "decision": "fixate",
-   "x": 960,
+   "x": 1040,
    "y": 330,
-   "belief_present": 40,
-   "fx": 590.7,
-   "fy": 202.6,
-   "in_tok": 2048,
-   "out_tok": 62
+   "belief_present": 50,
+   "fx": 385.2,
+   "fy": 205.6,
+   "in_tok": 2013,
+   "out_tok": 70
   },
   {
-   "observation": "Right side shows blurred woman figures; no black label with Spy visible yet.",
+   "observation": "Right figure in purple top; no readable Spy label, dark background absent here",
    "decision": "fixate",
-   "x": 1120,
-   "y": 420,
+   "x": 700,
+   "y": 120,
    "belief_present": 40,
-   "fx": 947.7,
-   "fy": 363.7,
-   "in_tok": 2086,
+   "fx": 1021.0,
+   "fy": 335.4,
+   "in_tok": 2059,
+   "out_tok": 57
+  },
+  {
+   "observation": "Dark background top-center with man in hat; orange-outlined element above, unreadable; keep searching the black area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 687.9,
+   "fy": 153.3,
+   "in_tok": 2092,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on suit jacket of central figure; no readable Spy label here yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 701.5,
+   "fy": 510.9,
+   "in_tok": 2137,
    "out_tok": 60
   },
   {
-   "observation": "Right side shows woman in jeans; no black Spy label visible in periphery.",
+   "observation": "Dark background around man in hat; no readable Spy label yet, check orange element above.",
    "decision": "fixate",
-   "x": 640,
-   "y": 560,
-   "belief_present": 40,
-   "fx": 1120.8,
-   "fy": 425.7,
-   "in_tok": 2122,
-   "out_tok": 59
-  },
-  {
-   "observation": "Bottom of dark central image shows small caption text 'strangers discuss your question', no Spy label yet.",
-   "decision": "fixate",
-   "x": 500,
-   "y": 610,
+   "x": 700,
+   "y": 85,
    "belief_present": 45,
-   "fx": 597.1,
-   "fy": 610.4,
-   "in_tok": 2157,
-   "out_tok": 68
+   "fx": 530.6,
+   "fy": 234.5,
+   "in_tok": 2173,
+   "out_tok": 60
   },
   {
-   "observation": "Sharp view shows 'Spy' title in black caption at bottom of central image.",
-   "decision": "found",
-   "x": 481,
-   "y": 591,
-   "belief_present": 95,
-   "fx": 504.9,
-   "fy": 614.7,
-   "in_tok": 2201,
+   "observation": "Orange-outlined element above hat is still unreadable; black background areas checked, no Spy label seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 711.3,
+   "fy": 96.0,
+   "in_tok": 2209,
+   "out_tok": 67
+  },
+  {
+   "observation": "Central figure dominates; orange element above hat unreadable; black background areas not yet fully checked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 657.2,
+   "fy": 292.7,
+   "in_tok": 2252,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dark background right of hat still unchecked; orange element above unreadable; keep searching black areas.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 696.5,
+   "fy": 208.0,
+   "in_tok": 2293,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on dark background right of hat; no readable Spy label yet.",
+   "decision": "fixate",
+   "x": 730,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 761.1,
+   "fy": 238.8,
+   "in_tok": 2334,
    "out_tok": 58
+  },
+  {
+   "observation": "Dark background right of hat checked; still no readable Spy label; orange element above unreadable.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 733.6,
+   "fy": 190.4,
+   "in_tok": 2368,
+   "out_tok": 63
+  },
+  {
+   "observation": "Central dark background checked; no Spy label seen yet. Remaining dark areas lower-left of figure unchecked.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 633.2,
+   "fy": 322.8,
+   "in_tok": 2407,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dark areas lower-left of central figure unchecked; blurred periphery shows no label yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 497.3,
+   "fy": 160.2,
+   "in_tok": 2455,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on left dark region of central figure; still no readable Spy label; check lower-left dark areas.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 504.2,
+   "fy": 418.6,
+   "in_tok": 2496,
+   "out_tok": 67
+  },
+  {
+   "observation": "Small white label reading Spy sits on the dark panel bottom-left, inside the sharp circle.",
+   "decision": "found",
+   "x": 480,
+   "y": 591,
+   "belief_present": 90,
+   "fx": 475.2,
+   "fy": 521.5,
+   "in_tok": 2539,
+   "out_tok": 252
   }
  ]
 }

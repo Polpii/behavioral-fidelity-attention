@@ -13,23 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "953b55",
-  "patience": 34,
-  "speed": 0.03,
-  "hasty": 0.53,
+  "patience": 35,
+  "speed": 0.028,
+  "hasty": 0.537,
   "hasty_above_median": true
  },
  "intended": [
   [
    320.0,
-   330.0
-  ],
-  [
-   318.0,
-   384.0
+   340.0
   ]
  ],
- "recorded_at": "2026-12-10T16:37:26+00:00",
- "seconds": 5.4,
+ "recorded_at": "2026-12-30T16:19:06+00:00",
+ "seconds": 3.3,
  "W": 1186,
  "H": 665,
  "fixations": [
@@ -39,11 +35,7 @@
   ],
   [
    334.9,
-   318.0
-  ],
-  [
-   316.2,
-   381.7
+   328.0
   ]
  ],
  "decision": "found",
@@ -53,37 +45,26 @@
  ],
  "steps": [
   {
-   "observation": "Center is dark; blue blobs left and right, possibly UI panels; need to inspect.",
+   "observation": "Center is empty dark; blue blobs left and right, possibly text clusters there.",
    "decision": "fixate",
    "x": 320,
-   "y": 330,
+   "y": 340,
    "belief_present": 50,
    "fx": 593.0,
    "fy": 332.5,
    "in_tok": 1965,
-   "out_tok": 63
+   "out_tok": 60
   },
   {
-   "observation": "Left panel shows buttons; Lookup-like orange-outlined button at bottom, text unclear.",
-   "decision": "fixate",
-   "x": 318,
-   "y": 384,
-   "belief_present": 60,
-   "fx": 334.9,
-   "fy": 318.0,
-   "in_tok": 2017,
-   "out_tok": 67
-  },
-  {
-   "observation": "Orange-outlined button at gaze reads Lookup, matching target label and blue background.",
+   "observation": "Lookup button visible at lower left of menu, orange highlight, text readable.",
    "decision": "found",
    "x": 316,
    "y": 385,
    "belief_present": 92,
-   "fx": 316.2,
-   "fy": 381.7,
-   "in_tok": 2060,
-   "out_tok": 65
+   "fx": 334.9,
+   "fy": 328.0,
+   "in_tok": 2014,
+   "out_tok": 57
   }
  ]
 }

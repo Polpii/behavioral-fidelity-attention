@@ -14,66 +14,50 @@
  "persona": {
   "pid": "fbdb15",
   "patience": 46,
-  "speed": 0.084,
-  "hasty": 0.135,
-  "hasty_above_median": true
+  "speed": 0.102,
+  "hasty": 0.12,
+  "hasty_above_median": false
  },
  "intended": [
+  [
+   640.0,
+   180.0
+  ],
   [
    1000.0,
    300.0
   ],
   [
    300.0,
-   470.0
+   330.0
+  ],
+  [
+   1000.0,
+   520.0
+  ],
+  [
+   920.0,
+   590.0
+  ],
+  [
+   200.0,
+   600.0
   ],
   [
    700.0,
-   560.0
+   600.0
   ],
   [
    400.0,
-   200.0
-  ],
-  [
-   700.0,
-   130.0
-  ],
-  [
-   450.0,
-   130.0
-  ],
-  [
-   1090.0,
-   200.0
-  ],
-  [
-   1000.0,
-   260.0
-  ],
-  [
-   1000.0,
-   560.0
-  ],
-  [
-   640.0,
    600.0
   ],
   [
-   640.0,
-   600.0
-  ],
-  [
-   560.0,
-   600.0
-  ],
-  [
-   490.0,
-   592.0
+   520.0,
+   595.0
   ]
  ],
- "recorded_at": "2026-12-10T16:19:41+00:00",
- "seconds": 29.9,
+ "recorded_at": "2026-12-30T15:52:39+00:00",
+ "seconds": 21.3,
  "W": 1185,
  "H": 669,
  "fixations": [
@@ -82,217 +66,157 @@
    334.5
   ],
   [
-   1035.9,
-   369.5
+   654.2,
+   207.5
   ],
   [
-   325.6,
-   487.9
+   1012.3,
+   308.6
   ],
   [
-   717.4,
-   569.7
+   332.5,
+   348.1
   ],
   [
-   382.9,
-   206.7
+   975.8,
+   529.4
   ],
   [
-   702.6,
-   154.3
+   920.7,
+   596.1
   ],
   [
-   443.7,
-   139.7
+   182.1,
+   627.7
   ],
   [
-   1035.9,
-   159.1
+   656.8,
+   567.3
   ],
   [
-   995.3,
-   265.3
+   388.5,
+   612.7
   ],
   [
-   967.2,
-   557.8
-  ],
-  [
-   615.8,
-   579.0
-  ],
-  [
-   632.7,
-   597.5
-  ],
-  [
-   546.2,
-   600.1
-  ],
-  [
-   482.7,
-   580.5
+   505.2,
+   594.0
   ]
  ],
  "decision": "found",
  "answer": [
-  489,
-  590
+  480,
+  591
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows a man in suit; no clear 'Spy' text visible yet outside gaze circle.",
+   "observation": "Central dark-suited man with blurred periphery; current gaze on his jacket, no target seen yet.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 300,
-   "belief_present": 35,
+   "x": 640,
+   "y": 180,
+   "belief_present": 40,
    "fx": 592.5,
    "fy": 334.5,
-   "in_tok": 1965,
-   "out_tok": 77
-  },
-  {
-   "observation": "Peripheral view shows people and a blurred cover; no readable Spy text near gaze.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 470,
-   "belief_present": 30,
-   "fx": 1035.9,
-   "fy": 369.5,
-   "in_tok": 2026,
-   "out_tok": 63
-  },
-  {
-   "observation": "Current view shows a woman with child; no readable Spy text nearby yet.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 560,
-   "belief_present": 40,
-   "fx": 325.6,
-   "fy": 487.9,
-   "in_tok": 2065,
-   "out_tok": 58
-  },
-  {
-   "observation": "Current view shows a suit jacket corner with small text; no Spy text clear yet.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 200,
-   "belief_present": 40,
-   "fx": 717.4,
-   "fy": 569.7,
-   "in_tok": 2099,
-   "out_tok": 61
-  },
-  {
-   "observation": "Gaze on blank white area top of left panel; no Spy text visible here.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 130,
-   "belief_present": 40,
-   "fx": 382.9,
-   "fy": 206.7,
-   "in_tok": 2136,
-   "out_tok": 58
-  },
-  {
-   "observation": "Gaze on man's hat area; no readable Spy text, check the top-left panel edges next.",
-   "decision": "fixate",
-   "x": 450,
-   "y": 130,
-   "belief_present": 35,
-   "fx": 702.6,
-   "fy": 154.3,
-   "in_tok": 2170,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gaze on blank top area; no Spy text visible; remaining unexamined regions include right panel top and bottom.",
-   "decision": "fixate",
-   "x": 1090,
-   "y": 200,
-   "belief_present": 40,
-   "fx": 443.7,
-   "fy": 139.7,
-   "in_tok": 2210,
-   "out_tok": 72
-  },
-  {
-   "observation": "Right panel top region is blank; no Spy text seen yet, remaining areas unchecked.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 260,
-   "belief_present": 35,
-   "fx": 1035.9,
-   "fy": 159.1,
-   "in_tok": 2258,
-   "out_tok": 65
-  },
-  {
-   "observation": "Right panel bottom and lower areas unexamined; no Spy text found yet.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 560,
-   "belief_present": 35,
-   "fx": 995.3,
-   "fy": 265.3,
-   "in_tok": 2298,
-   "out_tok": 61
-  },
-  {
-   "observation": "Bottom caption near gaze reads 'question' and 'stranger', not Spy; check middle caption.",
-   "decision": "fixate",
-   "x": 640,
-   "y": 600,
-   "belief_present": 45,
-   "fx": 967.2,
-   "fy": 557.8,
-   "in_tok": 2334,
-   "out_tok": 261
-  },
-  {
-   "observation": "Current gaze on middle caption area; text is blurred, bottom captions unreadable; no Spy seen yet.",
-   "decision": "fixate",
-   "x": 640,
-   "y": 600,
-   "belief_present": 35,
-   "fx": 615.8,
-   "fy": 579.0,
-   "in_tok": 2378,
-   "out_tok": 71
-  },
-  {
-   "observation": "Current gaze on middle caption; bottom captions blurred, no Spy text seen yet.",
-   "decision": "fixate",
-   "x": 560,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 632.7,
-   "fy": 597.5,
-   "in_tok": 2425,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gaze near middle caption; orange 'Spy' button appears just left of gaze, partially visible.",
-   "decision": "fixate",
-   "x": 490,
-   "y": 592,
-   "belief_present": 75,
-   "fx": 546.2,
-   "fy": 600.1,
-   "in_tok": 2465,
+   "in_tok": 1960,
    "out_tok": 67
   },
   {
-   "observation": "Orange Spy button sits just left of gaze at current circle, matching target text.",
-   "decision": "found",
-   "x": 489,
+   "observation": "Gaze on man's face with cap; no Spy text visible yet, periphery blurred.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 654.2,
+   "fy": 207.5,
+   "in_tok": 2016,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on woman in purple; no Spy text visible, periphery blurred, left side unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 1012.3,
+   "fy": 308.6,
+   "in_tok": 2056,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on woman's hair at left; no Spy text visible; left side mostly unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 520,
+   "belief_present": 30,
+   "fx": 332.5,
+   "fy": 348.1,
+   "in_tok": 2099,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom area shows a dark label bar with partial text, unreadable; checking it.",
+   "decision": "fixate",
+   "x": 920,
    "y": 590,
-   "belief_present": 92,
-   "fx": 482.7,
-   "fy": 580.5,
-   "in_tok": 2508,
-   "out_tok": 57
+   "belief_present": 35,
+   "fx": 975.8,
+   "fy": 529.4,
+   "in_tok": 2140,
+   "out_tok": 61
+  },
+  {
+   "observation": "Dark label bar at bottom right shows 'Discuss a question' text, not Spy; checking other areas.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 920.7,
+   "fy": 596.1,
+   "in_tok": 2177,
+   "out_tok": 69
+  },
+  {
+   "observation": "Dark label bar at bottom left reads 'Chat', not Spy; checking remaining areas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 182.1,
+   "fy": 627.7,
+   "in_tok": 2222,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom label bars read Chat and Discuss a question; no Spy text found yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 656.8,
+   "fy": 567.3,
+   "in_tok": 2264,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bottom label bars read Chat and Discuss; the middle bar text is partly hidden, still unchecked.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 595,
+   "belief_present": 45,
+   "fx": 388.5,
+   "fy": 612.7,
+   "in_tok": 2302,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze near Spy button region; Spy label visible in red circle at bottom middle.",
+   "decision": "found",
+   "x": 480,
+   "y": 591,
+   "belief_present": 95,
+   "fx": 505.2,
+   "fy": 594.0,
+   "in_tok": 2348,
+   "out_tok": 60
   }
  ]
 }

@@ -1,0 +1,203 @@
+{
+ "agent": "E",
+ "task_id": "449b4f_bbjw8A9pie__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a68870",
+  "patience": 18,
+  "speed": 0.101,
+  "hasty": 0.228,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   240.0,
+   322.0
+  ],
+  [
+   110.0,
+   200.0
+  ],
+  [
+   100.0,
+   275.0
+  ],
+  [
+   130.0,
+   384.0
+  ],
+  [
+   250.0,
+   455.0
+  ],
+  [
+   150.0,
+   530.0
+  ],
+  [
+   300.0,
+   150.0
+  ],
+  [
+   305.0,
+   219.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:26+00:00",
+ "seconds": 15.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   225.4,
+   319.6
+  ],
+  [
+   117.7,
+   175.5
+  ],
+  [
+   109.1,
+   274.9
+  ],
+  [
+   145.3,
+   378.1
+  ],
+  [
+   248.3,
+   447.8
+  ],
+  [
+   142.8,
+   515.6
+  ],
+  [
+   352.6,
+   187.8
+  ],
+  [
+   301.1,
+   220.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  301,
+  220
+ ],
+ "steps": [
+  {
+   "observation": "Central grid of icons with blurred text; labels partially readable at edges, none yet reads Seat map.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 322,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1339,
+   "out_tok": 67
+  },
+  {
+   "observation": "Central grid of icons; labels blurred; no Seat map visible yet, check upper-left area",
+   "decision": "fixate",
+   "x": 110,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 225.4,
+   "fy": 319.6,
+   "in_tok": 1395,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current fixation shows Trains by no. and Station status; no Seat map nearby; check left column lower entries.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 275,
+   "belief_present": 60,
+   "fx": 117.7,
+   "fy": 175.5,
+   "in_tok": 1435,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Offline routes and Booking date; no Seat map yet, lower entries unchecked.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 384,
+   "belief_present": 40,
+   "fx": 109.1,
+   "fy": 274.9,
+   "in_tok": 1480,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows Budget hotels and Holiday items; Seat map not seen yet, check lower entries.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 455,
+   "belief_present": 60,
+   "fx": 145.3,
+   "fy": 378.1,
+   "in_tok": 1523,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows bus ticket and blurred lower entries; Seat map not seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 530,
+   "belief_present": 50,
+   "fx": 248.3,
+   "fy": 447.8,
+   "in_tok": 1567,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows bottom offer text; no Seat map label seen yet, upper-right area unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 142.8,
+   "fy": 515.6,
+   "in_tok": 1606,
+   "out_tok": 67
+  },
+  {
+   "observation": "Highlighted cell near gaze at right column shows blurred label, possibly Seat map.",
+   "decision": "fixate",
+   "x": 305,
+   "y": 219,
+   "belief_present": 60,
+   "fx": 352.6,
+   "fy": 187.8,
+   "in_tok": 1649,
+   "out_tok": 242
+  },
+  {
+   "observation": "Gaze on highlighted cell reads Seat map clearly; target found at this location.",
+   "decision": "found",
+   "x": 301,
+   "y": 220,
+   "belief_present": 95,
+   "fx": 301.1,
+   "fy": 220.2,
+   "in_tok": 1688,
+   "out_tok": 59
+  }
+ ]
+}

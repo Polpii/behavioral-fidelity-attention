@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "b07d73",
-  "patience": 18,
-  "speed": 0.113,
-  "hasty": 0.216,
+  "patience": 20,
+  "speed": 0.11,
+  "hasty": 0.219,
   "hasty_above_median": true
  },
  "intended": [
@@ -24,32 +24,44 @@
    335.0
   ],
   [
-   375.0,
+   380.0,
    330.0
   ],
   [
-   376.0,
-   430.0
+   381.0,
+   435.0
   ],
   [
-   362.0,
+   366.0,
+   545.0
+  ],
+  [
+   700.0,
    540.0
   ],
   [
-   376.0,
+   700.0,
+   300.0
+  ],
+  [
+   380.0,
+   200.0
+  ],
+  [
+   375.0,
    215.0
   ],
   [
-   240.0,
+   250.0,
    220.0
   ],
   [
-   250.0,
-   325.0
+   150.0,
+   300.0
   ]
  ],
- "recorded_at": "2026-12-10T16:28:02+00:00",
- "seconds": 26.1,
+ "recorded_at": "2026-12-30T16:06:11+00:00",
+ "seconds": 22.1,
  "W": 1185,
  "H": 666,
  "fixations": [
@@ -62,38 +74,50 @@
    337.0
   ],
   [
-   376.2,
-   336.2
+   381.1,
+   335.9
   ],
   [
-   362.6,
-   426.0
+   366.8,
+   430.8
   ],
   [
-   385.5,
-   535.2
+   389.5,
+   540.2
   ],
   [
-   365.3,
-   236.2
+   689.7,
+   560.5
   ],
   [
-   247.9,
-   213.1
+   716.4,
+   285.7
   ],
   [
-   237.5,
-   344.7
+   341.4,
+   260.9
+  ],
+  [
+   379.8,
+   209.9
+  ],
+  [
+   258.1,
+   232.1
+  ],
+  [
+   187.0,
+   278.5
   ]
  ],
  "decision": "found",
  "answer": [
-  237,
-  344
+  212,
+  325
  ],
  "steps": [
   {
-   "observation": "Gaze at center; partial text 'TuTiTu' and 'English' nearby, left edge shows 'ia' text fragment.",
+   "observation": "Gaze centre shows blurred teal area; partial text 'ia' to the left at edge of dark panel.",
    "decision": "fixate",
    "x": 470,
    "y": 335,
@@ -101,84 +125,117 @@
    "fx": 592.5,
    "fy": 333.0,
    "in_tok": 1966,
-   "out_tok": 77
+   "out_tok": 69
   },
   {
-   "observation": "Gaze on Kids Pedia tile; text readable but not the target; check other tiles",
+   "observation": "Current view shows Kids Pedia text; target 'appu series' not visible yet, check nearby panels.",
    "decision": "fixate",
-   "x": 375,
+   "x": 380,
    "y": 330,
-   "belief_present": 40,
+   "belief_present": 45,
    "fx": 469.5,
    "fy": 337.0,
-   "in_tok": 2032,
-   "out_tok": 67
-  },
-  {
-   "observation": "Kids Pedia tile read; not target. Tiles above and below unreadable; check the tile below.",
-   "decision": "fixate",
-   "x": 376,
-   "y": 430,
-   "belief_present": 50,
-   "fx": 376.2,
-   "fy": 336.2,
-   "in_tok": 2070,
-   "out_tok": 66
-  },
-  {
-   "observation": "Current tile shows a green cube character, text partly 'Ele...Box', not 'appu series'; check tile above or below.",
-   "decision": "fixate",
-   "x": 362,
-   "y": 540,
-   "belief_present": 50,
-   "fx": 362.6,
-   "fy": 426.0,
-   "in_tok": 2112,
+   "in_tok": 2024,
    "out_tok": 73
   },
   {
-   "observation": "Current tile shows Hooray Kids; text not target. Other tiles above unreadable, check top tile.",
+   "observation": "Kids Pedia tile sharp; no appu series text here; check lower tile panel",
    "decision": "fixate",
-   "x": 376,
-   "y": 215,
+   "x": 381,
+   "y": 435,
+   "belief_present": 60,
+   "fx": 381.1,
+   "fy": 335.9,
+   "in_tok": 2068,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on Sleep Box-like tile; text partly visible, no appu series label yet.",
+   "decision": "fixate",
+   "x": 366,
+   "y": 545,
+   "belief_present": 60,
+   "fx": 366.8,
+   "fy": 430.8,
+   "in_tok": 2105,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on Hoopla Kidz tile; no appu series label visible yet, check other panels.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 540,
    "belief_present": 50,
-   "fx": 385.5,
-   "fy": 535.2,
-   "in_tok": 2161,
+   "fx": 389.5,
+   "fy": 540.2,
+   "in_tok": 2145,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on TuTiTu Songs tile; no appu series label visible, check top area",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 689.7,
+   "fy": 560.5,
+   "in_tok": 2187,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on TuTiTu Language tile; text reads English to Chinese, not appu series. Top-left tile unchecked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 716.4,
+   "fy": 285.7,
+   "in_tok": 2225,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on Kids TV tile area; text unreadable, top-left tile unchecked, no appu series seen yet.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 215,
+   "belief_present": 60,
+   "fx": 341.4,
+   "fy": 260.9,
+   "in_tok": 2277,
+   "out_tok": 73
+  },
+  {
+   "observation": "Kids TV tile sharp-ish; no appu series label; left panel 'TV' area unchecked",
+   "decision": "fixate",
+   "x": 250,
+   "y": 220,
+   "belief_present": 45,
+   "fx": 379.8,
+   "fy": 209.9,
+   "in_tok": 2326,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows TuTiTu TV tile; left-side tile under it partly hidden, unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 258.1,
+   "fy": 232.1,
+   "in_tok": 2369,
    "out_tok": 68
   },
   {
-   "observation": "Kids TV tile under gaze, text partly readable as Kids TV, not appu series; left tiles unclear",
-   "decision": "fixate",
-   "x": 240,
-   "y": 220,
-   "belief_present": 40,
-   "fx": 365.3,
-   "fy": 236.2,
-   "in_tok": 2205,
-   "out_tok": 70
-  },
-  {
-   "observation": "Orange-highlighted tile on the left is unread; its label is blurred from here.",
-   "decision": "fixate",
-   "x": 250,
-   "y": 325,
-   "belief_present": 35,
-   "fx": 247.9,
-   "fy": 213.1,
-   "in_tok": 2251,
-   "out_tok": 220
-  },
-  {
-   "observation": "Orange-highlighted tile at left reads 'Appu Series' clearly now under gaze.",
+   "observation": "Gaze near Appu Series tile; label partly visible under cursor, reads 'Appu Series' area.",
    "decision": "found",
-   "x": 237,
-   "y": 344,
-   "belief_present": 95,
-   "fx": 237.5,
-   "fy": 344.7,
-   "in_tok": 2287,
-   "out_tok": 63
+   "x": 212,
+   "y": 325,
+   "belief_present": 90,
+   "fx": 187.0,
+   "fy": 278.5,
+   "in_tok": 2413,
+   "out_tok": 72
   }
  ]
 }

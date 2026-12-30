@@ -1,0 +1,545 @@
+{
+ "agent": "E",
+ "task_id": "5e2ff9_kwwRbupiXD__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "015f21",
+  "patience": 30,
+  "speed": -0.008,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   100.0,
+   150.0
+  ],
+  [
+   200.0,
+   260.0
+  ],
+  [
+   60.0,
+   330.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   150.0,
+   470.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   362.0,
+   507.0
+  ],
+  [
+   240.0,
+   260.0
+  ],
+  [
+   330.0,
+   160.0
+  ],
+  [
+   60.0,
+   250.0
+  ],
+  [
+   46.0,
+   225.0
+  ],
+  [
+   45.0,
+   224.0
+  ],
+  [
+   50.0,
+   225.0
+  ],
+  [
+   50.0,
+   225.0
+  ],
+  [
+   46.0,
+   224.0
+  ],
+  [
+   46.0,
+   226.0
+  ],
+  [
+   48.0,
+   226.0
+  ],
+  [
+   46.0,
+   226.0
+  ],
+  [
+   45.0,
+   226.0
+  ],
+  [
+   44.0,
+   226.0
+  ],
+  [
+   44.0,
+   228.0
+  ],
+  [
+   44.0,
+   226.0
+  ],
+  [
+   43.0,
+   226.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:40:18+00:00",
+ "seconds": 40.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   79.6,
+   122.9
+  ],
+  [
+   203.9,
+   260.9
+  ],
+  [
+   69.0,
+   354.0
+  ],
+  [
+   193.6,
+   442.9
+  ],
+  [
+   306.4,
+   596.8
+  ],
+  [
+   289.6,
+   309.5
+  ],
+  [
+   121.0,
+   338.0
+  ],
+  [
+   123.9,
+   463.9
+  ],
+  [
+   313.7,
+   399.6
+  ],
+  [
+   369.1,
+   520.8
+  ],
+  [
+   208.4,
+   226.8
+  ],
+  [
+   314.6,
+   159.7
+  ],
+  [
+   84.9,
+   286.3
+  ],
+  [
+   34.4,
+   224.7
+  ],
+  [
+   43.1,
+   225.3
+  ],
+  [
+   50.2,
+   224.6
+  ],
+  [
+   50.0,
+   225.1
+  ],
+  [
+   46.3,
+   224.0
+  ],
+  [
+   46.0,
+   226.4
+  ],
+  [
+   47.9,
+   225.7
+  ],
+  [
+   45.6,
+   226.1
+  ],
+  [
+   44.9,
+   226.1
+  ],
+  [
+   43.9,
+   226.1
+  ],
+  [
+   43.8,
+   228.1
+  ],
+  [
+   43.9,
+   226.3
+  ],
+  [
+   43.0,
+   225.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  45,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Central area is blank light grey; peripheral blobs at top and bottom, no readable text yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows Location section and Custom Location; 'Age' not seen yet, check lower area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 79.6,
+   "fy": 122.9,
+   "in_tok": 1376,
+   "out_tok": 65
+  },
+  {
+   "observation": "Central area shows BASIC header and blank grey; no Age label visible yet in sharp view.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 203.9,
+   "fy": 260.9,
+   "in_tok": 1417,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on empty grey area left side; no Age label visible in sharp view yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 69.0,
+   "fy": 354.0,
+   "in_tok": 1457,
+   "out_tok": 61
+  },
+  {
+   "observation": "Central area blank grey; no Age label visible; lower half unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 193.6,
+   "fy": 442.9,
+   "in_tok": 1494,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current gaze lands on blank grey area near lower right; no Age label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 306.4,
+   "fy": 596.8,
+   "in_tok": 1526,
+   "out_tok": 61
+  },
+  {
+   "observation": "Central area blank grey; no Age label seen; upper-middle region below BASIC unchecked",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 289.6,
+   "fy": 309.5,
+   "in_tok": 1563,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on blank grey centre; unchecked areas remain mid-lower left and centre-right below BASIC.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 121.0,
+   "fy": 338.0,
+   "in_tok": 1603,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on blank grey area; mid-left and centre-right below BASIC unchecked, no Age label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 123.9,
+   "fy": 463.9,
+   "in_tok": 1650,
+   "out_tok": 72
+  },
+  {
+   "observation": "Central area still blank grey; orange blob right side unchecked, possibly a label",
+   "decision": "fixate",
+   "x": 362,
+   "y": 507,
+   "belief_present": 45,
+   "fx": 313.7,
+   "fy": 399.6,
+   "in_tok": 1698,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze on orange-outlined blank box; no readable Age label here yet, surrounding area unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 369.1,
+   "fy": 520.8,
+   "in_tok": 1733,
+   "out_tok": 70
+  },
+  {
+   "observation": "Central area near BASIC header blank; target Age not seen; unchecked areas remain upper-right and lower-left.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 160,
+   "belief_present": 55,
+   "fx": 208.4,
+   "fy": 226.8,
+   "in_tok": 1779,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on blank grey area upper right; no Age label visible; unchecked regions remain left-middle and lower-left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 314.6,
+   "fy": 159.7,
+   "in_tok": 1826,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows the red-circled area near Age label region; Age label appears at upper-left area around (45,225) in periphery, needs direct fixation to confirm.",
+   "decision": "fixate",
+   "x": 46,
+   "y": 225,
+   "belief_present": 70,
+   "fx": 84.9,
+   "fy": 286.3,
+   "in_tok": 1876,
+   "out_tok": 87
+  },
+  {
+   "observation": "Current gaze near red circle; Age label appears at upper-left, needs direct fixation to confirm.",
+   "decision": "fixate",
+   "x": 45,
+   "y": 224,
+   "belief_present": 85,
+   "fx": 34.4,
+   "fy": 224.7,
+   "in_tok": 1939,
+   "out_tok": 72
+  },
+  {
+   "observation": "Age label visible in periphery near upper-left at (50,225); gaze is close, confirm it directly.",
+   "decision": "fixate",
+   "x": 50,
+   "y": 225,
+   "belief_present": 90,
+   "fx": 43.1,
+   "fy": 225.3,
+   "in_tok": 1982,
+   "out_tok": 67
+  },
+  {
+   "observation": "Age label sits near upper-left, close to gaze; confirm it directly before answering.",
+   "decision": "fixate",
+   "x": 50,
+   "y": 225,
+   "belief_present": 85,
+   "fx": 50.2,
+   "fy": 224.6,
+   "in_tok": 2025,
+   "out_tok": 61
+  },
+  {
+   "observation": "Age label appears right at gaze point near upper-left, still blurry; need to confirm directly.",
+   "decision": "fixate",
+   "x": 46,
+   "y": 224,
+   "belief_present": 85,
+   "fx": 50.0,
+   "fy": 225.1,
+   "in_tok": 2062,
+   "out_tok": 64
+  },
+  {
+   "observation": "Age label sits at upper-left near gaze, still blurry; overlapping dots 15-17 obscure it.",
+   "decision": "fixate",
+   "x": 46,
+   "y": 226,
+   "belief_present": 90,
+   "fx": 46.3,
+   "fy": 224.0,
+   "in_tok": 2102,
+   "out_tok": 70
+  },
+  {
+   "observation": "Age label sits under overlapping numbered dots near gaze; still blurry, need closer look",
+   "decision": "fixate",
+   "x": 48,
+   "y": 226,
+   "belief_present": 85,
+   "fx": 46.0,
+   "fy": 226.4,
+   "in_tok": 2148,
+   "out_tok": 68
+  },
+  {
+   "observation": "Age label sits under overlapping dots near gaze at upper-left; still blurry, need direct check.",
+   "decision": "fixate",
+   "x": 46,
+   "y": 226,
+   "belief_present": 85,
+   "fx": 47.9,
+   "fy": 225.7,
+   "in_tok": 2187,
+   "out_tok": 66
+  },
+  {
+   "observation": "Age label sits under overlapping numbered dots near gaze; still blurry, need closer look",
+   "decision": "fixate",
+   "x": 45,
+   "y": 226,
+   "belief_present": 85,
+   "fx": 45.6,
+   "fy": 226.1,
+   "in_tok": 2229,
+   "out_tok": 63
+  },
+  {
+   "observation": "Age label sits under overlapping numbered dots at upper-left near gaze; still blurry, need closer look.",
+   "decision": "fixate",
+   "x": 44,
+   "y": 226,
+   "belief_present": 85,
+   "fx": 44.9,
+   "fy": 226.1,
+   "in_tok": 2268,
+   "out_tok": 69
+  },
+  {
+   "observation": "Age label sits under overlapping numbered dots near gaze; still blurry, need closer look.",
+   "decision": "fixate",
+   "x": 44,
+   "y": 228,
+   "belief_present": 85,
+   "fx": 43.9,
+   "fy": 226.1,
+   "in_tok": 2313,
+   "out_tok": 64
+  },
+  {
+   "observation": "Age label sits under overlapping numbered dots at upper-left, still blurry at gaze; need direct confirmation.",
+   "decision": "fixate",
+   "x": 44,
+   "y": 226,
+   "belief_present": 85,
+   "fx": 43.8,
+   "fy": 228.1,
+   "in_tok": 2353,
+   "out_tok": 72
+  },
+  {
+   "observation": "Age label sits under overlapping dots at gaze, still blurry; need closer look",
+   "decision": "fixate",
+   "x": 43,
+   "y": 226,
+   "belief_present": 85,
+   "fx": 43.9,
+   "fy": 226.3,
+   "in_tok": 2401,
+   "out_tok": 60
+  },
+  {
+   "observation": "Age label visible under overlapping numbered dots at upper-left, near current gaze.",
+   "decision": "found",
+   "x": 45,
+   "y": 225,
+   "belief_present": 85,
+   "fx": 43.0,
+   "fy": 225.9,
+   "in_tok": 2437,
+   "out_tok": 332
+  }
+ ]
+}

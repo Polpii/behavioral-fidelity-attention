@@ -13,39 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "201918",
-  "patience": 21,
-  "speed": -0.148,
-  "hasty": 0.049,
+  "patience": 18,
+  "speed": -0.149,
+  "hasty": 0.051,
   "hasty_above_median": false
  },
  "intended": [
   [
-   1000.0,
-   120.0
+   200.0,
+   200.0
   ],
   [
-   1000.0,
-   520.0
-  ],
-  [
-   300.0,
-   600.0
-  ],
-  [
-   620.0,
-   600.0
-  ],
-  [
-   300.0,
-   300.0
-  ],
-  [
-   190.0,
+   200.0,
    185.0
   ]
  ],
- "recorded_at": "2026-12-10T15:10:27+00:00",
- "seconds": 15.0,
+ "recorded_at": "2026-12-30T15:54:57+00:00",
+ "seconds": 5.4,
  "W": 1186,
  "H": 667,
  "fixations": [
@@ -54,112 +38,52 @@
    333.5
   ],
   [
-   925.3,
-   71.3
+   132.5,
+   156.0
   ],
   [
-   988.9,
-   568.7
-  ],
-  [
-   248.7,
-   603.6
-  ],
-  [
-   604.7,
-   605.9
-  ],
-  [
-   274.9,
-   260.6
-  ],
-  [
-   187.3,
-   172.0
+   198.2,
+   192.9
   ]
  ],
  "decision": "found",
  "answer": [
-  187,
-  172
+  222,
+  184
  ],
  "steps": [
   {
-   "observation": "Center is blank white; peripheral dark textures top and left, no target-like thumbnail yet.",
+   "observation": "Center is blank white; dark clusters at top and left edges, nothing target-like yet.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 120,
+   "x": 200,
+   "y": 200,
    "belief_present": 50,
    "fx": 593.0,
    "fy": 333.5,
    "in_tok": 1985,
-   "out_tok": 66
+   "out_tok": 62
   },
   {
-   "observation": "Gaze on dark gray bar at top right; it is not the target thumbnail.",
+   "observation": "Thumbnail with mountain sunset image at gaze; looks like target, verify text Travels.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 520,
-   "belief_present": 40,
-   "fx": 925.3,
-   "fy": 71.3,
-   "in_tok": 2039,
-   "out_tok": 66
-  },
-  {
-   "observation": "Current gaze shows yellow flower patch; not the target mountain thumbnail. Lower-left and right areas unexplored.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 988.9,
-   "fy": 568.7,
-   "in_tok": 2075,
-   "out_tok": 75
-  },
-  {
-   "observation": "Lower-left flower patch under gaze; no mountain thumbnail visible; checking other regions.",
-   "decision": "fixate",
-   "x": 620,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 248.7,
-   "fy": 603.6,
-   "in_tok": 2126,
-   "out_tok": 66
-  },
-  {
-   "observation": "Current gaze shows flower patch at bottom; no mountain thumbnail here. Unexplored left and right regions remain.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 300,
-   "belief_present": 40,
-   "fx": 604.7,
-   "fy": 605.9,
-   "in_tok": 2168,
-   "out_tok": 74
-  },
-  {
-   "observation": "Possible mountain thumbnail with green label at upper-left, near current gaze; verifying it.",
-   "decision": "fixate",
-   "x": 190,
+   "x": 200,
    "y": 185,
    "belief_present": 70,
-   "fx": 274.9,
-   "fy": 260.6,
-   "in_tok": 2218,
-   "out_tok": 243
+   "fx": 132.5,
+   "fy": 156.0,
+   "in_tok": 2036,
+   "out_tok": 65
   },
   {
-   "observation": "Current gaze on the mountain thumbnail with green Travels label, matching target.",
+   "observation": "Thumbnail with mountain sunset and green Travels label is at gaze, matching target.",
    "decision": "found",
-   "x": 187,
-   "y": 172,
-   "belief_present": 97,
-   "fx": 187.3,
-   "fy": 172.0,
-   "in_tok": 2259,
-   "out_tok": 58
+   "x": 222,
+   "y": 184,
+   "belief_present": 95,
+   "fx": 198.2,
+   "fy": 192.9,
+   "in_tok": 2077,
+   "out_tok": 61
   }
  ]
 }

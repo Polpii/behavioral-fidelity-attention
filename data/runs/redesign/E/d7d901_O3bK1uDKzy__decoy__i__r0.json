@@ -13,27 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "a68870",
-  "patience": 18,
-  "speed": 0.101,
-  "hasty": 0.228,
+  "patience": 17,
+  "speed": 0.102,
+  "hasty": 0.235,
   "hasty_above_median": true
  },
  "intended": [
   [
-   300.0,
-   200.0
+   860.0,
+   250.0
   ],
   [
-   860.0,
-   230.0
-  ],
-  [
-   860.0,
-   240.0
+   820.0,
+   285.0
   ]
  ],
- "recorded_at": "2026-12-10T16:18:15+00:00",
- "seconds": 9.6,
+ "recorded_at": "2026-12-30T15:51:56+00:00",
+ "seconds": 7.4,
  "W": 1125,
  "H": 900,
  "fixations": [
@@ -42,67 +38,52 @@
    450.0
   ],
   [
-   282.4,
-   173.9
+   842.6,
+   224.2
   ],
   [
-   885.8,
-   264.7
-  ],
-  [
-   857.5,
-   242.0
+   822.9,
+   288.9
   ]
  ],
  "decision": "found",
  "answer": [
-  885,
-  264
+  822,
+  270
  ],
  "steps": [
   {
-   "observation": "Center shows faint text fragments and a blurred menu; target is a blue-orange banner, not yet seen clearly.",
+   "observation": "Central area shows faint menu text; target banner is orange with white text, likely at orange region right side.",
    "decision": "fixate",
-   "x": 300,
-   "y": 200,
+   "x": 860,
+   "y": 250,
    "belief_present": 40,
    "fx": 562.5,
    "fy": 450.0,
    "in_tok": 2322,
-   "out_tok": 72
-  },
-  {
-   "observation": "Current view shows a text headline about energy meters, not the target banner; orange regions on right.",
-   "decision": "fixate",
-   "x": 860,
-   "y": 230,
-   "belief_present": 40,
-   "fx": 282.4,
-   "fy": 173.9,
-   "in_tok": 2383,
-   "out_tok": 62
-  },
-  {
-   "observation": "Orange Business banner at right is visible; its text reads Solutions for Business, possibly target.",
-   "decision": "fixate",
-   "x": 860,
-   "y": 240,
-   "belief_present": 60,
-   "fx": 885.8,
-   "fy": 264.7,
-   "in_tok": 2421,
    "out_tok": 64
   },
   {
-   "observation": "Orange Business banner under gaze reads Energy Solutions for My Business, matching target.",
+   "observation": "Orange banner top-right reads My Home, not target; My Business banner below it looks similar.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 285,
+   "belief_present": 55,
+   "fx": 842.6,
+   "fy": 224.2,
+   "in_tok": 2375,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows My Business banner in orange, text matches target closely.",
    "decision": "found",
-   "x": 885,
-   "y": 264,
-   "belief_present": 92,
-   "fx": 857.5,
-   "fy": 242.0,
-   "in_tok": 2461,
-   "out_tok": 61
+   "x": 822,
+   "y": 270,
+   "belief_present": 85,
+   "fx": 822.9,
+   "fy": 288.9,
+   "in_tok": 2414,
+   "out_tok": 55
   }
  ]
 }

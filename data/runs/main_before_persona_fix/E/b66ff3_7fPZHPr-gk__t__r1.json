@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "b66ff3_7fPZHPr-gk",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b65a82",
+  "patience": 30,
+  "speed": -0.107,
+  "hasty": 0.112,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   450.0
+  ],
+  [
+   260.0,
+   300.0
+  ],
+  [
+   760.0,
+   260.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   400.0,
+   260.0
+  ],
+  [
+   470.0,
+   240.0
+  ],
+  [
+   470.0,
+   400.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   600.0,
+   120.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   470.0,
+   60.0
+  ],
+  [
+   700.0,
+   60.0
+  ],
+  [
+   900.0,
+   120.0
+  ],
+  [
+   950.0,
+   110.0
+  ],
+  [
+   960.0,
+   60.0
+  ],
+  [
+   985.0,
+   58.0
+  ],
+  [
+   1030.0,
+   57.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:16:21+00:00",
+ "seconds": 49.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   314.7,
+   443.3
+  ],
+  [
+   232.7,
+   297.7
+  ],
+  [
+   866.7,
+   236.7
+  ],
+  [
+   684.6,
+   215.1
+  ],
+  [
+   371.2,
+   257.9
+  ],
+  [
+   482.3,
+   229.7
+  ],
+  [
+   451.6,
+   419.1
+  ],
+  [
+   754.9,
+   345.0
+  ],
+  [
+   521.5,
+   126.1
+  ],
+  [
+   163.8,
+   84.4
+  ],
+  [
+   491.9,
+   78.4
+  ],
+  [
+   713.5,
+   102.7
+  ],
+  [
+   898.6,
+   118.0
+  ],
+  [
+   944.7,
+   107.1
+  ],
+  [
+   969.1,
+   65.9
+  ],
+  [
+   985.6,
+   62.7
+  ],
+  [
+   1032.0,
+   63.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1050,
+  57
+ ],
+ "steps": [
+  {
+   "observation": "Central text blocks visible but unreadable; blurry periphery, no clear label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 450,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2339,
+   "out_tok": 62
+  },
+  {
+   "observation": "Left text block unreadable; no Tutorials label visible yet, check nav area above.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 314.7,
+   "fy": 443.3,
+   "in_tok": 2390,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Timeline Free card; no Tutorials label readable here, check other areas.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 232.7,
+   "fy": 297.7,
+   "in_tok": 2427,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation on empty blue panel edge; no readable Tutorials label nearby.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 866.7,
+   "fy": 236.7,
+   "in_tok": 2466,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows a small thumbnail card; no readable Tutorials label nearby yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 684.6,
+   "fy": 215.1,
+   "in_tok": 2504,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on center card top area; text blurry, no readable Tutorials label yet",
+   "decision": "fixate",
+   "x": 470,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 371.2,
+   "fy": 257.9,
+   "in_tok": 2545,
+   "out_tok": 65
+  },
+  {
+   "observation": "Center card title region blurry; LibreOffice card visible but no readable Tutorials label yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 482.3,
+   "fy": 229.7,
+   "in_tok": 2581,
+   "out_tok": 65
+  },
+  {
+   "observation": "Center card text unreadable; no Tutorials label seen; check the right card or top nav.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 451.6,
+   "fy": 419.1,
+   "in_tok": 2622,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on WinMount card; no Tutorials label seen. Top navigation area unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 754.9,
+   "fy": 345.0,
+   "in_tok": 2660,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top blank area; no readable Tutorials label; top navigation unexplored, check upper-left bar.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 521.5,
+   "fy": 126.1,
+   "in_tok": 2702,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top-left logo area; nav bar text unreadable, top-right unexplored; try the top navigation strip.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 163.8,
+   "fy": 84.4,
+   "in_tok": 2749,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top navigation strip right side unexplored; gaze near logo, check top-right nav area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 491.9,
+   "fy": 78.4,
+   "in_tok": 2798,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top-right area near gaze is blank blue; no Tutorials label visible, nav unexplored further right.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 713.5,
+   "fy": 102.7,
+   "in_tok": 2837,
+   "out_tok": 68
+  },
+  {
+   "observation": "Right-side nav buttons visible at edge, blurred; labels unreadable. Check them closely.",
+   "decision": "fixate",
+   "x": 950,
+   "y": 110,
+   "belief_present": 60,
+   "fx": 898.6,
+   "fy": 118.0,
+   "in_tok": 2881,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right-side nav buttons near gaze are blurred; labels unreadable, one button likely Tutorials.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 60,
+   "belief_present": 60,
+   "fx": 944.7,
+   "fy": 107.1,
+   "in_tok": 2923,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right nav buttons visible; second button reads TUTOR, likely Tutorials label; check it closely.",
+   "decision": "fixate",
+   "x": 985,
+   "y": 58,
+   "belief_present": 85,
+   "fx": 969.1,
+   "fy": 65.9,
+   "in_tok": 2968,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near right nav; second button reads TUTOR, likely Tutorials; need closer check.",
+   "decision": "fixate",
+   "x": 1030,
+   "y": 57,
+   "belief_present": 85,
+   "fx": 985.6,
+   "fy": 62.7,
+   "in_tok": 3012,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze is near the nav button reading TUTORIALS; label is readable at the edge, needs confirmation.",
+   "decision": "found",
+   "x": 1050,
+   "y": 57,
+   "belief_present": 92,
+   "fx": 1032.0,
+   "fy": 63.6,
+   "in_tok": 3055,
+   "out_tok": 69
+  }
+ ]
+}

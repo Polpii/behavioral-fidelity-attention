@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "f735e9_VoMaxI4VJq",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d485f4",
+  "patience": 33,
+  "speed": -0.061,
+  "hasty": 0.271,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   60.0
+  ],
+  [
+   200.0,
+   50.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:11+00:00",
+ "seconds": 4.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   301.5,
+   47.0
+  ],
+  [
+   193.3,
+   68.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  193,
+  50
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows dark top bar and light bands; no clear CSN logo visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1365,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-right shows CSN logo sharp-ish in dark header bar; target-like logo at left of header.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 50,
+   "belief_present": 70,
+   "fx": 301.5,
+   "fy": 47.0,
+   "in_tok": 1420,
+   "out_tok": 72
+  },
+  {
+   "observation": "Header shows CSN logo with peacock sharply visible under current gaze; looks like target match.",
+   "decision": "found",
+   "x": 193,
+   "y": 50,
+   "belief_present": 85,
+   "fx": 193.3,
+   "fy": 68.1,
+   "in_tok": 1468,
+   "out_tok": 62
+  }
+ ]
+}

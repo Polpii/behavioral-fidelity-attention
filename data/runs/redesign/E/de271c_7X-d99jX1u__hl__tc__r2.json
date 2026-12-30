@@ -13,19 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
-   215.0,
-   615.0
+   210.0,
+   620.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:08+00:00",
- "seconds": 3.2,
+ "recorded_at": "2026-12-30T16:20:16+00:00",
+ "seconds": 2.7,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -34,37 +34,37 @@
    366.0
   ],
   [
-   222.3,
-   639.3
+   217.5,
+   644.8
   ]
  ],
  "decision": "found",
  "answer": [
-  274,
+  270,
   633
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows orange and olive/grey blobs; no clear green background element yet.",
+   "observation": "Blurred blobs of orange, olive, grey; no clear green play element visible yet.",
    "decision": "fixate",
-   "x": 215,
-   "y": 615,
-   "belief_present": 40,
+   "x": 210,
+   "y": 620,
+   "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1338,
-   "out_tok": 69
+   "out_tok": 62
   },
   {
-   "observation": "Green play button visible near bottom right, within gaze circle; reads as play.",
+   "observation": "Green element with text near bottom right appears to read 'play', within gaze circle",
    "decision": "found",
-   "x": 274,
+   "x": 270,
    "y": 633,
-   "belief_present": 92,
-   "fx": 222.3,
-   "fy": 639.3,
-   "in_tok": 1391,
-   "out_tok": 56
+   "belief_present": 90,
+   "fx": 217.5,
+   "fy": 644.8,
+   "in_tok": 1389,
+   "out_tok": 61
   }
  ]
 }

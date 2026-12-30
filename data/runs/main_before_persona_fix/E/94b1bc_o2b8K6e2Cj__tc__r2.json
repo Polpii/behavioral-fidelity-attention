@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "94b1bc_o2b8K6e2Cj",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "55d636",
+  "patience": 18,
+  "speed": 0.49,
+  "hasty": 0.113,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   206.0,
+   480.0
+  ],
+  [
+   179.0,
+   456.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:43:49+00:00",
+ "seconds": 7.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   207.8,
+   200.0
+  ],
+  [
+   179.4,
+   510.0
+  ],
+  [
+   184.8,
+   466.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  457
+ ],
+ "steps": [
+  {
+   "observation": "Center shows Download Vice City Zombie Mod ad; target text not visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1339,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on Download Freecraft ad; text there is not the target. Lower white banner area looks like unread text.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 207.8,
+   "fy": 200.0,
+   "in_tok": 1390,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze on lower white banner reading Cheats GTA VC; text partly legible but not the target yet.",
+   "decision": "fixate",
+   "x": 179,
+   "y": 456,
+   "belief_present": 60,
+   "fx": 179.4,
+   "fy": 510.0,
+   "in_tok": 1437,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top white banner reads Cheats GTA: VC - Play, matching the target text closely.",
+   "decision": "found",
+   "x": 200,
+   "y": 457,
+   "belief_present": 80,
+   "fx": 184.8,
+   "fy": 466.4,
+   "in_tok": 1482,
+   "out_tok": 386
+  }
+ ]
+}

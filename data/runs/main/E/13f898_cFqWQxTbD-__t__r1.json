@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
   [
    130.0,
-   345.0
+   350.0
   ],
   [
    110.0,
    262.0
   ]
  ],
- "recorded_at": "2026-12-10T15:28:33+00:00",
- "seconds": 5.9,
+ "recorded_at": "2026-12-30T16:05:54+00:00",
+ "seconds": 4.5,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +38,52 @@
    366.0
   ],
   [
-   126.6,
-   341.4
+   126.7,
+   346.4
   ],
   [
-   123.5,
-   261.3
+   124.3,
+   261.2
   ]
  ],
  "decision": "found",
  "answer": [
-  123,
+  124,
   261
  ],
  "steps": [
   {
-   "observation": "Central area shows blurred text fragments on left; target not yet seen; check text at left.",
+   "observation": "Blurred periphery shows text fragments on left near gaze; target not yet seen clearly.",
    "decision": "fixate",
    "x": 130,
-   "y": 345,
+   "y": 350,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1327,
-   "out_tok": 61
+   "out_tok": 64
   },
   {
-   "observation": "Row at top shows blurred text ending in 'ruary 2', possibly the target.",
+   "observation": "Current gaze shows February 4 and 5; Thursday, February 2 likely above near top list item.",
    "decision": "fixate",
    "x": 110,
    "y": 262,
-   "belief_present": 70,
-   "fx": 126.6,
-   "fy": 341.4,
-   "in_tok": 1377,
-   "out_tok": 157
+   "belief_present": 60,
+   "fx": 126.7,
+   "fy": 346.4,
+   "in_tok": 1380,
+   "out_tok": 71
   },
   {
-   "observation": "Gaze on row reading 'sday, February 2' inside circle; text appears to match target.",
+   "observation": "Current gaze shows Thursday, February 2 text clearly within the red circle.",
    "decision": "found",
-   "x": 123,
+   "x": 124,
    "y": 261,
-   "belief_present": 90,
-   "fx": 123.5,
-   "fy": 261.3,
-   "in_tok": 1414,
-   "out_tok": 66
+   "belief_present": 95,
+   "fx": 124.3,
+   "fy": 261.2,
+   "in_tok": 1422,
+   "out_tok": 63
   }
  ]
 }

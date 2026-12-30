@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "5baa74_FObWKywEcL__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1180.0,
+   300.0
+  ],
+  [
+   1150.0,
+   420.0
+  ],
+  [
+   1166.0,
+   466.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:17:52+00:00",
+ "seconds": 13.4,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1191.0,
+   228.9
+  ],
+  [
+   1130.4,
+   440.3
+  ],
+  [
+   1164.7,
+   465.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1164,
+  465
+ ],
+ "steps": [
+  {
+   "observation": "Central text blurred; a gray button-like shape not yet identified; periphery shows blue bands and an orange block.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2675,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gray button-like shape near top right, text unreadable; target is a gray Search button.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1191.0,
+   "fy": 228.9,
+   "in_tok": 2735,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-highlighted button labeled Search sits under current gaze; looks like target.",
+   "decision": "fixate",
+   "x": 1166,
+   "y": 466,
+   "belief_present": 70,
+   "fx": 1130.4,
+   "fy": 440.3,
+   "in_tok": 2773,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-highlighted Search button under current gaze looks like the target label.",
+   "decision": "found",
+   "x": 1164,
+   "y": 465,
+   "belief_present": 85,
+   "fx": 1164.7,
+   "fy": 465.9,
+   "in_tok": 2811,
+   "out_tok": 56
+  }
+ ]
+}

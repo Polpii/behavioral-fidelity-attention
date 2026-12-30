@@ -13,23 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "d485f4",
-  "patience": 33,
-  "speed": -0.061,
-  "hasty": 0.271,
+  "patience": 31,
+  "speed": -0.069,
+  "hasty": 0.28,
   "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
-   100.0
+   120.0
   ],
   [
    207.0,
    60.0
+  ],
+  [
+   150.0,
+   50.0
   ]
  ],
- "recorded_at": "2026-12-10T16:21:55+00:00",
- "seconds": 4.2,
+ "recorded_at": "2026-12-30T15:56:30+00:00",
+ "seconds": 5.3,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,51 +42,66 @@
    366.0
   ],
   [
-   207.2,
-   89.2
+   207.1,
+   110.0
   ],
   [
-   205.1,
-   65.2
+   203.7,
+   68.9
+  ],
+  [
+   143.3,
+   56.1
   ]
  ],
  "decision": "found",
  "answer": [
-  205,
-  45
+  143,
+  56
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows bands of gray and dark; no clear CSN logo near center yet.",
+   "observation": "Center is blank white; peripheral dark top and brown bottom, no logo visible yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 100,
+   "y": 120,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1365,
-   "out_tok": 65
+   "out_tok": 63
   },
   {
-   "observation": "Current fixation shows a CSN logo at top-left, appears to match target; verifying nearby.",
+   "observation": "Red circle shows CSN-like logo at top, looks similar to target; text unclear",
    "decision": "fixate",
    "x": 207,
    "y": 60,
-   "belief_present": 70,
-   "fx": 207.2,
-   "fy": 89.2,
-   "in_tok": 1419,
-   "out_tok": 65
+   "belief_present": 40,
+   "fx": 207.1,
+   "fy": 110.0,
+   "in_tok": 1417,
+   "out_tok": 61
   },
   {
-   "observation": "CSN logo at top matches target; center of logo is near gaze, verifying with sharp view.",
+   "observation": "Current view shows CSN logo at top, matching target shape closely; verifying it.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 50,
+   "belief_present": 85,
+   "fx": 203.7,
+   "fy": 68.9,
+   "in_tok": 1454,
+   "out_tok": 60
+  },
+  {
+   "observation": "CSN logo at top matches target closely; the logo is visible in the sharp region near gaze.",
    "decision": "found",
-   "x": 205,
-   "y": 45,
+   "x": 143,
+   "y": 56,
    "belief_present": 90,
-   "fx": 205.1,
-   "fy": 65.2,
-   "in_tok": 1460,
+   "fx": 143.3,
+   "fy": 56.1,
+   "in_tok": 1490,
    "out_tok": 62
   }
  ]

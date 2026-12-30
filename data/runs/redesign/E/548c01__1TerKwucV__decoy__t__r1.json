@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "a78aeb",
-  "patience": 40,
-  "speed": 0.363,
-  "hasty": 0.263,
+  "patience": 44,
+  "speed": 0.366,
+  "hasty": 0.26,
   "hasty_above_median": true
  },
  "intended": [
@@ -24,7 +24,7 @@
    406.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:30+00:00",
+ "recorded_at": "2026-12-30T16:07:58+00:00",
  "seconds": 2.8,
  "W": 412,
  "H": 732,
@@ -45,7 +45,7 @@
  ],
  "steps": [
   {
-   "observation": "Gaze on a list item; text nearby reads 'nt and structure' partially, likely the target row.",
+   "observation": "Text near gaze reads 'nt and structure', likely the target label just left of center.",
    "decision": "fixate",
    "x": 180,
    "y": 406,
@@ -53,18 +53,18 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1340,
-   "out_tok": 66
+   "out_tok": 60
   },
   {
-   "observation": "Gaze on row reading 'ontent and structure', seems to match target label",
+   "observation": "Text at gaze reads 'ontent and structure', matching the target label on the list row.",
    "decision": "found",
    "x": 176,
    "y": 405,
-   "belief_present": 85,
+   "belief_present": 92,
    "fx": 176.0,
    "fy": 405.5,
-   "in_tok": 1395,
-   "out_tok": 60
+   "in_tok": 1389,
+   "out_tok": 64
   }
  ]
 }

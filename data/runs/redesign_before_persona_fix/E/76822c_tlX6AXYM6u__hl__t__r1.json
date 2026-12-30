@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "76822c_tlX6AXYM6u__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   268.0,
+   325.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:29:27+00:00",
+ "seconds": 6.1,
+ "W": 889,
+ "H": 579,
+ "fixations": [
+  [
+   444.5,
+   289.5
+  ],
+  [
+   282.4,
+   121.9
+  ],
+  [
+   308.3,
+   407.9
+  ],
+  [
+   254.7,
+   307.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  262,
+  324
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center shows horizontal gray lines; peripheral layout unclear, no text readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 444.5,
+   "fy": 289.5,
+   "in_tok": 1594,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows Dark Theme and Daily Notification toggles; no 25 minutes label visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 282.4,
+   "fy": 121.9,
+   "in_tok": 1651,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows 5 minutes and 15 minutes fields; the target 25 minutes may be above, near the orange-highlighted item.",
+   "decision": "fixate",
+   "x": 268,
+   "y": 325,
+   "belief_present": 60,
+   "fx": 308.3,
+   "fy": 407.9,
+   "in_tok": 1696,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze lands on the orange-highlighted field showing 25 minutes, reading it clearly now.",
+   "decision": "found",
+   "x": 262,
+   "y": 324,
+   "belief_present": 97,
+   "fx": 254.7,
+   "fy": 307.0,
+   "in_tok": 1750,
+   "out_tok": 65
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "953b55",
+  "patience": 34,
+  "speed": 0.03,
+  "hasty": 0.53,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   470.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   900.0,
+   300.0
+  ],
+  [
+   1100.0,
+   330.0
+  ],
+  [
+   1160.0,
+   300.0
+  ],
+  [
+   1290.0,
+   280.0
+  ],
+  [
+   890.0,
+   320.0
+  ],
+  [
+   1110.0,
+   260.0
+  ],
+  [
+   900.0,
+   330.0
+  ],
+  [
+   1113.0,
+   260.0
+  ],
+  [
+   955.0,
+   300.0
+  ],
+  [
+   1290.0,
+   260.0
+  ],
+  [
+   880.0,
+   380.0
+  ],
+  [
+   900.0,
+   351.0
+  ],
+  [
+   920.0,
+   400.0
+  ],
+  [
+   930.0,
+   420.0
+  ],
+  [
+   940.0,
+   470.0
+  ],
+  [
+   940.0,
+   480.0
+  ],
+  [
+   960.0,
+   520.0
+  ],
+  [
+   955.0,
+   540.0
+  ],
+  [
+   900.0,
+   350.0
+  ],
+  [
+   905.0,
+   300.0
+  ],
+  [
+   870.0,
+   260.0
+  ],
+  [
+   940.0,
+   260.0
+  ],
+  [
+   1000.0,
+   230.0
+  ],
+  [
+   1025.0,
+   152.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:20:05+00:00",
+ "seconds": 95.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   372.3,
+   444.8
+  ],
+  [
+   702.6,
+   146.3
+  ],
+  [
+   306.5,
+   314.3
+  ],
+  [
+   298.1,
+   229.5
+  ],
+  [
+   665.8,
+   384.0
+  ],
+  [
+   925.6,
+   322.3
+  ],
+  [
+   1104.5,
+   323.9
+  ],
+  [
+   1155.8,
+   302.6
+  ],
+  [
+   1275.5,
+   290.6
+  ],
+  [
+   944.6,
+   341.9
+  ],
+  [
+   1145.6,
+   225.5
+  ],
+  [
+   925.1,
+   363.5
+  ],
+  [
+   1102.7,
+   266.6
+  ],
+  [
+   964.8,
+   296.7
+  ],
+  [
+   1282.8,
+   304.8
+  ],
+  [
+   900.6,
+   351.9
+  ],
+  [
+   900.0,
+   350.9
+  ],
+  [
+   924.2,
+   398.0
+  ],
+  [
+   924.9,
+   419.4
+  ],
+  [
+   927.7,
+   468.9
+  ],
+  [
+   938.6,
+   480.0
+  ],
+  [
+   954.2,
+   520.5
+  ],
+  [
+   950.5,
+   540.2
+  ],
+  [
+   907.8,
+   346.0
+  ],
+  [
+   906.5,
+   299.3
+  ],
+  [
+   876.1,
+   259.0
+  ],
+  [
+   931.7,
+   257.3
+  ],
+  [
+   1001.2,
+   239.9
+  ],
+  [
+   1018.1,
+   142.3
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1018,
+  142
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; central sharp region shows a person sitting, no readable text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2656,
+   "out_tok": 62
+  },
+  {
+   "observation": "Sharp view shows a blue button reading 'trial' with partial text; target not yet read.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 372.3,
+   "fy": 444.8,
+   "in_tok": 2707,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue button reads 'trial', not target; periphery shows image and dark areas, no readable Good Omens label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 702.6,
+   "fy": 146.3,
+   "in_tok": 2746,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows 'Amazon Original' text and 'shows. Join Prime' but no Good Omens label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 306.5,
+   "fy": 314.3,
+   "in_tok": 2794,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view shows 'movies' heading and Amazon Original text; no Good Omens label yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 298.1,
+   "fy": 229.5,
+   "in_tok": 2842,
+   "out_tok": 67
+  },
+  {
+   "observation": "Central region shows a person image and partial text; no Good Omens label readable yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 665.8,
+   "fy": 384.0,
+   "in_tok": 2885,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows The Walking Dead-style poster with Original label; no Good Omens text readable yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 925.6,
+   "fy": 322.3,
+   "in_tok": 2920,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows American Gods Prime Original poster; Good Omens label not yet read.",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 1104.5,
+   "fy": 323.9,
+   "in_tok": 2964,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows American Gods poster; the rightmost tile is still unread, possibly Good Omens.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 1155.8,
+   "fy": 302.6,
+   "in_tok": 3003,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current tile is Jack Ryan, not Good Omens; the poster with a man in a suit near center may be Good Omens.",
+   "decision": "fixate",
+   "x": 890,
+   "y": 320,
+   "belief_present": 55,
+   "fx": 1275.5,
+   "fy": 290.6,
+   "in_tok": 3047,
+   "out_tok": 74
+  },
+  {
+   "observation": "Center poster shows The Wall Original and Sneaky text; Good Omens not read yet, need check other tiles.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 260,
+   "belief_present": 55,
+   "fx": 944.6,
+   "fy": 341.9,
+   "in_tok": 3097,
+   "out_tok": 72
+  },
+  {
+   "observation": "Center tile with man in suit likely Good Omens poster, unread; need to check it closely.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 1145.6,
+   "fy": 225.5,
+   "in_tok": 3145,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows a man in a suit poster; label still unreadable, need check Good Omens tile near top.",
+   "decision": "fixate",
+   "x": 1113,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 925.1,
+   "fy": 363.5,
+   "in_tok": 3184,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on Grand Tour tile; the man-in-suit poster near center is unread, need to check it.",
+   "decision": "fixate",
+   "x": 955,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 1102.7,
+   "fy": 266.6,
+   "in_tok": 3230,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on The Wall tile; Good Omens label still unread, rightmost tiles blurred.",
+   "decision": "fixate",
+   "x": 1290,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 964.8,
+   "fy": 296.7,
+   "in_tok": 3275,
+   "out_tok": 68
+  },
+  {
+   "observation": "Man in suit poster near center-left is likely Good Omens; label unread, need to fixate it.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 1282.8,
+   "fy": 304.8,
+   "in_tok": 3319,
+   "out_tok": 70
+  },
+  {
+   "observation": "Man in suit poster at center is still unread; current gaze is on it but label unclear.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 351,
+   "belief_present": 60,
+   "fx": 900.6,
+   "fy": 351.9,
+   "in_tok": 3360,
+   "out_tok": 61
+  },
+  {
+   "observation": "Man-in-suit poster at centre is still unread; checking its lower label area.",
+   "decision": "fixate",
+   "x": 920,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 900.0,
+   "fy": 350.9,
+   "in_tok": 3397,
+   "out_tok": 240
+  },
+  {
+   "observation": "Man-in-suit poster still unreadable under gaze; Good Omens label not confirmed, check lower label area.",
+   "decision": "fixate",
+   "x": 930,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 924.2,
+   "fy": 398.0,
+   "in_tok": 3432,
+   "out_tok": 76
+  },
+  {
+   "observation": "Man-in-suit poster under gaze still unreadable; label area near bottom of poster unchecked.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 924.9,
+   "fy": 419.4,
+   "in_tok": 3479,
+   "out_tok": 67
+  },
+  {
+   "observation": "Man-in-suit poster under gaze still unreadable; label near lower poster area unchecked.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 927.7,
+   "fy": 468.9,
+   "in_tok": 3522,
+   "out_tok": 65
+  },
+  {
+   "observation": "Man-in-suit poster under gaze still unreadable; lower label area near bottom right unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 938.6,
+   "fy": 480.0,
+   "in_tok": 3563,
+   "out_tok": 72
+  },
+  {
+   "observation": "Man-in-suit poster under gaze still unreadable; lower label area near bottom unchecked.",
+   "decision": "fixate",
+   "x": 955,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 954.2,
+   "fy": 520.5,
+   "in_tok": 3606,
+   "out_tok": 66
+  },
+  {
+   "observation": "Man-in-suit poster under gaze still unreadable; need to check its label area.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 350,
+   "belief_present": 55,
+   "fx": 950.5,
+   "fy": 540.2,
+   "in_tok": 3648,
+   "out_tok": 60
+  },
+  {
+   "observation": "Man-in-suit poster under gaze still unreadable; need to check its upper label area near title.",
+   "decision": "fixate",
+   "x": 905,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 907.8,
+   "fy": 346.0,
+   "in_tok": 3684,
+   "out_tok": 69
+  },
+  {
+   "observation": "Man-in-suit poster still unreadable at centre; title area near top-left unchecked.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 906.5,
+   "fy": 299.3,
+   "in_tok": 3724,
+   "out_tok": 378
+  },
+  {
+   "observation": "Gaze on central poster with man in suit; still cannot read its label; sharp area shows no Good Omens text yet.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 876.1,
+   "fy": 259.0,
+   "in_tok": 3763,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on The Wall tile area; Good Omens poster likely the man-in-suit image at center, label still unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 230,
+   "belief_present": 60,
+   "fx": 931.7,
+   "fy": 257.3,
+   "in_tok": 3811,
+   "out_tok": 73
+  },
+  {
+   "observation": "Good Omens title text sits in the header above the tiles; not yet read sharply.",
+   "decision": "fixate",
+   "x": 1025,
+   "y": 152,
+   "belief_present": 60,
+   "fx": 1001.2,
+   "fy": 239.9,
+   "in_tok": 3860,
+   "out_tok": 238
+  },
+  {
+   "observation": "Current gaze shows the Good Omens header text sharply; the label reads AMAZON ORIGINAL Good Omens.",
+   "decision": "found",
+   "x": 1018,
+   "y": 142,
+   "belief_present": 95,
+   "fx": 1018.1,
+   "fy": 142.3,
+   "in_tok": 3897,
+   "out_tok": 74
+  }
+ ]
+}

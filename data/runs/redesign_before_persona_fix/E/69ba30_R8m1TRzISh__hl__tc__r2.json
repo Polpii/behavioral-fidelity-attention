@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "69ba30_R8m1TRzISh__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fdbc2d",
+  "patience": 26,
+  "speed": 0.389,
+  "hasty": 0.103,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   205.0,
+   95.0
+  ],
+  [
+   150.0,
+   90.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:06+00:00",
+ "seconds": 7.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   199.5,
+   179.5
+  ],
+  [
+   188.7,
+   105.9
+  ],
+  [
+   153.2,
+   88.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  130,
+  92
+ ],
+ "steps": [
+  {
+   "observation": "Central keypad visible with digits 2, 5, 8; top area blurred, no clear target text yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1336,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze near top dialog text; reads 'your initial pin code' and 'FotoX', not target yet.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 95,
+   "belief_present": 45,
+   "fx": 199.5,
+   "fy": 179.5,
+   "in_tok": 1392,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze near 'Code' text at top; orange box highlights 'Code' label, likely 'Enter Pin Code' region, needs closer check.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 90,
+   "belief_present": 70,
+   "fx": 188.7,
+   "fy": 105.9,
+   "in_tok": 1437,
+   "out_tok": 82
+  },
+  {
+   "observation": "Orange box highlights 'Pin Code' text near top; current gaze on it, reads partially, needs confirmation of full label.",
+   "decision": "found",
+   "x": 130,
+   "y": 92,
+   "belief_present": 85,
+   "fx": 153.2,
+   "fy": 88.0,
+   "in_tok": 1495,
+   "out_tok": 73
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb1eec",
+  "patience": 31,
+  "speed": -0.033,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   700.0,
+   330.0
+  ],
+  [
+   500.0,
+   340.0
+  ],
+  [
+   482.0,
+   317.0
+  ],
+  [
+   470.0,
+   395.0
+  ],
+  [
+   716.0,
+   470.0
+  ],
+  [
+   707.0,
+   449.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1110.0,
+   240.0
+  ],
+  [
+   1110.0,
+   240.0
+  ],
+  [
+   1080.0,
+   450.0
+  ],
+  [
+   1080.0,
+   420.0
+  ],
+  [
+   1100.0,
+   560.0
+  ],
+  [
+   400.0,
+   540.0
+  ],
+  [
+   250.0,
+   470.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   180.0,
+   200.0
+  ],
+  [
+   185.0,
+   345.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:37:41+00:00",
+ "seconds": 50.0,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   696.3,
+   353.3
+  ],
+  [
+   482.7,
+   318.0
+  ],
+  [
+   482.0,
+   317.1
+  ],
+  [
+   477.0,
+   395.6
+  ],
+  [
+   707.9,
+   449.9
+  ],
+  [
+   706.9,
+   449.0
+  ],
+  [
+   1028.6,
+   183.9
+  ],
+  [
+   1109.4,
+   241.0
+  ],
+  [
+   1110.2,
+   239.9
+  ],
+  [
+   1035.7,
+   404.3
+  ],
+  [
+   1081.2,
+   418.5
+  ],
+  [
+   1088.4,
+   559.1
+  ],
+  [
+   393.7,
+   553.8
+  ],
+  [
+   227.0,
+   453.0
+  ],
+  [
+   670.3,
+   330.7
+  ],
+  [
+   303.0,
+   210.0
+  ],
+  [
+   187.3,
+   201.8
+  ],
+  [
+   180.7,
+   359.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  180,
+  350
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on dark red center; a face-like orange card left and a small labelled card right.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1954,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on Hotel Transylvania card; not the target. Checking the left orange card next.",
+   "decision": "fixate",
+   "x": 500,
+   "y": 340,
+   "belief_present": 40,
+   "fx": 696.3,
+   "fy": 353.3,
+   "in_tok": 2004,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on face card left; text not readable yet, need to check its label.",
+   "decision": "fixate",
+   "x": 482,
+   "y": 317,
+   "belief_present": 50,
+   "fx": 482.7,
+   "fy": 318.0,
+   "in_tok": 2044,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current face card on left is not clearly labelled; need to read its text.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 395,
+   "belief_present": 40,
+   "fx": 482.0,
+   "fy": 317.1,
+   "in_tok": 2077,
+   "out_tok": 55
+  },
+  {
+   "observation": "Current card is face photo, unlabelled; Hotel Transylvania checked, not target. Check lower-right card.",
+   "decision": "fixate",
+   "x": 716,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 477.0,
+   "fy": 395.6,
+   "in_tok": 2108,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on lower-right dark poster card, circled; text not yet readable, label unclear.",
+   "decision": "fixate",
+   "x": 707,
+   "y": 449,
+   "belief_present": 50,
+   "fx": 707.9,
+   "fy": 449.9,
+   "in_tok": 2155,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower-right poster card is a dark movie still, label unreadable; no blue background seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 706.9,
+   "fy": 449.0,
+   "in_tok": 2196,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Playing panel top-right; dark area, no blue labelled card visible yet.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 240,
+   "belief_present": 55,
+   "fx": 1028.6,
+   "fy": 183.9,
+   "in_tok": 2238,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on Playing panel with blue scene; label not readable yet, check nearby cards",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 240,
+   "belief_present": 40,
+   "fx": 1109.4,
+   "fy": 241.0,
+   "in_tok": 2279,
+   "out_tok": 70
+  },
+  {
+   "observation": "Playing panel blue scene is unlabelled in sharp view; other cards unreadable, check lower-right area.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 450,
+   "belief_present": 35,
+   "fx": 1110.2,
+   "fy": 239.9,
+   "in_tok": 2320,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on right side; Paranoia card and bottom-right poster unreadable, check the lower-right poster area.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1035.7,
+   "fy": 404.3,
+   "in_tok": 2367,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on bottom-right poster; still unreadable. Remaining unchecked areas include bottom-left and bottom-middle cards.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 1081.2,
+   "fy": 418.5,
+   "in_tok": 2415,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current gaze on Fun Size poster; label readable but not target; bottom-left unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 1088.4,
+   "fy": 559.1,
+   "in_tok": 2471,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on bottom-middle dark card; left-bottom white cards unchecked, target not seen yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 393.7,
+   "fy": 553.8,
+   "in_tok": 2512,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on SUITS card; label readable as SUITS, not target. Checking remaining areas.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 227.0,
+   "fy": 453.0,
+   "in_tok": 2557,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on dark red center; many cards checked, none labelled dexter; upper-left and top-middle cards unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 670.3,
+   "fy": 330.7,
+   "in_tok": 2600,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on SUITS card region; no dexter label seen; upper-left card unchecked",
+   "decision": "fixate",
+   "x": 180,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 303.0,
+   "fy": 210.0,
+   "in_tok": 2650,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue-background card with red stylised text at left-middle, likely Dexter; needs close look.",
+   "decision": "fixate",
+   "x": 185,
+   "y": 345,
+   "belief_present": 70,
+   "fx": 187.3,
+   "fy": 201.8,
+   "in_tok": 2689,
+   "out_tok": 251
+  },
+  {
+   "observation": "Gaze on Dexter card with red stylised text; label reads Dexter, blue-teal background.",
+   "decision": "found",
+   "x": 180,
+   "y": 350,
+   "belief_present": 95,
+   "fx": 180.7,
+   "fy": 359.2,
+   "in_tok": 2729,
+   "out_tok": 64
+  }
+ ]
+}

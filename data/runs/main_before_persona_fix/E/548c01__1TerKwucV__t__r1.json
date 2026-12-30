@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "548c01__1TerKwucV",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a78aeb",
+  "patience": 40,
+  "speed": 0.363,
+  "hasty": 0.263,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   170.0,
+   406.0
+  ],
+  [
+   150.0,
+   406.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:28:33+00:00",
+ "seconds": 4.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   165.5,
+   405.5
+  ],
+  [
+   148.7,
+   406.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  148,
+  406
+ ],
+ "steps": [
+  {
+   "observation": "Menu items visible; one reads 'nt and structure' near center-left, likely target.",
+   "decision": "fixate",
+   "x": 170,
+   "y": 406,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 61
+  },
+  {
+   "observation": "Menu item 'ontent and structure' sits at gaze; text partly readable, likely target, verify closely.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 406,
+   "belief_present": 70,
+   "fx": 165.5,
+   "fy": 405.5,
+   "in_tok": 1390,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows 'Content and structure' text clearly enough at center-left; matches target.",
+   "decision": "found",
+   "x": 148,
+   "y": 406,
+   "belief_present": 95,
+   "fx": 148.7,
+   "fy": 406.6,
+   "in_tok": 1435,
+   "out_tok": 62
+  }
+ ]
+}

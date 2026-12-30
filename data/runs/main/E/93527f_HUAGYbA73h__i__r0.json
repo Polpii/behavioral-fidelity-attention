@@ -13,23 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
    310.0,
-   360.0
+   330.0
   ],
   [
-   316.0,
-   382.0
+   315.0,
+   370.0
+  ],
+  [
+   318.0,
+   384.0
   ]
  ],
- "recorded_at": "2026-12-10T15:10:13+00:00",
- "seconds": 5.5,
+ "recorded_at": "2026-12-30T15:54:52+00:00",
+ "seconds": 6.7,
  "W": 1186,
  "H": 665,
  "fixations": [
@@ -39,11 +43,15 @@
   ],
   [
    311.3,
-   300.4
+   270.7
   ],
   [
-   318.6,
-   369.5
+   318.2,
+   354.7
+  ],
+  [
+   316.7,
+   375.9
   ]
  ],
  "decision": "found",
@@ -53,37 +61,48 @@
  ],
  "steps": [
   {
-   "observation": "Center is empty dark; two blue blobs left and right, no button visible yet.",
+   "observation": "Central view shows only dark background and two blue blobs; no button visible yet.",
    "decision": "fixate",
    "x": 310,
-   "y": 360,
-   "belief_present": 40,
+   "y": 330,
+   "belief_present": 50,
    "fx": 593.0,
    "fy": 332.5,
    "in_tok": 1973,
-   "out_tok": 59
+   "out_tok": 58
   },
   {
-   "observation": "Peripheral buttons visible: Information, Password Gen, Whois, and a blurry Lookup-like button below",
+   "observation": "Current view shows Information and Password Gen buttons; Lookup not seen yet.",
    "decision": "fixate",
-   "x": 316,
-   "y": 382,
-   "belief_present": 55,
+   "x": 315,
+   "y": 370,
+   "belief_present": 45,
    "fx": 311.3,
-   "fy": 300.4,
-   "in_tok": 2021,
-   "out_tok": 76
+   "fy": 270.7,
+   "in_tok": 2020,
+   "out_tok": 66
   },
   {
-   "observation": "Lookup button is sharp under gaze at its location, matching target text.",
+   "observation": "Current view shows Whois button; Lookup just below it, likely target area.",
+   "decision": "fixate",
+   "x": 318,
+   "y": 384,
+   "belief_present": 70,
+   "fx": 318.2,
+   "fy": 354.7,
+   "in_tok": 2057,
+   "out_tok": 62
+  },
+  {
+   "observation": "Lookup button is sharp in foveal view just below Whois, matching target text.",
    "decision": "found",
    "x": 316,
    "y": 385,
    "belief_present": 92,
-   "fx": 318.6,
-   "fy": 369.5,
-   "in_tok": 2068,
-   "out_tok": 54
+   "fx": 316.7,
+   "fy": 375.9,
+   "in_tok": 2090,
+   "out_tok": 57
   }
  ]
 }

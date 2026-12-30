@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "614eae_N2EDJYtyzN",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fdbc2d",
+  "patience": 26,
+  "speed": 0.389,
+  "hasty": 0.103,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   200.0,
+   530.0
+  ],
+  [
+   200.0,
+   476.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:13:01+00:00",
+ "seconds": 6.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   196.6,
+   216.4
+  ],
+  [
+   218.0,
+   548.9
+  ],
+  [
+   192.6,
+   491.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  206,
+  477
+ ],
+ "steps": [
+  {
+   "observation": "Central text reads 'lose close game' with byline; target 'Share' not visible yet in fixation.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1338,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on logo area; no Share text visible; body text blurred in periphery",
+   "decision": "fixate",
+   "x": 200,
+   "y": 530,
+   "belief_present": 40,
+   "fx": 196.6,
+   "fy": 216.4,
+   "in_tok": 1393,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on body text; 'Share' label visible faintly near y=476 above, not yet clear",
+   "decision": "fixate",
+   "x": 200,
+   "y": 476,
+   "belief_present": 60,
+   "fx": 218.0,
+   "fy": 548.9,
+   "in_tok": 1428,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze now on Share button region; label reads Share inside red circle, matching target.",
+   "decision": "found",
+   "x": 206,
+   "y": 477,
+   "belief_present": 95,
+   "fx": 192.6,
+   "fy": 491.7,
+   "in_tok": 1469,
+   "out_tok": 63
+  }
+ ]
+}

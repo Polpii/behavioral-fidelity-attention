@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "c711f0",
-  "patience": 20,
-  "speed": 0.039,
-  "hasty": 0.139,
+  "patience": 16,
+  "speed": 0.035,
+  "hasty": 0.147,
   "hasty_above_median": true
  },
  "intended": [
@@ -24,56 +24,12 @@
    200.0
   ],
   [
-   160.0,
-   500.0
-  ],
-  [
-   400.0,
-   120.0
-  ],
-  [
-   470.0,
-   75.0
-  ],
-  [
-   490.0,
-   70.0
-  ],
-  [
-   700.0,
-   160.0
-  ],
-  [
-   400.0,
-   540.0
-  ],
-  [
-   150.0,
-   560.0
-  ],
-  [
-   640.0,
-   120.0
-  ],
-  [
-   300.0,
-   520.0
-  ],
-  [
-   700.0,
-   520.0
-  ],
-  [
-   300.0,
-   140.0
-  ],
-  [
-   200.0,
-   125.0
+   180.0,
+   90.0
   ]
  ],
- "recorded_at": "2026-12-10T15:09:28+00:00",
- "seconds": 29.5,
+ "recorded_at": "2026-12-30T15:54:02+00:00",
+ "seconds": 6.2,
  "W": 1187,
  "H": 668,
  "fixations": [
@@ -86,213 +42,48 @@
    272.0
   ],
   [
-   107.6,
-   460.0
-  ],
-  [
-   451.6,
-   89.4
-  ],
-  [
-   467.7,
-   71.2
-  ],
-  [
-   489.7,
-   72.1
-  ],
-  [
-   699.1,
-   166.3
-  ],
-  [
-   357.7,
-   596.4
-  ],
-  [
-   124.2,
-   579.3
-  ],
-  [
-   560.6,
-   115.4
-  ],
-  [
-   321.1,
-   489.5
-  ],
-  [
-   686.1,
-   462.4
-  ],
-  [
-   327.3,
-   162.4
-  ],
-  [
-   177.3,
-   118.6
+   137.0,
+   57.2
   ]
  ],
  "decision": "found",
  "answer": [
-  177,
+  120,
   62
  ],
  "steps": [
   {
-   "observation": "Blurred periphery with a window-like shape at centre; no readable text visible yet.",
+   "observation": "Blurred dark scene with window cross; no readable text in sharp area.",
    "decision": "fixate",
    "x": 300,
    "y": 200,
-   "belief_present": 40,
+   "belief_present": 50,
    "fx": 593.5,
    "fy": 334.0,
    "in_tok": 1977,
+   "out_tok": 57
+  },
+  {
+   "observation": "Sharp area shows grey panel with no readable text; target is red text.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 309.7,
+   "fy": 272.0,
+   "in_tok": 2023,
    "out_tok": 61
   },
   {
-   "observation": "Current fixation shows a grey panel edge; no red text visible yet, periphery blurred.",
-   "decision": "fixate",
-   "x": 160,
-   "y": 500,
-   "belief_present": 40,
-   "fx": 309.7,
-   "fy": 272.0,
-   "in_tok": 2027,
-   "out_tok": 69
-  },
-  {
-   "observation": "Current fixation shows dark brown panel with no readable text; periphery blurred.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 120,
-   "belief_present": 40,
-   "fx": 107.6,
-   "fy": 460.0,
-   "in_tok": 2067,
-   "out_tok": 60
-  },
-  {
-   "observation": "Current gaze shows word 'Teeha...' in red-ish white text near top; similar to target, needs closer check",
-   "decision": "fixate",
-   "x": 470,
-   "y": 75,
-   "belief_present": 60,
-   "fx": 451.6,
-   "fy": 89.4,
-   "in_tok": 2103,
-   "out_tok": 70
-  },
-  {
-   "observation": "Current gaze shows 'Teehage' white text near top, similar to target; red-ish tint suggests match",
-   "decision": "fixate",
-   "x": 490,
-   "y": 70,
-   "belief_present": 60,
-   "fx": 467.7,
-   "fy": 71.2,
-   "in_tok": 2149,
-   "out_tok": 68
-  },
-  {
-   "observation": "Current gaze shows 'Teehage' white text, not the red 'Information' target; need other areas.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 160,
-   "belief_present": 25,
-   "fx": 489.7,
-   "fy": 72.1,
-   "in_tok": 2193,
-   "out_tok": 66
-  },
-  {
-   "observation": "Gaze on woman in dark jacket; no red Information text visible nearby; top text is Teehage, not target.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 540,
-   "belief_present": 35,
-   "fx": 699.1,
-   "fy": 166.3,
-   "in_tok": 2235,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze on grey lower-left area; still no red Information text found anywhere.",
-   "decision": "fixate",
-   "x": 150,
-   "y": 560,
-   "belief_present": 40,
-   "fx": 357.7,
-   "fy": 596.4,
-   "in_tok": 2281,
-   "out_tok": 59
-  },
-  {
-   "observation": "Current gaze shows grey lower-left area; no red Information text visible; target not yet found.",
-   "decision": "fixate",
-   "x": 640,
-   "y": 120,
-   "belief_present": 45,
-   "fx": 124.2,
-   "fy": 579.3,
-   "in_tok": 2316,
-   "out_tok": 63
-  },
-  {
-   "observation": "Top text reads Teenage Bank Heist in white, not the red Information target; need other areas.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 520,
-   "belief_present": 30,
-   "fx": 560.6,
-   "fy": 115.4,
-   "in_tok": 2355,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gaze on lower-left grey area; no red Information text seen; top text is Teenage Bank Heist.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 520,
-   "belief_present": 35,
-   "fx": 321.1,
-   "fy": 489.5,
-   "in_tok": 2395,
-   "out_tok": 69
-  },
-  {
-   "observation": "Current gaze on man's face; top text is white Teenage Bank Heist, no red Information visible.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 140,
-   "belief_present": 35,
-   "fx": 686.1,
-   "fy": 462.4,
-   "in_tok": 2440,
-   "out_tok": 66
-  },
-  {
-   "observation": "Current gaze sees faint text fragments 'during a a' and 'mother sets' on left; no red Information yet.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 125,
-   "belief_present": 35,
-   "fx": 327.3,
-   "fy": 162.4,
-   "in_tok": 2482,
-   "out_tok": 71
-  },
-  {
-   "observation": "Current gaze shows red-tinted 'Information' text at top left in the circle, matching target.",
+   "observation": "Red text 'formation' visible at top-left inside circle, matching target style.",
    "decision": "found",
-   "x": 177,
+   "x": 120,
    "y": 62,
    "belief_present": 92,
-   "fx": 177.3,
-   "fy": 118.6,
-   "in_tok": 2529,
-   "out_tok": 62
+   "fx": 137.0,
+   "fy": 57.2,
+   "in_tok": 2055,
+   "out_tok": 56
   }
  ]
 }

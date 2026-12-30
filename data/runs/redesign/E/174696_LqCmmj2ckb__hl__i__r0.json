@@ -13,30 +13,30 @@
  "max_steps": 70,
  "persona": {
   "pid": "05c574",
-  "patience": 18,
-  "speed": -0.174,
-  "hasty": 0.063,
+  "patience": 19,
+  "speed": -0.181,
+  "hasty": 0.056,
   "hasty_above_median": false
  },
  "intended": [
   [
-   206.0,
-   180.0
-  ],
-  [
-   120.0,
-   430.0
+   200.0,
+   290.0
   ],
   [
    200.0,
-   560.0
+   200.0
   ],
   [
-   210.0,
+   200.0,
    120.0
+  ],
+  [
+   205.0,
+   45.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:13+00:00",
+ "recorded_at": "2026-12-30T15:56:41+00:00",
  "seconds": 9.3,
  "W": 412,
  "H": 732,
@@ -46,82 +46,82 @@
    366.0
   ],
   [
-   205.3,
-   191.3
+   199.7,
+   294.6
   ],
   [
-   104.0,
-   453.9
+   194.0,
+   208.9
   ],
   [
-   210.9,
-   565.9
+   206.8,
+   123.7
   ],
   [
-   172.3,
-   55.6
+   198.4,
+   33.6
   ]
  ],
  "decision": "found",
  "answer": [
-  190,
-  47
+  198,
+  33
  ],
  "steps": [
   {
-   "observation": "Blurred text paragraphs visible; center shows route planning text, nothing matching target yet.",
+   "observation": "Central text block visible but blurred; target is a short label, need to check text nearby.",
    "decision": "fixate",
-   "x": 206,
-   "y": 180,
-   "belief_present": 50,
+   "x": 200,
+   "y": 290,
+   "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1341,
-   "out_tok": 64
+   "out_tok": 59
   },
   {
-   "observation": "Center shows paragraph about better user experience; no Disclaimer of Privacy text visible yet",
-   "decision": "fixate",
-   "x": 120,
-   "y": 430,
-   "belief_present": 45,
-   "fx": 205.3,
-   "fy": 191.3,
-   "in_tok": 1394,
-   "out_tok": 70
-  },
-  {
-   "observation": "Current fixation shows Cautions text; no Disclaimer of Privacy visible; lower area unexplored.",
+   "observation": "Central text is about route planning; target label not yet seen, check upper area",
    "decision": "fixate",
    "x": 200,
-   "y": 560,
-   "belief_present": 50,
-   "fx": 104.0,
-   "fy": 453.9,
-   "in_tok": 1435,
-   "out_tok": 70
+   "y": 200,
+   "belief_present": 40,
+   "fx": 199.7,
+   "fy": 294.6,
+   "in_tok": 1389,
+   "out_tok": 60
   },
   {
-   "observation": "Current fixation shows Cautions paragraph text; no Disclaimer of Privacy heading visible; top and bottom unexplored",
+   "observation": "Current view shows blurred paragraph text; no clear target label yet; upper text area unread.",
    "decision": "fixate",
-   "x": 210,
+   "x": 200,
    "y": 120,
    "belief_present": 60,
-   "fx": 210.9,
-   "fy": 565.9,
-   "in_tok": 1481,
-   "out_tok": 77
+   "fx": 194.0,
+   "fy": 208.9,
+   "in_tok": 1420,
+   "out_tok": 63
   },
   {
-   "observation": "Header bar in sharp view reads Disclaimer of Priv, matching the target text.",
+   "observation": "Orange header at top has blurred text resembling target label; need closer look.",
+   "decision": "fixate",
+   "x": 205,
+   "y": 45,
+   "belief_present": 60,
+   "fx": 206.8,
+   "fy": 123.7,
+   "in_tok": 1459,
+   "out_tok": 56
+  },
+  {
+   "observation": "Current gaze on orange header; header text appears to read Disclaimer of Privacy, matching target.",
    "decision": "found",
-   "x": 190,
-   "y": 47,
+   "x": 198,
+   "y": 33,
    "belief_present": 92,
-   "fx": 172.3,
-   "fy": 55.6,
-   "in_tok": 1534,
-   "out_tok": 305
+   "fx": 198.4,
+   "fy": 33.6,
+   "in_tok": 1491,
+   "out_tok": 64
   }
  ]
 }

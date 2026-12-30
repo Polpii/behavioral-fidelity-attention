@@ -13,59 +13,91 @@
  "max_steps": 70,
  "persona": {
   "pid": "a78aeb",
-  "patience": 40,
-  "speed": 0.363,
-  "hasty": 0.263,
+  "patience": 44,
+  "speed": 0.366,
+  "hasty": 0.26,
   "hasty_above_median": true
  },
  "intended": [
   [
-   300.0,
-   620.0
+   400.0,
+   600.0
+  ],
+  [
+   760.0,
+   330.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1150.0,
+   700.0
+  ],
+  [
+   1099.0,
+   672.0
+  ],
+  [
+   400.0,
+   650.0
+  ],
+  [
+   1040.0,
+   560.0
+  ],
+  [
+   1150.0,
+   650.0
+  ],
+  [
+   1141.0,
+   634.0
   ],
   [
    1000.0,
    300.0
   ],
   [
-   1050.0,
-   400.0
-  ],
-  [
-   1040.0,
-   640.0
-  ],
-  [
-   1150.0,
+   1180.0,
    420.0
   ],
   [
-   1000.0,
-   690.0
-  ],
-  [
-   1000.0,
-   655.0
-  ],
-  [
-   1100.0,
-   650.0
-  ],
-  [
-   1109.0,
-   645.0
-  ],
-  [
-   1140.0,
-   647.0
+   1200.0,
+   540.0
   ],
   [
    1150.0,
-   648.0
+   470.0
+  ],
+  [
+   1080.0,
+   250.0
+  ],
+  [
+   1190.0,
+   160.0
+  ],
+  [
+   985.0,
+   167.0
+  ],
+  [
+   860.0,
+   167.0
+  ],
+  [
+   700.0,
+   170.0
   ]
  ],
- "recorded_at": "2026-12-10T16:34:40+00:00",
- "seconds": 40.2,
+ "recorded_at": "2026-12-30T16:15:09+00:00",
+ "seconds": 56.8,
  "W": 1439,
  "H": 900,
  "fixations": [
@@ -74,187 +106,307 @@
    450.0
   ],
   [
-   303.1,
-   563.5
+   402.4,
+   555.9
   ],
   [
-   921.7,
-   400.9
+   715.6,
+   387.3
   ],
   [
-   1037.7,
-   399.4
+   972.7,
+   418.8
   ],
   [
-   1052.0,
-   690.6
+   1108.7,
+   336.6
   ],
   [
-   1110.4,
-   398.3
+   1099.7,
+   672.4
   ],
   [
-   1016.2,
-   664.5
+   1099.0,
+   671.9
   ],
   [
-   999.4,
-   655.3
+   378.4,
+   661.6
   ],
   [
-   1109.3,
-   645.9
+   1102.0,
+   532.5
   ],
   [
-   1108.9,
-   644.9
+   1141.9,
+   634.6
   ],
   [
-   1141.5,
-   643.7
+   1141.0,
+   633.9
   ],
   [
-   1150.7,
-   649.4
+   1028.4,
+   351.9
+  ],
+  [
+   1193.8,
+   418.6
+  ],
+  [
+   1196.2,
+   524.2
+  ],
+  [
+   1138.6,
+   467.7
+  ],
+  [
+   1091.9,
+   211.9
+  ],
+  [
+   1188.7,
+   167.1
+  ],
+  [
+   1003.0,
+   167.3
+  ],
+  [
+   864.4,
+   172.9
+  ],
+  [
+   703.8,
+   149.6
   ]
  ],
  "decision": "found",
  "answer": [
-  1130,
-  647
+  745,
+  167
  ],
  "steps": [
   {
-   "observation": "Sharp circle shows dark text on grey button, not readable as target yet; periphery blurred.",
+   "observation": "Sharp circle shows dark text on grey button, not clearly the target yet.",
    "decision": "fixate",
-   "x": 300,
-   "y": 620,
+   "x": 400,
+   "y": 600,
    "belief_present": 40,
    "fx": 719.5,
    "fy": 450.0,
    "in_tok": 2656,
-   "out_tok": 65
-  },
-  {
-   "observation": "Sharp circle shows blurry grey text fragment at bottom-left, unreadable; target not confirmed.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 300,
-   "belief_present": 40,
-   "fx": 303.1,
-   "fy": 563.5,
-   "in_tok": 2710,
-   "out_tok": 71
-  },
-  {
-   "observation": "Current gaze shows blank grey background region on right; no readable target label yet.",
-   "decision": "fixate",
-   "x": 1050,
-   "y": 400,
-   "belief_present": 50,
-   "fx": 921.7,
-   "fy": 400.9,
-   "in_tok": 2756,
    "out_tok": 59
   },
   {
-   "observation": "Current gaze shows blank grey background on right; no readable label; large white panels remain unchecked.",
+   "observation": "Sharp view shows a grey button with dark text near the gaze; target not confirmed yet.",
    "decision": "fixate",
-   "x": 1040,
-   "y": 640,
-   "belief_present": 45,
-   "fx": 1037.7,
-   "fy": 399.4,
-   "in_tok": 2791,
-   "out_tok": 66
+   "x": 760,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 402.4,
+   "fy": 555.9,
+   "in_tok": 2704,
+   "out_tok": 64
   },
   {
-   "observation": "Current gaze shows text fragments 'forms. This collect...' on white panel; target not yet confirmed.",
+   "observation": "Sharp circle shows grey textured area with no readable target text yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 715.6,
+   "fy": 387.3,
+   "in_tok": 2744,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current gaze shows plain grey area; text blocks seen earlier are not the target.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 972.7,
+   "fy": 418.8,
+   "in_tok": 2776,
+   "out_tok": 62
+  },
+  {
+   "observation": "Plain grey area around gaze; no readable target text here yet.",
    "decision": "fixate",
    "x": 1150,
-   "y": 420,
-   "belief_present": 45,
-   "fx": 1052.0,
-   "fy": 690.6,
-   "in_tok": 2833,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 1108.7,
+   "fy": 336.6,
+   "in_tok": 2814,
+   "out_tok": 55
+  },
+  {
+   "observation": "Current gaze shows text 'This collection is ... 70s. It's the' on white panel; likely target text.",
+   "decision": "fixate",
+   "x": 1099,
+   "y": 672,
+   "belief_present": 55,
+   "fx": 1099.7,
+   "fy": 672.4,
+   "in_tok": 2845,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows text 'This collection is... 70s. It's the' on white panel; not the target label.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 1099.0,
+   "fy": 671.9,
+   "in_tok": 2890,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current sharp view shows intro text; 'the collection' phrase near fixation 6 not confirmed as button",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 378.4,
+   "fy": 661.6,
+   "in_tok": 2933,
    "out_tok": 70
   },
   {
-   "observation": "Gaze on blank grey region; text on white panel below shows 'This collect' fragment, unconfirmed.",
+   "observation": "Gaze on grey area; text 'This collection is' seen earlier on white panel, not a button yet.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 690,
-   "belief_present": 60,
-   "fx": 1110.4,
-   "fy": 398.3,
-   "in_tok": 2879,
-   "out_tok": 71
-  },
-  {
-   "observation": "Sharp circle shows text 'modern forms. This collect' on white panel; target phrase not yet confirmed.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 655,
-   "belief_present": 60,
-   "fx": 1016.2,
-   "fy": 664.5,
-   "in_tok": 2926,
-   "out_tok": 72
-  },
-  {
-   "observation": "Sharp view shows 'modern forms. This collect' text, cut off; target phrase not confirmed yet.",
-   "decision": "fixate",
-   "x": 1100,
+   "x": 1150,
    "y": 650,
-   "belief_present": 60,
-   "fx": 999.4,
-   "fy": 655.3,
-   "in_tok": 2973,
-   "out_tok": 71
-  },
-  {
-   "observation": "Sharp view shows 'This collection is' text on white panel, near gaze; target phrase likely here.",
-   "decision": "fixate",
-   "x": 1109,
-   "y": 645,
-   "belief_present": 70,
-   "fx": 1109.3,
-   "fy": 645.9,
-   "in_tok": 3020,
+   "belief_present": 40,
+   "fx": 1102.0,
+   "fy": 532.5,
+   "in_tok": 2979,
    "out_tok": 68
   },
   {
-   "observation": "Sharp view shows 'This collection is' text on white panel; target phrase 'the collection' likely nearby right of gaze.",
+   "observation": "Current gaze shows 'This collection is' text on white panel; target label not yet confirmed as button.",
    "decision": "fixate",
-   "x": 1140,
-   "y": 647,
-   "belief_present": 70,
-   "fx": 1108.9,
-   "fy": 644.9,
-   "in_tok": 3064,
+   "x": 1141,
+   "y": 634,
+   "belief_present": 40,
+   "fx": 1141.9,
+   "fy": 634.6,
+   "in_tok": 3023,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows 'This collection is' text on white panel; no button labelled target seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 30,
+   "fx": 1141.0,
+   "fy": 633.9,
+   "in_tok": 3066,
+   "out_tok": 66
+  },
+  {
+   "observation": "Grey area around gaze is plain; text 'This collection is' seen earlier on white panel, not a grey button.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 1028.4,
+   "fy": 351.9,
+   "in_tok": 3108,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on plain grey area; grey region to the right and lower still unchecked.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1193.8,
+   "fy": 418.6,
+   "in_tok": 3155,
+   "out_tok": 61
+  },
+  {
+   "observation": "Plain grey area around gaze; no readable target label, lower grey region near edge unchecked.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 1196.2,
+   "fy": 524.2,
+   "in_tok": 3192,
+   "out_tok": 65
+  },
+  {
+   "observation": "Plain grey area around gaze; no readable target label; unchecked grey regions remain lower right",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 1138.6,
+   "fy": 467.7,
+   "in_tok": 3233,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on grey nav area near CONTACT; grey button region right of it unchecked, lower-left grey unexplored.",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 160,
+   "belief_present": 35,
+   "fx": 1091.9,
+   "fy": 211.9,
+   "in_tok": 3274,
+   "out_tok": 75
+  },
+  {
+   "observation": "Sharp view shows VIEW CART button, not the target; grey nav button left of CONTACT unchecked.",
+   "decision": "fixate",
+   "x": 985,
+   "y": 167,
+   "belief_present": 45,
+   "fx": 1188.7,
+   "fy": 167.1,
+   "in_tok": 3325,
+   "out_tok": 200
+  },
+  {
+   "observation": "Gaze on nav bar; grey button left of CONTACT partly visible, NEWS sharp, unchecked grey area remains",
+   "decision": "fixate",
+   "x": 860,
+   "y": 167,
+   "belief_present": 35,
+   "fx": 1003.0,
+   "fy": 167.3,
+   "in_tok": 3372,
    "out_tok": 76
   },
   {
-   "observation": "Sharp view shows 'This collection is' on white panel; target phrase likely just right of gaze.",
+   "observation": "Gaze on nav bar; THE STORY button sharp, grey button left of it partly unchecked.",
    "decision": "fixate",
-   "x": 1150,
-   "y": 648,
-   "belief_present": 70,
-   "fx": 1141.5,
-   "fy": 643.7,
-   "in_tok": 3116,
-   "out_tok": 72
+   "x": 700,
+   "y": 170,
+   "belief_present": 35,
+   "fx": 864.4,
+   "fy": 172.9,
+   "in_tok": 3424,
+   "out_tok": 67
   },
   {
-   "observation": "Sharp view shows 'This collection is' on white panel; target phrase seems present but not clearly confirmed.",
+   "observation": "Sharp view shows the orange-highlighted THE COLLECTION nav button under gaze.",
    "decision": "found",
-   "x": 1130,
-   "y": 647,
-   "belief_present": 80,
-   "fx": 1150.7,
-   "fy": 649.4,
-   "in_tok": 3159,
-   "out_tok": 69
+   "x": 745,
+   "y": 167,
+   "belief_present": 92,
+   "fx": 703.8,
+   "fy": 149.6,
+   "in_tok": 3467,
+   "out_tok": 182
   }
  ]
 }

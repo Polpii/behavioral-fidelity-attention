@@ -13,59 +13,79 @@
  "max_steps": 70,
  "persona": {
   "pid": "0ebc10",
-  "patience": 14,
-  "speed": -0.14,
-  "hasty": 0.311,
+  "patience": 17,
+  "speed": -0.136,
+  "hasty": 0.279,
   "hasty_above_median": true
  },
  "intended": [
   [
-   200.0,
-   150.0
+   180.0,
+   180.0
   ],
   [
-   560.0,
+   380.0,
    110.0
   ],
   [
+   600.0,
+   60.0
+  ],
+  [
    660.0,
+   15.0
+  ],
+  [
+   560.0,
+   15.0
+  ],
+  [
+   400.0,
    40.0
   ],
   [
-   590.0,
-   18.0
+   470.0,
+   14.0
   ],
   [
-   520.0,
-   40.0
+   120.0,
+   330.0
   ],
   [
-   200.0,
+   120.0,
+   620.0
+  ],
+  [
+   480.0,
    600.0
   ],
   [
-   700.0,
-   520.0
+   500.0,
+   760.0
   ],
   [
    700.0,
-   780.0
+   790.0
+  ],
+  [
+   380.0,
+   830.0
+  ],
+  [
+   200.0,
+   800.0
   ],
   [
    150.0,
    790.0
   ],
   [
-   150.0,
-   800.0
-  ],
-  [
-   100.0,
-   820.0
+   60.0,
+   860.0
   ]
  ],
- "recorded_at": "2026-12-10T15:17:07+00:00",
- "seconds": 25.8,
+ "recorded_at": "2026-12-30T15:59:50+00:00",
+ "seconds": 35.3,
  "W": 810,
  "H": 900,
  "fixations": [
@@ -74,48 +94,68 @@
    450.0
   ],
   [
-   210.9,
-   172.3
+   190.6,
+   201.5
   ],
   [
-   615.4,
-   97.0
+   412.9,
+   102.3
   ],
   [
-   665.6,
-   36.3
+   615.0,
+   50.1
   ],
   [
-   595.4,
-   19.3
+   664.0,
+   15.9
   ],
   [
-   511.5,
-   35.4
+   548.7,
+   8.9
   ],
   [
-   240.2,
-   617.1
+   409.5,
+   44.0
   ],
   [
-   660.0,
-   543.9
+   464.3,
+   17.4
   ],
   [
-   686.1,
-   776.0
+   93.0,
+   322.2
   ],
   [
-   206.6,
-   677.4
+   151.6,
+   557.2
   ],
   [
-   158.8,
-   759.9
+   501.6,
+   501.7
   ],
   [
-   105.2,
-   826.0
+   515.9,
+   778.5
+  ],
+  [
+   706.9,
+   791.8
+  ],
+  [
+   430.4,
+   802.1
+  ],
+  [
+   197.1,
+   830.3
+  ],
+  [
+   142.3,
+   779.6
+  ],
+  [
+   71.3,
+   866.8
   ]
  ],
  "decision": "found",
@@ -125,136 +165,191 @@
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows people photo in center; no readable text yet. Need to check other areas.",
+   "observation": "Blurred periphery shows people photo and colored blobs; no readable text yet.",
    "decision": "fixate",
-   "x": 200,
-   "y": 150,
+   "x": 180,
+   "y": 180,
    "belief_present": 50,
    "fx": 405.0,
    "fy": 450.0,
    "in_tok": 1889,
-   "out_tok": 64
+   "out_tok": 60
   },
   {
-   "observation": "Peripheral view shows a cheque photo at top with a Finalist label; no readable 'How Do I?' yet.",
+   "observation": "Sharp view shows Innovation Shark card with finalist check; no How Do I? text here.",
    "decision": "fixate",
-   "x": 560,
+   "x": 380,
    "y": 110,
-   "belief_present": 45,
-   "fx": 210.9,
-   "fy": 172.3,
-   "in_tok": 1942,
-   "out_tok": 77
+   "belief_present": 35,
+   "fx": 190.6,
+   "fy": 201.5,
+   "in_tok": 1938,
+   "out_tok": 69
   },
   {
-   "observation": "Top nav shows 'PATIENT CARE' and 'FIND FACUL' partly visible; no 'How Do I?' seen yet.",
+   "observation": "Current sharp view shows team photo with header nav text; no How Do I? yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 412.9,
+   "fy": 102.3,
+   "in_tok": 1978,
+   "out_tok": 60
+  },
+  {
+   "observation": "Nav bar visible at top right with Patient Care and Find Faculty; no How Do I? seen yet, Information For dropdown nearby.",
    "decision": "fixate",
    "x": 660,
-   "y": 40,
+   "y": 15,
    "belief_present": 40,
-   "fx": 615.4,
-   "fy": 97.0,
-   "in_tok": 1990,
-   "out_tok": 86
+   "fx": 615.0,
+   "fy": 50.1,
+   "in_tok": 2014,
+   "out_tok": 80
   },
   {
-   "observation": "Top nav near gaze shows Make a Gift and Find Faculty; no How Do I? seen yet.",
+   "observation": "Top nav shows Information For, Make a Gift, Patient Care, Find Faculty; no How Do I? seen yet.",
    "decision": "fixate",
-   "x": 590,
-   "y": 18,
+   "x": 560,
+   "y": 15,
    "belief_present": 45,
-   "fx": 665.6,
-   "fy": 36.3,
-   "in_tok": 2047,
-   "out_tok": 69
+   "fx": 664.0,
+   "fy": 15.9,
+   "in_tok": 2070,
+   "out_tok": 80
   },
   {
-   "observation": "Top nav area visible with Information For, Make a Gift; no How Do I? seen yet",
+   "observation": "Top nav shows Get Started, Information For, Make a Gift; no How Do I? seen yet",
    "decision": "fixate",
-   "x": 520,
+   "x": 400,
    "y": 40,
    "belief_present": 45,
-   "fx": 595.4,
-   "fy": 19.3,
-   "in_tok": 2092,
-   "out_tok": 63
-  },
-  {
-   "observation": "Top nav checked; no How Do I? seen. Remaining areas unchecked: lower left and right regions.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 600,
-   "belief_present": 45,
-   "fx": 511.5,
-   "fy": 35.4,
-   "in_tok": 2131,
-   "out_tok": 69
-  },
-  {
-   "observation": "Current view shows Apply Today in lower middle; no How Do I? seen yet.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 520,
-   "belief_present": 55,
-   "fx": 240.2,
-   "fy": 617.1,
-   "in_tok": 2176,
-   "out_tok": 234
-  },
-  {
-   "observation": "Gaze on right photo; lower-right and lower-left regions still unchecked; no How Do I? seen.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 780,
-   "belief_present": 45,
-   "fx": 660.0,
-   "fy": 543.9,
-   "in_tok": 2213,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze at lower-right text block; no How Do I? visible yet; lower-left unchecked.",
-   "decision": "fixate",
-   "x": 150,
-   "y": 790,
-   "belief_present": 40,
-   "fx": 686.1,
-   "fy": 776.0,
-   "in_tok": 2258,
+   "fx": 548.7,
+   "fy": 8.9,
+   "in_tok": 2121,
    "out_tok": 66
   },
   {
-   "observation": "Lower-left area is blurred; the bottom-left dark blue region unchecked, nothing readable yet.",
+   "observation": "Nav bar seen; no How Do I? yet. Checking the top-left nav area near Get Started.",
    "decision": "fixate",
-   "x": 150,
-   "y": 800,
-   "belief_present": 40,
-   "fx": 206.6,
-   "fy": 677.4,
-   "in_tok": 2300,
-   "out_tok": 69
-  },
-  {
-   "observation": "Current gaze is lower-left dark blue area; text partly readable but no How Do I? visible yet.",
-   "decision": "fixate",
-   "x": 100,
-   "y": 820,
-   "belief_present": 40,
-   "fx": 158.8,
-   "fy": 759.9,
-   "in_tok": 2345,
+   "x": 470,
+   "y": 14,
+   "belief_present": 55,
+   "fx": 409.5,
+   "fy": 44.0,
+   "in_tok": 2163,
    "out_tok": 67
   },
   {
-   "observation": "Research list in lower-left sharp; 'How Do I?' visible at about (66, 871) inside red circle.",
+   "observation": "Nav bar explored; no How Do I? seen. Lower page area and left side unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 464.3,
+   "fy": 17.4,
+   "in_tok": 2206,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view shows Education pink card at left; no readable How Do I? yet; lower page unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 93.0,
+   "fy": 322.2,
+   "in_tok": 2246,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower page center shows a building image; lower-left and bottom areas unchecked for How Do I? link.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 151.6,
+   "fy": 557.2,
+   "in_tok": 2288,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower page and bottom area unchecked; blurred periphery shows no clear How Do I link yet",
+   "decision": "fixate",
+   "x": 500,
+   "y": 760,
+   "belief_present": 40,
+   "fx": 501.6,
+   "fy": 501.7,
+   "in_tok": 2331,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current sharp view shows a rolled paper or document image at bottom; text at right edge unreadable, possibly a How Do I card.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 790,
+   "belief_present": 45,
+   "fx": 515.9,
+   "fy": 778.5,
+   "in_tok": 2373,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current sharp view shows quote text about research and education at bottom right; no How Do I? visible yet.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 830,
+   "belief_present": 35,
+   "fx": 706.9,
+   "fy": 791.8,
+   "in_tok": 2425,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom area shows rolled document image; lower-left blue region unchecked, no How Do I? seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 430.4,
+   "fy": 802.1,
+   "in_tok": 2467,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blue left panel shows partial links; lower-left area near gaze unchecked for How Do I link.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 790,
+   "belief_present": 45,
+   "fx": 197.1,
+   "fy": 830.3,
+   "in_tok": 2513,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue left panel shows Research links; lower-left area still unchecked for How Do I link.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 860,
+   "belief_present": 35,
+   "fx": 142.3,
+   "fy": 779.6,
+   "in_tok": 2555,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows 'How Do I?' link in the Research list at lower left, under Explore Our Labs.",
    "decision": "found",
    "x": 66,
    "y": 871,
-   "belief_present": 90,
-   "fx": 105.2,
-   "fy": 826.0,
-   "in_tok": 2388,
-   "out_tok": 73
+   "belief_present": 95,
+   "fx": 71.3,
+   "fy": 866.8,
+   "in_tok": 2594,
+   "out_tok": 68
   }
  ]
 }

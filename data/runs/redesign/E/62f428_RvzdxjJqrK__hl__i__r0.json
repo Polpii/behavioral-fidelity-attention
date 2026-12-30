@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "a192ba",
-  "patience": 48,
-  "speed": 0.383,
-  "hasty": 0.107,
+  "patience": 49,
+  "speed": 0.386,
+  "hasty": 0.096,
   "hasty_above_median": false
  },
  "intended": [
@@ -24,12 +24,12 @@
    60.0
   ],
   [
-   120.0,
-   50.0
+   200.0,
+   55.0
   ]
  ],
- "recorded_at": "2026-12-10T16:21:59+00:00",
- "seconds": 3.9,
+ "recorded_at": "2026-12-30T15:56:29+00:00",
+ "seconds": 4.2,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,48 +42,48 @@
    101.2
   ],
   [
-   100.0,
-   59.9
+   189.4,
+   60.2
   ]
  ],
  "decision": "found",
  "answer": [
-  30,
+  189,
   52
  ],
  "steps": [
   {
-   "observation": "Center is blank white; yellow band at top, dark noisy band at bottom.",
+   "observation": "Blurred white center; yellow band at top, dark band at bottom; no clear target yet.",
    "decision": "fixate",
    "x": 206,
    "y": 60,
-   "belief_present": 45,
+   "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1360,
-   "out_tok": 59
+   "out_tok": 63
   },
   {
-   "observation": "Yellow header with partially hidden title 'arches' near top; target likely there, left side unclear.",
+   "observation": "Yellow header at top with faint text 'arches' near gaze; likely the target header, needs verification",
    "decision": "fixate",
-   "x": 120,
-   "y": 50,
+   "x": 200,
+   "y": 55,
    "belief_present": 60,
    "fx": 269.7,
    "fy": 101.2,
-   "in_tok": 1408,
+   "in_tok": 1412,
    "out_tok": 65
   },
   {
-   "observation": "Gaze on header title; hamburger icon and 'Recent flight searches' title visible at top-left, matches target.",
+   "observation": "Yellow header with 'flight searches' text visible at gaze; target text appears here, verifying wording.",
    "decision": "found",
-   "x": 30,
+   "x": 189,
    "y": 52,
    "belief_present": 92,
-   "fx": 100.0,
-   "fy": 59.9,
-   "in_tok": 1449,
-   "out_tok": 69
+   "fx": 189.4,
+   "fy": 60.2,
+   "in_tok": 1453,
+   "out_tok": 65
   }
  ]
 }

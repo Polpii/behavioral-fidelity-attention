@@ -13,27 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "d485f4",
-  "patience": 33,
-  "speed": -0.061,
-  "hasty": 0.271,
+  "patience": 31,
+  "speed": -0.069,
+  "hasty": 0.28,
   "hasty_above_median": true
  },
  "intended": [
   [
-   1000.0,
-   300.0
+   700.0,
+   470.0
   ],
   [
-   735.0,
-   250.0
-  ],
-  [
-   720.0,
-   540.0
+   745.0,
+   530.0
   ]
  ],
- "recorded_at": "2026-12-10T16:24:22+00:00",
- "seconds": 9.3,
+ "recorded_at": "2026-12-30T16:00:27+00:00",
+ "seconds": 7.0,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -42,67 +38,52 @@
    450.0
   ],
   [
-   995.7,
-   310.5
+   699.6,
+   470.9
   ],
   [
-   706.4,
-   249.2
-  ],
-  [
-   704.3,
-   522.0
+   737.0,
+   529.8
   ]
  ],
  "decision": "found",
  "answer": [
-  752,
+  753,
   530
  ],
  "steps": [
   {
-   "observation": "Central card with text fragments; gaze on paragraph, no readable Find a Pro yet.",
+   "observation": "Central card with text fragments; need to check nearby layout for a Find a Pro button.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 300,
+   "x": 700,
+   "y": 470,
    "belief_present": 40,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2546,
-   "out_tok": 65
+   "out_tok": 61
   },
   {
-   "observation": "Right side is empty white; target not visible there. Central card text partly seen earlier.",
+   "observation": "Blue text near bottom of central card looks like 'Find a Pro' link at right.",
    "decision": "fixate",
-   "x": 735,
-   "y": 250,
-   "belief_present": 45,
-   "fx": 995.7,
-   "fy": 310.5,
-   "in_tok": 2599,
-   "out_tok": 65
-  },
-  {
-   "observation": "Central card top reads Do-it-Yourself; no Find a Pro label visible yet.",
-   "decision": "fixate",
-   "x": 720,
-   "y": 540,
-   "belief_present": 45,
-   "fx": 706.4,
-   "fy": 249.2,
-   "in_tok": 2635,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze near Find a Pro label area; label appears at lower card, text seems to read Find a Pro.",
-   "decision": "found",
-   "x": 752,
+   "x": 745,
    "y": 530,
-   "belief_present": 85,
-   "fx": 704.3,
-   "fy": 522.0,
-   "in_tok": 2674,
-   "out_tok": 66
+   "belief_present": 45,
+   "fx": 699.6,
+   "fy": 470.9,
+   "in_tok": 2596,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on blue heading 'Find a Pro' in lower card, appears to match target text.",
+   "decision": "found",
+   "x": 753,
+   "y": 530,
+   "belief_present": 92,
+   "fx": 737.0,
+   "fy": 529.8,
+   "in_tok": 2633,
+   "out_tok": 62
   }
  ]
 }

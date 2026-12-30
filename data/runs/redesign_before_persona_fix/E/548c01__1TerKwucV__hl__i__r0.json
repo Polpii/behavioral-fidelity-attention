@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "548c01__1TerKwucV__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0ebc10",
+  "patience": 14,
+  "speed": -0.14,
+  "hasty": 0.311,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   406.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:03+00:00",
+ "seconds": 2.5,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   203.4,
+   398.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  203,
+  406
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on list item; text 'ntation' and 'nt and structure' visible nearby, likely a list of radio options.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 406,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1368,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows 'nt and structure' with radio button; looks like target text.",
+   "decision": "found",
+   "x": 203,
+   "y": 406,
+   "belief_present": 85,
+   "fx": 203.4,
+   "fy": 398.5,
+   "in_tok": 1430,
+   "out_tok": 58
+  }
+ ]
+}

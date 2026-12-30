@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a68870",
+  "patience": 18,
+  "speed": 0.101,
+  "hasty": 0.228,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   880.0,
+   200.0
+  ],
+  [
+   860.0,
+   285.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:18:17+00:00",
+ "seconds": 15.1,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   285.3,
+   278.2
+  ],
+  [
+   315.2,
+   640.4
+  ],
+  [
+   665.6,
+   357.7
+  ],
+  [
+   900.1,
+   226.0
+  ],
+  [
+   866.0,
+   276.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  865,
+  276
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred text fragments; Popular and Understand items, no clear target banner yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2322,
+   "out_tok": 65
+  },
+  {
+   "observation": "Smart meter image in upper left; orange and blue banners seen only blurred; need to check other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 285.3,
+   "fy": 278.2,
+   "in_tok": 2376,
+   "out_tok": 66
+  },
+  {
+   "observation": "Login area with Remember username and Forgot password; no banner visible here, need other regions.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 315.2,
+   "fy": 640.4,
+   "in_tok": 2418,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on wind turbine area; orange blurred banner at upper right, no clear target text yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 665.6,
+   "fy": 357.7,
+   "in_tok": 2455,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange banner upper right; the lower panel appears to read business, needs closer check.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 285,
+   "belief_present": 80,
+   "fx": 900.1,
+   "fy": 226.0,
+   "in_tok": 2497,
+   "out_tok": 296
+  },
+  {
+   "observation": "Current gaze on orange My Business banner; text reads Solutions for My Business, matching target.",
+   "decision": "found",
+   "x": 865,
+   "y": 276,
+   "belief_present": 92,
+   "fx": 866.0,
+   "fy": 276.1,
+   "in_tok": 2533,
+   "out_tok": 62
+  }
+ ]
+}

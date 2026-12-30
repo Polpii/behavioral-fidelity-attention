@@ -13,35 +13,39 @@
  "max_steps": 70,
  "persona": {
   "pid": "192583",
-  "patience": 45,
-  "speed": 0.303,
-  "hasty": 0.132,
+  "patience": 47,
+  "speed": 0.302,
+  "hasty": 0.135,
   "hasty_above_median": true
  },
  "intended": [
   [
-   330.0,
+   300.0,
+   300.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   300.0,
    200.0
   ],
   [
-   180.0,
-   120.0
-  ],
-  [
-   320.0,
+   420.0,
    170.0
   ],
   [
-   450.0,
-   170.0
-  ],
-  [
-   590.0,
+   600.0,
    170.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:48+00:00",
- "seconds": 15.2,
+ "recorded_at": "2026-12-30T15:57:41+00:00",
+ "seconds": 16.9,
  "W": 1200,
  "H": 900,
  "fixations": [
@@ -50,97 +54,112 @@
    450.0
   ],
   [
-   286.2,
-   265.2
+   260.1,
+   359.4
   ],
   [
-   179.2,
-   93.1
+   298.8,
+   580.6
   ],
   [
-   340.7,
-   192.1
+   315.4,
+   716.4
   ],
   [
-   445.2,
-   158.6
+   277.8,
+   147.1
   ],
   [
-   583.2,
-   182.7
+   413.3,
+   182.6
+  ],
+  [
+   577.6,
+   155.5
   ]
  ],
  "decision": "found",
  "answer": [
-  583,
+  572,
   170
  ],
  "steps": [
   {
-   "observation": "Central text is blurry fragments about beers and rooms; no Reviews label visible yet",
+   "observation": "Central text is blurred; fragments like 'out of your room' visible but no Reviews yet.",
    "decision": "fixate",
-   "x": 330,
-   "y": 200,
+   "x": 300,
+   "y": 300,
    "belief_present": 50,
    "fx": 600.0,
    "fy": 450.0,
    "in_tok": 2354,
-   "out_tok": 67
-  },
-  {
-   "observation": "Left nav shows Daily Links and Top 100 items; no Reviews label seen yet",
-   "decision": "fixate",
-   "x": 180,
-   "y": 120,
-   "belief_present": 45,
-   "fx": 286.2,
-   "fy": 265.2,
-   "in_tok": 2405,
-   "out_tok": 68
-  },
-  {
-   "observation": "Top nav bar has blurry items near Bspo logo; a nav label near x=320 looks like Reviews",
-   "decision": "fixate",
-   "x": 320,
-   "y": 170,
-   "belief_present": 40,
-   "fx": 179.2,
-   "fy": 93.1,
-   "in_tok": 2444,
    "out_tok": 69
   },
   {
-   "observation": "Nav bar items: About, Blog, BBshop, A... Reviews may be right of BBshop, unverified.",
+   "observation": "Left menu shows Top 100, Learn to Fly, Stay Out, Ergo; no Reviews seen yet.",
    "decision": "fixate",
-   "x": 450,
-   "y": 170,
+   "x": 300,
+   "y": 620,
    "belief_present": 60,
-   "fx": 340.7,
-   "fy": 192.1,
-   "in_tok": 2489,
-   "out_tok": 71
+   "fx": 260.1,
+   "fy": 359.4,
+   "in_tok": 2407,
+   "out_tok": 74
   },
   {
-   "observation": "Archives label sharp at gaze; nav item right of it is blurred, possibly Reviews.",
+   "observation": "Left menu items visible; Reviews not seen yet; lower area blurred, check lower content.",
    "decision": "fixate",
-   "x": 590,
-   "y": 170,
+   "x": 300,
+   "y": 700,
    "belief_present": 60,
-   "fx": 445.2,
-   "fy": 158.6,
-   "in_tok": 2536,
-   "out_tok": 65
+   "fx": 298.8,
+   "fy": 580.6,
+   "in_tok": 2457,
+   "out_tok": 64
   },
   {
-   "observation": "Gaze on Reviews label in nav bar, sharp and matching target text.",
+   "observation": "Lower menu shows Counter-Strike, Transformers, Photo Education; no Reviews seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 315.4,
+   "fy": 716.4,
+   "in_tok": 2497,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top nav shows BBlog and BBshop; Reviews not visible yet, check right side of nav bar.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 170,
+   "belief_present": 55,
+   "fx": 277.8,
+   "fy": 147.1,
+   "in_tok": 2543,
+   "out_tok": 74
+  },
+  {
+   "observation": "Top nav shows BBlog, BBshop, Archives; right side of nav is blurred, check it.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 170,
+   "belief_present": 60,
+   "fx": 413.3,
+   "fy": 182.6,
+   "in_tok": 2588,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange-outlined element labelled Reviews sits in top nav under my gaze.",
    "decision": "found",
-   "x": 583,
+   "x": 572,
    "y": 170,
-   "belief_present": 96,
-   "fx": 583.2,
-   "fy": 182.7,
-   "in_tok": 2577,
-   "out_tok": 57
+   "belief_present": 97,
+   "fx": 577.6,
+   "fy": 155.5,
+   "in_tok": 2631,
+   "out_tok": 64
   }
  ]
 }

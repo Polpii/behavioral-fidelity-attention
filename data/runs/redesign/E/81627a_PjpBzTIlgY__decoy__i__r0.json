@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "3b43f3",
-  "patience": 50,
-  "speed": 0.159,
-  "hasty": 0.322,
+  "patience": 56,
+  "speed": 0.155,
+  "hasty": 0.321,
   "hasty_above_median": true
  },
  "intended": [
@@ -24,56 +24,52 @@
    300.0
   ],
   [
-   1000.0,
+   1100.0,
    300.0
   ],
   [
-   1200.0,
-   150.0
-  ],
-  [
    1000.0,
-   60.0
-  ],
-  [
-   200.0,
-   60.0
-  ],
-  [
-   200.0,
-   72.0
-  ],
-  [
-   720.0,
-   700.0
-  ],
-  [
-   700.0,
-   780.0
-  ],
-  [
-   687.0,
-   769.0
-  ],
-  [
-   1000.0,
-   640.0
+   600.0
   ],
   [
    1080.0,
+   620.0
+  ],
+  [
+   1100.0,
+   640.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   120.0,
+   640.0
+  ],
+  [
+   400.0,
+   640.0
+  ],
+  [
+   640.0,
+   630.0
+  ],
+  [
+   900.0,
+   620.0
+  ],
+  [
+   1200.0,
+   620.0
+  ],
+  [
+   1321.0,
    625.0
-  ],
-  [
-   1250.0,
-   630.0
-  ],
-  [
-   1320.0,
-   630.0
   ]
  ],
- "recorded_at": "2026-12-10T16:16:01+00:00",
- "seconds": 38.4,
+ "recorded_at": "2026-12-30T15:51:07+00:00",
+ "seconds": 34.7,
  "W": 1440,
  "H": 900,
  "fixations": [
@@ -86,62 +82,58 @@
    295.6
   ],
   [
-   1118.2,
-   342.8
+   1235.2,
+   348.9
   ],
   [
-   1216.4,
-   114.4
+   1026.9,
+   541.6
   ],
   [
-   971.7,
-   67.9
+   1068.0,
+   623.4
   ],
   [
-   273.4,
-   90.7
+   1103.4,
+   641.4
   ],
   [
-   198.7,
-   66.9
+   285.8,
+   646.2
   ],
   [
-   777.3,
-   634.4
+   131.6,
+   626.7
   ],
   [
-   687.5,
-   769.4
+   379.5,
+   622.7
   ],
   [
-   687.1,
-   769.0
+   672.0,
+   608.5
   ],
   [
-   998.9,
-   633.6
+   899.3,
+   615.7
   ],
   [
-   1085.4,
-   631.2
+   1219.8,
+   642.9
   ],
   [
-   1241.1,
-   641.5
-  ],
-  [
-   1312.4,
-   610.7
+   1315.4,
+   632.2
   ]
  ],
  "decision": "found",
  "answer": [
   1318,
-  640
+  628
  ],
  "steps": [
   {
-   "observation": "Blurred blue blob at centre; target is a headphone icon above text, not clearly visible yet.",
+   "observation": "Blurred blue and red regions; central blob is smooth, no icon visible in periphery.",
    "decision": "fixate",
    "x": 300,
    "y": 300,
@@ -149,150 +141,139 @@
    "fx": 720.0,
    "fy": 450.0,
    "in_tok": 2675,
-   "out_tok": 66
+   "out_tok": 63
   },
   {
-   "observation": "Gaze on dell text area; no headphone icon visible nearby, only blurred shapes.",
+   "observation": "Current view shows Dell text and blurred blue background; no headphone icon evident nearby.",
    "decision": "fixate",
-   "x": 1000,
+   "x": 1100,
    "y": 300,
-   "belief_present": 40,
+   "belief_present": 50,
    "fx": 302.8,
    "fy": 295.6,
-   "in_tok": 2730,
-   "out_tok": 65
+   "in_tok": 2727,
+   "out_tok": 64
   },
   {
-   "observation": "Gaze on red-shoe photo; no headphone icon visible in periphery here.",
-   "decision": "fixate",
-   "x": 1200,
-   "y": 150,
-   "belief_present": 40,
-   "fx": 1118.2,
-   "fy": 342.8,
-   "in_tok": 2771,
-   "out_tok": 62
-  },
-  {
-   "observation": "Top-right nav area has small blurred icons and text; checking the menu bar left.",
+   "observation": "Red-dotted textured blob at gaze; no headphone icon visible in periphery.",
    "decision": "fixate",
    "x": 1000,
-   "y": 60,
-   "belief_present": 35,
-   "fx": 1216.4,
-   "fy": 114.4,
-   "in_tok": 2809,
-   "out_tok": 61
-  },
-  {
-   "observation": "Top nav area has search box and sign-in, cart; no headphone icon visible here.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 60,
+   "y": 600,
    "belief_present": 40,
-   "fx": 971.7,
-   "fy": 67.9,
-   "in_tok": 2845,
-   "out_tok": 61
+   "fx": 1235.2,
+   "fy": 348.9,
+   "in_tok": 2767,
+   "out_tok": 63
   },
   {
-   "observation": "Menu bar shows Products and Solutions; target icon not yet seen, checking nav items left side.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 72,
-   "belief_present": 40,
-   "fx": 273.4,
-   "fy": 90.7,
-   "in_tok": 2882,
-   "out_tok": 66
-  },
-  {
-   "observation": "Products menu checked; no headphone icon seen. Large unexplored areas remain at bottom of page.",
-   "decision": "fixate",
-   "x": 720,
-   "y": 700,
-   "belief_present": 45,
-   "fx": 198.7,
-   "fy": 66.9,
-   "in_tok": 2924,
-   "out_tok": 67
-  },
-  {
-   "observation": "Monitor icon and label visible in centre; target headphone icon not seen; bottom area unexplored.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 780,
-   "belief_present": 60,
-   "fx": 777.3,
-   "fy": 634.4,
-   "in_tok": 2967,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze at bottom centre; area below monitor icon is blurred and unexplored, target not seen yet.",
-   "decision": "fixate",
-   "x": 687,
-   "y": 769,
-   "belief_present": 60,
-   "fx": 687.5,
-   "fy": 769.4,
-   "in_tok": 3010,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze at bottom centre; area below monitor blurred, no headphone icon seen yet. Check right side tiles.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 640,
-   "belief_present": 50,
-   "fx": 687.1,
-   "fy": 769.0,
-   "in_tok": 3055,
-   "out_tok": 74
-  },
-  {
-   "observation": "Servers icon at right is partly visible; headphone icon not seen yet, right tiles unchecked.",
+   "observation": "Current gaze shows red-dotted figure and dark shape; no headphone icon visible nearby.",
    "decision": "fixate",
    "x": 1080,
-   "y": 625,
-   "belief_present": 55,
-   "fx": 998.9,
-   "fy": 633.6,
-   "in_tok": 3104,
-   "out_tok": 68
+   "y": 620,
+   "belief_present": 30,
+   "fx": 1026.9,
+   "fy": 541.6,
+   "in_tok": 2806,
+   "out_tok": 67
   },
   {
-   "observation": "Servers and Storage tile visible at gaze; headphone icon not seen; right tiles beyond unchecked.",
+   "observation": "Current gaze shows Servers & Storage icon, not headphones; need to check other areas.",
    "decision": "fixate",
-   "x": 1250,
-   "y": 630,
+   "x": 1100,
+   "y": 640,
    "belief_present": 60,
-   "fx": 1085.4,
-   "fy": 631.2,
-   "in_tok": 3148,
-   "out_tok": 72
+   "fx": 1068.0,
+   "fy": 623.4,
+   "in_tok": 2849,
+   "out_tok": 64
   },
   {
-   "observation": "Electronics tile with headphone icon at right edge, partly visible near gaze; looks like target.",
+   "observation": "Current gaze shows Servers & Storage icon, not headphones; left side unexplored.",
    "decision": "fixate",
-   "x": 1320,
-   "y": 630,
-   "belief_present": 80,
-   "fx": 1241.1,
-   "fy": 641.5,
-   "in_tok": 3196,
+   "x": 300,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 1103.4,
+   "fy": 641.4,
+   "in_tok": 2889,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Desktops icon; left-bottom area unexplored, target icon with Electronics label not seen yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 285.8,
+   "fy": 646.2,
+   "in_tok": 2928,
+   "out_tok": 76
+  },
+  {
+   "observation": "Laptops icon sharp at gaze; no headphone icon here, Electronics likely elsewhere in bar.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 131.6,
+   "fy": 626.7,
+   "in_tok": 2975,
    "out_tok": 71
   },
   {
-   "observation": "Gaze on Electronics tile; headphone icon with label visible, matches target closely.",
+   "observation": "Desktops icon sharp at gaze; no headphone icon here. Electronics likely elsewhere in bar.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 630,
+   "belief_present": 60,
+   "fx": 379.5,
+   "fy": 622.7,
+   "in_tok": 3022,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on Communications icon in nav bar; no headphones visible; right side of bar unchecked near Servers.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 672.0,
+   "fy": 608.5,
+   "in_tok": 3069,
+   "out_tok": 77
+  },
+  {
+   "observation": "Nav bar checked mostly; Monitors icon at gaze, no headphones. Right side beyond Servers unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 899.3,
+   "fy": 615.7,
+   "in_tok": 3117,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current gaze at Electronics-area icon edge; headphone icon partly visible at right edge of nav bar.",
+   "decision": "fixate",
+   "x": 1321,
+   "y": 625,
+   "belief_present": 70,
+   "fx": 1219.8,
+   "fy": 642.9,
+   "in_tok": 3169,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze now on Electronics headphone icon, matches target shape and label.",
    "decision": "found",
    "x": 1318,
-   "y": 640,
-   "belief_present": 92,
-   "fx": 1312.4,
-   "fy": 610.7,
-   "in_tok": 3238,
-   "out_tok": 61
+   "y": 628,
+   "belief_present": 95,
+   "fx": 1315.4,
+   "fy": 632.2,
+   "in_tok": 3216,
+   "out_tok": 57
   }
  ]
 }

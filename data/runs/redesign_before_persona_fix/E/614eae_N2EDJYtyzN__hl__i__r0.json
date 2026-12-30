@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "614eae_N2EDJYtyzN__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fdbc2d",
+  "patience": 26,
+  "speed": 0.389,
+  "hasty": 0.103,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   180.0
+  ],
+  [
+   210.0,
+   455.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:46+00:00",
+ "seconds": 4.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   195.4,
+   198.3
+  ],
+  [
+   224.7,
+   470.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  224,
+  477
+ ],
+ "steps": [
+  {
+   "observation": "Central text reads 'lose close game' with byline; target 'Share' not visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1338,
+   "out_tok": 62
+  },
+  {
+   "observation": "Bear logo centered; text 'lose close game' and byline visible; no Share seen yet",
+   "decision": "fixate",
+   "x": 210,
+   "y": 455,
+   "belief_present": 40,
+   "fx": 195.4,
+   "fy": 198.3,
+   "in_tok": 1389,
+   "out_tok": 63
+  },
+  {
+   "observation": "Orange-outlined Share button is under gaze, text reads Share clearly.",
+   "decision": "found",
+   "x": 224,
+   "y": 477,
+   "belief_present": 97,
+   "fx": 224.7,
+   "fy": 470.5,
+   "in_tok": 1428,
+   "out_tok": 57
+  }
+ ]
+}

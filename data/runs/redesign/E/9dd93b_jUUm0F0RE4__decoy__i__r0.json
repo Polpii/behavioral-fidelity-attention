@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "201918",
-  "patience": 21,
-  "speed": -0.148,
-  "hasty": 0.049,
+  "patience": 18,
+  "speed": -0.149,
+  "hasty": 0.051,
   "hasty_above_median": false
  },
  "intended": [
@@ -24,16 +24,40 @@
    480.0
   ],
   [
-   1010.0,
+   1000.0,
    470.0
   ],
   [
+   1000.0,
+   540.0
+  ],
+  [
+   1040.0,
+   420.0
+  ],
+  [
+   1100.0,
+   560.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
    300.0,
-   200.0
+   560.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   188.0,
+   185.0
   ]
  ],
- "recorded_at": "2026-12-10T16:20:52+00:00",
- "seconds": 9.1,
+ "recorded_at": "2026-12-30T15:55:00+00:00",
+ "seconds": 19.9,
  "W": 1186,
  "H": 667,
  "fixations": [
@@ -46,22 +70,46 @@
    434.2
   ],
   [
-   1007.9,
-   479.4
+   998.1,
+   478.5
   ],
   [
-   243.4,
-   204.0
+   995.4,
+   540.3
+  ],
+  [
+   1034.7,
+   422.1
+  ],
+  [
+   1091.1,
+   546.1
+  ],
+  [
+   1098.7,
+   593.8
+  ],
+  [
+   341.1,
+   455.6
+  ],
+  [
+   143.8,
+   286.5
+  ],
+  [
+   192.2,
+   204.5
   ]
  ],
  "decision": "found",
  "answer": [
-  221,
+  182,
   184
  ],
  "steps": [
   {
-   "observation": "Blurry periphery; large white center, dark clusters top and left, orange blob right, nothing target-like yet.",
+   "observation": "Center is blank white; peripheral clusters of grey, orange, and green blobs visible, no target-like thumbnail yet.",
    "decision": "fixate",
    "x": 1000,
    "y": 480,
@@ -69,40 +117,106 @@
    "fx": 593.0,
    "fy": 333.5,
    "in_tok": 1985,
-   "out_tok": 71
+   "out_tok": 76
   },
   {
-   "observation": "Orange blob beside gaze; sharp view shows no landscape thumbnail yet, need closer check",
+   "observation": "Orange blob near gaze; target thumbnail is a photo with green label, not seen yet clearly.",
    "decision": "fixate",
-   "x": 1010,
+   "x": 1000,
    "y": 470,
    "belief_present": 40,
    "fx": 929.7,
    "fy": 434.2,
-   "in_tok": 2044,
-   "out_tok": 68
+   "in_tok": 2049,
+   "out_tok": 73
   },
   {
-   "observation": "Sharp view of orange-highlighted tile shows grass, not the travel landscape thumbnail; target not here.",
+   "observation": "Orange-bordered thumbnail under gaze looks like a plain beige patch, not the photo with green label.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 998.1,
+   "fy": 478.5,
+   "in_tok": 2092,
+   "out_tok": 70
+  },
+  {
+   "observation": "Orange-bordered thumbnail under gaze is beige, not the green-labelled photo; other areas blurred.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 995.4,
+   "fy": 540.3,
+   "in_tok": 2137,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on beige orange-bordered patch; target photo with green label not seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1034.7,
+   "fy": 422.1,
+   "in_tok": 2185,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on bottom-right flowers; no green-labelled photo seen yet in periphery.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1091.1,
+   "fy": 546.1,
+   "in_tok": 2225,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-right flowers under gaze; no green-labelled photo seen; left and top areas unexplored.",
    "decision": "fixate",
    "x": 300,
-   "y": 200,
+   "y": 560,
    "belief_present": 35,
-   "fx": 1007.9,
-   "fy": 479.4,
-   "in_tok": 2088,
-   "out_tok": 71
+   "fx": 1098.7,
+   "fy": 593.8,
+   "in_tok": 2268,
+   "out_tok": 69
   },
   {
-   "observation": "Sharp view shows the Travels thumbnail under gaze; matches target with green label.",
+   "observation": "Gaze on left area; no green-labelled photo visible yet, left and top unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 341.1,
+   "fy": 455.6,
+   "in_tok": 2313,
+   "out_tok": 63
+  },
+  {
+   "observation": "Photo thumbnail with green label at upper-left looks like the target; verifying up close.",
+   "decision": "fixate",
+   "x": 188,
+   "y": 185,
+   "belief_present": 75,
+   "fx": 143.8,
+   "fy": 286.5,
+   "in_tok": 2352,
+   "out_tok": 211
+  },
+  {
+   "observation": "Gaze on upper-left thumbnail with green Travels label, matching target; verifying it.",
    "decision": "found",
-   "x": 221,
+   "x": 182,
    "y": 184,
-   "belief_present": 97,
-   "fx": 243.4,
-   "fy": 204.0,
-   "in_tok": 2135,
-   "out_tok": 60
+   "belief_present": 92,
+   "fx": 192.2,
+   "fy": 204.5,
+   "in_tok": 2390,
+   "out_tok": 62
   }
  ]
 }

@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
   [
-   200.0,
+   206.0,
    560.0
   ],
   [
-   205.0,
-   650.0
+   200.0,
+   660.0
   ]
  ],
- "recorded_at": "2026-12-10T16:21:51+00:00",
- "seconds": 5.0,
+ "recorded_at": "2026-12-30T15:56:25+00:00",
+ "seconds": 5.4,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,12 +38,12 @@
    366.0
   ],
   [
-   194.3,
+   200.3,
    571.5
   ],
   [
-   196.8,
-   666.2
+   190.8,
+   678.1
   ]
  ],
  "decision": "found",
@@ -53,37 +53,37 @@
  ],
  "steps": [
   {
-   "observation": "Blurred peripheral text list; top dark bar and bottom dark area; no OK button visible yet.",
+   "observation": "Blurred peripheral text list; top dark bar with orange area, bottom dark area; no OK button visible yet.",
    "decision": "fixate",
-   "x": 200,
+   "x": 206,
    "y": 560,
    "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1333,
-   "out_tok": 67
+   "out_tok": 71
   },
   {
-   "observation": "Peripheral view shows text list; bottom area has grey button-like region near y=650, no clear OK yet.",
+   "observation": "Current view shows list text; no OK button visible; bottom area unclear, dark bar at bottom.",
    "decision": "fixate",
-   "x": 205,
-   "y": 650,
-   "belief_present": 35,
-   "fx": 194.3,
+   "x": 200,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 200.3,
    "fy": 571.5,
-   "in_tok": 1389,
-   "out_tok": 74
+   "in_tok": 1393,
+   "out_tok": 66
   },
   {
-   "observation": "Gaze sits on the grey bottom bar; the OK button label is sharp inside the red circle.",
+   "observation": "Gaze near bottom bar; a grey OK button appears sharp just above the home icon.",
    "decision": "found",
    "x": 206,
    "y": 660,
-   "belief_present": 95,
-   "fx": 196.8,
-   "fy": 666.2,
-   "in_tok": 1434,
-   "out_tok": 172
+   "belief_present": 90,
+   "fx": 190.8,
+   "fy": 678.1,
+   "in_tok": 1435,
+   "out_tok": 66
   }
  ]
 }

@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb1eec",
+  "patience": 31,
+  "speed": -0.033,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   680.0,
+   330.0
+  ],
+  [
+   300.0,
+   330.0
+  ],
+  [
+   240.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:40:01+00:00",
+ "seconds": 9.2,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   677.0,
+   348.9
+  ],
+  [
+   266.8,
+   287.7
+  ],
+  [
+   241.6,
+   333.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  241,
+  333
+ ],
+ "steps": [
+  {
+   "observation": "Gaze at center; dark red column; a text label 'Hotel' with blue-ish card to the right, unclear.",
+   "decision": "fixate",
+   "x": 680,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1954,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Hotel Transylvania card, not dexter; blue-ish card region left needs checking",
+   "decision": "fixate",
+   "x": 300,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 677.0,
+   "fy": 348.9,
+   "in_tok": 2014,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows Big Bang Theory card; blue background card below shows red 'DEXTER' text, likely target.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 330,
+   "belief_present": 80,
+   "fx": 266.8,
+   "fy": 287.7,
+   "in_tok": 2059,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows DEXTER card on blue background, red text legible in center.",
+   "decision": "found",
+   "x": 241,
+   "y": 333,
+   "belief_present": 92,
+   "fx": 241.6,
+   "fy": 333.2,
+   "in_tok": 2108,
+   "out_tok": 57
+  }
+ ]
+}

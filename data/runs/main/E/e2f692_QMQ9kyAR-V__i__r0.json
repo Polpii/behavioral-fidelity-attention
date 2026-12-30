@@ -13,31 +13,55 @@
  "max_steps": 70,
  "persona": {
   "pid": "192583",
-  "patience": 45,
-  "speed": 0.303,
-  "hasty": 0.132,
+  "patience": 47,
+  "speed": 0.302,
+  "hasty": 0.135,
   "hasty_above_median": true
  },
  "intended": [
   [
    300.0,
+   250.0
+  ],
+  [
+   560.0,
    200.0
   ],
   [
-   1000.0,
-   600.0
+   1100.0,
+   300.0
   ],
   [
-   1039.0,
-   542.0
-  ],
-  [
-   1040.0,
+   200.0,
    560.0
+  ],
+  [
+   640.0,
+   700.0
+  ],
+  [
+   400.0,
+   680.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1100.0,
+   560.0
+  ],
+  [
+   1103.0,
+   576.0
   ]
  ],
- "recorded_at": "2026-12-10T15:05:26+00:00",
- "seconds": 14.9,
+ "recorded_at": "2026-12-30T15:51:28+00:00",
+ "seconds": 28.7,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -46,82 +70,172 @@
    450.0
   ],
   [
-   241.2,
-   129.7
+   244.5,
+   183.7
   ],
   [
-   1039.8,
-   542.7
+   574.1,
+   179.7
   ],
   [
-   1038.9,
-   542.0
+   1047.4,
+   297.2
   ],
   [
-   1040.3,
-   560.0
+   216.8,
+   559.6
+  ],
+  [
+   641.3,
+   829.3
+  ],
+  [
+   416.8,
+   637.8
+  ],
+  [
+   655.5,
+   683.8
+  ],
+  [
+   944.2,
+   452.1
+  ],
+  [
+   1103.1,
+   576.5
+  ],
+  [
+   1103.0,
+   576.0
   ]
  ],
  "decision": "found",
  "answer": [
-  1040,
-  559
+  1103,
+  576
  ],
  "steps": [
   {
-   "observation": "Blurred text block in centre looks like a text paragraph, not a bridge image; need to check periphery for a photo of a stone bridge over water.",
+   "observation": "Blurred text block in center; target is a stone bridge photo with Countryside label, not yet seen clearly.",
    "decision": "fixate",
    "x": 300,
-   "y": 200,
-   "belief_present": 30,
+   "y": 250,
+   "belief_present": 40,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2647,
-   "out_tok": 80
+   "out_tok": 69
   },
   {
-   "observation": "Coastal photo top-left shows sea and rocks, not a stone bridge; need to search elsewhere.",
+   "observation": "Small blurred photo at top-left shows coastal rocks, not a stone bridge; need to check other images.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 600,
+   "x": 560,
+   "y": 200,
    "belief_present": 40,
-   "fx": 241.2,
-   "fy": 129.7,
-   "in_tok": 2716,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze on right-side photo showing stone arch bridge over water, matches target scene",
-   "decision": "fixate",
-   "x": 1039,
-   "y": 542,
-   "belief_present": 70,
-   "fx": 1039.8,
-   "fy": 542.7,
-   "in_tok": 2762,
-   "out_tok": 62
-  },
-  {
-   "observation": "Right-side photo at gaze shows stone arch bridge over water, similar to target; verifying closely.",
-   "decision": "fixate",
-   "x": 1040,
-   "y": 560,
-   "belief_present": 80,
-   "fx": 1038.9,
-   "fy": 542.0,
-   "in_tok": 2800,
+   "fx": 244.5,
+   "fy": 183.7,
+   "in_tok": 2705,
    "out_tok": 68
   },
   {
-   "observation": "Right-side photo at gaze shows stone arch bridge over water, matching target scene closely.",
+   "observation": "Current gaze on coastal harbour photo; target stone bridge with Countryside label not seen yet. Check other images, e.g. the left-bottom or right side.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 574.1,
+   "fy": 179.7,
+   "in_tok": 2749,
+   "out_tok": 92
+  },
+  {
+   "observation": "Current view shows coastal rocks photo on right; no stone bridge seen yet; left-bottom area is blurred blue.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 1047.4,
+   "fy": 297.2,
+   "in_tok": 2812,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on sidebar menu; peripheral shows blue left column and blurred content; no stone bridge seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 216.8,
+   "fy": 559.6,
+   "in_tok": 2862,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at bottom-center; peripheral blur shows green and cyan blocks, no stone bridge visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 680,
+   "belief_present": 40,
+   "fx": 641.3,
+   "fy": 829.3,
+   "in_tok": 2911,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Late Availability icon; peripheral shows green block and blue sidebar, no stone bridge seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 416.8,
+   "fy": 637.8,
+   "in_tok": 2960,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on Green Acorn block; no stone bridge visible; unexplored areas remain, such as the right-side blurred photos.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 655.5,
+   "fy": 683.8,
+   "in_tok": 3010,
+   "out_tok": 79
+  },
+  {
+   "observation": "Right-side photo shows people walking on a path; no stone bridge visible; lower right area is blurred green and brown.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 944.2,
+   "fy": 452.1,
+   "in_tok": 3064,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on right photo showing stone bridge with red circle; looks like the target bridge, verifying detail.",
+   "decision": "fixate",
+   "x": 1103,
+   "y": 576,
+   "belief_present": 85,
+   "fx": 1103.1,
+   "fy": 576.5,
+   "in_tok": 3112,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze on stone bridge photo at right; looks like target bridge with arch and water, similar shape.",
    "decision": "found",
-   "x": 1040,
-   "y": 559,
-   "belief_present": 92,
-   "fx": 1040.3,
-   "fy": 560.0,
-   "in_tok": 2844,
-   "out_tok": 63
+   "x": 1103,
+   "y": 576,
+   "belief_present": 85,
+   "fx": 1103.0,
+   "fy": 576.0,
+   "in_tok": 3159,
+   "out_tok": 72
   }
  ]
 }

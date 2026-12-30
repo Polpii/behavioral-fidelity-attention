@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "ede16b_mJ6-_VL9MQ",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "916ea3",
+  "patience": 38,
+  "speed": 0.032,
+  "hasty": 0.115,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   745.0,
+   470.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1200.0,
+   520.0
+  ],
+  [
+   1000.0,
+   580.0
+  ],
+  [
+   760.0,
+   640.0
+  ],
+  [
+   860.0,
+   740.0
+  ],
+  [
+   836.0,
+   820.0
+  ],
+  [
+   830.0,
+   880.0
+  ],
+  [
+   831.0,
+   880.0
+  ],
+  [
+   1150.0,
+   700.0
+  ],
+  [
+   1165.0,
+   705.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:31:07+00:00",
+ "seconds": 34.9,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   744.7,
+   476.9
+  ],
+  [
+   1009.3,
+   502.7
+  ],
+  [
+   1202.5,
+   503.8
+  ],
+  [
+   975.6,
+   568.8
+  ],
+  [
+   752.5,
+   650.2
+  ],
+  [
+   836.8,
+   743.3
+  ],
+  [
+   821.2,
+   819.2
+  ],
+  [
+   831.7,
+   875.8
+  ],
+  [
+   832.0,
+   880.6
+  ],
+  [
+   1204.3,
+   758.1
+  ],
+  [
+   1160.1,
+   702.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1160,
+  703
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows a dark thumbnail with a hand; text 'PIA' and 'aver' partly visible to the right, likely a card label.",
+   "decision": "fixate",
+   "x": 745,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2543,
+   "out_tok": 81
+  },
+  {
+   "observation": "Sharp view shows dark card with text 'PM Modi's' and 'Kejriwal'; not the target yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 744.7,
+   "fy": 476.9,
+   "in_tok": 2613,
+   "out_tok": 73
+  },
+  {
+   "observation": "Dark card text reads PM Modi's; target label not seen; peripheral area below cards unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 1009.3,
+   "fy": 502.7,
+   "in_tok": 2662,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on live TV panel showing Uttar Pradesh Uttarakhand logo; no NEWS18 PICKS label read yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 580,
+   "belief_present": 55,
+   "fx": 1202.5,
+   "fy": 503.8,
+   "in_tok": 2706,
+   "out_tok": 86
+  },
+  {
+   "observation": "Sharp view shows 'Frequency misses City project' text; not NEWS18 PICKS. Area below cards unexplored.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 975.6,
+   "fy": 568.8,
+   "in_tok": 2762,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view shows red-text article links; no NEWS18 PICKS label read yet; lower area unexplored.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 740,
+   "belief_present": 55,
+   "fx": 752.5,
+   "fy": 650.2,
+   "in_tok": 2814,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows red article text in middle column; target label not readable yet; lower area unexplored.",
+   "decision": "fixate",
+   "x": 836,
+   "y": 820,
+   "belief_present": 60,
+   "fx": 836.8,
+   "fy": 743.3,
+   "in_tok": 2859,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp view shows red article text 'Director of private school'; no NEWS18 PICKS label here.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 821.2,
+   "fy": 819.2,
+   "in_tok": 2898,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows article 'kilogram can-bomb' near bottom; a '+' button; target label not yet read.",
+   "decision": "fixate",
+   "x": 831,
+   "y": 880,
+   "belief_present": 60,
+   "fx": 831.7,
+   "fy": 875.8,
+   "in_tok": 2941,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows article text near bottom; NEWS18 PICKS label not yet readable, lower area unexplored.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 832.0,
+   "fy": 880.6,
+   "in_tok": 2987,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze near NEWS18 PICKS heading; label at (1160,703) is blurred but region matches target; need to read it closely.",
+   "decision": "fixate",
+   "x": 1165,
+   "y": 705,
+   "belief_present": 70,
+   "fx": 1204.3,
+   "fy": 758.1,
+   "in_tok": 3035,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze near NEWS18 PICKS heading in red circle; label appears readable now at the heading.",
+   "decision": "found",
+   "x": 1160,
+   "y": 703,
+   "belief_present": 92,
+   "fx": 1160.1,
+   "fy": 702.5,
+   "in_tok": 3089,
+   "out_tok": 66
+  }
+ ]
+}

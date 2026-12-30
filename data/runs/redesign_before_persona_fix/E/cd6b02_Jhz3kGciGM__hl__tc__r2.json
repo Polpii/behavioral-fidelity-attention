@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "cc4b02",
+  "patience": 32,
+  "speed": -0.455,
+  "hasty": 0.348,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   590.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:36:35+00:00",
+ "seconds": 3.8,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   200.9,
+   580.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  590
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; orange background visible at lower-left and right edges; need to check orange regions for text.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 590,
+   "belief_present": 45,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1972,
+   "out_tok": 72
+  },
+  {
+   "observation": "Text near gaze reads INSTARAM on orange plate, matching target spelling closely.",
+   "decision": "found",
+   "x": 200,
+   "y": 590,
+   "belief_present": 90,
+   "fx": 200.9,
+   "fy": 580.7,
+   "in_tok": 2028,
+   "out_tok": 61
+  }
+ ]
+}

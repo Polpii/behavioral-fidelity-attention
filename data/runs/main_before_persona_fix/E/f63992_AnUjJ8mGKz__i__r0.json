@@ -1,0 +1,792 @@
+{
+ "agent": "E",
+ "task_id": "f63992_AnUjJ8mGKz",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a68870",
+  "patience": 18,
+  "speed": 0.101,
+  "hasty": 0.228,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   120.0,
+   560.0
+  ],
+  [
+   300.0,
+   160.0
+  ],
+  [
+   330.0,
+   480.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   100.0,
+   300.0
+  ],
+  [
+   60.0,
+   520.0
+  ],
+  [
+   60.0,
+   660.0
+  ],
+  [
+   250.0,
+   690.0
+  ],
+  [
+   180.0,
+   700.0
+  ],
+  [
+   60.0,
+   560.0
+  ],
+  [
+   300.0,
+   280.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   120.0,
+   120.0
+  ],
+  [
+   60.0,
+   30.0
+  ],
+  [
+   300.0,
+   520.0
+  ],
+  [
+   240.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   320.0,
+   659.0
+  ],
+  [
+   360.0,
+   640.0
+  ],
+  [
+   312.0,
+   656.0
+  ],
+  [
+   280.0,
+   700.0
+  ],
+  [
+   318.0,
+   658.0
+  ],
+  [
+   286.0,
+   703.0
+  ],
+  [
+   300.0,
+   650.0
+  ],
+  [
+   325.0,
+   650.0
+  ],
+  [
+   359.0,
+   641.0
+  ],
+  [
+   290.0,
+   690.0
+  ],
+  [
+   300.0,
+   680.0
+  ],
+  [
+   290.0,
+   690.0
+  ],
+  [
+   283.0,
+   700.0
+  ],
+  [
+   300.0,
+   690.0
+  ],
+  [
+   300.0,
+   690.0
+  ],
+  [
+   290.0,
+   640.0
+  ],
+  [
+   300.0,
+   688.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   283.0,
+   697.0
+  ],
+  [
+   296.0,
+   672.0
+  ],
+  [
+   300.0,
+   680.0
+  ],
+  [
+   290.0,
+   690.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:15:05+00:00",
+ "seconds": 61.7,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   144.0,
+   606.8
+  ],
+  [
+   241.5,
+   134.3
+  ],
+  [
+   375.9,
+   480.8
+  ],
+  [
+   320.3,
+   659.0
+  ],
+  [
+   143.6,
+   206.7
+  ],
+  [
+   0.0,
+   492.9
+  ],
+  [
+   38.0,
+   643.4
+  ],
+  [
+   281.6,
+   698.9
+  ],
+  [
+   192.0,
+   685.1
+  ],
+  [
+   54.0,
+   571.8
+  ],
+  [
+   328.0,
+   257.3
+  ],
+  [
+   312.2,
+   57.9
+  ],
+  [
+   115.3,
+   141.8
+  ],
+  [
+   56.6,
+   22.7
+  ],
+  [
+   394.8,
+   526.0
+  ],
+  [
+   236.3,
+   624.2
+  ],
+  [
+   293.7,
+   603.5
+  ],
+  [
+   312.5,
+   656.6
+  ],
+  [
+   359.6,
+   641.4
+  ],
+  [
+   308.6,
+   653.0
+  ],
+  [
+   286.8,
+   703.3
+  ],
+  [
+   312.2,
+   650.3
+  ],
+  [
+   279.8,
+   706.1
+  ],
+  [
+   293.3,
+   647.7
+  ],
+  [
+   326.5,
+   640.2
+  ],
+  [
+   360.4,
+   645.2
+  ],
+  [
+   288.6,
+   694.7
+  ],
+  [
+   300.5,
+   678.9
+  ],
+  [
+   292.4,
+   687.2
+  ],
+  [
+   280.7,
+   699.9
+  ],
+  [
+   302.1,
+   693.0
+  ],
+  [
+   299.9,
+   689.7
+  ],
+  [
+   291.2,
+   640.2
+  ],
+  [
+   308.8,
+   691.8
+  ],
+  [
+   298.5,
+   664.1
+  ],
+  [
+   284.2,
+   694.8
+  ],
+  [
+   295.9,
+   670.4
+  ],
+  [
+   299.8,
+   680.3
+  ],
+  [
+   292.8,
+   691.2
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  292,
+  691
+ ],
+ "steps": [
+  {
+   "observation": "Blurred pink and white portrait with Bella text; no blue bar visible in periphery.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1356,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows portrait and small text at bottom-left; no blue bar visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 144.0,
+   "fy": 606.8,
+   "in_tok": 1408,
+   "out_tok": 62
+  },
+  {
+   "observation": "Pink panel with white script text Bella; no blue bar visible nearby",
+   "decision": "fixate",
+   "x": 330,
+   "y": 480,
+   "belief_present": 35,
+   "fx": 241.5,
+   "fy": 134.3,
+   "in_tok": 1446,
+   "out_tok": 62
+  },
+  {
+   "observation": "Pink panel with script text; no blue bar visible in periphery yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 375.9,
+   "fy": 480.8,
+   "in_tok": 1479,
+   "out_tok": 57
+  },
+  {
+   "observation": "Pink AVON ad; bottom-right area and lower panel unchecked, no blue bar seen yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 320.3,
+   "fy": 659.0,
+   "in_tok": 1512,
+   "out_tok": 69
+  },
+  {
+   "observation": "Portrait face and pink panel visible; no blue Alabama bar seen yet in periphery.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 143.6,
+   "fy": 206.7,
+   "in_tok": 1557,
+   "out_tok": 70
+  },
+  {
+   "observation": "Left portrait area around gaze; no blue Alabama bar seen yet; unchecked regions remain, such as the lower-left text and the bottom edge.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 0.0,
+   "fy": 492.9,
+   "in_tok": 1598,
+   "out_tok": 89
+  },
+  {
+   "observation": "Lower-left text and QR code area examined; no blue Alabama bar visible yet",
+   "decision": "fixate",
+   "x": 250,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 38.0,
+   "fy": 643.4,
+   "in_tok": 1658,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near bottom-right AVON ad; no blue Alabama bar seen yet, bottom edge unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 700,
+   "belief_present": 30,
+   "fx": 281.6,
+   "fy": 698.9,
+   "in_tok": 1695,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current view shows bottom area with red circle and small text; no blue Alabama bar seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 192.0,
+   "fy": 685.1,
+   "in_tok": 1745,
+   "out_tok": 70
+  },
+  {
+   "observation": "Portrait and pink panels seen; no blue Alabama bar in periphery yet; top-right and center-bottom unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 25,
+   "fx": 54.0,
+   "fy": 571.8,
+   "in_tok": 1786,
+   "out_tok": 76
+  },
+  {
+   "observation": "Pink ad with script text; no blue Alabama bar seen; top-right area unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 328.0,
+   "fy": 257.3,
+   "in_tok": 1838,
+   "out_tok": 64
+  },
+  {
+   "observation": "Pink ad with script text and portrait; no blue Alabama bar seen yet; top-left pink area unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 312.2,
+   "fy": 57.9,
+   "in_tok": 1878,
+   "out_tok": 72
+  },
+  {
+   "observation": "Portrait and pink ad seen; no blue Alabama bar in view yet; top-left unchecked",
+   "decision": "fixate",
+   "x": 60,
+   "y": 30,
+   "belief_present": 35,
+   "fx": 115.3,
+   "fy": 141.8,
+   "in_tok": 1926,
+   "out_tok": 67
+  },
+  {
+   "observation": "Explored most of the ad; no blue Alabama bar seen; top-left area near gaze checked, remaining unchecked regions lower-middle and center-right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 30,
+   "fx": 56.6,
+   "fy": 22.7,
+   "in_tok": 1969,
+   "out_tok": 85
+  },
+  {
+   "observation": "Pink ad panels seen; no blue Alabama bar yet; lower-middle area unchecked",
+   "decision": "fixate",
+   "x": 240,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 394.8,
+   "fy": 526.0,
+   "in_tok": 2030,
+   "out_tok": 66
+  },
+  {
+   "observation": "Most of the ad checked; lower-middle and center-right areas remain, no blue bar seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 236.3,
+   "fy": 624.2,
+   "in_tok": 2072,
+   "out_tok": 65
+  },
+  {
+   "observation": "Most of the ad checked; no blue Alabama bar seen; lower-middle area near AVON unchecked.",
+   "decision": "fixate",
+   "x": 320,
+   "y": 659,
+   "belief_present": 25,
+   "fx": 293.7,
+   "fy": 603.5,
+   "in_tok": 2113,
+   "out_tok": 75
+  },
+  {
+   "observation": "Most of the ad checked; no blue Alabama bar seen; lower-middle area remains unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 640,
+   "belief_present": 25,
+   "fx": 312.5,
+   "fy": 656.6,
+   "in_tok": 2159,
+   "out_tok": 68
+  },
+  {
+   "observation": "Most of the ad checked; a small blue bar near lower-middle AVON area still unverified",
+   "decision": "fixate",
+   "x": 312,
+   "y": 656,
+   "belief_present": 25,
+   "fx": 359.6,
+   "fy": 641.4,
+   "in_tok": 2203,
+   "out_tok": 63
+  },
+  {
+   "observation": "Most of the ad checked; no blue Alabama bar found; remaining unchecked area is near bottom-center.",
+   "decision": "fixate",
+   "x": 280,
+   "y": 700,
+   "belief_present": 25,
+   "fx": 308.6,
+   "fy": 653.0,
+   "in_tok": 2242,
+   "out_tok": 70
+  },
+  {
+   "observation": "Small blue bar near the Beauty for a Purpose text above AVON, still unverified.",
+   "decision": "fixate",
+   "x": 318,
+   "y": 658,
+   "belief_present": 60,
+   "fx": 286.8,
+   "fy": 703.3,
+   "in_tok": 2288,
+   "out_tok": 361
+  },
+  {
+   "observation": "Most of the ad checked; no clear blue Alabama bar confirmed yet; small blue bar near AVON unverified.",
+   "decision": "fixate",
+   "x": 286,
+   "y": 703,
+   "belief_present": 25,
+   "fx": 312.2,
+   "fy": 650.3,
+   "in_tok": 2327,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze at bottom-right AVON area; blue bar shapes near Beauty text remain unverified, none confirmed as Alabama.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 650,
+   "belief_present": 35,
+   "fx": 279.8,
+   "fy": 706.1,
+   "in_tok": 2377,
+   "out_tok": 80
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text remain unverified; current gaze near AVON area, not confirmed.",
+   "decision": "fixate",
+   "x": 325,
+   "y": 650,
+   "belief_present": 35,
+   "fx": 293.3,
+   "fy": 647.7,
+   "in_tok": 2433,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text still unverified; gaze at AVON area, need closer check",
+   "decision": "fixate",
+   "x": 359,
+   "y": 641,
+   "belief_present": 40,
+   "fx": 326.5,
+   "fy": 640.2,
+   "in_tok": 2479,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text still unverified; need closer check near bottom-right text.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 360.4,
+   "fy": 645.2,
+   "in_tok": 2521,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at AVON area; small blue bar near Beauty text still unverified, needs closer check",
+   "decision": "fixate",
+   "x": 300,
+   "y": 680,
+   "belief_present": 35,
+   "fx": 288.6,
+   "fy": 694.7,
+   "in_tok": 2562,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text and AVON still unclear; need closer check there.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 690,
+   "belief_present": 45,
+   "fx": 300.5,
+   "fy": 678.9,
+   "in_tok": 2603,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text and AVON remain unclear; gaze still on that area, needs closer check.",
+   "decision": "fixate",
+   "x": 283,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 292.4,
+   "fy": 687.2,
+   "in_tok": 2642,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text and AVON remain unclear; target bar not confirmed yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 280.7,
+   "fy": 699.9,
+   "in_tok": 2690,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text and AVON still unclear; need closer look at bottom area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 690,
+   "belief_present": 40,
+   "fx": 302.1,
+   "fy": 693.0,
+   "in_tok": 2735,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text and AVON still unclear; need closer check of bottom area.",
+   "decision": "fixate",
+   "x": 290,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 299.9,
+   "fy": 689.7,
+   "in_tok": 2778,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text and AVON still unclear; need a closer look at the bottom area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 688,
+   "belief_present": 40,
+   "fx": 291.2,
+   "fy": 640.2,
+   "in_tok": 2821,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text and AVON still unclear; need closer look at bottom area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 308.8,
+   "fy": 691.8,
+   "in_tok": 2866,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text and AVON remain unclear; need closer check there.",
+   "decision": "fixate",
+   "x": 283,
+   "y": 697,
+   "belief_present": 40,
+   "fx": 298.5,
+   "fy": 664.1,
+   "in_tok": 2909,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text and AVON still unclear; need closer check at bottom area.",
+   "decision": "fixate",
+   "x": 296,
+   "y": 672,
+   "belief_present": 35,
+   "fx": 284.2,
+   "fy": 694.8,
+   "in_tok": 2949,
+   "out_tok": 72
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text and AVON still unclear; need closer look at bottom area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 680,
+   "belief_present": 35,
+   "fx": 295.9,
+   "fy": 670.4,
+   "in_tok": 2992,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blue bar shapes near Beauty text and AVON still unclear; repeated fixations without confirmation",
+   "decision": "fixate",
+   "x": 290,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 299.8,
+   "fy": 680.3,
+   "in_tok": 3035,
+   "out_tok": 73
+  },
+  {
+   "observation": "Blue bar shapes near Beauty and AVON remain unclear after many fixations; still unconfirmed.",
+   "decision": "absent",
+   "x": 292,
+   "y": 691,
+   "belief_present": 25,
+   "fx": 292.8,
+   "fy": 691.2,
+   "in_tok": 3079,
+   "out_tok": 74
+  }
+ ]
+}

@@ -13,19 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "b07d73",
-  "patience": 18,
-  "speed": 0.113,
-  "hasty": 0.216,
+  "patience": 20,
+  "speed": 0.11,
+  "hasty": 0.219,
   "hasty_above_median": true
  },
  "intended": [
   [
-   206.0,
+   190.0,
    330.0
+  ],
+  [
+   190.0,
+   325.0
   ]
  ],
- "recorded_at": "2026-12-10T15:13:35+00:00",
- "seconds": 2.9,
+ "recorded_at": "2026-12-30T15:56:58+00:00",
+ "seconds": 4.1,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -34,37 +38,52 @@
    366.0
   ],
   [
-   201.6,
-   332.1
+   185.1,
+   332.3
+  ],
+  [
+   189.3,
+   325.3
   ]
  ],
  "decision": "found",
  "answer": [
-  195,
-  330
+  189,
+  325
  ],
  "steps": [
   {
-   "observation": "Current view shows a gear-and-number-3 cluster near center, partly blurred; similar to target, need check.",
+   "observation": "Central cluster shows a gear-like yellow token with a white 3, close to target design.",
    "decision": "fixate",
-   "x": 206,
+   "x": 190,
    "y": 330,
-   "belief_present": 40,
+   "belief_present": 60,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1363,
-   "out_tok": 69
+   "out_tok": 61
   },
   {
-   "observation": "Gear-and-number-3 cluster at center is sharp now, matching the target closely.",
+   "observation": "Central cluster has gear-like token with white 3, matching target; checking closely.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 325,
+   "belief_present": 70,
+   "fx": 185.1,
+   "fy": 332.3,
+   "in_tok": 1413,
+   "out_tok": 59
+  },
+  {
+   "observation": "Central cluster shows yellow gear tokens with white 3, matching target design closely.",
    "decision": "found",
-   "x": 195,
-   "y": 330,
+   "x": 189,
+   "y": 325,
    "belief_present": 90,
-   "fx": 201.6,
-   "fy": 332.1,
-   "in_tok": 1421,
-   "out_tok": 65
+   "fx": 189.3,
+   "fy": 325.3,
+   "in_tok": 1448,
+   "out_tok": 64
   }
  ]
 }

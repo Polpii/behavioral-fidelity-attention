@@ -13,23 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "4fa6c3",
-  "patience": 41,
-  "speed": 0.059,
-  "hasty": 0.16,
+  "patience": 40,
+  "speed": 0.054,
+  "hasty": 0.162,
   "hasty_above_median": true
  },
  "intended": [
   [
    120.0,
-   345.0
+   360.0
   ],
   [
-   100.0,
+   200.0,
+   260.0
+  ],
+  [
+   110.0,
    262.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:34+00:00",
- "seconds": 5.0,
+ "recorded_at": "2026-12-30T16:20:46+00:00",
+ "seconds": 6.3,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +42,67 @@
    366.0
   ],
   [
-   126.8,
-   345.5
+   126.7,
+   360.4
   ],
   [
-   101.0,
-   248.5
+   201.4,
+   240.8
+  ],
+  [
+   121.5,
+   271.7
   ]
  ],
  "decision": "found",
  "answer": [
-  100,
-  248
+  121,
+  262
  ],
  "steps": [
   {
-   "observation": "Gaze on blurred center; faint text fragments at left, orange band lower, no clear target yet.",
+   "observation": "Central area shows faint text fragments at left; orange band lower; target unclear, need to check text nearby.",
    "decision": "fixate",
    "x": 120,
-   "y": 345,
+   "y": 360,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1340,
-   "out_tok": 66
+   "out_tok": 67
   },
   {
-   "observation": "Current fixation shows 'Friday, February 4' nearby; target 'Thursday, February 2' likely above at top list item.",
+   "observation": "Current view shows February 3-6 rows; target Thursday, February 2 not visible yet, likely above.",
    "decision": "fixate",
-   "x": 100,
-   "y": 262,
+   "x": 200,
+   "y": 260,
    "belief_present": 60,
-   "fx": 126.8,
-   "fy": 345.5,
-   "in_tok": 1395,
-   "out_tok": 75
+   "fx": 126.7,
+   "fy": 360.4,
+   "in_tok": 1396,
+   "out_tok": 68
   },
   {
-   "observation": "Current gaze shows 'Thursday, February 2' clearly inside red circle, matching target text.",
+   "observation": "Current gaze shows row near 'February 2' at left, partially readable above; target likely there",
+   "decision": "fixate",
+   "x": 110,
+   "y": 262,
+   "belief_present": 70,
+   "fx": 201.4,
+   "fy": 240.8,
+   "in_tok": 1440,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze is on a row reading 'day, February 2', matching the target text.",
    "decision": "found",
-   "x": 100,
-   "y": 248,
-   "belief_present": 95,
-   "fx": 101.0,
-   "fy": 248.5,
-   "in_tok": 1446,
-   "out_tok": 64
+   "x": 121,
+   "y": 262,
+   "belief_present": 92,
+   "fx": 121.5,
+   "fy": 271.7,
+   "in_tok": 1478,
+   "out_tok": 57
   }
  ]
 }

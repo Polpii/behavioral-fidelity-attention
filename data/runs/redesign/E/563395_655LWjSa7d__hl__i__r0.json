@@ -13,39 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
   [
-   400.0,
+   590.0,
    490.0
   ],
   [
-   1000.0,
-   300.0
-  ],
-  [
-   1000.0,
-   90.0
-  ],
-  [
-   300.0,
-   120.0
-  ],
-  [
-   560.0,
-   300.0
-  ],
-  [
-   640.0,
-   580.0
+   597.0,
+   575.0
   ]
  ],
- "recorded_at": "2026-12-10T16:17:40+00:00",
- "seconds": 18.5,
+ "recorded_at": "2026-12-30T15:50:55+00:00",
+ "seconds": 8.4,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -54,112 +38,52 @@
    450.0
   ],
   [
-   392.9,
-   475.3
+   587.6,
+   485.0
   ],
   [
-   1019.0,
-   214.3
-  ],
-  [
-   1023.5,
-   74.0
-  ],
-  [
-   248.5,
-   111.8
-  ],
-  [
-   544.8,
-   305.1
-  ],
-  [
-   647.6,
-   605.0
+   599.7,
+   562.7
   ]
  ],
  "decision": "found",
  "answer": [
-  620,
-  573
+  599,
+  574
  ],
  "steps": [
   {
-   "observation": "Central nav bar visible with Calendar and News; text partly readable, no Welcome yet.",
+   "observation": "Central nav bar visible with Calendar and News; need to check left part of nav.",
    "decision": "fixate",
-   "x": 400,
+   "x": 590,
    "y": 490,
    "belief_present": 40,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2552,
-   "out_tok": 64
+   "out_tok": 59
   },
   {
-   "observation": "Nav bar visible with Projects, Sponsorship; no Welcome text readable yet nearby.",
+   "observation": "Orange-outlined stylized word below nav looks like Welcome; checking it closely.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 300,
-   "belief_present": 45,
-   "fx": 392.9,
-   "fy": 475.3,
-   "in_tok": 2605,
-   "out_tok": 73
+   "x": 597,
+   "y": 575,
+   "belief_present": 85,
+   "fx": 587.6,
+   "fy": 485.0,
+   "in_tok": 2600,
+   "out_tok": 162
   },
   {
-   "observation": "Peripheral blur at top-right; beige area with no readable Welcome text yet.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 90,
-   "belief_present": 40,
-   "fx": 1019.0,
-   "fy": 214.3,
-   "in_tok": 2649,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze at top-right white area; no readable Welcome text; large unexplored regions remain.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 120,
-   "belief_present": 40,
-   "fx": 1023.5,
-   "fy": 74.0,
-   "in_tok": 2687,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gaze on logo area top-left; text reads Moran Audio, no Welcome visible; search remaining regions.",
-   "decision": "fixate",
-   "x": 560,
-   "y": 300,
-   "belief_present": 40,
-   "fx": 248.5,
-   "fy": 111.8,
-   "in_tok": 2727,
-   "out_tok": 76
-  },
-  {
-   "observation": "Gaze on bird image; no Welcome text readable. Lower area and orange block unexplored.",
-   "decision": "fixate",
-   "x": 640,
-   "y": 580,
-   "belief_present": 45,
-   "fx": 544.8,
-   "fy": 305.1,
-   "in_tok": 2774,
-   "out_tok": 70
-  },
-  {
-   "observation": "Orange Welcome button visible at center under gaze; text appears to read Welcome, matching target.",
+   "observation": "Orange-outlined Welcome label is under gaze, text matches target wording.",
    "decision": "found",
-   "x": 620,
-   "y": 573,
-   "belief_present": 90,
-   "fx": 647.6,
-   "fy": 605.0,
-   "in_tok": 2815,
-   "out_tok": 63
+   "x": 599,
+   "y": 574,
+   "belief_present": 92,
+   "fx": 599.7,
+   "fy": 562.7,
+   "in_tok": 2638,
+   "out_tok": 57
   }
  ]
 }

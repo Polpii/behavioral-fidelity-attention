@@ -15,25 +15,21 @@
   "pid": "916ea3",
   "patience": 38,
   "speed": 0.032,
-  "hasty": 0.115,
-  "hasty_above_median": false
+  "hasty": 0.121,
+  "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
-   600.0
+   560.0
   ],
   [
-   330.0,
-   660.0
-  ],
-  [
-   200.0,
-   520.0
+   205.0,
+   477.0
   ]
  ],
- "recorded_at": "2026-12-10T15:43:23+00:00",
- "seconds": 6.7,
+ "recorded_at": "2026-12-30T16:17:56+00:00",
+ "seconds": 4.9,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,67 +38,52 @@
    366.0
   ],
   [
-   220.4,
-   605.2
+   218.0,
+   564.3
   ],
   [
-   346.5,
-   655.8
-  ],
-  [
-   172.1,
-   487.6
+   216.9,
+   474.0
   ]
  ],
  "decision": "found",
  "answer": [
-  205,
-  477
+  216,
+  476
  ],
  "steps": [
   {
-   "observation": "Central blurred title text visible; no readable Share button in view; large blue blob top, dark bottom.",
+   "observation": "Gaze on title text; blurred periphery shows no obvious grey Share button yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 600,
-   "belief_present": 45,
+   "y": 560,
+   "belief_present": 60,
    "fx": 206.0,
    "fy": 366.0,
-   "in_tok": 1322,
-   "out_tok": 71
+   "in_tok": 1335,
+   "out_tok": 62
   },
   {
-   "observation": "Gaze near article text; blue button at bottom right may be a share-like control.",
+   "observation": "Peripheral view shows a small grey 'Share' shape near upper middle, above body text.",
    "decision": "fixate",
-   "x": 330,
-   "y": 660,
-   "belief_present": 40,
-   "fx": 220.4,
-   "fy": 605.2,
-   "in_tok": 1377,
-   "out_tok": 58
-  },
-  {
-   "observation": "Ad banner at bottom right with Learn More button; no Share label visible yet.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 520,
-   "belief_present": 50,
-   "fx": 346.5,
-   "fy": 655.8,
-   "in_tok": 1411,
-   "out_tok": 60
-  },
-  {
-   "observation": "Share button visible inside red circle at center-left, gaze on it now",
-   "decision": "found",
    "x": 205,
    "y": 477,
-   "belief_present": 97,
-   "fx": 172.1,
-   "fy": 487.6,
-   "in_tok": 1447,
-   "out_tok": 53
+   "belief_present": 55,
+   "fx": 218.0,
+   "fy": 564.3,
+   "in_tok": 1386,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows a grey button reading Share, centered in the sharp circle.",
+   "decision": "found",
+   "x": 216,
+   "y": 476,
+   "belief_present": 95,
+   "fx": 216.9,
+   "fy": 474.0,
+   "in_tok": 1425,
+   "out_tok": 58
   }
  ]
 }

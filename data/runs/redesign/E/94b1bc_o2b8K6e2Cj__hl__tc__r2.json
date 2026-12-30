@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "55d636",
-  "patience": 18,
-  "speed": 0.49,
-  "hasty": 0.113,
+  "patience": 15,
+  "speed": 0.495,
+  "hasty": 0.117,
   "hasty_above_median": false
  },
  "intended": [
@@ -24,20 +24,12 @@
    460.0
   ],
   [
-   207.0,
-   530.0
-  ],
-  [
-   200.0,
-   617.0
-  ],
-  [
-   208.0,
-   459.0
+   290.0,
+   457.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:31+00:00",
- "seconds": 7.5,
+ "recorded_at": "2026-12-30T16:20:34+00:00",
+ "seconds": 4.1,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -50,26 +42,18 @@
    460.0
   ],
   [
-   200.4,
-   537.5
-  ],
-  [
-   208.6,
-   632.3
-  ],
-  [
-   202.6,
-   475.1
+   282.1,
+   465.9
   ]
  ],
  "decision": "found",
  "answer": [
-  207,
-  457
+  282,
+  458
  ],
  "steps": [
   {
-   "observation": "Current view shows Download Vice City Zombie Mod ad; faint text in white band below, unclear.",
+   "observation": "Red circle over purple ad with 'Download Vice City Zombie Mod' text; target not readable yet, a faint line below white block.",
    "decision": "fixate",
    "x": 206,
    "y": 460,
@@ -77,51 +61,29 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1339,
-   "out_tok": 67
+   "out_tok": 77
   },
   {
-   "observation": "Gaze on ad band; text 'Cheats GTA: VC - Player' appears near center but needs verification.",
+   "observation": "Current gaze shows 'Cheats GTA: VC - Player' text in white block; reads similar to target but needs closer check.",
    "decision": "fixate",
-   "x": 207,
-   "y": 530,
-   "belief_present": 60,
+   "x": 290,
+   "y": 457,
+   "belief_present": 70,
    "fx": 207.0,
    "fy": 460.0,
-   "in_tok": 1395,
+   "in_tok": 1405,
    "out_tok": 75
   },
   {
-   "observation": "Current gaze shows Cheats GTA: VC - Characters band; target Player was already seen above, need check bottom Cheats GTA band",
-   "decision": "fixate",
-   "x": 200,
-   "y": 617,
-   "belief_present": 70,
-   "fx": 200.4,
-   "fy": 537.5,
-   "in_tok": 1441,
-   "out_tok": 79
-  },
-  {
-   "observation": "Gaze on Cars band; text reads Cheats GTA: VC - Cars, not target; Player band seen earlier",
-   "decision": "fixate",
-   "x": 208,
-   "y": 459,
-   "belief_present": 60,
-   "fx": 208.6,
-   "fy": 632.3,
-   "in_tok": 1496,
-   "out_tok": 73
-  },
-  {
-   "observation": "Gaze near Player band text; the target label appears sharp at this spot, verifying.",
+   "observation": "Current gaze on white block reading 'Cheats GTA: VC - Player', matches target closely",
    "decision": "found",
-   "x": 207,
-   "y": 457,
+   "x": 282,
+   "y": 458,
    "belief_present": 92,
-   "fx": 202.6,
-   "fy": 475.1,
-   "in_tok": 1545,
-   "out_tok": 59
+   "fx": 282.1,
+   "fy": 465.9,
+   "in_tok": 1456,
+   "out_tok": 68
   }
  ]
 }

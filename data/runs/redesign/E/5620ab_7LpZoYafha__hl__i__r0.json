@@ -13,8 +13,8 @@
  "max_steps": 70,
  "persona": {
   "pid": "a03819",
-  "patience": 18,
-  "speed": -0.287,
+  "patience": 16,
+  "speed": -0.284,
   "hasty": 0.343,
   "hasty_above_median": true
  },
@@ -24,16 +24,12 @@
    200.0
   ],
   [
-   150.0,
-   140.0
-  ],
-  [
-   150.0,
-   50.0
+   120.0,
+   90.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:12+00:00",
- "seconds": 4.8,
+ "recorded_at": "2026-12-30T15:56:45+00:00",
+ "seconds": 4.0,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -46,22 +42,18 @@
    224.0
   ],
   [
-   151.4,
-   134.1
-  ],
-  [
-   153.3,
-   48.6
+   122.3,
+   80.2
   ]
  ],
  "decision": "found",
  "answer": [
-  153,
-  48
+  122,
+  50
  ],
  "steps": [
   {
-   "observation": "Current view shows a dark screen with a red circle around 'seen WiFi networks' text; target text not visible yet.",
+   "observation": "Center shows 'seen WiFi networks' text; blurred peripheral list, no Popwifi Connect visible yet.",
    "decision": "fixate",
    "x": 200,
    "y": 200,
@@ -69,40 +61,29 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1354,
-   "out_tok": 71
+   "out_tok": 74
   },
   {
-   "observation": "Current view shows 'wifi Network usage' text near gaze; not clearly the target yet.",
+   "observation": "Current view shows 'Popwifi Network usage' near center, not 'Popwifi Connect'; other rows blurred.",
    "decision": "fixate",
-   "x": 150,
-   "y": 140,
-   "belief_present": 35,
+   "x": 120,
+   "y": 90,
+   "belief_present": 40,
    "fx": 174.1,
    "fy": 224.0,
-   "in_tok": 1414,
-   "out_tok": 69
+   "in_tok": 1417,
+   "out_tok": 79
   },
   {
-   "observation": "Orange header at top shows partially hidden 'Connect' text; likely the target title bar, needs closer look.",
-   "decision": "fixate",
-   "x": 150,
-   "y": 50,
-   "belief_present": 60,
-   "fx": 151.4,
-   "fy": 134.1,
-   "in_tok": 1454,
-   "out_tok": 69
-  },
-  {
-   "observation": "Orange header with 'Connect' text under my gaze; matches target label closely.",
+   "observation": "Orange-highlighted header at top reads 'Popwifi Connect' near gaze, looks like target.",
    "decision": "found",
-   "x": 153,
-   "y": 48,
-   "belief_present": 92,
-   "fx": 153.3,
-   "fy": 48.6,
-   "in_tok": 1499,
-   "out_tok": 57
+   "x": 122,
+   "y": 50,
+   "belief_present": 90,
+   "fx": 122.3,
+   "fy": 80.2,
+   "in_tok": 1467,
+   "out_tok": 71
   }
  ]
 }

@@ -1,0 +1,393 @@
+{
+ "agent": "E",
+ "task_id": "11f8c6_5BgLs72ZP___decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   520.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1150.0,
+   150.0
+  ],
+  [
+   700.0,
+   420.0
+  ],
+  [
+   300.0,
+   150.0
+  ],
+  [
+   90.0,
+   300.0
+  ],
+  [
+   160.0,
+   165.0
+  ],
+  [
+   620.0,
+   560.0
+  ],
+  [
+   200.0,
+   630.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   400.0,
+   540.0
+  ],
+  [
+   620.0,
+   470.0
+  ],
+  [
+   400.0,
+   250.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   1090.0,
+   470.0
+  ],
+  [
+   1066.0,
+   492.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:38:52+00:00",
+ "seconds": 45.1,
+ "W": 1230,
+ "H": 667,
+ "fixations": [
+  [
+   615.0,
+   333.5
+  ],
+  [
+   323.7,
+   496.3
+  ],
+  [
+   1031.9,
+   592.5
+  ],
+  [
+   1141.4,
+   142.2
+  ],
+  [
+   723.7,
+   447.2
+  ],
+  [
+   298.9,
+   167.5
+  ],
+  [
+   105.5,
+   237.1
+  ],
+  [
+   148.5,
+   165.7
+  ],
+  [
+   670.1,
+   561.7
+  ],
+  [
+   221.1,
+   666.0
+  ],
+  [
+   410.5,
+   622.8
+  ],
+  [
+   280.5,
+   588.8
+  ],
+  [
+   586.0,
+   533.2
+  ],
+  [
+   368.4,
+   550.2
+  ],
+  [
+   569.6,
+   488.9
+  ],
+  [
+   365.0,
+   238.8
+  ],
+  [
+   931.9,
+   576.0
+  ],
+  [
+   1099.8,
+   451.2
+  ],
+  [
+   1064.7,
+   494.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1066,
+  493
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows a lip-print blob at centre; no readable Undo label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 615.0,
+   "fy": 333.5,
+   "in_tok": 1980,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on tree image at lower left; no readable Undo label here, peripheral grey areas unclear.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 323.7,
+   "fy": 496.3,
+   "in_tok": 2033,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows blurred light-blue area; no readable Undo label nearby. Checking upper-right region.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 1031.9,
+   "fy": 592.5,
+   "in_tok": 2078,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows a small face photo at upper right; no Undo label visible yet, periphery grey regions unclear.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 1141.4,
+   "fy": 142.2,
+   "in_tok": 2125,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows signature and red-circled area; no Undo label visible; unexplored left-upper grey region remains.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 723.7,
+   "fy": 447.2,
+   "in_tok": 2173,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows mountain photo in red circle; no Undo label; unexplored grey regions remain on left.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 298.9,
+   "fy": 167.5,
+   "in_tok": 2221,
+   "out_tok": 68
+  },
+  {
+   "observation": "Mountain photo at gaze; no Undo label seen; orange box upper-left unexplored.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 165,
+   "belief_present": 40,
+   "fx": 105.5,
+   "fy": 237.1,
+   "in_tok": 2265,
+   "out_tok": 65
+  },
+  {
+   "observation": "Mountain photo at gaze; orange box nearby; no Undo label seen yet; grey regions unexplored.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 148.5,
+   "fy": 165.7,
+   "in_tok": 2306,
+   "out_tok": 71
+  },
+  {
+   "observation": "Mostly explored; grey regions near bottom-left and centre-bottom remain unchecked, no Undo label seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 630,
+   "belief_present": 40,
+   "fx": 670.1,
+   "fy": 561.7,
+   "in_tok": 2353,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at bottom-left; grey regions near bottom-left and centre-bottom remain unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 221.1,
+   "fy": 666.0,
+   "in_tok": 2404,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows grey bottom area with column labels; no Undo label readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 410.5,
+   "fy": 622.8,
+   "in_tok": 2449,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on grey bottom area with column labels; no readable Undo label; grey regions near centre-bottom unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 280.5,
+   "fy": 588.8,
+   "in_tok": 2487,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on lip-print area; no Undo label visible; grey regions near centre-left remain unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 586.0,
+   "fy": 533.2,
+   "in_tok": 2537,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows grey area with column labels; Undo label not readable; grey regions left-centre unchecked.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 368.4,
+   "fy": 550.2,
+   "in_tok": 2582,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on centre-left blurred grey area; no readable Undo label; unexplored grey regions remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 250,
+   "belief_present": 55,
+   "fx": 569.6,
+   "fy": 488.9,
+   "in_tok": 2628,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many regions checked; grey areas near bottom-right and centre-left still unexplored, no Undo seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 365.0,
+   "fy": 238.8,
+   "in_tok": 2673,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many regions checked; bottom-right grey area near blue snowflake unexplored, no Undo seen.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 931.9,
+   "fy": 576.0,
+   "in_tok": 2718,
+   "out_tok": 69
+  },
+  {
+   "observation": "Red circle menu at right shows Undo icon near bottom-left of wheel, not yet read clearly.",
+   "decision": "fixate",
+   "x": 1066,
+   "y": 492,
+   "belief_present": 60,
+   "fx": 1099.8,
+   "fy": 451.2,
+   "in_tok": 2763,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze is inside the red wheel menu; Undo icon sits near bottom-left of wheel, label readable now.",
+   "decision": "found",
+   "x": 1066,
+   "y": 493,
+   "belief_present": 95,
+   "fx": 1064.7,
+   "fy": 494.0,
+   "in_tok": 2808,
+   "out_tok": 71
+  }
+ ]
+}

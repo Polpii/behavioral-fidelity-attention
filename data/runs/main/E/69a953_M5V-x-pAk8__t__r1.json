@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "782607",
-  "patience": 21,
-  "speed": -0.051,
-  "hasty": 0.551,
+  "patience": 48,
+  "speed": -0.036,
+  "hasty": 0.563,
   "hasty_above_median": true
  },
  "intended": [
@@ -24,12 +24,12 @@
    200.0
   ],
   [
-   190.0,
-   115.0
+   180.0,
+   120.0
   ]
  ],
- "recorded_at": "2026-12-10T15:28:23+00:00",
- "seconds": 5.7,
+ "recorded_at": "2026-12-30T16:05:41+00:00",
+ "seconds": 4.7,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,18 +42,18 @@
    204.6
   ],
   [
-   171.5,
-   103.0
+   162.3,
+   108.6
   ]
  ],
  "decision": "found",
  "answer": [
-  163,
-  71
+  162,
+  72
  ],
  "steps": [
   {
-   "observation": "Central list shows Argon, Barium, Alarm options; no Choose Ringtone visible yet, peripheral text unreadable.",
+   "observation": "Central list of ringtone names; Argon and Barium visible, no Choose Ringtone header yet.",
    "decision": "fixate",
    "x": 206,
    "y": 200,
@@ -61,29 +61,29 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1335,
-   "out_tok": 77
+   "out_tok": 67
   },
   {
-   "observation": "Ringtone list visible; 02bd2Alarm under gaze, not the target; title area blurred at top",
+   "observation": "Ringtone list visible; blurred header at top may be the title; checking it.",
    "decision": "fixate",
-   "x": 190,
-   "y": 115,
-   "belief_present": 40,
+   "x": 180,
+   "y": 120,
+   "belief_present": 50,
    "fx": 194.3,
    "fy": 204.6,
-   "in_tok": 1401,
-   "out_tok": 73
+   "in_tok": 1391,
+   "out_tok": 63
   },
   {
-   "observation": "Gaze on Default alarm row; title 'Choose Ringtone' is at top, appears to be the header text nearby",
+   "observation": "Header at top reads Choose Ringtone, sharp inside circle; target appears found at header.",
    "decision": "found",
-   "x": 163,
-   "y": 71,
-   "belief_present": 85,
-   "fx": 171.5,
-   "fy": 103.0,
-   "in_tok": 1445,
-   "out_tok": 70
+   "x": 162,
+   "y": 72,
+   "belief_present": 95,
+   "fx": 162.3,
+   "fy": 108.6,
+   "in_tok": 1425,
+   "out_tok": 67
   }
  ]
 }

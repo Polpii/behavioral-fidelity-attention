@@ -13,51 +13,67 @@
  "max_steps": 70,
  "persona": {
   "pid": "c82cbb",
-  "patience": 17,
-  "speed": 0.413,
-  "hasty": 0.355,
+  "patience": 16,
+  "speed": 0.411,
+  "hasty": 0.363,
   "hasty_above_median": true
  },
  "intended": [
   [
-   300.0,
-   120.0
-  ],
-  [
-   700.0,
-   330.0
-  ],
-  [
-   900.0,
+   470.0,
    200.0
   ],
   [
-   872.0,
-   280.0
+   470.0,
+   165.0
   ],
   [
-   820.0,
-   160.0
+   470.0,
+   300.0
   ],
   [
-   800.0,
-   362.0
+   640.0,
+   420.0
   ],
   [
-   813.0,
-   500.0
+   250.0,
+   450.0
   ],
   [
-   813.0,
-   570.0
+   300.0,
+   250.0
+  ],
+  [
+   880.0,
+   250.0
   ],
   [
    830.0,
+   380.0
+  ],
+  [
+   830.0,
+   470.0
+  ],
+  [
+   860.0,
+   523.0
+  ],
+  [
+   820.0,
+   600.0
+  ],
+  [
+   816.0,
    603.0
+  ],
+  [
+   830.0,
+   604.0
   ]
  ],
- "recorded_at": "2026-12-10T16:27:25+00:00",
- "seconds": 26.2,
+ "recorded_at": "2026-12-30T16:06:03+00:00",
+ "seconds": 26.4,
  "W": 1151,
  "H": 667,
  "fixations": [
@@ -66,157 +82,217 @@
    333.5
   ],
   [
-   238.1,
-   214.8
+   439.8,
+   246.3
   ],
   [
-   690.7,
-   337.5
+   468.3,
+   166.4
   ],
   [
-   872.1,
-   206.8
+   455.1,
+   303.6
   ],
   [
-   865.2,
-   289.1
+   619.6,
+   447.1
   ],
   [
-   818.1,
-   158.3
+   245.0,
+   445.3
   ],
   [
-   813.1,
-   378.9
+   313.0,
+   266.8
   ],
   [
-   813.1,
-   509.6
+   880.4,
+   295.1
   ],
   [
-   817.7,
-   559.7
+   837.7,
+   363.1
   ],
   [
-   827.1,
-   598.1
+   823.2,
+   458.5
+  ],
+  [
+   850.2,
+   513.7
+  ],
+  [
+   816.4,
+   618.2
+  ],
+  [
+   817.3,
+   604.6
+  ],
+  [
+   829.6,
+   602.3
   ]
  ],
  "decision": "found",
  "answer": [
-  828,
+  830,
   603
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows light panels; top dark-blue band, no readable text yet.",
+   "observation": "Blurred light interface; a dark smudge at top-left-center, no readable labels yet.",
    "decision": "fixate",
-   "x": 300,
-   "y": 120,
+   "x": 470,
+   "y": 200,
    "belief_present": 50,
    "fx": 575.5,
    "fy": 333.5,
    "in_tok": 1946,
-   "out_tok": 62
+   "out_tok": 63
   },
   {
-   "observation": "Gaze at a small Up/Down spinner control; nearby text unreadable, target not yet seen.",
+   "observation": "Current fixation reads Win: Toggle and Win: Opacity items; target Monitor:Off not seen yet.",
    "decision": "fixate",
-   "x": 700,
-   "y": 330,
-   "belief_present": 50,
-   "fx": 238.1,
-   "fy": 214.8,
-   "in_tok": 1997,
-   "out_tok": 67
-  },
-  {
-   "observation": "Current gaze shows blank white panel; no target text visible yet in sharp region.",
-   "decision": "fixate",
-   "x": 900,
-   "y": 200,
-   "belief_present": 50,
-   "fx": 690.7,
-   "fy": 337.5,
-   "in_tok": 2040,
-   "out_tok": 60
-  },
-  {
-   "observation": "Current gaze shows Win: Opacity Up item; target Monitor:Off not seen yet, list below may contain it.",
-   "decision": "fixate",
-   "x": 872,
-   "y": 280,
-   "belief_present": 60,
-   "fx": 872.1,
-   "fy": 206.8,
-   "in_tok": 2076,
-   "out_tok": 73
-  },
-  {
-   "observation": "Current gaze shows Send Key, Run Command, Send Text; no Monitor:Off visible here.",
-   "decision": "fixate",
-   "x": 820,
-   "y": 160,
+   "x": 470,
+   "y": 165,
    "belief_present": 45,
-   "fx": 865.2,
-   "fy": 289.1,
-   "in_tok": 2125,
-   "out_tok": 68
-  },
-  {
-   "observation": "Sharp region shows Enable checkbox and empty text box; Monitor:Off not visible yet, list below unread.",
-   "decision": "fixate",
-   "x": 800,
-   "y": 362,
-   "belief_present": 55,
-   "fx": 818.1,
-   "fy": 158.3,
-   "in_tok": 2169,
+   "fx": 439.8,
+   "fy": 246.3,
+   "in_tok": 1998,
    "out_tok": 77
   },
   {
-   "observation": "Current gaze shows Volume and Media items; no Monitor:Off yet, list continues below.",
+   "observation": "Current view shows Operation list with notepad, Win Toggle, Opacity items; no Monitor:Off yet.",
    "decision": "fixate",
-   "x": 813,
-   "y": 500,
+   "x": 470,
+   "y": 300,
    "belief_present": 60,
-   "fx": 813.1,
-   "fy": 378.9,
-   "in_tok": 2217,
-   "out_tok": 65
+   "fx": 468.3,
+   "fy": 166.4,
+   "in_tok": 2046,
+   "out_tok": 72
   },
   {
-   "observation": "Current gaze shows Media and Win: Opacity items; Monitor:Off not seen, list below unread.",
+   "observation": "Operation list visible with notepad, Toggle, Opacity items; Monitor:Off not seen yet.",
    "decision": "fixate",
-   "x": 813,
-   "y": 570,
-   "belief_present": 55,
-   "fx": 813.1,
-   "fy": 509.6,
-   "in_tok": 2258,
+   "x": 640,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 455.1,
+   "fy": 303.6,
+   "in_tok": 2094,
    "out_tok": 69
   },
   {
-   "observation": "Monitor:Off appears in the list just below the gaze point, partly visible in periphery.",
+   "observation": "Blurred light interface at current gaze; no Monitor:Off visible; lower-left area unexplored.",
    "decision": "fixate",
-   "x": 830,
-   "y": 603,
-   "belief_present": 80,
-   "fx": 817.7,
-   "fy": 559.7,
-   "in_tok": 2303,
-   "out_tok": 68
+   "x": 250,
+   "y": 450,
+   "belief_present": 55,
+   "fx": 619.6,
+   "fy": 447.1,
+   "in_tok": 2139,
+   "out_tok": 73
   },
   {
-   "observation": "Current gaze is near Monitor:Off text, red circle encloses it; looks like target",
+   "observation": "Current fixation shows blurred light area; Operation list seen above, no Monitor:Off yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 245.0,
+   "fy": 445.3,
+   "in_tok": 2183,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred interface; Operation list seen above, no Monitor:Off visible yet; right side unexplored.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 250,
+   "belief_present": 55,
+   "fx": 313.0,
+   "fy": 266.8,
+   "in_tok": 2225,
+   "out_tok": 74
+  },
+  {
+   "observation": "Right panel shows Send Key, Run Command, Send Text; Monitor:Off not visible yet, a blurred item lower right.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 380,
+   "belief_present": 55,
+   "fx": 880.4,
+   "fy": 295.1,
+   "in_tok": 2270,
+   "out_tok": 77
+  },
+  {
+   "observation": "Right panel shows Volume Down/Up/Mute; Monitor:Off not visible; lower right blurred items unexplored",
+   "decision": "fixate",
+   "x": 830,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 837.7,
+   "fy": 363.1,
+   "in_tok": 2323,
+   "out_tok": 80
+  },
+  {
+   "observation": "Right panel shows Media Next/Prev/Play-Pause; bottom item Win: Opacity blurred, Monitor:Off not seen yet.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 523,
+   "belief_present": 40,
+   "fx": 823.2,
+   "fy": 458.5,
+   "in_tok": 2374,
+   "out_tok": 84
+  },
+  {
+   "observation": "Right panel lower items Win: Opacity Down/Up/Toggle Topmost visible; Monitor:Off not seen, bottom Ok area unexplored",
+   "decision": "fixate",
+   "x": 820,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 850.2,
+   "fy": 513.7,
+   "in_tok": 2434,
+   "out_tok": 87
+  },
+  {
+   "observation": "Current gaze shows Win: Opacity Up and Toggle Topmost; Monitor: Off appears just below, unclear.",
+   "decision": "fixate",
+   "x": 816,
+   "y": 603,
+   "belief_present": 85,
+   "fx": 816.4,
+   "fy": 618.2,
+   "in_tok": 2497,
+   "out_tok": 76
+  },
+  {
+   "observation": "Monitor: Off text is just below gaze, appears in the sharp region now.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 604,
+   "belief_present": 85,
+   "fx": 817.3,
+   "fy": 604.6,
+   "in_tok": 2549,
+   "out_tok": 59
+  },
+  {
+   "observation": "Monitor: Off text is visible near gaze at about (830, 603), in the sharp region.",
    "decision": "found",
-   "x": 828,
+   "x": 830,
    "y": 603,
    "belief_present": 92,
-   "fx": 827.1,
-   "fy": 598.1,
-   "in_tok": 2342,
-   "out_tok": 60
+   "fx": 829.6,
+   "fy": 602.3,
+   "in_tok": 2584,
+   "out_tok": 67
   }
  ]
 }

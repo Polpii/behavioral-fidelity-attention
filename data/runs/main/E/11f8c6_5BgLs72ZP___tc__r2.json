@@ -13,35 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
   [
-   300.0,
-   400.0
-  ],
-  [
-   150.0,
-   470.0
+   200.0,
+   550.0
   ],
   [
    1000.0,
-   200.0
-  ],
-  [
-   1100.0,
-   420.0
-  ],
-  [
-   1040.0,
-   470.0
+   520.0
   ]
  ],
- "recorded_at": "2026-12-10T15:41:00+00:00",
- "seconds": 14.6,
+ "recorded_at": "2026-12-30T16:16:10+00:00",
+ "seconds": 6.5,
  "W": 1230,
  "H": 667,
  "fixations": [
@@ -50,24 +38,12 @@
    333.5
   ],
   [
-   320.9,
-   379.2
+   230.4,
+   519.7
   ],
   [
-   159.0,
-   467.9
-  ],
-  [
-   983.5,
-   185.0
-  ],
-  [
-   1111.9,
-   433.7
-  ],
-  [
-   1039.8,
-   472.7
+   1035.9,
+   511.5
   ]
  ],
  "decision": "found",
@@ -77,70 +53,37 @@
  ],
  "steps": [
   {
-   "observation": "Central lips graphic in red circle; no readable Undo label visible yet; peripheral grey areas unclear.",
+   "observation": "Blurred periphery shows a lip-print blob at centre; no readable Undo button seen yet.",
    "decision": "fixate",
-   "x": 300,
-   "y": 400,
-   "belief_present": 40,
+   "x": 200,
+   "y": 550,
+   "belief_present": 50,
    "fx": 615.0,
    "fy": 333.5,
    "in_tok": 1980,
-   "out_tok": 70
+   "out_tok": 66
   },
   {
-   "observation": "Grey textured area left of center, no readable Undo label in view; green patch bottom-left.",
-   "decision": "fixate",
-   "x": 150,
-   "y": 470,
-   "belief_present": 40,
-   "fx": 320.9,
-   "fy": 379.2,
-   "in_tok": 2039,
-   "out_tok": 63
-  },
-  {
-   "observation": "Grey textured area at left; no readable Undo label in current sharp view.",
+   "observation": "Periphery shows tree scene at left; no readable Undo button visible yet.",
    "decision": "fixate",
    "x": 1000,
-   "y": 200,
+   "y": 520,
    "belief_present": 40,
-   "fx": 159.0,
-   "fy": 467.9,
-   "in_tok": 2078,
-   "out_tok": 58
+   "fx": 230.4,
+   "fy": 519.7,
+   "in_tok": 2035,
+   "out_tok": 60
   },
   {
-   "observation": "Gaze on pale pink-white area top right; no Undo label visible; blue diagonal stripe at right.",
-   "decision": "fixate",
-   "x": 1100,
-   "y": 420,
-   "belief_present": 40,
-   "fx": 983.5,
-   "fy": 185.0,
-   "in_tok": 2111,
-   "out_tok": 70
-  },
-  {
-   "observation": "Current gaze shows pen tool wheel; no Undo label readable; grey area lower-left and bottom unexplored.",
-   "decision": "fixate",
-   "x": 1040,
-   "y": 470,
-   "belief_present": 40,
-   "fx": 1111.9,
-   "fy": 433.7,
-   "in_tok": 2157,
-   "out_tok": 74
-  },
-  {
-   "observation": "Current gaze shows pie menu; Undo icon visible at lower-middle of wheel, label readable nearby.",
+   "observation": "Gaze is on a radial menu; Undo icon sits just below-right of centre, readable now.",
    "decision": "found",
    "x": 1066,
    "y": 492,
-   "belief_present": 92,
-   "fx": 1039.8,
-   "fy": 472.7,
-   "in_tok": 2207,
-   "out_tok": 70
+   "belief_present": 90,
+   "fx": 1035.9,
+   "fy": 511.5,
+   "in_tok": 2071,
+   "out_tok": 64
   }
  ]
 }

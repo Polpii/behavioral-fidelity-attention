@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "563395_655LWjSa7d__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0ebc10",
+  "patience": 14,
+  "speed": -0.14,
+  "hasty": 0.311,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   490.0
+  ],
+  [
+   597.0,
+   573.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:24:36+00:00",
+ "seconds": 9.8,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   597.8,
+   499.8
+  ],
+  [
+   590.5,
+   591.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  590,
+  575
+ ],
+ "steps": [
+  {
+   "observation": "Central nav bar visible with Calendar and News; a partly hidden item to the left, likely Welcome.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 490,
+   "belief_present": 60,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2549,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange outlined element below nav bar reads Welcome, clearly visible in periphery.",
+   "decision": "fixate",
+   "x": 597,
+   "y": 573,
+   "belief_present": 85,
+   "fx": 597.8,
+   "fy": 499.8,
+   "in_tok": 2606,
+   "out_tok": 63
+  },
+  {
+   "observation": "Orange outlined element at center reads Welcome, currently under gaze.",
+   "decision": "found",
+   "x": 590,
+   "y": 575,
+   "belief_present": 95,
+   "fx": 590.5,
+   "fy": 591.0,
+   "in_tok": 2645,
+   "out_tok": 60
+  }
+ ]
+}

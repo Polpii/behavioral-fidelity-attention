@@ -14,22 +14,26 @@
  "persona": {
   "pid": "b65a82",
   "patience": 30,
-  "speed": -0.107,
-  "hasty": 0.112,
+  "speed": -0.1,
+  "hasty": 0.115,
   "hasty_above_median": false
  },
  "intended": [
   [
+   200.0,
+   210.0
+  ],
+  [
    400.0,
-   200.0
+   270.0
   ],
   [
    430.0,
-   225.0
+   226.0
   ]
  ],
- "recorded_at": "2026-12-10T16:36:20+00:00",
- "seconds": 4.5,
+ "recorded_at": "2026-12-30T16:18:19+00:00",
+ "seconds": 6.5,
  "W": 530,
  "H": 667,
  "fixations": [
@@ -38,52 +42,67 @@
    333.5
   ],
   [
-   392.6,
-   206.2
+   194.5,
+   214.5
   ],
   [
-   426.8,
-   220.6
+   383.9,
+   247.6
+  ],
+  [
+   428.6,
+   232.7
   ]
  ],
  "decision": "found",
  "answer": [
-  426,
-  222
+  428,
+  225
  ],
  "steps": [
   {
-   "observation": "Central area shows dropdown Microsoft Sans Serif and checkbox; no 80 % visible yet.",
+   "observation": "Gaze at center; dropdown-like controls visible; no clear '80 %' label nearby, colored blobs at top-left",
    "decision": "fixate",
-   "x": 400,
-   "y": 200,
-   "belief_present": 50,
+   "x": 200,
+   "y": 210,
+   "belief_present": 45,
    "fx": 265.0,
    "fy": 333.5,
-   "in_tok": 1379,
-   "out_tok": 70
+   "in_tok": 1374,
+   "out_tok": 79
   },
   {
-   "observation": "Element labelled 80% is highlighted with orange box near gaze; reading it clearly now.",
+   "observation": "Current view shows color swatches and checkboxes; no '80 %' label visible yet, need to check other areas.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 270,
+   "belief_present": 60,
+   "fx": 194.5,
+   "fy": 214.5,
+   "in_tok": 1437,
+   "out_tok": 69
+  },
+  {
+   "observation": "A highlighted orange box labelled 80% sits right of the gaze point, near the checkbox row.",
    "decision": "fixate",
    "x": 430,
-   "y": 225,
-   "belief_present": 85,
-   "fx": 392.6,
-   "fy": 206.2,
-   "in_tok": 1438,
-   "out_tok": 64
+   "y": 226,
+   "belief_present": 90,
+   "fx": 383.9,
+   "fy": 247.6,
+   "in_tok": 1482,
+   "out_tok": 66
   },
   {
-   "observation": "Gaze on the 80% dropdown inside orange box; text reads 80% clearly.",
+   "observation": "Orange-highlighted dropdown reads 80% near gaze point, appears to be the target",
    "decision": "found",
-   "x": 426,
-   "y": 222,
-   "belief_present": 97,
-   "fx": 426.8,
-   "fy": 220.6,
-   "in_tok": 1478,
-   "out_tok": 61
+   "x": 428,
+   "y": 225,
+   "belief_present": 92,
+   "fx": 428.6,
+   "fy": 232.7,
+   "in_tok": 1524,
+   "out_tok": 66
   }
  ]
 }

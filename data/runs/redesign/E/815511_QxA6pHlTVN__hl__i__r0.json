@@ -13,47 +13,95 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
-   470.0,
+   480.0,
    360.0
   ],
   [
-   300.0,
-   300.0
-  ],
-  [
-   700.0,
-   400.0
-  ],
-  [
-   240.0,
+   330.0,
    365.0
   ],
   [
+   160.0,
+   370.0
+  ],
+  [
    620.0,
-   560.0
+   160.0
   ],
   [
-   300.0,
-   520.0
+   230.0,
+   90.0
   ],
   [
-   120.0,
-   420.0
+   400.0,
+   120.0
   ],
   [
-   52.0,
-   475.0
+   340.0,
+   160.0
+  ],
+  [
+   475.0,
+   165.0
+  ],
+  [
+   352.0,
+   160.0
+  ],
+  [
+   470.0,
+   160.0
+  ],
+  [
+   480.0,
+   160.0
+  ],
+  [
+   200.0,
+   200.0
+  ],
+  [
+   480.0,
+   160.0
+  ],
+  [
+   470.0,
+   160.0
+  ],
+  [
+   640.0,
+   300.0
+  ],
+  [
+   468.0,
+   160.0
+  ],
+  [
+   470.0,
+   158.0
+  ],
+  [
+   470.0,
+   158.0
+  ],
+  [
+   470.0,
+   156.0
+  ],
+  [
+   470.0,
+   156.0
   ]
  ],
- "recorded_at": "2026-12-10T16:20:25+00:00",
- "seconds": 19.5,
+ "recorded_at": "2026-12-30T15:54:46+00:00",
+ "seconds": 40.8,
  "W": 1185,
  "H": 666,
  "fixations": [
@@ -62,142 +110,322 @@
    333.0
   ],
   [
-   440.6,
-   358.2
+   452.9,
+   358.4
   ],
   [
-   292.5,
-   299.2
+   324.0,
+   364.3
   ],
   [
-   683.4,
-   385.1
+   153.5,
+   364.2
   ],
   [
-   199.5,
-   338.1
+   573.6,
+   129.2
   ],
   [
-   668.9,
-   560.3
+   265.6,
+   90.2
   ],
   [
-   312.6,
-   513.9
+   404.7,
+   117.7
   ],
   [
-   78.7,
-   396.0
+   325.1,
+   151.4
   ],
   [
-   44.5,
-   487.1
+   461.4,
+   186.8
+  ],
+  [
+   358.1,
+   149.0
+  ],
+  [
+   470.3,
+   146.6
+  ],
+  [
+   481.1,
+   156.3
+  ],
+  [
+   233.5,
+   211.2
+  ],
+  [
+   477.1,
+   157.0
+  ],
+  [
+   468.5,
+   160.2
+  ],
+  [
+   645.8,
+   336.8
+  ],
+  [
+   463.0,
+   124.9
+  ],
+  [
+   470.5,
+   156.1
+  ],
+  [
+   470.0,
+   158.2
+  ],
+  [
+   470.5,
+   156.4
+  ],
+  [
+   470.0,
+   156.0
   ]
  ],
  "decision": "found",
  "answer": [
-  55,
-  475
+  470,
+  156
  ],
  "steps": [
   {
-   "observation": "Gaze on empty dark area; a faint text-like label sits left near a bordered box.",
+   "observation": "Blurred periphery; a small text-like label near a rectangle left of gaze, possibly target area.",
    "decision": "fixate",
-   "x": 470,
+   "x": 480,
    "y": 360,
-   "belief_present": 40,
+   "belief_present": 35,
    "fx": 592.5,
    "fy": 333.0,
    "in_tok": 1971,
-   "out_tok": 62
-  },
-  {
-   "observation": "Current view shows a book card titled 'The Machinery of the Universe'; target reads 'Studies', not seen yet.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 300,
-   "belief_present": 40,
-   "fx": 440.6,
-   "fy": 358.2,
-   "in_tok": 2022,
-   "out_tok": 73
-  },
-  {
-   "observation": "Gaze on 'Space, Time and Gravitation' card; no 'Studies' text visible here.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 400,
-   "belief_present": 40,
-   "fx": 292.5,
-   "fy": 299.2,
-   "in_tok": 2071,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze on empty dark area right of book cards; no Studies text visible nearby",
-   "decision": "fixate",
-   "x": 240,
-   "y": 365,
-   "belief_present": 45,
-   "fx": 683.4,
-   "fy": 385.1,
-   "in_tok": 2114,
-   "out_tok": 65
-  },
-  {
-   "observation": "Gaze on Algebra of Logic card; no Studies text visible, other regions blurred.",
-   "decision": "fixate",
-   "x": 620,
-   "y": 560,
-   "belief_present": 45,
-   "fx": 199.5,
-   "fy": 338.1,
-   "in_tok": 2150,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gaze on empty dark area bottom right; book cards upper-left searched, nothing matching Studies.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 520,
-   "belief_present": 40,
-   "fx": 668.9,
-   "fy": 560.3,
-   "in_tok": 2190,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze on Research card bottom; faint label reads Research, no Studies visible yet nearby.",
-   "decision": "fixate",
-   "x": 120,
-   "y": 420,
-   "belief_present": 45,
-   "fx": 312.6,
-   "fy": 513.9,
-   "in_tok": 2234,
    "out_tok": 71
   },
   {
-   "observation": "Gaze near Principia card; a faint 'Studies' label appears just below it, at lower left",
+   "observation": "Gaze on a book card reading 'The Machinery of the Universe'; not the Studies target yet.",
    "decision": "fixate",
-   "x": 52,
-   "y": 475,
-   "belief_present": 60,
-   "fx": 78.7,
-   "fy": 396.0,
-   "in_tok": 2276,
+   "x": 330,
+   "y": 365,
+   "belief_present": 40,
+   "fx": 452.9,
+   "fy": 358.4,
+   "in_tok": 2026,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on 'Space, Time and Gravitation' card; no 'Studies' text visible here yet.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 370,
+   "belief_present": 45,
+   "fx": 324.0,
+   "fy": 364.3,
+   "in_tok": 2069,
    "out_tok": 69
   },
   {
-   "observation": "Studies label sits at lower left, inside red circle near gaze; looks like target match",
+   "observation": "Current gaze shows Principia and Algebra of Logic cards; no Studies text clearly visible yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 153.5,
+   "fy": 364.2,
+   "in_tok": 2114,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Drafts card; no Studies text visible here, other cards unexamined",
+   "decision": "fixate",
+   "x": 230,
+   "y": 90,
+   "belief_present": 45,
+   "fx": 573.6,
+   "fy": 129.2,
+   "in_tok": 2159,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Quick Notes card; red-tinted panel, no Studies text clearly visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 265.6,
+   "fy": 90.2,
+   "in_tok": 2196,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Sketches card; the card title is blurred, label area looks like Studies candidate",
+   "decision": "fixate",
+   "x": 340,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 404.7,
+   "fy": 117.7,
+   "in_tok": 2240,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Sketches card; Studies-like label seen earlier near Diary card, unchecked",
+   "decision": "fixate",
+   "x": 475,
+   "y": 165,
+   "belief_present": 45,
+   "fx": 325.1,
+   "fy": 151.4,
+   "in_tok": 2280,
+   "out_tok": 66
+  },
+  {
+   "observation": "Diary card is under gaze; Studies-like label seen earlier near Diary, unchecked closely",
+   "decision": "fixate",
+   "x": 352,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 461.4,
+   "fy": 186.8,
+   "in_tok": 2322,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sketches label is under gaze, not Studies; Diary label nearby unchecked closely.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 160,
+   "belief_present": 55,
+   "fx": 358.1,
+   "fy": 149.0,
+   "in_tok": 2364,
+   "out_tok": 346
+  },
+  {
+   "observation": "Gaze on Diary card; Studies-like label earlier unchecked; target label seems not clearly visible yet.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 470.3,
+   "fy": 146.6,
+   "in_tok": 2404,
+   "out_tok": 71
+  },
+  {
+   "observation": "Diary card under gaze; Studies-like label still unverified; Sketches label read as not Studies.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 481.1,
+   "fy": 156.3,
+   "in_tok": 2451,
+   "out_tok": 66
+  },
+  {
+   "observation": "Diary card label under gaze earlier; Studies-like label unverified, Diary title area blurred, checking Diary label closer",
+   "decision": "fixate",
+   "x": 480,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 233.5,
+   "fy": 211.2,
+   "in_tok": 2493,
+   "out_tok": 79
+  },
+  {
+   "observation": "Diary card label still blurry; Studies-like label unverified, gaze near Diary title.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 477.1,
+   "fy": 157.0,
+   "in_tok": 2543,
+   "out_tok": 63
+  },
+  {
+   "observation": "Diary card title still blurry under gaze; Studies label unverified, checking elsewhere",
+   "decision": "fixate",
+   "x": 640,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 468.5,
+   "fy": 160.2,
+   "in_tok": 2582,
+   "out_tok": 63
+  },
+  {
+   "observation": "Diary card title still blurry; Studies-like label unverified near Diary, need closer check",
+   "decision": "fixate",
+   "x": 468,
+   "y": 160,
+   "belief_present": 55,
+   "fx": 645.8,
+   "fy": 336.8,
+   "in_tok": 2621,
+   "out_tok": 62
+  },
+  {
+   "observation": "Diary card title still blurry under gaze; Studies label unverified, possibly on Diary card label bar.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 158,
+   "belief_present": 45,
+   "fx": 463.0,
+   "fy": 124.9,
+   "in_tok": 2659,
+   "out_tok": 68
+  },
+  {
+   "observation": "Diary card label under gaze is blurry; Studies-like label remains unverified, need closer look.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 158,
+   "belief_present": 55,
+   "fx": 470.5,
+   "fy": 156.1,
+   "in_tok": 2703,
+   "out_tok": 70
+  },
+  {
+   "observation": "Diary card label under gaze is still blurry; Studies label unverified, checking Diary label again.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 156,
+   "belief_present": 45,
+   "fx": 470.0,
+   "fy": 158.2,
+   "in_tok": 2744,
+   "out_tok": 65
+  },
+  {
+   "observation": "Diary card label still blurry under gaze; Studies label unverified, a candidate label bar",
+   "decision": "fixate",
+   "x": 470,
+   "y": 156,
+   "belief_present": 45,
+   "fx": 470.5,
+   "fy": 156.4,
+   "in_tok": 2785,
+   "out_tok": 63
+  },
+  {
+   "observation": "Diary card label under gaze still blurry; Studies candidate unverified, hasty participant",
    "decision": "found",
-   "x": 55,
-   "y": 475,
-   "belief_present": 85,
-   "fx": 44.5,
-   "fy": 487.1,
-   "in_tok": 2316,
-   "out_tok": 58
+   "x": 470,
+   "y": 156,
+   "belief_present": 60,
+   "fx": 470.0,
+   "fy": 156.0,
+   "in_tok": 2824,
+   "out_tok": 61
   }
  ]
 }

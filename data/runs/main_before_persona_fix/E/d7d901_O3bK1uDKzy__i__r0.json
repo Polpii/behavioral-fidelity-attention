@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "d7d901_O3bK1uDKzy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a68870",
+  "patience": 18,
+  "speed": 0.101,
+  "hasty": 0.228,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   700.0,
+   200.0
+  ],
+  [
+   790.0,
+   215.0
+  ],
+  [
+   800.0,
+   275.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:05:09+00:00",
+ "seconds": 14.5,
+ "W": 1125,
+ "H": 900,
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   285.3,
+   278.2
+  ],
+  [
+   718.8,
+   225.2
+  ],
+  [
+   785.0,
+   219.0
+  ],
+  [
+   804.4,
+   280.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  812,
+  283
+ ],
+ "steps": [
+  {
+   "observation": "Center shows faded menu text; target is a blue-orange banner with white text, not seen clearly yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2322,
+   "out_tok": 67
+  },
+  {
+   "observation": "Peripheral view shows PG&E SmartMeter image top-left; no clear banner text yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 285.3,
+   "fy": 278.2,
+   "in_tok": 2378,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange banner at top right with 'Energy' and 'My H' text, similar to target; needs closer check.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 215,
+   "belief_present": 60,
+   "fx": 718.8,
+   "fy": 225.2,
+   "in_tok": 2420,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange banner top right reads 'Energy Solutions for My Home'; below it 'My Busin...' banner partly visible.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 275,
+   "belief_present": 60,
+   "fx": 785.0,
+   "fy": 219.0,
+   "in_tok": 2464,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows 'My Business' banner partly; text looks like target, verify closely.",
+   "decision": "found",
+   "x": 812,
+   "y": 283,
+   "belief_present": 85,
+   "fx": 804.4,
+   "fy": 280.7,
+   "in_tok": 2515,
+   "out_tok": 61
+  }
+ ]
+}

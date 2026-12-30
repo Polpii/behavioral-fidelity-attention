@@ -13,27 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "a03819",
-  "patience": 18,
-  "speed": -0.287,
+  "patience": 16,
+  "speed": -0.284,
   "hasty": 0.343,
   "hasty_above_median": true
  },
  "intended": [
   [
-   300.0,
-   120.0
+   120.0,
+   150.0
   ],
   [
    200.0,
-   80.0
+   130.0
   ],
   [
-   110.0,
-   52.0
+   60.0,
+   50.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:14+00:00",
- "seconds": 5.1,
+ "recorded_at": "2026-12-30T15:56:47+00:00",
+ "seconds": 5.0,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,67 +42,67 @@
    366.0
   ],
   [
-   259.0,
-   158.0
+   83.8,
+   183.5
   ],
   [
-   201.6,
-   73.4
+   202.1,
+   121.4
   ],
   [
-   113.7,
-   50.5
+   66.3,
+   47.4
   ]
  ],
  "decision": "found",
  "answer": [
-  113,
+  66,
   50
  ],
  "steps": [
   {
-   "observation": "Center shows a list with 'seen WiFi networks' text; no dark header bar visible yet.",
+   "observation": "Center shows 'ly seen WiFi networks' text; target 'Popwifi Connect' not visible yet",
    "decision": "fixate",
-   "x": 300,
-   "y": 120,
-   "belief_present": 50,
+   "x": 120,
+   "y": 150,
+   "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1354,
-   "out_tok": 65
+   "out_tok": 75
   },
   {
-   "observation": "Gaze on list near Places; no dark header bar with Popwifi text visible yet.",
+   "observation": "Current view shows Usage Stats and Welcome Message; no Popwifi Connect text seen clearly yet.",
    "decision": "fixate",
    "x": 200,
-   "y": 80,
-   "belief_present": 30,
-   "fx": 259.0,
-   "fy": 158.0,
-   "in_tok": 1408,
-   "out_tok": 62
-  },
-  {
-   "observation": "Red circle over top header bar showing 'nnect' text; target 'Popwifi Connect' may be partly here.",
-   "decision": "fixate",
-   "x": 110,
-   "y": 52,
+   "y": 130,
    "belief_present": 45,
-   "fx": 201.6,
-   "fy": 73.4,
-   "in_tok": 1446,
+   "fx": 83.8,
+   "fy": 183.5,
+   "in_tok": 1413,
    "out_tok": 71
   },
   {
-   "observation": "Header bar at top shows 'Popwifi Connect' text under current gaze, matching target.",
-   "decision": "found",
-   "x": 113,
+   "observation": "Top header area is blurred; the title bar with 'Ct' text may be the target, but it's unclear.",
+   "decision": "fixate",
+   "x": 60,
    "y": 50,
-   "belief_present": 92,
-   "fx": 113.7,
-   "fy": 50.5,
-   "in_tok": 1493,
-   "out_tok": 62
+   "belief_present": 45,
+   "fx": 202.1,
+   "fy": 121.4,
+   "in_tok": 1460,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at header; title bar reads Popwifi Connect, matching target text.",
+   "decision": "found",
+   "x": 66,
+   "y": 50,
+   "belief_present": 85,
+   "fx": 66.3,
+   "fy": 47.4,
+   "in_tok": 1503,
+   "out_tok": 58
   }
  ]
 }

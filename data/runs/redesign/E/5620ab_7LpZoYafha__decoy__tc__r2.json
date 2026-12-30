@@ -13,31 +13,31 @@
  "max_steps": 70,
  "persona": {
   "pid": "a03819",
-  "patience": 18,
-  "speed": -0.287,
+  "patience": 16,
+  "speed": -0.284,
   "hasty": 0.343,
   "hasty_above_median": true
  },
  "intended": [
   [
    150.0,
-   300.0
+   290.0
   ],
   [
-   200.0,
+   150.0,
    215.0
   ],
   [
-   100.0,
-   140.0
+   141.0,
+   120.0
   ],
   [
-   99.0,
-   60.0
+   120.0,
+   52.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:45+00:00",
- "seconds": 6.8,
+ "recorded_at": "2026-12-30T16:21:04+00:00",
+ "seconds": 7.2,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -46,33 +46,33 @@
    366.0
   ],
   [
-   140.9,
-   288.9
+   140.0,
+   277.9
   ],
   [
-   187.0,
+   141.3,
    215.1
   ],
   [
-   99.7,
-   130.2
+   140.7,
+   111.9
   ],
   [
-   96.7,
-   65.7
+   118.0,
+   57.2
   ]
  ],
  "decision": "found",
  "answer": [
-  96,
-  52
+  117,
+  57
  ],
  "steps": [
   {
-   "observation": "Gaze on a list item reading 'seen WiFi networks'; other items blurred nearby, no clear target yet.",
+   "observation": "Gaze on centre text reading 'seen WiFi networks'; need to check other areas for Popwifi Connect.",
    "decision": "fixate",
    "x": 150,
-   "y": 300,
+   "y": 290,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
@@ -80,48 +80,48 @@
    "out_tok": 72
   },
   {
-   "observation": "Current view shows 'Saver' and 'Finder' items; top item 'Popwifi Network' partially visible, target not yet seen clearly.",
+   "observation": "Peripheral text shows Popwifi Networks near top; Battery Saver in centre, not target.",
    "decision": "fixate",
-   "x": 200,
+   "x": 150,
    "y": 215,
-   "belief_present": 60,
-   "fx": 140.9,
-   "fy": 288.9,
-   "in_tok": 1406,
-   "out_tok": 81
-  },
-  {
-   "observation": "Current view shows 'Popwifi Network usage' text, not the exact target label yet.",
-   "decision": "fixate",
-   "x": 100,
-   "y": 140,
    "belief_present": 55,
-   "fx": 187.0,
-   "fy": 215.1,
-   "in_tok": 1463,
-   "out_tok": 62
+   "fx": 140.0,
+   "fy": 277.9,
+   "in_tok": 1406,
+   "out_tok": 71
   },
   {
-   "observation": "Current view shows Welcome Messages item; the header 'Popwifi Connect' is blurred at top, not yet read clearly.",
+   "observation": "Current gaze shows 'Network usage' text, not Popwifi Connect; check top entries.",
    "decision": "fixate",
-   "x": 99,
-   "y": 60,
-   "belief_present": 60,
-   "fx": 99.7,
-   "fy": 130.2,
-   "in_tok": 1501,
-   "out_tok": 76
+   "x": 141,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 141.3,
+   "fy": 215.1,
+   "in_tok": 1448,
+   "out_tok": 65
   },
   {
-   "observation": "Header at top reads Popwifi Connect, within the red circle now; it appears to match target.",
-   "decision": "found",
-   "x": 96,
+   "observation": "Top header shows partial text ending 'h Connect', possibly the target title.",
+   "decision": "fixate",
+   "x": 120,
    "y": 52,
-   "belief_present": 85,
-   "fx": 96.7,
-   "fy": 65.7,
-   "in_tok": 1553,
-   "out_tok": 61
+   "belief_present": 55,
+   "fx": 140.7,
+   "fy": 111.9,
+   "in_tok": 1489,
+   "out_tok": 182
+  },
+  {
+   "observation": "Header at top reads 'Popwifi Connect' in sharp view, matching target title.",
+   "decision": "found",
+   "x": 117,
+   "y": 57,
+   "belief_present": 92,
+   "fx": 118.0,
+   "fy": 57.2,
+   "in_tok": 1523,
+   "out_tok": 60
   }
  ]
 }

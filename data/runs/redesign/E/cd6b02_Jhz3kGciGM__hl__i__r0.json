@@ -13,26 +13,46 @@
  "max_steps": 70,
  "persona": {
   "pid": "bb1eec",
-  "patience": 31,
+  "patience": 33,
   "speed": -0.033,
-  "hasty": 0.098,
+  "hasty": 0.1,
   "hasty_above_median": false
  },
  "intended": [
   [
    300.0,
-   520.0
+   470.0
   ],
   [
-   262.0,
+   700.0,
+   150.0
+  ],
+  [
+   260.0,
+   590.0
+  ],
+  [
+   245.0,
+   598.0
+  ],
+  [
+   232.0,
    600.0
   ],
   [
-   240.0,
+   225.0,
+   603.0
+  ],
+  [
+   200.0,
    600.0
   ],
   [
    200.0,
+   598.0
+  ],
+  [
+   175.0,
    600.0
   ],
   [
@@ -40,16 +60,16 @@
    600.0
   ],
   [
-   150.0,
+   205.0,
    598.0
   ],
   [
-   270.0,
-   598.0
+   215.0,
+   596.0
   ]
  ],
- "recorded_at": "2026-12-10T16:20:19+00:00",
- "seconds": 16.3,
+ "recorded_at": "2026-12-30T15:54:25+00:00",
+ "seconds": 29.1,
  "W": 1188,
  "H": 667,
  "fixations": [
@@ -58,127 +78,202 @@
    333.5
   ],
   [
-   325.7,
-   600.6
+   323.9,
+   545.1
   ],
   [
-   256.1,
-   594.8
+   649.4,
+   105.6
   ],
   [
-   240.7,
-   598.9
+   284.8,
+   550.4
   ],
   [
-   202.6,
-   608.0
+   249.0,
+   610.2
   ],
   [
-   190.9,
-   599.8
+   233.2,
+   599.7
   ],
   [
-   159.1,
-   603.0
+   227.0,
+   604.1
   ],
   [
-   264.8,
-   577.6
+   198.7,
+   595.0
+  ],
+  [
+   200.0,
+   598.1
+  ],
+  [
+   177.7,
+   596.7
+  ],
+  [
+   189.9,
+   599.4
+  ],
+  [
+   205.5,
+   599.7
+  ],
+  [
+   213.5,
+   596.7
   ]
  ],
  "decision": "found",
  "answer": [
-  250,
-  590
+  215,
+  598
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows vehicles and colorful textures; no visible orange INSTARAM banner near gaze.",
+   "observation": "Gaze on a dark car on a road; periphery shows colorful blurred textures, no obvious INSTARAM banner.",
    "decision": "fixate",
    "x": 300,
-   "y": 520,
+   "y": 470,
    "belief_present": 40,
    "fx": 594.0,
    "fy": 333.5,
    "in_tok": 1964,
-   "out_tok": 72
+   "out_tok": 74
   },
   {
-   "observation": "Orange banner with partial white text at bottom left, needs closer check.",
+   "observation": "Current view shows a stone/gold object at bottom-left; no INSTARAM banner visible yet, periphery blurred.",
    "decision": "fixate",
-   "x": 262,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 325.7,
-   "fy": 600.6,
-   "in_tok": 2025,
-   "out_tok": 251
+   "x": 700,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 323.9,
+   "fy": 545.1,
+   "in_tok": 2027,
+   "out_tok": 79
   },
   {
-   "observation": "Orange banner with partial white text at bottom left, likely INSTARAM, partially hidden.",
+   "observation": "Gaze near top road; blurred periphery, bottom-left shows orange-blue banner possibly INSTARAM-like text",
    "decision": "fixate",
-   "x": 240,
+   "x": 260,
+   "y": 590,
+   "belief_present": 35,
+   "fx": 649.4,
+   "fy": 105.6,
+   "in_tok": 2077,
+   "out_tok": 80
+  },
+  {
+   "observation": "Orange banner with partial 'AM' text at bottom-left, needs closer look.",
+   "decision": "fixate",
+   "x": 245,
+   "y": 598,
+   "belief_present": 60,
+   "fx": 284.8,
+   "fy": 550.4,
+   "in_tok": 2128,
+   "out_tok": 202
+  },
+  {
+   "observation": "Orange banner with partial INSTARAM text at bottom-left, gaze nearly on it.",
+   "decision": "fixate",
+   "x": 232,
    "y": 600,
-   "belief_present": 70,
-   "fx": 256.1,
-   "fy": 594.8,
-   "in_tok": 2057,
+   "belief_present": 80,
+   "fx": 249.0,
+   "fy": 610.2,
+   "in_tok": 2165,
    "out_tok": 65
   },
   {
-   "observation": "Orange banner at bottom left shows partial white text, likely INSTARAM but not clearly read yet.",
+   "observation": "Orange banner at bottom-left shows partial INSTARAM text, likely the target; verifying.",
+   "decision": "fixate",
+   "x": 225,
+   "y": 603,
+   "belief_present": 85,
+   "fx": 233.2,
+   "fy": 599.7,
+   "in_tok": 2206,
+   "out_tok": 66
+  },
+  {
+   "observation": "Orange banner at bottom-left shows partial text 'ARA' under gaze; likely INSTARAM, needs verification.",
    "decision": "fixate",
    "x": 200,
    "y": 600,
-   "belief_present": 70,
-   "fx": 240.7,
-   "fy": 598.9,
-   "in_tok": 2098,
-   "out_tok": 68
+   "belief_present": 80,
+   "fx": 227.0,
+   "fy": 604.1,
+   "in_tok": 2248,
+   "out_tok": 75
   },
   {
-   "observation": "Orange banner at bottom left with partial INSTARAM text under gaze, still partly obscured.",
+   "observation": "Orange banner at bottom-left partially shows INSTARAM text under gaze, needs closer check.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 598,
+   "belief_present": 70,
+   "fx": 198.7,
+   "fy": 595.0,
+   "in_tok": 2299,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange banner under gaze shows partial INSTARAM-like text, still ambiguous; verifying closer",
+   "decision": "fixate",
+   "x": 175,
+   "y": 600,
+   "belief_present": 70,
+   "fx": 200.0,
+   "fy": 598.1,
+   "in_tok": 2342,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange banner at bottom-left shows partial INSTARAM text; still need clearer view.",
    "decision": "fixate",
    "x": 190,
    "y": 600,
    "belief_present": 75,
-   "fx": 202.6,
-   "fy": 608.0,
-   "in_tok": 2142,
-   "out_tok": 66
+   "fx": 177.7,
+   "fy": 596.7,
+   "in_tok": 2387,
+   "out_tok": 64
   },
   {
-   "observation": "Orange banner at bottom left shows partial INSTARAM text, still obscured by overlay.",
+   "observation": "Orange banner at bottom-left under gaze shows partial INSTARAM text, still needs clearer verification.",
    "decision": "fixate",
-   "x": 150,
+   "x": 205,
    "y": 598,
    "belief_present": 80,
-   "fx": 190.9,
-   "fy": 599.8,
-   "in_tok": 2184,
-   "out_tok": 65
+   "fx": 189.9,
+   "fy": 599.4,
+   "in_tok": 2427,
+   "out_tok": 75
   },
   {
-   "observation": "Orange banner bottom left with INSTARAM-like text, still obscured by blue dots and overlay.",
+   "observation": "Orange banner at bottom-left shows INSTARAM-like text, still partly obscured by blue dots.",
    "decision": "fixate",
-   "x": 270,
-   "y": 598,
+   "x": 215,
+   "y": 596,
    "belief_present": 85,
-   "fx": 159.1,
-   "fy": 603.0,
-   "in_tok": 2225,
-   "out_tok": 68
+   "fx": 205.5,
+   "fy": 599.7,
+   "in_tok": 2473,
+   "out_tok": 69
   },
   {
-   "observation": "Orange INSTARAM banner bottom left, text partly obscured by blue dots and overlay.",
+   "observation": "Orange banner at bottom-left shows INSTARAM text, partly hidden by blue dots; needs clearer check.",
    "decision": "found",
-   "x": 250,
-   "y": 590,
+   "x": 215,
+   "y": 598,
    "belief_present": 92,
-   "fx": 264.8,
-   "fy": 577.6,
-   "in_tok": 2269,
-   "out_tok": 64
+   "fx": 213.5,
+   "fy": 596.7,
+   "in_tok": 2518,
+   "out_tok": 71
   }
  ]
 }

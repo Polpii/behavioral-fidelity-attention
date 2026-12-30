@@ -13,23 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
    600.0,
    515.0
-  ],
-  [
-   598.0,
-   516.0
   ]
  ],
- "recorded_at": "2026-12-10T16:24:54+00:00",
- "seconds": 7.8,
+ "recorded_at": "2026-12-30T16:00:49+00:00",
+ "seconds": 4.6,
  "W": 1200,
  "H": 900,
  "fixations": [
@@ -40,20 +36,16 @@
   [
    599.0,
    520.6
-  ],
-  [
-   597.8,
-   517.0
   ]
  ],
  "decision": "found",
  "answer": [
-  597,
-  516
+  598,
+  517
  ],
  "steps": [
   {
-   "observation": "Central text visible: 'Translate this page' and partial 'd language' below; target likely the select language control.",
+   "observation": "Central area shows blurred text; 'slate this pa...' and 'd Language' near gaze, likely a translate widget.",
    "decision": "fixate",
    "x": 600,
    "y": 515,
@@ -61,29 +53,18 @@
    "fx": 600.0,
    "fy": 450.0,
    "in_tok": 2349,
-   "out_tok": 66
+   "out_tok": 78
   },
   {
-   "observation": "Dropdown reading 'Select Language' sits just below the gaze point, matches target label.",
-   "decision": "fixate",
+   "observation": "Dropdown reads 'Select Language' inside the red circle, matching target text.",
+   "decision": "found",
    "x": 598,
-   "y": 516,
-   "belief_present": 80,
+   "y": 517,
+   "belief_present": 90,
    "fx": 599.0,
    "fy": 520.6,
-   "in_tok": 2404,
+   "in_tok": 2411,
    "out_tok": 63
-  },
-  {
-   "observation": "Dropdown reading 'Select Language' is under gaze, matching the target label.",
-   "decision": "found",
-   "x": 597,
-   "y": 516,
-   "belief_present": 95,
-   "fx": 597.8,
-   "fy": 517.0,
-   "in_tok": 2443,
-   "out_tok": 58
   }
  ]
 }

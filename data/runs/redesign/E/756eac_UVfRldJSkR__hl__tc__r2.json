@@ -13,7 +13,7 @@
  "max_steps": 70,
  "persona": {
   "pid": "02c45e",
-  "patience": 22,
+  "patience": 23,
   "speed": -0.042,
   "hasty": 0.067,
   "hasty_above_median": false
@@ -24,8 +24,8 @@
    381.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:35+00:00",
- "seconds": 3.1,
+ "recorded_at": "2026-12-30T16:20:44+00:00",
+ "seconds": 2.4,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -41,11 +41,11 @@
  "decision": "found",
  "answer": [
   206,
-  381
+  380
  ],
  "steps": [
   {
-   "observation": "Gaze is on an orange-bordered 'Level 1' label near center; it appears to be the target.",
+   "observation": "Orange-bordered 'Level 1' label is right at gaze point, appears to be the target.",
    "decision": "fixate",
    "x": 206,
    "y": 381,
@@ -53,18 +53,18 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1323,
-   "out_tok": 66
+   "out_tok": 64
   },
   {
-   "observation": "Orange-bordered Level 1 label under gaze; text reads Level 1 clearly, but background is white-ish and matches target description.",
+   "observation": "Orange-bordered Level 1 label is at gaze; verifying it on white background",
    "decision": "found",
    "x": 206,
-   "y": 381,
-   "belief_present": 92,
+   "y": 380,
+   "belief_present": 90,
    "fx": 206.5,
    "fy": 379.0,
-   "in_tok": 1378,
-   "out_tok": 75
+   "in_tok": 1376,
+   "out_tok": 63
   }
  ]
 }

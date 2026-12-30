@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "69ba30_R8m1TRzISh__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "916ea3",
+  "patience": 38,
+  "speed": 0.032,
+  "hasty": 0.115,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   140.0
+  ],
+  [
+   130.0,
+   95.0
+  ],
+  [
+   100.0,
+   92.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:47+00:00",
+ "seconds": 7.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   153.5,
+   142.3
+  ],
+  [
+   125.4,
+   88.3
+  ],
+  [
+   102.1,
+   94.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  102,
+  94
+ ],
+ "steps": [
+  {
+   "observation": "Central keypad with digits 2, 5, 8 visible; no pin code text seen yet in periphery.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 140,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1334,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near title area showing faint Pin Code text; target text likely here, need closer look.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 95,
+   "belief_present": 60,
+   "fx": 153.5,
+   "fy": 142.3,
+   "in_tok": 1391,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows faint 'nter Pin Code' text at top; matches target text, checking closer.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 92,
+   "belief_present": 80,
+   "fx": 125.4,
+   "fy": 88.3,
+   "in_tok": 1430,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows 'Enter Pin Code' text at top matching target; checking closer.",
+   "decision": "found",
+   "x": 102,
+   "y": 94,
+   "belief_present": 92,
+   "fx": 102.1,
+   "fy": 94.5,
+   "in_tok": 1473,
+   "out_tok": 62
+  }
+ ]
+}

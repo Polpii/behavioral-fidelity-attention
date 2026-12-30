@@ -1,0 +1,184 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3ddd24",
+  "patience": 31,
+  "speed": -0.244,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   760.0,
+   330.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   960.0,
+   330.0
+  ],
+  [
+   1100.0,
+   270.0
+  ],
+  [
+   900.0,
+   350.0
+  ],
+  [
+   890.0,
+   330.0
+  ],
+  [
+   880.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:33:28+00:00",
+ "seconds": 27.2,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   753.9,
+   331.3
+  ],
+  [
+   1028.2,
+   344.9
+  ],
+  [
+   965.9,
+   314.8
+  ],
+  [
+   1104.1,
+   295.8
+  ],
+  [
+   928.8,
+   334.1
+  ],
+  [
+   880.6,
+   330.7
+  ],
+  [
+   880.3,
+   330.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  880,
+  330
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows a person sitting with legs crossed, no readable label yet; peripheral clutter elsewhere.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2667,
+   "out_tok": 73
+  },
+  {
+   "observation": "Sharp view shows a man in cream suit holding a glass; no Good Omens label visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 753.9,
+   "fy": 331.3,
+   "in_tok": 2729,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows American Gods and Spooky tile; Good Omens text not yet readable nearby.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 1028.2,
+   "fy": 344.9,
+   "in_tok": 2771,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp view shows The Wall tile with Original label; not Good Omens. Nearby tiles unread.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 270,
+   "belief_present": 40,
+   "fx": 965.9,
+   "fy": 314.8,
+   "in_tok": 2815,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows The Grand Tour tile with Prime Original; Good Omens not seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 350,
+   "belief_present": 55,
+   "fx": 1104.1,
+   "fy": 295.8,
+   "in_tok": 2861,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows man in dark jacket with sunglasses; tile label not readable yet, possibly Good Omens.",
+   "decision": "fixate",
+   "x": 890,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 928.8,
+   "fy": 334.1,
+   "in_tok": 2903,
+   "out_tok": 71
+  },
+  {
+   "observation": "Man in dark jacket with sunglasses is in the sharp view; title text still unreadable, possibly Good Omens tile.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 330,
+   "belief_present": 55,
+   "fx": 880.6,
+   "fy": 330.7,
+   "in_tok": 2950,
+   "out_tok": 75
+  },
+  {
+   "observation": "Man in dark jacket with sunglasses is sharp; title text still unreadable, likely Good Omens tile.",
+   "decision": "found",
+   "x": 880,
+   "y": 330,
+   "belief_present": 70,
+   "fx": 880.3,
+   "fy": 330.0,
+   "in_tok": 3001,
+   "out_tok": 74
+  }
+ ]
+}

@@ -13,47 +13,99 @@
  "max_steps": 70,
  "persona": {
   "pid": "201918",
-  "patience": 21,
-  "speed": -0.148,
-  "hasty": 0.049,
+  "patience": 18,
+  "speed": -0.149,
+  "hasty": 0.051,
   "hasty_above_median": false
  },
  "intended": [
   [
-   1000.0,
-   120.0
+   300.0,
+   560.0
   ],
   [
-   300.0,
-   520.0
+   900.0,
+   560.0
+  ],
+  [
+   1080.0,
+   600.0
+  ],
+  [
+   450.0,
+   400.0
   ],
   [
    700.0,
-   420.0
+   200.0
   ],
   [
-   1000.0,
-   280.0
+   300.0,
+   60.0
   ],
   [
-   1100.0,
+   900.0,
+   250.0
+  ],
+  [
+   400.0,
+   250.0
+  ],
+  [
+   400.0,
    500.0
   ],
   [
+   980.0,
+   540.0
+  ],
+  [
+   1110.0,
+   420.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   60.0,
+   470.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   1100.0,
+   220.0
+  ],
+  [
    700.0,
-   200.0
+   470.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   560.0,
+   600.0
+  ],
+  [
+   640.0,
+   560.0
   ],
   [
    300.0,
    200.0
-  ],
-  [
-   170.0,
-   175.0
   ]
  ],
- "recorded_at": "2026-12-10T16:21:02+00:00",
- "seconds": 20.3,
+ "recorded_at": "2026-12-30T15:55:21+00:00",
+ "seconds": 41.2,
  "W": 1186,
  "H": 667,
  "fixations": [
@@ -62,142 +114,337 @@
    333.5
   ],
   [
-   925.3,
-   71.3
+   239.8,
+   520.7
   ],
   [
-   281.2,
-   602.4
+   883.9,
+   630.8
   ],
   [
-   666.0,
-   422.4
+   1065.2,
+   601.0
   ],
   [
-   985.1,
-   285.8
+   423.4,
+   410.3
   ],
   [
-   1085.9,
-   477.8
+   679.8,
+   168.3
   ],
   [
-   688.9,
-   145.8
+   290.7,
+   15.0
   ],
   [
-   320.2,
-   148.7
+   933.5,
+   164.7
   ],
   [
-   183.4,
-   167.4
+   447.6,
+   223.1
+  ],
+  [
+   410.7,
+   549.4
+  ],
+  [
+   1021.1,
+   535.9
+  ],
+  [
+   1130.5,
+   448.0
+  ],
+  [
+   75.1,
+   340.8
+  ],
+  [
+   38.4,
+   474.4
+  ],
+  [
+   159.2,
+   294.5
+  ],
+  [
+   942.5,
+   288.9
+  ],
+  [
+   1086.9,
+   214.7
+  ],
+  [
+   708.8,
+   546.0
+  ],
+  [
+   373.2,
+   641.2
+  ],
+  [
+   569.1,
+   622.1
+  ],
+  [
+   662.6,
+   558.3
+  ],
+  [
+   208.3,
+   152.7
   ]
  ],
  "decision": "found",
  "answer": [
-  183,
-  167
+  180,
+  183
  ],
  "steps": [
   {
-   "observation": "Center is blank white; peripheral clutter of grey, orange, pink blobs; no green-banner image visible yet.",
+   "observation": "Center is blank white; peripheral clutter, no green thumbnail visible yet.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 120,
+   "x": 300,
+   "y": 560,
    "belief_present": 50,
    "fx": 593.0,
    "fy": 333.5,
    "in_tok": 1985,
-   "out_tok": 73
+   "out_tok": 61
   },
   {
-   "observation": "Gaze on dark grey horizontal bar at top right; not the target image; no green banner seen yet.",
+   "observation": "Faint butterfly and grass in current gaze circle; no green Travels thumbnail here.",
    "decision": "fixate",
-   "x": 300,
-   "y": 520,
-   "belief_present": 40,
-   "fx": 925.3,
-   "fy": 71.3,
-   "in_tok": 2046,
-   "out_tok": 67
+   "x": 900,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 239.8,
+   "fy": 520.7,
+   "in_tok": 2035,
+   "out_tok": 64
   },
   {
-   "observation": "Current fixation shows green flowers at bottom-left; no travel banner image visible yet.",
+   "observation": "Current gaze shows pink flower and bottom edge; no green Travels thumbnail here.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 883.9,
+   "fy": 630.8,
+   "in_tok": 2075,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows daisies and grass; no green Travels thumbnail here yet.",
+   "decision": "fixate",
+   "x": 450,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 1065.2,
+   "fy": 601.0,
+   "in_tok": 2116,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows blank white area; no green Travels thumbnail visible in periphery.",
    "decision": "fixate",
    "x": 700,
-   "y": 420,
-   "belief_present": 45,
-   "fx": 281.2,
-   "fy": 602.4,
-   "in_tok": 2089,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 423.4,
+   "fy": 410.3,
+   "in_tok": 2154,
    "out_tok": 63
   },
   {
-   "observation": "Center white area; peripheral blobs of grey, orange, pink, green; no travel banner seen yet.",
+   "observation": "Gaze on dark blurred top band; no green thumbnail visible in periphery yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 679.8,
+   "fy": 168.3,
+   "in_tok": 2193,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on top toolbar area; no green Travels thumbnail seen yet in periphery.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 290.7,
+   "fy": 15.0,
+   "in_tok": 2232,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows blank white area; no green Travels thumbnail visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 933.5,
+   "fy": 164.7,
+   "in_tok": 2273,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows blank white area; no green Travels thumbnail visible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 447.6,
+   "fy": 223.1,
+   "in_tok": 2310,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows butterfly and grass; no green Travels thumbnail here. Unexplored areas remain on right and left.",
+   "decision": "fixate",
+   "x": 980,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 410.7,
+   "fy": 549.4,
+   "in_tok": 2347,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on bottom-right flowers; no green Travels thumbnail seen; unexplored right and left areas remain.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1021.1,
+   "fy": 535.9,
+   "in_tok": 2399,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows butterfly at right edge; no green Travels thumbnail here, left unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1130.5,
+   "fy": 448.0,
+   "in_tok": 2449,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left sidebar visible but no green Travels thumbnail; left edge unexplored, lower-left clutter remains.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 75.1,
+   "fy": 340.8,
+   "in_tok": 2493,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sidebar near gaze shows green icons; Travels thumbnail not visible yet, unexplored top-left area remains.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 38.4,
+   "fy": 474.4,
+   "in_tok": 2541,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows orange-highlighted thumbnail stack; target Travels thumbnail not seen yet; unexplored top-right area.",
    "decision": "fixate",
    "x": 1000,
-   "y": 280,
-   "belief_present": 40,
-   "fx": 666.0,
-   "fy": 422.4,
-   "in_tok": 2128,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 159.2,
+   "fy": 294.5,
+   "in_tok": 2591,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze blank; top-right area near (1100,200) remains unexplored, no Travels thumbnail seen.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 220,
+   "belief_present": 35,
+   "fx": 942.5,
+   "fy": 288.9,
+   "in_tok": 2647,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows blank area; top-right explored, target not seen; unexplored lower-middle remains.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 1086.9,
+   "fy": 214.7,
+   "in_tok": 2696,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze over lower-middle grass; no green Travels thumbnail seen; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 708.8,
+   "fy": 546.0,
+   "in_tok": 2740,
    "out_tok": 69
   },
   {
-   "observation": "Current fixation on white area right side; no green travel banner visible in periphery.",
+   "observation": "Many areas checked; no green Travels thumbnail seen; lower-left grass and bottom-middle remain unexplored.",
    "decision": "fixate",
-   "x": 1100,
-   "y": 500,
+   "x": 560,
+   "y": 600,
    "belief_present": 35,
-   "fx": 985.1,
-   "fy": 285.8,
-   "in_tok": 2172,
-   "out_tok": 64
+   "fx": 373.2,
+   "fy": 641.2,
+   "in_tok": 2785,
+   "out_tok": 74
   },
   {
-   "observation": "Right-bottom area shows grass and flowers; no travel banner visible yet in periphery.",
+   "observation": "Gaze on bottom-middle grass; no green Travels thumbnail seen; unexplored areas remain at edges.",
    "decision": "fixate",
-   "x": 700,
-   "y": 200,
+   "x": 640,
+   "y": 560,
    "belief_present": 35,
-   "fx": 1085.9,
-   "fy": 477.8,
-   "in_tok": 2207,
-   "out_tok": 64
+   "fx": 569.1,
+   "fy": 622.1,
+   "in_tok": 2835,
+   "out_tok": 73
   },
   {
-   "observation": "Gaze on white area near top; dark bar above; no travel banner visible yet.",
+   "observation": "Gaze over lower-middle grass; no Travels thumbnail seen; unexplored regions remain, top-left clutter.",
    "decision": "fixate",
    "x": 300,
    "y": 200,
-   "belief_present": 30,
-   "fx": 688.9,
-   "fy": 145.8,
-   "in_tok": 2247,
-   "out_tok": 60
+   "belief_present": 35,
+   "fx": 662.6,
+   "fy": 558.3,
+   "in_tok": 2884,
+   "out_tok": 75
   },
   {
-   "observation": "Orange-highlighted thumbnail at left shows a green band, possibly the travel banner.",
-   "decision": "fixate",
-   "x": 170,
-   "y": 175,
-   "belief_present": 60,
-   "fx": 320.2,
-   "fy": 148.7,
-   "in_tok": 2283,
-   "out_tok": 205
-  },
-  {
-   "observation": "Current gaze shows the Travels thumbnail with green banner, matching target image.",
+   "observation": "Green Travels thumbnail with landscape sits inside the orange highlight at gaze.",
    "decision": "found",
-   "x": 183,
-   "y": 167,
+   "x": 180,
+   "y": 183,
    "belief_present": 95,
-   "fx": 183.4,
-   "fy": 167.4,
-   "in_tok": 2323,
-   "out_tok": 58
+   "fx": 208.3,
+   "fy": 152.7,
+   "in_tok": 2935,
+   "out_tok": 231
   }
  ]
 }

@@ -13,27 +13,55 @@
  "max_steps": 70,
  "persona": {
   "pid": "c82cbb",
-  "patience": 17,
-  "speed": 0.413,
-  "hasty": 0.355,
+  "patience": 16,
+  "speed": 0.411,
+  "hasty": 0.363,
   "hasty_above_median": true
  },
  "intended": [
   [
    300.0,
-   120.0
+   60.0
   ],
   [
-   700.0,
-   420.0
+   300.0,
+   110.0
+  ],
+  [
+   640.0,
+   110.0
+  ],
+  [
+   880.0,
+   110.0
+  ],
+  [
+   880.0,
+   200.0
   ],
   [
    830.0,
-   590.0
+   400.0
+  ],
+  [
+   830.0,
+   300.0
+  ],
+  [
+   820.0,
+   490.0
+  ],
+  [
+   834.0,
+   540.0
+  ],
+  [
+   838.0,
+   603.0
   ]
  ],
- "recorded_at": "2026-12-10T16:26:59+00:00",
- "seconds": 11.0,
+ "recorded_at": "2026-12-30T16:05:37+00:00",
+ "seconds": 21.7,
  "W": 1151,
  "H": 667,
  "fixations": [
@@ -42,67 +70,172 @@
    333.5
   ],
   [
-   238.1,
-   214.8
+   231.1,
+   165.6
   ],
   [
-   690.1,
-   427.9
+   298.3,
+   111.4
   ],
   [
-   806.1,
-   595.8
+   601.9,
+   119.2
+  ],
+  [
+   854.1,
+   144.5
+  ],
+  [
+   879.2,
+   199.2
+  ],
+  [
+   843.2,
+   417.1
+  ],
+  [
+   830.1,
+   309.4
+  ],
+  [
+   834.1,
+   459.1
+  ],
+  [
+   828.9,
+   531.3
+  ],
+  [
+   828.5,
+   593.9
   ]
  ],
  "decision": "found",
  "answer": [
-  829,
+  828,
   603
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows large white panel and blue header; no readable text yet.",
+   "observation": "Blurred periphery shows large shapes; top blue band and orange patch at lower right, no readable text yet.",
    "decision": "fixate",
    "x": 300,
-   "y": 120,
+   "y": 60,
    "belief_present": 50,
    "fx": 575.5,
    "fy": 333.5,
    "in_tok": 1946,
-   "out_tok": 59
+   "out_tok": 69
   },
   {
-   "observation": "Gaze on Up/Down spinner area; text unreadable beyond circle; no target seen yet",
+   "observation": "Current view shows toolbar with Search and Phrase Rep buttons; target text not readable yet.",
    "decision": "fixate",
-   "x": 700,
-   "y": 420,
+   "x": 300,
+   "y": 110,
    "belief_present": 50,
-   "fx": 238.1,
-   "fy": 214.8,
-   "in_tok": 1994,
+   "fx": 231.1,
+   "fy": 165.6,
+   "in_tok": 2004,
    "out_tok": 66
   },
   {
-   "observation": "Current gaze shows blank white panel; no readable Monitor:Off label nearby yet.",
+   "observation": "Toolbar with Search, Phrase Replace, Notice tabs visible; no Monitor:Off readable yet.",
    "decision": "fixate",
-   "x": 830,
-   "y": 590,
-   "belief_present": 50,
-   "fx": 690.1,
-   "fy": 427.9,
-   "in_tok": 2036,
-   "out_tok": 64
+   "x": 640,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 298.3,
+   "fy": 111.4,
+   "in_tok": 2046,
+   "out_tok": 73
   },
   {
-   "observation": "Target-like label 'Monitor: Off' is visible inside gaze circle near the orange highlight.",
+   "observation": "Tab bar visible; Buildin Functions tab under gaze, but target not readable yet; right side unexplored.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 110,
+   "belief_present": 55,
+   "fx": 601.9,
+   "fy": 119.2,
+   "in_tok": 2095,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view shows Enable checkbox and Win: Opacity Up list item; Monitor:Off not readable yet",
+   "decision": "fixate",
+   "x": 880,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 854.1,
+   "fy": 144.5,
+   "in_tok": 2142,
+   "out_tok": 76
+  },
+  {
+   "observation": "Sharp view shows Win: Opacity Up and Default items; Monitor:Off not visible yet.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 879.2,
+   "fy": 199.2,
+   "in_tok": 2189,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows Volume and Media items; Monitor:Off not readable yet, list below unexplored.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 843.2,
+   "fy": 417.1,
+   "in_tok": 2233,
+   "out_tok": 72
+  },
+  {
+   "observation": "Red-circled list shows Send Key, Run Command, Send Text; list below Media items unexplored.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 490,
+   "belief_present": 45,
+   "fx": 830.1,
+   "fy": 309.4,
+   "in_tok": 2276,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows Media items; Monitor:Off not visible yet, list below Win: Opacity Down unexplored.",
+   "decision": "fixate",
+   "x": 834,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 834.1,
+   "fy": 459.1,
+   "in_tok": 2319,
+   "out_tok": 72
+  },
+  {
+   "observation": "Red circle shows Win: Opacity Up; orange patch at bottom right likely Monitor:Off, unread.",
+   "decision": "fixate",
+   "x": 838,
+   "y": 603,
+   "belief_present": 70,
+   "fx": 828.9,
+   "fy": 531.3,
+   "in_tok": 2367,
+   "out_tok": 72
+  },
+  {
+   "observation": "Orange-highlighted item at lower right looks like Monitor: Off; gaze is near it.",
    "decision": "found",
-   "x": 829,
+   "x": 828,
    "y": 603,
    "belief_present": 92,
-   "fx": 806.1,
-   "fy": 595.8,
-   "in_tok": 2076,
-   "out_tok": 65
+   "fx": 828.5,
+   "fy": 593.9,
+   "in_tok": 2415,
+   "out_tok": 63
   }
  ]
 }

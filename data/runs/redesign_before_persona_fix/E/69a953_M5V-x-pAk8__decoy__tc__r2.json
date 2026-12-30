@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "69a953_M5V-x-pAk8__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de1b9f",
+  "patience": 37,
+  "speed": 0.484,
+  "hasty": 0.492,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   225.0,
+   90.0
+  ],
+  [
+   190.0,
+   72.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:28+00:00",
+ "seconds": 6.9,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   225.8,
+   213.3
+  ],
+  [
+   221.9,
+   110.9
+  ],
+  [
+   198.0,
+   74.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  160,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows Argon and Barium options; no Choose Ringtone text seen yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1348,
+   "out_tok": 67
+  },
+  {
+   "observation": "Ringtone list visible; top area shows blurred title, no clear Choose Ringtone text yet",
+   "decision": "fixate",
+   "x": 225,
+   "y": 90,
+   "belief_present": 45,
+   "fx": 225.8,
+   "fy": 213.3,
+   "in_tok": 1399,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Default alarm sound; title above is blurred, target title likely at top left",
+   "decision": "fixate",
+   "x": 190,
+   "y": 72,
+   "belief_present": 60,
+   "fx": 221.9,
+   "fy": 110.9,
+   "in_tok": 1441,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze near title; 'Choose Ringtone' title appears at top left, likely the target, still slightly blurred.",
+   "decision": "found",
+   "x": 160,
+   "y": 72,
+   "belief_present": 92,
+   "fx": 198.0,
+   "fy": 74.8,
+   "in_tok": 1480,
+   "out_tok": 70
+  }
+ ]
+}

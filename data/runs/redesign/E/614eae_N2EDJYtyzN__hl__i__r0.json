@@ -13,23 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "fdbc2d",
-  "patience": 26,
+  "patience": 34,
   "speed": 0.389,
-  "hasty": 0.103,
+  "hasty": 0.088,
   "hasty_above_median": false
  },
  "intended": [
   [
    206.0,
-   180.0
+   560.0
   ],
   [
-   210.0,
+   160.0,
    455.0
+  ],
+  [
+   207.0,
+   477.0
   ]
  ],
- "recorded_at": "2026-12-10T16:21:46+00:00",
- "seconds": 4.3,
+ "recorded_at": "2026-12-30T15:55:49+00:00",
+ "seconds": 5.4,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +42,67 @@
    366.0
   ],
   [
-   195.4,
-   198.3
+   195.0,
+   579.1
   ],
   [
-   224.7,
-   470.5
+   167.4,
+   462.8
+  ],
+  [
+   202.8,
+   485.8
   ]
  ],
  "decision": "found",
  "answer": [
-  224,
+  208,
   477
  ],
  "steps": [
   {
-   "observation": "Central text reads 'lose close game' with byline; target 'Share' not visible yet.",
+   "observation": "Central text reads 'lose close game' with byline; no Share button visible yet",
    "decision": "fixate",
    "x": 206,
-   "y": 180,
+   "y": 560,
    "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1338,
-   "out_tok": 62
-  },
-  {
-   "observation": "Bear logo centered; text 'lose close game' and byline visible; no Share seen yet",
-   "decision": "fixate",
-   "x": 210,
-   "y": 455,
-   "belief_present": 40,
-   "fx": 195.4,
-   "fy": 198.3,
-   "in_tok": 1389,
    "out_tok": 63
   },
   {
-   "observation": "Orange-outlined Share button is under gaze, text reads Share clearly.",
-   "decision": "found",
-   "x": 224,
+   "observation": "Body text visible in the sharp circle; no Share button here, the orange button is peripheral",
+   "decision": "fixate",
+   "x": 160,
+   "y": 455,
+   "belief_present": 40,
+   "fx": 195.0,
+   "fy": 579.1,
+   "in_tok": 1385,
+   "out_tok": 67
+  },
+  {
+   "observation": "Orange-outlined button labeled Share sits just right of current gaze, under red circle.",
+   "decision": "fixate",
+   "x": 207,
    "y": 477,
-   "belief_present": 97,
-   "fx": 224.7,
-   "fy": 470.5,
-   "in_tok": 1428,
-   "out_tok": 57
+   "belief_present": 85,
+   "fx": 167.4,
+   "fy": 462.8,
+   "in_tok": 1423,
+   "out_tok": 62
+  },
+  {
+   "observation": "Orange-outlined Share button is under my gaze, label reads Share clearly.",
+   "decision": "found",
+   "x": 208,
+   "y": 477,
+   "belief_present": 95,
+   "fx": 202.8,
+   "fy": 485.8,
+   "in_tok": 1461,
+   "out_tok": 63
   }
  ]
 }

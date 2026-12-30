@@ -13,55 +13,67 @@
  "max_steps": 70,
  "persona": {
   "pid": "3ddd24",
-  "patience": 31,
-  "speed": -0.244,
-  "hasty": 0.25,
+  "patience": 32,
+  "speed": -0.246,
+  "hasty": 0.252,
   "hasty_above_median": true
  },
  "intended": [
   [
-   400.0,
-   460.0
-  ],
-  [
    300.0,
-   478.0
-  ],
-  [
-   560.0,
-   300.0
-  ],
-  [
-   900.0,
-   250.0
+   470.0
   ],
   [
    1000.0,
-   330.0
+   250.0
   ],
   [
-   1150.0,
-   300.0
+   1180.0,
+   420.0
   ],
   [
-   1116.0,
-   302.0
+   1275.0,
+   380.0
+  ],
+  [
+   1370.0,
+   400.0
+  ],
+  [
+   1400.0,
+   600.0
+  ],
+  [
+   1349.0,
+   603.0
+  ],
+  [
+   1330.0,
+   640.0
   ],
   [
    1300.0,
-   330.0
+   420.0
   ],
   [
-   1100.0,
+   1330.0,
+   260.0
+  ],
+  [
+   1400.0,
+   600.0
+  ],
+  [
+   1150.0,
    560.0
   ],
   [
-   1133.0,
-   560.0
+   1150.0,
+   505.0
   ]
  ],
- "recorded_at": "2026-12-10T16:34:51+00:00",
- "seconds": 33.8,
+ "recorded_at": "2026-12-30T16:15:50+00:00",
+ "seconds": 41.1,
  "W": 1440,
  "H": 900,
  "fixations": [
@@ -70,172 +82,217 @@
    450.0
   ],
   [
-   384.5,
-   463.3
+   279.7,
+   474.4
   ],
   [
-   309.8,
-   483.2
+   1086.4,
+   295.6
   ],
   [
-   586.3,
-   232.4
+   1193.2,
+   386.0
   ],
   [
-   909.2,
-   307.2
+   1277.4,
+   394.9
   ],
   [
-   1012.8,
-   323.0
+   1382.6,
+   393.0
   ],
   [
-   1116.3,
-   302.6
+   1349.7,
+   603.9
   ],
   [
-   1116.2,
-   302.0
+   1349.4,
+   603.0
   ],
   [
-   1293.1,
-   306.1
+   1328.4,
+   634.6
   ],
   [
-   1133.9,
-   576.2
+   1323.0,
+   431.0
   ],
   [
-   1133.4,
-   560.8
+   1334.4,
+   268.7
+  ],
+  [
+   1385.5,
+   644.2
+  ],
+  [
+   1143.8,
+   585.2
+  ],
+  [
+   1162.1,
+   506.8
   ]
  ],
  "decision": "found",
  "answer": [
-  1133,
-  560
+  1162,
+  506
  ],
  "steps": [
   {
-   "observation": "Sharp region shows a person sitting with legs, no readable text; periphery is blurred colour blobs.",
+   "observation": "Sharp area shows a person sitting with legs, not a text label; need to scan elsewhere.",
    "decision": "fixate",
-   "x": 400,
-   "y": 460,
-   "belief_present": 50,
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
    "fx": 720.0,
    "fy": 450.0,
    "in_tok": 2667,
-   "out_tok": 68
+   "out_tok": 65
   },
   {
-   "observation": "Blue button at gaze shows partial text 'Ja...' not Good Omens; checking the nearby blue bar text.",
+   "observation": "Gaze on blue button reading 'your free trial'; not the Good Omens label; need to scan elsewhere.",
    "decision": "fixate",
-   "x": 300,
-   "y": 478,
-   "belief_present": 30,
-   "fx": 384.5,
-   "fy": 463.3,
-   "in_tok": 2724,
+   "x": 1000,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 279.7,
+   "fy": 474.4,
+   "in_tok": 2721,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Prime poster showing The Grand Tour; no Good Omens label visible yet.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1086.4,
+   "fy": 295.6,
+   "in_tok": 2769,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows American Gods poster; Good Omens label not visible; check neighboring poster to the right.",
+   "decision": "fixate",
+   "x": 1275,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 1193.2,
+   "fy": 386.0,
+   "in_tok": 2812,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze shows Hanna poster; Good Omens label not here; check the poster to the right.",
+   "decision": "fixate",
+   "x": 1370,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 1277.4,
+   "fy": 394.9,
+   "in_tok": 2858,
+   "out_tok": 66
+  },
+  {
+   "observation": "Hanna poster sharp, no Good Omens label; right edge cut off, posters beyond unseen.",
+   "decision": "fixate",
+   "x": 1400,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1382.6,
+   "fy": 393.0,
+   "in_tok": 2900,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows Amazon Original poster partly visible at bottom right, text partly readable.",
+   "decision": "fixate",
+   "x": 1349,
+   "y": 603,
+   "belief_present": 60,
+   "fx": 1349.7,
+   "fy": 603.9,
+   "in_tok": 2945,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Amazon Original poster shows partial text; label reads Amazon Original, likely Good Omens below.",
+   "decision": "fixate",
+   "x": 1330,
+   "y": 640,
+   "belief_present": 70,
+   "fx": 1349.4,
+   "fy": 603.0,
+   "in_tok": 2987,
    "out_tok": 73
   },
   {
-   "observation": "Current view shows blue 'free trial' button and price text; no Good Omens label visible nearby.",
-   "decision": "fixate",
-   "x": 560,
-   "y": 300,
-   "belief_present": 50,
-   "fx": 309.8,
-   "fy": 483.2,
-   "in_tok": 2773,
-   "out_tok": 65
-  },
-  {
-   "observation": "Sharp region shows 'shows' and 'popular' text; no Good Omens label here yet.",
-   "decision": "fixate",
-   "x": 900,
-   "y": 250,
-   "belief_present": 45,
-   "fx": 586.3,
-   "fy": 232.4,
-   "in_tok": 2814,
-   "out_tok": 65
-  },
-  {
-   "observation": "Current gaze shows a man in sunglasses beside a 'THE WALL' poster; no Good Omens label readable yet.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 330,
-   "belief_present": 40,
-   "fx": 909.2,
-   "fy": 307.2,
-   "in_tok": 2855,
-   "out_tok": 76
-  },
-  {
-   "observation": "Gaze on posters: THE WALL, Prime, Leaky, American Gods; no Good Omens label yet.",
-   "decision": "fixate",
-   "x": 1150,
-   "y": 300,
-   "belief_present": 45,
-   "fx": 1012.8,
-   "fy": 323.0,
-   "in_tok": 2907,
-   "out_tok": 78
-  },
-  {
-   "observation": "Current gaze on poster showing two men on bench, Prime Original; text not readable yet.",
-   "decision": "fixate",
-   "x": 1116,
-   "y": 302,
-   "belief_present": 50,
-   "fx": 1116.3,
-   "fy": 302.6,
-   "in_tok": 2956,
-   "out_tok": 64
-  },
-  {
-   "observation": "Current poster shows two men on bench, Prime Original; not Good Omens. Other posters unread, check the Leaky/American Gods row or the right side.",
+   "observation": "Amazon Original poster at bottom right shows The Man in the High Castle, not Good Omens",
    "decision": "fixate",
    "x": 1300,
-   "y": 330,
-   "belief_present": 45,
-   "fx": 1116.2,
-   "fy": 302.0,
-   "in_tok": 2996,
-   "out_tok": 84
+   "y": 420,
+   "belief_present": 40,
+   "fx": 1328.4,
+   "fy": 634.6,
+   "in_tok": 3036,
+   "out_tok": 66
   },
   {
-   "observation": "Current gaze on Tom Clancy's Jack Ryan poster; Good Omens not visible yet, other posters unread.",
+   "observation": "Several posters seen; Good Omens not found yet; unexplored area remains at top right and bottom.",
    "decision": "fixate",
-   "x": 1100,
-   "y": 560,
+   "x": 1330,
+   "y": 260,
    "belief_present": 45,
-   "fx": 1293.1,
-   "fy": 306.1,
-   "in_tok": 3056,
-   "out_tok": 81
+   "fx": 1323.0,
+   "fy": 431.0,
+   "in_tok": 3078,
+   "out_tok": 67
   },
   {
-   "observation": "Current gaze on Good Omens-like poster partly visible at bottom right; 'AMAZON ORIGINAL' text appears nearby, label needs confirmation.",
+   "observation": "Jack Ryan poster sharp at gaze; Good Omens not seen; unexplored bottom and right edge remain.",
    "decision": "fixate",
-   "x": 1133,
+   "x": 1400,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1334.4,
+   "fy": 268.7,
+   "in_tok": 3121,
+   "out_tok": 80
+  },
+  {
+   "observation": "Bottom right poster is The Man in the High Castle; Good Omens not seen yet, check lower-middle posters.",
+   "decision": "fixate",
+   "x": 1150,
    "y": 560,
+   "belief_present": 60,
+   "fx": 1385.5,
+   "fy": 644.2,
+   "in_tok": 3172,
+   "out_tok": 73
+  },
+  {
+   "observation": "Red circle shows a sharp Amazon poster; Good Omens title appears just above it.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 505,
    "belief_present": 70,
-   "fx": 1133.9,
-   "fy": 576.2,
-   "in_tok": 3108,
-   "out_tok": 90
+   "fx": 1143.8,
+   "fy": 585.2,
+   "in_tok": 3221,
+   "out_tok": 322
   },
   {
-   "observation": "Good Omens poster is under gaze; title and AMAZON ORIGINAL text look matching.",
+   "observation": "Current gaze shows Good Omens poster sharp in red circle; title reads Good Omens clearly.",
    "decision": "found",
-   "x": 1133,
-   "y": 560,
-   "belief_present": 92,
-   "fx": 1133.4,
-   "fy": 560.8,
-   "in_tok": 3174,
-   "out_tok": 65
+   "x": 1162,
+   "y": 506,
+   "belief_present": 95,
+   "fx": 1162.1,
+   "fy": 506.8,
+   "in_tok": 3261,
+   "out_tok": 67
   }
  ]
 }

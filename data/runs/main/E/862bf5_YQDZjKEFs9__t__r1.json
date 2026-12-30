@@ -13,19 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "7f761a",
-  "patience": 36,
-  "speed": 0.414,
-  "hasty": 0.173,
+  "patience": 39,
+  "speed": 0.415,
+  "hasty": 0.178,
   "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
+   372.0
+  ],
+  [
+   210.0,
    455.0
   ]
  ],
- "recorded_at": "2026-12-10T15:28:49+00:00",
- "seconds": 2.8,
+ "recorded_at": "2026-12-30T16:06:12+00:00",
+ "seconds": 4.5,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -34,8 +38,12 @@
    366.0
   ],
   [
-   197.1,
-   457.0
+   205.4,
+   372.1
+  ],
+  [
+   216.9,
+   462.5
   ]
  ],
  "decision": "found",
@@ -45,26 +53,37 @@
  ],
  "steps": [
   {
-   "observation": "Gaze on center text; sees 'tap INSTALL to get Awesome Stickers' but the orange button below is unclear.",
+   "observation": "Gaze on central text reading 'tap INSTALL to get Awesome Stickers'; the INSTALL word is near gaze.",
    "decision": "fixate",
    "x": 206,
-   "y": 455,
+   "y": 372,
    "belief_present": 60,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1337,
-   "out_tok": 75
+   "out_tok": 77
   },
   {
-   "observation": "Orange button labelled INSTALL sits centrally below the text, under current gaze",
+   "observation": "Orange button labelled INSTALL sits below the sticker text, clearly visible in periphery.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 455,
+   "belief_present": 85,
+   "fx": 205.4,
+   "fy": 372.1,
+   "in_tok": 1403,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange INSTALL button is at my gaze point, clearly readable now.",
    "decision": "found",
    "x": 208,
    "y": 456,
-   "belief_present": 95,
-   "fx": 197.1,
-   "fy": 457.0,
-   "in_tok": 1401,
-   "out_tok": 63
+   "belief_present": 97,
+   "fx": 216.9,
+   "fy": 462.5,
+   "in_tok": 1444,
+   "out_tok": 61
   }
  ]
 }

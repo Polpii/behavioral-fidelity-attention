@@ -13,35 +13,51 @@
  "max_steps": 70,
  "persona": {
   "pid": "a192ba",
-  "patience": 48,
-  "speed": 0.383,
-  "hasty": 0.107,
+  "patience": 49,
+  "speed": 0.386,
+  "hasty": 0.096,
   "hasty_above_median": false
  },
  "intended": [
   [
    271.0,
-   213.0
+   215.0
   ],
   [
-   300.0,
-   470.0
-  ],
-  [
-   200.0,
-   420.0
+   260.0,
+   430.0
   ],
   [
    200.0,
-   560.0
+   500.0
+  ],
+  [
+   211.0,
+   300.0
+  ],
+  [
+   200.0,
+   90.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   400.0,
+   600.0
   ],
   [
    180.0,
-   625.0
+   630.0
+  ],
+  [
+   150.0,
+   628.0
   ]
  ],
- "recorded_at": "2026-12-10T16:29:19+00:00",
- "seconds": 9.1,
+ "recorded_at": "2026-12-30T16:07:27+00:00",
+ "seconds": 15.8,
  "W": 542,
  "H": 670,
  "fixations": [
@@ -51,96 +67,156 @@
   ],
   [
    269.3,
-   220.6
+   222.5
   ],
   [
-   336.9,
-   466.5
+   290.5,
+   427.1
   ],
   [
-   214.4,
-   421.7
+   211.6,
+   501.3
   ],
   [
-   198.0,
-   559.6
+   208.1,
+   299.5
   ],
   [
-   177.3,
-   620.1
+   191.7,
+   74.9
+  ],
+  [
+   420.8,
+   351.1
+  ],
+  [
+   389.8,
+   669.0
+  ],
+  [
+   211.3,
+   637.3
+  ],
+  [
+   150.6,
+   630.9
   ]
  ],
  "decision": "found",
  "answer": [
-  177,
-  625
+  150,
+  630
  ],
  "steps": [
   {
-   "observation": "Blurred UI with text 'Windows startu' and 'Node' near center; no Language visible yet",
+   "observation": "Blurred menu items visible; center shows 'Windows start' and 'Kode' text, no Language yet.",
    "decision": "fixate",
    "x": 271,
-   "y": 213,
-   "belief_present": 45,
+   "y": 215,
+   "belief_present": 50,
    "fx": 271.0,
    "fy": 335.0,
    "in_tok": 1399,
-   "out_tok": 71
-  },
-  {
-   "observation": "Blurred menu items visible; 'dock in floating' and 'Windows startu' nearby, no Language yet",
-   "decision": "fixate",
-   "x": 300,
-   "y": 470,
-   "belief_present": 60,
-   "fx": 269.3,
-   "fy": 220.6,
-   "in_tok": 1454,
-   "out_tok": 70
-  },
-  {
-   "observation": "Blurred peripheral menu; lower area shows only jumbled shapes, no readable Language yet",
-   "decision": "fixate",
-   "x": 200,
-   "y": 420,
-   "belief_present": 60,
-   "fx": 336.9,
-   "fy": 466.5,
-   "in_tok": 1500,
-   "out_tok": 66
-  },
-  {
-   "observation": "Current view shows 'ngle line' and 'ge by' in menu; no Language visible yet, lower items unread",
-   "decision": "fixate",
-   "x": 200,
-   "y": 560,
-   "belief_present": 45,
-   "fx": 214.4,
-   "fy": 421.7,
-   "in_tok": 1542,
-   "out_tok": 75
-  },
-  {
-   "observation": "Current sharp view shows 'ways on Top'; blurred item below near bottom looks like 'uage', possibly Language.",
-   "decision": "fixate",
-   "x": 180,
-   "y": 625,
-   "belief_present": 60,
-   "fx": 198.0,
-   "fy": 559.6,
-   "in_tok": 1588,
    "out_tok": 74
   },
   {
-   "observation": "Sharp view at bottom shows 'anguage' item inside red circle, matching target Language.",
+   "observation": "Menu items visible; 'lock in floating' and 'Windows start' seen, no Language yet",
+   "decision": "fixate",
+   "x": 260,
+   "y": 430,
+   "belief_present": 55,
+   "fx": 269.3,
+   "fy": 222.5,
+   "in_tok": 1457,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows blurred menu items; no Language label readable yet near gaze",
+   "decision": "fixate",
+   "x": 200,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 290.5,
+   "fy": 427.1,
+   "in_tok": 1498,
+   "out_tok": 63
+  },
+  {
+   "observation": "Menu items blurred; center shows 'ange by' and 'ays on Top', no Language yet",
+   "decision": "fixate",
+   "x": 211,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 211.6,
+   "fy": 501.3,
+   "in_tok": 1532,
+   "out_tok": 65
+  },
+  {
+   "observation": "Menu items blurred; center shows 'at Windows startz' and 'ht Mode'; no Language yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 90,
+   "belief_present": 60,
+   "fx": 208.1,
+   "fy": 299.5,
+   "in_tok": 1573,
+   "out_tok": 69
+  },
+  {
+   "observation": "Menu items blurred; top-right area near Help not yet checked for Language",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 191.7,
+   "fy": 74.9,
+   "in_tok": 1618,
+   "out_tok": 57
+  },
+  {
+   "observation": "Blurred menu items; right side and lower area unchecked, no Language readable yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 420.8,
+   "fy": 351.1,
+   "in_tok": 1651,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at bottom edge; lower menu area blurred, no Language readable yet; bottom unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 630,
+   "belief_present": 60,
+   "fx": 389.8,
+   "fy": 669.0,
+   "in_tok": 1688,
+   "out_tok": 70
+  },
+  {
+   "observation": "Partial label 'guage' sits near the bottom-left menu item; need to verify the rest.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 628,
+   "belief_present": 85,
+   "fx": 211.3,
+   "fy": 637.3,
+   "in_tok": 1734,
+   "out_tok": 397
+  },
+  {
+   "observation": "Current gaze shows 'Language' label partially readable near bottom-left menu item, seems to match target.",
    "decision": "found",
-   "x": 177,
-   "y": 625,
-   "belief_present": 95,
-   "fx": 177.3,
-   "fy": 620.1,
-   "in_tok": 1638,
-   "out_tok": 62
+   "x": 150,
+   "y": 630,
+   "belief_present": 92,
+   "fx": 150.6,
+   "fy": 630.9,
+   "in_tok": 1774,
+   "out_tok": 65
   }
  ]
 }

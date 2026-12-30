@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "953b55",
-  "patience": 34,
-  "speed": 0.03,
-  "hasty": 0.53,
+  "patience": 35,
+  "speed": 0.028,
+  "hasty": 0.537,
   "hasty_above_median": true
  },
  "intended": [
   [
-   300.0,
-   370.0
+   310.0,
+   340.0
   ],
   [
    316.0,
    385.0
   ]
  ],
- "recorded_at": "2026-12-10T15:40:14+00:00",
- "seconds": 5.7,
+ "recorded_at": "2026-12-30T16:16:02+00:00",
+ "seconds": 5.2,
  "W": 1186,
  "H": 665,
  "fixations": [
@@ -38,52 +38,52 @@
    332.5
   ],
   [
-   316.1,
-   357.1
+   325.4,
+   327.6
   ],
   [
-   315.3,
-   384.1
+   314.5,
+   383.0
   ]
  ],
  "decision": "found",
  "answer": [
-  315,
-  384
+  316,
+  385
  ],
  "steps": [
   {
-   "observation": "Center view shows dark background; blue blurry clusters left and right in periphery.",
+   "observation": "Center sharp view shows only dark background; blue blobs lie left and right in periphery.",
    "decision": "fixate",
-   "x": 300,
-   "y": 370,
+   "x": 310,
+   "y": 340,
    "belief_present": 50,
    "fx": 593.0,
    "fy": 332.5,
    "in_tok": 1965,
-   "out_tok": 59
+   "out_tok": 62
   },
   {
-   "observation": "Gaze near Whois button; Lookup button is just below it, readable area nearby",
+   "observation": "Buttons visible on left; Lookup button is at bottom of the column, unread yet.",
    "decision": "fixate",
    "x": 316,
    "y": 385,
-   "belief_present": 55,
-   "fx": 316.1,
-   "fy": 357.1,
-   "in_tok": 2013,
-   "out_tok": 65
+   "belief_present": 70,
+   "fx": 325.4,
+   "fy": 327.6,
+   "in_tok": 2016,
+   "out_tok": 62
   },
   {
-   "observation": "Gaze on Lookup button region; label appears to read Lookup, matching target text.",
+   "observation": "Gaze on Lookup button; text reads Lookup on blue background, matching target.",
    "decision": "found",
-   "x": 315,
-   "y": 384,
-   "belief_present": 90,
-   "fx": 315.3,
-   "fy": 384.1,
-   "in_tok": 2049,
-   "out_tok": 59
+   "x": 316,
+   "y": 385,
+   "belief_present": 95,
+   "fx": 314.5,
+   "fy": 383.0,
+   "in_tok": 2054,
+   "out_tok": 64
   }
  ]
 }

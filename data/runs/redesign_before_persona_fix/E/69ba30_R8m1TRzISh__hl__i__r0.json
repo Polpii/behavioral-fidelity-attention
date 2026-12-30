@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "69ba30_R8m1TRzISh__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "916ea3",
+  "patience": 38,
+  "speed": 0.032,
+  "hasty": 0.115,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   160.0,
+   150.0
+  ],
+  [
+   130.0,
+   92.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:42+00:00",
+ "seconds": 6.2,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   167.4,
+   201.7
+  ],
+  [
+   155.5,
+   143.3
+  ],
+  [
+   134.7,
+   97.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  134,
+  97
+ ],
+ "steps": [
+  {
+   "observation": "Center shows number pad keys 2, 5, 8 in red circle; no pin code text visible yet; peripheral blur above.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1334,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze near top input field area; faint text 'Enter Pin Code' may be above the bar; check the field label.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 167.4,
+   "fy": 201.7,
+   "in_tok": 1398,
+   "out_tok": 75
+  },
+  {
+   "observation": "Orange-highlighted field at top shows faint 'Pin Code' text; target 'Enter Pin Code' likely near here.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 92,
+   "belief_present": 60,
+   "fx": 155.5,
+   "fy": 143.3,
+   "in_tok": 1444,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on orange-highlighted field showing 'Enter Pin Code' text, appears to match target.",
+   "decision": "found",
+   "x": 134,
+   "y": 97,
+   "belief_present": 92,
+   "fx": 134.7,
+   "fy": 97.5,
+   "in_tok": 1496,
+   "out_tok": 66
+  }
+ ]
+}

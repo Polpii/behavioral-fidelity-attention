@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "d485f4",
+  "patience": 33,
+  "speed": -0.061,
+  "hasty": 0.271,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   260.0
+  ],
+  [
+   350.0,
+   380.0
+  ],
+  [
+   430.0,
+   520.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   430.0,
+   135.0
+  ],
+  [
+   455.0,
+   222.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:07+00:00",
+ "seconds": 12.5,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   318.4,
+   257.9
+  ],
+  [
+   360.6,
+   376.0
+  ],
+  [
+   448.8,
+   521.9
+  ],
+  [
+   357.5,
+   92.9
+  ],
+  [
+   438.7,
+   145.7
+  ],
+  [
+   459.4,
+   218.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  430,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows dropdown-like controls; peripheral text unreadable; need to check nearby elements.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1381,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows checkboxes Normal and Full; no 80 % label visible nearby.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 318.4,
+   "fy": 257.9,
+   "in_tok": 1437,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows Size label and font dropdowns; no 80 % visible yet nearby.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 360.6,
+   "fy": 376.0,
+   "in_tok": 1476,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows blurred empty area near bottom right; no 80 % label visible.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 448.8,
+   "fy": 521.9,
+   "in_tok": 1515,
+   "out_tok": 62
+  },
+  {
+   "observation": "Battery Notification panel; top-right has percentage fields like 10% blurred; 80% not yet seen",
+   "decision": "fixate",
+   "x": 430,
+   "y": 135,
+   "belief_present": 50,
+   "fx": 357.5,
+   "fy": 92.9,
+   "in_tok": 1553,
+   "out_tok": 68
+  },
+  {
+   "observation": "Peripheral view shows a dropdown near (455,222) that may be the blurred 80% field below 20%.",
+   "decision": "fixate",
+   "x": 455,
+   "y": 222,
+   "belief_present": 60,
+   "fx": 438.7,
+   "fy": 145.7,
+   "in_tok": 1597,
+   "out_tok": 69
+  },
+  {
+   "observation": "Dropdown reading 80% sits right under the gaze point, sharp now.",
+   "decision": "found",
+   "x": 430,
+   "y": 225,
+   "belief_present": 90,
+   "fx": 459.4,
+   "fy": 218.5,
+   "in_tok": 1642,
+   "out_tok": 210
+  }
+ ]
+}

@@ -14,22 +14,46 @@
  "persona": {
   "pid": "fbdb15",
   "patience": 46,
-  "speed": 0.084,
-  "hasty": 0.135,
-  "hasty_above_median": true
+  "speed": 0.102,
+  "hasty": 0.12,
+  "hasty_above_median": false
  },
  "intended": [
   [
-   206.0,
-   560.0
+   330.0,
+   640.0
   ],
   [
-   170.0,
+   300.0,
+   600.0
+  ],
+  [
+   250.0,
+   577.0
+  ],
+  [
+   300.0,
+   575.0
+  ],
+  [
+   240.0,
+   576.0
+  ],
+  [
+   200.0,
+   575.0
+  ],
+  [
+   150.0,
+   577.0
+  ],
+  [
+   128.0,
    577.0
   ]
  ],
- "recorded_at": "2026-12-10T15:13:43+00:00",
- "seconds": 5.0,
+ "recorded_at": "2026-12-30T15:57:20+00:00",
+ "seconds": 13.4,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +62,142 @@
    366.0
   ],
   [
-   170.9,
-   605.8
+   275.5,
+   710.9
   ],
   [
-   170.6,
-   573.4
+   302.5,
+   585.6
+  ],
+  [
+   247.9,
+   579.1
+  ],
+  [
+   300.9,
+   574.4
+  ],
+  [
+   241.2,
+   567.4
+  ],
+  [
+   202.9,
+   575.7
+  ],
+  [
+   146.5,
+   584.3
+  ],
+  [
+   128.7,
+   575.7
   ]
  ],
  "decision": "found",
  "answer": [
-  175,
-  576
+  180,
+  577
  ],
  "steps": [
   {
-   "observation": "Blurred image of a person in plaid dress with title text 'HIDDEN'; no button visible yet.",
+   "observation": "Blurred poster with title 'HIDDEN' at center; no visible ticket button yet.",
    "decision": "fixate",
-   "x": 206,
-   "y": 560,
-   "belief_present": 40,
+   "x": 330,
+   "y": 640,
+   "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
-   "in_tok": 1351,
-   "out_tok": 68
+   "in_tok": 1346,
+   "out_tok": 64
   },
   {
-   "observation": "Green-blue GET TICKETS button sits just above the hashtag, inside the red circle area; text looks similar to target.",
+   "observation": "Blurred poster with title; bottom shows nav icons and small text, no ticket button seen yet.",
    "decision": "fixate",
-   "x": 170,
+   "x": 300,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 275.5,
+   "fy": 710.9,
+   "in_tok": 1399,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blue button with partial 'CKETS' text under gaze; likely the GET TICKETS button, text partly visible.",
+   "decision": "fixate",
+   "x": 250,
    "y": 577,
    "belief_present": 70,
-   "fx": 170.9,
-   "fy": 605.8,
-   "in_tok": 1408,
-   "out_tok": 73
+   "fx": 302.5,
+   "fy": 585.6,
+   "in_tok": 1441,
+   "out_tok": 72
   },
   {
-   "observation": "GET TICKETS button under gaze appears to match target text; confirming with current fixation.",
-   "decision": "found",
-   "x": 175,
+   "observation": "Blue TICKETS button under gaze reads as TICKETS; text is not fully confirmed as GET TICKETS.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 575,
+   "belief_present": 60,
+   "fx": 247.9,
+   "fy": 579.1,
+   "in_tok": 1489,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blue TICKETS button under gaze; text partly visible, 'GET' prefix not confirmed yet.",
+   "decision": "fixate",
+   "x": 240,
    "y": 576,
-   "belief_present": 90,
-   "fx": 170.6,
-   "fy": 573.4,
-   "in_tok": 1457,
-   "out_tok": 60
+   "belief_present": 60,
+   "fx": 300.9,
+   "fy": 574.4,
+   "in_tok": 1539,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blue TICKETS button under gaze; 'GET' prefix to the left still not confirmed, needs closer look",
+   "decision": "fixate",
+   "x": 200,
+   "y": 575,
+   "belief_present": 70,
+   "fx": 241.2,
+   "fy": 567.4,
+   "in_tok": 1585,
+   "out_tok": 76
+  },
+  {
+   "observation": "Blue GET TICKETS button under gaze, GET prefix still unconfirmed; move left to read it.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 577,
+   "belief_present": 85,
+   "fx": 202.9,
+   "fy": 575.7,
+   "in_tok": 1632,
+   "out_tok": 69
+  },
+  {
+   "observation": "Blue GET TICKETS button visible; gaze near its left portion, GET prefix still unconfirmed.",
+   "decision": "fixate",
+   "x": 128,
+   "y": 577,
+   "belief_present": 85,
+   "fx": 146.5,
+   "fy": 584.3,
+   "in_tok": 1677,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blue GET TICKETS button under gaze; left portion now sharp, text reads GET TICKETS",
+   "decision": "found",
+   "x": 180,
+   "y": 577,
+   "belief_present": 92,
+   "fx": 128.7,
+   "fy": 575.7,
+   "in_tok": 1723,
+   "out_tok": 66
   }
  ]
 }

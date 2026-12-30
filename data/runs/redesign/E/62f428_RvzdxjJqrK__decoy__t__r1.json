@@ -13,27 +13,31 @@
  "max_steps": 70,
  "persona": {
   "pid": "192583",
-  "patience": 45,
-  "speed": 0.303,
-  "hasty": 0.132,
+  "patience": 47,
+  "speed": 0.302,
+  "hasty": 0.135,
   "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
+   120.0
+  ],
+  [
+   250.0,
+   52.0
+  ],
+  [
+   100.0,
    100.0
   ],
   [
-   190.0,
+   60.0,
    50.0
-  ],
-  [
-   110.0,
-   52.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:27+00:00",
- "seconds": 6.1,
+ "recorded_at": "2026-12-30T16:07:52+00:00",
+ "seconds": 8.3,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,29 +46,33 @@
    366.0
   ],
   [
-   191.4,
-   83.3
+   192.5,
+   104.6
   ],
   [
-   195.9,
-   51.2
+   263.8,
+   54.8
   ],
   [
-   121.1,
-   53.1
+   122.0,
+   102.2
+  ],
+  [
+   56.2,
+   47.7
   ]
  ],
  "decision": "found",
  "answer": [
-  121,
-  53
+  150,
+  52
  ],
  "steps": [
   {
    "observation": "Blurred periphery shows yellow texture at top and brown texture at bottom; center blank, no readable text yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 100,
+   "y": 120,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
@@ -72,37 +80,48 @@
    "out_tok": 76
   },
   {
-   "observation": "Yellow header band with dark text near top; text partly readable but target not confirmed yet.",
+   "observation": "Header text partly visible at top reads 'flight searches'; the element below the header is a plus button, not the target.",
    "decision": "fixate",
-   "x": 190,
-   "y": 50,
-   "belief_present": 40,
-   "fx": 191.4,
-   "fy": 83.3,
-   "in_tok": 1402,
-   "out_tok": 62
-  },
-  {
-   "observation": "Yellow header shows partial text 'flight searches' near gaze; 'Recent' likely left of it, unclear.",
-   "decision": "fixate",
-   "x": 110,
+   "x": 250,
    "y": 52,
    "belief_present": 60,
-   "fx": 195.9,
-   "fy": 51.2,
-   "in_tok": 1440,
-   "out_tok": 72
+   "fx": 192.5,
+   "fy": 104.6,
+   "in_tok": 1402,
+   "out_tok": 73
   },
   {
-   "observation": "Header text 'Recent flight searches' visible near gaze at top, appears to match target.",
+   "observation": "Header reads 'flight searches' with plus; target label 'Recent flight searches' not yet seen clearly; check left area.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 100,
+   "belief_present": 60,
+   "fx": 263.8,
+   "fy": 54.8,
+   "in_tok": 1446,
+   "out_tok": 74
+  },
+  {
+   "observation": "Header area reads 'flight searches' partly; left header area still unclear, check left side.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 122.0,
+   "fy": 102.2,
+   "in_tok": 1496,
+   "out_tok": 61
+  },
+  {
+   "observation": "Header text 'Recent flight searches' lies at the top, under the gaze circle.",
    "decision": "found",
-   "x": 121,
-   "y": 53,
-   "belief_present": 92,
-   "fx": 121.1,
-   "fy": 53.1,
-   "in_tok": 1488,
-   "out_tok": 60
+   "x": 150,
+   "y": 52,
+   "belief_present": 85,
+   "fx": 56.2,
+   "fy": 47.7,
+   "in_tok": 1533,
+   "out_tok": 277
   }
  ]
 }

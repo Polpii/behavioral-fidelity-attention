@@ -13,19 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
-   590.0,
+   600.0,
    515.0
+  ],
+  [
+   598.0,
+   518.0
   ]
  ],
- "recorded_at": "2026-12-10T15:17:53+00:00",
- "seconds": 5.4,
+ "recorded_at": "2026-12-30T16:00:11+00:00",
+ "seconds": 7.2,
  "W": 1200,
  "H": 900,
  "fixations": [
@@ -34,37 +38,52 @@
    450.0
   ],
   [
-   588.9,
-   520.7
+   599.0,
+   520.6
+  ],
+  [
+   597.9,
+   518.6
   ]
  ],
  "decision": "found",
  "answer": [
-  588,
+  597,
   516
  ],
  "steps": [
   {
-   "observation": "Central text block visible; a partial 'd Language' label appears below the translate heading.",
+   "observation": "Central area shows partial text 'Translate this page' and 'select language' below, blurred.",
    "decision": "fixate",
-   "x": 590,
+   "x": 600,
    "y": 515,
    "belief_present": 60,
    "fx": 600.0,
    "fy": 450.0,
    "in_tok": 2349,
-   "out_tok": 60
+   "out_tok": 62
   },
   {
-   "observation": "Select Language dropdown sits under translate heading, directly under gaze; looks like target.",
+   "observation": "Dropdown reads 'Select Language' just below translate heading, looks like target; verifying sharpness",
+   "decision": "fixate",
+   "x": 598,
+   "y": 518,
+   "belief_present": 80,
+   "fx": 599.0,
+   "fy": 520.6,
+   "in_tok": 2400,
+   "out_tok": 67
+  },
+  {
+   "observation": "Dropdown reads 'Select Language' under translate heading, matches target closely.",
    "decision": "found",
-   "x": 588,
+   "x": 597,
    "y": 516,
-   "belief_present": 90,
-   "fx": 588.9,
-   "fy": 520.7,
-   "in_tok": 2398,
-   "out_tok": 60
+   "belief_present": 92,
+   "fx": 597.9,
+   "fy": 518.6,
+   "in_tok": 2443,
+   "out_tok": 58
   }
  ]
 }

@@ -13,31 +13,43 @@
  "max_steps": 70,
  "persona": {
   "pid": "de1b9f",
-  "patience": 37,
-  "speed": 0.484,
-  "hasty": 0.492,
+  "patience": 38,
+  "speed": 0.495,
+  "hasty": 0.508,
   "hasty_above_median": true
  },
  "intended": [
   [
    150.0,
-   800.0
-  ],
-  [
-   229.0,
-   600.0
+   200.0
   ],
   [
    100.0,
-   800.0
+   380.0
   ],
   [
-   80.0,
-   868.0
+   400.0,
+   780.0
+  ],
+  [
+   150.0,
+   790.0
+  ],
+  [
+   120.0,
+   760.0
+  ],
+  [
+   130.0,
+   840.0
+  ],
+  [
+   100.0,
+   872.0
   ]
  ],
- "recorded_at": "2026-12-10T15:31:46+00:00",
- "seconds": 14.4,
+ "recorded_at": "2026-12-30T16:09:48+00:00",
+ "seconds": 17.5,
  "W": 810,
  "H": 900,
  "fixations": [
@@ -46,82 +58,127 @@
    450.0
   ],
   [
-   229.3,
-   769.8
+   215.4,
+   175.1
   ],
   [
-   228.5,
-   623.7
+   99.3,
+   412.8
   ],
   [
-   94.0,
-   800.0
+   387.0,
+   780.1
   ],
   [
-   84.5,
-   870.6
+   165.5,
+   799.0
+  ],
+  [
+   123.3,
+   757.7
+  ],
+  [
+   134.3,
+   843.4
+  ],
+  [
+   99.8,
+   873.2
   ]
  ],
  "decision": "found",
  "answer": [
-  60,
+  66,
   871
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows people photo in center; blue background areas at bottom left, need to check",
+   "observation": "Blurred peripheral view shows people photo, pink and blue blobs; no readable text yet.",
    "decision": "fixate",
    "x": 150,
-   "y": 800,
-   "belief_present": 30,
+   "y": 200,
+   "belief_present": 50,
    "fx": 405.0,
    "fy": 450.0,
    "in_tok": 1898,
-   "out_tok": 68
+   "out_tok": 70
   },
   {
-   "observation": "Gaze on blue box with small text reading Breakthrough; not yet the target label.",
-   "decision": "fixate",
-   "x": 229,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 229.3,
-   "fy": 769.8,
-   "in_tok": 1950,
-   "out_tok": 61
-  },
-  {
-   "observation": "Gaze on Apply Today text over photo; no How Do I label here yet.",
+   "observation": "Blurred view shows certificate photo at top; blue background not clearly visible yet; pink blob left-middle.",
    "decision": "fixate",
    "x": 100,
-   "y": 800,
-   "belief_present": 60,
-   "fx": 228.5,
-   "fy": 623.7,
-   "in_tok": 1987,
-   "out_tok": 59
-  },
-  {
-   "observation": "Gaze on Research menu; text near bottom left is blurred, 'How Do I?' possibly below Explore Our Labs.",
-   "decision": "fixate",
-   "x": 80,
-   "y": 868,
+   "y": 380,
    "belief_present": 40,
-   "fx": 94.0,
-   "fy": 800.0,
-   "in_tok": 2022,
-   "out_tok": 76
+   "fx": 215.4,
+   "fy": 175.1,
+   "in_tok": 1952,
+   "out_tok": 75
   },
   {
-   "observation": "Gaze at (84,870) shows 'How Do I?' text in sharp red circle, matching target label on blue.",
+   "observation": "Education list in pink panel visible but not the target; blue background needed",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 55,
+   "fx": 99.3,
+   "fy": 412.8,
+   "in_tok": 1998,
+   "out_tok": 54
+  },
+  {
+   "observation": "Gaze on cupcake box photo at bottom; blue area lower-left is large blurred blob, no readable text here.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 387.0,
+   "fy": 780.1,
+   "in_tok": 2028,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows bottom-left blue panel with partial links; text near 'Our Institutes' not 'How Do I?' yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 760,
+   "belief_present": 45,
+   "fx": 165.5,
+   "fy": 799.0,
+   "in_tok": 2076,
+   "out_tok": 83
+  },
+  {
+   "observation": "Bottom-left blue panel shows Research links; 'How Do I?' not yet seen, check lower blue area.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 840,
+   "belief_present": 60,
+   "fx": 123.3,
+   "fy": 757.7,
+   "in_tok": 2130,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows Research panel links; 'How Do I?' text appears just above 'Current Studies' area, not yet read clearly.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 872,
+   "belief_present": 70,
+   "fx": 134.3,
+   "fy": 843.4,
+   "in_tok": 2177,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current gaze shows Research panel; 'How Do I?' appears near (70,871), just above 'View Current Studies'.",
    "decision": "found",
-   "x": 60,
+   "x": 66,
    "y": 871,
-   "belief_present": 92,
-   "fx": 84.5,
-   "fy": 870.6,
-   "in_tok": 2074,
-   "out_tok": 69
+   "belief_present": 85,
+   "fx": 99.8,
+   "fy": 873.2,
+   "in_tok": 2231,
+   "out_tok": 77
   }
  ]
 }

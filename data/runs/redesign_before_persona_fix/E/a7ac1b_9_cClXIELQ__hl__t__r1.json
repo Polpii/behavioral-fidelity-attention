@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   271.0,
+   213.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   180.0,
+   625.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:29:19+00:00",
+ "seconds": 9.1,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   269.3,
+   220.6
+  ],
+  [
+   336.9,
+   466.5
+  ],
+  [
+   214.4,
+   421.7
+  ],
+  [
+   198.0,
+   559.6
+  ],
+  [
+   177.3,
+   620.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  177,
+  625
+ ],
+ "steps": [
+  {
+   "observation": "Blurred UI with text 'Windows startu' and 'Node' near center; no Language visible yet",
+   "decision": "fixate",
+   "x": 271,
+   "y": 213,
+   "belief_present": 45,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1399,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred menu items visible; 'dock in floating' and 'Windows startu' nearby, no Language yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 269.3,
+   "fy": 220.6,
+   "in_tok": 1454,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred peripheral menu; lower area shows only jumbled shapes, no readable Language yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 336.9,
+   "fy": 466.5,
+   "in_tok": 1500,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows 'ngle line' and 'ge by' in menu; no Language visible yet, lower items unread",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 214.4,
+   "fy": 421.7,
+   "in_tok": 1542,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current sharp view shows 'ways on Top'; blurred item below near bottom looks like 'uage', possibly Language.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 625,
+   "belief_present": 60,
+   "fx": 198.0,
+   "fy": 559.6,
+   "in_tok": 1588,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sharp view at bottom shows 'anguage' item inside red circle, matching target Language.",
+   "decision": "found",
+   "x": 177,
+   "y": 625,
+   "belief_present": 95,
+   "fx": 177.3,
+   "fy": 620.1,
+   "in_tok": 1638,
+   "out_tok": 62
+  }
+ ]
+}

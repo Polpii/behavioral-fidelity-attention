@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "4a02b6",
-  "patience": 21,
-  "speed": -0.197,
-  "hasty": 0.07,
+  "patience": 20,
+  "speed": -0.202,
+  "hasty": 0.073,
   "hasty_above_median": false
  },
  "intended": [
@@ -24,36 +24,48 @@
    200.0
   ],
   [
-   300.0,
-   375.0
+   340.0,
+   378.0
   ],
   [
-   300.0,
-   425.0
+   400.0,
+   600.0
   ],
   [
-   330.0,
-   240.0
+   340.0,
+   420.0
   ],
   [
    430.0,
-   470.0
-  ],
-  [
-   470.0,
    380.0
   ],
   [
-   430.0,
-   180.0
+   250.0,
+   440.0
   ],
   [
-   452.0,
-   226.0
+   200.0,
+   300.0
+  ],
+  [
+   120.0,
+   540.0
+  ],
+  [
+   90.0,
+   600.0
+  ],
+  [
+   470.0,
+   520.0
+  ],
+  [
+   470.0,
+   240.0
   ]
  ],
- "recorded_at": "2026-12-10T15:09:45+00:00",
- "seconds": 18.8,
+ "recorded_at": "2026-12-30T15:54:45+00:00",
+ "seconds": 18.6,
  "W": 530,
  "H": 667,
  "fixations": [
@@ -66,42 +78,54 @@
    185.0
   ],
   [
-   314.7,
-   382.1
+   355.0,
+   385.2
   ],
   [
-   300.8,
-   427.1
+   403.9,
+   609.9
   ],
   [
-   335.0,
-   221.6
+   345.3,
+   400.5
   ],
   [
-   422.3,
-   445.0
+   427.5,
+   371.8
   ],
   [
-   470.9,
-   378.8
+   252.0,
+   437.2
   ],
   [
-   421.6,
-   194.0
+   193.9,
+   310.1
   ],
   [
-   464.4,
-   222.2
+   187.8,
+   519.4
+  ],
+  [
+   91.7,
+   593.7
+  ],
+  [
+   407.6,
+   586.7
+  ],
+  [
+   456.3,
+   210.7
   ]
  ],
  "decision": "found",
  "answer": [
-  440,
+  445,
   224
  ],
  "steps": [
   {
-   "observation": "Central region blurred; dropdown-like element near bottom-left of circle, looks like font selector; target is small zoom box",
+   "observation": "Blurred UI with a dropdown-like element near center; target is a small 80% zoom box, not visible yet.",
    "decision": "fixate",
    "x": 300,
    "y": 200,
@@ -109,95 +133,128 @@
    "fx": 265.0,
    "fy": 333.5,
    "in_tok": 1386,
-   "out_tok": 72
-  },
-  {
-   "observation": "Checkboxes list visible; a dropdown-like element at lower center, not yet confirmed as zoom box.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 375,
-   "belief_present": 40,
-   "fx": 314.0,
-   "fy": 185.0,
-   "in_tok": 1447,
    "out_tok": 70
   },
   {
-   "observation": "Font dropdown visible near gaze; a second dropdown below it at lower center, unconfirmed as zoom box.",
+   "observation": "Gaze on checkboxes; target 80% dropdown not seen; a dropdown-like box near Microsoft Sans Serif at right of it",
    "decision": "fixate",
-   "x": 300,
-   "y": 425,
-   "belief_present": 60,
-   "fx": 314.7,
-   "fy": 382.1,
-   "in_tok": 1493,
-   "out_tok": 72
+   "x": 340,
+   "y": 378,
+   "belief_present": 50,
+   "fx": 314.0,
+   "fy": 185.0,
+   "in_tok": 1445,
+   "out_tok": 81
   },
   {
-   "observation": "Second dropdown below font selector, partly visible; zoom box not confirmed yet",
+   "observation": "Gaze near Size label; dropdown below Microsoft Sans Serif is blank, 80% not seen yet",
    "decision": "fixate",
-   "x": 330,
-   "y": 240,
+   "x": 400,
+   "y": 600,
    "belief_present": 45,
-   "fx": 300.8,
-   "fy": 427.1,
-   "in_tok": 1541,
-   "out_tok": 61
+   "fx": 355.0,
+   "fy": 385.2,
+   "in_tok": 1502,
+   "out_tok": 76
   },
   {
-   "observation": "Checkbox list seen; zoom-like dropdowns unchecked on right and lower areas.",
+   "observation": "Current gaze shows Rate this app area; no 80% box visible nearby.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 420,
+   "belief_present": 55,
+   "fx": 403.9,
+   "fy": 609.9,
+   "in_tok": 1549,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze near Size label; a dropdown below Microsoft Sans Serif is blank; no 80% seen yet",
    "decision": "fixate",
    "x": 430,
-   "y": 470,
-   "belief_present": 55,
-   "fx": 335.0,
-   "fy": 221.6,
-   "in_tok": 1578,
-   "out_tok": 336
+   "y": 380,
+   "belief_present": 60,
+   "fx": 345.3,
+   "fy": 400.5,
+   "in_tok": 1584,
+   "out_tok": 73
   },
   {
-   "observation": "Gaze on right side; the 11 point size box is blurred; target zoom dropdown not yet confirmed",
+   "observation": "Current gaze shows 11 point dropdown; 80% box not seen yet; unexplored areas remain left and bottom.",
    "decision": "fixate",
-   "x": 470,
-   "y": 380,
-   "belief_present": 45,
-   "fx": 422.3,
-   "fy": 445.0,
-   "in_tok": 1619,
+   "x": 250,
+   "y": 440,
+   "belief_present": 55,
+   "fx": 427.5,
+   "fy": 371.8,
+   "in_tok": 1633,
    "out_tok": 74
   },
   {
-   "observation": "Sharp view shows 11 point size box, not the 80% zoom dropdown; checking the unexplored right-side boxes.",
+   "observation": "Current gaze shows 10 seconds dropdown; no 80% box visible; left and bottom unexplored.",
    "decision": "fixate",
-   "x": 430,
-   "y": 180,
+   "x": 200,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 252.0,
+   "fy": 437.2,
+   "in_tok": 1683,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on System button area; no 80% dropdown visible; bottom-left unexplored",
+   "decision": "fixate",
+   "x": 120,
+   "y": 540,
+   "belief_present": 55,
+   "fx": 193.9,
+   "fy": 310.1,
+   "in_tok": 1729,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on tray icon text; no 80% dropdown seen; bottom-left still unexplored.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 600,
    "belief_present": 45,
-   "fx": 470.9,
-   "fy": 378.8,
-   "in_tok": 1664,
-   "out_tok": 340
+   "fx": 187.8,
+   "fy": 519.4,
+   "in_tok": 1768,
+   "out_tok": 68
   },
   {
-   "observation": "Current gaze on size box; the 80% dropdown at top-right of circle seen earlier, unconfirmed",
+   "observation": "Bottom-left explored; no 80% dropdown seen; right-bottom region near Rate this app unexplored.",
    "decision": "fixate",
-   "x": 452,
-   "y": 226,
-   "belief_present": 60,
-   "fx": 421.6,
-   "fy": 194.0,
-   "in_tok": 1715,
-   "out_tok": 75
+   "x": 470,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 91.7,
+   "fy": 593.7,
+   "in_tok": 1812,
+   "out_tok": 71
   },
   {
-   "observation": "80% dropdown with chevron sits inside the red circle, matching the target.",
+   "observation": "Explored most regions; no 80% dropdown seen; top-right area unexplored near Full checkbox.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 407.6,
+   "fy": 586.7,
+   "in_tok": 1859,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze is on the 80% dropdown in the red circle; target matches its appearance.",
    "decision": "found",
-   "x": 440,
+   "x": 445,
    "y": 224,
-   "belief_present": 92,
-   "fx": 464.4,
-   "fy": 222.2,
-   "in_tok": 1761,
-   "out_tok": 294
+   "belief_present": 95,
+   "fx": 456.3,
+   "fy": 210.7,
+   "in_tok": 1903,
+   "out_tok": 65
   }
  ]
 }

@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "2511d9_8rTBgzRIVi__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "015f21",
+  "patience": 30,
+  "speed": -0.008,
+  "hasty": 0.108,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   730.0,
+   385.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1150.0,
+   420.0
+  ],
+  [
+   1190.0,
+   325.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:23:32+00:00",
+ "seconds": 16.0,
+ "W": 1355,
+ "H": 900,
+ "fixations": [
+  [
+   677.5,
+   450.0
+  ],
+  [
+   393.5,
+   325.7
+  ],
+  [
+   728.1,
+   401.6
+  ],
+  [
+   1008.1,
+   329.4
+  ],
+  [
+   1148.3,
+   402.8
+  ],
+  [
+   1191.5,
+   334.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1191,
+  334
+ ],
+ "steps": [
+  {
+   "observation": "Blurred scene with a red sign-like structure at centre; no readable text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 677.5,
+   "fy": 450.0,
+   "in_tok": 2545,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp view shows a building wall and small green awning; no readable target text here.",
+   "decision": "fixate",
+   "x": 730,
+   "y": 385,
+   "belief_present": 50,
+   "fx": 393.5,
+   "fy": 325.7,
+   "in_tok": 2594,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on BUENA VISTA sign; target text not yet seen, sign reads Buena Vista not Disney California Adventure.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 728.1,
+   "fy": 401.6,
+   "in_tok": 2628,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on right-side building and pole; no readable Disney text seen here yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1008.1,
+   "fy": 329.4,
+   "in_tok": 2683,
+   "out_tok": 61
+  },
+  {
+   "observation": "Sharp view shows BUENA VISTA sign; top-right partial 'Disney CALIFORNIA' sign text visible above it",
+   "decision": "fixate",
+   "x": 1190,
+   "y": 325,
+   "belief_present": 70,
+   "fx": 1148.3,
+   "fy": 402.8,
+   "in_tok": 2720,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on the Disney California Adventure sign; text is readable within the red circle.",
+   "decision": "found",
+   "x": 1191,
+   "y": 334,
+   "belief_present": 97,
+   "fx": 1191.5,
+   "fy": 334.6,
+   "in_tok": 2775,
+   "out_tok": 60
+  }
+ ]
+}

@@ -79,40 +79,43 @@ On the 96 test screens (3 searches per screen for each AI step):
 
 | | People | 1. Perfect vision | 2. Human eye | 3. + Memory | 4. + Side vision | 5. Final AI |
 |---|---|---|---|---|---|---|
-| Looks to find the button (median) | 6.5 | 1 | 3 | 3 | 6 | **6.5** |
-| Looks before giving up when it is not there | 25 | 1 | 68 | 24 | 21 | **25** |
-| How much longer when the button is missing | 3.6x | 1x | 22.7x | 8x | 4.1x | 4.2x |
-| Picture clue vs word clue (looks) | 6 vs 9 | 1 vs 1 | 3 vs 3 | 3 vs 3 | 5 vs 6.5 | 5 vs 7 |
-| Variety from one search to the next | 0.39 | 0 | 0.25 | 0.29 | 0.37 | 0.36 |
-| Finds the button | 79% | 96% | 90% | 96% | 87% | 85% |
-| Clicks something when the button is missing | 45% | 0% | 0% | 0% | 1% | 3% |
+| Looks to find the button (median) | 6.5 | 1 | 3 | 3 | 6 | **6** |
+| Looks before giving up when it is not there | 25 | 1 | 68 | 24 | 21 | **27** |
+| How much longer when the button is missing | 3.6x | 1x | 22.7x | 8x | 4.1x | 4.5x |
+| Picture clue vs word clue (looks) | 6 vs 9 | 1 vs 1 | 3 vs 3 | 3 vs 3 | 5 vs 6.5 | 5.5 vs 7 |
+| Variety from one search to the next | 0.39 | 0 | 0.25 | 0.29 | 0.37 | 0.35 |
+| Finds the button | 79% | 96% | 90% | 96% | 87% | 88% |
+| Clicks something when the button is missing | 45% | 0% | 0% | 0% | 1% | 1% |
 
 How to read this honestly:
 - **Set on purpose:** the number of looks (I tuned the blur and shuffling on other screens to get close to people)
   and the patience (the final AI is told one real person's patience). Matching people here is expected.
-- **Appeared on its own:** searching about 4 times longer when the button is missing, being faster with a picture
+- **Appeared on its own:** searching about 4.5 times longer when the button is missing, being faster with a picture
   clue than a word clue, the variety between searches, and the success rate. Nothing was tuned for these.
 - **Still wrong:** when the button is missing, almost half of people click something that looks like it.
   The AI almost never does. That is the next thing to fix.
 - The personalities come from the same 84 people, measured on other screens. So this shows that a person's habits
   carry over to new screens, not to new people.
-- **Correction (December 2026):** the habits were meant to use only searches on non-test screens, but a bug in
-  [pipeline/personas.py](pipeline/personas.py) removed only the `.png` extension before comparing image names. So 354
-  searches on test screens whose images are `.jpg` or `.jpeg` (out of 9,538) were counted too. Fixing it changes the
-  patience of 35 of the 84 participants (by one look for 16 of them, by up to 27 for one person); speed and care barely
-  move. `data/processed/personas.json` is now fixed. The results above were computed before the fix, and the final AI
-  has not been rerun yet. The bug was found by a reader.
+- **Correction (December 2026), found by Yajie Yin:** the habits were meant to use only searches on non-test screens,
+  but a bug in [pipeline/personas.py](pipeline/personas.py) removed only the `.png` extension before comparing image
+  names. So 354 searches on test screens whose images are `.jpg` or `.jpeg` (out of 9,538) were counted too, and the
+  patience of 35 of the 84 participants was off. The bug is fixed, and every final-AI search whose instructions changed
+  was run again (138 of 288, and 210 of 432 in the redesign test); the numbers on this page are the new ones. Main
+  results before the fix: 6.5 looks to find the button, 25 before giving up, 85% found, 3% wrong clicks. The match with
+  people holds, but the redesign effect below does not. The replaced searches are in
+  `data/runs/*_before_persona_fix`, the old summaries in `data/before_persona_fix`.
 
 ### Two extra experiments (in the web app)
 
 - **Redesign test.** I made two versions of each test screen: one with the button highlighted in orange, one with
-  the same highlight on a wrong spot. The final AI needed 12% fewer looks with the highlight (p = 0.025) and 6% more
-  with the wrong highlight (not significant). The perfect-vision AI saw no difference at all. No person saw these
+  the same highlight on a wrong spot. The final AI needed 8% fewer looks with the highlight (p = 0.19) and 5% more
+  with the wrong highlight (p = 0.54), so there is no clear effect. Before the persona fix, the highlight effect was 12%
+  (p = 0.025): it did not hold. The perfect-vision AI saw no difference at all. No person saw these
   edited screens, so these are predictions. I changed the setup once after a first try (to keep the same personality
   on both versions), so treat these p-values as a first result, not a proof.
 - **Comparison with saliency maps.** Attention tools used in advertising predict *where* people look (heatmaps).
   I tested DeepGaze IIE, the best public model of this kind. It predicts where eyes land better than simple guesses,
-  but it predicts how hard a search is much worse than the AI agents (0.29 vs 0.38 to 0.47; people agree with each
+  but it predicts how hard a search is less well than the AI agents (0.29 vs 0.34 to 0.47; people agree with each
   other at 0.46).
 
 ## What is in this repo

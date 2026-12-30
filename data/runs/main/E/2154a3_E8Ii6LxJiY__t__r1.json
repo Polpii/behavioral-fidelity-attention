@@ -13,19 +13,39 @@
  "max_steps": 70,
  "persona": {
   "pid": "192583",
-  "patience": 45,
-  "speed": 0.303,
-  "hasty": 0.132,
+  "patience": 47,
+  "speed": 0.302,
+  "hasty": 0.135,
   "hasty_above_median": true
  },
  "intended": [
   [
-   600.0,
-   120.0
+   900.0,
+   450.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   700.0,
+   400.0
+  ],
+  [
+   530.0,
+   350.0
+  ],
+  [
+   480.0,
+   200.0
+  ],
+  [
+   575.0,
+   170.0
   ]
  ],
- "recorded_at": "2026-12-10T15:15:54+00:00",
- "seconds": 6.4,
+ "recorded_at": "2026-12-30T15:58:27+00:00",
+ "seconds": 16.1,
  "W": 1200,
  "H": 900,
  "fixations": [
@@ -34,8 +54,28 @@
    450.0
   ],
   [
-   560.7,
-   178.5
+   864.3,
+   503.2
+  ],
+  [
+   698.9,
+   294.3
+  ],
+  [
+   713.7,
+   414.5
+  ],
+  [
+   521.6,
+   330.1
+  ],
+  [
+   473.7,
+   211.9
+  ],
+  [
+   561.9,
+   161.5
   ]
  ],
  "decision": "found",
@@ -45,26 +85,81 @@
  ],
  "steps": [
   {
-   "observation": "Center shows fragments of body text; no navigation label visible yet. Need to check periphery.",
+   "observation": "Central text fragments visible but unreadable; no Reviews label yet. Peripheral layout unclear.",
    "decision": "fixate",
-   "x": 600,
-   "y": 120,
+   "x": 900,
+   "y": 450,
    "belief_present": 50,
    "fx": 600.0,
    "fy": 450.0,
    "in_tok": 2354,
-   "out_tok": 63
+   "out_tok": 73
   },
   {
-   "observation": "Navigation bar shows a sharp 'Reviews' label under the gaze point, matching the target.",
+   "observation": "Right side shows a Google-like button and blurred text; no Reviews label readable yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 864.3,
+   "fy": 503.2,
+   "in_tok": 2411,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows blue bar and blank white area; no Reviews label readable yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 698.9,
+   "fy": 294.3,
+   "in_tok": 2449,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central text lines visible but unreadable; no Reviews label found yet; check left text column.",
+   "decision": "fixate",
+   "x": 530,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 713.7,
+   "fy": 414.5,
+   "in_tok": 2487,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central text is sharp but no Reviews label; left column unchecked, upper area unexplored.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 521.6,
+   "fy": 330.1,
+   "in_tok": 2525,
+   "out_tok": 69
+  },
+  {
+   "observation": "Nav bar shows 'Archives' and a partly occluded 'Rev...' label to its right.",
+   "decision": "fixate",
+   "x": 575,
+   "y": 170,
+   "belief_present": 70,
+   "fx": 473.7,
+   "fy": 211.9,
+   "in_tok": 2565,
+   "out_tok": 194
+  },
+  {
+   "observation": "Gaze on nav bar; 'Reviews' label is sharp and centered under the red circle.",
    "decision": "found",
    "x": 572,
    "y": 170,
-   "belief_present": 95,
-   "fx": 560.7,
-   "fy": 178.5,
-   "in_tok": 2406,
-   "out_tok": 64
+   "belief_present": 97,
+   "fx": 561.9,
+   "fy": 161.5,
+   "in_tok": 2607,
+   "out_tok": 63
   }
  ]
 }

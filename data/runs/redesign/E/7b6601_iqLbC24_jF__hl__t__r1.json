@@ -13,39 +13,31 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
-   719.0,
-   450.0
-  ],
-  [
    1000.0,
-   300.0
+   330.0
   ],
   [
    1000.0,
    200.0
   ],
   [
-   900.0,
-   167.0
+   860.0,
+   170.0
   ],
   [
-   1040.0,
-   400.0
-  ],
-  [
-   735.0,
-   167.0
+   730.0,
+   168.0
   ]
  ],
- "recorded_at": "2026-12-10T16:25:32+00:00",
- "seconds": 19.9,
+ "recorded_at": "2026-12-30T16:01:39+00:00",
+ "seconds": 13.2,
  "W": 1439,
  "H": 900,
  "fixations": [
@@ -54,112 +46,82 @@
    450.0
   ],
   [
-   718.9,
-   450.1
+   960.8,
+   367.4
   ],
   [
-   992.4,
-   327.9
+   995.9,
+   215.1
   ],
   [
-   999.6,
-   204.4
+   859.5,
+   174.9
   ],
   [
-   888.9,
-   177.0
-  ],
-  [
-   990.5,
-   414.9
-  ],
-  [
-   686.2,
-   160.2
+   716.5,
+   180.2
   ]
  ],
  "decision": "found",
  "answer": [
   745,
-  168
+  167
  ],
  "steps": [
   {
-   "observation": "Sharp circle shows a grey button with dark blotchy text, unreadable; might be the target.",
+   "observation": "Sharp circle shows a small grey button with blurry dark text, unreadable at this size.",
    "decision": "fixate",
-   "x": 719,
-   "y": 450,
+   "x": 1000,
+   "y": 330,
    "belief_present": 40,
    "fx": 719.5,
    "fy": 450.0,
    "in_tok": 2647,
-   "out_tok": 65
+   "out_tok": 64
   },
   {
-   "observation": "Grey button with blotchy dark text under gaze, still unreadable; not clearly the target.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 300,
-   "belief_present": 30,
-   "fx": 718.9,
-   "fy": 450.1,
-   "in_tok": 2701,
-   "out_tok": 65
-  },
-  {
-   "observation": "Gaze on empty grey area; button with blotchy text previously seen at left-center, unreadable.",
+   "observation": "Gaze on empty grey area right of the button; nothing target-like here.",
    "decision": "fixate",
    "x": 1000,
    "y": 200,
-   "belief_present": 40,
-   "fx": 992.4,
-   "fy": 327.9,
-   "in_tok": 2741,
-   "out_tok": 67
-  },
-  {
-   "observation": "Navigation bar at top shows NEWS and CONTACT buttons, but nothing readable as 'the collection' yet.",
-   "decision": "fixate",
-   "x": 900,
-   "y": 167,
    "belief_present": 50,
-   "fx": 999.6,
-   "fy": 204.4,
-   "in_tok": 2783,
-   "out_tok": 74
+   "fx": 960.8,
+   "fy": 367.4,
+   "in_tok": 2699,
+   "out_tok": 58
   },
   {
-   "observation": "Gaze on THE STORY nav button; nearby nav items readable, none say 'the collection'.",
+   "observation": "Sharp view shows nav items NEWS and CONTACT near top; no 'the collection' text visible yet.",
    "decision": "fixate",
-   "x": 1040,
-   "y": 400,
+   "x": 860,
+   "y": 170,
    "belief_present": 40,
-   "fx": 888.9,
-   "fy": 177.0,
-   "in_tok": 2833,
-   "out_tok": 67
+   "fx": 995.9,
+   "fy": 215.1,
+   "in_tok": 2732,
+   "out_tok": 75
   },
   {
-   "observation": "Orange-highlighted nav button at upper left ends in 'ON', possibly 'COLLECTION'; needs checking.",
+   "observation": "Nav bar shows THE STORY, NEWS; partially hidden orange-highlighted item left of gaze, possibly 'the collection'.",
    "decision": "fixate",
-   "x": 735,
-   "y": 167,
+   "x": 730,
+   "y": 168,
    "belief_present": 60,
-   "fx": 990.5,
-   "fy": 414.9,
-   "in_tok": 2875,
-   "out_tok": 276
+   "fx": 859.5,
+   "fy": 174.9,
+   "in_tok": 2778,
+   "out_tok": 81
   },
   {
-   "observation": "Sharp view shows nav button reading THE COLLECTION under the orange highlight, clearly matching target.",
+   "observation": "Sharp view shows THE COLLECTION label in orange-highlighted nav button, matching target.",
    "decision": "found",
    "x": 745,
-   "y": 168,
+   "y": 167,
    "belief_present": 92,
-   "fx": 686.2,
-   "fy": 160.2,
-   "in_tok": 2926,
-   "out_tok": 67
+   "fx": 716.5,
+   "fy": 180.2,
+   "in_tok": 2835,
+   "out_tok": 64
   }
  ]
 }

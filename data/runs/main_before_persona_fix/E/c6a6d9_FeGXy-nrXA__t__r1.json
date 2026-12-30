@@ -1,0 +1,260 @@
+{
+ "agent": "E",
+ "task_id": "c6a6d9_FeGXy-nrXA",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "0ebc10",
+  "patience": 14,
+  "speed": -0.14,
+  "hasty": 0.311,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   150.0
+  ],
+  [
+   560.0,
+   110.0
+  ],
+  [
+   660.0,
+   40.0
+  ],
+  [
+   590.0,
+   18.0
+  ],
+  [
+   520.0,
+   40.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   150.0,
+   790.0
+  ],
+  [
+   150.0,
+   800.0
+  ],
+  [
+   100.0,
+   820.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:17:07+00:00",
+ "seconds": 25.8,
+ "W": 810,
+ "H": 900,
+ "fixations": [
+  [
+   405.0,
+   450.0
+  ],
+  [
+   210.9,
+   172.3
+  ],
+  [
+   615.4,
+   97.0
+  ],
+  [
+   665.6,
+   36.3
+  ],
+  [
+   595.4,
+   19.3
+  ],
+  [
+   511.5,
+   35.4
+  ],
+  [
+   240.2,
+   617.1
+  ],
+  [
+   660.0,
+   543.9
+  ],
+  [
+   686.1,
+   776.0
+  ],
+  [
+   206.6,
+   677.4
+  ],
+  [
+   158.8,
+   759.9
+  ],
+  [
+   105.2,
+   826.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  66,
+  871
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows people photo in center; no readable text yet. Need to check other areas.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 405.0,
+   "fy": 450.0,
+   "in_tok": 1889,
+   "out_tok": 64
+  },
+  {
+   "observation": "Peripheral view shows a cheque photo at top with a Finalist label; no readable 'How Do I?' yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 110,
+   "belief_present": 45,
+   "fx": 210.9,
+   "fy": 172.3,
+   "in_tok": 1942,
+   "out_tok": 77
+  },
+  {
+   "observation": "Top nav shows 'PATIENT CARE' and 'FIND FACUL' partly visible; no 'How Do I?' seen yet.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 40,
+   "belief_present": 40,
+   "fx": 615.4,
+   "fy": 97.0,
+   "in_tok": 1990,
+   "out_tok": 86
+  },
+  {
+   "observation": "Top nav near gaze shows Make a Gift and Find Faculty; no How Do I? seen yet.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 18,
+   "belief_present": 45,
+   "fx": 665.6,
+   "fy": 36.3,
+   "in_tok": 2047,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top nav area visible with Information For, Make a Gift; no How Do I? seen yet",
+   "decision": "fixate",
+   "x": 520,
+   "y": 40,
+   "belief_present": 45,
+   "fx": 595.4,
+   "fy": 19.3,
+   "in_tok": 2092,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top nav checked; no How Do I? seen. Remaining areas unchecked: lower left and right regions.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 511.5,
+   "fy": 35.4,
+   "in_tok": 2131,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows Apply Today in lower middle; no How Do I? seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 240.2,
+   "fy": 617.1,
+   "in_tok": 2176,
+   "out_tok": 234
+  },
+  {
+   "observation": "Gaze on right photo; lower-right and lower-left regions still unchecked; no How Do I? seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 660.0,
+   "fy": 543.9,
+   "in_tok": 2213,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at lower-right text block; no How Do I? visible yet; lower-left unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 686.1,
+   "fy": 776.0,
+   "in_tok": 2258,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower-left area is blurred; the bottom-left dark blue region unchecked, nothing readable yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 206.6,
+   "fy": 677.4,
+   "in_tok": 2300,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze is lower-left dark blue area; text partly readable but no How Do I? visible yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 820,
+   "belief_present": 40,
+   "fx": 158.8,
+   "fy": 759.9,
+   "in_tok": 2345,
+   "out_tok": 67
+  },
+  {
+   "observation": "Research list in lower-left sharp; 'How Do I?' visible at about (66, 871) inside red circle.",
+   "decision": "found",
+   "x": 66,
+   "y": 871,
+   "belief_present": 90,
+   "fx": 105.2,
+   "fy": 826.0,
+   "in_tok": 2388,
+   "out_tok": 73
+  }
+ ]
+}

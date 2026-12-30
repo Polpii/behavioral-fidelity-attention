@@ -13,43 +13,39 @@
  "max_steps": 70,
  "persona": {
   "pid": "55d636",
-  "patience": 18,
-  "speed": 0.49,
-  "hasty": 0.113,
+  "patience": 15,
+  "speed": 0.495,
+  "hasty": 0.117,
   "hasty_above_median": false
  },
  "intended": [
   [
    100.0,
-   200.0
-  ],
-  [
-   300.0,
-   240.0
-  ],
-  [
-   280.0,
    455.0
-  ],
-  [
-   270.0,
-   456.0
-  ],
-  [
-   250.0,
-   455.0
-  ],
-  [
-   225.0,
-   456.0
   ],
   [
    200.0,
+   455.0
+  ],
+  [
+   190.0,
+   538.0
+  ],
+  [
+   190.0,
+   455.0
+  ],
+  [
+   190.0,
+   458.0
+  ],
+  [
+   190.0,
    457.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:39+00:00",
- "seconds": 12.0,
+ "recorded_at": "2026-12-30T16:20:41+00:00",
+ "seconds": 10.7,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -58,127 +54,112 @@
    366.0
   ],
   [
-   102.2,
-   200.0
+   101.5,
+   455.0
   ],
   [
-   280.8,
-   261.7
+   190.6,
+   465.6
   ],
   [
-   300.9,
-   492.1
+   197.8,
+   551.9
   ],
   [
-   268.5,
-   460.4
+   187.0,
+   464.0
   ],
   [
-   251.4,
-   453.5
+   190.5,
+   457.5
   ],
   [
-   221.8,
-   449.5
-  ],
-  [
-   201.6,
-   453.6
+   189.9,
+   456.8
   ]
  ],
  "decision": "found",
  "answer": [
-  170,
-  456
+  190,
+  457
  ],
  "steps": [
   {
-   "observation": "Gaze on Download Vice City Zombie Mod ad; no target text readable here yet.",
+   "observation": "Gaze on Download Vice City Zombie Mod ad; faint text near center, target not readable yet.",
    "decision": "fixate",
    "x": 100,
-   "y": 200,
+   "y": 455,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1339,
-   "out_tok": 64
+   "out_tok": 68
   },
   {
-   "observation": "Gaze on Freecraft icon and partial Download/Zombie text; target not readable here yet",
+   "observation": "Gaze on white ad row with Cheats GTA text; reads 'Cheats GTA VC - ...' but needs closer check.",
    "decision": "fixate",
-   "x": 300,
-   "y": 240,
-   "belief_present": 45,
-   "fx": 102.2,
-   "fy": 200.0,
-   "in_tok": 1392,
+   "x": 200,
+   "y": 455,
+   "belief_present": 70,
+   "fx": 101.5,
+   "fy": 455.0,
+   "in_tok": 1396,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows 'Cheats GTA: VC - Play' row; text partly readable, needs closer check of second row.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 538,
+   "belief_present": 60,
+   "fx": 190.6,
+   "fy": 465.6,
+   "in_tok": 1449,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on 'Cheats GTA: VC - Characters' row; text not exactly matching player yet. Player row seen at top white row.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 455,
+   "belief_present": 55,
+   "fx": 197.8,
+   "fy": 551.9,
+   "in_tok": 1499,
+   "out_tok": 85
+  },
+  {
+   "observation": "Top white row reads 'Cheats GTA VC - Play', needs closer check of exact label.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 458,
+   "belief_present": 60,
+   "fx": 187.0,
+   "fy": 464.0,
+   "in_tok": 1555,
    "out_tok": 70
   },
   {
-   "observation": "Gaze on Zombie Apocalypse ad; text readable but not the target yet.",
+   "observation": "Top white row reads Cheats GTA VC - Play, likely the player target; verifying closely.",
    "decision": "fixate",
-   "x": 280,
-   "y": 455,
-   "belief_present": 60,
-   "fx": 280.8,
-   "fy": 261.7,
-   "in_tok": 1433,
-   "out_tok": 62
-  },
-  {
-   "observation": "Gaze on Player and Characters buttons; 'GTA VC - Player' text appears to be the upper button, partly readable.",
-   "decision": "fixate",
-   "x": 270,
-   "y": 456,
-   "belief_present": 70,
-   "fx": 300.9,
-   "fy": 492.1,
-   "in_tok": 1471,
-   "out_tok": 75
-  },
-  {
-   "observation": "Gaze on GTA VC Player button region; text 'Cheats GTA: VC - Player' appears on upper white button, needs closer check.",
-   "decision": "fixate",
-   "x": 250,
-   "y": 455,
-   "belief_present": 70,
-   "fx": 268.5,
-   "fy": 460.4,
-   "in_tok": 1522,
-   "out_tok": 80
-  },
-  {
-   "observation": "Upper white button reads GTA VC - Player; need closer check for 'Cheats' label.",
-   "decision": "fixate",
-   "x": 225,
-   "y": 456,
-   "belief_present": 70,
-   "fx": 251.4,
-   "fy": 453.5,
-   "in_tok": 1578,
-   "out_tok": 64
-  },
-  {
-   "observation": "Upper white button text reads GTA VC - Player; the leading word still needs a closer look.",
-   "decision": "fixate",
-   "x": 200,
+   "x": 190,
    "y": 457,
    "belief_present": 70,
-   "fx": 221.8,
-   "fy": 449.5,
-   "in_tok": 1618,
-   "out_tok": 63
+   "fx": 190.5,
+   "fy": 457.5,
+   "in_tok": 1596,
+   "out_tok": 65
   },
   {
-   "observation": "Upper white button text reads Cheats GTA VC - Player; leading word seems visible now.",
+   "observation": "Top white row reads 'Cheats GTA VC - Play', likely the player target; verifying closely.",
    "decision": "found",
-   "x": 170,
-   "y": 456,
-   "belief_present": 92,
-   "fx": 201.6,
-   "fy": 453.6,
-   "in_tok": 1657,
-   "out_tok": 62
+   "x": 190,
+   "y": 457,
+   "belief_present": 85,
+   "fx": 189.9,
+   "fy": 456.8,
+   "in_tok": 1637,
+   "out_tok": 65
   }
  ]
 }

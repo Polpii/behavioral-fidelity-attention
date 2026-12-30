@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "5620ab_7LpZoYafha__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a03819",
+  "patience": 18,
+  "speed": -0.287,
+  "hasty": 0.343,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   200.0,
+   80.0
+  ],
+  [
+   110.0,
+   52.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:14+00:00",
+ "seconds": 5.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   259.0,
+   158.0
+  ],
+  [
+   201.6,
+   73.4
+  ],
+  [
+   113.7,
+   50.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  113,
+  50
+ ],
+ "steps": [
+  {
+   "observation": "Center shows a list with 'seen WiFi networks' text; no dark header bar visible yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1354,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on list near Places; no dark header bar with Popwifi text visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 80,
+   "belief_present": 30,
+   "fx": 259.0,
+   "fy": 158.0,
+   "in_tok": 1408,
+   "out_tok": 62
+  },
+  {
+   "observation": "Red circle over top header bar showing 'nnect' text; target 'Popwifi Connect' may be partly here.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 52,
+   "belief_present": 45,
+   "fx": 201.6,
+   "fy": 73.4,
+   "in_tok": 1446,
+   "out_tok": 71
+  },
+  {
+   "observation": "Header bar at top shows 'Popwifi Connect' text under current gaze, matching target.",
+   "decision": "found",
+   "x": 113,
+   "y": 50,
+   "belief_present": 92,
+   "fx": 113.7,
+   "fy": 50.5,
+   "in_tok": 1493,
+   "out_tok": 62
+  }
+ ]
+}

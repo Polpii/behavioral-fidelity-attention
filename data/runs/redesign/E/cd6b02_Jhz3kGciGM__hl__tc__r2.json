@@ -13,19 +13,35 @@
  "max_steps": 70,
  "persona": {
   "pid": "cc4b02",
-  "patience": 32,
-  "speed": -0.455,
-  "hasty": 0.348,
+  "patience": 29,
+  "speed": -0.465,
+  "hasty": 0.345,
   "hasty_above_median": true
  },
  "intended": [
   [
+   300.0,
+   560.0
+  ],
+  [
+   250.0,
+   598.0
+  ],
+  [
+   225.0,
+   597.0
+  ],
+  [
    200.0,
-   590.0
+   600.0
+  ],
+  [
+   180.0,
+   600.0
   ]
  ],
- "recorded_at": "2026-12-10T16:36:35+00:00",
- "seconds": 3.8,
+ "recorded_at": "2026-12-30T16:18:41+00:00",
+ "seconds": 13.4,
  "W": 1188,
  "H": 667,
  "fixations": [
@@ -34,37 +50,97 @@
    333.5
   ],
   [
-   200.9,
-   580.7
+   300.7,
+   552.6
+  ],
+  [
+   246.9,
+   596.0
+  ],
+  [
+   223.7,
+   596.1
+  ],
+  [
+   198.0,
+   600.2
+  ],
+  [
+   176.6,
+   600.0
   ]
  ],
  "decision": "found",
  "answer": [
-  200,
-  590
+  180,
+  600
  ],
  "steps": [
   {
-   "observation": "Blurred periphery; orange background visible at lower-left and right edges; need to check orange regions for text.",
+   "observation": "Blurred periphery shows colorful noise; the orange area lower-left and right side unclear; need to check.",
    "decision": "fixate",
-   "x": 200,
-   "y": 590,
-   "belief_present": 45,
+   "x": 300,
+   "y": 560,
+   "belief_present": 50,
    "fx": 594.0,
    "fy": 333.5,
    "in_tok": 1972,
-   "out_tok": 72
+   "out_tok": 68
   },
   {
-   "observation": "Text near gaze reads INSTARAM on orange plate, matching target spelling closely.",
-   "decision": "found",
+   "observation": "Orange sign with partially visible text near lower-left, likely the target lettering.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 598,
+   "belief_present": 60,
+   "fx": 300.7,
+   "fy": 552.6,
+   "in_tok": 2029,
+   "out_tok": 59
+  },
+  {
+   "observation": "Orange sign at lower-left reads partially 'TARAM', likely the target; checking closely.",
+   "decision": "fixate",
+   "x": 225,
+   "y": 597,
+   "belief_present": 70,
+   "fx": 246.9,
+   "fy": 596.0,
+   "in_tok": 2064,
+   "out_tok": 65
+  },
+  {
+   "observation": "Orange sign at lower-left reads 'STARAM', close to target 'INSTARAM' text, partially cut off.",
+   "decision": "fixate",
    "x": 200,
-   "y": 590,
-   "belief_present": 90,
-   "fx": 200.9,
-   "fy": 580.7,
-   "in_tok": 2028,
-   "out_tok": 61
+   "y": 600,
+   "belief_present": 85,
+   "fx": 223.7,
+   "fy": 596.1,
+   "in_tok": 2105,
+   "out_tok": 73
+  },
+  {
+   "observation": "Orange sign at lower-left reads 'STARAM' with partial letters; likely INSTARAM, slightly cut off",
+   "decision": "fixate",
+   "x": 180,
+   "y": 600,
+   "belief_present": 80,
+   "fx": 198.0,
+   "fy": 600.2,
+   "in_tok": 2154,
+   "out_tok": 79
+  },
+  {
+   "observation": "Orange sign lower-left reads partially 'STARAM' with cut-off letters, likely INSTARAM.",
+   "decision": "found",
+   "x": 180,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 176.6,
+   "fy": 600.0,
+   "in_tok": 2204,
+   "out_tok": 74
   }
  ]
 }

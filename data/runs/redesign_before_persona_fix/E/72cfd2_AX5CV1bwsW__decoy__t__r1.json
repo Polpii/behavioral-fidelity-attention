@@ -1,0 +1,317 @@
+{
+ "agent": "E",
+ "task_id": "72cfd2_AX5CV1bwsW__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   470.0,
+   335.0
+  ],
+  [
+   375.0,
+   430.0
+  ],
+  [
+   376.0,
+   540.0
+  ],
+  [
+   375.0,
+   205.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   760.0,
+   300.0
+  ],
+  [
+   900.0,
+   500.0
+  ],
+  [
+   940.0,
+   540.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   1040.0,
+   470.0
+  ],
+  [
+   1040.0,
+   600.0
+  ],
+  [
+   1130.0,
+   520.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:28:23+00:00",
+ "seconds": 41.4,
+ "W": 1185,
+ "H": 666,
+ "fixations": [
+  [
+   592.5,
+   333.0
+  ],
+  [
+   469.5,
+   337.0
+  ],
+  [
+   376.6,
+   438.7
+  ],
+  [
+   361.5,
+   535.7
+  ],
+  [
+   443.1,
+   191.1
+  ],
+  [
+   629.9,
+   440.0
+  ],
+  [
+   772.0,
+   289.5
+  ],
+  [
+   872.6,
+   543.2
+  ],
+  [
+   945.6,
+   533.9
+  ],
+  [
+   1018.0,
+   276.9
+  ],
+  [
+   1096.3,
+   437.3
+  ],
+  [
+   1041.6,
+   615.2
+  ],
+  [
+   1117.0,
+   539.2
+  ],
+  [
+   593.4,
+   638.5
+  ],
+  [
+   307.8,
+   655.8
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  307,
+  655
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery; text near gaze reads TUTITU ENGLISH, not target; partial text at left edge.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 335,
+   "belief_present": 50,
+   "fx": 592.5,
+   "fy": 333.0,
+   "in_tok": 1966,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Kids Pedia; text reads Kids Pedia, not target. Other panels blurred.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 430,
+   "belief_present": 50,
+   "fx": 469.5,
+   "fy": 337.0,
+   "in_tok": 2027,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Ellie Box panel; text reads Ell Box, not appu series. Panel below blurred.",
+   "decision": "fixate",
+   "x": 376,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 376.6,
+   "fy": 438.7,
+   "in_tok": 2072,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current panel text reads H-something, not appu series; top tile unchecked.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 205,
+   "belief_present": 40,
+   "fx": 361.5,
+   "fy": 535.7,
+   "in_tok": 2118,
+   "out_tok": 340
+  },
+  {
+   "observation": "Gaze on KidsTV 123 panel; text reads KidsTV 123, not appu series.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 443.1,
+   "fy": 191.1,
+   "in_tok": 2152,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on music-note tile; text not readable here, panel right of list unchecked.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 629.9,
+   "fy": 440.0,
+   "in_tok": 2194,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on TuTiTu tile; text reads TuTiTu, not appu series. Lower-left panels checked; bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 772.0,
+   "fy": 289.5,
+   "in_tok": 2231,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze on Fire Truck tile; label reads Truck, not appu series. TuTiTu tile at right partly visible.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 872.6,
+   "fy": 543.2,
+   "in_tok": 2290,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on TuTiTu Specials tile; text reads TuTiTu Specials, not appu series. Remaining unchecked areas are few.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 35,
+   "fx": 945.6,
+   "fy": 533.9,
+   "in_tok": 2341,
+   "out_tok": 88
+  },
+  {
+   "observation": "Current gaze on Language Spanish tile; label reads Language Spanish, not appu series.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 1018.0,
+   "fy": 276.9,
+   "in_tok": 2400,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on TuTiTu Specials tile; no appu series label visible, remaining areas few.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1096.3,
+   "fy": 437.3,
+   "in_tok": 2441,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on bottom-right area, empty dark region; no appu series label seen yet.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 1041.6,
+   "fy": 615.2,
+   "in_tok": 2484,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on bottom-right cake tile; no appu series label visible, remaining areas few.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1117.0,
+   "fy": 539.2,
+   "in_tok": 2523,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom-left edge, blurred dark area; left panels checked, few regions remain unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 593.4,
+   "fy": 638.5,
+   "in_tok": 2563,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at bottom-left edge; most panels checked, no appu series label found yet.",
+   "decision": "absent",
+   "x": 307,
+   "y": 655,
+   "belief_present": 15,
+   "fx": 307.8,
+   "fy": 655.8,
+   "in_tok": 2609,
+   "out_tok": 61
+  }
+ ]
+}

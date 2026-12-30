@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "782607",
-  "patience": 21,
-  "speed": -0.051,
-  "hasty": 0.551,
+  "patience": 48,
+  "speed": -0.036,
+  "hasty": 0.563,
   "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
-   120.0
+   200.0
   ],
   [
-   160.0,
-   72.0
+   200.0,
+   110.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:18+00:00",
- "seconds": 5.6,
+ "recorded_at": "2026-12-30T16:07:41+00:00",
+ "seconds": 4.4,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,25 +38,25 @@
    366.0
   ],
   [
-   188.6,
-   126.9
+   194.3,
+   204.6
   ],
   [
-   147.2,
-   63.7
+   180.4,
+   97.4
   ]
  ],
  "decision": "found",
  "answer": [
-  147,
-  63
+  163,
+  72
  ],
  "steps": [
   {
-   "observation": "Ringtone list visible; Argon and Barium read clearly, no Choose Ringtone title yet.",
+   "observation": "Central sharp area shows Argon and Barium ringtone options; no Choose Ringtone label yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 120,
+   "y": 200,
    "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
@@ -64,26 +64,26 @@
    "out_tok": 68
   },
   {
-   "observation": "Title bar at top looks like 'Choose Ringtone' with orange highlight; needs closer look.",
+   "observation": "Ringtone list visible; 02bd2Alarm and None read, no Choose Ringtone title yet; header area blurred",
    "decision": "fixate",
-   "x": 160,
-   "y": 72,
-   "belief_present": 80,
-   "fx": 188.6,
-   "fy": 126.9,
+   "x": 200,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 194.3,
+   "fy": 204.6,
    "in_tok": 1392,
-   "out_tok": 203
+   "out_tok": 74
   },
   {
-   "observation": "Title bar at top with orange highlight reads Choose Ringtone; gaze already near it.",
+   "observation": "Orange highlighted header at top reads Choose Ringtone, matching target label.",
    "decision": "found",
-   "x": 147,
-   "y": 63,
-   "belief_present": 95,
-   "fx": 147.2,
-   "fy": 63.7,
-   "in_tok": 1435,
-   "out_tok": 62
+   "x": 163,
+   "y": 72,
+   "belief_present": 92,
+   "fx": 180.4,
+   "fy": 97.4,
+   "in_tok": 1442,
+   "out_tok": 58
   }
  ]
 }

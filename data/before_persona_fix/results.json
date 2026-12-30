@@ -1,0 +1,1771 @@
+{
+ "provenance": {
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "tag": "main",
+  "recorded_from": "2026-12-10T11:29:45+00:00",
+  "recorded_to": "2026-12-10T15:46:05+00:00",
+  "cost": {
+   "input_tokens": 45006532,
+   "output_tokens": 1376725,
+   "calls": 19059,
+   "usd": 5.19
+  },
+  "dataset": "VSGUI10K (Putkonen et al., IJHCS 2025), CC BY 4.0",
+  "n_tasks": 96,
+  "n_human_trials": 575,
+  "n_agent_episodes": 1440,
+  "fovea_deg": 2.0,
+  "periphery_slope": 2.5,
+  "crowding": 3.5,
+  "landing_sd": 0.1,
+  "max_steps": 70,
+  "px_per_deg": 37.3,
+  "notes": [
+   "All numbers come from recorded runs on held-out eval tasks; nothing is simulated or illustrative.",
+   "Two perception parameters were tuned, each on separate dev images: blur slope (B, C) and crowding strength (D, E).",
+   "Agent E's personas come from the 84 participants' habits measured only on trials whose image is not in the eval set.",
+   "Target-absent cues were re-drawn following the authors' procedure (the public release omits them); they may resemble on-screen elements less than the original cues, which could flatter agents' correct rejections.",
+   "Effort fidelity correlates each predictor with the median of a random half (3) of the participants, so the human split-half is a like-for-like noise ceiling."
+  ]
+ },
+ "accuracy": {
+  "A": {
+   "hit": 0.958,
+   "wrong_location": 0.042,
+   "miss": 0.0,
+   "correct_reject": 1.0,
+   "false_alarm": 0.0,
+   "n": 288
+  },
+  "B": {
+   "hit": 0.903,
+   "wrong_location": 0.032,
+   "miss": 0.065,
+   "correct_reject": 1.0,
+   "false_alarm": 0.0,
+   "n": 288
+  },
+  "C": {
+   "hit": 0.963,
+   "wrong_location": 0.028,
+   "miss": 0.009,
+   "correct_reject": 1.0,
+   "false_alarm": 0.0,
+   "n": 288
+  },
+  "D": {
+   "hit": 0.87,
+   "wrong_location": 0.046,
+   "miss": 0.083,
+   "correct_reject": 0.986,
+   "false_alarm": 0.014,
+   "n": 288
+  },
+  "E": {
+   "hit": 0.847,
+   "wrong_location": 0.065,
+   "miss": 0.088,
+   "correct_reject": 0.972,
+   "false_alarm": 0.028,
+   "n": 288
+  },
+  "Human": {
+   "hit": 0.787,
+   "wrong_location": 0.178,
+   "miss": 0.025,
+   "correct_reject": 0.552,
+   "false_alarm": 0.448,
+   "n": 575
+  }
+ },
+ "effort": {
+  "A": {
+   "rho": null,
+   "ci": [
+    null,
+    null
+   ],
+   "rho_vs_all": null,
+   "median_fix": 1.0
+  },
+  "B": {
+   "rho": 0.475,
+   "ci": [
+    0.242,
+    0.679
+   ],
+   "rho_vs_all": 0.561,
+   "median_fix": 3.0
+  },
+  "C": {
+   "rho": 0.469,
+   "ci": [
+    0.229,
+    0.665
+   ],
+   "rho_vs_all": 0.563,
+   "median_fix": 3.0
+  },
+  "D": {
+   "rho": 0.405,
+   "ci": [
+    0.143,
+    0.614
+   ],
+   "rho_vs_all": 0.491,
+   "median_fix": 6.0
+  },
+  "E": {
+   "rho": 0.38,
+   "ci": [
+    0.116,
+    0.603
+   ],
+   "rho_vs_all": 0.468,
+   "median_fix": 6.5
+  },
+  "human_split_half": {
+   "rho": 0.462,
+   "ci": [
+    0.209,
+    0.672
+   ],
+   "median_fix": 6.5
+  },
+  "clutter_baseline": {
+   "rho": 0.221,
+   "ci": [
+    -0.027,
+    0.454
+   ]
+  },
+  "deepgaze_baseline": {
+   "rho": 0.286,
+   "ci": [
+    0.017,
+    0.522
+   ]
+  }
+ },
+ "spatial": {
+  "A": {
+   "nss": {
+    "mean": 1.648,
+    "ci": [
+     1.385,
+     1.89
+    ]
+   },
+   "cc": {
+    "mean": 0.495,
+    "ci": [
+     0.446,
+     0.542
+    ]
+   },
+   "sim": {
+    "mean": 0.324,
+    "ci": [
+     0.285,
+     0.362
+    ]
+   }
+  },
+  "B": {
+   "nss": {
+    "mean": 1.144,
+    "ci": [
+     0.918,
+     1.366
+    ]
+   },
+   "cc": {
+    "mean": 0.378,
+    "ci": [
+     0.326,
+     0.427
+    ]
+   },
+   "sim": {
+    "mean": 0.373,
+    "ci": [
+     0.347,
+     0.4
+    ]
+   }
+  },
+  "C": {
+   "nss": {
+    "mean": 1.173,
+    "ci": [
+     0.945,
+     1.398
+    ]
+   },
+   "cc": {
+    "mean": 0.371,
+    "ci": [
+     0.317,
+     0.425
+    ]
+   },
+   "sim": {
+    "mean": 0.394,
+    "ci": [
+     0.367,
+     0.419
+    ]
+   }
+  },
+  "D": {
+   "nss": {
+    "mean": 0.969,
+    "ci": [
+     0.767,
+     1.183
+    ]
+   },
+   "cc": {
+    "mean": 0.313,
+    "ci": [
+     0.257,
+     0.371
+    ]
+   },
+   "sim": {
+    "mean": 0.395,
+    "ci": [
+     0.369,
+     0.421
+    ]
+   }
+  },
+  "E": {
+   "nss": {
+    "mean": 0.947,
+    "ci": [
+     0.748,
+     1.148
+    ]
+   },
+   "cc": {
+    "mean": 0.317,
+    "ci": [
+     0.264,
+     0.367
+    ]
+   },
+   "sim": {
+    "mean": 0.4,
+    "ci": [
+     0.375,
+     0.426
+    ]
+   }
+  },
+  "center_prior": {
+   "nss": {
+    "mean": 0.427,
+    "ci": [
+     0.339,
+     0.522
+    ]
+   },
+   "cc": {
+    "mean": 0.191,
+    "ci": [
+     0.149,
+     0.235
+    ]
+   },
+   "sim": {
+    "mean": 0.38,
+    "ci": [
+     0.357,
+     0.405
+    ]
+   }
+  },
+  "saliency": {
+   "nss": {
+    "mean": 0.476,
+    "ci": [
+     0.379,
+     0.578
+    ]
+   },
+   "cc": {
+    "mean": 0.209,
+    "ci": [
+     0.165,
+     0.252
+    ]
+   },
+   "sim": {
+    "mean": 0.387,
+    "ci": [
+     0.361,
+     0.415
+    ]
+   }
+  },
+  "deepgaze": {
+   "nss": {
+    "mean": 0.549,
+    "ci": [
+     0.426,
+     0.669
+    ]
+   },
+   "cc": {
+    "mean": 0.241,
+    "ci": [
+     0.198,
+     0.284
+    ]
+   },
+   "sim": {
+    "mean": 0.384,
+    "ci": [
+     0.362,
+     0.407
+    ]
+   }
+  },
+  "human": {
+   "nss": {
+    "mean": 1.382,
+    "ci": [
+     1.193,
+     1.587
+    ]
+   },
+   "cc": {
+    "mean": 0.503,
+    "ci": [
+     0.47,
+     0.537
+    ]
+   },
+   "sim": {
+    "mean": 0.492,
+    "ci": [
+     0.468,
+     0.517
+    ]
+   }
+  }
+ },
+ "scanpath": {
+  "human": {
+   "mean": 4.109,
+   "ci": [
+    3.72,
+    4.561
+   ]
+  },
+  "B": {
+   "mean": 4.038,
+   "ci": [
+    3.647,
+    4.454
+   ]
+  },
+  "C": {
+   "mean": 4.113,
+   "ci": [
+    3.747,
+    4.496
+   ]
+  },
+  "D": {
+   "mean": 4.455,
+   "ci": [
+    4.028,
+    4.901
+   ]
+  },
+  "E": {
+   "mean": 4.442,
+   "ci": [
+    3.999,
+    4.91
+   ]
+  }
+ },
+ "effects": {
+  "A": {
+   "absent_present_ratio": 1.0,
+   "cue": {
+    "i": 1.0,
+    "t": 1.0,
+    "tc": 1.0
+   },
+   "clutter_rho": null
+  },
+  "B": {
+   "absent_present_ratio": 22.667,
+   "cue": {
+    "i": 3.0,
+    "t": 3.0,
+    "tc": 3.0
+   },
+   "clutter_rho": 0.214
+  },
+  "C": {
+   "absent_present_ratio": 8.0,
+   "cue": {
+    "i": 3.0,
+    "t": 3.0,
+    "tc": 3.0
+   },
+   "clutter_rho": 0.145
+  },
+  "D": {
+   "absent_present_ratio": 4.1,
+   "cue": {
+    "i": 5.0,
+    "t": 6.5,
+    "tc": 5.5
+   },
+   "clutter_rho": 0.237
+  },
+  "E": {
+   "absent_present_ratio": 4.167,
+   "cue": {
+    "i": 5.0,
+    "t": 7.0,
+    "tc": 6.0
+   },
+   "clutter_rho": 0.167
+  },
+  "Human": {
+   "absent_present_ratio": 3.571,
+   "cue": {
+    "i": 6.0,
+    "t": 9.0,
+    "tc": 8.0
+   },
+   "clutter_rho": 0.28
+  },
+  "Human_full_dataset": {
+   "absent_present_ratio": 3.714,
+   "cue": {
+    "i": 6.0,
+    "t": 8.0,
+    "tc": 8.0
+   },
+   "n_trials": 10275
+  }
+ },
+ "patience": {
+  "A": {
+   "median": 1.0,
+   "q": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "hist": [
+    72,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "timeouts": 0.0
+  },
+  "B": {
+   "median": 68.0,
+   "q": [
+    33.7,
+    63.0,
+    69.0,
+    70.0
+   ],
+   "hist": [
+    0,
+    0,
+    1,
+    2,
+    3,
+    1,
+    1,
+    0,
+    2,
+    0,
+    3,
+    1,
+    6,
+    36,
+    16
+   ],
+   "timeouts": 0.222
+  },
+  "C": {
+   "median": 24.0,
+   "q": [
+    9.1,
+    15.0,
+    40.25,
+    67.0
+   ],
+   "hist": [
+    1,
+    7,
+    9,
+    13,
+    6,
+    3,
+    3,
+    10,
+    5,
+    0,
+    2,
+    2,
+    1,
+    9,
+    1
+   ],
+   "timeouts": 0.014
+  },
+  "D": {
+   "median": 20.5,
+   "q": [
+    8.0,
+    14.0,
+    47.0,
+    68.6
+   ],
+   "hist": [
+    1,
+    9,
+    13,
+    10,
+    6,
+    4,
+    6,
+    1,
+    2,
+    4,
+    2,
+    3,
+    1,
+    7,
+    3
+   ],
+   "timeouts": 0.042
+  },
+  "E": {
+   "median": 25.0,
+   "q": [
+    12.1,
+    17.75,
+    33.25,
+    43.7
+   ],
+   "hist": [
+    1,
+    4,
+    8,
+    9,
+    13,
+    11,
+    10,
+    2,
+    7,
+    1,
+    2,
+    1,
+    2,
+    1,
+    0
+   ],
+   "timeouts": 0.0
+  },
+  "Human": {
+   "median": 25.0,
+   "q": [
+    10.0,
+    15.0,
+    41.5,
+    54.6
+   ],
+   "hist": [
+    0,
+    14,
+    20,
+    19,
+    16,
+    12,
+    13,
+    9,
+    11,
+    8,
+    6,
+    5,
+    2,
+    4,
+    4
+   ],
+   "timeouts": 0.028
+  },
+  "bins": [
+   0,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50,
+   55,
+   60,
+   65,
+   70,
+   75
+  ]
+ },
+ "homogeneity": {
+  "A": {
+   "cv_nfix": 0.0,
+   "outcome_agreement": 0.979
+  },
+  "B": {
+   "cv_nfix": 0.247,
+   "outcome_agreement": 0.955
+  },
+  "C": {
+   "cv_nfix": 0.295,
+   "outcome_agreement": 0.986
+  },
+  "D": {
+   "cv_nfix": 0.366,
+   "outcome_agreement": 0.934
+  },
+  "E": {
+   "cv_nfix": 0.361,
+   "outcome_agreement": 0.924
+  },
+  "Human": {
+   "cv_nfix": 0.392,
+   "outcome_agreement": 0.814
+  }
+ },
+ "outcome_mix_tvd": {
+  "A": {
+   "present": 0.171,
+   "absent": 0.448
+  },
+  "B": {
+   "present": 0.155,
+   "absent": 0.448
+  },
+  "C": {
+   "present": 0.176,
+   "absent": 0.448
+  },
+  "D": {
+   "present": 0.141,
+   "absent": 0.434
+  },
+  "E": {
+   "present": 0.123,
+   "absent": 0.42
+  },
+  "Human": {
+   "present": 0.0,
+   "absent": 0.0
+  }
+ },
+ "persona_check": {
+  "rho_patience_vs_fixations": 0.335,
+  "n": 72
+ },
+ "highlights": {
+  "superhuman": [
+   "815511_QxA6pHlTVN",
+   "ede16b_mJ6-_VL9MQ",
+   "72cfd2_AX5CV1bwsW"
+  ],
+  "memory_matters": [
+   "81627a_PjpBzTIlgY",
+   "815511_QxA6pHlTVN",
+   "57879f_X-IWiPqTyu"
+  ],
+  "crowding": [
+   "faa31c_EFVV86x7FZ",
+   "2c9c76_6ecWykuqSJ",
+   "a7ac1b_9_cClXIELQ"
+  ],
+  "patience": [
+   "83ba29_Q2qe-SH_Uc",
+   "0af35a_rObhWsDzsR",
+   "31bba3_XfhhO5z6Bh"
+  ],
+  "agent_fails": [
+   "e2f692_QMQ9kyAR-V",
+   "244dfc_hffj5_kDTC",
+   "815511_QxA6pHlTVN"
+  ]
+ },
+ "scatter": [
+  {
+   "task": "08d1eb_eIVxvgIzBd",
+   "absent": false,
+   "human": 8.0,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 2.0,
+   "D": 8.0,
+   "E": 11.0
+  },
+  {
+   "task": "0af35a_rObhWsDzsR",
+   "absent": true,
+   "human": 28.5,
+   "A": 1.0,
+   "B": 69.0,
+   "C": 17.0,
+   "D": 18.0,
+   "E": 26.0
+  },
+  {
+   "task": "0bdd56_b1aPacorot",
+   "absent": false,
+   "human": 5.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 3.0,
+   "E": 2.0
+  },
+  {
+   "task": "0be8eb_pmCwX1NKna",
+   "absent": false,
+   "human": 4.5,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 2.0,
+   "D": 4.0,
+   "E": 4.0
+  },
+  {
+   "task": "11f8c6_5BgLs72ZP_",
+   "absent": false,
+   "human": 18.0,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 3.0,
+   "D": 19.0,
+   "E": 9.0
+  },
+  {
+   "task": "13f898_cFqWQxTbD-",
+   "absent": false,
+   "human": 5.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 3.0,
+   "E": 3.0
+  },
+  {
+   "task": "1680c9_74MoWD5BwV",
+   "absent": true,
+   "human": 25.0,
+   "A": 1.0,
+   "B": 61.0,
+   "C": 21.0,
+   "D": 12.0,
+   "E": 18.0
+  },
+  {
+   "task": "174696_LqCmmj2ckb",
+   "absent": false,
+   "human": 6.0,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 5.0,
+   "D": 5.0,
+   "E": 7.0
+  },
+  {
+   "task": "2154a3_E8Ii6LxJiY",
+   "absent": false,
+   "human": 5.5,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 2.0,
+   "D": 4.0,
+   "E": 3.0
+  },
+  {
+   "task": "244dfc_hffj5_kDTC",
+   "absent": false,
+   "human": 5.0,
+   "A": 1.0,
+   "B": 11.0,
+   "C": 7.0,
+   "D": 14.0,
+   "E": 37.0
+  },
+  {
+   "task": "2511d9_8rTBgzRIVi",
+   "absent": false,
+   "human": 16.0,
+   "A": 1.0,
+   "B": 68.0,
+   "C": 38.0,
+   "D": 8.0,
+   "E": 55.0
+  },
+  {
+   "task": "256121_paMzAa92cm",
+   "absent": true,
+   "human": 13.5,
+   "A": 1.0,
+   "B": 69.0,
+   "C": 9.0,
+   "D": 33.0,
+   "E": 23.0
+  },
+  {
+   "task": "2c9c76_6ecWykuqSJ",
+   "absent": false,
+   "human": 8.5,
+   "A": 1.0,
+   "B": 5.0,
+   "C": 3.0,
+   "D": 4.0,
+   "E": 8.0
+  },
+  {
+   "task": "2f57d8_Ts-dr71fyL",
+   "absent": true,
+   "human": 20.5,
+   "A": 1.0,
+   "B": 67.0,
+   "C": 36.0,
+   "D": 47.0,
+   "E": 39.0
+  },
+  {
+   "task": "31bba3_XfhhO5z6Bh",
+   "absent": true,
+   "human": 22.0,
+   "A": 1.0,
+   "B": 69.0,
+   "C": 32.0,
+   "D": 7.0,
+   "E": 25.0
+  },
+  {
+   "task": "35bd1e_8eeeGA-SNs",
+   "absent": false,
+   "human": 5.5,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 1.0,
+   "D": 2.0,
+   "E": 3.0
+  },
+  {
+   "task": "3ea1d8_gFPAZ7Dg4e",
+   "absent": true,
+   "human": 21.0,
+   "A": 1.0,
+   "B": 70.0,
+   "C": 10.0,
+   "D": 31.0,
+   "E": 25.0
+  },
+  {
+   "task": "3eb8f9_LhFvLKu0tQ",
+   "absent": false,
+   "human": 12.5,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 3.0,
+   "D": 10.0,
+   "E": 10.0
+  },
+  {
+   "task": "449b4f_bbjw8A9pie",
+   "absent": false,
+   "human": 9.0,
+   "A": 1.0,
+   "B": 4.0,
+   "C": 4.0,
+   "D": 6.0,
+   "E": 6.0
+  },
+  {
+   "task": "48a5a0_PAFKq_UxJL",
+   "absent": true,
+   "human": 37.0,
+   "A": 1.0,
+   "B": 27.0,
+   "C": 19.0,
+   "D": 16.0,
+   "E": 21.0
+  },
+  {
+   "task": "49fc6a_0cnrj9RbTt",
+   "absent": true,
+   "human": 32.0,
+   "A": 1.0,
+   "B": 69.0,
+   "C": 39.0,
+   "D": 25.0,
+   "E": 17.0
+  },
+  {
+   "task": "4f3f84_7mzJjCEYzQ",
+   "absent": true,
+   "human": 13.5,
+   "A": 1.0,
+   "B": 33.0,
+   "C": 7.0,
+   "D": 8.0,
+   "E": 22.0
+  },
+  {
+   "task": "509783_XbCXTiSw1z",
+   "absent": false,
+   "human": 8.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 3.0,
+   "E": 3.0
+  },
+  {
+   "task": "51f12a_CwjyRI8AXQ",
+   "absent": false,
+   "human": 4.0,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 4.0,
+   "D": 2.0,
+   "E": 5.0
+  },
+  {
+   "task": "51f8bb_uTWi470VcC",
+   "absent": true,
+   "human": 66.5,
+   "A": 1.0,
+   "B": 70.0,
+   "C": 40.0,
+   "D": 69.0,
+   "E": 30.0
+  },
+  {
+   "task": "533099_WiEq7b162o",
+   "absent": false,
+   "human": 5.5,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 5.0,
+   "D": 4.0,
+   "E": 3.0
+  },
+  {
+   "task": "53faa2_sHdEvvHsCo",
+   "absent": true,
+   "human": 38.0,
+   "A": 1.0,
+   "B": 70.0,
+   "C": 38.0,
+   "D": 20.0,
+   "E": 56.0
+  },
+  {
+   "task": "548c01__1TerKwucV",
+   "absent": false,
+   "human": 3.5,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 2.0,
+   "E": 2.0
+  },
+  {
+   "task": "5620ab_7LpZoYafha",
+   "absent": false,
+   "human": 9.5,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 2.0,
+   "D": 5.0,
+   "E": 6.0
+  },
+  {
+   "task": "5620ab_QpDeJUlboz",
+   "absent": true,
+   "human": 15.5,
+   "A": 1.0,
+   "B": 69.0,
+   "C": 18.0,
+   "D": 7.0,
+   "E": 27.0
+  },
+  {
+   "task": "563395_655LWjSa7d",
+   "absent": false,
+   "human": 3.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 3.0,
+   "E": 3.0
+  },
+  {
+   "task": "57879f_X-IWiPqTyu",
+   "absent": false,
+   "human": 11.0,
+   "A": 1.0,
+   "B": 68.0,
+   "C": 12.0,
+   "D": 17.0,
+   "E": 20.0
+  },
+  {
+   "task": "5887a5_ArjLOzNb5s",
+   "absent": true,
+   "human": 26.5,
+   "A": 1.0,
+   "B": 67.0,
+   "C": 60.0,
+   "D": 18.0,
+   "E": 18.0
+  },
+  {
+   "task": "5baa74_FObWKywEcL",
+   "absent": false,
+   "human": 19.0,
+   "A": 1.0,
+   "B": 8.0,
+   "C": 13.0,
+   "D": 8.0,
+   "E": 6.0
+  },
+  {
+   "task": "5e2ff9_TSPKrhBSV7",
+   "absent": true,
+   "human": 19.0,
+   "A": 1.0,
+   "B": 65.0,
+   "C": 41.0,
+   "D": 20.0,
+   "E": 23.0
+  },
+  {
+   "task": "5e2ff9_kwwRbupiXD",
+   "absent": false,
+   "human": 4.0,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 3.0,
+   "D": 7.0,
+   "E": 5.0
+  },
+  {
+   "task": "5fb771_Lyiwb7RPms",
+   "absent": false,
+   "human": 6.5,
+   "A": 1.0,
+   "B": 5.0,
+   "C": 4.0,
+   "D": 9.0,
+   "E": 7.0
+  },
+  {
+   "task": "614eae_N2EDJYtyzN",
+   "absent": false,
+   "human": 4.5,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 2.0,
+   "E": 4.0
+  },
+  {
+   "task": "61a9f0_btCOPqqP-i",
+   "absent": false,
+   "human": 8.0,
+   "A": 1.0,
+   "B": 30.0,
+   "C": 5.0,
+   "D": 24.0,
+   "E": 19.0
+  },
+  {
+   "task": "62f428_RvzdxjJqrK",
+   "absent": false,
+   "human": 4.5,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 2.0,
+   "D": 3.0,
+   "E": 3.0
+  },
+  {
+   "task": "689a18_isZ_X3GYmC",
+   "absent": true,
+   "human": 13.0,
+   "A": 1.0,
+   "B": 69.0,
+   "C": 17.0,
+   "D": 14.0,
+   "E": 28.0
+  },
+  {
+   "task": "69a953_M5V-x-pAk8",
+   "absent": false,
+   "human": 11.0,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 2.0,
+   "D": 3.0,
+   "E": 3.0
+  },
+  {
+   "task": "69ba30_R8m1TRzISh",
+   "absent": false,
+   "human": 4.5,
+   "A": 1.0,
+   "B": 4.0,
+   "C": 3.0,
+   "D": 4.0,
+   "E": 6.0
+  },
+  {
+   "task": "72cfd2_AX5CV1bwsW",
+   "absent": false,
+   "human": 27.0,
+   "A": 1.0,
+   "B": 4.0,
+   "C": 6.0,
+   "D": 17.0,
+   "E": 17.0
+  },
+  {
+   "task": "756eac_UVfRldJSkR",
+   "absent": false,
+   "human": 5.0,
+   "A": 1.0,
+   "B": 1.0,
+   "C": 1.0,
+   "D": 1.0,
+   "E": 1.0
+  },
+  {
+   "task": "76822c_tlX6AXYM6u",
+   "absent": false,
+   "human": 5.5,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 3.0,
+   "D": 4.0,
+   "E": 3.0
+  },
+  {
+   "task": "7b6601_iqLbC24_jF",
+   "absent": false,
+   "human": 7.0,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 6.0,
+   "D": 7.0,
+   "E": 7.0
+  },
+  {
+   "task": "815511_QxA6pHlTVN",
+   "absent": false,
+   "human": 37.5,
+   "A": 1.0,
+   "B": 70.0,
+   "C": 9.0,
+   "D": 13.0,
+   "E": 15.0
+  },
+  {
+   "task": "81627a_PjpBzTIlgY",
+   "absent": false,
+   "human": 11.0,
+   "A": 1.0,
+   "B": 69.0,
+   "C": 7.0,
+   "D": 11.0,
+   "E": 28.0
+  },
+  {
+   "task": "83ba29_Q2qe-SH_Uc",
+   "absent": true,
+   "human": 25.5,
+   "A": 1.0,
+   "B": 52.0,
+   "C": 15.0,
+   "D": 17.0,
+   "E": 23.0
+  },
+  {
+   "task": "862bf5_YQDZjKEFs9",
+   "absent": false,
+   "human": 2.5,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 2.0,
+   "E": 2.0
+  },
+  {
+   "task": "87475d_-JSooEQTTe",
+   "absent": false,
+   "human": 4.5,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 3.0,
+   "D": 18.0,
+   "E": 39.0
+  },
+  {
+   "task": "890d33_uJMVanpV5-",
+   "absent": false,
+   "human": 8.5,
+   "A": 1.0,
+   "B": 6.0,
+   "C": 4.0,
+   "D": 33.0,
+   "E": 30.0
+  },
+  {
+   "task": "8daca7_1_asfWMGA7",
+   "absent": false,
+   "human": 4.5,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 4.0,
+   "E": 3.0
+  },
+  {
+   "task": "8ed8ac_V5kzAQ-KcP",
+   "absent": false,
+   "human": 15.5,
+   "A": 1.0,
+   "B": 5.0,
+   "C": 6.0,
+   "D": 14.0,
+   "E": 8.0
+  },
+  {
+   "task": "93527f_HUAGYbA73h",
+   "absent": false,
+   "human": 8.0,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 3.0,
+   "D": 3.0,
+   "E": 3.0
+  },
+  {
+   "task": "94b1bc_o2b8K6e2Cj",
+   "absent": false,
+   "human": 7.5,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 2.0,
+   "E": 4.0
+  },
+  {
+   "task": "95ce3a_nw5iboy4nC",
+   "absent": false,
+   "human": 7.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 26.0,
+   "E": 23.0
+  },
+  {
+   "task": "9984d9_3S2qCp63DE",
+   "absent": true,
+   "human": 31.5,
+   "A": 1.0,
+   "B": 68.0,
+   "C": 23.0,
+   "D": 33.0,
+   "E": 28.0
+  },
+  {
+   "task": "9aabba_kaWCpRrsL9",
+   "absent": true,
+   "human": 34.5,
+   "A": 1.0,
+   "B": 63.0,
+   "C": 68.0,
+   "D": 69.0,
+   "E": 26.0
+  },
+  {
+   "task": "9b3896_d7TnE06IBz",
+   "absent": true,
+   "human": 43.0,
+   "A": 1.0,
+   "B": 69.0,
+   "C": 31.0,
+   "D": 47.0,
+   "E": 13.0
+  },
+  {
+   "task": "9dd93b_jUUm0F0RE4",
+   "absent": false,
+   "human": 8.0,
+   "A": 1.0,
+   "B": 4.0,
+   "C": 3.0,
+   "D": 2.0,
+   "E": 7.0
+  },
+  {
+   "task": "a42ac8_ZzkWbzSmwj",
+   "absent": false,
+   "human": 7.5,
+   "A": 1.0,
+   "B": 4.0,
+   "C": 3.0,
+   "D": 24.0,
+   "E": 20.0
+  },
+  {
+   "task": "a42b4e_6gdMoA549Q",
+   "absent": false,
+   "human": 4.0,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 3.0,
+   "D": 23.0,
+   "E": 15.0
+  },
+  {
+   "task": "a44943_X8iVN9cL-B",
+   "absent": false,
+   "human": 5.5,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 4.0,
+   "D": 52.0,
+   "E": 8.0
+  },
+  {
+   "task": "a7ac1b_9_cClXIELQ",
+   "absent": false,
+   "human": 6.0,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 2.0,
+   "D": 5.0,
+   "E": 6.0
+  },
+  {
+   "task": "a9793b_9TtatvQxSA",
+   "absent": false,
+   "human": 4.5,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 11.0,
+   "E": 11.0
+  },
+  {
+   "task": "abb05d_BiN-ChPai_",
+   "absent": false,
+   "human": 6.0,
+   "A": 1.0,
+   "B": 1.0,
+   "C": 1.0,
+   "D": 1.0,
+   "E": 1.0
+  },
+  {
+   "task": "b02217_ltSXhNj4ik",
+   "absent": false,
+   "human": 6.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 15.0,
+   "E": 25.0
+  },
+  {
+   "task": "b2165e_92xbTLliPA",
+   "absent": false,
+   "human": 6.0,
+   "A": 1.0,
+   "B": 4.0,
+   "C": 3.0,
+   "D": 9.0,
+   "E": 14.0
+  },
+  {
+   "task": "b66ff3_7fPZHPr-gk",
+   "absent": false,
+   "human": 9.5,
+   "A": 1.0,
+   "B": 8.0,
+   "C": 7.0,
+   "D": 33.0,
+   "E": 33.0
+  },
+  {
+   "task": "bb23c6_7AZ86aknay",
+   "absent": false,
+   "human": 4.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 2.0,
+   "E": 3.0
+  },
+  {
+   "task": "bf2da8_uBe3LPidUH",
+   "absent": true,
+   "human": 46.0,
+   "A": 1.0,
+   "B": 70.0,
+   "C": 55.0,
+   "D": 31.0,
+   "E": 41.0
+  },
+  {
+   "task": "c6a6d9_FeGXy-nrXA",
+   "absent": false,
+   "human": 16.5,
+   "A": 1.0,
+   "B": 59.0,
+   "C": 9.0,
+   "D": 12.0,
+   "E": 12.0
+  },
+  {
+   "task": "c71a6f_0dSsbwBU70",
+   "absent": false,
+   "human": 7.5,
+   "A": 1.0,
+   "B": 8.0,
+   "C": 6.0,
+   "D": 14.0,
+   "E": 13.0
+  },
+  {
+   "task": "c92f85_Cv1qu4AoL0",
+   "absent": true,
+   "human": 39.0,
+   "A": 1.0,
+   "B": 70.0,
+   "C": 68.0,
+   "D": 65.0,
+   "E": 22.0
+  },
+  {
+   "task": "c9fe43_Lh5H6YhYmK",
+   "absent": false,
+   "human": 18.0,
+   "A": 1.0,
+   "B": 6.0,
+   "C": 4.0,
+   "D": 10.0,
+   "E": 12.0
+  },
+  {
+   "task": "cd6b02_Jhz3kGciGM",
+   "absent": false,
+   "human": 7.5,
+   "A": 1.0,
+   "B": 55.0,
+   "C": 5.0,
+   "D": 9.0,
+   "E": 12.0
+  },
+  {
+   "task": "ce9bfe_ycbvDIgE06",
+   "absent": false,
+   "human": 13.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 3.0,
+   "E": 4.0
+  },
+  {
+   "task": "d0bb76_2WBAQ0IekJ",
+   "absent": false,
+   "human": 14.0,
+   "A": 1.0,
+   "B": 8.0,
+   "C": 3.0,
+   "D": 23.0,
+   "E": 15.0
+  },
+  {
+   "task": "d1ef30_h7WTI0GjZc",
+   "absent": false,
+   "human": 6.5,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 3.0,
+   "D": 5.0,
+   "E": 3.0
+  },
+  {
+   "task": "d6f09c_jdnX16qneg",
+   "absent": true,
+   "human": 18.5,
+   "A": 1.0,
+   "B": 66.0,
+   "C": 16.0,
+   "D": 24.0,
+   "E": 25.0
+  },
+  {
+   "task": "d7d901_O3bK1uDKzy",
+   "absent": false,
+   "human": 4.0,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 3.0,
+   "D": 4.0,
+   "E": 5.0
+  },
+  {
+   "task": "d924c7_-AgsttyVVU",
+   "absent": false,
+   "human": 11.0,
+   "A": 1.0,
+   "B": 4.0,
+   "C": 6.0,
+   "D": 10.0,
+   "E": 3.0
+  },
+  {
+   "task": "da1d78_Cv6B91YBni",
+   "absent": false,
+   "human": 6.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 3.0,
+   "E": 3.0
+  },
+  {
+   "task": "dde134_9i1qT68Ppm",
+   "absent": false,
+   "human": 5.0,
+   "A": 1.0,
+   "B": 5.0,
+   "C": 2.0,
+   "D": 7.0,
+   "E": 7.0
+  },
+  {
+   "task": "de271c_7X-d99jX1u",
+   "absent": false,
+   "human": 4.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 2.0,
+   "E": 2.0
+  },
+  {
+   "task": "e2f692_QMQ9kyAR-V",
+   "absent": false,
+   "human": 17.5,
+   "A": 1.0,
+   "B": 5.0,
+   "C": 16.0,
+   "D": 51.0,
+   "E": 36.0
+  },
+  {
+   "task": "ede16b_mJ6-_VL9MQ",
+   "absent": false,
+   "human": 32.5,
+   "A": 1.0,
+   "B": 39.0,
+   "C": 6.0,
+   "D": 6.0,
+   "E": 17.0
+  },
+  {
+   "task": "ef9433_0NejYkR3Za",
+   "absent": false,
+   "human": 8.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 3.0,
+   "D": 6.0,
+   "E": 5.0
+  },
+  {
+   "task": "f63992_AnUjJ8mGKz",
+   "absent": true,
+   "human": 15.0,
+   "A": 1.0,
+   "B": 17.0,
+   "C": 23.0,
+   "D": 12.0,
+   "E": 40.0
+  },
+  {
+   "task": "f735e9_VoMaxI4VJq",
+   "absent": false,
+   "human": 5.0,
+   "A": 1.0,
+   "B": 2.0,
+   "C": 2.0,
+   "D": 3.0,
+   "E": 5.0
+  },
+  {
+   "task": "f961b1_YWhzaqNdbU",
+   "absent": true,
+   "human": 34.0,
+   "A": 1.0,
+   "B": 67.0,
+   "C": 29.0,
+   "D": 55.0,
+   "E": 21.0
+  },
+  {
+   "task": "f9e25e_ALqv530YpX",
+   "absent": false,
+   "human": 5.5,
+   "A": 1.0,
+   "B": 4.0,
+   "C": 3.0,
+   "D": 5.0,
+   "E": 9.0
+  },
+  {
+   "task": "faa31c_EFVV86x7FZ",
+   "absent": false,
+   "human": 6.5,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 2.0,
+   "D": 5.0,
+   "E": 7.0
+  },
+  {
+   "task": "ffd262_chDFsaWtTP",
+   "absent": false,
+   "human": 19.5,
+   "A": 1.0,
+   "B": 3.0,
+   "C": 12.0,
+   "D": 29.0,
+   "E": 6.0
+  }
+ ],
+ "redesign": {
+  "n_tasks": 72,
+  "runs_per_variant": 3,
+  "hit_rate": {
+   "A_decoy": 0.944,
+   "A_hl": 0.977,
+   "A_orig": 0.958,
+   "E_decoy": 0.829,
+   "E_hl": 0.903,
+   "E_orig": 0.847
+  },
+  "E": {
+   "hl": {
+    "median_orig": 6.5,
+    "median_edit": 5.5,
+    "mean_change_pct": -15.497,
+    "median_change_pct": 0.0,
+    "share_faster": 0.486,
+    "share_slower": 0.333,
+    "wilcoxon_p": 0.062
+   },
+   "decoy": {
+    "median_orig": 6.5,
+    "median_edit": 6.5,
+    "mean_change_pct": 2.914,
+    "median_change_pct": 0.0,
+    "share_faster": 0.319,
+    "share_slower": 0.403,
+    "wilcoxon_p": 0.381
+   }
+  },
+  "A": {
+   "hl": {
+    "median_orig": 1.0,
+    "median_edit": 1.0,
+    "mean_change_pct": 0.0,
+    "median_change_pct": 0.0,
+    "share_faster": 0.0,
+    "share_slower": 0.0,
+    "wilcoxon_p": null
+   },
+   "decoy": {
+    "median_orig": 1.0,
+    "median_edit": 1.0,
+    "mean_change_pct": 0.0,
+    "median_change_pct": 0.0,
+    "share_faster": 0.0,
+    "share_slower": 0.0,
+    "wilcoxon_p": null
+   }
+  },
+  "E_pairs": {
+   "hl": {
+    "n_pairs": 216,
+    "geo_mean_change_pct": -12.321,
+    "share_faster": 0.468,
+    "share_slower": 0.343,
+    "wilcoxon_p": 0.025,
+    "hits_gained": 23,
+    "hits_lost": 11,
+    "hits_p": 0.058
+   },
+   "decoy": {
+    "n_pairs": 216,
+    "geo_mean_change_pct": 5.856,
+    "share_faster": 0.347,
+    "share_slower": 0.444,
+    "wilcoxon_p": 0.229,
+    "hits_gained": 16,
+    "hits_lost": 20,
+    "hits_p": 0.618
+   }
+  },
+  "deepgaze_target_salience": {
+   "orig": 1.333,
+   "hl": 2.236,
+   "decoy": 1.27
+  },
+  "deepgaze_decoy_salience": 1.29,
+  "human_orig_median": 6.5,
+  "note": "Edited screens were never shown to people: these are model predictions, not measurements."
+ }
+}

@@ -13,19 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "0ebc10",
-  "patience": 14,
-  "speed": -0.14,
-  "hasty": 0.311,
+  "patience": 17,
+  "speed": -0.136,
+  "hasty": 0.279,
   "hasty_above_median": true
  },
  "intended": [
   [
    180.0,
    406.0
+  ],
+  [
+   150.0,
+   406.0
   ]
  ],
- "recorded_at": "2026-12-10T15:13:25+00:00",
- "seconds": 2.7,
+ "recorded_at": "2026-12-30T15:56:54+00:00",
+ "seconds": 4.2,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -36,16 +40,20 @@
   [
    184.0,
    397.2
+  ],
+  [
+   149.5,
+   404.7
   ]
  ],
  "decision": "found",
  "answer": [
-  184,
+  149,
   404
  ],
  "steps": [
   {
-   "observation": "Center shows menu items; 'Content and structure' visible at lower-middle, text partly sharp nearby.",
+   "observation": "Menu items visible in center; text 'Content and structure' appears at lower item, near gaze.",
    "decision": "fixate",
    "x": 180,
    "y": 406,
@@ -53,18 +61,29 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1368,
-   "out_tok": 69
+   "out_tok": 64
   },
   {
-   "observation": "Current gaze shows 'ntent and structure' text just left of center, matching target text.",
-   "decision": "found",
-   "x": 184,
-   "y": 404,
-   "belief_present": 90,
+   "observation": "Menu items visible; 'ntent and structure' row sits under current gaze, text partly blurred",
+   "decision": "fixate",
+   "x": 150,
+   "y": 406,
+   "belief_present": 70,
    "fx": 184.0,
    "fy": 397.2,
-   "in_tok": 1426,
-   "out_tok": 64
+   "in_tok": 1421,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on 'Content and structure' row; text reads matching the target with radio icon.",
+   "decision": "found",
+   "x": 149,
+   "y": 404,
+   "belief_present": 92,
+   "fx": 149.5,
+   "fy": 404.7,
+   "in_tok": 1462,
+   "out_tok": 60
   }
  ]
 }

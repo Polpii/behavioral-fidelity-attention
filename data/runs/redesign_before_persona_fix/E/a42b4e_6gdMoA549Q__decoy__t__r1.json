@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "a42b4e_6gdMoA549Q__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3b43f3",
+  "patience": 50,
+  "speed": 0.159,
+  "hasty": 0.322,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   120.0,
+   200.0
+  ],
+  [
+   113.0,
+   170.0
+  ],
+  [
+   60.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:48+00:00",
+ "seconds": 6.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   113.2,
+   229.1
+  ],
+  [
+   121.2,
+   168.0
+  ],
+  [
+   58.8,
+   301.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  32,
+  294
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue screen with white and green regions; text near center unreadable; target not yet seen.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1338,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current fixation shows a word like 'banana' on left, not Beans; need to check other items",
+   "decision": "fixate",
+   "x": 113,
+   "y": 170,
+   "belief_present": 30,
+   "fx": 113.2,
+   "fy": 229.1,
+   "in_tok": 1391,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left list shows fragments like 'aqua' and 'con', 'banana'; Beans not seen yet, check list below",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 121.2,
+   "fy": 168.0,
+   "in_tok": 1429,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current fixation shows Beans label in red circle, appears to match target.",
+   "decision": "found",
+   "x": 32,
+   "y": 294,
+   "belief_present": 92,
+   "fx": 58.8,
+   "fy": 301.7,
+   "in_tok": 1477,
+   "out_tok": 54
+  }
+ ]
+}

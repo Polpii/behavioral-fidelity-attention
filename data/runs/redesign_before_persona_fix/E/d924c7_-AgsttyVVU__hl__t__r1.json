@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "d924c7_-AgsttyVVU__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "30b73f",
+  "patience": 38,
+  "speed": 0.05,
+  "hasty": 0.038,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   1200.0,
+   450.0
+  ],
+  [
+   1160.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:26+00:00",
+ "seconds": 11.3,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1129.9,
+   542.2
+  ],
+  [
+   1166.5,
+   605.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1190,
+  640
+ ],
+ "steps": [
+  {
+   "observation": "Central dark panel with white outline; text unreadable in periphery; large colored blobs on sides.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 450,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2630,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on right panel with small text 'FROGE...' unreadable; need to check other panels for The Vault.",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 1129.9,
+   "fy": 542.2,
+   "in_tok": 2685,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on right poster; 'THE VAUL' title visible below circle, matches target",
+   "decision": "found",
+   "x": 1190,
+   "y": 640,
+   "belief_present": 92,
+   "fx": 1166.5,
+   "fy": 605.8,
+   "in_tok": 2732,
+   "out_tok": 61
+  }
+ ]
+}

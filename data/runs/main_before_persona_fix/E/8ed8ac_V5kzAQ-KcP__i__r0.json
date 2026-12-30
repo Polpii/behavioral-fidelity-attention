@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   560.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   866.0,
+   386.0
+  ],
+  [
+   880.0,
+   465.0
+  ],
+  [
+   870.0,
+   540.0
+  ],
+  [
+   840.0,
+   603.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:09:06+00:00",
+ "seconds": 14.0,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   310.2,
+   523.0
+  ],
+  [
+   927.4,
+   393.8
+  ],
+  [
+   867.3,
+   378.6
+  ],
+  [
+   885.5,
+   473.9
+  ],
+  [
+   868.5,
+   541.5
+  ],
+  [
+   842.6,
+   595.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  830,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Central area is blank white; blurred periphery shows blue band at top, nothing target-like yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1935,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower-left area blank white; blurred periphery shows no target-like element yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 310.2,
+   "fy": 523.0,
+   "in_tok": 1989,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows a menu with Down, Up, Mute, Next items; target text unclear here.",
+   "decision": "fixate",
+   "x": 866,
+   "y": 386,
+   "belief_present": 45,
+   "fx": 927.4,
+   "fy": 393.8,
+   "in_tok": 2025,
+   "out_tok": 69
+  },
+  {
+   "observation": "Menu items Volume Down/Up/Mute visible; Monitor Off not seen yet, likely lower in menu list.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 465,
+   "belief_present": 60,
+   "fx": 867.3,
+   "fy": 378.6,
+   "in_tok": 2065,
+   "out_tok": 74
+  },
+  {
+   "observation": "Menu visible with Media and Opacity items; Monitor Off not seen yet, check lower menu area.",
+   "decision": "fixate",
+   "x": 870,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 885.5,
+   "fy": 473.9,
+   "in_tok": 2115,
+   "out_tok": 73
+  },
+  {
+   "observation": "Menu list visible; Monitor: Off appears just below Win: Toggle Topmost, near gaze.",
+   "decision": "fixate",
+   "x": 840,
+   "y": 603,
+   "belief_present": 80,
+   "fx": 868.5,
+   "fy": 541.5,
+   "in_tok": 2159,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze near Monitor: Off line in menu; text appears sharp, matching target",
+   "decision": "found",
+   "x": 830,
+   "y": 603,
+   "belief_present": 95,
+   "fx": 842.6,
+   "fy": 595.6,
+   "in_tok": 2204,
+   "out_tok": 59
+  }
+ ]
+}

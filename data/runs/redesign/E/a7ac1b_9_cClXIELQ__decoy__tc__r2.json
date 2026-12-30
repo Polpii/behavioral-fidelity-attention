@@ -14,9 +14,9 @@
  "persona": {
   "pid": "fbdb15",
   "patience": 46,
-  "speed": 0.084,
-  "hasty": 0.135,
-  "hasty_above_median": true
+  "speed": 0.102,
+  "hasty": 0.12,
+  "hasty_above_median": false
  },
  "intended": [
   [
@@ -24,36 +24,56 @@
    220.0
   ],
   [
-   220.0,
-   430.0
+   262.0,
+   440.0
   ],
   [
    240.0,
-   160.0
+   425.0
   ],
   [
-   230.0,
-   90.0
-  ],
-  [
-   165.0,
-   92.0
-  ],
-  [
-   260.0,
+   237.0,
    560.0
   ],
   [
-   240.0,
+   259.0,
    630.0
   ],
   [
-   244.0,
-   626.0
+   251.0,
+   600.0
+  ],
+  [
+   200.0,
+   628.0
+  ],
+  [
+   190.0,
+   628.0
+  ],
+  [
+   180.0,
+   628.0
+  ],
+  [
+   187.0,
+   628.0
+  ],
+  [
+   150.0,
+   628.0
+  ],
+  [
+   150.0,
+   628.0
+  ],
+  [
+   100.0,
+   628.0
   ]
  ],
- "recorded_at": "2026-12-10T16:38:48+00:00",
- "seconds": 15.7,
+ "recorded_at": "2026-12-30T16:20:06+00:00",
+ "seconds": 22.8,
  "W": 542,
  "H": 670,
  "fixations": [
@@ -66,138 +86,213 @@
    234.8
   ],
   [
-   225.3,
-   468.1
+   267.4,
+   479.1
   ],
   [
-   228.5,
-   157.0
+   237.7,
+   424.4
   ],
   [
-   241.3,
-   92.8
+   259.9,
+   565.6
   ],
   [
-   156.0,
-   95.4
+   251.4,
+   632.8
   ],
   [
-   281.0,
-   565.9
+   252.4,
+   600.4
   ],
   [
-   244.1,
-   626.8
+   203.2,
+   625.5
   ],
   [
-   243.9,
-   626.0
+   187.8,
+   628.2
+  ],
+  [
+   180.2,
+   627.8
+  ],
+  [
+   188.1,
+   629.2
+  ],
+  [
+   158.1,
+   629.5
+  ],
+  [
+   150.8,
+   629.0
+  ],
+  [
+   89.8,
+   622.8
   ]
  ],
  "decision": "found",
  "answer": [
-  200,
-  628
+  143,
+  627
  ],
  "steps": [
   {
-   "observation": "Blurred UI menu with text lines; 'Windows start' and 'Code' visible nearby, no Language yet.",
+   "observation": "Blurred text lines visible; center reads 'Windows start' and 'Code'; no Language seen yet.",
    "decision": "fixate",
    "x": 271,
    "y": 220,
    "belief_present": 60,
    "fx": 271.0,
    "fy": 335.0,
-   "in_tok": 1409,
-   "out_tok": 72
+   "in_tok": 1404,
+   "out_tok": 69
   },
   {
-   "observation": "Blurred menu items visible; 'Dock in floating' and 'Windows start' seen, no Language yet.",
+   "observation": "Menu items visible: 'lock in floating', 'Windows start', 'Code'; no Language yet.",
    "decision": "fixate",
-   "x": 220,
-   "y": 430,
-   "belief_present": 60,
+   "x": 262,
+   "y": 440,
+   "belief_present": 70,
    "fx": 262.0,
    "fy": 234.8,
-   "in_tok": 1470,
-   "out_tok": 70
-  },
-  {
-   "observation": "Current view shows 'line' and 'ange by' items; no Language visible yet, check upper menu items.",
-   "decision": "fixate",
-   "x": 240,
-   "y": 160,
-   "belief_present": 60,
-   "fx": 225.3,
-   "fy": 468.1,
-   "in_tok": 1516,
-   "out_tok": 67
-  },
-  {
-   "observation": "Current view shows 'sound', 'dock in floating', and blurred items; no Language visible yet, check upper menu.",
-   "decision": "fixate",
-   "x": 230,
-   "y": 90,
-   "belief_present": 40,
-   "fx": 228.5,
-   "fy": 157.0,
-   "in_tok": 1559,
-   "out_tok": 77
-  },
-  {
-   "observation": "Highlighted row under gaze shows a partial word ending 'ce'; need to read it closely.",
-   "decision": "fixate",
-   "x": 165,
-   "y": 92,
-   "belief_present": 40,
-   "fx": 241.3,
-   "fy": 92.8,
-   "in_tok": 1607,
-   "out_tok": 373
-  },
-  {
-   "observation": "Current view shows 'Snooze' sharp in the highlighted row; no Language visible yet, check lower menu items.",
-   "decision": "fixate",
-   "x": 260,
-   "y": 560,
-   "belief_present": 45,
-   "fx": 156.0,
-   "fy": 95.4,
-   "in_tok": 1648,
-   "out_tok": 77
-  },
-  {
-   "observation": "Current view shows 'n Top' in sharp circle; lower menu items blurred, no Language yet.",
-   "decision": "fixate",
-   "x": 240,
-   "y": 630,
-   "belief_present": 45,
-   "fx": 281.0,
-   "fy": 565.9,
-   "in_tok": 1696,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze on blurred item near bottom reads 'uage' partially, likely Language; orange area to right.",
-   "decision": "fixate",
-   "x": 244,
-   "y": 626,
-   "belief_present": 70,
-   "fx": 244.1,
-   "fy": 626.8,
-   "in_tok": 1739,
+   "in_tok": 1462,
    "out_tok": 68
   },
   {
-   "observation": "Gaze on bottom item reads partial 'uage', likely Language; looks matching, confirm.",
-   "decision": "found",
+   "observation": "Menu items above and below gaze; the item near y=425 is unread, so I'll check it.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 425,
+   "belief_present": 60,
+   "fx": 267.4,
+   "fy": 479.1,
+   "in_tok": 1506,
+   "out_tok": 284
+  },
+  {
+   "observation": "Current center reads 'eline' or 'Code' area; target 'Language' not yet seen; menu continues below and above.",
+   "decision": "fixate",
+   "x": 237,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 237.7,
+   "fy": 424.4,
+   "in_tok": 1545,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current center reads 'on Top'; menu items above and below still unread, target not seen.",
+   "decision": "fixate",
+   "x": 259,
+   "y": 630,
+   "belief_present": 55,
+   "fx": 259.9,
+   "fy": 565.6,
+   "in_tok": 1593,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows blurred text 'age' at bottom; word near bottom unread, need closer look",
+   "decision": "fixate",
+   "x": 251,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 251.4,
+   "fy": 632.8,
+   "in_tok": 1630,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at bottom menu item; 'age' blurred text, likely 'Language' partly visible; need closer look",
+   "decision": "fixate",
    "x": 200,
    "y": 628,
+   "belief_present": 60,
+   "fx": 252.4,
+   "fy": 600.4,
+   "in_tok": 1672,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom item reads blurred 'guage' near gaze; likely Language, need closer look",
+   "decision": "fixate",
+   "x": 190,
+   "y": 628,
+   "belief_present": 70,
+   "fx": 203.2,
+   "fy": 625.5,
+   "in_tok": 1719,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom item near gaze reads 'anguage', likely Language; need closer look to confirm.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 628,
    "belief_present": 85,
-   "fx": 243.9,
-   "fy": 626.0,
-   "in_tok": 1783,
+   "fx": 187.8,
+   "fy": 628.2,
+   "in_tok": 1758,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom item near gaze reads 'anguage', likely the Language label; needs closer check.",
+   "decision": "fixate",
+   "x": 187,
+   "y": 628,
+   "belief_present": 85,
+   "fx": 180.2,
+   "fy": 627.8,
+   "in_tok": 1799,
    "out_tok": 64
+  },
+  {
+   "observation": "Bottom item near gaze reads 'anguage' but still blurred; need sharper check on its first letter.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 628,
+   "belief_present": 85,
+   "fx": 188.1,
+   "fy": 629.2,
+   "in_tok": 1839,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom item near gaze reads 'anguage' but first letter still unclear; need closer look.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 628,
+   "belief_present": 85,
+   "fx": 158.1,
+   "fy": 629.5,
+   "in_tok": 1883,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom item near gaze reads 'anguage' but first letter still unclear; need closer look at it.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 628,
+   "belief_present": 85,
+   "fx": 150.8,
+   "fy": 629.0,
+   "in_tok": 1924,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left menu item reads 'Language' under the gaze, in sharp view.",
+   "decision": "found",
+   "x": 143,
+   "y": 627,
+   "belief_present": 95,
+   "fx": 89.8,
+   "fy": 622.8,
+   "in_tok": 1967,
+   "out_tok": 260
   }
  ]
 }

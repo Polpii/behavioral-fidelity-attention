@@ -13,35 +13,35 @@
  "max_steps": 70,
  "persona": {
   "pid": "05c574",
-  "patience": 18,
-  "speed": -0.174,
-  "hasty": 0.063,
+  "patience": 19,
+  "speed": -0.181,
+  "hasty": 0.056,
   "hasty_above_median": false
  },
  "intended": [
   [
    206.0,
-   200.0
-  ],
-  [
-   205.0,
-   440.0
-  ],
-  [
-   120.0,
    120.0
   ],
   [
-   206.0,
-   50.0
+   205.0,
+   300.0
   ],
   [
-   197.0,
+   200.0,
+   437.0
+  ],
+  [
+   209.0,
    40.0
+  ],
+  [
+   240.0,
+   46.0
   ]
  ],
- "recorded_at": "2026-12-10T15:13:35+00:00",
- "seconds": 8.2,
+ "recorded_at": "2026-12-30T15:57:02+00:00",
+ "seconds": 8.7,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -50,97 +50,97 @@
    366.0
   ],
   [
-   205.3,
-   210.1
+   205.0,
+   135.0
   ],
   [
-   190.4,
-   461.7
+   194.6,
+   315.6
   ],
   [
-   146.7,
-   134.3
+   209.3,
+   442.0
   ],
   [
-   197.3,
-   35.1
+   175.1,
+   0.0
   ],
   [
-   197.3,
-   39.5
+   244.5,
+   38.7
   ]
  ],
  "decision": "found",
  "answer": [
-  197,
-  39
+  244,
+  38
  ],
  "steps": [
   {
-   "observation": "Central text about route planning; target is a short heading, not visible yet; check upper area.",
+   "observation": "Blurred text-heavy screen; central region shows route planning text, no clear match yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 200,
+   "y": 120,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1341,
-   "out_tok": 60
+   "out_tok": 62
   },
   {
-   "observation": "Blurred paragraph text around gaze; no clear Disclaimer heading yet; check lower area.",
+   "observation": "Current view shows text about improving user experience; no Disclaimer of Privacy heading visible yet",
    "decision": "fixate",
    "x": 205,
-   "y": 440,
-   "belief_present": 40,
-   "fx": 205.3,
-   "fy": 210.1,
-   "in_tok": 1390,
-   "out_tok": 67
-  },
-  {
-   "observation": "Blurred paragraph text around gaze; no Disclaimer heading seen yet; check lower-left area.",
-   "decision": "fixate",
-   "x": 120,
-   "y": 120,
-   "belief_present": 40,
-   "fx": 190.4,
-   "fy": 461.7,
-   "in_tok": 1433,
-   "out_tok": 74
-  },
-  {
-   "observation": "Gaze on paragraph text near top; no Disclaimer heading seen yet; the top header area is unexplored",
-   "decision": "fixate",
-   "x": 206,
-   "y": 50,
+   "y": 300,
    "belief_present": 45,
-   "fx": 146.7,
-   "fy": 134.3,
-   "in_tok": 1478,
+   "fx": 205.0,
+   "fy": 135.0,
+   "in_tok": 1392,
    "out_tok": 70
   },
   {
-   "observation": "Header bar at top shows title text near gaze; likely the target heading seen in red circle area, checking it closely.",
+   "observation": "Central text is route planning content; no Disclaimer of Privacy heading visible yet.",
    "decision": "fixate",
-   "x": 197,
+   "x": 200,
+   "y": 437,
+   "belief_present": 50,
+   "fx": 194.6,
+   "fy": 315.6,
+   "in_tok": 1433,
+   "out_tok": 62
+  },
+  {
+   "observation": "Central text is anonymized data paragraph; no Disclaimer heading seen yet, top bar blurred.",
+   "decision": "fixate",
+   "x": 209,
    "y": 40,
-   "belief_present": 60,
-   "fx": 197.3,
-   "fy": 35.1,
-   "in_tok": 1524,
+   "belief_present": 45,
+   "fx": 209.3,
+   "fy": 442.0,
+   "in_tok": 1471,
    "out_tok": 69
   },
   {
-   "observation": "Header bar text 'Disclaimer of Privacy' is inside the red circle at the top, matching the target heading exactly.",
+   "observation": "Top header shows 'Disclaimer of Pr...' partially under red circle; likely target heading visible at top.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 46,
+   "belief_present": 70,
+   "fx": 175.1,
+   "fy": 0.0,
+   "in_tok": 1516,
+   "out_tok": 70
+  },
+  {
+   "observation": "Header at top shows 'Disclaimer of Privacy' under current gaze, matching target text.",
    "decision": "found",
-   "x": 197,
-   "y": 39,
-   "belief_present": 95,
-   "fx": 197.3,
-   "fy": 39.5,
-   "in_tok": 1569,
-   "out_tok": 72
+   "x": 244,
+   "y": 38,
+   "belief_present": 92,
+   "fx": 244.5,
+   "fy": 38.7,
+   "in_tok": 1562,
+   "out_tok": 63
   }
  ]
 }

@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "2c9c76_6ecWykuqSJ",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c82cbb",
+  "patience": 17,
+  "speed": 0.413,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   120.0
+  ],
+  [
+   730.0,
+   110.0
+  ],
+  [
+   820.0,
+   300.0
+  ],
+  [
+   700.0,
+   320.0
+  ],
+  [
+   640.0,
+   430.0
+  ],
+  [
+   600.0,
+   542.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:23:55+00:00",
+ "seconds": 12.7,
+ "W": 887,
+ "H": 667,
+ "fixations": [
+  [
+   443.5,
+   333.5
+  ],
+  [
+   695.3,
+   166.4
+  ],
+  [
+   717.3,
+   107.0
+  ],
+  [
+   801.6,
+   287.4
+  ],
+  [
+   676.8,
+   330.4
+  ],
+  [
+   641.7,
+   440.5
+  ],
+  [
+   602.5,
+   540.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  651,
+  541
+ ],
+ "steps": [
+  {
+   "observation": "Blurred Google logo at centre; peripheral layout shows no clear Settings link yet",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 443.5,
+   "fy": 333.5,
+   "in_tok": 1701,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sidebar shows Actions/favorites tabs, Close all tabs, Hide tabs, Downloads; no Settings visible yet",
+   "decision": "fixate",
+   "x": 730,
+   "y": 110,
+   "belief_present": 40,
+   "fx": 695.3,
+   "fy": 166.4,
+   "in_tok": 1753,
+   "out_tok": 84
+  },
+  {
+   "observation": "Sidebar tabs visible; right edge partly cut off with blurred icons, no Settings read yet",
+   "decision": "fixate",
+   "x": 820,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 717.3,
+   "fy": 107.0,
+   "in_tok": 1808,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on empty right area; sidebar items left of it blurred, lower sidebar entries still unread",
+   "decision": "fixate",
+   "x": 700,
+   "y": 320,
+   "belief_present": 45,
+   "fx": 801.6,
+   "fy": 287.4,
+   "in_tok": 1851,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sidebar list continues downward; lower entries like Tiles and a blurred item near y=430 still unread.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 430,
+   "belief_present": 55,
+   "fx": 676.8,
+   "fy": 330.4,
+   "in_tok": 1894,
+   "out_tok": 74
+  },
+  {
+   "observation": "Sidebar list read down to Language and About; bottom entry near y=540 still blurred and unread.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 542,
+   "belief_present": 45,
+   "fx": 641.7,
+   "fy": 440.5,
+   "in_tok": 1939,
+   "out_tok": 202
+  },
+  {
+   "observation": "Gaze near bottom sidebar entry at y=540; Settings label appears right there, readable within red circle.",
+   "decision": "found",
+   "x": 651,
+   "y": 541,
+   "belief_present": 95,
+   "fx": 602.5,
+   "fy": 540.0,
+   "in_tok": 1981,
+   "out_tok": 67
+  }
+ ]
+}

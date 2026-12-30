@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "ef9433_0NejYkR3Za__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "bb1eec",
+  "patience": 31,
+  "speed": -0.033,
+  "hasty": 0.098,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   250.0,
+   340.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:37:01+00:00",
+ "seconds": 6.9,
+ "W": 1187,
+ "H": 666,
+ "fixations": [
+  [
+   593.5,
+   333.0
+  ],
+  [
+   288.7,
+   270.4
+  ],
+  [
+   243.0,
+   331.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  242,
+  331
+ ],
+ "steps": [
+  {
+   "observation": "Center region is dark red; peripheral blobs of colour, orange-outlined card to the right with text 'Hotel', nothing blue-background clearly seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 593.5,
+   "fy": 333.0,
+   "in_tok": 1954,
+   "out_tok": 87
+  },
+  {
+   "observation": "Current fixation shows Big Bang Theory card; target blue-background dexter card likely in blue area left-below.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 340,
+   "belief_present": 60,
+   "fx": 288.7,
+   "fy": 270.4,
+   "in_tok": 2030,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Dexter card; the red circle shows Dexter text on blue background, matching target.",
+   "decision": "found",
+   "x": 242,
+   "y": 331,
+   "belief_present": 95,
+   "fx": 243.0,
+   "fy": 331.1,
+   "in_tok": 2076,
+   "out_tok": 63
+  }
+ ]
+}

@@ -13,23 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "0ebc10",
-  "patience": 14,
-  "speed": -0.14,
-  "hasty": 0.311,
+  "patience": 17,
+  "speed": -0.136,
+  "hasty": 0.279,
   "hasty_above_median": true
  },
  "intended": [
   [
-   600.0,
+   560.0,
    490.0
-  ],
-  [
-   597.0,
-   573.0
   ]
  ],
- "recorded_at": "2026-12-10T16:24:36+00:00",
- "seconds": 9.8,
+ "recorded_at": "2026-12-30T16:00:32+00:00",
+ "seconds": 5.2,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -38,52 +34,37 @@
    450.0
   ],
   [
-   597.8,
-   499.8
-  ],
-  [
-   590.5,
-   591.0
+   556.8,
+   504.1
   ]
  ],
  "decision": "found",
  "answer": [
-  590,
-  575
+  597,
+  572
  ],
  "steps": [
   {
-   "observation": "Central nav bar visible with Calendar and News; a partly hidden item to the left, likely Welcome.",
+   "observation": "Navigation bar with Calendar and News visible; Welcome label likely to the left, partly hidden.",
    "decision": "fixate",
-   "x": 600,
+   "x": 560,
    "y": 490,
-   "belief_present": 60,
+   "belief_present": 55,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2549,
-   "out_tok": 68
+   "out_tok": 67
   },
   {
-   "observation": "Orange outlined element below nav bar reads Welcome, clearly visible in periphery.",
-   "decision": "fixate",
-   "x": 597,
-   "y": 573,
-   "belief_present": 85,
-   "fx": 597.8,
-   "fy": 499.8,
-   "in_tok": 2606,
-   "out_tok": 63
-  },
-  {
-   "observation": "Orange outlined element at center reads Welcome, currently under gaze.",
+   "observation": "Welcome label visible just below nav bar, orange highlighted; reads Welcome-like text.",
    "decision": "found",
-   "x": 590,
-   "y": 575,
-   "belief_present": 95,
-   "fx": 590.5,
-   "fy": 591.0,
-   "in_tok": 2645,
-   "out_tok": 60
+   "x": 597,
+   "y": 572,
+   "belief_present": 85,
+   "fx": 556.8,
+   "fy": 504.1,
+   "in_tok": 2605,
+   "out_tok": 63
   }
  ]
 }

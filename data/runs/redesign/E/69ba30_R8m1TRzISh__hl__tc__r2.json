@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "fdbc2d",
-  "patience": 26,
+  "patience": 34,
   "speed": 0.389,
-  "hasty": 0.103,
+  "hasty": 0.088,
   "hasty_above_median": false
  },
  "intended": [
@@ -24,16 +24,20 @@
    200.0
   ],
   [
-   205.0,
-   95.0
+   200.0,
+   110.0
   ],
   [
    150.0,
-   90.0
+   92.0
+  ],
+  [
+   120.0,
+   92.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:06+00:00",
- "seconds": 7.8,
+ "recorded_at": "2026-12-30T16:20:10+00:00",
+ "seconds": 7.3,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -46,22 +50,26 @@
    179.5
   ],
   [
-   188.7,
-   105.9
+   186.6,
+   118.9
   ],
   [
-   153.2,
-   88.0
+   153.4,
+   89.8
+  ],
+  [
+   127.6,
+   91.8
   ]
  ],
  "decision": "found",
  "answer": [
-  130,
+  110,
   92
  ],
  "steps": [
   {
-   "observation": "Central keypad visible with digits 2, 5, 8; top area blurred, no clear target text yet.",
+   "observation": "Central pin-pad digits visible; target label not yet seen, checking upper area.",
    "decision": "fixate",
    "x": 206,
    "y": 200,
@@ -69,40 +77,51 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1336,
-   "out_tok": 67
+   "out_tok": 60
   },
   {
-   "observation": "Gaze near top dialog text; reads 'your initial pin code' and 'FotoX', not target yet.",
+   "observation": "Gaze near top dialog text; 'Enter Pin Code' heading not yet readable, checking the blurred title area above.",
    "decision": "fixate",
-   "x": 205,
-   "y": 95,
-   "belief_present": 45,
+   "x": 200,
+   "y": 110,
+   "belief_present": 60,
    "fx": 199.5,
    "fy": 179.5,
-   "in_tok": 1392,
+   "in_tok": 1385,
    "out_tok": 74
   },
   {
-   "observation": "Gaze near 'Code' text at top; orange box highlights 'Code' label, likely 'Enter Pin Code' region, needs closer check.",
+   "observation": "Gaze near title; orange box highlights 'Code' text at top, likely the target label.",
    "decision": "fixate",
    "x": 150,
-   "y": 90,
+   "y": 92,
    "belief_present": 70,
-   "fx": 188.7,
-   "fy": 105.9,
-   "in_tok": 1437,
-   "out_tok": 82
+   "fx": 186.6,
+   "fy": 118.9,
+   "in_tok": 1435,
+   "out_tok": 62
   },
   {
-   "observation": "Orange box highlights 'Pin Code' text near top; current gaze on it, reads partially, needs confirmation of full label.",
-   "decision": "found",
-   "x": 130,
+   "observation": "Gaze near orange-boxed 'Pin Code' text at top; label appears to read Enter Pin Code but needs closer check.",
+   "decision": "fixate",
+   "x": 120,
    "y": 92,
    "belief_present": 85,
-   "fx": 153.2,
-   "fy": 88.0,
-   "in_tok": 1495,
-   "out_tok": 73
+   "fx": 153.4,
+   "fy": 89.8,
+   "in_tok": 1473,
+   "out_tok": 77
+  },
+  {
+   "observation": "Orange-boxed label near top-left reads 'nter Pin Code', seems to be the target; verifying closely.",
+   "decision": "found",
+   "x": 110,
+   "y": 92,
+   "belief_present": 92,
+   "fx": 127.6,
+   "fy": 91.8,
+   "in_tok": 1526,
+   "out_tok": 69
   }
  ]
 }

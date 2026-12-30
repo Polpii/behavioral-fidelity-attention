@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "5fb771_Lyiwb7RPms__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a78aeb",
+  "patience": 40,
+  "speed": 0.363,
+  "hasty": 0.263,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   200.0
+  ],
+  [
+   400.0,
+   210.0
+  ],
+  [
+   300.0,
+   208.0
+  ],
+  [
+   225.0,
+   207.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:23:15+00:00",
+ "seconds": 19.1,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   396.8,
+   137.0
+  ],
+  [
+   395.6,
+   217.6
+  ],
+  [
+   302.3,
+   206.6
+  ],
+  [
+   234.0,
+   213.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  227,
+  207
+ ],
+ "steps": [
+  {
+   "observation": "Sharp view shows a headline 'Capito visits Logan Co...' not 'sports'; need to check other items.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2550,
+   "out_tok": 71
+  },
+  {
+   "observation": "Red header with nav items OPINION and FEATURES; no sports label seen yet near gaze.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 210,
+   "belief_present": 40,
+   "fx": 396.8,
+   "fy": 137.0,
+   "in_tok": 2610,
+   "out_tok": 65
+  },
+  {
+   "observation": "Nav bar partially visible; a label cut off at left reads 'TS', possibly SPORTS, left of OPINION.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 208,
+   "belief_present": 45,
+   "fx": 395.6,
+   "fy": 217.6,
+   "in_tok": 2651,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows orange nav item at left reading 'ORTS', likely SPORTS, partly obscured by circle.",
+   "decision": "fixate",
+   "x": 225,
+   "y": 207,
+   "belief_present": 70,
+   "fx": 302.3,
+   "fy": 206.6,
+   "in_tok": 2701,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze shows orange highlighted nav item reading SPORTS clearly in sharp view.",
+   "decision": "found",
+   "x": 227,
+   "y": 207,
+   "belief_present": 95,
+   "fx": 234.0,
+   "fy": 213.9,
+   "in_tok": 2751,
+   "out_tok": 64
+  }
+ ]
+}

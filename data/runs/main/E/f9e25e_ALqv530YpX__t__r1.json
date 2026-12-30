@@ -13,19 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "d485f4",
-  "patience": 33,
-  "speed": -0.061,
-  "hasty": 0.271,
+  "patience": 31,
+  "speed": -0.069,
+  "hasty": 0.28,
   "hasty_above_median": true
  },
  "intended": [
   [
    400.0,
    200.0
+  ],
+  [
+   428.0,
+   225.0
   ]
  ],
- "recorded_at": "2026-12-10T15:23:04+00:00",
- "seconds": 2.8,
+ "recorded_at": "2026-12-30T16:02:53+00:00",
+ "seconds": 4.4,
  "W": 530,
  "H": 667,
  "fixations": [
@@ -36,35 +40,50 @@
   [
    377.5,
    196.0
+  ],
+  [
+   432.9,
+   223.2
   ]
  ],
  "decision": "found",
  "answer": [
-  430,
-  225
+  425,
+  224
  ],
  "steps": [
   {
-   "observation": "Center shows dropdown 'Microsoft Sans Serif' and checkbox; no legible 80 % visible yet.",
+   "observation": "Center shows dropdown 'Microsoft Sans Serif' and a checkbox; no clear '80 %' nearby yet.",
    "decision": "fixate",
    "x": 400,
    "y": 200,
-   "belief_present": 50,
+   "belief_present": 40,
    "fx": 265.0,
    "fy": 333.5,
    "in_tok": 1381,
-   "out_tok": 74
+   "out_tok": 77
   },
   {
-   "observation": "Current view shows 80% label in right column near Normal row, readable within circle.",
-   "decision": "found",
-   "x": 430,
+   "observation": "Current gaze shows '20%' and '40%' area; '80%' appears at right near Normal row, reading uncertain.",
+   "decision": "fixate",
+   "x": 428,
    "y": 225,
-   "belief_present": 90,
+   "belief_present": 70,
    "fx": 377.5,
    "fy": 196.0,
-   "in_tok": 1444,
-   "out_tok": 56
+   "in_tok": 1447,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows '80%' dropdown at right near Normal row, reading fairly clear.",
+   "decision": "found",
+   "x": 425,
+   "y": 224,
+   "belief_present": 90,
+   "fx": 432.9,
+   "fy": 223.2,
+   "in_tok": 1496,
+   "out_tok": 63
   }
  ]
 }

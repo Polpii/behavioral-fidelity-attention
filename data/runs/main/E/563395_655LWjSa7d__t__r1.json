@@ -13,22 +13,22 @@
  "max_steps": 70,
  "persona": {
   "pid": "0ebc10",
-  "patience": 14,
-  "speed": -0.14,
-  "hasty": 0.311,
+  "patience": 17,
+  "speed": -0.136,
+  "hasty": 0.279,
   "hasty_above_median": true
  },
  "intended": [
   [
-   520.0,
+   600.0,
    490.0
   ],
   [
-   590.0,
-   572.0
+   597.0,
+   575.0
   ]
  ],
- "recorded_at": "2026-12-10T15:17:48+00:00",
+ "recorded_at": "2026-12-30T16:00:04+00:00",
  "seconds": 7.1,
  "W": 1350,
  "H": 900,
@@ -38,52 +38,52 @@
    450.0
   ],
   [
-   515.8,
-   508.5
+   597.8,
+   499.8
   ],
   [
-   581.4,
-   596.0
+   590.4,
+   593.5
   ]
  ],
  "decision": "found",
  "answer": [
-  581,
-  574
+  590,
+  573
  ],
  "steps": [
   {
-   "observation": "Navigation bar with partial labels Calendar and News visible; Welcome likely to the left.",
+   "observation": "Navigation bar with Calendar and News visible; a word starting with 'Wel' may be left of Calendar",
    "decision": "fixate",
-   "x": 520,
+   "x": 600,
    "y": 490,
-   "belief_present": 60,
+   "belief_present": 40,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2549,
-   "out_tok": 64
+   "out_tok": 69
   },
   {
-   "observation": "Welcome text appears just below nav bar, partially legible at center-left.",
+   "observation": "Welcome text visible below nav bar, left-center, appears to be the target.",
    "decision": "fixate",
-   "x": 590,
-   "y": 572,
-   "belief_present": 60,
-   "fx": 515.8,
-   "fy": 508.5,
-   "in_tok": 2602,
-   "out_tok": 57
+   "x": 597,
+   "y": 575,
+   "belief_present": 75,
+   "fx": 597.8,
+   "fy": 499.8,
+   "in_tok": 2607,
+   "out_tok": 63
   },
   {
-   "observation": "Welcome text is visible at center, directly under the gaze point, legible now.",
+   "observation": "Welcome text is sharp in the gaze circle, matching the target label.",
    "decision": "found",
-   "x": 581,
-   "y": 574,
+   "x": 590,
+   "y": 573,
    "belief_present": 95,
-   "fx": 581.4,
-   "fy": 596.0,
-   "in_tok": 2635,
-   "out_tok": 56
+   "fx": 590.4,
+   "fy": 593.5,
+   "in_tok": 2641,
+   "out_tok": 55
   }
  ]
 }

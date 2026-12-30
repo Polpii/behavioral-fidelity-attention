@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
    300.0,
-   360.0
+   380.0
   ],
   [
-   300.0,
+   315.0,
    385.0
   ]
  ],
- "recorded_at": "2026-12-10T16:20:46+00:00",
- "seconds": 5.9,
+ "recorded_at": "2026-12-30T15:54:40+00:00",
+ "seconds": 5.3,
  "W": 1186,
  "H": 665,
  "fixations": [
@@ -39,51 +39,51 @@
   ],
   [
    301.4,
-   298.3
+   317.8
   ],
   [
-   302.8,
-   371.7
+   317.2,
+   374.5
   ]
  ],
  "decision": "found",
  "answer": [
-  316,
-  385
+  317,
+  384
  ],
  "steps": [
   {
-   "observation": "Center is empty dark; blurred blue clusters left and right, orange patch upper right.",
+   "observation": "Blurred blue clusters left and right; orange patch upper right; no visible button yet.",
    "decision": "fixate",
    "x": 300,
-   "y": 360,
-   "belief_present": 30,
+   "y": 380,
+   "belief_present": 40,
    "fx": 593.0,
    "fy": 332.5,
    "in_tok": 1973,
    "out_tok": 62
   },
   {
-   "observation": "Current view shows menu buttons left; Lookup-like button at bottom of left stack, unclear text.",
+   "observation": "Left cluster shows several blue buttons; Lookup button visible at bottom, unread.",
    "decision": "fixate",
-   "x": 300,
+   "x": 315,
    "y": 385,
-   "belief_present": 45,
+   "belief_present": 60,
    "fx": 301.4,
-   "fy": 298.3,
+   "fy": 317.8,
    "in_tok": 2024,
-   "out_tok": 72
+   "out_tok": 63
   },
   {
-   "observation": "Gaze on left button stack; Lookup button appears under gaze, text reads Lookup-like",
+   "observation": "Lookup button sits under gaze in left cluster, matches target text and style.",
    "decision": "found",
-   "x": 316,
-   "y": 385,
-   "belief_present": 85,
-   "fx": 302.8,
-   "fy": 371.7,
-   "in_tok": 2067,
-   "out_tok": 63
+   "x": 317,
+   "y": 384,
+   "belief_present": 90,
+   "fx": 317.2,
+   "fy": 374.5,
+   "in_tok": 2063,
+   "out_tok": 56
   }
  ]
 }

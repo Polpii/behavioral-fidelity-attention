@@ -13,18 +13,18 @@
  "max_steps": 70,
  "persona": {
   "pid": "de1b9f",
-  "patience": 37,
-  "speed": 0.484,
-  "hasty": 0.492,
+  "patience": 38,
+  "speed": 0.495,
+  "hasty": 0.508,
   "hasty_above_median": true
  },
  "intended": [
   [
    200.0,
-   185.0
+   180.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:15+00:00",
+ "recorded_at": "2026-12-30T16:20:24+00:00",
  "seconds": 2.6,
  "W": 412,
  "H": 732,
@@ -34,37 +34,37 @@
    366.0
   ],
   [
-   192.3,
-   194.4
+   192.1,
+   189.7
   ]
  ],
  "decision": "found",
  "answer": [
-  206,
+  204,
   175
  ],
  "steps": [
   {
-   "observation": "Center is empty dark grey; blurred bright patches at top and bottom corners, nothing readable yet.",
+   "observation": "Central area is plain dark grey; blurred bright patches at top and bottom corners, nothing readable yet.",
    "decision": "fixate",
    "x": 200,
-   "y": 185,
+   "y": 180,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1345,
-   "out_tok": 73
+   "out_tok": 69
   },
   {
-   "observation": "Orange-boxed VIEW button sits right at current gaze, reads as target.",
+   "observation": "Orange-outlined button labelled VIEW is right under my gaze, matching target text.",
    "decision": "found",
-   "x": 206,
+   "x": 204,
    "y": 175,
    "belief_present": 92,
-   "fx": 192.3,
-   "fy": 194.4,
-   "in_tok": 1402,
-   "out_tok": 58
+   "fx": 192.1,
+   "fy": 189.7,
+   "in_tok": 1403,
+   "out_tok": 65
   }
  ]
 }

@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "862bf5_YQDZjKEFs9__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "7f761a",
+  "patience": 36,
+  "speed": 0.414,
+  "hasty": 0.173,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   455.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:43+00:00",
+ "seconds": 2.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   197.1,
+   457.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  211,
+  456
+ ],
+ "steps": [
+  {
+   "observation": "Central text reads 'tap INSTALL to get Awesome Stickers'; the orange button below is likely the install target.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 455,
+   "belief_present": 60,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1337,
+   "out_tok": 72
+  },
+  {
+   "observation": "Orange button labelled INSTALL is visible under gaze, matches target text.",
+   "decision": "found",
+   "x": 211,
+   "y": 456,
+   "belief_present": 92,
+   "fx": 197.1,
+   "fy": 457.0,
+   "in_tok": 1398,
+   "out_tok": 57
+  }
+ ]
+}

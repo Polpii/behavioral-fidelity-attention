@@ -1,0 +1,336 @@
+{
+ "agent": "E",
+ "task_id": "a44943_X8iVN9cL-B__decoy",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3ddd24",
+  "patience": 31,
+  "speed": -0.244,
+  "hasty": 0.25,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   880.0,
+   300.0
+  ],
+  [
+   960.0,
+   300.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   780.0,
+   280.0
+  ],
+  [
+   789.0,
+   340.0
+  ],
+  [
+   790.0,
+   420.0
+  ],
+  [
+   760.0,
+   470.0
+  ],
+  [
+   770.0,
+   520.0
+  ],
+  [
+   768.0,
+   600.0
+  ],
+  [
+   700.0,
+   640.0
+  ],
+  [
+   640.0,
+   520.0
+  ],
+  [
+   600.0,
+   420.0
+  ],
+  [
+   740.0,
+   560.0
+  ],
+  [
+   900.0,
+   600.0
+  ],
+  [
+   1090.0,
+   470.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:35:15+00:00",
+ "seconds": 48.5,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   869.4,
+   302.3
+  ],
+  [
+   970.4,
+   305.5
+  ],
+  [
+   1111.0,
+   271.7
+  ],
+  [
+   789.7,
+   340.3
+  ],
+  [
+   789.1,
+   339.9
+  ],
+  [
+   770.6,
+   421.5
+  ],
+  [
+   776.5,
+   468.7
+  ],
+  [
+   768.1,
+   513.3
+  ],
+  [
+   777.2,
+   604.4
+  ],
+  [
+   702.2,
+   644.3
+  ],
+  [
+   634.0,
+   538.2
+  ],
+  [
+   596.9,
+   432.4
+  ],
+  [
+   768.9,
+   564.4
+  ],
+  [
+   916.1,
+   601.4
+  ],
+  [
+   1092.6,
+   476.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1092,
+  476
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view; central sharp area shows a person sitting with legs, no readable text yet.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2667,
+   "out_tok": 67
+  },
+  {
+   "observation": "Central sharp area shows man with sunglasses; partial text 'W' and 'ORIGINAL' visible nearby to the right.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 869.4,
+   "fy": 302.3,
+   "in_tok": 2723,
+   "out_tok": 82
+  },
+  {
+   "observation": "Sharp view shows 'THE WALL ORIGINAL' poster, not Good Omens; 'peaky' text nearby.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 970.4,
+   "fy": 305.5,
+   "in_tok": 2776,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current view shows Grand Tour Prime Original poster; Good Omens poster likely near the left-center figures area, text unread.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 1111.0,
+   "fy": 271.7,
+   "in_tok": 2830,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows a man in white suit; title text not readable yet, possibly Good Omens poster.",
+   "decision": "fixate",
+   "x": 789,
+   "y": 340,
+   "belief_present": 60,
+   "fx": 789.7,
+   "fy": 340.3,
+   "in_tok": 2881,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows man in white suit; title text not readable, poster below may say Good Omens.",
+   "decision": "fixate",
+   "x": 790,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 789.1,
+   "fy": 339.9,
+   "in_tok": 2924,
+   "out_tok": 64
+  },
+  {
+   "observation": "Man in white suit poster; title text below figures not yet readable, likely lower poster area.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 770.6,
+   "fy": 421.5,
+   "in_tok": 2964,
+   "out_tok": 62
+  },
+  {
+   "observation": "Man in white suit poster; title text below figures still unreadable, likely lower poster area.",
+   "decision": "fixate",
+   "x": 770,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 776.5,
+   "fy": 468.7,
+   "in_tok": 3002,
+   "out_tok": 62
+  },
+  {
+   "observation": "Good Omens poster likely lies below the figures; title text still unreadable, need to check lower poster area.",
+   "decision": "fixate",
+   "x": 768,
+   "y": 600,
+   "belief_present": 70,
+   "fx": 768.1,
+   "fy": 513.3,
+   "in_tok": 3040,
+   "out_tok": 67
+  },
+  {
+   "observation": "Globe artwork below figures; title text not yet readable, likely lower poster area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 777.2,
+   "fy": 604.4,
+   "in_tok": 3083,
+   "out_tok": 60
+  },
+  {
+   "observation": "Globe artwork at gaze; title text still unreadable, lower poster edge near bottom.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 520,
+   "belief_present": 60,
+   "fx": 702.2,
+   "fy": 644.3,
+   "in_tok": 3119,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on globe artwork left of figures; no readable title here, text unreadable in periphery.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 634.0,
+   "fy": 538.2,
+   "in_tok": 3159,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on empty dark area left of poster; price text 'for \u20ac5.99' visible above, title unreadable.",
+   "decision": "fixate",
+   "x": 740,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 596.9,
+   "fy": 432.4,
+   "in_tok": 3200,
+   "out_tok": 69
+  },
+  {
+   "observation": "Globe artwork under gaze; title text still unreadable, Good Omens poster likely elsewhere in lower area",
+   "decision": "fixate",
+   "x": 900,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 768.9,
+   "fy": 564.4,
+   "in_tok": 3245,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on dark globe area right of figures; title text still unreadable, poster region unclear.",
+   "decision": "fixate",
+   "x": 1090,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 916.1,
+   "fy": 601.4,
+   "in_tok": 3292,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Good Omens poster at red circle; 'AMAZON ORIGINAL' and Good Omens title visible, matching target.",
+   "decision": "found",
+   "x": 1092,
+   "y": 476,
+   "belief_present": 92,
+   "fx": 1092.6,
+   "fy": 476.7,
+   "in_tok": 3333,
+   "out_tok": 79
+  }
+ ]
+}

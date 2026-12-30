@@ -13,19 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "b07d73",
-  "patience": 18,
-  "speed": 0.113,
-  "hasty": 0.216,
+  "patience": 20,
+  "speed": 0.11,
+  "hasty": 0.219,
   "hasty_above_median": true
  },
  "intended": [
   [
-   206.0,
-   200.0
+   190.0,
+   330.0
+  ],
+  [
+   190.0,
+   330.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:07+00:00",
- "seconds": 2.8,
+ "recorded_at": "2026-12-30T15:56:37+00:00",
+ "seconds": 3.7,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -34,37 +38,52 @@
    366.0
   ],
   [
-   185.5,
-   209.7
+   185.1,
+   332.3
+  ],
+  [
+   189.6,
+   330.2
   ]
  ],
  "decision": "found",
  "answer": [
-  206,
-  330
+  190,
+  325
  ],
  "steps": [
   {
-   "observation": "Target is a yellow gear-like coin with a white 3; a similar gear-and-3 element sits near center under gaze.",
+   "observation": "Center shows a gear cluster with a white 3 on orange panel, close to target look.",
    "decision": "fixate",
-   "x": 206,
-   "y": 200,
-   "belief_present": 40,
+   "x": 190,
+   "y": 330,
+   "belief_present": 60,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1363,
-   "out_tok": 78
+   "out_tok": 61
   },
   {
-   "observation": "Gaze on the 2 coin; the 3 element below center looks like the target, needs closer check",
-   "decision": "found",
-   "x": 206,
+   "observation": "Current view shows gear cluster with white 3 inside orange panel, looks like target; verify closely.",
+   "decision": "fixate",
+   "x": 190,
    "y": 330,
-   "belief_present": 85,
-   "fx": 185.5,
-   "fy": 209.7,
-   "in_tok": 1425,
-   "out_tok": 67
+   "belief_present": 60,
+   "fx": 185.1,
+   "fy": 332.3,
+   "in_tok": 1413,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gear cluster with white 3 in orange panel at center; matches target closely.",
+   "decision": "found",
+   "x": 190,
+   "y": 325,
+   "belief_present": 92,
+   "fx": 189.6,
+   "fy": 330.2,
+   "in_tok": 1455,
+   "out_tok": 57
   }
  ]
 }

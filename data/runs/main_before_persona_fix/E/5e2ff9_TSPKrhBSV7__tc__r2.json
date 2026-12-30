@@ -1,0 +1,450 @@
+{
+ "agent": "E",
+ "task_id": "5e2ff9_TSPKrhBSV7",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "201918",
+  "patience": 21,
+  "speed": -0.148,
+  "hasty": 0.049,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   224.0,
+   180.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   120.0,
+   300.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   330.0,
+   600.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   120.0,
+   480.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   100.0,
+   150.0
+  ],
+  [
+   200.0,
+   520.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   330.0,
+   660.0
+  ],
+  [
+   360.0,
+   420.0
+  ],
+  [
+   360.0,
+   250.0
+  ],
+  [
+   380.0,
+   110.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   60.0,
+   120.0
+  ],
+  [
+   60.0,
+   110.0
+  ],
+  [
+   60.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:45:03+00:00",
+ "seconds": 30.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   224.2,
+   49.1
+  ],
+  [
+   217.1,
+   182.5
+  ],
+  [
+   293.0,
+   114.4
+  ],
+  [
+   127.6,
+   269.9
+  ],
+  [
+   303.3,
+   441.5
+  ],
+  [
+   328.6,
+   574.7
+  ],
+  [
+   163.2,
+   287.3
+  ],
+  [
+   107.5,
+   446.8
+  ],
+  [
+   296.9,
+   292.8
+  ],
+  [
+   99.3,
+   178.7
+  ],
+  [
+   256.0,
+   507.9
+  ],
+  [
+   115.1,
+   558.6
+  ],
+  [
+   266.9,
+   677.4
+  ],
+  [
+   303.9,
+   416.7
+  ],
+  [
+   358.6,
+   259.0
+  ],
+  [
+   379.1,
+   88.7
+  ],
+  [
+   411.0,
+   632.5
+  ],
+  [
+   297.2,
+   666.6
+  ],
+  [
+   23.1,
+   193.2
+  ],
+  [
+   59.5,
+   131.4
+  ],
+  [
+   59.1,
+   341.4
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  59,
+  341
+ ],
+ "steps": [
+  {
+   "observation": "Blurred centre shows plain light background; dark textured bands at top and bottom.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1329,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze at top bar showing partial text and plus sign; green background not seen yet here.",
+   "decision": "fixate",
+   "x": 224,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 224.2,
+   "fy": 49.1,
+   "in_tok": 1378,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows blurred text fragment 'ion' with grey lines; no green background seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 217.1,
+   "fy": 182.5,
+   "in_tok": 1416,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows grey lines and blurred shapes; no green background visible yet nearby.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 293.0,
+   "fy": 114.4,
+   "in_tok": 1459,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows light grey text fragment 'Nov 09 2017'; no green background visible nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 127.6,
+   "fy": 269.9,
+   "in_tok": 1499,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows plain light background; no green element seen near center-right.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 303.3,
+   "fy": 441.5,
+   "in_tok": 1544,
+   "out_tok": 56
+  },
+  {
+   "observation": "Current gaze shows plain light background; blurred blue band at bottom right, no green button seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 328.6,
+   "fy": 574.7,
+   "in_tok": 1576,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows light background with faint text; no green button seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 163.2,
+   "fy": 287.3,
+   "in_tok": 1618,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows plain light background; no green button visible nearby; large unexplored areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 107.5,
+   "fy": 446.8,
+   "in_tok": 1650,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows light background; no green button visible in centre; upper-left and lower areas unexplored.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 150,
+   "belief_present": 60,
+   "fx": 296.9,
+   "fy": 292.8,
+   "in_tok": 1691,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Custom Location text; no green sign-up button here; lower-middle area unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 520,
+   "belief_present": 55,
+   "fx": 99.3,
+   "fy": 178.7,
+   "in_tok": 1734,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows plain light background; no green button nearby; lower-left and bottom areas unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 256.0,
+   "fy": 507.9,
+   "in_tok": 1778,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows blurred bottom band; no green sign-up button seen yet in unexplored areas.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 115.1,
+   "fy": 558.6,
+   "in_tok": 1822,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at bottom blue band near nav bar; no green button seen yet. Unexplored areas remain on right-middle and upper-right.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 266.9,
+   "fy": 677.4,
+   "in_tok": 1866,
+   "out_tok": 79
+  },
+  {
+   "observation": "Centre-right blurred area shows light background; unexplored right-middle and upper-right regions remain.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 303.9,
+   "fy": 416.7,
+   "in_tok": 1921,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows light background near right-middle; no green sign-up button visible; upper-right unexplored.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 110,
+   "belief_present": 35,
+   "fx": 358.6,
+   "fy": 259.0,
+   "in_tok": 1963,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at upper-right corner; top area near plus sign, no green seen yet; blurred band at bottom.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 379.1,
+   "fy": 88.7,
+   "in_tok": 2007,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom-right check button; blue band below, no green sign-up element seen yet",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 40,
+   "fx": 411.0,
+   "fy": 632.5,
+   "in_tok": 2053,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom blue band and nav bar seen; no green sign-up button found yet, upper-left unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 297.2,
+   "fy": 666.6,
+   "in_tok": 2092,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Custom Location area; no green sign-up button seen; upper-left region near header unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 110,
+   "belief_present": 30,
+   "fx": 23.1,
+   "fy": 193.2,
+   "in_tok": 2137,
+   "out_tok": 68
+  },
+  {
+   "observation": "Mostly plain light background explored; no green sign-up button seen. Left-middle area around y=330 unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 330,
+   "belief_present": 30,
+   "fx": 59.5,
+   "fy": 131.4,
+   "in_tok": 2181,
+   "out_tok": 174
+  },
+  {
+   "observation": "Current gaze shows plain light background; left-middle area checked, no green sign-up button visible.",
+   "decision": "absent",
+   "x": 59,
+   "y": 341,
+   "belief_present": 8,
+   "fx": 59.1,
+   "fy": 341.4,
+   "in_tok": 2228,
+   "out_tok": 63
+  }
+ ]
+}

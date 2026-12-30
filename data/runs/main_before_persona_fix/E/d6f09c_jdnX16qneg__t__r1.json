@@ -1,0 +1,374 @@
+{
+ "agent": "E",
+ "task_id": "d6f09c_jdnX16qneg",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de1b9f",
+  "patience": 37,
+  "speed": 0.484,
+  "hasty": 0.492,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   400.0,
+   300.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1100.0,
+   480.0
+  ],
+  [
+   1120.0,
+   330.0
+  ],
+  [
+   1150.0,
+   200.0
+  ],
+  [
+   600.0,
+   150.0
+  ],
+  [
+   300.0,
+   150.0
+  ],
+  [
+   640.0,
+   780.0
+  ],
+  [
+   900.0,
+   760.0
+  ],
+  [
+   1200.0,
+   800.0
+  ],
+  [
+   1300.0,
+   600.0
+  ],
+  [
+   1150.0,
+   700.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   150.0,
+   760.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   640.0,
+   780.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:21:28+00:00",
+ "seconds": 47.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   459.4,
+   317.8
+  ],
+  [
+   327.3,
+   631.6
+  ],
+  [
+   1020.5,
+   627.0
+  ],
+  [
+   1087.0,
+   479.8
+  ],
+  [
+   1092.2,
+   350.2
+  ],
+  [
+   1156.9,
+   204.8
+  ],
+  [
+   533.7,
+   220.5
+  ],
+  [
+   250.8,
+   129.0
+  ],
+  [
+   593.3,
+   679.1
+  ],
+  [
+   896.4,
+   772.9
+  ],
+  [
+   1216.1,
+   859.7
+  ],
+  [
+   1277.1,
+   604.0
+  ],
+  [
+   1115.5,
+   694.5
+  ],
+  [
+   278.2,
+   830.9
+  ],
+  [
+   160.1,
+   749.2
+  ],
+  [
+   417.1,
+   769.5
+  ],
+  [
+   654.7,
+   760.7
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  654,
+  760
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred gold texture and partial word 'NIC'; no clear target text yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2653,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gold logo area blurred; no readable 'Find new friends!' near gaze; checking lower-left region.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 459.4,
+   "fy": 317.8,
+   "in_tok": 2707,
+   "out_tok": 69
+  },
+  {
+   "observation": "Lower-left shows blurred world map and dark area; no readable text near gaze yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 327.3,
+   "fy": 631.6,
+   "in_tok": 2752,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze area is dark with blurred shapes; no readable text; unexplored right-center and bottom remain.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 480,
+   "belief_present": 50,
+   "fx": 1020.5,
+   "fy": 627.0,
+   "in_tok": 2791,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right-center area is dark with blurred shapes; no readable text yet; checking upper-right.",
+   "decision": "fixate",
+   "x": 1120,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 1087.0,
+   "fy": 479.8,
+   "in_tok": 2838,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows blurred BS logo; no readable 'Find new friends!' text; checking upper-right area next.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 1092.2,
+   "fy": 350.2,
+   "in_tok": 2879,
+   "out_tok": 78
+  },
+  {
+   "observation": "Upper-right area is dark with no readable text; checking the top-left region next.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 1156.9,
+   "fy": 204.8,
+   "in_tok": 2928,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze on gold logo top; no readable text; top-left region unexplored",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 533.7,
+   "fy": 220.5,
+   "in_tok": 2962,
+   "out_tok": 58
+  },
+  {
+   "observation": "Top-left region is dark chocolate bar texture; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 780,
+   "belief_present": 30,
+   "fx": 250.8,
+   "fy": 129.0,
+   "in_tok": 2996,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze in dark bottom-center; unexplored bottom and lower-right areas remain unchecked.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 760,
+   "belief_present": 40,
+   "fx": 593.3,
+   "fy": 679.1,
+   "in_tok": 3032,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze in dark bottom-right; no readable text here; unexplored lower-right remains.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 896.4,
+   "fy": 772.9,
+   "in_tok": 3076,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze in bottom-right corner is dark; lower-right area still unchecked, nothing readable nearby.",
+   "decision": "fixate",
+   "x": 1300,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1216.1,
+   "fy": 859.7,
+   "in_tok": 3117,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze in right-center dark area; lower-right region near the bottom still unchecked, nothing readable here.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 1277.1,
+   "fy": 604.0,
+   "in_tok": 3164,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze in lower-right dark area; most regions checked, nothing readable; bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 1115.5,
+   "fy": 694.5,
+   "in_tok": 3210,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-left area near gaze is dark; unexplored regions remain around bottom-left and center-bottom.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 760,
+   "belief_present": 35,
+   "fx": 278.2,
+   "fy": 830.9,
+   "in_tok": 3255,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-left area explored; remaining unchecked regions are center-bottom and left-middle; no target seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 160.1,
+   "fy": 749.2,
+   "in_tok": 3301,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze in bottom-center-left is dark; center-bottom area near y=700-800 still unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 417.1,
+   "fy": 769.5,
+   "in_tok": 3349,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze in bottom-center dark area; center-bottom region near y=700-800 largely checked, no readable text here.",
+   "decision": "absent",
+   "x": 654,
+   "y": 760,
+   "belief_present": 15,
+   "fx": 654.7,
+   "fy": 760.7,
+   "in_tok": 3395,
+   "out_tok": 71
+  }
+ ]
+}

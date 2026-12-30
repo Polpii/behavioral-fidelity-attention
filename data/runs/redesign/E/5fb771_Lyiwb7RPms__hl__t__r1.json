@@ -13,31 +13,131 @@
  "max_steps": 70,
  "persona": {
   "pid": "a78aeb",
-  "patience": 40,
-  "speed": 0.363,
-  "hasty": 0.263,
+  "patience": 44,
+  "speed": 0.366,
+  "hasty": 0.26,
   "hasty_above_median": true
  },
  "intended": [
   [
-   300.0,
+   400.0,
    200.0
   ],
   [
-   400.0,
+   560.0,
    210.0
   ],
   [
-   300.0,
+   640.0,
    208.0
   ],
   [
-   225.0,
-   207.0
+   1000.0,
+   300.0
+  ],
+  [
+   960.0,
+   330.0
+  ],
+  [
+   520.0,
+   560.0
+  ],
+  [
+   240.0,
+   560.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   1000.0,
+   780.0
+  ],
+  [
+   300.0,
+   780.0
+  ],
+  [
+   600.0,
+   800.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   250.0,
+   780.0
+  ],
+  [
+   150.0,
+   700.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   400.0,
+   880.0
+  ],
+  [
+   640.0,
+   880.0
+  ],
+  [
+   900.0,
+   860.0
+  ],
+  [
+   1100.0,
+   700.0
+  ],
+  [
+   1180.0,
+   860.0
+  ],
+  [
+   1100.0,
+   890.0
+  ],
+  [
+   1250.0,
+   880.0
+  ],
+  [
+   1229.0,
+   877.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   400.0,
+   860.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   150.0,
+   700.0
+  ],
+  [
+   68.0,
+   662.0
   ]
  ],
- "recorded_at": "2026-12-10T16:23:15+00:00",
- "seconds": 19.1,
+ "recorded_at": "2026-12-30T15:58:56+00:00",
+ "seconds": 75.1,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -46,82 +146,457 @@
    450.0
   ],
   [
-   396.8,
-   137.0
+   479.8,
+   148.0
   ],
   [
-   395.6,
-   217.6
+   553.9,
+   220.5
   ],
   [
-   302.3,
-   206.6
+   642.1,
+   206.7
   ],
   [
-   234.0,
-   213.9
+   1043.1,
+   332.9
+  ],
+  [
+   953.6,
+   335.2
+  ],
+  [
+   538.1,
+   522.4
+  ],
+  [
+   254.7,
+   486.6
+  ],
+  [
+   687.2,
+   671.2
+  ],
+  [
+   979.3,
+   776.1
+  ],
+  [
+   376.0,
+   790.8
+  ],
+  [
+   573.7,
+   826.9
+  ],
+  [
+   715.2,
+   864.9
+  ],
+  [
+   259.9,
+   841.1
+  ],
+  [
+   167.5,
+   731.7
+  ],
+  [
+   203.6,
+   612.3
+  ],
+  [
+   740.1,
+   847.1
+  ],
+  [
+   404.0,
+   899.0
+  ],
+  [
+   629.7,
+   839.7
+  ],
+  [
+   920.2,
+   831.3
+  ],
+  [
+   1130.4,
+   708.5
+  ],
+  [
+   1175.8,
+   849.1
+  ],
+  [
+   1109.2,
+   895.6
+  ],
+  [
+   1229.6,
+   877.2
+  ],
+  [
+   1228.8,
+   876.9
+  ],
+  [
+   676.9,
+   899.0
+  ],
+  [
+   458.5,
+   899.0
+  ],
+  [
+   321.4,
+   862.0
+  ],
+  [
+   164.5,
+   705.8
+  ],
+  [
+   60.6,
+   658.2
   ]
  ],
  "decision": "found",
  "answer": [
-  227,
-  207
+  70,
+  661
  ],
  "steps": [
   {
-   "observation": "Sharp view shows a headline 'Capito visits Logan Co...' not 'sports'; need to check other items.",
+   "observation": "Sharp circle shows a news headline about Capito visiting Logan; no 'sports' label yet.",
    "decision": "fixate",
-   "x": 300,
+   "x": 400,
    "y": 200,
-   "belief_present": 50,
+   "belief_present": 60,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2550,
+   "out_tok": 67
+  },
+  {
+   "observation": "Nav bar shows FEATURES and CALENDAR-like items; sports not yet seen; check nav right side.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 210,
+   "belief_present": 40,
+   "fx": 479.8,
+   "fy": 148.0,
+   "in_tok": 2606,
    "out_tok": 71
   },
   {
-   "observation": "Red header with nav items OPINION and FEATURES; no sports label seen yet near gaze.",
+   "observation": "Nav bar shows FEATURES, CALENDAR, and a cut-off item to the right; sports not yet seen.",
    "decision": "fixate",
-   "x": 400,
-   "y": 210,
+   "x": 640,
+   "y": 208,
    "belief_present": 40,
-   "fx": 396.8,
-   "fy": 137.0,
-   "in_tok": 2610,
-   "out_tok": 65
+   "fx": 553.9,
+   "fy": 220.5,
+   "in_tok": 2653,
+   "out_tok": 73
   },
   {
-   "observation": "Nav bar partially visible; a label cut off at left reads 'TS', possibly SPORTS, left of OPINION.",
+   "observation": "Nav bar shows FEATURES, CALENDAR, ENTERTAINMENT; no sports label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 642.1,
+   "fy": 206.7,
+   "in_tok": 2702,
+   "out_tok": 80
+  },
+  {
+   "observation": "Right sidebar shows blurred heading near gaze; no readable sports label yet.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 330,
+   "belief_present": 60,
+   "fx": 1043.1,
+   "fy": 332.9,
+   "in_tok": 2753,
+   "out_tok": 61
+  },
+  {
+   "observation": "Right sidebar shows Classifieds and Jobs; no sports label seen. Left content area and lower areas unchecked.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 953.6,
+   "fy": 335.2,
+   "in_tok": 2790,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current fixation shows a news headline about Conley; no sports label visible yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 538.1,
+   "fy": 522.4,
+   "in_tok": 2840,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current fixation on left image shows Stone Club caption; no sports label seen; lower areas unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 254.7,
+   "fy": 486.6,
+   "in_tok": 2875,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current fixation shows Advisory issued headline; no sports label seen; lower areas unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 687.2,
+   "fy": 671.2,
+   "in_tok": 2919,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on bottom-right promo; no sports label visible; lower-left and lower-middle unchecked.",
    "decision": "fixate",
    "x": 300,
-   "y": 208,
-   "belief_present": 45,
-   "fx": 395.6,
-   "fy": 217.6,
-   "in_tok": 2651,
-   "out_tok": 74
+   "y": 780,
+   "belief_present": 35,
+   "fx": 979.3,
+   "fy": 776.1,
+   "in_tok": 2961,
+   "out_tok": 69
   },
   {
-   "observation": "Current gaze shows orange nav item at left reading 'ORTS', likely SPORTS, partly obscured by circle.",
+   "observation": "Sharp circle shows 'Lady's spread' text at lower left; no sports label yet; lower-middle unchecked.",
    "decision": "fixate",
-   "x": 225,
-   "y": 207,
-   "belief_present": 70,
-   "fx": 302.3,
-   "fy": 206.6,
-   "in_tok": 2701,
+   "x": 600,
+   "y": 800,
+   "belief_present": 35,
+   "fx": 376.0,
+   "fy": 790.8,
+   "in_tok": 3006,
    "out_tok": 74
   },
   {
-   "observation": "Current gaze shows orange highlighted nav item reading SPORTS clearly in sharp view.",
-   "decision": "found",
-   "x": 227,
-   "y": 207,
-   "belief_present": 95,
-   "fx": 234.0,
-   "fy": 213.9,
-   "in_tok": 2751,
+   "observation": "Gaze on Ladder VFD headline; no sports label visible; lower-middle and lower areas still unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 573.7,
+   "fy": 826.9,
+   "in_tok": 3056,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Man arrested headline; no sports label visible; lower-left area unchecked.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 715.2,
+   "fy": 864.9,
+   "in_tok": 3104,
    "out_tok": 64
+  },
+  {
+   "observation": "Lower-left area with headline text is blurred; sports label not yet seen there.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 259.9,
+   "fy": 841.1,
+   "in_tok": 3144,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-left area has headlines still blurred; bottom edge unchecked, sports label not seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 167.5,
+   "fy": 731.7,
+   "in_tok": 3179,
+   "out_tok": 68
+  },
+  {
+   "observation": "Logan Shrine Club slideshow visible; no sports label seen; bottom area unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 203.6,
+   "fy": 612.3,
+   "in_tok": 3223,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at lower-middle headline; no sports label visible; bottom-middle and lower areas still unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 740.1,
+   "fy": 847.1,
+   "in_tok": 3265,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom edge near gaze shows partial red-circled item; sports label not yet confirmed, lower area unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 404.0,
+   "fy": 899.0,
+   "in_tok": 3312,
+   "out_tok": 73
+  },
+  {
+   "observation": "Lower-middle and bottom areas still blurred; no sports label readable yet; bottom edge unchecked near center-right.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 629.7,
+   "fy": 839.7,
+   "in_tok": 3361,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on promo; sports label not seen. Bottom edge and lower-right area unchecked; a nav item near right may hide it.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 920.2,
+   "fy": 831.3,
+   "in_tok": 3411,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on State Farm promo; no sports label readable; lower-right and bottom edge still unchecked.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 1130.4,
+   "fy": 708.5,
+   "in_tok": 3465,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on promo bottom-right; sports label not seen; bottom-right edge unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 890,
+   "belief_present": 40,
+   "fx": 1175.8,
+   "fy": 849.1,
+   "in_tok": 3511,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at bottom-right promo; sports label still unseen. Bottom-right edge and lower-right area unchecked.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 1109.2,
+   "fy": 895.6,
+   "in_tok": 3554,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom-right promo area read; no sports label seen yet, bottom edge near center-left unchecked.",
+   "decision": "fixate",
+   "x": 1229,
+   "y": 877,
+   "belief_present": 35,
+   "fx": 1229.6,
+   "fy": 877.2,
+   "in_tok": 3605,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom-right promo read; no sports label seen; bottom edge center-left unchecked.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 1228.8,
+   "fy": 876.9,
+   "in_tok": 3650,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom edge center; lower-left and bottom-center still blurred, no sports label seen.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 860,
+   "belief_present": 40,
+   "fx": 676.9,
+   "fy": 899.0,
+   "in_tok": 3690,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom edge center-left; partial red-circled item visible, no readable sports label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 458.5,
+   "fy": 899.0,
+   "in_tok": 3734,
+   "out_tok": 67
+  },
+  {
+   "observation": "Lower-left area near gaze shows partial headline text; sports label not yet seen, bottom-left unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 321.4,
+   "fy": 862.0,
+   "in_tok": 3777,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred section heading at left above the Sherman article may read Sports; needs a closer look.",
+   "decision": "fixate",
+   "x": 68,
+   "y": 662,
+   "belief_present": 60,
+   "fx": 164.5,
+   "fy": 705.8,
+   "in_tok": 3824,
+   "out_tok": 163
+  },
+  {
+   "observation": "Sharp view shows the 'Sports' section heading under the gaze point at left.",
+   "decision": "found",
+   "x": 70,
+   "y": 661,
+   "belief_present": 95,
+   "fx": 60.6,
+   "fy": 658.2,
+   "in_tok": 3863,
+   "out_tok": 194
   }
  ]
 }

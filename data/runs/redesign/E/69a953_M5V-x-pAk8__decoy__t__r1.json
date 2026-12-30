@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "782607",
-  "patience": 21,
-  "speed": -0.051,
-  "hasty": 0.551,
+  "patience": 48,
+  "speed": -0.036,
+  "hasty": 0.563,
   "hasty_above_median": true
  },
  "intended": [
@@ -25,10 +25,14 @@
   ],
   [
    200.0,
-   110.0
+   120.0
+  ],
+  [
+   160.0,
+   72.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:21+00:00",
+ "recorded_at": "2026-12-30T16:07:46+00:00",
  "seconds": 5.8,
  "W": 412,
  "H": 732,
@@ -42,48 +46,63 @@
    204.6
   ],
   [
-   180.4,
-   97.4
+   182.5,
+   108.7
+  ],
+  [
+   158.4,
+   75.8
   ]
  ],
  "decision": "found",
  "answer": [
-  165,
-  72
+  158,
+  75
  ],
  "steps": [
   {
-   "observation": "Central circle shows Argon and Barium ringtone entries; no Choose Ringtone label yet.",
+   "observation": "Central circle shows Argon and Barium options; target not yet seen, Choose Ringtone header likely at top.",
    "decision": "fixate",
    "x": 206,
    "y": 200,
-   "belief_present": 50,
+   "belief_present": 55,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1335,
-   "out_tok": 67
+   "out_tok": 70
   },
   {
-   "observation": "Ringtone list visible; current circle shows 02bd2Alarm, not Choose Ringtone; title area blurred",
+   "observation": "Ringtone list visible; blurred header at top may be the target title, needs checking",
    "decision": "fixate",
    "x": 200,
-   "y": 110,
-   "belief_present": 60,
+   "y": 120,
+   "belief_present": 40,
    "fx": 194.3,
    "fy": 204.6,
-   "in_tok": 1391,
-   "out_tok": 73
+   "in_tok": 1394,
+   "out_tok": 59
   },
   {
-   "observation": "Current circle shows Default alarm sound entry; title Choose Ringtone sits just above-left, appears to be the dialog title.",
-   "decision": "found",
-   "x": 165,
+   "observation": "Red circle covers Default alarm sound row; header 'Choose Ringtone' is blurred just above at top-left.",
+   "decision": "fixate",
+   "x": 160,
    "y": 72,
    "belief_present": 85,
-   "fx": 180.4,
-   "fy": 97.4,
-   "in_tok": 1440,
-   "out_tok": 74
+   "fx": 182.5,
+   "fy": 108.7,
+   "in_tok": 1429,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on header area; 'Choose Ringtone' text appears sharp within red circle",
+   "decision": "found",
+   "x": 158,
+   "y": 75,
+   "belief_present": 95,
+   "fx": 158.4,
+   "fy": 75.8,
+   "in_tok": 1477,
+   "out_tok": 61
   }
  ]
 }

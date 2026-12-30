@@ -13,59 +13,39 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
   [
    400.0,
-   490.0
+   250.0
   ],
   [
-   240.0,
-   330.0
+   400.0,
+   120.0
   ],
   [
    700.0,
-   700.0
-  ],
-  [
-   1000.0,
    300.0
   ],
   [
    1180.0,
-   180.0
+   330.0
   ],
   [
-   600.0,
-   120.0
+   640.0,
+   650.0
   ],
   [
-   300.0,
-   90.0
-  ],
-  [
-   180.0,
-   60.0
-  ],
-  [
-   200.0,
-   600.0
-  ],
-  [
-   169.0,
-   490.0
-  ],
-  [
-   169.0,
-   490.0
+   595.0,
+   572.0
   ]
  ],
- "recorded_at": "2026-12-10T15:04:50+00:00",
- "seconds": 42.7,
+ "recorded_at": "2026-12-30T15:50:53+00:00",
+ "seconds": 21.1,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -74,187 +54,112 @@
    450.0
   ],
   [
-   392.9,
-   475.3
+   391.3,
+   232.1
   ],
   [
-   246.3,
-   301.4
+   403.4,
+   104.8
   ],
   [
-   812.7,
-   623.1
+   766.3,
+   254.8
   ],
   [
-   973.4,
-   295.8
+   1150.1,
+   325.2
   ],
   [
-   1170.1,
-   183.3
+   614.7,
+   658.5
   ],
   [
-   615.0,
-   169.3
-  ],
-  [
-   305.4,
-   114.2
-  ],
-  [
-   172.2,
-   72.9
-  ],
-  [
-   179.2,
-   545.7
-  ],
-  [
-   169.5,
-   485.7
-  ],
-  [
-   168.8,
-   489.9
+   597.3,
+   579.6
   ]
  ],
  "decision": "found",
  "answer": [
-  168,
-  489
+  597,
+  577
  ],
  "steps": [
   {
-   "observation": "Central gaze shows a nav bar with Calendar and News; target Welcome not yet seen, search left of center.",
+   "observation": "Gaze on central area with nav text Calendar and News; no clear Welcome text yet.",
    "decision": "fixate",
    "x": 400,
-   "y": 490,
-   "belief_present": 50,
+   "y": 250,
+   "belief_present": 40,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2552,
-   "out_tok": 70
+   "out_tok": 63
   },
   {
-   "observation": "Nav bar visible with Projects, Sponsorship, Calendar, News; no Welcome text seen yet.",
+   "observation": "Peripheral view shows nav bar and image; no Welcome text visible near gaze yet.",
    "decision": "fixate",
-   "x": 240,
-   "y": 330,
-   "belief_present": 60,
-   "fx": 392.9,
-   "fy": 475.3,
-   "in_tok": 2611,
-   "out_tok": 71
+   "x": 400,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 391.3,
+   "fy": 232.1,
+   "in_tok": 2604,
+   "out_tok": 64
   },
   {
-   "observation": "Logo at top-left; no Welcome text visible yet, large blank areas remain unexamined.",
+   "observation": "Gaze on Audubon header; logo text visible, no Welcome text yet.",
    "decision": "fixate",
    "x": 700,
-   "y": 700,
-   "belief_present": 60,
-   "fx": 246.3,
-   "fy": 301.4,
-   "in_tok": 2658,
-   "out_tok": 65
-  },
-  {
-   "observation": "Text block near gaze reads 'The purpose educate birds'; no Welcome seen yet, check upper right area.",
-   "decision": "fixate",
-   "x": 1000,
    "y": 300,
-   "belief_present": 50,
-   "fx": 812.7,
-   "fy": 623.1,
-   "in_tok": 2699,
-   "out_tok": 72
-  },
-  {
-   "observation": "Gaze on bird photo upper right; no Welcome text visible here, large areas unchecked",
-   "decision": "fixate",
-   "x": 1180,
-   "y": 180,
-   "belief_present": 35,
-   "fx": 973.4,
-   "fy": 295.8,
-   "in_tok": 2746,
-   "out_tok": 70
-  },
-  {
-   "observation": "Upper-right area is blank white and blue; no text visible there, target not found yet.",
-   "decision": "fixate",
-   "x": 600,
-   "y": 120,
-   "belief_present": 55,
-   "fx": 1170.1,
-   "fy": 183.3,
-   "in_tok": 2787,
+   "belief_present": 40,
+   "fx": 403.4,
+   "fy": 104.8,
+   "in_tok": 2644,
    "out_tok": 60
   },
   {
-   "observation": "Upper-left and top-center areas remain unexamined; blank white band at top may hold heading text.",
+   "observation": "Gaze on quail image; no Welcome text visible here, nav bar and header seen.",
    "decision": "fixate",
-   "x": 300,
-   "y": 90,
-   "belief_present": 55,
-   "fx": 615.0,
-   "fy": 169.3,
-   "in_tok": 2823,
-   "out_tok": 65
+   "x": 1180,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 766.3,
+   "fy": 254.8,
+   "in_tok": 2680,
+   "out_tok": 68
   },
   {
-   "observation": "Gaze on Sonoran Audubon header; text reads partially, no Welcome seen yet.",
+   "observation": "Gaze on hawk image at right; no Welcome text visible here; lower page unexplored.",
    "decision": "fixate",
-   "x": 180,
-   "y": 60,
-   "belief_present": 40,
-   "fx": 305.4,
-   "fy": 114.2,
-   "in_tok": 2864,
-   "out_tok": 66
+   "x": 640,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 1150.1,
+   "fy": 325.2,
+   "in_tok": 2719,
+   "out_tok": 64
   },
   {
-   "observation": "Current gaze on header area; no Welcome text seen; lower-left and bottom areas unchecked.",
+   "observation": "Gaze near Welcome heading; the cursive Welcome title is at left of image, blurred, needs check",
    "decision": "fixate",
-   "x": 200,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 172.2,
-   "fy": 72.9,
-   "in_tok": 2906,
-   "out_tok": 67
+   "x": 595,
+   "y": 572,
+   "belief_present": 60,
+   "fx": 614.7,
+   "fy": 658.5,
+   "in_tok": 2759,
+   "out_tok": 68
   },
   {
-   "observation": "Current gaze on left nav; Welcome tab appears at top-left nav bar, looks like target text.",
-   "decision": "fixate",
-   "x": 169,
-   "y": 490,
-   "belief_present": 70,
-   "fx": 179.2,
-   "fy": 545.7,
-   "in_tok": 2949,
-   "out_tok": 67
-  },
-  {
-   "observation": "Current gaze is on the Welcome tab in the nav bar; text matches target, verifying it closely.",
-   "decision": "fixate",
-   "x": 169,
-   "y": 490,
-   "belief_present": 85,
-   "fx": 169.5,
-   "fy": 485.7,
-   "in_tok": 2992,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze on Welcome nav tab, matching target text; verifying closely now.",
+   "observation": "Gaze is on the Welcome heading, which reads as Welcome text in the target style.",
    "decision": "found",
-   "x": 168,
-   "y": 489,
+   "x": 597,
+   "y": 577,
    "belief_present": 92,
-   "fx": 168.8,
-   "fy": 489.9,
-   "in_tok": 3035,
-   "out_tok": 58
+   "fx": 597.3,
+   "fy": 579.6,
+   "in_tok": 2803,
+   "out_tok": 60
   }
  ]
 }

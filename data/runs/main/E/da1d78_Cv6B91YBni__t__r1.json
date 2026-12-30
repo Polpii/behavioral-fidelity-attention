@@ -13,39 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "b07d73",
-  "patience": 18,
-  "speed": 0.113,
-  "hasty": 0.216,
+  "patience": 20,
+  "speed": 0.11,
+  "hasty": 0.219,
   "hasty_above_median": true
  },
  "intended": [
   [
-   150.0,
-   120.0
-  ],
-  [
    560.0,
-   600.0
+   470.0
   ],
   [
-   400.0,
-   600.0
-  ],
-  [
-   430.0,
-   500.0
+   300.0,
+   560.0
   ],
   [
    330.0,
-   300.0
-  ],
-  [
-   352.0,
-   490.0
+   495.0
   ]
  ],
- "recorded_at": "2026-12-10T15:25:03+00:00",
- "seconds": 10.7,
+ "recorded_at": "2026-12-30T16:04:04+00:00",
+ "seconds": 8.2,
  "W": 660,
  "H": 670,
  "fixations": [
@@ -54,112 +42,67 @@
    335.0
   ],
   [
-   169.5,
-   155.3
+   578.5,
+   503.6
   ],
   [
-   599.6,
-   627.4
+   319.0,
+   573.1
   ],
   [
-   430.5,
-   633.0
-  ],
-  [
-   421.4,
-   491.8
-  ],
-  [
-   345.3,
-   297.2
-  ],
-  [
-   373.5,
-   477.0
+   342.0,
+   507.9
   ]
  ],
  "decision": "found",
  "answer": [
   330,
-  491
+  492
  ],
  "steps": [
   {
-   "observation": "Central figure with green cape, blurred shapes elsewhere; no readable text yet.",
+   "observation": "Central figure with green costume in red circle; no Continue button visible yet, peripheral text unreadable.",
    "decision": "fixate",
-   "x": 150,
-   "y": 120,
+   "x": 560,
+   "y": 470,
    "belief_present": 50,
    "fx": 330.0,
    "fy": 335.0,
    "in_tok": 1509,
-   "out_tok": 62
-  },
-  {
-   "observation": "Peripheral view shows a left panel and blurred shapes; no readable Continue button yet",
-   "decision": "fixate",
-   "x": 560,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 169.5,
-   "fy": 155.3,
-   "in_tok": 1560,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze at bottom-right corner; only blurred shapes visible, no readable Continue button yet.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 600,
-   "belief_present": 50,
-   "fx": 599.6,
-   "fy": 627.4,
-   "in_tok": 1599,
    "out_tok": 67
   },
   {
-   "observation": "Current gaze shows a faint button near bottom center reading START and CONNECTED; no Continue yet.",
+   "observation": "Peripheral view shows blurred shapes; no readable Continue button near gaze yet.",
    "decision": "fixate",
-   "x": 430,
-   "y": 500,
-   "belief_present": 40,
-   "fx": 430.5,
-   "fy": 633.0,
-   "in_tok": 1642,
-   "out_tok": 68
+   "x": 300,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 578.5,
+   "fy": 503.6,
+   "in_tok": 1565,
+   "out_tok": 63
   },
   {
-   "observation": "Current gaze shows a dropdown-like field with a plus button; no readable Continue yet.",
+   "observation": "Faint Continue-like label visible in periphery near center-left, above a line.",
    "decision": "fixate",
    "x": 330,
-   "y": 300,
-   "belief_present": 60,
-   "fx": 421.4,
-   "fy": 491.8,
-   "in_tok": 1686,
-   "out_tok": 64
+   "y": 495,
+   "belief_present": 70,
+   "fx": 319.0,
+   "fy": 573.1,
+   "in_tok": 1604,
+   "out_tok": 154
   },
   {
-   "observation": "Gray button near middle-bottom of panel looks like it may read Continue; needs closer look.",
-   "decision": "fixate",
-   "x": 352,
-   "y": 490,
-   "belief_present": 55,
-   "fx": 345.3,
-   "fy": 297.2,
-   "in_tok": 1726,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gray bar under email field at current gaze reads faintly like Continue; needs confirmation",
+   "observation": "Continue button label sits inside the red circle, near the current gaze.",
    "decision": "found",
    "x": 330,
-   "y": 491,
-   "belief_present": 85,
-   "fx": 373.5,
-   "fy": 477.0,
-   "in_tok": 1766,
-   "out_tok": 61
+   "y": 492,
+   "belief_present": 95,
+   "fx": 342.0,
+   "fy": 507.9,
+   "in_tok": 1638,
+   "out_tok": 206
   }
  ]
 }

@@ -13,23 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "3ddd24",
-  "patience": 31,
-  "speed": -0.244,
-  "hasty": 0.25,
+  "patience": 32,
+  "speed": -0.246,
+  "hasty": 0.252,
   "hasty_above_median": true
  },
  "intended": [
   [
-   250.0,
+   254.0,
    370.0
-  ],
-  [
-   255.0,
-   361.0
   ]
  ],
- "recorded_at": "2026-12-10T15:28:57+00:00",
- "seconds": 4.5,
+ "recorded_at": "2026-12-30T16:06:21+00:00",
+ "seconds": 2.8,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +34,37 @@
    366.0
   ],
   [
-   255.2,
-   361.5
-  ],
-  [
-   255.1,
-   361.0
+   259.6,
+   360.7
   ]
  ],
  "decision": "found",
  "answer": [
-  255,
-  350
+  259,
+  370
  ],
  "steps": [
   {
-   "observation": "Gaze on window showing Winnie the Pooh; right panel looks like Happy Birthday card",
+   "observation": "Gaze on a Winnie the Pooh birthday card; a Happy Birthday card sits to the right.",
    "decision": "fixate",
-   "x": 250,
+   "x": 254,
    "y": 370,
-   "belief_present": 60,
+   "belief_present": 70,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1337,
-   "out_tok": 66
+   "out_tok": 69
   },
   {
-   "observation": "Gaze centred on the birthday card window; the Happy Birthday card lies right of centre",
-   "decision": "fixate",
-   "x": 255,
-   "y": 361,
-   "belief_present": 70,
-   "fx": 255.2,
-   "fy": 361.5,
-   "in_tok": 1392,
-   "out_tok": 68
-  },
-  {
-   "observation": "Birthday card window centred; text reads Happy Birthday, appears to match target",
+   "observation": "Happy Birthday card is in the gaze circle; text reads Happy Birthday, looks like the target.",
    "decision": "found",
-   "x": 255,
-   "y": 350,
-   "belief_present": 90,
-   "fx": 255.1,
-   "fy": 361.0,
-   "in_tok": 1431,
-   "out_tok": 62
+   "x": 259,
+   "y": 370,
+   "belief_present": 85,
+   "fx": 259.6,
+   "fy": 360.7,
+   "in_tok": 1395,
+   "out_tok": 71
   }
  ]
 }

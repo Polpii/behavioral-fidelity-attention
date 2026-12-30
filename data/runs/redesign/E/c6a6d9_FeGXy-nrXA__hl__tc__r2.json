@@ -13,43 +13,47 @@
  "max_steps": 70,
  "persona": {
   "pid": "de1b9f",
-  "patience": 37,
-  "speed": 0.484,
-  "hasty": 0.492,
+  "patience": 38,
+  "speed": 0.495,
+  "hasty": 0.508,
   "hasty_above_median": true
  },
  "intended": [
   [
-   620.0,
-   180.0
-  ],
-  [
-   200.0,
-   200.0
-  ],
-  [
    150.0,
-   600.0
+   150.0
+  ],
+  [
+   620.0,
+   120.0
   ],
   [
    300.0,
-   780.0
+   620.0
   ],
   [
-   150.0,
-   800.0
+   300.0,
+   790.0
   ],
   [
    120.0,
-   810.0
+   800.0
   ],
   [
-   70.0,
-   872.0
+   150.0,
+   830.0
+  ],
+  [
+   110.0,
+   870.0
+  ],
+  [
+   62.0,
+   871.0
   ]
  ],
- "recorded_at": "2026-12-10T16:32:19+00:00",
- "seconds": 17.6,
+ "recorded_at": "2026-12-30T16:12:48+00:00",
+ "seconds": 18.2,
  "W": 810,
  "H": 900,
  "fixations": [
@@ -58,45 +62,49 @@
    450.0
   ],
   [
-   683.2,
-   155.9
+   222.1,
+   122.5
   ],
   [
-   198.6,
-   267.8
+   618.9,
+   175.6
   ],
   [
-   140.8,
-   600.1
+   285.1,
+   620.1
   ],
   [
-   315.7,
-   789.1
+   311.1,
+   796.5
   ],
   [
-   159.3,
-   793.5
+   130.7,
+   792.5
   ],
   [
-   122.2,
-   811.8
+   152.2,
+   831.8
   ],
   [
-   69.6,
-   874.2
+   109.7,
+   871.6
+  ],
+  [
+   62.7,
+   870.5
   ]
  ],
  "decision": "found",
  "answer": [
-  69,
-  872
+  66,
+  871
  ],
  "steps": [
   {
-   "observation": "Central photo of people; no blue button visible in periphery yet; blurred layout elsewhere.",
+   "observation": "Blurred view shows people in a photo; no blue button visible in periphery yet.",
    "decision": "fixate",
-   "x": 620,
-   "y": 180,
+   "x": 150,
+   "y": 150,
    "belief_present": 50,
    "fx": 405.0,
    "fy": 450.0,
@@ -104,80 +112,91 @@
    "out_tok": 65
   },
   {
-   "observation": "Gaze on check photo; blurred periphery shows no clear blue button yet; text unreadable.",
+   "observation": "Gaze on award photo with check; no blue How Do I button visible yet",
    "decision": "fixate",
-   "x": 200,
-   "y": 200,
-   "belief_present": 50,
-   "fx": 683.2,
-   "fy": 155.9,
-   "in_tok": 1952,
-   "out_tok": 66
+   "x": 620,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 222.1,
+   "fy": 122.5,
+   "in_tok": 1947,
+   "out_tok": 62
   },
   {
-   "observation": "Current gaze shows event title text, not a blue How Do I button; periphery unclear",
-   "decision": "fixate",
-   "x": 150,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 198.6,
-   "fy": 267.8,
-   "in_tok": 1994,
-   "out_tok": 66
-  },
-  {
-   "observation": "Current gaze shows a faded Apr button over photo; no How Do I visible yet, lower-left unchecked",
+   "observation": "Gaze on check photo; text unreadable, no blue How Do I button seen yet",
    "decision": "fixate",
    "x": 300,
-   "y": 780,
+   "y": 620,
    "belief_present": 40,
-   "fx": 140.8,
-   "fy": 600.1,
-   "in_tok": 2031,
-   "out_tok": 70
+   "fx": 618.9,
+   "fy": 175.6,
+   "in_tok": 1980,
+   "out_tok": 61
   },
   {
-   "observation": "Lower area shows photo with gloved hand; blue background visible at lower-left, unchecked",
+   "observation": "Gaze on Apply Today graduation photo; no blue How Do I button visible nearby, blue area at bottom left.",
    "decision": "fixate",
-   "x": 150,
-   "y": 800,
-   "belief_present": 40,
-   "fx": 315.7,
-   "fy": 789.1,
-   "in_tok": 2077,
-   "out_tok": 64
+   "x": 300,
+   "y": 790,
+   "belief_present": 60,
+   "fx": 285.1,
+   "fy": 620.1,
+   "in_tok": 2017,
+   "out_tok": 73
   },
   {
-   "observation": "Blue panel lower-left shows partial menu text; gaze near it, need closer look at links.",
+   "observation": "Gaze on blue-gloved hand photo; blue background at left bottom, no How Do I text visible yet",
    "decision": "fixate",
    "x": 120,
-   "y": 810,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 311.1,
+   "fy": 796.5,
+   "in_tok": 2066,
+   "out_tok": 74
+  },
+  {
+   "observation": "Blue navigation panel at bottom left with links; text partly readable but no How Do I yet",
+   "decision": "fixate",
+   "x": 150,
+   "y": 830,
    "belief_present": 60,
-   "fx": 159.3,
-   "fy": 793.5,
-   "in_tok": 2117,
+   "fx": 130.7,
+   "fy": 792.5,
+   "in_tok": 2111,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue navigation panel bottom left; links visible but no How Do I yet; check lower links.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 870,
+   "belief_present": 60,
+   "fx": 152.2,
+   "fy": 831.8,
+   "in_tok": 2150,
    "out_tok": 64
   },
   {
-   "observation": "Blue panel lower-left has menu links; orange-outlined item near bottom looks like a button, needs closer check.",
+   "observation": "Gaze near bottom-left; orange-outlined element at (45,871) appears to read How Do I?, checking closely.",
    "decision": "fixate",
-   "x": 70,
-   "y": 872,
-   "belief_present": 60,
-   "fx": 122.2,
-   "fy": 811.8,
-   "in_tok": 2157,
-   "out_tok": 71
+   "x": 62,
+   "y": 871,
+   "belief_present": 85,
+   "fx": 109.7,
+   "fy": 871.6,
+   "in_tok": 2190,
+   "out_tok": 73
   },
   {
-   "observation": "Orange-outlined item at lower-left reads How Do I?, matching target text on blue.",
+   "observation": "Orange-outlined element at bottom left reads How Do I? on blue background, matching target.",
    "decision": "found",
-   "x": 69,
-   "y": 872,
+   "x": 66,
+   "y": 871,
    "belief_present": 92,
-   "fx": 69.6,
-   "fy": 874.2,
-   "in_tok": 2204,
+   "fx": 62.7,
+   "fy": 870.5,
+   "in_tok": 2239,
    "out_tok": 61
   }
  ]

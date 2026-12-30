@@ -13,43 +13,131 @@
  "max_steps": 70,
  "persona": {
   "pid": "a192ba",
-  "patience": 48,
-  "speed": 0.383,
-  "hasty": 0.107,
+  "patience": 49,
+  "speed": 0.386,
+  "hasty": 0.096,
   "hasty_above_median": false
  },
  "intended": [
   [
-   700.0,
-   380.0
+   300.0,
+   200.0
+  ],
+  [
+   230.0,
+   255.0
+  ],
+  [
+   420.0,
+   330.0
+  ],
+  [
+   240.0,
+   460.0
+  ],
+  [
+   200.0,
+   505.0
+  ],
+  [
+   209.0,
+   560.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   196.0,
+   700.0
+  ],
+  [
+   200.0,
+   790.0
+  ],
+  [
+   200.0,
+   845.0
+  ],
+  [
+   640.0,
+   560.0
   ],
   [
    1000.0,
    330.0
   ],
   [
-   830.0,
-   440.0
+   1100.0,
+   255.0
   ],
   [
-   882.0,
+   760.0,
+   258.0
+  ],
+  [
+   560.0,
+   256.0
+  ],
+  [
+   470.0,
+   256.0
+  ],
+  [
+   640.0,
+   330.0
+  ],
+  [
+   560.0,
+   500.0
+  ],
+  [
+   600.0,
+   530.0
+  ],
+  [
+   400.0,
+   640.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   1000.0,
    400.0
   ],
   [
-   885.0,
-   520.0
+   1000.0,
+   620.0
   ],
   [
-   880.0,
-   540.0
+   1100.0,
+   780.0
   ],
   [
-   880.0,
-   570.0
+   1080.0,
+   767.0
+  ],
+  [
+   890.0,
+   380.0
+  ],
+  [
+   908.0,
+   426.0
+  ],
+  [
+   900.0,
+   560.0
+  ],
+  [
+   900.0,
+   580.0
   ]
  ],
- "recorded_at": "2026-12-10T16:26:30+00:00",
- "seconds": 20.8,
+ "recorded_at": "2026-12-30T16:04:07+00:00",
+ "seconds": 87.4,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -58,127 +146,457 @@
    450.0
   ],
   [
-   709.9,
-   388.8
+   360.2,
+   253.1
   ],
   [
-   990.9,
-   343.0
+   226.0,
+   260.7
   ],
   [
-   836.5,
-   462.4
+   427.1,
+   354.6
   ],
   [
-   885.8,
-   394.3
+   250.5,
+   444.3
   ],
   [
-   899.6,
-   508.4
+   209.2,
+   497.7
   ],
   [
-   879.7,
-   549.9
+   208.6,
+   576.7
   ],
   [
-   878.8,
-   571.9
+   196.2,
+   646.2
+  ],
+  [
+   192.5,
+   697.9
+  ],
+  [
+   202.9,
+   785.3
+  ],
+  [
+   206.9,
+   848.5
+  ],
+  [
+   631.1,
+   452.0
+  ],
+  [
+   957.3,
+   258.5
+  ],
+  [
+   1085.8,
+   246.4
+  ],
+  [
+   766.6,
+   202.3
+  ],
+  [
+   578.9,
+   251.7
+  ],
+  [
+   466.4,
+   252.3
+  ],
+  [
+   647.7,
+   343.7
+  ],
+  [
+   615.2,
+   487.4
+  ],
+  [
+   597.0,
+   530.2
+  ],
+  [
+   446.5,
+   600.0
+  ],
+  [
+   712.6,
+   612.3
+  ],
+  [
+   947.9,
+   415.4
+  ],
+  [
+   1011.3,
+   625.9
+  ],
+  [
+   1080.4,
+   767.8
+  ],
+  [
+   1080.0,
+   766.9
+  ],
+  [
+   908.0,
+   426.2
+  ],
+  [
+   908.0,
+   426.0
+  ],
+  [
+   895.1,
+   569.8
+  ],
+  [
+   897.2,
+   581.0
   ]
  ],
  "decision": "found",
  "answer": [
-  878,
-  571
+  895,
+  569
  ],
  "steps": [
   {
-   "observation": "Blurred text block in center; target not readable yet, peripheral layout shows text panels.",
+   "observation": "Central text block visible but unreadable; peripheral layout shows blurred blobs, no clear target yet.",
    "decision": "fixate",
-   "x": 700,
-   "y": 380,
+   "x": 300,
+   "y": 200,
    "belief_present": 50,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2539,
-   "out_tok": 62
+   "out_tok": 68
   },
   {
-   "observation": "Centre text block readable only near gaze; no Countryside label visible yet; check other text panels.",
+   "observation": "Top-left nav bar partly visible near gaze; 'Welcome' text unreadable; target not yet seen",
    "decision": "fixate",
-   "x": 1000,
+   "x": 230,
+   "y": 255,
+   "belief_present": 55,
+   "fx": 360.2,
+   "fy": 253.1,
+   "in_tok": 2596,
+   "out_tok": 75
+  },
+  {
+   "observation": "Nav bar and left panel near gaze; text unreadable, 'Countryside' not seen yet",
+   "decision": "fixate",
+   "x": 420,
    "y": 330,
    "belief_present": 60,
-   "fx": 709.9,
-   "fy": 388.8,
-   "in_tok": 2590,
+   "fx": 226.0,
+   "fy": 260.7,
+   "in_tok": 2642,
+   "out_tok": 66
+  },
+  {
+   "observation": "Welcome text and body near gaze unreadable; nav bar partly seen; no Countryside label yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 460,
+   "belief_present": 60,
+   "fx": 427.1,
+   "fy": 354.6,
+   "in_tok": 2684,
+   "out_tok": 68
+  },
+  {
+   "observation": "Left menu shows CATERING, B&B, CAMPING; Countryside may be below, unread yet",
+   "decision": "fixate",
+   "x": 200,
+   "y": 505,
+   "belief_present": 55,
+   "fx": 250.5,
+   "fy": 444.3,
+   "in_tok": 2728,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left menu shows Caravans & Camping, Lake Availability, Restaurants; Countryside not yet seen, likely lower in menu.",
+   "decision": "fixate",
+   "x": 209,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 209.2,
+   "fy": 497.7,
+   "in_tok": 2771,
+   "out_tok": 80
+  },
+  {
+   "observation": "Left menu visible; current gaze shows Restaurants and Local Attractions, Countryside not yet seen below",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 208.6,
+   "fy": 576.7,
+   "in_tok": 2827,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze shows Local Suppliers and Use Cornwall Map; Countryside not yet seen, lower menu items remain unread",
+   "decision": "fixate",
+   "x": 196,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 196.2,
+   "fy": 646.2,
+   "in_tok": 2873,
+   "out_tok": 83
+  },
+  {
+   "observation": "Current gaze shows Weather and Traffic items; Countryside not yet seen in lower menu",
+   "decision": "fixate",
+   "x": 200,
+   "y": 790,
+   "belief_present": 60,
+   "fx": 192.5,
+   "fy": 697.9,
+   "in_tok": 2927,
    "out_tok": 65
   },
   {
-   "observation": "Gaze on coastal photo with WEBCAMS label above; no Countryside label readable nearby yet.",
+   "observation": "Current gaze shows Members Pages and Contact area; Countryside not seen yet in menu.",
    "decision": "fixate",
-   "x": 830,
-   "y": 440,
+   "x": 200,
+   "y": 845,
+   "belief_present": 60,
+   "fx": 202.9,
+   "fy": 785.3,
+   "in_tok": 2968,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower menu items read; no Countryside label seen yet; upper nav unread",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
    "belief_present": 55,
-   "fx": 990.9,
-   "fy": 343.0,
-   "in_tok": 2630,
+   "fx": 206.9,
+   "fy": 848.5,
+   "in_tok": 3009,
+   "out_tok": 59
+  },
+  {
+   "observation": "Central text block still unreadable; upper-right area is blurred imagery, no label seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 631.1,
+   "fy": 452.0,
+   "in_tok": 3044,
+   "out_tok": 65
+  },
+  {
+   "observation": "Upper-right nav shows WEBCAMS and WHAT'S ON; Countryside not yet seen, check nav bar middle.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 255,
+   "belief_present": 45,
+   "fx": 957.3,
+   "fy": 258.5,
+   "in_tok": 3084,
+   "out_tok": 79
+  },
+  {
+   "observation": "Upper nav right of gaze shows PLANNING YOUR; Countryside not yet seen; check nav middle between Accommodation and What's On.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 258,
+   "belief_present": 55,
+   "fx": 1085.8,
+   "fy": 246.4,
+   "in_tok": 3139,
+   "out_tok": 82
+  },
+  {
+   "observation": "Gaze on East Cornwall nav; neighbouring nav items unread, Countryside not yet seen; check nav between Accommodation and East Cornwall.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 256,
+   "belief_present": 60,
+   "fx": 766.6,
+   "fy": 202.3,
+   "in_tok": 3197,
+   "out_tok": 86
+  },
+  {
+   "observation": "Nav bar between ABOUT and EXPLORING area still unread; Countryside not seen yet, check nav gap near ABOUT.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 256,
+   "belief_present": 45,
+   "fx": 578.9,
+   "fy": 251.7,
+   "in_tok": 3259,
+   "out_tok": 84
+  },
+  {
+   "observation": "Nav between Accommodation and Eating Out partly read; Countryside not seen yet, central text unread.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 466.4,
+   "fy": 252.3,
+   "in_tok": 3314,
+   "out_tok": 68
+  },
+  {
+   "observation": "Central text and remaining areas unread; Countryside not seen yet, check lower central text block.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 647.7,
+   "fy": 343.7,
+   "in_tok": 3358,
+   "out_tok": 63
+  },
+  {
+   "observation": "Central text block still unreadable; lower body text region unchecked, Countryside not seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 530,
+   "belief_present": 45,
+   "fx": 615.2,
+   "fy": 487.4,
+   "in_tok": 3397,
+   "out_tok": 64
+  },
+  {
+   "observation": "Central lower body text near gaze unreadable; Countryside not seen; left-lower menu and nav checked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 597.0,
+   "fy": 530.2,
+   "in_tok": 3437,
    "out_tok": 69
   },
   {
-   "observation": "Vertical label text visible at left edge of photo panel, unreadable; checking it.",
+   "observation": "Gaze on central lower area; Late Availability button visible, Countryside not seen; unchecked regions remain.",
    "decision": "fixate",
-   "x": 882,
-   "y": 400,
-   "belief_present": 50,
-   "fx": 836.5,
-   "fy": 462.4,
-   "in_tok": 2675,
-   "out_tok": 61
-  },
-  {
-   "observation": "Gaze on vertical label 'Coast' in photo panel; text reads Coast, not Countryside; lower vertical label 'side' unread.",
-   "decision": "fixate",
-   "x": 885,
-   "y": 520,
+   "x": 700,
+   "y": 650,
    "belief_present": 60,
-   "fx": 885.8,
-   "fy": 394.3,
-   "in_tok": 2712,
-   "out_tok": 81
-  },
-  {
-   "observation": "Gaze on lower vertical label reading 'side'; likely Countryside label is the vertical text below Coast panel, verifying.",
-   "decision": "fixate",
-   "x": 880,
-   "y": 540,
-   "belief_present": 80,
-   "fx": 899.6,
-   "fy": 508.4,
-   "in_tok": 2769,
-   "out_tok": 76
-  },
-  {
-   "observation": "Vertical label reads 'ntrysid' near gaze; full word Countryside appears in panel below Coast.",
-   "decision": "fixate",
-   "x": 880,
-   "y": 570,
-   "belief_present": 90,
-   "fx": 879.7,
-   "fy": 549.9,
-   "in_tok": 2821,
+   "fx": 446.5,
+   "fy": 600.0,
+   "in_tok": 3482,
    "out_tok": 70
   },
   {
-   "observation": "Vertical label reads 'ntrysid' near gaze; Countryside label in panel below Coast, nearly confirmed.",
-   "decision": "found",
-   "x": 878,
-   "y": 571,
-   "belief_present": 95,
-   "fx": 878.8,
-   "fy": 571.9,
-   "in_tok": 2867,
+   "observation": "Gaze on Green Acorn button; Countryside not seen in center, right side unchecked",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 712.6,
+   "fy": 612.3,
+   "in_tok": 3528,
+   "out_tok": 69
+  },
+  {
+   "observation": "Right photo area unchecked; gaze on hikers image, no label readable nearby; lower right blank imagery.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 947.9,
+   "fy": 415.4,
+   "in_tok": 3567,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on bridge photo; lower right imagery blank; Countryside label not seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 1011.3,
+   "fy": 625.9,
+   "in_tok": 3614,
+   "out_tok": 66
+  },
+  {
+   "observation": "Lower-right pony photo visible; no label readable; menu and nav mostly checked, Countryside not seen.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 767,
+   "belief_present": 35,
+   "fx": 1080.4,
+   "fy": 767.8,
+   "in_tok": 3656,
+   "out_tok": 71
+  },
+  {
+   "observation": "Countryside not in menu or nav so far; right-side vertical label unchecked.",
+   "decision": "fixate",
+   "x": 890,
+   "y": 380,
+   "belief_present": 40,
+   "fx": 1080.0,
+   "fy": 766.9,
+   "in_tok": 3703,
+   "out_tok": 430
+  },
+  {
+   "observation": "Right vertical label 'Coast' on photo is near gaze; Countryside label not yet seen, check it.",
+   "decision": "fixate",
+   "x": 908,
+   "y": 426,
+   "belief_present": 45,
+   "fx": 908.0,
+   "fy": 426.2,
+   "in_tok": 3739,
+   "out_tok": 69
+  },
+  {
+   "observation": "Vertical label beside gaze reads Coast; Countryside may be the label on the lower-right photo.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 908.0,
+   "fy": 426.0,
+   "in_tok": 3784,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on Coast photo; vertical label beside lower-right bridge photo reads Countryside, faintly visible.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 580,
+   "belief_present": 80,
+   "fx": 895.1,
+   "fy": 569.8,
+   "in_tok": 3827,
    "out_tok": 73
+  },
+  {
+   "observation": "Vertical label beside bridge photo reads Countryside; current gaze near it, confirming it.",
+   "decision": "found",
+   "x": 895,
+   "y": 569,
+   "belief_present": 92,
+   "fx": 897.2,
+   "fy": 581.0,
+   "in_tok": 3876,
+   "out_tok": 63
   }
  ]
 }

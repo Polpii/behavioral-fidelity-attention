@@ -13,23 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
   [
    600.0,
-   520.0
+   512.0
   ],
   [
-   600.0,
-   515.0
+   608.0,
+   516.0
+  ],
+  [
+   660.0,
+   516.0
   ]
  ],
- "recorded_at": "2026-12-10T16:17:38+00:00",
- "seconds": 8.3,
+ "recorded_at": "2026-12-30T15:51:15+00:00",
+ "seconds": 8.7,
  "W": 1200,
  "H": 900,
  "fixations": [
@@ -38,52 +42,67 @@
    450.0
   ],
   [
-   609.4,
-   513.8
+   608.3,
+   506.5
   ],
   [
-   600.8,
-   514.9
+   608.8,
+   515.9
+  ],
+  [
+   653.6,
+   512.6
   ]
  ],
  "decision": "found",
  "answer": [
-  609,
-  515
+  640,
+  516
  ],
  "steps": [
   {
-   "observation": "Blurred page with centred text; a orange-highlighted dropdown near bottom of circle looks like select control.",
+   "observation": "Center shows Translate this page and a blurred select dropdown below; target resembles a select language box.",
    "decision": "fixate",
    "x": 600,
-   "y": 520,
-   "belief_present": 40,
+   "y": 512,
+   "belief_present": 60,
    "fx": 600.0,
    "fy": 450.0,
    "in_tok": 2349,
-   "out_tok": 69
+   "out_tok": 64
   },
   {
-   "observation": "Orange-highlighted dropdown at center looks like Select Language control; verifying its text.",
+   "observation": "Select Language dropdown is visible under Translate this page, currently in peripheral blur near gaze",
    "decision": "fixate",
-   "x": 600,
-   "y": 515,
+   "x": 608,
+   "y": 516,
    "belief_present": 75,
-   "fx": 609.4,
-   "fy": 513.8,
-   "in_tok": 2407,
-   "out_tok": 68
+   "fx": 608.3,
+   "fy": 506.5,
+   "in_tok": 2402,
+   "out_tok": 70
   },
   {
-   "observation": "Dropdown at center reads Select Language with stepper arrows, matching target.",
+   "observation": "Select Language dropdown visible at gaze point, matches target closely.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 516,
+   "belief_present": 85,
+   "fx": 608.8,
+   "fy": 515.9,
+   "in_tok": 2443,
+   "out_tok": 56
+  },
+  {
+   "observation": "Select Language dropdown is at gaze point, matches target closely.",
    "decision": "found",
-   "x": 609,
-   "y": 515,
+   "x": 640,
+   "y": 516,
    "belief_present": 95,
-   "fx": 600.8,
-   "fy": 514.9,
-   "in_tok": 2446,
-   "out_tok": 57
+   "fx": 653.6,
+   "fy": 512.6,
+   "in_tok": 2475,
+   "out_tok": 53
   }
  ]
 }

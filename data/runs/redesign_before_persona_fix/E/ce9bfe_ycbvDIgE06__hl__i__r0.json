@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "ce9bfe_ycbvDIgE06__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   760.0,
+   530.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:17:00+00:00",
+ "seconds": 4.7,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   763.7,
+   540.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  763,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible; peripheral shows colored blobs, orange button at right, no clear Find a Pro yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 530,
+   "belief_present": 40,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2552,
+   "out_tok": 71
+  },
+  {
+   "observation": "Orange-outlined button reading Find a Pro is sharp under gaze, matching target.",
+   "decision": "found",
+   "x": 763,
+   "y": 530,
+   "belief_present": 92,
+   "fx": 763.7,
+   "fy": 540.1,
+   "in_tok": 2612,
+   "out_tok": 61
+  }
+ ]
+}

@@ -13,27 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "a03819",
-  "patience": 18,
-  "speed": -0.287,
+  "patience": 16,
+  "speed": -0.284,
   "hasty": 0.343,
   "hasty_above_median": true
  },
  "intended": [
   [
-   206.0,
-   200.0
-  ],
-  [
-   180.0,
-   60.0
-  ],
-  [
    60.0,
-   50.0
+   120.0
+  ],
+  [
+   120.0,
+   480.0
   ]
  ],
- "recorded_at": "2026-12-10T15:13:41+00:00",
- "seconds": 5.9,
+ "recorded_at": "2026-12-30T15:57:07+00:00",
+ "seconds": 4.8,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,67 +38,52 @@
    366.0
   ],
   [
-   180.1,
-   223.9
+   15.4,
+   161.3
   ],
   [
-   182.7,
-   48.9
-  ],
-  [
-   64.8,
-   48.0
+   125.4,
+   457.4
   ]
  ],
  "decision": "found",
  "answer": [
-  64,
-  48
+  125,
+  491
  ],
  "steps": [
   {
-   "observation": "Gaze on center list; text reads 'seen WiFi networks', not target. Peripheral list items below and above unclear.",
+   "observation": "Center shows 'ly seen WiFi networks' list item; target is a dark header-like label, not visible yet",
    "decision": "fixate",
-   "x": 206,
-   "y": 200,
-   "belief_present": 40,
+   "x": 60,
+   "y": 120,
+   "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1354,
-   "out_tok": 73
+   "out_tok": 74
   },
   {
-   "observation": "Gaze on 'wifi Network usage'; not target. Other items blurred, title bar at top unclear.",
+   "observation": "Peripheral view shows list items; the target label 'Popwifi Connect' not seen yet; check lower list area.",
    "decision": "fixate",
-   "x": 180,
-   "y": 60,
+   "x": 120,
+   "y": 480,
    "belief_present": 40,
-   "fx": 180.1,
-   "fy": 223.9,
-   "in_tok": 1416,
-   "out_tok": 69
+   "fx": 15.4,
+   "fy": 161.3,
+   "in_tok": 1412,
+   "out_tok": 76
   },
   {
-   "observation": "Gaze on title bar showing 'Connect' with red plus; target 'Popwifi Connect' likely in title area at top-left, blurred.",
-   "decision": "fixate",
-   "x": 60,
-   "y": 50,
-   "belief_present": 45,
-   "fx": 182.7,
-   "fy": 48.9,
-   "in_tok": 1461,
-   "out_tok": 86
-  },
-  {
-   "observation": "Title bar at top-left reads Popwifi Connect, matching target text; gaze is already there.",
+   "observation": "Current view shows 'Accounts' item and a faded 'Popwifi Connect' label near the red circle center.",
    "decision": "found",
-   "x": 64,
-   "y": 48,
-   "belief_present": 92,
-   "fx": 64.8,
-   "fy": 48.0,
-   "in_tok": 1518,
-   "out_tok": 63
+   "x": 125,
+   "y": 491,
+   "belief_present": 85,
+   "fx": 125.4,
+   "fy": 457.4,
+   "in_tok": 1459,
+   "out_tok": 68
   }
  ]
 }

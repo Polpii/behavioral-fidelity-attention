@@ -13,35 +13,35 @@
  "max_steps": 70,
  "persona": {
   "pid": "a03819",
-  "patience": 18,
-  "speed": -0.287,
+  "patience": 16,
+  "speed": -0.284,
   "hasty": 0.343,
   "hasty_above_median": true
  },
  "intended": [
   [
-   200.0,
-   230.0
+   110.0,
+   300.0
   ],
   [
-   160.0,
-   140.0
-  ],
-  [
-   200.0,
-   290.0
+   90.0,
+   210.0
   ],
   [
    200.0,
-   440.0
+   120.0
   ],
   [
-   150.0,
-   492.0
+   120.0,
+   130.0
+  ],
+  [
+   120.0,
+   50.0
   ]
  ],
- "recorded_at": "2026-12-10T15:44:06+00:00",
- "seconds": 8.2,
+ "recorded_at": "2026-12-30T16:18:35+00:00",
+ "seconds": 9.5,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -50,97 +50,97 @@
    366.0
   ],
   [
-   185.6,
-   212.6
+   97.7,
+   285.1
   ],
   [
-   149.5,
-   140.1
+   79.7,
+   210.1
   ],
   [
    199.6,
-   276.5
+   107.2
   ],
   [
-   194.7,
-   453.3
+   117.3,
+   136.8
   ],
   [
-   167.0,
-   504.6
+   145.0,
+   68.4
   ]
  ],
  "decision": "found",
  "answer": [
-  140,
-  492
+  100,
+  52
  ],
  "steps": [
   {
-   "observation": "Center shows 'seen WiFi networks' text; peripheral text fragments like 'radio', 'usernames' nearby, no Popwifi visible yet.",
+   "observation": "Center shows 'seen WiFi networks' text; sidebar labels blurred, no Popwifi visible yet.",
    "decision": "fixate",
-   "x": 200,
-   "y": 230,
+   "x": 110,
+   "y": 300,
    "belief_present": 60,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1345,
-   "out_tok": 86
+   "out_tok": 72
   },
   {
-   "observation": "Current view shows 'wifi Network usage' near center; 'wifi places' above; no Popwifi Connect yet",
+   "observation": "Battery Saver item visible; top item above looks like Popwifi Net text, partially blurred.",
    "decision": "fixate",
-   "x": 160,
-   "y": 140,
-   "belief_present": 35,
-   "fx": 185.6,
-   "fy": 212.6,
-   "in_tok": 1420,
-   "out_tok": 77
+   "x": 90,
+   "y": 210,
+   "belief_present": 45,
+   "fx": 97.7,
+   "fy": 285.1,
+   "in_tok": 1406,
+   "out_tok": 70
   },
   {
-   "observation": "Current view shows 'Messages from Popwifi places' near center; no Popwifi Connect seen yet.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 290,
-   "belief_present": 40,
-   "fx": 149.5,
-   "fy": 140.1,
-   "in_tok": 1468,
-   "out_tok": 69
-  },
-  {
-   "observation": "Current gaze shows 'WiFi radio' text; header and lower list items still unchecked, no Popwifi Connect seen.",
+   "observation": "Usage Stats item reads 'Report on Popwifi Netw...' near gaze; target label not yet confirmed clearly.",
    "decision": "fixate",
    "x": 200,
-   "y": 440,
-   "belief_present": 40,
-   "fx": 199.6,
-   "fy": 276.5,
-   "in_tok": 1513,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 79.7,
+   "fy": 210.1,
+   "in_tok": 1447,
    "out_tok": 76
   },
   {
-   "observation": "Current gaze shows 'ants' and 'usernames' text; 'Popwifi Connect' appears likely at lower item, faint.",
+   "observation": "Top item 'Messages from Popwifi places' is near gaze but label unclear; header text partly hidden.",
    "decision": "fixate",
-   "x": 150,
-   "y": 492,
+   "x": 120,
+   "y": 130,
    "belief_present": 60,
-   "fx": 194.7,
-   "fy": 453.3,
-   "in_tok": 1565,
-   "out_tok": 78
+   "fx": 199.6,
+   "fy": 107.2,
+   "in_tok": 1499,
+   "out_tok": 69
   },
   {
-   "observation": "Gaze near 'Popwifi Connect' item; text looks like 'opwifi Connect' under red circle, plausibly target.",
+   "observation": "Current gaze on Welcome Messages item; header 'Popwifi Connect' is blurred, target label not confirmed.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 50,
+   "belief_present": 60,
+   "fx": 117.3,
+   "fy": 136.8,
+   "in_tok": 1544,
+   "out_tok": 74
+  },
+  {
+   "observation": "Header reads 'wifi Connect' in fovea; 'Pop' prefix blurred but layout matches target.",
    "decision": "found",
-   "x": 140,
-   "y": 492,
+   "x": 100,
+   "y": 52,
    "belief_present": 85,
-   "fx": 167.0,
-   "fy": 504.6,
-   "in_tok": 1619,
-   "out_tok": 75
+   "fx": 145.0,
+   "fy": 68.4,
+   "in_tok": 1594,
+   "out_tok": 307
   }
  ]
 }

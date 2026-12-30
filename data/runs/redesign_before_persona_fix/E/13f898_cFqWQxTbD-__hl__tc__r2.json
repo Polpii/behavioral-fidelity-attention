@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-__hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4fa6c3",
+  "patience": 41,
+  "speed": 0.059,
+  "hasty": 0.16,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   130.0,
+   360.0
+  ],
+  [
+   135.0,
+   302.0
+  ],
+  [
+   110.0,
+   262.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:36+00:00",
+ "seconds": 7.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   135.9,
+   360.4
+  ],
+  [
+   135.6,
+   293.0
+  ],
+  [
+   114.9,
+   266.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  114,
+  262
+ ],
+ "steps": [
+  {
+   "observation": "Peripheral view shows blurred text rows; faint text fragments on left near y=343 and y=381, need closer look.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 360,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows February 4 and 5 rows; Thursday, February 2 not yet seen, likely above.",
+   "decision": "fixate",
+   "x": 135,
+   "y": 302,
+   "belief_present": 60,
+   "fx": 135.9,
+   "fy": 360.4,
+   "in_tok": 1401,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view shows February 3 row; orange highlighted row above shows Thursday, February 2 text.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 262,
+   "belief_present": 85,
+   "fx": 135.6,
+   "fy": 293.0,
+   "in_tok": 1446,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows 'Thursday, February 2' text clearly inside red circle on orange row.",
+   "decision": "found",
+   "x": 114,
+   "y": 262,
+   "belief_present": 95,
+   "fx": 114.9,
+   "fy": 266.2,
+   "in_tok": 1488,
+   "out_tok": 64
+  }
+ ]
+}

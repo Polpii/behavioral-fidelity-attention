@@ -1,0 +1,298 @@
+{
+ "agent": "E",
+ "task_id": "81627a_PjpBzTIlgY__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3b43f3",
+  "patience": 50,
+  "speed": 0.159,
+  "hasty": 0.322,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1200.0,
+   150.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   240.0,
+   300.0
+  ],
+  [
+   120.0,
+   560.0
+  ],
+  [
+   145.0,
+   700.0
+  ],
+  [
+   400.0,
+   690.0
+  ],
+  [
+   640.0,
+   650.0
+  ],
+  [
+   820.0,
+   640.0
+  ],
+  [
+   1000.0,
+   640.0
+  ],
+  [
+   1110.0,
+   640.0
+  ],
+  [
+   1250.0,
+   650.0
+  ],
+  [
+   1322.0,
+   630.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:16:05+00:00",
+ "seconds": 42.7,
+ "W": 1440,
+ "H": 900,
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   1002.4,
+   196.3
+  ],
+  [
+   1234.4,
+   162.5
+  ],
+  [
+   473.6,
+   439.9
+  ],
+  [
+   205.5,
+   309.6
+  ],
+  [
+   145.2,
+   570.5
+  ],
+  [
+   142.7,
+   691.4
+  ],
+  [
+   418.0,
+   669.4
+  ],
+  [
+   623.0,
+   635.6
+  ],
+  [
+   844.2,
+   623.8
+  ],
+  [
+   999.5,
+   637.0
+  ],
+  [
+   1117.3,
+   648.4
+  ],
+  [
+   1242.8,
+   659.3
+  ],
+  [
+   1313.9,
+   609.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  1318,
+  622
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue and red regions; the gaze circle shows a plain blue shape, no headphone icon visible.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2675,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze shows purple-red photo of a person, no headphone icon; periphery is blurred image regions.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 1002.4,
+   "fy": 196.3,
+   "in_tok": 2735,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze shows colorful dotted photo area; no headphone icon. Periphery mostly blurred photo and blue regions.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1234.4,
+   "fy": 162.5,
+   "in_tok": 2780,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on blue area with Learn More button; no headphone icon visible nearby.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 473.6,
+   "fy": 439.9,
+   "in_tok": 2831,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on Performance heading in blue banner; no headphone icon seen; left area unexplored.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 205.5,
+   "fy": 309.6,
+   "in_tok": 2868,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze shows a laptop icon with Electronics-like label below; target headphones not seen yet.",
+   "decision": "fixate",
+   "x": 145,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 145.2,
+   "fy": 570.5,
+   "in_tok": 2910,
+   "out_tok": 66
+  },
+  {
+   "observation": "Laptops category sharp; no headphone icon here. Other category tiles likely to the right in periphery.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 690,
+   "belief_present": 60,
+   "fx": 142.7,
+   "fy": 691.4,
+   "in_tok": 2952,
+   "out_tok": 67
+  },
+  {
+   "observation": "Desktops tile sharp at gaze; headphone icon not seen. Electronics tile likely further right in periphery.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 418.0,
+   "fy": 669.4,
+   "in_tok": 2995,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on Workstations tile; no headphone icon. Electronics tile likely further right in periphery.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 623.0,
+   "fy": 635.6,
+   "in_tok": 3043,
+   "out_tok": 68
+  },
+  {
+   "observation": "Monitors tile at gaze; no headphone icon. Electronics tile likely further right in periphery.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 844.2,
+   "fy": 623.8,
+   "in_tok": 3087,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Servers tile; partly visible icon at right edge, Electronics tile likely further right.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 999.5,
+   "fy": 637.0,
+   "in_tok": 3130,
+   "out_tok": 68
+  },
+  {
+   "observation": "Servers and Storage tile at gaze; Electronics tile likely further right, past the red circle.",
+   "decision": "fixate",
+   "x": 1250,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 1117.3,
+   "fy": 648.4,
+   "in_tok": 3174,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze near Electronics tile edge; headphone icon at right appears similar but not sharp yet.",
+   "decision": "fixate",
+   "x": 1322,
+   "y": 630,
+   "belief_present": 70,
+   "fx": 1242.8,
+   "fy": 659.3,
+   "in_tok": 3216,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Electronics tile shows headphone icon with label, matching target closely.",
+   "decision": "found",
+   "x": 1318,
+   "y": 622,
+   "belief_present": 92,
+   "fx": 1313.9,
+   "fy": 609.6,
+   "in_tok": 3260,
+   "out_tok": 60
+  }
+ ]
+}

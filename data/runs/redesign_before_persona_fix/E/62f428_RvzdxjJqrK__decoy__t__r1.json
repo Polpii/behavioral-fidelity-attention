@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "62f428_RvzdxjJqrK__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "192583",
+  "patience": 45,
+  "speed": 0.303,
+  "hasty": 0.132,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   100.0
+  ],
+  [
+   190.0,
+   50.0
+  ],
+  [
+   110.0,
+   52.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:27+00:00",
+ "seconds": 6.1,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   191.4,
+   83.3
+  ],
+  [
+   195.9,
+   51.2
+  ],
+  [
+   121.1,
+   53.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  121,
+  53
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows yellow texture at top and brown texture at bottom; center blank, no readable text yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 100,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1342,
+   "out_tok": 76
+  },
+  {
+   "observation": "Yellow header band with dark text near top; text partly readable but target not confirmed yet.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 50,
+   "belief_present": 40,
+   "fx": 191.4,
+   "fy": 83.3,
+   "in_tok": 1402,
+   "out_tok": 62
+  },
+  {
+   "observation": "Yellow header shows partial text 'flight searches' near gaze; 'Recent' likely left of it, unclear.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 52,
+   "belief_present": 60,
+   "fx": 195.9,
+   "fy": 51.2,
+   "in_tok": 1440,
+   "out_tok": 72
+  },
+  {
+   "observation": "Header text 'Recent flight searches' visible near gaze at top, appears to match target.",
+   "decision": "found",
+   "x": 121,
+   "y": 53,
+   "belief_present": 92,
+   "fx": 121.1,
+   "fy": 53.1,
+   "in_tok": 1488,
+   "out_tok": 60
+  }
+ ]
+}

@@ -13,23 +13,55 @@
  "max_steps": 70,
  "persona": {
   "pid": "015f21",
-  "patience": 30,
+  "patience": 31,
   "speed": -0.008,
-  "hasty": 0.108,
+  "hasty": 0.11,
   "hasty_above_median": false
  },
  "intended": [
   [
-   120.0,
+   206.0,
    150.0
   ],
   [
-   60.0,
-   190.0
+   190.0,
+   220.0
+  ],
+  [
+   150.0,
+   265.0
+  ],
+  [
+   150.0,
+   420.0
+  ],
+  [
+   280.0,
+   480.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   200.0,
+   180.0
+  ],
+  [
+   150.0,
+   75.0
+  ],
+  [
+   122.0,
+   140.0
+  ],
+  [
+   50.0,
+   188.0
   ]
  ],
- "recorded_at": "2026-12-10T15:43:58+00:00",
- "seconds": 5.3,
+ "recorded_at": "2026-12-30T16:18:38+00:00",
+ "seconds": 15.3,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,12 +70,44 @@
    366.0
   ],
   [
-   100.2,
-   123.8
+   187.6,
+   125.7
   ],
   [
-   61.7,
-   190.4
+   192.0,
+   220.5
+  ],
+  [
+   153.4,
+   274.2
+  ],
+  [
+   144.6,
+   397.4
+  ],
+  [
+   286.4,
+   516.9
+  ],
+  [
+   191.8,
+   307.5
+  ],
+  [
+   200.8,
+   208.6
+  ],
+  [
+   122.4,
+   68.6
+  ],
+  [
+   127.2,
+   139.9
+  ],
+  [
+   55.5,
+   198.7
   ]
  ],
  "decision": "found",
@@ -53,37 +117,125 @@
  ],
  "steps": [
   {
-   "observation": "Blurred centre shows plain light background; no readable Age label yet.",
+   "observation": "Blurred periphery shows dark textured bands at top and bottom; no readable labels yet.",
    "decision": "fixate",
-   "x": 120,
+   "x": 206,
    "y": 150,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1322,
-   "out_tok": 56
+   "out_tok": 64
   },
   {
-   "observation": "Current gaze shows Custom Location text; Age label not seen; grey Basic section below",
+   "observation": "Current view shows 'Location' label and a grey bar near top; 'Age' not visible yet.",
    "decision": "fixate",
-   "x": 60,
-   "y": 190,
-   "belief_present": 50,
-   "fx": 100.2,
-   "fy": 123.8,
-   "in_tok": 1367,
+   "x": 190,
+   "y": 220,
+   "belief_present": 60,
+   "fx": 187.6,
+   "fy": 125.7,
+   "in_tok": 1375,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows Location label and grey bar; Age not visible, likely a row nearby below or above.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 265,
+   "belief_present": 55,
+   "fx": 192.0,
+   "fy": 220.5,
+   "in_tok": 1416,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows 'Date 2017' row near gaze; Age label not visible yet, search lower rows",
+   "decision": "fixate",
+   "x": 150,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 153.4,
+   "fy": 274.2,
+   "in_tok": 1457,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows blurred rows; no Age label readable near gaze yet, lower area unexplored",
+   "decision": "fixate",
+   "x": 280,
+   "y": 480,
+   "belief_present": 60,
+   "fx": 144.6,
+   "fy": 397.4,
+   "in_tok": 1500,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze area shows blank grey-white space; no readable Age label nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 70,
+   "fx": 286.4,
+   "fy": 516.9,
+   "in_tok": 1541,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows blurred rows; Age label not readable yet; upper rows near title unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 180,
+   "belief_present": 60,
+   "fx": 191.8,
+   "fy": 307.5,
+   "in_tok": 1577,
    "out_tok": 67
   },
   {
-   "observation": "Red circle shows BASIC header and Age label with date below; target appears clear.",
+   "observation": "Current gaze at row near Location; Age label not readable; upper rows near title unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 75,
+   "belief_present": 60,
+   "fx": 200.8,
+   "fy": 208.6,
+   "in_tok": 1620,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows top title row with Facebook login; Age label not readable yet, upper rows near title unexplored.",
+   "decision": "fixate",
+   "x": 122,
+   "y": 140,
+   "belief_present": 60,
+   "fx": 122.4,
+   "fy": 68.6,
+   "in_tok": 1659,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows Custom Location and a blurred row near y=185; Age label not readable yet, row at left may be Age.",
+   "decision": "fixate",
+   "x": 50,
+   "y": 188,
+   "belief_present": 60,
+   "fx": 127.2,
+   "fy": 139.9,
+   "in_tok": 1706,
+   "out_tok": 72
+  },
+  {
+   "observation": "Age label appears clearly at left under BASIC header, within current sharp region.",
    "decision": "found",
    "x": 47,
    "y": 225,
-   "belief_present": 95,
-   "fx": 61.7,
-   "fy": 190.4,
-   "in_tok": 1405,
-   "out_tok": 57
+   "belief_present": 92,
+   "fx": 55.5,
+   "fy": 198.7,
+   "in_tok": 1754,
+   "out_tok": 56
   }
  ]
 }

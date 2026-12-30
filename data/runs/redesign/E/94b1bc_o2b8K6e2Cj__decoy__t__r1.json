@@ -13,39 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "0ebc10",
-  "patience": 14,
-  "speed": -0.14,
-  "hasty": 0.311,
+  "patience": 17,
+  "speed": -0.136,
+  "hasty": 0.279,
   "hasty_above_median": true
  },
  "intended": [
   [
    300.0,
-   250.0
-  ],
-  [
-   250.0,
-   222.0
-  ],
-  [
-   200.0,
-   200.0
-  ],
-  [
-   200.0,
-   120.0
-  ],
-  [
-   200.0,
-   280.0
-  ],
-  [
-   240.0,
-   470.0
+   440.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:34+00:00",
- "seconds": 9.5,
+ "recorded_at": "2026-12-30T16:07:49+00:00",
+ "seconds": 2.7,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -54,112 +34,37 @@
    366.0
   ],
   [
-   288.9,
-   258.7
-  ],
-  [
-   254.1,
-   219.9
-  ],
-  [
-   197.8,
-   202.6
-  ],
-  [
-   203.3,
-   121.5
-  ],
-  [
-   222.4,
-   300.4
-  ],
-  [
-   266.8,
-   478.7
+   291.1,
+   447.0
   ]
  ],
  "decision": "found",
  "answer": [
-  266,
-  457
+  291,
+  446
  ],
  "steps": [
   {
-   "observation": "Gaze on ad area; peripheral shows purple banner with text, nothing legible yet.",
+   "observation": "Gaze on purple banner with Download Vice City Zombie Mod text; target not yet confirmed.",
    "decision": "fixate",
    "x": 300,
-   "y": 250,
+   "y": 440,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1344,
-   "out_tok": 64
+   "out_tok": 68
   },
   {
-   "observation": "Current gaze shows Apocalypse text; target 'Cheats GTA: VC - player' not seen yet, likely in purple menu area above.",
-   "decision": "fixate",
-   "x": 250,
-   "y": 222,
-   "belief_present": 45,
-   "fx": 288.9,
-   "fy": 258.7,
-   "in_tok": 1397,
-   "out_tok": 86
-  },
-  {
-   "observation": "Gaze on purple banner area; text above partly legible, no Cheats GTA VC text yet.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 200,
-   "belief_present": 60,
-   "fx": 254.1,
-   "fy": 219.9,
-   "in_tok": 1454,
-   "out_tok": 66
-  },
-  {
-   "observation": "Top purple banner text partly hidden under orange box; target text not yet legible, check upper area.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 120,
-   "belief_present": 60,
-   "fx": 197.8,
-   "fy": 202.6,
-   "in_tok": 1496,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gaze on motorcycle game image; peripheral shows banner text at top and purple menu lower.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 280,
-   "belief_present": 45,
-   "fx": 203.3,
-   "fy": 121.5,
-   "in_tok": 1536,
-   "out_tok": 66
-  },
-  {
-   "observation": "Gaze on Vice City zombie mod button; target text not seen; the Cheats text may be in the faded white banner below.",
-   "decision": "fixate",
-   "x": 240,
-   "y": 470,
-   "belief_present": 55,
-   "fx": 222.4,
-   "fy": 300.4,
-   "in_tok": 1578,
-   "out_tok": 78
-  },
-  {
-   "observation": "Current gaze shows Cheats GTA VC Player text in white banner; looks like the target.",
+   "observation": "White banner with text reading Cheats GTA VC - Player under gaze, looks like target.",
    "decision": "found",
-   "x": 266,
-   "y": 457,
-   "belief_present": 85,
-   "fx": 266.8,
-   "fy": 478.7,
-   "in_tok": 1627,
-   "out_tok": 62
+   "x": 291,
+   "y": 446,
+   "belief_present": 90,
+   "fx": 291.1,
+   "fy": 447.0,
+   "in_tok": 1401,
+   "out_tok": 61
   }
  ]
 }

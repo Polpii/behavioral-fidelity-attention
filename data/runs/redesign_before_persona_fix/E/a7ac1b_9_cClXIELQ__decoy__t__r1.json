@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "a7ac1b_9_cClXIELQ__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "a192ba",
+  "patience": 48,
+  "speed": 0.383,
+  "hasty": 0.107,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   200.0,
+   230.0
+  ],
+  [
+   200.0,
+   420.0
+  ],
+  [
+   240.0,
+   540.0
+  ],
+  [
+   300.0,
+   320.0
+  ],
+  [
+   200.0,
+   620.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:29:21+00:00",
+ "seconds": 9.1,
+ "W": 542,
+ "H": 670,
+ "fixations": [
+  [
+   271.0,
+   335.0
+  ],
+  [
+   198.2,
+   237.9
+  ],
+  [
+   226.7,
+   417.5
+  ],
+  [
+   252.3,
+   541.4
+  ],
+  [
+   296.7,
+   319.4
+  ],
+  [
+   187.5,
+   597.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  187,
+  628
+ ],
+ "steps": [
+  {
+   "observation": "Blurred menu-like text visible; words near center read Windows startup, Mode; target not yet seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 230,
+   "belief_present": 50,
+   "fx": 271.0,
+   "fy": 335.0,
+   "in_tok": 1399,
+   "out_tok": 67
+  },
+  {
+   "observation": "Blurred settings-like list; no Language label visible yet; lower parts unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 198.2,
+   "fy": 237.9,
+   "in_tok": 1455,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows blurred menu text; 'Mode' and 'line' visible but no Language label yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 226.7,
+   "fy": 417.5,
+   "in_tok": 1493,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows blurred menu items; 'on Top' visible but no Language label yet; lower area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 320,
+   "belief_present": 60,
+   "fx": 252.3,
+   "fy": 541.4,
+   "in_tok": 1536,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred menu list; Language label not visible; lower area unexplored, bottom-left region needs checking.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 296.7,
+   "fy": 319.4,
+   "in_tok": 1582,
+   "out_tok": 68
+  },
+  {
+   "observation": "Red circle now over blurred item near bottom reading possibly 'anguage'; looks like Language label",
+   "decision": "found",
+   "x": 187,
+   "y": 628,
+   "belief_present": 85,
+   "fx": 187.5,
+   "fy": 597.2,
+   "in_tok": 1626,
+   "out_tok": 69
+  }
+ ]
+}

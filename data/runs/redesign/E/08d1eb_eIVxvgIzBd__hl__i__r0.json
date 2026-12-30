@@ -13,27 +13,39 @@
  "max_steps": 70,
  "persona": {
   "pid": "a192ba",
-  "patience": 48,
-  "speed": 0.383,
-  "hasty": 0.107,
+  "patience": 49,
+  "speed": 0.386,
+  "hasty": 0.096,
   "hasty_above_median": false
  },
  "intended": [
   [
-   593.0,
+   300.0,
    200.0
   ],
   [
-   1020.0,
-   320.0
+   760.0,
+   470.0
+  ],
+  [
+   620.0,
+   450.0
+  ],
+  [
+   400.0,
+   400.0
+  ],
+  [
+   1000.0,
+   330.0
   ],
   [
    1020.0,
-   319.0
+   315.0
   ]
  ],
- "recorded_at": "2026-12-10T16:19:51+00:00",
- "seconds": 7.4,
+ "recorded_at": "2026-12-30T15:53:38+00:00",
+ "seconds": 13.7,
  "W": 1187,
  "H": 668,
  "fixations": [
@@ -42,67 +54,112 @@
    334.0
   ],
   [
-   606.3,
-   192.1
+   332.0,
+   181.0
   ],
   [
-   1047.0,
-   364.3
+   792.2,
+   522.9
   ],
   [
-   1022.5,
-   312.3
+   628.7,
+   426.3
+  ],
+  [
+   373.7,
+   384.7
+  ],
+  [
+   951.6,
+   404.7
+  ],
+  [
+   1013.3,
+   318.5
   ]
  ],
  "decision": "found",
  "answer": [
-  1022,
+  1013,
   318
  ],
  "steps": [
   {
-   "observation": "Gaze on grey-white band with blue stripes; no readable button in fovea yet.",
+   "observation": "Gaze on a white-blue striped band; no readable Disconnect button here yet.",
    "decision": "fixate",
-   "x": 593,
+   "x": 300,
    "y": 200,
    "belief_present": 50,
    "fx": 593.5,
    "fy": 334.0,
    "in_tok": 1962,
-   "out_tok": 62
-  },
-  {
-   "observation": "Current fovea shows blue stripe with no readable Disconnect button; periphery unclear.",
-   "decision": "fixate",
-   "x": 1020,
-   "y": 320,
-   "belief_present": 50,
-   "fx": 606.3,
-   "fy": 192.1,
-   "in_tok": 2013,
-   "out_tok": 70
-  },
-  {
-   "observation": "Button labeled Disconnect visible at upper right, orange outline, within periphery",
-   "decision": "fixate",
-   "x": 1020,
-   "y": 319,
-   "belief_present": 85,
-   "fx": 1047.0,
-   "fy": 364.3,
-   "in_tok": 2054,
    "out_tok": 61
   },
   {
-   "observation": "Disconnect button visible in fovea under gaze with orange outline, matches target text.",
+   "observation": "Gimmicky chat entry in sharp view; no Disconnect button readable here yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 332.0,
+   "fy": 181.0,
+   "in_tok": 2012,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows gray bar near bottom right; no readable Disconnect button yet.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 792.2,
+   "fy": 522.9,
+   "in_tok": 2051,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on blue highlighted bar; text not readable, no Disconnect seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 628.7,
+   "fy": 426.3,
+   "in_tok": 2088,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on blue chat bubble; text unreadable; no Disconnect button seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 373.7,
+   "fy": 384.7,
+   "in_tok": 2129,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on orange-highlighted blob at right edge; no readable Disconnect yet.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 315,
+   "belief_present": 40,
+   "fx": 951.6,
+   "fy": 404.7,
+   "in_tok": 2171,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on orange Disconnect button with red circle; target text appears matched here.",
    "decision": "found",
-   "x": 1022,
+   "x": 1013,
    "y": 318,
-   "belief_present": 95,
-   "fx": 1022.5,
-   "fy": 312.3,
-   "in_tok": 2091,
-   "out_tok": 60
+   "belief_present": 92,
+   "fx": 1013.3,
+   "fy": 318.5,
+   "in_tok": 2212,
+   "out_tok": 59
   }
  ]
 }

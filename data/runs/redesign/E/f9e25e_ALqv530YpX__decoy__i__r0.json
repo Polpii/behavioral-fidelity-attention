@@ -13,51 +13,39 @@
  "max_steps": 70,
  "persona": {
   "pid": "4a02b6",
-  "patience": 21,
-  "speed": -0.197,
-  "hasty": 0.07,
+  "patience": 20,
+  "speed": -0.202,
+  "hasty": 0.073,
   "hasty_above_median": false
  },
  "intended": [
   [
-   265.0,
-   180.0
-  ],
-  [
    300.0,
-   400.0
+   200.0
   ],
   [
    330.0,
-   540.0
+   470.0
   ],
   [
-   340.0,
+   318.0,
+   425.0
+  ],
+  [
+   320.0,
    380.0
   ],
   [
-   440.0,
-   380.0
+   400.0,
+   300.0
   ],
   [
-   300.0,
-   600.0
-  ],
-  [
-   440.0,
-   120.0
-  ],
-  [
-   455.0,
-   420.0
-  ],
-  [
-   465.0,
-   225.0
+   432.0,
+   226.0
   ]
  ],
- "recorded_at": "2026-12-10T16:20:08+00:00",
- "seconds": 15.9,
+ "recorded_at": "2026-12-30T15:54:05+00:00",
+ "seconds": 10.8,
  "W": 530,
  "H": 667,
  "fixations": [
@@ -66,157 +54,112 @@
    333.5
   ],
   [
-   280.5,
-   163.3
+   314.0,
+   185.0
   ],
   [
-   318.3,
-   408.8
+   352.0,
+   480.6
   ],
   [
-   332.3,
-   546.0
+   319.2,
+   428.0
   ],
   [
-   344.4,
-   363.8
+   321.3,
+   375.3
   ],
   [
-   437.2,
-   370.9
+   396.8,
+   289.8
   ],
   [
-   302.8,
-   596.0
-  ],
-  [
-   419.5,
-   154.2
-  ],
-  [
-   529.0,
-   397.1
-  ],
-  [
-   467.4,
-   215.9
+   432.8,
+   224.9
   ]
  ],
  "decision": "found",
  "answer": [
-  445,
-  225
+  432,
+  224
  ],
  "steps": [
   {
-   "observation": "Central dialog visible; dropdown-like controls nearby, target resembles a small dropdown with 80% text, not yet seen.",
+   "observation": "Central dropdown reading Microsoft Sans Serif; peripheral shows colored blobs, no 80% visible yet.",
    "decision": "fixate",
-   "x": 265,
-   "y": 180,
+   "x": 300,
+   "y": 200,
    "belief_present": 40,
    "fx": 265.0,
    "fy": 333.5,
    "in_tok": 1386,
-   "out_tok": 76
-  },
-  {
-   "observation": "Checkboxes and color bars visible; no 80% dropdown seen yet near here.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 400,
-   "belief_present": 40,
-   "fx": 280.5,
-   "fy": 163.3,
-   "in_tok": 1451,
-   "out_tok": 62
-  },
-  {
-   "observation": "Current view shows font dropdowns; no 80% zoom dropdown visible yet nearby.",
-   "decision": "fixate",
-   "x": 330,
-   "y": 540,
-   "belief_present": 55,
-   "fx": 318.3,
-   "fy": 408.8,
-   "in_tok": 1489,
-   "out_tok": 70
-  },
-  {
-   "observation": "Current view shows font dropdowns and a blurred region; no 80% dropdown seen yet",
-   "decision": "fixate",
-   "x": 340,
-   "y": 380,
-   "belief_present": 50,
-   "fx": 332.3,
-   "fy": 546.0,
-   "in_tok": 1530,
-   "out_tok": 64
-  },
-  {
-   "observation": "Current view shows Size label and a blurred dropdown at right; no 80% seen yet",
-   "decision": "fixate",
-   "x": 440,
-   "y": 380,
-   "belief_present": 45,
-   "fx": 344.4,
-   "fy": 363.8,
-   "in_tok": 1570,
-   "out_tok": 62
-  },
-  {
-   "observation": "Gaze on 11 point dropdown; no 80% dropdown seen yet, unexplored areas remain top and bottom.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 600,
-   "belief_present": 60,
-   "fx": 437.2,
-   "fy": 370.9,
-   "in_tok": 1608,
    "out_tok": 75
   },
   {
-   "observation": "Gaze on lower dialog area; no 80% dropdown seen; top and right regions unexplored.",
+   "observation": "Gaze on checkbox list; no 80% zoom dropdown visible here; look at right-lower area",
    "decision": "fixate",
-   "x": 440,
-   "y": 120,
-   "belief_present": 55,
-   "fx": 302.8,
-   "fy": 596.0,
-   "in_tok": 1659,
+   "x": 330,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 314.0,
+   "fy": 185.0,
+   "in_tok": 1450,
    "out_tok": 67
   },
   {
-   "observation": "Gaze on 10%/20%/90% dropdowns; top-right region with 90% dropdown seen, none 80% yet; unexplored right-lower area",
+   "observation": "Current view shows a dropdown partly visible near center-right, text unreadable; need closer look.",
    "decision": "fixate",
-   "x": 455,
-   "y": 420,
+   "x": 318,
+   "y": 425,
    "belief_present": 40,
-   "fx": 419.5,
-   "fy": 154.2,
-   "in_tok": 1702,
-   "out_tok": 90
+   "fx": 352.0,
+   "fy": 480.6,
+   "in_tok": 1493,
+   "out_tok": 64
   },
   {
-   "observation": "A dropdown reading 80% appears beside Normal near the upper right; checking it closely.",
+   "observation": "Current gaze on a dropdown with red plus icon; text unreadable, need to check neighboring dropdowns",
    "decision": "fixate",
-   "x": 465,
-   "y": 225,
-   "belief_present": 80,
-   "fx": 529.0,
-   "fy": 397.1,
-   "in_tok": 1763,
-   "out_tok": 233
+   "x": 320,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 319.2,
+   "fy": 428.0,
+   "in_tok": 1533,
+   "out_tok": 75
   },
   {
-   "observation": "Red circle shows a 80% dropdown beside Normal at upper right, matching target.",
+   "observation": "Dropdown near center-right shows Microsoft Sans Serif; the 80% zoom box may be elsewhere.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 321.3,
+   "fy": 375.3,
+   "in_tok": 1579,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze near a blurred box at right; the 80% dropdown-like shape appears at upper right.",
+   "decision": "fixate",
+   "x": 432,
+   "y": 226,
+   "belief_present": 55,
+   "fx": 396.8,
+   "fy": 289.8,
+   "in_tok": 1628,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze near 80% dropdown at upper right, text readable at fixation point.",
    "decision": "found",
-   "x": 445,
-   "y": 225,
-   "belief_present": 92,
-   "fx": 467.4,
-   "fy": 215.9,
-   "in_tok": 1802,
-   "out_tok": 60
+   "x": 432,
+   "y": 224,
+   "belief_present": 90,
+   "fx": 432.8,
+   "fy": 224.9,
+   "in_tok": 1671,
+   "out_tok": 63
   }
  ]
 }

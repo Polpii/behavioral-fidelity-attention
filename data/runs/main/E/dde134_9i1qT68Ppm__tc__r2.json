@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "55d636",
-  "patience": 18,
-  "speed": 0.49,
-  "hasty": 0.113,
+  "patience": 15,
+  "speed": 0.495,
+  "hasty": 0.117,
   "hasty_above_median": false
  },
  "intended": [
@@ -24,16 +24,20 @@
    250.0
   ],
   [
-   240.0,
-   260.0
+   280.0,
+   265.0
   ],
   [
-   330.0,
-   262.0
+   270.0,
+   265.0
+  ],
+  [
+   250.0,
+   263.0
   ]
  ],
- "recorded_at": "2026-12-10T15:32:00+00:00",
- "seconds": 12.8,
+ "recorded_at": "2026-12-30T16:09:44+00:00",
+ "seconds": 12.2,
  "W": 1440,
  "H": 900,
  "fixations": [
@@ -46,22 +50,26 @@
    170.3
   ],
   [
-   237.7,
-   254.5
+   278.0,
+   260.2
   ],
   [
-   333.5,
-   250.7
+   270.4,
+   263.9
+  ],
+  [
+   250.7,
+   265.2
   ]
  ],
  "decision": "found",
  "answer": [
-  333,
-  250
+  250,
+  265
  ],
  "steps": [
   {
-   "observation": "Center shows a dim photo and blank white area; no blue background visible yet.",
+   "observation": "Blurred periphery shows colourful blobs; central area shows a brown photo, no readable target yet.",
    "decision": "fixate",
    "x": 300,
    "y": 250,
@@ -69,40 +77,51 @@
    "fx": 720.0,
    "fy": 450.0,
    "in_tok": 2649,
-   "out_tok": 58
+   "out_tok": 67
   },
   {
-   "observation": "Gaze on HEALTH TOPICS nav; blue-tinted banner at left shows blurred text, not yet readable.",
+   "observation": "Gaze on HEALTH TOPICS nav; blue-ish banner at left shows faint text, possibly coronavirus item.",
    "decision": "fixate",
-   "x": 240,
-   "y": 260,
-   "belief_present": 60,
+   "x": 280,
+   "y": 265,
+   "belief_present": 40,
    "fx": 314.2,
    "fy": 170.3,
-   "in_tok": 2696,
+   "in_tok": 2705,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows blue banner with text partially readable as CORONAVIRUS 2021 but needs closer check.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 265,
+   "belief_present": 80,
+   "fx": 278.0,
+   "fy": 260.2,
+   "in_tok": 2758,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on blue banner shows text partially readable as RONAVIRUS 2021, cut off; needs confirmation.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 263,
+   "belief_present": 85,
+   "fx": 270.4,
+   "fy": 263.9,
+   "in_tok": 2806,
    "out_tok": 75
   },
   {
-   "observation": "Gaze on first banner; text 'CORONAVIRUS 202' partly readable, year cut off.",
-   "decision": "fixate",
-   "x": 330,
-   "y": 262,
-   "belief_present": 60,
-   "fx": 237.7,
-   "fy": 254.5,
-   "in_tok": 2747,
-   "out_tok": 73
-  },
-  {
-   "observation": "Gaze on Coronavirus 2021 banner; text readable and matches target label.",
+   "observation": "Blue banner under gaze reads CORONAVIRUS 2021 partially; text appears to match target.",
    "decision": "found",
-   "x": 333,
-   "y": 250,
-   "belief_present": 97,
-   "fx": 333.5,
-   "fy": 250.7,
-   "in_tok": 2791,
-   "out_tok": 59
+   "x": 250,
+   "y": 265,
+   "belief_present": 90,
+   "fx": 250.7,
+   "fy": 265.2,
+   "in_tok": 2857,
+   "out_tok": 71
   }
  ]
 }

@@ -1,0 +1,431 @@
+{
+ "agent": "E",
+ "task_id": "48a5a0_PAFKq_UxJL",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a7080",
+  "patience": 10,
+  "speed": -0.103,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   250.0,
+   220.0
+  ],
+  [
+   240.0,
+   150.0
+  ],
+  [
+   600.0,
+   500.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   860.0,
+   200.0
+  ],
+  [
+   600.0,
+   650.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   200.0,
+   790.0
+  ],
+  [
+   300.0,
+   800.0
+  ],
+  [
+   160.0,
+   700.0
+  ],
+  [
+   400.0,
+   450.0
+  ],
+  [
+   620.0,
+   300.0
+  ],
+  [
+   180.0,
+   130.0
+  ],
+  [
+   240.0,
+   200.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   300.0,
+   280.0
+  ],
+  [
+   380.0,
+   250.0
+  ],
+  [
+   340.0,
+   130.0
+  ],
+  [
+   380.0,
+   120.0
+  ],
+  [
+   300.0,
+   175.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:12:24+00:00",
+ "seconds": 41.0,
+ "W": 1024,
+ "H": 819,
+ "fixations": [
+  [
+   512.0,
+   409.5
+  ],
+  [
+   270.2,
+   219.9
+  ],
+  [
+   238.4,
+   154.8
+  ],
+  [
+   726.5,
+   537.2
+  ],
+  [
+   241.0,
+   574.3
+  ],
+  [
+   862.6,
+   205.3
+  ],
+  [
+   706.8,
+   646.7
+  ],
+  [
+   214.3,
+   778.7
+  ],
+  [
+   201.7,
+   787.1
+  ],
+  [
+   291.1,
+   800.0
+  ],
+  [
+   142.2,
+   720.8
+  ],
+  [
+   399.8,
+   487.8
+  ],
+  [
+   643.1,
+   317.5
+  ],
+  [
+   225.5,
+   155.5
+  ],
+  [
+   247.4,
+   198.9
+  ],
+  [
+   313.8,
+   305.6
+  ],
+  [
+   298.1,
+   278.0
+  ],
+  [
+   378.2,
+   253.1
+  ],
+  [
+   316.1,
+   130.4
+  ],
+  [
+   375.6,
+   120.6
+  ],
+  [
+   297.0,
+   175.8
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  296,
+  175
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral view; bright blob upper-left, mostly grey center, no button visible yet.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 220,
+   "belief_present": 40,
+   "fx": 512.0,
+   "fy": 409.5,
+   "in_tok": 2035,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on upper-left white panel with small text labels; text reads Naprawiania BD nearby, not the target yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 270.2,
+   "fy": 219.9,
+   "in_tok": 2091,
+   "out_tok": 78
+  },
+  {
+   "observation": "Current view shows list items with Compact and Repair DB labels; no INSTALL button seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 238.4,
+   "fy": 154.8,
+   "in_tok": 2140,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view is grey blurred background; no install button visible nearby, bottom-right unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 726.5,
+   "fy": 537.2,
+   "in_tok": 2182,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on grey background; no button visible; upper-right and bottom-left unexplored.",
+   "decision": "fixate",
+   "x": 860,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 241.0,
+   "fy": 574.3,
+   "in_tok": 2222,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on grey background upper-right; no install button visible, dialog remains upper-left only.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 862.6,
+   "fy": 205.3,
+   "in_tok": 2262,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on grey bottom-right area; no install button visible here; try bottom-left.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 706.8,
+   "fy": 646.7,
+   "in_tok": 2302,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at bottom edge; grey bar with blurred buttons visible, no clear INSTALL text yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 790,
+   "belief_present": 40,
+   "fx": 214.3,
+   "fy": 778.7,
+   "in_tok": 2340,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom bar has blurred buttons; the target is still unseen, so check the bar's buttons more closely.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 201.7,
+   "fy": 787.1,
+   "in_tok": 2387,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom taskbar has blurred buttons; no clear INSTALL text seen yet, unexplored left region.",
+   "decision": "fixate",
+   "x": 160,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 291.1,
+   "fy": 800.0,
+   "in_tok": 2432,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-left region still unexplored; gaze at taskbar left area, no INSTALL seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 450,
+   "belief_present": 35,
+   "fx": 142.2,
+   "fy": 720.8,
+   "in_tok": 2479,
+   "out_tok": 69
+  },
+  {
+   "observation": "Grey background mostly explored; no INSTALL button seen; upper-right dialog area unchecked closely.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 399.8,
+   "fy": 487.8,
+   "in_tok": 2524,
+   "out_tok": 69
+  },
+  {
+   "observation": "Grey background center; no INSTALL button visible; dialog panel upper-left unchecked closely for button.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 130,
+   "belief_present": 25,
+   "fx": 643.1,
+   "fy": 317.5,
+   "in_tok": 2569,
+   "out_tok": 73
+  },
+  {
+   "observation": "Upper-left dialog shows list items; no INSTALL button read yet, dialog lower area unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 225.5,
+   "fy": 155.5,
+   "in_tok": 2613,
+   "out_tok": 69
+  },
+  {
+   "observation": "Upper-left dialog explored; lower dialog area and right side still unchecked, no INSTALL seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 247.4,
+   "fy": 198.9,
+   "in_tok": 2658,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on blank white dialog lower area; no INSTALL text visible, lower dialog unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 313.8,
+   "fy": 305.6,
+   "in_tok": 2703,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on blank dialog lower area; right side of dialog and bottom unchecked, no INSTALL seen.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 298.1,
+   "fy": 278.0,
+   "in_tok": 2748,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on grey background right of dialog; no INSTALL button visible yet, dialog right side unchecked.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 378.2,
+   "fy": 253.1,
+   "in_tok": 2796,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on dialog top-left area; list items read, no INSTALL button seen; dialog right side unchecked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 316.1,
+   "fy": 130.4,
+   "in_tok": 2843,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at dialog top-right area; list items readable, no INSTALL button seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 175,
+   "belief_present": 40,
+   "fx": 375.6,
+   "fy": 120.6,
+   "in_tok": 2890,
+   "out_tok": 64
+  },
+  {
+   "observation": "Dialog list items read, no INSTALL button; lower-right dialog area unchecked, many fixations spent.",
+   "decision": "absent",
+   "x": 296,
+   "y": 175,
+   "belief_present": 25,
+   "fx": 297.0,
+   "fy": 175.8,
+   "in_tok": 2930,
+   "out_tok": 69
+  }
+ ]
+}

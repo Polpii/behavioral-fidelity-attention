@@ -13,27 +13,47 @@
  "max_steps": 70,
  "persona": {
   "pid": "b07d73",
-  "patience": 18,
-  "speed": 0.113,
-  "hasty": 0.216,
+  "patience": 20,
+  "speed": 0.11,
+  "hasty": 0.219,
   "hasty_above_median": true
  },
  "intended": [
   [
-   1180.0,
+   1200.0,
    300.0
   ],
   [
-   1150.0,
-   420.0
+   1200.0,
+   620.0
   ],
   [
-   1166.0,
-   466.0
+   1160.0,
+   300.0
+  ],
+  [
+   1100.0,
+   240.0
+  ],
+  [
+   1180.0,
+   120.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   1180.0,
+   455.0
+  ],
+  [
+   1168.0,
+   465.0
   ]
  ],
- "recorded_at": "2026-12-10T16:17:52+00:00",
- "seconds": 13.4,
+ "recorded_at": "2026-12-30T15:51:39+00:00",
+ "seconds": 23.3,
  "W": 1440,
  "H": 900,
  "fixations": [
@@ -42,67 +62,142 @@
    450.0
   ],
   [
-   1191.0,
-   228.9
+   1211.4,
+   226.1
   ],
   [
-   1130.4,
-   440.3
+   1160.6,
+   661.0
   ],
   [
-   1164.7,
-   465.9
+   1149.0,
+   299.5
+  ],
+  [
+   1093.9,
+   249.1
+  ],
+  [
+   1177.9,
+   108.6
+  ],
+  [
+   1034.4,
+   453.2
+  ],
+  [
+   1187.6,
+   439.7
+  ],
+  [
+   1166.4,
+   469.6
   ]
  ],
  "decision": "found",
  "answer": [
-  1164,
-  465
+  1166,
+  466
  ],
  "steps": [
   {
-   "observation": "Central text blurred; a gray button-like shape not yet identified; periphery shows blue bands and an orange block.",
+   "observation": "Center shows text lines of a list; target is a gray Search button, not yet seen.",
    "decision": "fixate",
-   "x": 1180,
+   "x": 1200,
    "y": 300,
-   "belief_present": 30,
+   "belief_present": 40,
    "fx": 720.0,
    "fy": 450.0,
    "in_tok": 2675,
-   "out_tok": 71
+   "out_tok": 61
   },
   {
-   "observation": "Gray button-like shape near top right, text unreadable; target is a gray Search button.",
+   "observation": "Gaze near a light gray button at top right, text reads Innovation, not Search.",
    "decision": "fixate",
-   "x": 1150,
-   "y": 420,
+   "x": 1200,
+   "y": 620,
    "belief_present": 40,
-   "fx": 1191.0,
-   "fy": 228.9,
-   "in_tok": 2735,
+   "fx": 1211.4,
+   "fy": 226.1,
+   "in_tok": 2725,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on Quick Links bar; peripheral dark bars, no gray Search button visible yet.",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 1160.6,
+   "fy": 661.0,
+   "in_tok": 2762,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Search Courses dark bar; target is light gray Search button, not seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 1149.0,
+   "fy": 299.5,
+   "in_tok": 2806,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on Research & Innovation button; no Search button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 1093.9,
+   "fy": 249.1,
+   "in_tok": 2847,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on top Portal bar; no gray Search button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1177.9,
+   "fy": 108.6,
+   "in_tok": 2886,
    "out_tok": 62
   },
   {
-   "observation": "Orange-highlighted button labeled Search sits under current gaze; looks like target.",
+   "observation": "Gaze on orange-highlighted field near Search Courses; a light button at right may be search.",
    "decision": "fixate",
+   "x": 1180,
+   "y": 455,
+   "belief_present": 45,
+   "fx": 1034.4,
+   "fy": 453.2,
+   "in_tok": 2924,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on orange-highlighted Search button area; looks like a light gray Search button, checking closely.",
+   "decision": "fixate",
+   "x": 1168,
+   "y": 465,
+   "belief_present": 70,
+   "fx": 1187.6,
+   "fy": 439.7,
+   "in_tok": 2964,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on orange-highlighted Search button; it looks like the target gray Search button.",
+   "decision": "found",
    "x": 1166,
    "y": 466,
-   "belief_present": 70,
-   "fx": 1130.4,
-   "fy": 440.3,
-   "in_tok": 2773,
-   "out_tok": 62
-  },
-  {
-   "observation": "Orange-highlighted Search button under current gaze looks like the target label.",
-   "decision": "found",
-   "x": 1164,
-   "y": 465,
    "belief_present": 85,
-   "fx": 1164.7,
-   "fy": 465.9,
-   "in_tok": 2811,
-   "out_tok": 56
+   "fx": 1166.4,
+   "fy": 469.6,
+   "in_tok": 3008,
+   "out_tok": 61
   }
  ]
 }

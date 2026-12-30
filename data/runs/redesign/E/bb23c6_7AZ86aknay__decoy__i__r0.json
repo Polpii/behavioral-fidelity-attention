@@ -14,22 +14,22 @@
  "persona": {
   "pid": "fbdb15",
   "patience": 46,
-  "speed": 0.084,
-  "hasty": 0.135,
-  "hasty_above_median": true
+  "speed": 0.102,
+  "hasty": 0.12,
+  "hasty_above_median": false
  },
  "intended": [
   [
    206.0,
-   620.0
+   600.0
   ],
   [
-   206.0,
-   560.0
+   205.0,
+   575.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:16+00:00",
- "seconds": 5.0,
+ "recorded_at": "2026-12-30T15:56:51+00:00",
+ "seconds": 4.5,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +38,52 @@
    366.0
   ],
   [
-   160.0,
-   679.9
+   163.6,
+   655.2
   ],
   [
-   208.8,
-   543.8
+   207.0,
+   563.6
   ]
  ],
  "decision": "found",
  "answer": [
-  208,
-  577
+  206,
+  575
  ],
  "steps": [
   {
-   "observation": "Blurred poster with central title 'HIDDEN' and figure; no clear GET TICKETS button visible yet",
+   "observation": "Blurred poster with title letters near center; no GET TICKETS button visible in periphery yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 620,
-   "belief_present": 35,
+   "y": 600,
+   "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
-   "in_tok": 1351,
-   "out_tok": 76
+   "in_tok": 1346,
+   "out_tok": 70
   },
   {
-   "observation": "Bottom area has hashtag text and nav buttons; no button visible yet, check upper region",
+   "observation": "Blue bar with light text near y=575 resembles the GET TICKETS button; checking it.",
    "decision": "fixate",
-   "x": 206,
-   "y": 560,
-   "belief_present": 40,
-   "fx": 160.0,
-   "fy": 679.9,
-   "in_tok": 1411,
-   "out_tok": 63
+   "x": 205,
+   "y": 575,
+   "belief_present": 70,
+   "fx": 163.6,
+   "fy": 655.2,
+   "in_tok": 1400,
+   "out_tok": 156
   },
   {
-   "observation": "Blue GET TICKETS button sits just below gaze, text appears sharp in circle",
+   "observation": "Gaze on blue GET TICKETS button; text looks like target, verifying crisp match.",
    "decision": "found",
-   "x": 208,
-   "y": 577,
+   "x": 206,
+   "y": 575,
    "belief_present": 90,
-   "fx": 208.8,
-   "fy": 543.8,
-   "in_tok": 1450,
-   "out_tok": 60
+   "fx": 207.0,
+   "fy": 563.6,
+   "in_tok": 1440,
+   "out_tok": 62
   }
  ]
 }

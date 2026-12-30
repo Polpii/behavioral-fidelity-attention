@@ -1,0 +1,108 @@
+{
+ "agent": "E",
+ "task_id": "69a953_M5V-x-pAk8",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "de1b9f",
+  "patience": 37,
+  "speed": 0.484,
+  "hasty": 0.492,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   200.0
+  ],
+  [
+   270.0,
+   120.0
+  ],
+  [
+   200.0,
+   72.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:43:43+00:00",
+ "seconds": 6.4,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   219.8,
+   213.3
+  ],
+  [
+   267.3,
+   138.0
+  ],
+  [
+   214.9,
+   77.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  214,
+  72
+ ],
+ "steps": [
+  {
+   "observation": "Central fixation shows Argon and Barium text; target Choose Ringtone not seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1348,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows ringtone list items; no Choose Ringtone header read yet; top header area blurred.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 219.8,
+   "fy": 213.3,
+   "in_tok": 1402,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows alarm sound list items; header near top at y~72 is blurred.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 72,
+   "belief_present": 55,
+   "fx": 267.3,
+   "fy": 138.0,
+   "in_tok": 1445,
+   "out_tok": 158
+  },
+  {
+   "observation": "Header text near top reads 'ose Ringtone' under gaze; appears to be the target header",
+   "decision": "found",
+   "x": 214,
+   "y": 72,
+   "belief_present": 92,
+   "fx": 214.9,
+   "fy": 77.2,
+   "in_tok": 1481,
+   "out_tok": 61
+  }
+ ]
+}

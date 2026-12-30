@@ -13,31 +13,47 @@
  "max_steps": 70,
  "persona": {
   "pid": "4a02b6",
-  "patience": 21,
-  "speed": -0.197,
-  "hasty": 0.07,
+  "patience": 20,
+  "speed": -0.202,
+  "hasty": 0.073,
   "hasty_above_median": false
  },
  "intended": [
   [
-   460.0,
+   820.0,
    200.0
   ],
   [
-   700.0,
-   200.0
+   640.0,
+   380.0
   ],
   [
-   200.0,
-   300.0
+   520.0,
+   280.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   150.0,
+   430.0
+  ],
+  [
+   300.0,
+   500.0
+  ],
+  [
+   150.0,
+   520.0
   ],
   [
    60.0,
-   470.0
+   490.0
   ]
  ],
- "recorded_at": "2026-12-10T16:19:11+00:00",
- "seconds": 10.7,
+ "recorded_at": "2026-12-30T15:52:30+00:00",
+ "seconds": 20.5,
  "W": 1141,
  "H": 663,
  "fixations": [
@@ -46,82 +62,142 @@
    331.5
   ],
   [
-   438.8,
-   226.1
+   785.2,
+   242.9
   ],
   [
-   678.6,
-   236.1
+   623.7,
+   407.5
   ],
   [
-   179.3,
-   291.6
+   513.0,
+   277.2
   ],
   [
-   89.0,
-   450.1
+   338.8,
+   443.4
+  ],
+  [
+   183.2,
+   424.2
+  ],
+  [
+   294.1,
+   474.2
+  ],
+  [
+   133.3,
+   528.7
+  ],
+  [
+   64.7,
+   493.4
   ]
  ],
  "decision": "found",
  "answer": [
-  37,
+  35,
   491
  ],
  "steps": [
   {
-   "observation": "Gaze on central table area; text is small, target 'Opacity' not yet seen; check top-left region.",
+   "observation": "Gaze on a sparse table area; blurred periphery shows colored bars, no clear Opacity label yet.",
    "decision": "fixate",
-   "x": 460,
+   "x": 820,
    "y": 200,
    "belief_present": 40,
    "fx": 570.5,
    "fy": 331.5,
    "in_tok": 1910,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on empty white area; no Opacity label visible in periphery yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 785.2,
+   "fy": 242.9,
+   "in_tok": 1969,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze on numeric column; no Opacity label visible nearby, check other areas.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 280,
+   "belief_present": 40,
+   "fx": 623.7,
+   "fy": 407.5,
+   "in_tok": 2004,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on table row near dates; no Opacity label visible, periphery shows colored bars",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 513.0,
+   "fy": 277.2,
+   "in_tok": 2041,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on dark-red menu region; left panel has UI controls, no Opacity label visible yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 338.8,
+   "fy": 443.4,
+   "in_tok": 2080,
    "out_tok": 67
   },
   {
-   "observation": "Gaze on table top-left; text readable but target Opacity not seen yet; check other areas.",
+   "observation": "Left panel has color picker and sliders; no Opacity label seen yet in periphery.",
    "decision": "fixate",
-   "x": 700,
-   "y": 200,
-   "belief_present": 60,
-   "fx": 438.8,
-   "fy": 226.1,
-   "in_tok": 1966,
-   "out_tok": 64
-  },
-  {
-   "observation": "Current view shows order table with bonus orders; no Opacity text seen yet; check left panel.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 300,
+   "x": 300,
+   "y": 500,
    "belief_present": 40,
-   "fx": 678.6,
-   "fy": 236.1,
-   "in_tok": 2006,
-   "out_tok": 64
-  },
-  {
-   "observation": "Left panel is a color picker; no Opacity text visible there yet, but unexamined.",
-   "decision": "fixate",
-   "x": 60,
-   "y": 470,
-   "belief_present": 45,
-   "fx": 179.3,
-   "fy": 291.6,
-   "in_tok": 2046,
+   "fx": 183.2,
+   "fy": 424.2,
+   "in_tok": 2123,
    "out_tok": 62
   },
   {
-   "observation": "Opacity label visible in left panel within sharp gaze circle",
+   "observation": "Left panel has sliders; target label Opacity may be near panel controls, unchecked lower area",
+   "decision": "fixate",
+   "x": 150,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 294.1,
+   "fy": 474.2,
+   "in_tok": 2161,
+   "out_tok": 64
+  },
+  {
+   "observation": "Left panel has sliders; lower-left area near gaze unchecked, possible Opacity label near slider row.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 490,
+   "belief_present": 45,
+   "fx": 133.3,
+   "fy": 528.7,
+   "in_tok": 2201,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows the Opacity label in the left panel, near the gaze point.",
    "decision": "found",
-   "x": 37,
+   "x": 35,
    "y": 491,
-   "belief_present": 95,
-   "fx": 89.0,
-   "fy": 450.1,
-   "in_tok": 2084,
-   "out_tok": 256
+   "belief_present": 85,
+   "fx": 64.7,
+   "fy": 493.4,
+   "in_tok": 2246,
+   "out_tok": 304
   }
  ]
 }

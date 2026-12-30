@@ -15,25 +15,21 @@
   "pid": "916ea3",
   "patience": 38,
   "speed": 0.032,
-  "hasty": 0.115,
-  "hasty_above_median": false
+  "hasty": 0.121,
+  "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
-   200.0
-  ],
-  [
-   160.0,
-   150.0
+   180.0
   ],
   [
    130.0,
    92.0
   ]
  ],
- "recorded_at": "2026-12-10T16:21:42+00:00",
- "seconds": 6.2,
+ "recorded_at": "2026-12-30T15:55:37+00:00",
+ "seconds": 3.8,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,66 +38,51 @@
    366.0
   ],
   [
-   167.4,
-   201.7
+   162.8,
+   181.9
   ],
   [
-   155.5,
-   143.3
-  ],
-  [
-   134.7,
-   97.5
+   121.7,
+   79.8
   ]
  ],
  "decision": "found",
  "answer": [
-  134,
-  97
+  105,
+  90
  ],
  "steps": [
   {
-   "observation": "Center shows number pad keys 2, 5, 8 in red circle; no pin code text visible yet; peripheral blur above.",
+   "observation": "Pin code keypad digits visible at center; no Enter Pin Code text seen yet, periphery blurred.",
    "decision": "fixate",
    "x": 206,
-   "y": 200,
+   "y": 180,
    "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
-   "in_tok": 1334,
-   "out_tok": 75
+   "in_tok": 1347,
+   "out_tok": 70
   },
   {
-   "observation": "Gaze near top input field area; faint text 'Enter Pin Code' may be above the bar; check the field label.",
-   "decision": "fixate",
-   "x": 160,
-   "y": 150,
-   "belief_present": 45,
-   "fx": 167.4,
-   "fy": 201.7,
-   "in_tok": 1398,
-   "out_tok": 75
-  },
-  {
-   "observation": "Orange-highlighted field at top shows faint 'Pin Code' text; target 'Enter Pin Code' likely near here.",
+   "observation": "Blurred top area shows a faint text line near the gaze; possible title text 'Enter Pin Code' at top.",
    "decision": "fixate",
    "x": 130,
    "y": 92,
-   "belief_present": 60,
-   "fx": 155.5,
-   "fy": 143.3,
-   "in_tok": 1444,
+   "belief_present": 40,
+   "fx": 162.8,
+   "fy": 181.9,
+   "in_tok": 1406,
    "out_tok": 76
   },
   {
-   "observation": "Gaze on orange-highlighted field showing 'Enter Pin Code' text, appears to match target.",
+   "observation": "Orange-outlined field at top reads 'Enter Pin Code', matching the target text.",
    "decision": "found",
-   "x": 134,
-   "y": 97,
-   "belief_present": 92,
-   "fx": 134.7,
-   "fy": 97.5,
-   "in_tok": 1496,
+   "x": 105,
+   "y": 90,
+   "belief_present": 90,
+   "fx": 121.7,
+   "fy": 79.8,
+   "in_tok": 1453,
    "out_tok": 66
   }
  ]

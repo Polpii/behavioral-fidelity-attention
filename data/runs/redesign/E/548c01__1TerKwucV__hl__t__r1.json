@@ -13,23 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "a78aeb",
-  "patience": 40,
-  "speed": 0.363,
-  "hasty": 0.263,
+  "patience": 44,
+  "speed": 0.366,
+  "hasty": 0.26,
   "hasty_above_median": true
  },
  "intended": [
   [
-   200.0,
+   190.0,
    406.0
-  ],
-  [
-   196.0,
-   405.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:30+00:00",
- "seconds": 4.1,
+ "recorded_at": "2026-12-30T16:07:55+00:00",
+ "seconds": 2.8,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +34,37 @@
    366.0
   ],
   [
-   196.6,
+   186.4,
    405.6
-  ],
-  [
-   195.9,
-   405.0
   ]
  ],
  "decision": "found",
  "answer": [
-  195,
+  186,
   405
  ],
  "steps": [
   {
-   "observation": "Gaze on menu item near center; text 'ntation' and 'nt and structure' visible, likely the target below.",
+   "observation": "Gaze on a menu item reading 'ntation' and 'nt and structure' nearby; target text partly visible below.",
    "decision": "fixate",
-   "x": 200,
+   "x": 190,
    "y": 406,
    "belief_present": 60,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1340,
-   "out_tok": 70
+   "out_tok": 77
   },
   {
-   "observation": "Current gaze shows 'nt and structure' text, likely the target; verifying with a centered fixation.",
-   "decision": "fixate",
-   "x": 196,
-   "y": 405,
-   "belief_present": 80,
-   "fx": 196.6,
-   "fy": 405.6,
-   "in_tok": 1399,
-   "out_tok": 67
-  },
-  {
-   "observation": "Current gaze shows 'nt and structure' text, likely 'Content and structure' menu item.",
+   "observation": "Menu item 'Content and structure' is visible under current gaze, text readable in red circle.",
    "decision": "found",
-   "x": 195,
+   "x": 186,
    "y": 405,
-   "belief_present": 85,
-   "fx": 195.9,
-   "fy": 405.0,
-   "in_tok": 1442,
-   "out_tok": 68
+   "belief_present": 92,
+   "fx": 186.4,
+   "fy": 405.6,
+   "in_tok": 1401,
+   "out_tok": 66
   }
  ]
 }

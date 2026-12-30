@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "7f761a",
-  "patience": 36,
-  "speed": 0.414,
-  "hasty": 0.173,
+  "patience": 39,
+  "speed": 0.415,
+  "hasty": 0.178,
   "hasty_above_median": true
  },
  "intended": [
@@ -24,7 +24,7 @@
    455.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:43+00:00",
+ "recorded_at": "2026-12-30T16:08:05+00:00",
  "seconds": 2.8,
  "W": 412,
  "H": 732,
@@ -40,31 +40,31 @@
  ],
  "decision": "found",
  "answer": [
-  211,
+  208,
   456
  ],
  "steps": [
   {
-   "observation": "Central text reads 'tap INSTALL to get Awesome Stickers'; the orange button below is likely the install target.",
+   "observation": "Central text reads 'tap INSTALL to get Awesome Stickers'; orange button below says something else.",
    "decision": "fixate",
    "x": 206,
    "y": 455,
-   "belief_present": 60,
+   "belief_present": 55,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1337,
-   "out_tok": 72
+   "out_tok": 68
   },
   {
-   "observation": "Orange button labelled INSTALL is visible under gaze, matches target text.",
+   "observation": "Orange INSTALL button sits centered below the text, under current gaze.",
    "decision": "found",
-   "x": 211,
+   "x": 208,
    "y": 456,
-   "belief_present": 92,
+   "belief_present": 95,
    "fx": 197.1,
    "fy": 457.0,
-   "in_tok": 1398,
-   "out_tok": 57
+   "in_tok": 1394,
+   "out_tok": 60
   }
  ]
 }

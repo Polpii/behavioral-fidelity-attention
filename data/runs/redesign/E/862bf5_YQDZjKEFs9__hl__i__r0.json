@@ -13,19 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "b07d73",
-  "patience": 18,
-  "speed": 0.113,
-  "hasty": 0.216,
+  "patience": 20,
+  "speed": 0.11,
+  "hasty": 0.219,
   "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
    455.0
+  ],
+  [
+   205.0,
+   456.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:15+00:00",
- "seconds": 3.0,
+ "recorded_at": "2026-12-30T15:56:51+00:00",
+ "seconds": 4.0,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -36,16 +40,20 @@
   [
    200.1,
    433.0
+  ],
+  [
+   205.3,
+   458.1
   ]
  ],
  "decision": "found",
  "answer": [
-  208,
+  205,
   456
  ],
  "steps": [
   {
-   "observation": "Central text area with blurry 'tap INSTALL' text; orange button below appears at bottom-middle, possibly target.",
+   "observation": "Central sticker card with blurred text; orange button at bottom looks like target area, text unreadable.",
    "decision": "fixate",
    "x": 206,
    "y": 455,
@@ -53,18 +61,29 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1359,
-   "out_tok": 73
+   "out_tok": 65
   },
   {
-   "observation": "Orange INSTALL button sits just below gaze point, white text visible in red circle.",
-   "decision": "found",
-   "x": 208,
+   "observation": "Orange button with white text labeled INSTALL in center; looks like target, text readable-ish",
+   "decision": "fixate",
+   "x": 205,
    "y": 456,
-   "belief_present": 92,
+   "belief_present": 75,
    "fx": 200.1,
    "fy": 433.0,
-   "in_tok": 1421,
-   "out_tok": 59
+   "in_tok": 1413,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange INSTALL button centered under the card; text appears to match target.",
+   "decision": "found",
+   "x": 205,
+   "y": 456,
+   "belief_present": 90,
+   "fx": 205.3,
+   "fy": 458.1,
+   "in_tok": 1452,
+   "out_tok": 54
   }
  ]
 }

@@ -14,34 +14,58 @@
  "persona": {
   "pid": "fbdb15",
   "patience": 46,
-  "speed": 0.084,
-  "hasty": 0.135,
-  "hasty_above_median": true
+  "speed": 0.102,
+  "hasty": 0.12,
+  "hasty_above_median": false
  },
  "intended": [
   [
    271.0,
-   220.0
+   215.0
   ],
   [
-   200.0,
+   110.0,
    420.0
   ],
   [
+   120.0,
+   350.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   200.0,
+   400.0
+  ],
+  [
+   300.0,
+   160.0
+  ],
+  [
+   160.0,
+   150.0
+  ],
+  [
+   100.0,
+   296.0
+  ],
+  [
+   200.0,
+   620.0
+  ],
+  [
+   200.0,
+   628.0
+  ],
+  [
    180.0,
-   425.0
-  ],
-  [
-   250.0,
-   580.0
-  ],
-  [
-   150.0,
-   630.0
+   628.0
   ]
  ],
- "recorded_at": "2026-12-10T15:41:09+00:00",
- "seconds": 9.3,
+ "recorded_at": "2026-12-30T16:16:23+00:00",
+ "seconds": 18.8,
  "W": 542,
  "H": 670,
  "fixations": [
@@ -50,97 +74,187 @@
    335.0
   ],
   [
-   262.0,
-   234.8
+   261.6,
+   230.4
   ],
   [
-   205.2,
-   457.2
+   116.4,
+   466.3
   ],
   [
-   178.5,
-   424.6
+   115.6,
+   348.9
   ],
   [
-   278.9,
-   587.1
+   347.3,
+   571.6
   ],
   [
-   134.0,
-   636.0
+   173.4,
+   410.0
+  ],
+  [
+   312.3,
+   163.5
+  ],
+  [
+   168.3,
+   143.6
+  ],
+  [
+   72.8,
+   299.1
+  ],
+  [
+   210.4,
+   613.3
+  ],
+  [
+   202.9,
+   631.3
+  ],
+  [
+   184.9,
+   628.9
   ]
  ],
  "decision": "found",
  "answer": [
-  134,
+  184,
   628
  ],
  "steps": [
   {
-   "observation": "Sharp area shows 'Windows start' and 'Code' text; no Language label visible yet.",
+   "observation": "Blurred UI with text 'Windows start' and 'Code' near center; no Language visible yet.",
    "decision": "fixate",
    "x": 271,
-   "y": 220,
-   "belief_present": 60,
+   "y": 215,
+   "belief_present": 50,
    "fx": 271.0,
    "fy": 335.0,
-   "in_tok": 1409,
+   "in_tok": 1404,
+   "out_tok": 71
+  },
+  {
+   "observation": "Menu items visible: 'Lock in floating', 'Windows start', 'Code'; Language not seen yet.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 261.6,
+   "fy": 230.4,
+   "in_tok": 1459,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view shows Single line and Arrange by menu items; no Language label readable yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 350,
+   "belief_present": 55,
+   "fx": 116.4,
+   "fy": 466.3,
+   "in_tok": 1506,
+   "out_tok": 66
+  },
+  {
+   "observation": "Menu items visible; Language not seen. Lower area near Always still unexamined.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 115.6,
+   "fy": 348.9,
+   "in_tok": 1543,
    "out_tok": 65
   },
   {
-   "observation": "Sharp area shows 'lock in floating' text; no Language label here yet.",
+   "observation": "Gaze at lower area; Always on top text blurred, no Language label seen yet.",
    "decision": "fixate",
    "x": 200,
-   "y": 420,
+   "y": 400,
    "belief_present": 60,
-   "fx": 262.0,
-   "fy": 234.8,
-   "in_tok": 1463,
-   "out_tok": 59
+   "fx": 347.3,
+   "fy": 571.6,
+   "in_tok": 1579,
+   "out_tok": 61
   },
   {
-   "observation": "Current sharp area shows 'ngle line' and 'ange by' text; 'Toggle line' likely above, not yet confirmed.",
+   "observation": "Current view shows Single line and Arrange by; Language not readable yet, upper menu unexamined.",
    "decision": "fixate",
-   "x": 180,
-   "y": 425,
-   "belief_present": 40,
-   "fx": 205.2,
-   "fy": 457.2,
-   "in_tok": 1498,
-   "out_tok": 78
+   "x": 300,
+   "y": 160,
+   "belief_present": 60,
+   "fx": 173.4,
+   "fy": 410.0,
+   "in_tok": 1616,
+   "out_tok": 66
   },
   {
-   "observation": "Current sharp area shows 'Single line' and 'Range by'; no Language label yet, check lower region.",
+   "observation": "Upper menu area around the gaze is blurred; Language label not yet seen, upper items unexamined.",
    "decision": "fixate",
-   "x": 250,
-   "y": 580,
+   "x": 160,
+   "y": 150,
+   "belief_present": 55,
+   "fx": 312.3,
+   "fy": 163.5,
+   "in_tok": 1658,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows Play sound and Snooze at top; Language not readable yet, remaining items unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 296,
    "belief_present": 60,
-   "fx": 178.5,
-   "fy": 424.6,
-   "in_tok": 1552,
+   "fx": 168.3,
+   "fy": 143.6,
+   "in_tok": 1701,
    "out_tok": 68
   },
   {
-   "observation": "Current sharp area shows 'on Top' and a line; no Language label here yet.",
+   "observation": "Menu items read so far lack Language; remaining unchecked area is lower menu near Always on top and bottom edge.",
    "decision": "fixate",
-   "x": 150,
-   "y": 630,
-   "belief_present": 60,
-   "fx": 278.9,
-   "fy": 587.1,
-   "in_tok": 1596,
-   "out_tok": 60
+   "x": 200,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 72.8,
+   "fy": 299.1,
+   "in_tok": 1745,
+   "out_tok": 76
   },
   {
-   "observation": "Gaze on bottom item reads 'Language' clearly inside the red circle.",
+   "observation": "Current gaze shows the bottom item reading 'guage' or 'Language' partially; needs closer look.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 628,
+   "belief_present": 70,
+   "fx": 210.4,
+   "fy": 613.3,
+   "in_tok": 1792,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom item reads 'Language' partially, cut off by red circle; need closer look to confirm.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 628,
+   "belief_present": 85,
+   "fx": 202.9,
+   "fy": 631.3,
+   "in_tok": 1836,
+   "out_tok": 66
+  },
+  {
+   "observation": "Bottom item reads 'Language' in the red circle, appears to match target text.",
    "decision": "found",
-   "x": 134,
+   "x": 184,
    "y": 628,
    "belief_present": 95,
-   "fx": 134.0,
-   "fy": 636.0,
-   "in_tok": 1632,
-   "out_tok": 58
+   "fx": 184.9,
+   "fy": 628.9,
+   "in_tok": 1878,
+   "out_tok": 57
   }
  ]
 }

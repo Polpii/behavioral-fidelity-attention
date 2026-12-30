@@ -13,23 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
   [
-   150.0,
-   380.0
+   130.0,
+   362.0
   ],
   [
-   110.0,
-   300.0
+   130.0,
+   302.0
+  ],
+  [
+   139.0,
+   262.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:31+00:00",
- "seconds": 4.6,
+ "recorded_at": "2026-12-30T16:07:56+00:00",
+ "seconds": 6.7,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +42,67 @@
    366.0
   ],
   [
-   147.5,
-   377.4
+   126.7,
+   358.5
   ],
   [
-   124.3,
-   299.2
+   139.4,
+   301.5
+  ],
+  [
+   140.7,
+   262.3
   ]
  ],
  "decision": "found",
  "answer": [
-  100,
+  140,
   262
  ],
  "steps": [
   {
-   "observation": "Gaze on a list area; peripheral text fragments visible at left, possibly date labels; need to check.",
+   "observation": "Gaze at center; peripheral text fragments visible at left near y=343 and y=381, unreadable.",
    "decision": "fixate",
-   "x": 150,
-   "y": 380,
+   "x": 130,
+   "y": 362,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1327,
-   "out_tok": 67
+   "out_tok": 68
   },
   {
-   "observation": "Date list visible; February 4, 5, 6 read clearly; target Thursday February 2 likely above, near top list item.",
+   "observation": "Current view shows February 3-6 rows; target 'Thursday, February 2' likely above, near the orange band.",
    "decision": "fixate",
-   "x": 110,
-   "y": 300,
+   "x": 130,
+   "y": 302,
    "belief_present": 60,
-   "fx": 147.5,
-   "fy": 377.4,
-   "in_tok": 1383,
-   "out_tok": 78
+   "fx": 126.7,
+   "fy": 358.5,
+   "in_tok": 1384,
+   "out_tok": 75
   },
   {
-   "observation": "Thursday, February 2 label is visible at top of list, highlighted orange, within circle.",
-   "decision": "found",
-   "x": 100,
+   "observation": "Current view shows February 3 row near gaze; February 2 row sits in orange band just above, unreadable clearly yet.",
+   "decision": "fixate",
+   "x": 139,
    "y": 262,
-   "belief_present": 92,
-   "fx": 124.3,
-   "fy": 299.2,
-   "in_tok": 1432,
-   "out_tok": 61
+   "belief_present": 85,
+   "fx": 139.4,
+   "fy": 301.5,
+   "in_tok": 1430,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on February 2 row; text 'day, February 2' with strikethrough-like marks, needs closer check.",
+   "decision": "found",
+   "x": 140,
+   "y": 262,
+   "belief_present": 90,
+   "fx": 140.7,
+   "fy": 262.3,
+   "in_tok": 1479,
+   "out_tok": 70
   }
  ]
 }

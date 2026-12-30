@@ -1,0 +1,412 @@
+{
+ "agent": "E",
+ "task_id": "cd6b02_Jhz3kGciGM__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c711f0",
+  "patience": 20,
+  "speed": 0.039,
+  "hasty": 0.139,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   250.0
+  ],
+  [
+   610.0,
+   400.0
+  ],
+  [
+   760.0,
+   200.0
+  ],
+  [
+   905.0,
+   420.0
+  ],
+  [
+   1050.0,
+   300.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   1110.0,
+   300.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1060.0,
+   120.0
+  ],
+  [
+   900.0,
+   60.0
+  ],
+  [
+   720.0,
+   60.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   120.0,
+   500.0
+  ],
+  [
+   180.0,
+   598.0
+  ],
+  [
+   200.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:29:01+00:00",
+ "seconds": 51.2,
+ "W": 1188,
+ "H": 667,
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   691.7,
+   272.1
+  ],
+  [
+   602.1,
+   383.6
+  ],
+  [
+   755.5,
+   166.0
+  ],
+  [
+   917.0,
+   494.6
+  ],
+  [
+   1083.9,
+   243.9
+  ],
+  [
+   1032.1,
+   416.9
+  ],
+  [
+   995.5,
+   532.9
+  ],
+  [
+   1006.1,
+   596.4
+  ],
+  [
+   1109.5,
+   329.4
+  ],
+  [
+   1010.5,
+   320.9
+  ],
+  [
+   1083.1,
+   109.9
+  ],
+  [
+   863.2,
+   113.8
+  ],
+  [
+   733.5,
+   89.7
+  ],
+  [
+   329.1,
+   44.1
+  ],
+  [
+   164.4,
+   150.8
+  ],
+  [
+   74.2,
+   299.1
+  ],
+  [
+   135.0,
+   514.5
+  ],
+  [
+   187.6,
+   596.7
+  ],
+  [
+   197.4,
+   599.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  200,
+  600
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows vehicles and road; no legible text near gaze yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1961,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on dark car with blurred periphery; no legible text yet, checking the red car below.",
+   "decision": "fixate",
+   "x": 610,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 691.7,
+   "fy": 272.1,
+   "in_tok": 2011,
+   "out_tok": 64
+  },
+  {
+   "observation": "Red car under gaze is unreadable; periphery shows only vehicles and road, no text seen.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 602.1,
+   "fy": 383.6,
+   "in_tok": 2051,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows empty road area; no legible INSTARAM text nearby, periphery shows only vehicles.",
+   "decision": "fixate",
+   "x": 905,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 755.5,
+   "fy": 166.0,
+   "in_tok": 2092,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on crosswalk near lower right; periphery shows road and buildings, no legible text.",
+   "decision": "fixate",
+   "x": 1050,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 917.0,
+   "fy": 494.6,
+   "in_tok": 2139,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on a red-roofed building at right edge; no legible INSTARAM text visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 1083.9,
+   "fy": 243.9,
+   "in_tok": 2181,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on building at right; small sign text unreadable; other buildings and roads visible in periphery.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1032.1,
+   "fy": 416.9,
+   "in_tok": 2224,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on building sign at right; text near gaze is still unreadable, nearby buildings unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 995.5,
+   "fy": 532.9,
+   "in_tok": 2266,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on building sign at right edge; text still unreadable, other buildings unchecked.",
+   "decision": "fixate",
+   "x": 1110,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1006.1,
+   "fy": 596.4,
+   "in_tok": 2311,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on red-roofed building edge; sign text unreadable; left side blurred, unchecked areas remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1109.5,
+   "fy": 329.4,
+   "in_tok": 2352,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on building area at right; sign text still unreadable, left and top areas unchecked.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 120,
+   "belief_present": 35,
+   "fx": 1010.5,
+   "fy": 320.9,
+   "in_tok": 2401,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze at top-right HUD area; a sign-like element near the pause button is unreadable; unchecked top-left remains.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 1083.1,
+   "fy": 109.9,
+   "in_tok": 2441,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at top HUD; near-pause sign unreadable; top-left and central road areas unchecked.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 863.2,
+   "fy": 113.8,
+   "in_tok": 2492,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-left and left blurred areas remain unchecked; HUD sign near top unreadable.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 733.5,
+   "fy": 89.7,
+   "in_tok": 2536,
+   "out_tok": 64
+  },
+  {
+   "observation": "Top-left area near the green bridge remains unchecked; the red-circled region is still blurred.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 329.1,
+   "fy": 44.1,
+   "in_tok": 2576,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on green bridge top-left; text still unreadable, left-side blurred areas unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 164.4,
+   "fy": 150.8,
+   "in_tok": 2616,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on green bridge lower-left; text unreadable; unchecked areas remain at bottom-left and top HUD.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 500,
+   "belief_present": 30,
+   "fx": 74.2,
+   "fy": 299.1,
+   "in_tok": 2660,
+   "out_tok": 74
+  },
+  {
+   "observation": "Partial INSTA text visible at bottom-left below the RAM badge; needs a closer look.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 598,
+   "belief_present": 70,
+   "fx": 135.0,
+   "fy": 514.5,
+   "in_tok": 2710,
+   "out_tok": 203
+  },
+  {
+   "observation": "Current gaze near bottom-left RAM badge; INSTARAM text partly visible, needs closer look at letters.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 187.6,
+   "fy": 596.7,
+   "in_tok": 2751,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze near bottom-left badge; INSTARAM text partly visible, letters slightly unclear.",
+   "decision": "found",
+   "x": 200,
+   "y": 600,
+   "belief_present": 85,
+   "fx": 197.4,
+   "fy": 599.4,
+   "in_tok": 2799,
+   "out_tok": 66
+  }
+ ]
+}

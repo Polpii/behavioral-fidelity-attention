@@ -13,23 +13,43 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
   [
-   560.0,
-   490.0
+   400.0,
+   300.0
   ],
   [
-   596.0,
-   575.0
+   240.0,
+   330.0
+  ],
+  [
+   560.0,
+   130.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   400.0,
+   620.0
+  ],
+  [
+   520.0,
+   560.0
   ]
  ],
- "recorded_at": "2026-12-10T16:17:30+00:00",
- "seconds": 8.4,
+ "recorded_at": "2026-12-30T15:51:16+00:00",
+ "seconds": 20.7,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -38,51 +58,126 @@
    450.0
   ],
   [
-   556.9,
-   483.6
+   392.0,
+   283.5
   ],
   [
-   599.0,
-   561.5
+   244.8,
+   308.4
+  ],
+  [
+   627.6,
+   83.9
+  ],
+  [
+   969.4,
+   295.1
+  ],
+  [
+   992.6,
+   472.5
+  ],
+  [
+   416.0,
+   672.5
+  ],
+  [
+   522.5,
+   571.4
   ]
  ],
  "decision": "found",
  "answer": [
-  598,
-  572
+  560,
+  573
  ],
  "steps": [
   {
-   "observation": "Central nav bar visible with Calendar and News; need to check nearby menu items for Welcome.",
+   "observation": "Blurred page; a nav bar with Calendar and News links near center, target unseen yet.",
    "decision": "fixate",
-   "x": 560,
-   "y": 490,
-   "belief_present": 40,
+   "x": 400,
+   "y": 300,
+   "belief_present": 50,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2552,
-   "out_tok": 65
+   "out_tok": 63
   },
   {
-   "observation": "Nav bar with Get Involved and Calendar; Welcome heading visible blurred below nav.",
+   "observation": "Blurred photo and nav bar; no Welcome text visible in periphery yet.",
    "decision": "fixate",
-   "x": 596,
-   "y": 575,
-   "belief_present": 40,
-   "fx": 556.9,
-   "fy": 483.6,
-   "in_tok": 2606,
-   "out_tok": 66
+   "x": 240,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 392.0,
+   "fy": 283.5,
+   "in_tok": 2604,
+   "out_tok": 61
   },
   {
-   "observation": "Welcome text sharp in gaze circle, matches target exactly.",
+   "observation": "Logo at left; nav bar with Calendar and News; no Welcome text seen yet.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 130,
+   "belief_present": 45,
+   "fx": 244.8,
+   "fy": 308.4,
+   "in_tok": 2641,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top band is blank white; no Welcome text visible in periphery here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 627.6,
+   "fy": 83.9,
+   "in_tok": 2680,
+   "out_tok": 57
+  },
+  {
+   "observation": "Bird photo at gaze; nav bar with Calendar and News visible; no Welcome text yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 969.4,
+   "fy": 295.1,
+   "in_tok": 2712,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gallery nav link at gaze; no Welcome text seen in periphery yet",
+   "decision": "fixate",
+   "x": 400,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 992.6,
+   "fy": 472.5,
+   "in_tok": 2755,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on sidebar event listings; no Welcome text readable yet nearby.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 416.0,
+   "fy": 672.5,
+   "in_tok": 2791,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze lands on Welcome heading; the word reads Welco, matching target text.",
    "decision": "found",
-   "x": 598,
-   "y": 572,
-   "belief_present": 95,
-   "fx": 599.0,
-   "fy": 561.5,
-   "in_tok": 2648,
+   "x": 560,
+   "y": 573,
+   "belief_present": 92,
+   "fx": 522.5,
+   "fy": 571.4,
+   "in_tok": 2828,
    "out_tok": 59
   }
  ]

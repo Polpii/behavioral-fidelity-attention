@@ -13,19 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "4a02b6",
-  "patience": 21,
-  "speed": -0.197,
-  "hasty": 0.07,
+  "patience": 20,
+  "speed": -0.202,
+  "hasty": 0.073,
   "hasty_above_median": false
  },
  "intended": [
   [
    206.0,
-   200.0
+   500.0
+  ],
+  [
+   231.0,
+   250.0
+  ],
+  [
+   240.0,
+   228.0
   ]
  ],
- "recorded_at": "2026-12-10T15:43:14+00:00",
- "seconds": 2.7,
+ "recorded_at": "2026-12-30T16:17:48+00:00",
+ "seconds": 6.9,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -34,36 +42,66 @@
    366.0
   ],
   [
-   237.5,
-   213.5
+   231.4,
+   510.9
+  ],
+  [
+   268.0,
+   275.4
+  ],
+  [
+   232.8,
+   222.8
   ]
  ],
  "decision": "found",
  "answer": [
-  220,
+  210,
   227
  ],
  "steps": [
   {
-   "observation": "Sharp view shows 'Nursing' and 'Pumping' labels; no 'Measurements' yet, check nearby.",
+   "observation": "Center shows Nursing and Pumping labels; Measurements not seen yet, check below",
    "decision": "fixate",
    "x": 206,
-   "y": 200,
-   "belief_present": 50,
+   "y": 500,
+   "belief_present": 60,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1328,
-   "out_tok": 75
+   "out_tok": 64
   },
   {
-   "observation": "Sharp view shows 'Measurements' label at gaze point, matching the target text.",
+   "observation": "Current view shows Bottle label and blurred regions; no Measurements text visible here",
+   "decision": "fixate",
+   "x": 231,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 231.4,
+   "fy": 510.9,
+   "in_tok": 1379,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows blurred text reading 'urements' near top label, likely Measurements.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 228,
+   "belief_present": 85,
+   "fx": 268.0,
+   "fy": 275.4,
+   "in_tok": 1415,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze sits on the Measurements label, which reads clearly in the red circle.",
    "decision": "found",
-   "x": 220,
+   "x": 210,
    "y": 227,
    "belief_present": 95,
-   "fx": 237.5,
-   "fy": 213.5,
-   "in_tok": 1392,
+   "fx": 232.8,
+   "fy": 222.8,
+   "in_tok": 1454,
    "out_tok": 59
   }
  ]

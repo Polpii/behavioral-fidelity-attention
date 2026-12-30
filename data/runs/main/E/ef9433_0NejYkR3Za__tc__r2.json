@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "bb1eec",
-  "patience": 31,
+  "patience": 33,
   "speed": -0.033,
-  "hasty": 0.098,
+  "hasty": 0.1,
   "hasty_above_median": false
  },
  "intended": [
@@ -25,15 +25,15 @@
   ],
   [
    300.0,
-   330.0
+   200.0
   ],
   [
-   240.0,
+   200.0,
    330.0
   ]
  ],
- "recorded_at": "2026-12-10T15:40:01+00:00",
- "seconds": 9.2,
+ "recorded_at": "2026-12-30T16:16:04+00:00",
+ "seconds": 9.4,
  "W": 1187,
  "H": 666,
  "fixations": [
@@ -46,22 +46,22 @@
    348.9
   ],
   [
-   266.8,
-   287.7
+   264.4,
+   154.6
   ],
   [
-   241.6,
-   333.2
+   205.8,
+   341.8
   ]
  ],
  "decision": "found",
  "answer": [
-  241,
-  333
+  205,
+  341
  ],
  "steps": [
   {
-   "observation": "Gaze at center; dark red column; a text label 'Hotel' with blue-ish card to the right, unclear.",
+   "observation": "Central gaze on dark red area; a dark-blue-ish element with text near right of center.",
    "decision": "fixate",
    "x": 680,
    "y": 330,
@@ -69,40 +69,40 @@
    "fx": 593.5,
    "fy": 333.0,
    "in_tok": 1954,
-   "out_tok": 71
+   "out_tok": 62
   },
   {
-   "observation": "Current gaze shows Hotel Transylvania card, not dexter; blue-ish card region left needs checking",
+   "observation": "Gaze on Hotel Transylvania poster; not the target. Blue-background dexter element not seen yet.",
    "decision": "fixate",
    "x": 300,
-   "y": 330,
+   "y": 200,
    "belief_present": 40,
    "fx": 677.0,
    "fy": 348.9,
-   "in_tok": 2014,
-   "out_tok": 69
+   "in_tok": 2005,
+   "out_tok": 70
   },
   {
-   "observation": "Current gaze shows Big Bang Theory card; blue background card below shows red 'DEXTER' text, likely target.",
+   "observation": "Current gaze shows Favorites header and a poster; target not yet seen, check left poster.",
    "decision": "fixate",
-   "x": 240,
+   "x": 200,
    "y": 330,
-   "belief_present": 80,
-   "fx": 266.8,
-   "fy": 287.7,
-   "in_tok": 2059,
-   "out_tok": 73
+   "belief_present": 60,
+   "fx": 264.4,
+   "fy": 154.6,
+   "in_tok": 2051,
+   "out_tok": 63
   },
   {
-   "observation": "Current gaze shows DEXTER card on blue background, red text legible in center.",
+   "observation": "Gaze on Dexter poster; red DEXTER logo on blue background visible, label appears to match.",
    "decision": "found",
-   "x": 241,
-   "y": 333,
-   "belief_present": 92,
-   "fx": 241.6,
-   "fy": 333.2,
-   "in_tok": 2108,
-   "out_tok": 57
+   "x": 205,
+   "y": 341,
+   "belief_present": 90,
+   "fx": 205.8,
+   "fy": 341.8,
+   "in_tok": 2090,
+   "out_tok": 65
   }
  ]
 }

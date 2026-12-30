@@ -1,0 +1,545 @@
+{
+ "agent": "E",
+ "task_id": "1680c9_74MoWD5BwV",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b65a82",
+  "patience": 30,
+  "speed": -0.107,
+  "hasty": 0.112,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   203.0,
+   290.0
+  ],
+  [
+   300.0,
+   90.0
+  ],
+  [
+   100.0,
+   560.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   360.0,
+   600.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   340.0,
+   620.0
+  ],
+  [
+   300.0,
+   690.0
+  ],
+  [
+   380.0,
+   60.0
+  ],
+  [
+   330.0,
+   420.0
+  ],
+  [
+   380.0,
+   250.0
+  ],
+  [
+   380.0,
+   600.0
+  ],
+  [
+   380.0,
+   560.0
+  ],
+  [
+   60.0,
+   330.0
+  ],
+  [
+   200.0,
+   180.0
+  ],
+  [
+   60.0,
+   60.0
+  ],
+  [
+   200.0,
+   300.0
+  ],
+  [
+   300.0,
+   90.0
+  ],
+  [
+   200.0,
+   180.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   250.0,
+   620.0
+  ],
+  [
+   375.0,
+   660.0
+  ],
+  [
+   200.0,
+   700.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:14:26+00:00",
+ "seconds": 40.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   203.9,
+   131.6
+  ],
+  [
+   174.4,
+   279.7
+  ],
+  [
+   296.9,
+   71.2
+  ],
+  [
+   57.6,
+   638.6
+  ],
+  [
+   302.2,
+   530.7
+  ],
+  [
+   355.4,
+   317.4
+  ],
+  [
+   177.2,
+   40.3
+  ],
+  [
+   378.2,
+   442.6
+  ],
+  [
+   308.6,
+   228.1
+  ],
+  [
+   363.0,
+   619.2
+  ],
+  [
+   290.2,
+   690.9
+  ],
+  [
+   352.7,
+   0.0
+  ],
+  [
+   324.5,
+   402.9
+  ],
+  [
+   374.1,
+   232.6
+  ],
+  [
+   404.7,
+   606.7
+  ],
+  [
+   374.1,
+   562.0
+  ],
+  [
+   52.6,
+   266.5
+  ],
+  [
+   212.9,
+   143.0
+  ],
+  [
+   58.5,
+   20.2
+  ],
+  [
+   197.7,
+   307.0
+  ],
+  [
+   328.7,
+   85.8
+  ],
+  [
+   188.2,
+   189.1
+  ],
+  [
+   215.5,
+   73.0
+  ],
+  [
+   243.7,
+   577.6
+  ],
+  [
+   388.3,
+   658.7
+  ],
+  [
+   182.6,
+   711.9
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  182,
+  711
+ ],
+ "steps": [
+  {
+   "observation": "Blurred search results list; center shows Francisco Showplace text, not target.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1339,
+   "out_tok": 58
+  },
+  {
+   "observation": "Search results list; center shows Map view button, no Weather forecast text visible yet.",
+   "decision": "fixate",
+   "x": 203,
+   "y": 290,
+   "belief_present": 40,
+   "fx": 203.9,
+   "fy": 131.6,
+   "in_tok": 1386,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current view shows San Francisco address result, no weather text visible; periphery looks like search list.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 174.4,
+   "fy": 279.7,
+   "in_tok": 1422,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows address search results; no weather text visible near gaze; top-right has filter icon.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 296.9,
+   "fy": 71.2,
+   "in_tok": 1461,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows Open hours and icons at bottom-left; no weather text seen; unexplored areas remain on right and lower screen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 57.6,
+   "fy": 638.6,
+   "in_tok": 1500,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on Soma result card; no weather text visible; right and lower areas unexplored",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 302.2,
+   "fy": 530.7,
+   "in_tok": 1554,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows address result card with plus icon; no weather text nearby.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 355.4,
+   "fy": 317.4,
+   "in_tok": 1592,
+   "out_tok": 56
+  },
+  {
+   "observation": "Search results and map button visible; no weather heading seen; right and lower areas unexplored.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 177.2,
+   "fy": 40.3,
+   "in_tok": 1624,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows Showplace address card; no weather heading seen; right side and lower areas unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 30,
+   "fx": 378.2,
+   "fy": 442.6,
+   "in_tok": 1662,
+   "out_tok": 66
+  },
+  {
+   "observation": "Search results list visible; no UK Weather forecast heading seen yet; lower-right area unexplored.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 620,
+   "belief_present": 25,
+   "fx": 308.6,
+   "fy": 228.1,
+   "in_tok": 1704,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows the Soma card and plus icon; no weather heading nearby. Lower-right and bottom areas unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 363.0,
+   "fy": 619.2,
+   "in_tok": 1747,
+   "out_tok": 75
+  },
+  {
+   "observation": "Bottom nav area visible; no weather heading seen; upper-right header area unexplored near menu icon.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 290.2,
+   "fy": 690.9,
+   "in_tok": 1798,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at top-right header near menu icon; no weather heading seen; lower-right and middle areas remain unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 352.7,
+   "fy": 0.0,
+   "in_tok": 1842,
+   "out_tok": 78
+  },
+  {
+   "observation": "Search results list visible; no weather heading seen; lower-right area and middle remain unexplored.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 324.5,
+   "fy": 402.9,
+   "in_tok": 1891,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many result cards checked; no weather heading seen; lower-right region still unexplored.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 374.1,
+   "fy": 232.6,
+   "in_tok": 1931,
+   "out_tok": 61
+  },
+  {
+   "observation": "Many result cards checked; no weather heading seen; lower-right region still unexplored.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 404.7,
+   "fy": 606.7,
+   "in_tok": 1968,
+   "out_tok": 61
+  },
+  {
+   "observation": "Searched most result cards; no weather heading seen; upper-left and middle unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 330,
+   "belief_present": 25,
+   "fx": 374.1,
+   "fy": 562.0,
+   "in_tok": 2005,
+   "out_tok": 62
+  },
+  {
+   "observation": "Searched most result cards; no weather heading seen; upper-left and middle areas unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 180,
+   "belief_present": 30,
+   "fx": 52.6,
+   "fy": 266.5,
+   "in_tok": 2043,
+   "out_tok": 64
+  },
+  {
+   "observation": "Searched most result cards; no weather heading seen; upper-left header area unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 212.9,
+   "fy": 143.0,
+   "in_tok": 2083,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze at top-left logo area; no weather heading seen; header and search bar unexplored near right side",
+   "decision": "fixate",
+   "x": 200,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 58.5,
+   "fy": 20.2,
+   "in_tok": 2120,
+   "out_tok": 66
+  },
+  {
+   "observation": "Search results cards checked; no weather heading seen; search bar area near address unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 90,
+   "belief_present": 25,
+   "fx": 197.7,
+   "fy": 307.0,
+   "in_tok": 2162,
+   "out_tok": 61
+  },
+  {
+   "observation": "Searched most cards; search bar and header right side remain unchecked; no weather heading seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 328.7,
+   "fy": 85.8,
+   "in_tok": 2199,
+   "out_tok": 63
+  },
+  {
+   "observation": "Search bar and header right side unchecked; no weather heading seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 188.2,
+   "fy": 189.1,
+   "in_tok": 2238,
+   "out_tok": 57
+  },
+  {
+   "observation": "Gaze on top header; no weather heading seen; remaining unexplored areas near bottom-middle and right edge.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 215.5,
+   "fy": 73.0,
+   "in_tok": 2271,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Soma card; no weather heading seen; bottom-middle and right edge unexplored.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 660,
+   "belief_present": 35,
+   "fx": 243.7,
+   "fy": 577.6,
+   "in_tok": 2318,
+   "out_tok": 67
+  },
+  {
+   "observation": "Lower-right area near plus icon checked; no weather heading; bottom-middle unexplored near nav bar.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 388.3,
+   "fy": 658.7,
+   "in_tok": 2361,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom nav area checked; no weather heading seen; search results mostly checked, nothing matches target.",
+   "decision": "absent",
+   "x": 182,
+   "y": 711,
+   "belief_present": 10,
+   "fx": 182.6,
+   "fy": 711.9,
+   "in_tok": 2407,
+   "out_tok": 66
+  }
+ ]
+}

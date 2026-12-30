@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "da1d78_Cv6B91YBni__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   330.0,
+   470.0
+  ],
+  [
+   339.0,
+   487.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:29:37+00:00",
+ "seconds": 4.6,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   339.4,
+   487.0
+  ],
+  [
+   339.0,
+   487.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  339,
+  487
+ ],
+ "steps": [
+  {
+   "observation": "Central figure in red circle is a cartoon character, not a Continue button; blurred periphery shows no clear button.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1509,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on button area shows a tan Continue button with faint text below email field.",
+   "decision": "fixate",
+   "x": 339,
+   "y": 487,
+   "belief_present": 60,
+   "fx": 339.4,
+   "fy": 487.0,
+   "in_tok": 1568,
+   "out_tok": 58
+  },
+  {
+   "observation": "Tan button at gaze reads Continue faintly; seems to be the target, confirming it.",
+   "decision": "found",
+   "x": 339,
+   "y": 487,
+   "belief_present": 90,
+   "fx": 339.0,
+   "fy": 487.0,
+   "in_tok": 1602,
+   "out_tok": 61
+  }
+ ]
+}

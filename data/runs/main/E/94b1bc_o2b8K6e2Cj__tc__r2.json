@@ -13,27 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "55d636",
-  "patience": 18,
-  "speed": 0.49,
-  "hasty": 0.113,
+  "patience": 15,
+  "speed": 0.495,
+  "hasty": 0.117,
   "hasty_above_median": false
  },
  "intended": [
   [
-   206.0,
-   200.0
+   100.0,
+   455.0
   ],
   [
-   206.0,
-   480.0
+   230.0,
+   457.0
   ],
   [
-   179.0,
-   456.0
+   215.0,
+   458.0
   ]
  ],
- "recorded_at": "2026-12-10T15:43:49+00:00",
- "seconds": 7.4,
+ "recorded_at": "2026-12-30T16:18:11+00:00",
+ "seconds": 7.3,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,67 +42,67 @@
    366.0
   ],
   [
-   207.8,
-   200.0
+   101.5,
+   455.0
   ],
   [
-   179.4,
-   510.0
+   217.8,
+   470.8
   ],
   [
-   184.8,
-   466.4
+   216.4,
+   460.5
   ]
  ],
  "decision": "found",
  "answer": [
-  200,
+  216,
   457
  ],
  "steps": [
   {
-   "observation": "Center shows Download Vice City Zombie Mod ad; target text not visible yet.",
+   "observation": "Current view shows Download Vice City Zombie Mod ad; target text not visible here.",
    "decision": "fixate",
-   "x": 206,
-   "y": 200,
-   "belief_present": 50,
+   "x": 100,
+   "y": 455,
+   "belief_present": 60,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1339,
    "out_tok": 62
   },
   {
-   "observation": "Current gaze on Download Freecraft ad; text there is not the target. Lower white banner area looks like unread text.",
+   "observation": "Gaze on white ad box with Cheats GTA text; text reads Cheats GTA VC, needs closer check",
    "decision": "fixate",
-   "x": 206,
-   "y": 480,
-   "belief_present": 45,
-   "fx": 207.8,
-   "fy": 200.0,
+   "x": 230,
+   "y": 457,
+   "belief_present": 70,
+   "fx": 101.5,
+   "fy": 455.0,
    "in_tok": 1390,
    "out_tok": 76
   },
   {
-   "observation": "Current gaze on lower white banner reading Cheats GTA VC; text partly legible but not the target yet.",
+   "observation": "Gaze on ad reading Cheats GTA VC - Player; needs closer look at text.",
    "decision": "fixate",
-   "x": 179,
-   "y": 456,
-   "belief_present": 60,
-   "fx": 179.4,
-   "fy": 510.0,
+   "x": 215,
+   "y": 458,
+   "belief_present": 70,
+   "fx": 217.8,
+   "fy": 470.8,
    "in_tok": 1437,
-   "out_tok": 69
+   "out_tok": 64
   },
   {
-   "observation": "Top white banner reads Cheats GTA: VC - Play, matching the target text closely.",
+   "observation": "Sharp text in gazed ad reads Cheats GTA: VC - Player, matching target.",
    "decision": "found",
-   "x": 200,
+   "x": 216,
    "y": 457,
-   "belief_present": 80,
-   "fx": 184.8,
-   "fy": 466.4,
-   "in_tok": 1482,
-   "out_tok": 386
+   "belief_present": 85,
+   "fx": 216.4,
+   "fy": 460.5,
+   "in_tok": 1477,
+   "out_tok": 344
   }
  ]
 }

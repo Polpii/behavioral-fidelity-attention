@@ -1,0 +1,336 @@
+{
+ "agent": "E",
+ "task_id": "689a18_isZ_X3GYmC",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "9a3ade",
+  "patience": 33,
+  "speed": 0.006,
+  "hasty": 0.257,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   600.0,
+   250.0
+  ],
+  [
+   600.0,
+   650.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   900.0,
+   780.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   1000.0,
+   150.0
+  ],
+  [
+   560.0,
+   700.0
+  ],
+  [
+   950.0,
+   820.0
+  ],
+  [
+   1100.0,
+   830.0
+  ],
+  [
+   700.0,
+   380.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   250.0,
+   400.0
+  ],
+  [
+   150.0,
+   600.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:37:45+00:00",
+ "seconds": 38.1,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   568.9,
+   255.4
+  ],
+  [
+   666.3,
+   639.5
+  ],
+  [
+   316.5,
+   790.6
+  ],
+  [
+   892.4,
+   654.6
+  ],
+  [
+   978.8,
+   288.1
+  ],
+  [
+   667.2,
+   476.9
+  ],
+  [
+   1054.9,
+   94.4
+  ],
+  [
+   529.6,
+   739.8
+  ],
+  [
+   962.7,
+   726.7
+  ],
+  [
+   1082.2,
+   824.1
+  ],
+  [
+   689.5,
+   341.7
+  ],
+  [
+   142.6,
+   87.9
+  ],
+  [
+   452.7,
+   253.3
+  ],
+  [
+   285.6,
+   422.9
+  ],
+  [
+   159.2,
+   615.4
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  159,
+  615
+ ],
+ "steps": [
+  {
+   "observation": "Blurred green text banner near centre; no orange background visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2354,
+   "out_tok": 55
+  },
+  {
+   "observation": "Blurred green text blocks; no orange background visible in periphery yet; check lower area",
+   "decision": "fixate",
+   "x": 600,
+   "y": 650,
+   "belief_present": 40,
+   "fx": 568.9,
+   "fy": 255.4,
+   "in_tok": 2398,
+   "out_tok": 66
+  },
+  {
+   "observation": "Green text banner 'Creations' near gaze; no orange background visible; check other areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 666.3,
+   "fy": 639.5,
+   "in_tok": 2435,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at lower-left; only blurred green text and white space visible, no orange seen.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 316.5,
+   "fy": 790.6,
+   "in_tok": 2473,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows green text near 'Creations'; no orange background visible in periphery yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 892.4,
+   "fy": 654.6,
+   "in_tok": 2511,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at right edge shows blank white area; no orange background visible yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 978.8,
+   "fy": 288.1,
+   "in_tok": 2551,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current view shows green text banners; no orange background visible yet, unexplored top-right and bottom-right areas remain.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 667.2,
+   "fy": 476.9,
+   "in_tok": 2585,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze top-right; blank white area, no orange visible; unexplored regions remain on screen.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 1054.9,
+   "fy": 94.4,
+   "in_tok": 2633,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at lower-left; no orange background visible, unexplored bottom-right remains.",
+   "decision": "fixate",
+   "x": 950,
+   "y": 820,
+   "belief_present": 55,
+   "fx": 529.6,
+   "fy": 739.8,
+   "in_tok": 2674,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at bottom-right; no orange background or Upgrade button visible yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 830,
+   "belief_present": 45,
+   "fx": 962.7,
+   "fy": 726.7,
+   "in_tok": 2713,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze bottom-right shows only white space; no orange button visible in periphery yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 1082.2,
+   "fy": 824.1,
+   "in_tok": 2760,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze centre shows green text banner; no orange background or Upgrade button seen; unexplored top-left area remains.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 689.5,
+   "fy": 341.7,
+   "in_tok": 2799,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze top-left shows green foliage-like blur; no orange background or Upgrade button seen yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 142.6,
+   "fy": 87.9,
+   "in_tok": 2847,
+   "out_tok": 68
+  },
+  {
+   "observation": "Explored most corners; no orange Upgrade button seen; unexplored middle-left area remains.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 452.7,
+   "fy": 253.3,
+   "in_tok": 2891,
+   "out_tok": 65
+  },
+  {
+   "observation": "Explored most corners; no orange Upgrade button seen; middle-left area unexplored near gaze.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 25,
+   "fx": 285.6,
+   "fy": 422.9,
+   "in_tok": 2932,
+   "out_tok": 67
+  },
+  {
+   "observation": "Explored most dots; no orange Upgrade button seen; left-middle area near gaze is blank.",
+   "decision": "absent",
+   "x": 159,
+   "y": 615,
+   "belief_present": 10,
+   "fx": 159.2,
+   "fy": 615.4,
+   "in_tok": 2975,
+   "out_tok": 65
+  }
+ ]
+}

@@ -13,54 +13,18 @@
  "max_steps": 70,
  "persona": {
   "pid": "3b43f3",
-  "patience": 50,
-  "speed": 0.159,
-  "hasty": 0.322,
+  "patience": 56,
+  "speed": 0.155,
+  "hasty": 0.321,
   "hasty_above_median": true
  },
  "intended": [
   [
-   206.0,
-   460.0
-  ],
-  [
-   202.0,
-   250.0
-  ],
-  [
-   233.0,
-   600.0
-  ],
-  [
-   230.0,
-   640.0
-  ],
-  [
-   230.0,
-   655.0
-  ],
-  [
    200.0,
-   560.0
+   450.0
   ],
   [
    110.0,
-   650.0
-  ],
-  [
-   60.0,
-   640.0
-  ],
-  [
-   200.0,
-   600.0
-  ],
-  [
-   300.0,
-   600.0
-  ],
-  [
-   200.0,
    560.0
   ],
   [
@@ -68,24 +32,36 @@
    600.0
   ],
   [
-   80.0,
+   200.0,
+   600.0
+  ],
+  [
+   300.0,
+   545.0
+  ],
+  [
+   60.0,
    540.0
   ],
   [
    60.0,
-   420.0
+   655.0
   ],
   [
    60.0,
-   355.0
+   475.0
   ],
   [
-   38.0,
-   292.0
+   60.0,
+   350.0
+  ],
+  [
+   40.0,
+   294.0
   ]
  ],
- "recorded_at": "2026-12-10T16:31:06+00:00",
- "seconds": 25.0,
+ "recorded_at": "2026-12-30T16:08:23+00:00",
+ "seconds": 18.3,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -94,262 +70,172 @@
    366.0
   ],
   [
-   202.6,
-   474.6
+   196.9,
+   463.1
   ],
   [
-   233.3,
-   242.3
+   128.1,
+   555.5
   ],
   [
-   230.1,
-   604.2
+   99.6,
+   600.6
   ],
   [
-   229.2,
-   641.7
+   197.8,
+   604.7
   ],
   [
-   231.9,
-   654.2
+   317.3,
+   538.3
   ],
   [
-   194.5,
-   561.1
+   45.9,
+   542.8
   ],
   [
-   91.9,
-   665.9
+   43.3,
+   669.6
   ],
   [
-   64.3,
-   633.0
+   80.2,
+   441.9
   ],
   [
-   198.2,
-   616.0
+   58.8,
+   360.8
   ],
   [
-   303.9,
-   599.7
-  ],
-  [
-   218.0,
-   562.9
-  ],
-  [
-   80.8,
-   595.3
-  ],
-  [
-   84.3,
-   531.0
-  ],
-  [
-   52.0,
-   422.9
-  ],
-  [
-   53.7,
-   358.3
-  ],
-  [
-   32.0,
-   298.5
+   42.7,
+   293.8
   ]
  ],
  "decision": "found",
  "answer": [
-  32,
-  294
+  42,
+  293
  ],
  "steps": [
   {
-   "observation": "Blurred blue field with white and green blobs; center text unreadable at periphery.",
+   "observation": "Blurred blue field with green top, orange left blob; text in centre unreadable, no clear target yet.",
    "decision": "fixate",
-   "x": 206,
-   "y": 460,
+   "x": 200,
+   "y": 450,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1338,
-   "out_tok": 60
+   "out_tok": 67
   },
   {
-   "observation": "Center shows login-style text 'items to your s...' on blue; no Beans label readable yet.",
-   "decision": "fixate",
-   "x": 202,
-   "y": 250,
-   "belief_present": 40,
-   "fx": 202.6,
-   "fy": 474.6,
-   "in_tok": 1387,
-   "out_tok": 64
-  },
-  {
-   "observation": "Blue field with white top band and green top; no readable Beans label near gaze.",
-   "decision": "fixate",
-   "x": 233,
-   "y": 600,
-   "belief_present": 60,
-   "fx": 233.3,
-   "fy": 242.3,
-   "in_tok": 1427,
-   "out_tok": 58
-  },
-  {
-   "observation": "Gaze at lower center shows faint blurred button-like shape; text not yet readable, still uncertain.",
-   "decision": "fixate",
-   "x": 230,
-   "y": 640,
-   "belief_present": 40,
-   "fx": 230.1,
-   "fy": 604.2,
-   "in_tok": 1461,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze at lower center shows a faint button-like shape; text still unreadable, bottom nav icons visible.",
-   "decision": "fixate",
-   "x": 230,
-   "y": 655,
-   "belief_present": 45,
-   "fx": 229.2,
-   "fy": 641.7,
-   "in_tok": 1505,
-   "out_tok": 75
-  },
-  {
-   "observation": "Gaze on lower center shows faint button-like shape; text still unreadable, nothing clearly labelled Beans.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 560,
-   "belief_present": 35,
-   "fx": 231.9,
-   "fy": 654.2,
-   "in_tok": 1551,
-   "out_tok": 77
-  },
-  {
-   "observation": "Lower center shows faint button-like shape; text still unreadable, nothing labelled Beans clearly seen.",
+   "observation": "Centre shows partial text 'items to your' and 'items that don't he'; target Beans not readable yet; scan lower-left area.",
    "decision": "fixate",
    "x": 110,
-   "y": 650,
-   "belief_present": 45,
-   "fx": 194.5,
-   "fy": 561.1,
-   "in_tok": 1599,
-   "out_tok": 70
-  },
-  {
-   "observation": "Lower-left shows blurred text 'Cinnamon bread' area near gaze; need to check left button row",
-   "decision": "fixate",
-   "x": 60,
-   "y": 640,
-   "belief_present": 40,
-   "fx": 91.9,
-   "fy": 665.9,
-   "in_tok": 1645,
-   "out_tok": 68
-  },
-  {
-   "observation": "Current gaze shows lower-left blurred text 'Chicken breast' area; 'Beans' not readable yet.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 600,
-   "belief_present": 30,
-   "fx": 64.3,
-   "fy": 633.0,
-   "in_tok": 1689,
-   "out_tok": 72
-  },
-  {
-   "observation": "Gaze on lower-center area; blurred button-like shapes, text still unreadable, Beans not seen yet.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 600,
-   "belief_present": 45,
-   "fx": 198.2,
-   "fy": 616.0,
-   "in_tok": 1737,
-   "out_tok": 71
-  },
-  {
-   "observation": "Gaze at right-lower area shows blue FAB button and blurred list items; Beans label not readable yet.",
-   "decision": "fixate",
-   "x": 200,
    "y": 560,
    "belief_present": 45,
-   "fx": 303.9,
-   "fy": 599.7,
-   "in_tok": 1784,
-   "out_tok": 69
+   "fx": 196.9,
+   "fy": 463.1,
+   "in_tok": 1394,
+   "out_tok": 81
   },
   {
-   "observation": "Gaze at center-lower area; list items blurred, Beans label still not readable, unexplored upper-left list region remains.",
+   "observation": "Current gaze shows faint text near lower-left, possibly a list item; no Beans readable yet.",
    "decision": "fixate",
    "x": 100,
    "y": 600,
-   "belief_present": 60,
-   "fx": 218.0,
-   "fy": 562.9,
-   "in_tok": 1829,
-   "out_tok": 73
-  },
-  {
-   "observation": "Gaze on lower-left list shows Chicken breast text; Beans not readable yet, check row above.",
-   "decision": "fixate",
-   "x": 80,
-   "y": 540,
-   "belief_present": 45,
-   "fx": 80.8,
-   "fy": 595.3,
-   "in_tok": 1878,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze on left list shows Chicken text; upper-left list region near y=410-420 unexplored",
-   "decision": "fixate",
-   "x": 60,
-   "y": 420,
-   "belief_present": 40,
-   "fx": 84.3,
-   "fy": 531.0,
-   "in_tok": 1921,
+   "belief_present": 50,
+   "fx": 128.1,
+   "fy": 555.5,
+   "in_tok": 1446,
    "out_tok": 66
   },
   {
-   "observation": "Gaze on left list shows 'Brown sugar' area; Beans not readable, check the row above near Broccoli.",
+   "observation": "Gaze on faint list text 'Chicken breasts' at left; other list items below, Beans not yet readable.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 99.6,
+   "fy": 600.6,
+   "in_tok": 1488,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on list area; right of centre row shows faint text, Beans not readable yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 545,
+   "belief_present": 60,
+   "fx": 197.8,
+   "fy": 604.7,
+   "in_tok": 1534,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on FAB area right side; list items at left mostly unread, 'Beans' not yet seen.",
    "decision": "fixate",
    "x": 60,
-   "y": 355,
-   "belief_present": 40,
-   "fx": 52.0,
-   "fy": 422.9,
-   "in_tok": 1963,
-   "out_tok": 72
+   "y": 540,
+   "belief_present": 60,
+   "fx": 317.3,
+   "fy": 538.3,
+   "in_tok": 1572,
+   "out_tok": 68
   },
   {
-   "observation": "Gaze near Broccoli row; Beans label appears at top-left orange highlight, around y=294.",
+   "observation": "Gaze on 'Chicken' at left; list items below still unread, Beans not seen yet.",
    "decision": "fixate",
-   "x": 38,
-   "y": 292,
-   "belief_present": 70,
-   "fx": 53.7,
-   "fy": 358.3,
-   "in_tok": 2011,
-   "out_tok": 67
+   "x": 60,
+   "y": 655,
+   "belief_present": 60,
+   "fx": 45.9,
+   "fy": 542.8,
+   "in_tok": 1616,
+   "out_tok": 65
   },
   {
-   "observation": "Beans label is in orange highlight at left, currently under gaze near y=294.",
-   "decision": "found",
-   "x": 32,
+   "observation": "Gaze at lower-left list; 'Lebanese Flatbread' text visible nearby, Beans not yet read; check list above.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 475,
+   "belief_present": 60,
+   "fx": 43.3,
+   "fy": 669.6,
+   "in_tok": 1657,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on 'Brown sugar' area at left; list items above still unread, Beans not seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 350,
+   "belief_present": 60,
+   "fx": 80.2,
+   "fy": 441.9,
+   "in_tok": 1710,
+   "out_tok": 68
+  },
+  {
+   "observation": "Orange-outlined item at top-left looks like Beans, just above Broccoli.",
+   "decision": "fixate",
+   "x": 40,
    "y": 294,
-   "belief_present": 95,
-   "fx": 32.0,
-   "fy": 298.5,
-   "in_tok": 2054,
-   "out_tok": 57
+   "belief_present": 85,
+   "fx": 58.8,
+   "fy": 360.8,
+   "in_tok": 1754,
+   "out_tok": 265
+  },
+  {
+   "observation": "Orange-outlined item at left reads Beans, currently under gaze; looks like target.",
+   "decision": "found",
+   "x": 42,
+   "y": 293,
+   "belief_present": 92,
+   "fx": 42.7,
+   "fy": 293.8,
+   "in_tok": 1791,
+   "out_tok": 60
   }
  ]
 }

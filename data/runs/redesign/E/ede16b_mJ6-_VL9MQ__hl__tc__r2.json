@@ -15,53 +15,41 @@
   "pid": "916ea3",
   "patience": 38,
   "speed": 0.032,
-  "hasty": 0.115,
-  "hasty_above_median": false
+  "hasty": 0.121,
+  "hasty_above_median": true
  },
  "intended": [
   [
-   800.0,
+   810.0,
    470.0
   ],
   [
-   1000.0,
-   460.0
+   470.0,
+   300.0
   ],
   [
-   860.0,
-   600.0
+   300.0,
+   560.0
   ],
   [
-   862.0,
-   640.0
-  ],
-  [
-   830.0,
-   720.0
-  ],
-  [
-   827.0,
-   810.0
-  ],
-  [
-   812.0,
-   899.0
-  ],
-  [
-   795.0,
-   700.0
+   760.0,
+   570.0
   ],
   [
    1000.0,
-   600.0
+   470.0
   ],
   [
-   1160.0,
-   705.0
+   1150.0,
+   420.0
+  ],
+  [
+   1200.0,
+   680.0
   ]
  ],
- "recorded_at": "2026-12-10T16:31:38+00:00",
- "seconds": 31.9,
+ "recorded_at": "2026-12-30T16:10:45+00:00",
+ "seconds": 23.2,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -70,44 +58,32 @@
    450.0
   ],
   [
-   799.5,
-   482.0
+   809.5,
+   483.0
   ],
   [
-   1007.3,
-   485.8
+   484.0,
+   349.3
   ],
   [
-   862.4,
-   584.2
+   303.6,
+   536.3
   ],
   [
-   855.7,
-   637.1
+   708.3,
+   546.3
   ],
   [
-   827.1,
-   723.9
+   990.0,
+   483.5
   ],
   [
-   812.7,
-   812.0
+   1121.4,
+   424.1
   ],
   [
-   795.3,
-   898.1
-  ],
-  [
-   800.3,
-   686.4
-  ],
-  [
-   1049.9,
-   629.0
-  ],
-  [
-   1179.9,
-   726.3
+   1148.5,
+   677.2
   ]
  ],
  "decision": "found",
@@ -117,125 +93,92 @@
  ],
  "steps": [
   {
-   "observation": "Gaze on dark panel with hand; a grey panel to the right shows partial text 'PIA aver'.",
+   "observation": "Gaze on dark card with hand; a grey card to the right shows partial text 'PIA'.",
    "decision": "fixate",
-   "x": 800,
+   "x": 810,
    "y": 470,
-   "belief_present": 35,
+   "belief_present": 30,
    "fx": 675.0,
    "fy": 450.0,
-   "in_tok": 2543,
-   "out_tok": 69
+   "in_tok": 2556,
+   "out_tok": 65
   },
   {
-   "observation": "Gaze on dark panel text 'PM Modi's DNA remark'; not the target; grey background elsewhere.",
+   "observation": "Gaze on grey card reading 'PM Modi's DNA remark'; not the target label yet.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 460,
+   "x": 470,
+   "y": 300,
    "belief_present": 40,
-   "fx": 799.5,
-   "fy": 482.0,
-   "in_tok": 2601,
-   "out_tok": 73
+   "fx": 809.5,
+   "fy": 483.0,
+   "in_tok": 2610,
+   "out_tok": 66
   },
   {
-   "observation": "Gaze on dark text panel; right area shows grey panel with tiny red marks, no clear target label.",
+   "observation": "Gaze on yellow banner 'ME FASHION'; not target. Target 'NEWS18 PICKS' not seen yet.",
    "decision": "fixate",
-   "x": 860,
-   "y": 600,
-   "belief_present": 45,
-   "fx": 1007.3,
-   "fy": 485.8,
-   "in_tok": 2650,
-   "out_tok": 72
-  },
-  {
-   "observation": "Gaze on red-circled text 'Gandhi's constituency' link; not the target yet.",
-   "decision": "fixate",
-   "x": 862,
-   "y": 640,
-   "belief_present": 50,
-   "fx": 862.4,
-   "fy": 584.2,
-   "in_tok": 2693,
-   "out_tok": 64
-  },
-  {
-   "observation": "Current gaze on red link text 'Narendra Modi'; target not readable yet; checking lower area.",
-   "decision": "fixate",
-   "x": 830,
-   "y": 720,
-   "belief_present": 55,
-   "fx": 855.7,
-   "fy": 637.1,
-   "in_tok": 2733,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze on red link 'Taj city, no car registration'; target label not readable here, checking lower panel.",
-   "decision": "fixate",
-   "x": 827,
-   "y": 810,
+   "x": 300,
+   "y": 560,
    "belief_present": 60,
-   "fx": 827.1,
-   "fy": 723.9,
-   "in_tok": 2776,
+   "fx": 484.0,
+   "fy": 349.3,
+   "in_tok": 2652,
+   "out_tok": 78
+  },
+  {
+   "observation": "Sharp view shows a face photo; no NEWS18 PICKS label here, grey card text unseen.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 570,
+   "belief_present": 60,
+   "fx": 303.6,
+   "fy": 536.3,
+   "in_tok": 2706,
    "out_tok": 68
   },
   {
-   "observation": "Gaze on red link 'Director of private school raping girl'; not target. Lower panel below still unread.",
+   "observation": "Gaze on red Sonia Gandhi text; no NEWS18 PICKS label visible nearby, still unseen.",
    "decision": "fixate",
-   "x": 812,
-   "y": 950,
-   "belief_present": 45,
-   "fx": 812.7,
-   "fy": 812.0,
-   "in_tok": 2820,
+   "x": 1000,
+   "y": 470,
+   "belief_present": 55,
+   "fx": 708.3,
+   "fy": 546.3,
+   "in_tok": 2750,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on grey card area; text near it reads PM Modi remark; target not seen yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 990.0,
+   "fy": 483.5,
+   "in_tok": 2800,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on red LIVE button; right area shows faint orange and grey blobs, no clear label.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 680,
+   "belief_present": 40,
+   "fx": 1121.4,
+   "fy": 424.1,
+   "in_tok": 2841,
    "out_tok": 67
   },
   {
-   "observation": "Current gaze on lower red link '50-kilogram can-bomb'; target not yet seen; lower panel unread.",
-   "decision": "fixate",
-   "x": 795,
-   "y": 700,
-   "belief_present": 60,
-   "fx": 795.3,
-   "fy": 898.1,
-   "in_tok": 2863,
-   "out_tok": 72
-  },
-  {
-   "observation": "Current gaze on red link list; right and lower areas unread; checking lower screen region.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 800.3,
-   "fy": 686.4,
-   "in_tok": 2911,
-   "out_tok": 62
-  },
-  {
-   "observation": "Gaze on right side; orange blurred element near (1160,700) may be a label, unread.",
-   "decision": "fixate",
-   "x": 1160,
-   "y": 705,
-   "belief_present": 55,
-   "fx": 1049.9,
-   "fy": 629.0,
-   "in_tok": 2949,
-   "out_tok": 64
-  },
-  {
-   "observation": "Orange label near gaze reads NEWS18 PICKS, matching target text; verifying by sharp view.",
+   "observation": "Orange-bordered label NEWS18 PICKS sits just below the gaze point, text readable in sharp view.",
    "decision": "found",
    "x": 1152,
    "y": 703,
-   "belief_present": 92,
-   "fx": 1179.9,
-   "fy": 726.3,
-   "in_tok": 2989,
-   "out_tok": 73
+   "belief_present": 95,
+   "fx": 1148.5,
+   "fy": 677.2,
+   "in_tok": 2884,
+   "out_tok": 70
   }
  ]
 }

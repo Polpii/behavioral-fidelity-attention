@@ -13,19 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "0ebc10",
-  "patience": 14,
-  "speed": -0.14,
-  "hasty": 0.311,
+  "patience": 17,
+  "speed": -0.136,
+  "hasty": 0.279,
   "hasty_above_median": true
  },
  "intended": [
   [
-   300.0,
-   470.0
+   100.0,
+   455.0
+  ],
+  [
+   200.0,
+   457.0
   ]
  ],
- "recorded_at": "2026-12-10T15:28:29+00:00",
- "seconds": 3.4,
+ "recorded_at": "2026-12-30T16:05:49+00:00",
+ "seconds": 4.1,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -34,37 +38,52 @@
    366.0
   ],
   [
-   289.5,
-   478.2
+   89.7,
+   463.1
+  ],
+  [
+   208.5,
+   452.6
   ]
  ],
  "decision": "found",
  "answer": [
-  255,
+  208,
   456
  ],
  "steps": [
   {
-   "observation": "Current view shows Download Vice City Zombie Mod ad; target text not visible here.",
+   "observation": "Gaze on advertisement box reading Download Vice City Zombie Mod; target not seen yet.",
    "decision": "fixate",
-   "x": 300,
-   "y": 470,
-   "belief_present": 50,
+   "x": 100,
+   "y": 455,
+   "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1344,
-   "out_tok": 62
+   "out_tok": 67
   },
   {
-   "observation": "Gaze on red-circled 'VC - Player' area; text partly readable, looks like the target label",
+   "observation": "Gaze at ad box; the first sponsored row near center-left reads like Cheats GTA VC.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 457,
+   "belief_present": 60,
+   "fx": 89.7,
+   "fy": 463.1,
+   "in_tok": 1400,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on the first sponsored row, which reads Cheats GTA VC - Player, matching target.",
    "decision": "found",
-   "x": 255,
+   "x": 208,
    "y": 456,
-   "belief_present": 80,
-   "fx": 289.5,
-   "fy": 478.2,
-   "in_tok": 1395,
-   "out_tok": 68
+   "belief_present": 92,
+   "fx": 208.5,
+   "fy": 452.6,
+   "in_tok": 1443,
+   "out_tok": 66
   }
  ]
 }

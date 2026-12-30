@@ -13,47 +13,35 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
    600.0,
-   180.0
+   200.0
   ],
   [
-   300.0,
-   360.0
+   230.0,
+   90.0
   ],
   [
-   430.0,
-   250.0
+   180.0,
+   20.0
   ],
   [
-   452.0,
-   475.0
+   120.0,
+   18.0
   ],
   [
-   283.0,
-   300.0
-  ],
-  [
-   530.0,
-   530.0
-  ],
-  [
-   447.0,
-   565.0
-  ],
-  [
-   600.0,
-   540.0
+   40.0,
+   45.0
   ]
  ],
- "recorded_at": "2026-12-10T16:28:46+00:00",
- "seconds": 22.6,
+ "recorded_at": "2026-12-30T16:06:53+00:00",
+ "seconds": 11.3,
  "W": 1163,
  "H": 666,
  "fixations": [
@@ -62,142 +50,97 @@
    333.0
   ],
   [
-   596.1,
-   187.7
+   596.6,
+   206.7
   ],
   [
-   304.0,
-   348.1
+   234.4,
+   76.6
   ],
   [
-   451.3,
-   236.8
+   190.5,
+   13.5
   ],
   [
-   448.7,
-   418.1
+   119.0,
+   1.1
   ],
   [
-   274.0,
-   294.0
-  ],
-  [
-   493.6,
-   451.4
-  ],
-  [
-   472.2,
-   584.7
-  ],
-  [
-   585.2,
-   534.3
+   36.0,
+   42.3
   ]
  ],
- "decision": "absent",
+ "decision": "found",
  "answer": [
-  585,
-  534
+  36,
+  48
  ],
  "steps": [
   {
-   "observation": "Centre shows a District Market image; text unreadable. Need to check nearby labels.",
+   "observation": "Central element is a market image with text below, not readable as File; check nearby labels.",
    "decision": "fixate",
    "x": 600,
-   "y": 180,
-   "belief_present": 40,
+   "y": 200,
+   "belief_present": 50,
    "fx": 581.5,
    "fy": 333.0,
    "in_tok": 1937,
-   "out_tok": 61
+   "out_tok": 58
   },
   {
-   "observation": "Centre shows a folder icon labelled Downloads; text unreadable, no File label seen yet.",
+   "observation": "Central icon shows PDF folder labelled Downloads; no File label visible yet.",
    "decision": "fixate",
-   "x": 300,
-   "y": 360,
-   "belief_present": 40,
-   "fx": 596.1,
-   "fy": 187.7,
-   "in_tok": 1987,
+   "x": 230,
+   "y": 90,
+   "belief_present": 35,
+   "fx": 596.6,
+   "fy": 206.7,
+   "in_tok": 1984,
    "out_tok": 66
   },
   {
-   "observation": "Gaze on Pages folder; label reads Pages, not File. Other folders blurred in periphery.",
+   "observation": "Top-left shows Share, View, and iCloud Drive menu; no File label visible yet.",
    "decision": "fixate",
-   "x": 430,
-   "y": 250,
+   "x": 180,
+   "y": 20,
    "belief_present": 40,
-   "fx": 304.0,
-   "fy": 348.1,
-   "in_tok": 2029,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze on Documents folder; label reads Documents, not File. Remaining areas blurred.",
-   "decision": "fixate",
-   "x": 452,
-   "y": 475,
-   "belief_present": 55,
-   "fx": 451.3,
-   "fy": 236.8,
-   "in_tok": 2072,
-   "out_tok": 65
-  },
-  {
-   "observation": "Gaze on Bangkok Street Food; label is not File. Top-left and bottom row remain blurred.",
-   "decision": "fixate",
-   "x": 283,
-   "y": 300,
-   "belief_present": 45,
-   "fx": 448.7,
-   "fy": 418.1,
-   "in_tok": 2113,
+   "fx": 234.4,
+   "fy": 76.6,
+   "in_tok": 2021,
    "out_tok": 69
   },
   {
-   "observation": "Gaze on Desktop folder area; label reads Desktop, not File. Bottom row blurred.",
+   "observation": "Top menu area shows iCloud Drive, Share, View; File label not clearly visible yet.",
    "decision": "fixate",
-   "x": 530,
-   "y": 530,
-   "belief_present": 45,
-   "fx": 274.0,
-   "fy": 294.0,
-   "in_tok": 2158,
-   "out_tok": 67
+   "x": 120,
+   "y": 18,
+   "belief_present": 55,
+   "fx": 190.5,
+   "fy": 13.5,
+   "in_tok": 2061,
+   "out_tok": 65
   },
   {
-   "observation": "Bottom row thumbnails blurred; no File label seen yet; check bottom row.",
+   "observation": "Top-left corner shows a blue highlighted tab partly visible, possibly File; check it.",
    "decision": "fixate",
-   "x": 447,
-   "y": 565,
-   "belief_present": 40,
-   "fx": 493.6,
-   "fy": 451.4,
-   "in_tok": 2201,
-   "out_tok": 62
+   "x": 40,
+   "y": 45,
+   "belief_present": 70,
+   "fx": 119.0,
+   "fy": 1.1,
+   "in_tok": 2102,
+   "out_tok": 64
   },
   {
-   "observation": "Gaze on Volcanoes; label reads Volcanoes, not File. Bottom-right items blurred.",
-   "decision": "fixate",
-   "x": 600,
-   "y": 540,
-   "belief_present": 40,
-   "fx": 472.2,
-   "fy": 584.7,
-   "in_tok": 2239,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze on Whitestone PDF; label under it reads Whitestone, not File; no File label seen.",
-   "decision": "absent",
-   "x": 585,
-   "y": 534,
-   "belief_present": 10,
-   "fx": 585.2,
-   "fy": 534.3,
-   "in_tok": 2285,
-   "out_tok": 67
+   "observation": "Current gaze at top-left shows a blue File tab inside the red circle, appears to be the target.",
+   "decision": "found",
+   "x": 36,
+   "y": 48,
+   "belief_present": 95,
+   "fx": 36.0,
+   "fy": 42.3,
+   "in_tok": 2142,
+   "out_tok": 68
   }
  ]
 }

@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
   [
-   300.0,
-   380.0
+   310.0,
+   330.0
   ],
   [
-   316.0,
-   385.0
+   315.0,
+   420.0
   ]
  ],
- "recorded_at": "2026-12-10T16:20:43+00:00",
- "seconds": 6.0,
+ "recorded_at": "2026-12-30T15:54:40+00:00",
+ "seconds": 5.9,
  "W": 1186,
  "H": 665,
  "fixations": [
@@ -38,52 +38,52 @@
    332.5
   ],
   [
-   301.4,
-   317.8
+   311.3,
+   270.7
   ],
   [
-   318.2,
-   374.4
+   319.8,
+   397.1
   ]
  ],
  "decision": "found",
  "answer": [
   316,
-  384
+  385
  ],
  "steps": [
   {
-   "observation": "Center is empty; blue blobs left and right, no button visible yet.",
+   "observation": "Central area empty; two blue blobs left and right, no button visible yet.",
    "decision": "fixate",
-   "x": 300,
-   "y": 380,
-   "belief_present": 50,
+   "x": 310,
+   "y": 330,
+   "belief_present": 40,
    "fx": 593.0,
    "fy": 332.5,
    "in_tok": 1973,
-   "out_tok": 56
+   "out_tok": 57
   },
   {
-   "observation": "Left cluster shows Information, Password Gen, Whois buttons; Lookup button at bottom appears orange-outlined, likely target.",
+   "observation": "Information and Password Gen buttons visible; Lookup not seen yet, Whois partially visible below.",
    "decision": "fixate",
-   "x": 316,
-   "y": 385,
-   "belief_present": 70,
-   "fx": 301.4,
-   "fy": 317.8,
-   "in_tok": 2018,
-   "out_tok": 79
+   "x": 315,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 311.3,
+   "fy": 270.7,
+   "in_tok": 2019,
+   "out_tok": 67
   },
   {
-   "observation": "Lookup button with orange outline is directly under gaze, matches target text.",
+   "observation": "Lookup button sits under my gaze, matching the orange-outlined target label.",
    "decision": "found",
    "x": 316,
-   "y": 384,
+   "y": 385,
    "belief_present": 92,
-   "fx": 318.2,
-   "fy": 374.4,
-   "in_tok": 2073,
-   "out_tok": 55
+   "fx": 319.8,
+   "fy": 397.1,
+   "in_tok": 2062,
+   "out_tok": 57
   }
  ]
 }

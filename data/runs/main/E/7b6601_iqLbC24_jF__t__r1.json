@@ -13,39 +13,59 @@
  "max_steps": 70,
  "persona": {
   "pid": "de66b5",
-  "patience": 15,
-  "speed": -0.15,
-  "hasty": 0.153,
+  "patience": 14,
+  "speed": -0.145,
+  "hasty": 0.149,
   "hasty_above_median": true
  },
  "intended": [
+  [
+   1000.0,
+   420.0
+  ],
   [
    719.0,
    450.0
   ],
   [
-   720.0,
-   448.0
+   700.0,
+   470.0
+  ],
+  [
+   700.0,
+   500.0
+  ],
+  [
+   760.0,
+   440.0
+  ],
+  [
+   600.0,
+   500.0
   ],
   [
    1000.0,
-   330.0
+   300.0
+  ],
+  [
+   1150.0,
+   420.0
+  ],
+  [
+   1150.0,
+   700.0
+  ],
+  [
+   1140.0,
+   660.0
   ],
   [
    1100.0,
-   640.0
-  ],
-  [
-   1000.0,
-   760.0
-  ],
-  [
-   1040.0,
    650.0
   ]
  ],
- "recorded_at": "2026-12-10T15:18:24+00:00",
- "seconds": 19.3,
+ "recorded_at": "2026-12-30T16:00:55+00:00",
+ "seconds": 31.9,
  "W": 1439,
  "H": 900,
  "fixations": [
@@ -54,112 +74,187 @@
    450.0
   ],
   [
-   718.9,
-   450.1
+   963.7,
+   454.6
   ],
   [
-   719.9,
-   448.2
+   713.1,
+   471.5
   ],
   [
-   999.0,
-   340.4
+   700.0,
+   470.5
   ],
   [
-   1067.1,
-   669.9
+   696.9,
+   502.8
   ],
   [
-   979.3,
-   766.2
+   743.6,
+   444.9
   ],
   [
-   1022.0,
-   647.5
+   578.9,
+   497.1
+  ],
+  [
+   1055.8,
+   283.6
+  ],
+  [
+   1148.3,
+   438.2
+  ],
+  [
+   1177.6,
+   703.4
+  ],
+  [
+   1144.6,
+   670.2
+  ],
+  [
+   1096.6,
+   648.9
   ]
  ],
  "decision": "found",
  "answer": [
-  1100,
-  647
+  1096,
+  648
  ],
  "steps": [
   {
-   "observation": "Sharp circle shows dark text-like label on grey button; hard to read clearly yet.",
+   "observation": "Sharp region shows a small blurry label with dark text, unclear whether it reads 'the collection'.",
    "decision": "fixate",
-   "x": 719,
-   "y": 450,
+   "x": 1000,
+   "y": 420,
    "belief_present": 30,
    "fx": 719.5,
    "fy": 450.0,
    "in_tok": 2647,
-   "out_tok": 68
+   "out_tok": 73
   },
   {
-   "observation": "Sharp view shows dark blotchy glyphs on grey button, still unreadable; checking nearby.",
+   "observation": "Gaze on empty grey area; previous label near left-center reads 'ago' text, not clearly target.",
    "decision": "fixate",
-   "x": 720,
-   "y": 448,
-   "belief_present": 30,
-   "fx": 718.9,
-   "fy": 450.1,
-   "in_tok": 2699,
-   "out_tok": 68
-  },
-  {
-   "observation": "Still unreadable glyphs on grey button; blurred periphery shows large panels, no clear match.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 330,
+   "x": 719,
+   "y": 450,
    "belief_present": 40,
-   "fx": 719.9,
-   "fy": 448.2,
-   "in_tok": 2743,
+   "fx": 963.7,
+   "fy": 454.6,
+   "in_tok": 2703,
    "out_tok": 67
   },
   {
-   "observation": "Gaze on empty grey panel; prior button text unreadable; right panel looks blank, checking elsewhere.",
+   "observation": "Sharp region shows blurry dark label, text unreadable; still unclear if it says the collection.",
    "decision": "fixate",
-   "x": 1100,
-   "y": 640,
-   "belief_present": 45,
-   "fx": 999.0,
-   "fy": 340.4,
-   "in_tok": 2785,
-   "out_tok": 72
+   "x": 700,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 713.1,
+   "fy": 471.5,
+   "in_tok": 2746,
+   "out_tok": 65
   },
   {
-   "observation": "Text block visible at gaze; reads 'This collection' and 'the 60s and 70s' but not the target label.",
+   "observation": "Blurry dark label with 'AGO'-like text in sharp region; not clearly 'the collection' yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 700.0,
+   "fy": 470.5,
+   "in_tok": 2787,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current sharp region shows dark text like 'AGO' on a label; not clearly 'the collection' yet.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 440,
+   "belief_present": 45,
+   "fx": 696.9,
+   "fy": 502.8,
+   "in_tok": 2833,
+   "out_tok": 74
+  },
+  {
+   "observation": "Label near gaze reads partly as 'MAGO'-like text, still not clearly 'the collection'.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 743.6,
+   "fy": 444.9,
+   "in_tok": 2878,
+   "out_tok": 73
+  },
+  {
+   "observation": "Stamp reads 'CHICAGO' and 'TRIM'; not 'the collection'. Peripheral areas are blurred; need to check other regions.",
    "decision": "fixate",
    "x": 1000,
-   "y": 760,
+   "y": 300,
    "belief_present": 40,
-   "fx": 1067.1,
-   "fy": 669.9,
-   "in_tok": 2833,
+   "fx": 578.9,
+   "fy": 497.1,
+   "in_tok": 2922,
+   "out_tok": 86
+  },
+  {
+   "observation": "Current view shows grey empty area and stamp text; no 'the collection' label seen yet.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 1055.8,
+   "fy": 283.6,
+   "in_tok": 2984,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on empty grey area; stamp text seen but no target label; periphery mostly blurred.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 1148.3,
+   "fy": 438.2,
+   "in_tok": 3024,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sharp text reads 'lection is' and 'it's the' near gaze; likely the target phrase fragment.",
+   "decision": "fixate",
+   "x": 1140,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 1177.6,
+   "fy": 703.4,
+   "in_tok": 3067,
    "out_tok": 71
   },
   {
-   "observation": "Gaze on white panel; text 'This collection' seen earlier but target label not confirmed; checking nearby text.",
+   "observation": "Sharp text near gaze reads 'collection is' and 'It's the', likely target phrase.",
    "decision": "fixate",
-   "x": 1040,
+   "x": 1100,
    "y": 650,
-   "belief_present": 60,
-   "fx": 979.3,
-   "fy": 766.2,
-   "in_tok": 2879,
-   "out_tok": 72
+   "belief_present": 85,
+   "fx": 1144.6,
+   "fy": 670.2,
+   "in_tok": 3114,
+   "out_tok": 66
   },
   {
-   "observation": "Sharp view shows 'This collection' text fragment; target phrase 'the collection' seems to appear here, near 'collection' word.",
+   "observation": "Sharp text at gaze reads 'This collection is' near the view-more link; target phrase appears here.",
    "decision": "found",
-   "x": 1100,
-   "y": 647,
-   "belief_present": 80,
-   "fx": 1022.0,
-   "fy": 647.5,
-   "in_tok": 2927,
-   "out_tok": 76
+   "x": 1096,
+   "y": 648,
+   "belief_present": 90,
+   "fx": 1096.6,
+   "fy": 648.9,
+   "in_tok": 3156,
+   "out_tok": 71
   }
  ]
 }

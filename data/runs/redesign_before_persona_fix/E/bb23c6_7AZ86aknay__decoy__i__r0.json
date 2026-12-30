@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "bb23c6_7AZ86aknay__decoy",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   620.0
+  ],
+  [
+   206.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:16+00:00",
+ "seconds": 5.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   160.0,
+   679.9
+  ],
+  [
+   208.8,
+   543.8
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  208,
+  577
+ ],
+ "steps": [
+  {
+   "observation": "Blurred poster with central title 'HIDDEN' and figure; no clear GET TICKETS button visible yet",
+   "decision": "fixate",
+   "x": 206,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1351,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom area has hashtag text and nav buttons; no button visible yet, check upper region",
+   "decision": "fixate",
+   "x": 206,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 160.0,
+   "fy": 679.9,
+   "in_tok": 1411,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue GET TICKETS button sits just below gaze, text appears sharp in circle",
+   "decision": "found",
+   "x": 208,
+   "y": 577,
+   "belief_present": 90,
+   "fx": 208.8,
+   "fy": 543.8,
+   "in_tok": 1450,
+   "out_tok": 60
+  }
+ ]
+}

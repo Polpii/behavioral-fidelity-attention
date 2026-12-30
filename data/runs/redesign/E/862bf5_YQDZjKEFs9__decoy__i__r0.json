@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "b07d73",
-  "patience": 18,
-  "speed": 0.113,
-  "hasty": 0.216,
+  "patience": 20,
+  "speed": 0.11,
+  "hasty": 0.219,
   "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
-   365.0
+   455.0
   ],
   [
    205.0,
-   455.0
+   456.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:17+00:00",
- "seconds": 4.8,
+ "recorded_at": "2026-12-30T15:56:53+00:00",
+ "seconds": 4.4,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +38,52 @@
    366.0
   ],
   [
-   205.9,
-   364.8
+   200.1,
+   433.0
   ],
   [
-   206.2,
-   463.0
+   205.3,
+   458.1
   ]
  ],
  "decision": "found",
  "answer": [
-  206,
-  457
+  205,
+  456
  ],
  "steps": [
   {
-   "observation": "Central sticker card with blurred text; orange button below shows 'INSTALL'-like label, unclear",
+   "observation": "Blurred dialog with text; orange button below text looks like target candidate, unreadable yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 365,
-   "belief_present": 45,
+   "y": 455,
+   "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1359,
-   "out_tok": 72
+   "out_tok": 64
   },
   {
-   "observation": "Orange button below card looks like target label; need to check its text closely.",
+   "observation": "Orange INSTALL button visible below text, currently in gaze circle; looks like target, verifying",
    "decision": "fixate",
    "x": 205,
-   "y": 455,
-   "belief_present": 60,
-   "fx": 205.9,
-   "fy": 364.8,
-   "in_tok": 1415,
-   "out_tok": 54
+   "y": 456,
+   "belief_present": 80,
+   "fx": 200.1,
+   "fy": 433.0,
+   "in_tok": 1412,
+   "out_tok": 65
   },
   {
-   "observation": "Orange INSTALL button under gaze looks like target; text appears sharp in red circle.",
+   "observation": "Orange INSTALL button centered in gaze circle matches target text style.",
    "decision": "found",
-   "x": 206,
-   "y": 457,
-   "belief_present": 92,
-   "fx": 206.2,
-   "fy": 463.0,
-   "in_tok": 1445,
-   "out_tok": 66
+   "x": 205,
+   "y": 456,
+   "belief_present": 90,
+   "fx": 205.3,
+   "fy": 458.1,
+   "in_tok": 1453,
+   "out_tok": 55
   }
  ]
 }

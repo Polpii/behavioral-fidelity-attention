@@ -13,35 +13,35 @@
  "max_steps": 70,
  "persona": {
   "pid": "a68870",
-  "patience": 18,
-  "speed": 0.101,
-  "hasty": 0.228,
+  "patience": 17,
+  "speed": 0.102,
+  "hasty": 0.235,
   "hasty_above_median": true
  },
  "intended": [
   [
    300.0,
-   300.0
+   470.0
   ],
   [
-   300.0,
-   620.0
+   200.0,
+   650.0
   ],
   [
    700.0,
-   330.0
-  ],
-  [
-   880.0,
    200.0
   ],
   [
    860.0,
-   285.0
+   230.0
+  ],
+  [
+   845.0,
+   280.0
   ]
  ],
- "recorded_at": "2026-12-10T16:18:17+00:00",
- "seconds": 15.1,
+ "recorded_at": "2026-12-30T15:51:54+00:00",
+ "seconds": 14.0,
  "W": 1125,
  "H": 900,
  "fixations": [
@@ -50,97 +50,97 @@
    450.0
   ],
   [
-   285.3,
-   278.2
+   287.2,
+   451.0
   ],
   [
-   315.2,
-   640.4
+   209.7,
+   663.0
   ],
   [
-   665.6,
-   357.7
+   653.1,
+   237.8
   ],
   [
-   900.1,
-   226.0
+   875.6,
+   250.2
   ],
   [
-   866.0,
-   276.1
+   848.6,
+   274.7
   ]
  ],
  "decision": "found",
  "answer": [
-  865,
-  276
+  848,
+  274
  ],
  "steps": [
   {
-   "observation": "Central area shows blurred text fragments; Popular and Understand items, no clear target banner yet.",
+   "observation": "Central area shows partial text 'Popula', 'Underst', 'Trouble'; no clear target yet.",
    "decision": "fixate",
    "x": 300,
-   "y": 300,
+   "y": 470,
    "belief_present": 40,
    "fx": 562.5,
    "fy": 450.0,
    "in_tok": 2322,
-   "out_tok": 65
+   "out_tok": 69
   },
   {
-   "observation": "Smart meter image in upper left; orange and blue banners seen only blurred; need to check other areas.",
+   "observation": "Left panel shows 'Log in to My Account' heading; no target-like blue banner seen yet.",
    "decision": "fixate",
-   "x": 300,
-   "y": 620,
+   "x": 200,
+   "y": 650,
    "belief_present": 40,
-   "fx": 285.3,
-   "fy": 278.2,
-   "in_tok": 2376,
+   "fx": 287.2,
+   "fy": 451.0,
+   "in_tok": 2380,
    "out_tok": 66
   },
   {
-   "observation": "Login area with Remember username and Forgot password; no banner visible here, need other regions.",
+   "observation": "Left panel shows login area and faded sign-up text; no orange banner visible yet.",
    "decision": "fixate",
    "x": 700,
-   "y": 330,
+   "y": 200,
    "belief_present": 40,
-   "fx": 315.2,
-   "fy": 640.4,
-   "in_tok": 2418,
+   "fx": 209.7,
+   "fy": 663.0,
+   "in_tok": 2422,
    "out_tok": 61
   },
   {
-   "observation": "Gaze on wind turbine area; orange blurred banner at upper right, no clear target text yet.",
-   "decision": "fixate",
-   "x": 880,
-   "y": 200,
-   "belief_present": 40,
-   "fx": 665.6,
-   "fy": 357.7,
-   "in_tok": 2455,
-   "out_tok": 66
-  },
-  {
-   "observation": "Orange banner upper right; the lower panel appears to read business, needs closer check.",
+   "observation": "Orange banner at right looks blurred; need to check its text near upper right.",
    "decision": "fixate",
    "x": 860,
-   "y": 285,
-   "belief_present": 80,
-   "fx": 900.1,
-   "fy": 226.0,
-   "in_tok": 2497,
-   "out_tok": 296
+   "y": 230,
+   "belief_present": 35,
+   "fx": 653.1,
+   "fy": 237.8,
+   "in_tok": 2459,
+   "out_tok": 57
   },
   {
-   "observation": "Current gaze on orange My Business banner; text reads Solutions for My Business, matching target.",
+   "observation": "Current gaze on Business banner; it resembles target but text is partly blurred.",
+   "decision": "fixate",
+   "x": 845,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 875.6,
+   "fy": 250.2,
+   "in_tok": 2492,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current gaze on orange 'My Business' banner; it matches target text closely.",
    "decision": "found",
-   "x": 865,
-   "y": 276,
-   "belief_present": 92,
-   "fx": 866.0,
-   "fy": 276.1,
-   "in_tok": 2533,
-   "out_tok": 62
+   "x": 848,
+   "y": 274,
+   "belief_present": 90,
+   "fx": 848.6,
+   "fy": 274.7,
+   "in_tok": 2527,
+   "out_tok": 57
   }
  ]
 }

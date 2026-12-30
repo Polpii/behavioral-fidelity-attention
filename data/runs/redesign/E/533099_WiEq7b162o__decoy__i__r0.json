@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "12a222",
-  "patience": 27,
-  "speed": 0.114,
-  "hasty": 0.146,
+  "patience": 31,
+  "speed": 0.115,
+  "hasty": 0.153,
   "hasty_above_median": true
  },
  "intended": [
@@ -24,16 +24,44 @@
    120.0
   ],
   [
-   330.0,
-   60.0
+   300.0,
+   40.0
   ],
   [
-   60.0,
-   50.0
+   240.0,
+   45.0
+  ],
+  [
+   300.0,
+   30.0
+  ],
+  [
+   300.0,
+   22.0
+  ],
+  [
+   299.0,
+   22.0
+  ],
+  [
+   250.0,
+   40.0
+  ],
+  [
+   200.0,
+   42.0
+  ],
+  [
+   150.0,
+   46.0
+  ],
+  [
+   110.0,
+   45.0
   ]
  ],
- "recorded_at": "2026-12-10T16:21:50+00:00",
- "seconds": 5.1,
+ "recorded_at": "2026-12-30T15:56:19+00:00",
+ "seconds": 16.7,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -46,22 +74,50 @@
    119.3
   ],
   [
-   319.5,
-   51.6
+   290.6,
+   32.5
   ],
   [
-   72.6,
-   52.9
+   242.5,
+   45.6
+  ],
+  [
+   297.5,
+   29.5
+  ],
+  [
+   299.8,
+   22.0
+  ],
+  [
+   299.0,
+   22.1
+  ],
+  [
+   244.7,
+   44.9
+  ],
+  [
+   205.1,
+   44.4
+  ],
+  [
+   152.2,
+   41.0
+  ],
+  [
+   108.5,
+   45.9
   ]
  ],
  "decision": "found",
  "answer": [
-  72,
-  52
+  108,
+  45
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows blue top band and brown bottom band; center is blank white.",
+   "observation": "Blank white center; blurred blue band at top, brown band at bottom; nothing target-like visible.",
    "decision": "fixate",
    "x": 206,
    "y": 120,
@@ -69,40 +125,117 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1373,
+   "out_tok": 66
+  },
+  {
+   "observation": "Blurred top bar with blue header; current gaze shows a grey row, no clear target yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 40,
+   "belief_present": 30,
+   "fx": 189.1,
+   "fy": 119.3,
+   "in_tok": 1428,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blue header bar at top with a printer-like icon and menu dots visible; looks like target area",
+   "decision": "fixate",
+   "x": 240,
+   "y": 45,
+   "belief_present": 60,
+   "fx": 290.6,
+   "fy": 32.5,
+   "in_tok": 1468,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue header bar at top with title text partly visible; likely the target region near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 30,
+   "belief_present": 60,
+   "fx": 242.5,
+   "fy": 45.6,
+   "in_tok": 1507,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blue header bar with printer icon and menu dots near gaze; looks like target.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 22,
+   "belief_present": 70,
+   "fx": 297.5,
+   "fy": 29.5,
+   "in_tok": 1543,
+   "out_tok": 60
+  },
+  {
+   "observation": "Blue header with printer icon and menu dots near gaze, but text not clearly read yet.",
+   "decision": "fixate",
+   "x": 299,
+   "y": 22,
+   "belief_present": 70,
+   "fx": 299.8,
+   "fy": 22.0,
+   "in_tok": 1579,
+   "out_tok": 63
+  },
+  {
+   "observation": "Blue header with printer icon and menu dots near top right; text still unclear, need closer look.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 40,
+   "belief_present": 70,
+   "fx": 299.0,
+   "fy": 22.1,
+   "in_tok": 1618,
+   "out_tok": 68
+  },
+  {
+   "observation": "Blue header bar near top with printer-like icon and menu dots; text still unclear.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 42,
+   "belief_present": 70,
+   "fx": 244.7,
+   "fy": 44.9,
+   "in_tok": 1657,
    "out_tok": 61
   },
   {
-   "observation": "Gaze shows a blue-ish header bar with blurred text; target-like title bar not clearly readable yet.",
+   "observation": "Blue header bar near top with printer-like icon and menu dots; title still unclear at gaze.",
    "decision": "fixate",
-   "x": 330,
-   "y": 60,
-   "belief_present": 40,
-   "fx": 189.1,
-   "fy": 119.3,
-   "in_tok": 1423,
-   "out_tok": 70
+   "x": 150,
+   "y": 46,
+   "belief_present": 70,
+   "fx": 205.1,
+   "fy": 44.4,
+   "in_tok": 1694,
+   "out_tok": 65
   },
   {
-   "observation": "Current gaze shows blue header bar with plus icon and overflow dots at right; not the target.",
+   "observation": "Blue header with title Printer Options visible near gaze at top-left; likely target match.",
    "decision": "fixate",
-   "x": 60,
-   "y": 50,
-   "belief_present": 35,
-   "fx": 319.5,
-   "fy": 51.6,
-   "in_tok": 1469,
-   "out_tok": 64
+   "x": 110,
+   "y": 45,
+   "belief_present": 80,
+   "fx": 152.2,
+   "fy": 41.0,
+   "in_tok": 1735,
+   "out_tok": 61
   },
   {
-   "observation": "Current gaze shows header bar with back arrow and printer icon, title Printer Options, matching target area",
+   "observation": "Current gaze shows Printer Options header with printer icon, matching target text clearly.",
    "decision": "found",
-   "x": 72,
-   "y": 52,
-   "belief_present": 85,
-   "fx": 72.6,
-   "fy": 52.9,
-   "in_tok": 1509,
-   "out_tok": 64
+   "x": 108,
+   "y": 45,
+   "belief_present": 92,
+   "fx": 108.5,
+   "fy": 45.9,
+   "in_tok": 1772,
+   "out_tok": 59
   }
  ]
 }

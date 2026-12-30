@@ -1,0 +1,70 @@
+{
+ "agent": "E",
+ "task_id": "abb05d_BiN-ChPai___hl",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "192583",
+  "patience": 45,
+  "speed": 0.303,
+  "hasty": 0.132,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   192.0,
+   330.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:39:38+00:00",
+ "seconds": 2.8,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   195.8,
+   327.9
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  195,
+  327
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on orange-bordered box with a large white '3' near center; looks like target.",
+   "decision": "fixate",
+   "x": 192,
+   "y": 330,
+   "belief_present": 70,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on orange box with white '3' near center; appears to match target.",
+   "decision": "found",
+   "x": 195,
+   "y": 327,
+   "belief_present": 90,
+   "fx": 195.8,
+   "fy": 327.9,
+   "in_tok": 1391,
+   "out_tok": 59
+  }
+ ]
+}

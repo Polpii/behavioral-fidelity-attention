@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "13f898_cFqWQxTbD-__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "2d10dd",
+  "patience": 30,
+  "speed": -0.173,
+  "hasty": 0.09,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   150.0,
+   380.0
+  ],
+  [
+   110.0,
+   300.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:30:31+00:00",
+ "seconds": 4.6,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   147.5,
+   377.4
+  ],
+  [
+   124.3,
+   299.2
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  100,
+  262
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on a list area; peripheral text fragments visible at left, possibly date labels; need to check.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1327,
+   "out_tok": 67
+  },
+  {
+   "observation": "Date list visible; February 4, 5, 6 read clearly; target Thursday February 2 likely above, near top list item.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 147.5,
+   "fy": 377.4,
+   "in_tok": 1383,
+   "out_tok": 78
+  },
+  {
+   "observation": "Thursday, February 2 label is visible at top of list, highlighted orange, within circle.",
+   "decision": "found",
+   "x": 100,
+   "y": 262,
+   "belief_present": 92,
+   "fx": 124.3,
+   "fy": 299.2,
+   "in_tok": 1432,
+   "out_tok": 61
+  }
+ ]
+}

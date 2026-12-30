@@ -13,35 +13,127 @@
  "max_steps": 70,
  "persona": {
   "pid": "a78aeb",
-  "patience": 40,
-  "speed": 0.363,
-  "hasty": 0.263,
+  "patience": 44,
+  "speed": 0.366,
+  "hasty": 0.26,
   "hasty_above_median": true
  },
  "intended": [
   [
-   300.0,
+   400.0,
    200.0
-  ],
-  [
-   450.0,
-   205.0
   ],
   [
    560.0,
    208.0
   ],
   [
-   300.0,
+   760.0,
    210.0
   ],
   [
+   1000.0,
+   200.0
+  ],
+  [
+   905.0,
+   208.0
+  ],
+  [
+   400.0,
+   450.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   1200.0,
+   120.0
+  ],
+  [
+   470.0,
+   520.0
+  ],
+  [
+   560.0,
+   640.0
+  ],
+  [
+   700.0,
+   780.0
+  ],
+  [
+   1100.0,
+   780.0
+  ],
+  [
+   1000.0,
+   500.0
+  ],
+  [
+   600.0,
+   880.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   100.0,
+   870.0
+  ],
+  [
+   200.0,
+   700.0
+  ],
+  [
+   100.0,
+   880.0
+  ],
+  [
    240.0,
-   207.0
+   860.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   200.0,
+   780.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   261.0,
+   864.0
+  ],
+  [
+   180.0,
+   700.0
+  ],
+  [
+   70.0,
+   662.0
+  ],
+  [
+   91.0,
+   660.0
   ]
  ],
- "recorded_at": "2026-12-10T15:16:11+00:00",
- "seconds": 16.9,
+ "recorded_at": "2026-12-30T15:59:24+00:00",
+ "seconds": 72.1,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -50,96 +142,441 @@
    450.0
   ],
   [
-   396.8,
-   137.0
+   479.8,
+   148.0
   ],
   [
-   444.8,
-   214.0
+   553.9,
+   218.4
   ],
   [
-   562.8,
-   206.3
+   765.0,
+   207.0
   ],
   [
-   330.7,
-   233.4
+   1027.4,
+   220.9
   ],
   [
-   232.7,
-   212.9
+   895.5,
+   215.7
+  ],
+  [
+   420.3,
+   407.8
+  ],
+  [
+   1028.3,
+   258.4
+  ],
+  [
+   1194.3,
+   107.1
+  ],
+  [
+   417.9,
+   510.2
+  ],
+  [
+   581.5,
+   643.1
+  ],
+  [
+   678.8,
+   801.8
+  ],
+  [
+   1149.1,
+   796.0
+  ],
+  [
+   1007.0,
+   542.8
+  ],
+  [
+   651.8,
+   899.0
+  ],
+  [
+   407.5,
+   805.2
+  ],
+  [
+   315.5,
+   615.0
+  ],
+  [
+   152.8,
+   815.1
+  ],
+  [
+   96.7,
+   857.0
+  ],
+  [
+   214.0,
+   680.1
+  ],
+  [
+   131.4,
+   888.8
+  ],
+  [
+   237.0,
+   852.3
+  ],
+  [
+   317.7,
+   710.7
+  ],
+  [
+   180.3,
+   777.3
+  ],
+  [
+   261.2,
+   864.5
+  ],
+  [
+   261.0,
+   864.1
+  ],
+  [
+   218.3,
+   732.4
+  ],
+  [
+   92.0,
+   643.5
+  ],
+  [
+   92.0,
+   660.4
   ]
  ],
  "decision": "found",
  "answer": [
-  227,
-  208
+  69,
+  662
  ],
  "steps": [
   {
-   "observation": "Sharp area shows a headline about Capito visiting Logan; no 'sports' label yet.",
+   "observation": "Sharp text reads a headline about Capito visiting Logan; not sports. Need to check other areas.",
    "decision": "fixate",
-   "x": 300,
+   "x": 400,
    "y": 200,
-   "belief_present": 50,
+   "belief_present": 40,
    "fx": 675.0,
    "fy": 450.0,
    "in_tok": 2550,
-   "out_tok": 65
+   "out_tok": 67
   },
   {
-   "observation": "Nav bar shows OPINION and FEATURES; sports not visible yet, nearby menu items unclear.",
-   "decision": "fixate",
-   "x": 450,
-   "y": 205,
-   "belief_present": 60,
-   "fx": 396.8,
-   "fy": 137.0,
-   "in_tok": 2604,
-   "out_tok": 70
-  },
-  {
-   "observation": "Nav bar shows OPINION and FEATURES; a partly hidden item 'C...' to the right, possibly sports.",
+   "observation": "Nav bar shows FEATURES and CAL items; sports not visible yet, checking nav area right.",
    "decision": "fixate",
    "x": 560,
    "y": 208,
-   "belief_present": 45,
-   "fx": 444.8,
-   "fy": 214.0,
-   "in_tok": 2650,
-   "out_tok": 79
+   "belief_present": 40,
+   "fx": 479.8,
+   "fy": 148.0,
+   "in_tok": 2606,
+   "out_tok": 67
   },
   {
-   "observation": "Current view shows CALENDAR and ENTER nav items; no sports label visible yet, nav continues right.",
+   "observation": "Nav bar shows FEATURES, CALENDAR, ENT items; no sports visible yet.",
    "decision": "fixate",
-   "x": 300,
+   "x": 760,
    "y": 210,
+   "belief_present": 50,
+   "fx": 553.9,
+   "fy": 218.4,
+   "in_tok": 2649,
+   "out_tok": 67
+  },
+  {
+   "observation": "Nav bar shows CLASSIFIEDS at gaze; no sports label visible; peripheral text unreadable.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 765.0,
+   "fy": 207.0,
+   "in_tok": 2692,
+   "out_tok": 74
+  },
+  {
+   "observation": "Nav bar item left of FINANCE, around x=905, is unread and could be sports.",
+   "decision": "fixate",
+   "x": 905,
+   "y": 208,
+   "belief_present": 55,
+   "fx": 1027.4,
+   "fy": 220.9,
+   "in_tok": 2742,
+   "out_tok": 220
+  },
+  {
+   "observation": "Gaze on BUSINESSES nav item; sports not seen in nav bar so far.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 450,
+   "belief_present": 60,
+   "fx": 895.5,
+   "fy": 215.7,
+   "in_tok": 2780,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on empty left area; nav items checked, sports not seen yet; SUBSCRIBE and ENTERTAINMENT partly read.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 420.3,
+   "fy": 407.8,
+   "in_tok": 2819,
+   "out_tok": 83
+  },
+  {
+   "observation": "Nav bar items read: FEATURES, CALENDAR, ENTERTAINMENT, CLASSIFIEDS, BUSINESSES, FINANCE, SUBSCRIBE; no sports yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 1028.3,
+   "fy": 258.4,
+   "in_tok": 2878,
+   "out_tok": 108
+  },
+  {
+   "observation": "Nav bar read fully; no sports label seen; left column and body text unread, check lower content area.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 1194.3,
+   "fy": 107.1,
+   "in_tok": 2962,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on empty left area; nav items read, no sports label; checking lower content next.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 640,
    "belief_present": 45,
-   "fx": 562.8,
-   "fy": 206.3,
-   "in_tok": 2700,
+   "fx": 417.9,
+   "fy": 510.2,
+   "in_tok": 3002,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows a Prater headline; sports not seen. Lower content and right column unread.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 581.5,
+   "fy": 643.1,
+   "in_tok": 3039,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows an Ulster training headline; sports label not seen; right column and lower content unread.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 678.8,
+   "fy": 801.8,
+   "in_tok": 3079,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on lower headline area; sports label not seen; right column and lower content still unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1149.1,
+   "fy": 796.0,
+   "in_tok": 3122,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on right column ad area; no sports label visible; upper-left and lower-left unread.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 880,
+   "belief_present": 30,
+   "fx": 1007.0,
+   "fy": 542.8,
+   "in_tok": 3161,
    "out_tok": 69
   },
   {
-   "observation": "Nav bar shows OBITS, OPINION, FEATURES, CALENDAR, ENTER; no sports label seen yet, left side cut off.",
+   "observation": "Gaze at bottom of content; lower headlines unread, lower-left and lower-right areas still unchecked.",
    "decision": "fixate",
-   "x": 240,
-   "y": 207,
-   "belief_present": 50,
-   "fx": 330.7,
-   "fy": 233.4,
-   "in_tok": 2745,
-   "out_tok": 84
+   "x": 400,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 651.8,
+   "fy": 899.0,
+   "in_tok": 3201,
+   "out_tok": 70
   },
   {
-   "observation": "Gaze on nav bar; SPORTS label appears sharp within red circle at left of nav.",
+   "observation": "Gaze on left column headline 'spread' area; no sports label readable nearby yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 407.5,
+   "fy": 805.2,
+   "in_tok": 3247,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze on left image area; sports label not visible; lower-left and bottom areas unchecked.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 315.5,
+   "fy": 615.0,
+   "in_tok": 3285,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze on left headline 'Cats to face...spread offense'; sports label not readable; lower-left area unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 870,
+   "belief_present": 45,
+   "fx": 152.8,
+   "fy": 815.1,
+   "in_tok": 3327,
+   "out_tok": 74
+  },
+  {
+   "observation": "Current gaze on Cats headline; sports label not readable; lower-left content below fold unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 96.7,
+   "fy": 857.0,
+   "in_tok": 3377,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on left headline area; sports label not readable; lower-left content and bottom still unchecked.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 214.0,
+   "fy": 680.1,
+   "in_tok": 3419,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on Cats headline; sports label not readable; lower-left content below fold unchecked.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 131.4,
+   "fy": 888.8,
+   "in_tok": 3461,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Cats headline; sports label not readable; lower-left and bottom content still unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 237.0,
+   "fy": 852.3,
+   "in_tok": 3502,
+   "out_tok": 67
+  },
+  {
+   "observation": "Sherman football headline in left column; sports label not seen; lower-left content unchecked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 317.7,
+   "fy": 710.7,
+   "in_tok": 3545,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Cats headline; sports label not readable; lower-left content unchecked, nav looked absent.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 180.3,
+   "fy": 777.3,
+   "in_tok": 3583,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Cats headline; sports label not readable; lower-left content still unchecked.",
+   "decision": "fixate",
+   "x": 261,
+   "y": 864,
+   "belief_present": 40,
+   "fx": 261.2,
+   "fy": 864.5,
+   "in_tok": 3628,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Cats headline; sports label not readable; lower-left content below fold unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 261.0,
+   "fy": 864.1,
+   "in_tok": 3667,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blue section heading at left above Sherman headline may read Sports; peripheral text unreadable.",
+   "decision": "fixate",
+   "x": 70,
+   "y": 662,
+   "belief_present": 35,
+   "fx": 218.3,
+   "fy": 732.4,
+   "in_tok": 3708,
+   "out_tok": 284
+  },
+  {
+   "observation": "Current gaze is on the red circle near the blue Sports heading; label seems to be Sports but needs sharp check.",
+   "decision": "fixate",
+   "x": 91,
+   "y": 660,
+   "belief_present": 70,
+   "fx": 92.0,
+   "fy": 643.5,
+   "in_tok": 3749,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on blue Sports heading inside red circle; label reads Sports, looks like the target.",
    "decision": "found",
-   "x": 227,
-   "y": 208,
+   "x": 69,
+   "y": 662,
    "belief_present": 92,
-   "fx": 232.7,
-   "fy": 212.9,
-   "in_tok": 2805,
+   "fx": 92.0,
+   "fy": 660.4,
+   "in_tok": 3796,
    "out_tok": 63
   }
  ]

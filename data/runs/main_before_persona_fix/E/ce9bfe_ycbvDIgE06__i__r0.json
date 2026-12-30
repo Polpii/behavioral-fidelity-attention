@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "ce9bfe_ycbvDIgE06",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "fbdb15",
+  "patience": 46,
+  "speed": 0.084,
+  "hasty": 0.135,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   700.0,
+   300.0
+  ],
+  [
+   700.0,
+   560.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:01:13+00:00",
+ "seconds": 12.9,
+ "W": 1350,
+ "H": 900,
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   704.8,
+   313.1
+  ],
+  [
+   735.5,
+   561.4
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  753,
+  530
+ ],
+ "steps": [
+  {
+   "observation": "Central text block visible; target is small blue link text, not yet seen clearly.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2552,
+   "out_tok": 58
+  },
+  {
+   "observation": "Central panel shows blue heading text 'Online Site B...' and other blocks; target 'Find a Pro' not yet seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 704.8,
+   "fy": 313.1,
+   "in_tok": 2599,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on Find a Pro panel; blue heading 'Find a Pro' visible at center, matching target.",
+   "decision": "found",
+   "x": 753,
+   "y": 530,
+   "belief_present": 90,
+   "fx": 735.5,
+   "fy": 561.4,
+   "in_tok": 2651,
+   "out_tok": 73
+  }
+ ]
+}

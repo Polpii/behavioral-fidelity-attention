@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "b07d73",
-  "patience": 18,
-  "speed": 0.113,
-  "hasty": 0.216,
+  "patience": 20,
+  "speed": 0.11,
+  "hasty": 0.219,
   "hasty_above_median": true
  },
  "intended": [
@@ -24,136 +24,40 @@
    300.0
   ],
   [
-   1110.0,
-   322.0
-  ],
-  [
-   1200.0,
-   120.0
-  ],
-  [
-   700.0,
-   800.0
-  ],
-  [
-   400.0,
-   700.0
-  ],
-  [
-   200.0,
-   560.0
-  ],
-  [
-   300.0,
-   780.0
-  ],
-  [
-   640.0,
-   790.0
-  ],
-  [
-   300.0,
-   860.0
-  ],
-  [
-   1100.0,
-   830.0
-  ],
-  [
-   1250.0,
-   860.0
-  ],
-  [
-   1180.0,
-   700.0
-  ],
-  [
-   1000.0,
-   780.0
-  ],
-  [
-   760.0,
-   860.0
-  ],
-  [
-   900.0,
-   880.0
-  ],
-  [
-   700.0,
-   880.0
-  ],
-  [
-   470.0,
-   880.0
-  ],
-  [
-   300.0,
-   880.0
-  ],
-  [
-   200.0,
-   880.0
-  ],
-  [
-   470.0,
-   780.0
-  ],
-  [
    1170.0,
-   700.0
-  ],
-  [
-   1150.0,
-   870.0
-  ],
-  [
-   1290.0,
-   860.0
-  ],
-  [
-   1100.0,
-   880.0
-  ],
-  [
-   1040.0,
-   780.0
+   325.0
   ],
   [
    1000.0,
-   560.0
-  ],
-  [
-   600.0,
-   560.0
-  ],
-  [
-   300.0,
    620.0
   ],
   [
-   160.0,
-   650.0
-  ],
-  [
-   200.0,
-   700.0
+   1060.0,
+   598.0
   ],
   [
    1100.0,
-   450.0
+   300.0
   ],
   [
-   1170.0,
-   440.0
+   400.0,
+   300.0
   ],
   [
-   1168.0,
-   466.0
+   300.0,
+   700.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1160.0,
+   470.0
   ]
  ],
- "recorded_at": "2026-12-10T16:19:28+00:00",
- "seconds": 107.8,
+ "recorded_at": "2026-12-30T15:51:49+00:00",
+ "seconds": 27.9,
  "W": 1440,
  "H": 900,
  "fixations": [
@@ -166,513 +70,153 @@
    240.0
   ],
   [
-   1101.8,
-   330.5
+   1159.5,
+   335.9
   ],
   [
-   1192.9,
-   119.7
+   990.1,
+   619.6
   ],
   [
-   633.2,
-   898.9
+   1054.2,
+   606.6
   ],
   [
-   396.0,
-   677.4
+   1095.9,
+   277.1
   ],
   [
-   218.3,
-   535.1
+   455.7,
+   224.2
   ],
   [
-   313.5,
-   752.9
+   326.2,
+   647.4
   ],
   [
-   623.9,
-   837.0
+   962.9,
+   408.5
   ],
   [
-   311.0,
-   883.4
-  ],
-  [
-   1164.8,
-   899.0
-  ],
-  [
-   1250.4,
-   852.6
-  ],
-  [
-   1202.9,
-   688.0
-  ],
-  [
-   990.5,
-   804.3
-  ],
-  [
-   741.4,
-   850.3
-  ],
-  [
-   900.6,
-   872.9
-  ],
-  [
-   683.6,
-   864.2
-  ],
-  [
-   466.4,
-   882.4
-  ],
-  [
-   337.8,
-   869.5
-  ],
-  [
-   201.7,
-   887.3
-  ],
-  [
-   484.3,
-   798.4
-  ],
-  [
-   1106.4,
-   638.1
-  ],
-  [
-   1172.8,
-   874.3
-  ],
-  [
-   1282.2,
-   866.6
-  ],
-  [
-   1094.1,
-   899.0
-  ],
-  [
-   1067.5,
-   788.5
-  ],
-  [
-   991.2,
-   596.6
-  ],
-  [
-   568.9,
-   531.4
-  ],
-  [
-   229.5,
-   565.4
-  ],
-  [
-   166.0,
-   617.3
-  ],
-  [
-   202.7,
-   708.8
-  ],
-  [
-   1108.8,
-   338.6
-  ],
-  [
-   1164.3,
-   426.9
-  ],
-  [
-   1165.2,
-   465.1
+   1167.0,
+   484.9
   ]
  ],
  "decision": "found",
  "answer": [
-  1165,
-  465
+  1168,
+  466
  ],
  "steps": [
   {
-   "observation": "Center shows blurred text lines in a circle; no button visible yet, periphery shows blue blobs",
+   "observation": "Central text block visible but unreadable; no button-like Search element seen yet in periphery.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2675,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Research & Innovation button; a 'Search Courses' button sits just below right.",
+   "decision": "fixate",
+   "x": 1170,
+   "y": 325,
+   "belief_present": 35,
+   "fx": 1109.3,
+   "fy": 240.0,
+   "in_tok": 2727,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on Search Courses button; text reads Search Courses, not plain Search target.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 620,
+   "belief_present": 30,
+   "fx": 1159.5,
+   "fy": 335.9,
+   "in_tok": 2768,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on empty white area; peripheral blue buttons at right, unclear labels.",
+   "decision": "fixate",
+   "x": 1060,
+   "y": 598,
+   "belief_present": 40,
+   "fx": 990.1,
+   "fy": 619.6,
+   "in_tok": 2806,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Upcoming button; labels Admissions, Quick Links visible; no plain Search button seen yet.",
    "decision": "fixate",
    "x": 1100,
    "y": 300,
    "belief_present": 40,
-   "fx": 720.0,
-   "fy": 450.0,
-   "in_tok": 2675,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze on Research & Innovation button; a Search-like button sits just below right, at lower right of gaze",
-   "decision": "fixate",
-   "x": 1110,
-   "y": 322,
-   "belief_present": 35,
-   "fx": 1109.3,
-   "fy": 240.0,
-   "in_tok": 2731,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze on Search Courses dark button; target is a light grey Search button, not seen yet.",
-   "decision": "fixate",
-   "x": 1200,
-   "y": 120,
-   "belief_present": 40,
-   "fx": 1101.8,
-   "fy": 330.5,
-   "in_tok": 2776,
-   "out_tok": 65
-  },
-  {
-   "observation": "Top-right dark Portal bar and red Apply button; no light grey Search button seen here yet.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 800,
-   "belief_present": 50,
-   "fx": 1192.9,
-   "fy": 119.7,
-   "in_tok": 2817,
-   "out_tok": 65
-  },
-  {
-   "observation": "Gaze at bottom; Management button sharp-ish, no Search button seen yet; check lower left and bottom area.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 700,
-   "belief_present": 40,
-   "fx": 633.2,
-   "fy": 898.9,
-   "in_tok": 2858,
-   "out_tok": 72
-  },
-  {
-   "observation": "Current gaze on dark blue bar at left; no light grey Search button visible here yet.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 560,
-   "belief_present": 40,
-   "fx": 396.0,
-   "fy": 677.4,
-   "in_tok": 2906,
-   "out_tok": 62
-  },
-  {
-   "observation": "Current gaze shows bulleted text list; no light grey Search button here, check lower left area.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 780,
-   "belief_present": 40,
-   "fx": 218.3,
-   "fy": 535.1,
-   "in_tok": 2944,
-   "out_tok": 63
-  },
-  {
-   "observation": "Current gaze on dark bar left; light grey buttons seen in periphery, none clearly Search yet.",
-   "decision": "fixate",
-   "x": 640,
-   "y": 790,
-   "belief_present": 45,
-   "fx": 313.5,
-   "fy": 752.9,
-   "in_tok": 2983,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze on Applied Science area; light grey buttons in periphery, none readable as Search yet.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 860,
-   "belief_present": 45,
-   "fx": 623.9,
-   "fy": 837.0,
-   "in_tok": 3027,
-   "out_tok": 66
-  },
-  {
-   "observation": "Gaze at Engineering card bottom-left; no readable Search button yet; check lower right area.",
-   "decision": "fixate",
-   "x": 1100,
-   "y": 830,
-   "belief_present": 40,
-   "fx": 311.0,
-   "fy": 883.4,
-   "in_tok": 3069,
-   "out_tok": 66
-  },
-  {
-   "observation": "Gaze at bottom edge near Coverage button; no Search button readable yet, lower right unexplored.",
-   "decision": "fixate",
-   "x": 1250,
-   "y": 860,
-   "belief_present": 40,
-   "fx": 1164.8,
-   "fy": 899.0,
-   "in_tok": 3111,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze at lower right; Video Gallery and Coverage visible but no readable Search button yet.",
-   "decision": "fixate",
-   "x": 1180,
-   "y": 700,
-   "belief_present": 45,
-   "fx": 1250.4,
-   "fy": 852.6,
-   "in_tok": 3156,
-   "out_tok": 67
-  },
-  {
-   "observation": "Gaze at Links bar; lower right and bottom center still unchecked for light grey Search button.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 780,
-   "belief_present": 45,
-   "fx": 1202.9,
-   "fy": 688.0,
-   "in_tok": 3199,
-   "out_tok": 66
-  },
-  {
-   "observation": "Gaze at Management card area; no readable Search button yet; bottom center unchecked",
-   "decision": "fixate",
-   "x": 760,
-   "y": 860,
-   "belief_present": 45,
-   "fx": 990.5,
-   "fy": 804.3,
-   "in_tok": 3240,
-   "out_tok": 61
-  },
-  {
-   "observation": "Gaze at Management card; bottom center and lower area still unchecked for grey Search button.",
-   "decision": "fixate",
-   "x": 900,
-   "y": 880,
-   "belief_present": 40,
-   "fx": 741.4,
-   "fy": 850.3,
-   "in_tok": 3277,
-   "out_tok": 63
-  },
-  {
-   "observation": "Gaze at bottom center; lower area below Management card still unchecked, nothing Search-like readable yet.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 880,
-   "belief_present": 40,
-   "fx": 900.6,
-   "fy": 872.9,
-   "in_tok": 3316,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze at bottom center; lower-left and bottom edge still unchecked, no Search button readable yet.",
-   "decision": "fixate",
-   "x": 470,
-   "y": 880,
-   "belief_present": 35,
-   "fx": 683.6,
-   "fy": 864.2,
-   "in_tok": 3361,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze at bottom-center card; lower-left and bottom edge still unchecked, no Search button readable.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 880,
-   "belief_present": 40,
-   "fx": 466.4,
-   "fy": 882.4,
-   "in_tok": 3406,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze at bottom-left card; many areas checked, no readable Search button yet; lower area unexplored",
-   "decision": "fixate",
-   "x": 200,
-   "y": 880,
-   "belief_present": 40,
-   "fx": 337.8,
-   "fy": 869.5,
-   "in_tok": 3451,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze at Law card bottom-left; lower area of page still unchecked, no Search button readable yet.",
-   "decision": "fixate",
-   "x": 470,
-   "y": 780,
-   "belief_present": 40,
-   "fx": 201.7,
-   "fy": 887.3,
-   "in_tok": 3495,
-   "out_tok": 68
-  },
-  {
-   "observation": "Gaze at Engineering card; periphery shows light grey buttons but none readable as Search yet.",
-   "decision": "fixate",
-   "x": 1170,
-   "y": 700,
-   "belief_present": 40,
-   "fx": 484.3,
-   "fy": 798.4,
-   "in_tok": 3539,
-   "out_tok": 67
-  },
-  {
-   "observation": "Many areas checked; lower right region near Quick Links and bottom edge still unverified.",
-   "decision": "fixate",
-   "x": 1150,
-   "y": 870,
-   "belief_present": 35,
-   "fx": 1106.4,
-   "fy": 638.1,
-   "in_tok": 3582,
-   "out_tok": 63
-  },
-  {
-   "observation": "Gaze at Coverage area; lower right bottom edge still unchecked, no readable Search button yet.",
-   "decision": "fixate",
-   "x": 1290,
-   "y": 860,
-   "belief_present": 60,
-   "fx": 1172.8,
-   "fy": 874.3,
-   "in_tok": 3621,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze at Print Coverage area; bottom edge and lower right still unverified, no readable Search button.",
-   "decision": "fixate",
-   "x": 1100,
-   "y": 880,
-   "belief_present": 35,
-   "fx": 1282.2,
-   "fy": 866.6,
-   "in_tok": 3666,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze at bottom edge; lower area near Print Coverage checked, bottom edge still unverified, no Search button readable.",
-   "decision": "fixate",
-   "x": 1040,
-   "y": 780,
-   "belief_present": 35,
-   "fx": 1094.1,
-   "fy": 899.0,
-   "in_tok": 3711,
-   "out_tok": 76
-  },
-  {
-   "observation": "Gaze on Quick Links area; many regions checked, no readable Search button; left column middle unchecked.",
-   "decision": "fixate",
-   "x": 1000,
-   "y": 560,
-   "belief_present": 30,
-   "fx": 1067.5,
-   "fy": 788.5,
-   "in_tok": 3763,
-   "out_tok": 69
-  },
-  {
-   "observation": "Center region blurred; left column middle and mid-page areas remain unchecked for grey Search button.",
-   "decision": "fixate",
-   "x": 600,
-   "y": 560,
-   "belief_present": 35,
-   "fx": 991.2,
-   "fy": 596.6,
-   "in_tok": 3807,
-   "out_tok": 65
-  },
-  {
-   "observation": "Center shows blurred paragraph text; no Search button readable; left middle area unchecked.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 620,
-   "belief_present": 35,
-   "fx": 568.9,
-   "fy": 531.4,
-   "in_tok": 3848,
-   "out_tok": 63
-  },
-  {
-   "observation": "Current gaze on bulleted text; no readable Search button here; left middle unchecked",
-   "decision": "fixate",
-   "x": 160,
-   "y": 650,
-   "belief_present": 35,
-   "fx": 229.5,
-   "fy": 565.4,
-   "in_tok": 3887,
-   "out_tok": 61
-  },
-  {
-   "observation": "Gaze at bullet text left; left middle and lower-left regions still unchecked for Search button.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 700,
-   "belief_present": 40,
-   "fx": 166.0,
-   "fy": 617.3,
-   "in_tok": 3924,
-   "out_tok": 65
-  },
-  {
-   "observation": "Gaze on Programs bar; Search-like grey button not readable yet; lower-left Engineering area and bottom unchecked",
-   "decision": "fixate",
-   "x": 1100,
-   "y": 450,
-   "belief_present": 35,
-   "fx": 202.7,
-   "fy": 708.8,
-   "in_tok": 3965,
-   "out_tok": 81
-  },
-  {
-   "observation": "Gaze on Search Courses bar; light grey Search-like buttons remain unreadable in periphery, mid-right area unchecked.",
-   "decision": "fixate",
-   "x": 1170,
-   "y": 440,
-   "belief_present": 40,
-   "fx": 1108.8,
-   "fy": 338.6,
-   "in_tok": 4017,
-   "out_tok": 79
-  },
-  {
-   "observation": "Gaze is on the Search Courses area; a light grey Search button sits just below current gaze at lower right of the red circle",
-   "decision": "fixate",
-   "x": 1168,
-   "y": 466,
-   "belief_present": 70,
-   "fx": 1164.3,
-   "fy": 426.9,
-   "in_tok": 4072,
+   "fx": 1054.2,
+   "fy": 606.6,
+   "in_tok": 2845,
    "out_tok": 73
   },
   {
-   "observation": "Current gaze sits on All Degrees area; a grey Search button appears right at gaze, sharp now.",
+   "observation": "Gaze on empty area; no plain Search button seen yet, still checking left side.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1095.9,
+   "fy": 277.1,
+   "in_tok": 2894,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on Academics nav; target plain Search button not seen yet, check lower-left area.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 455.7,
+   "fy": 224.2,
+   "in_tok": 2930,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower-left area shows blurred text; no plain Search button visible yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 326.2,
+   "fy": 647.4,
+   "in_tok": 2970,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze centre shows blurred text block; no plain Search button seen yet in this region.",
+   "decision": "fixate",
+   "x": 1160,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 962.9,
+   "fy": 408.5,
+   "in_tok": 3004,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gray Search button sits just below gaze, in the sharp circle now.",
    "decision": "found",
-   "x": 1165,
-   "y": 465,
-   "belief_present": 90,
-   "fx": 1165.2,
-   "fy": 465.1,
-   "in_tok": 4121,
-   "out_tok": 67
+   "x": 1168,
+   "y": 466,
+   "belief_present": 92,
+   "fx": 1167.0,
+   "fy": 484.9,
+   "in_tok": 3043,
+   "out_tok": 56
   }
  ]
 }

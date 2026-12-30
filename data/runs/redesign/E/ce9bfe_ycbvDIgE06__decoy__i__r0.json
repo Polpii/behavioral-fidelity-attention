@@ -14,26 +14,22 @@
  "persona": {
   "pid": "fbdb15",
   "patience": 46,
-  "speed": 0.084,
-  "hasty": 0.135,
-  "hasty_above_median": true
+  "speed": 0.102,
+  "hasty": 0.12,
+  "hasty_above_median": false
  },
  "intended": [
   [
    700.0,
-   300.0
+   495.0
   ],
   [
-   760.0,
-   600.0
-  ],
-  [
-   780.0,
+   745.0,
    530.0
   ]
  ],
- "recorded_at": "2026-12-10T16:17:12+00:00",
- "seconds": 11.4,
+ "recorded_at": "2026-12-30T15:50:47+00:00",
+ "seconds": 7.5,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -42,16 +38,12 @@
    450.0
   ],
   [
-   704.8,
-   313.1
+   701.6,
+   499.4
   ],
   [
-   802.0,
-   601.7
-  ],
-  [
-   784.2,
-   537.9
+   752.6,
+   530.3
   ]
  ],
  "decision": "found",
@@ -61,48 +53,37 @@
  ],
  "steps": [
   {
-   "observation": "Central text block visible, blurred periphery; target is small 'Find a Pro' link, not yet seen.",
+   "observation": "Central card with text; blurred periphery; target 'Find a Pro' link not yet seen clearly.",
    "decision": "fixate",
    "x": 700,
-   "y": 300,
+   "y": 495,
    "belief_present": 40,
    "fx": 675.0,
    "fy": 450.0,
-   "in_tok": 2552,
-   "out_tok": 68
+   "in_tok": 2547,
+   "out_tok": 72
   },
   {
-   "observation": "Current view shows ad-like blocks and text; no Find a Pro link readable yet.",
+   "observation": "Blue 'Find a Pro' link visible in periphery below text; need closer look.",
    "decision": "fixate",
-   "x": 760,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 704.8,
-   "fy": 313.1,
-   "in_tok": 2609,
-   "out_tok": 62
-  },
-  {
-   "observation": "Third block shows 'Find & Pro' heading partially visible, likely the target link.",
-   "decision": "fixate",
-   "x": 780,
+   "x": 745,
    "y": 530,
-   "belief_present": 60,
-   "fx": 802.0,
-   "fy": 601.7,
-   "in_tok": 2647,
-   "out_tok": 61
+   "belief_present": 55,
+   "fx": 701.6,
+   "fy": 499.4,
+   "in_tok": 2603,
+   "out_tok": 66
   },
   {
-   "observation": "Heading 'Find a Pro' appears sharp in gaze circle at third block, matching target.",
+   "observation": "Current gaze shows 'Find a Pro' blue link with time/money graphic in red circle.",
    "decision": "found",
    "x": 752,
    "y": 530,
-   "belief_present": 90,
-   "fx": 784.2,
-   "fy": 537.9,
-   "in_tok": 2684,
-   "out_tok": 63
+   "belief_present": 92,
+   "fx": 752.6,
+   "fy": 530.3,
+   "in_tok": 2640,
+   "out_tok": 68
   }
  ]
 }

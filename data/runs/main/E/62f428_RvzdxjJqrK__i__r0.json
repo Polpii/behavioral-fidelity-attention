@@ -13,9 +13,9 @@
  "max_steps": 70,
  "persona": {
   "pid": "a192ba",
-  "patience": 48,
-  "speed": 0.383,
-  "hasty": 0.107,
+  "patience": 49,
+  "speed": 0.386,
+  "hasty": 0.096,
   "hasty_above_median": false
  },
  "intended": [
@@ -24,12 +24,16 @@
    40.0
   ],
   [
-   150.0,
-   50.0
+   200.0,
+   55.0
+  ],
+  [
+   110.0,
+   52.0
   ]
  ],
- "recorded_at": "2026-12-10T15:13:20+00:00",
- "seconds": 3.8,
+ "recorded_at": "2026-12-30T15:56:49+00:00",
+ "seconds": 5.3,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -42,18 +46,22 @@
    83.9
   ],
   [
-   133.8,
-   58.0
+   190.0,
+   59.9
+  ],
+  [
+   107.4,
+   47.2
   ]
  ],
  "decision": "found",
  "answer": [
-  133,
-  52
+  107,
+  47
  ],
  "steps": [
   {
-   "observation": "Center is blank white; yellow header band visible at top, dark noise at bottom.",
+   "observation": "Blurred white center; yellow band at top may contain target bar.",
    "decision": "fixate",
    "x": 206,
    "y": 40,
@@ -61,29 +69,40 @@
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1360,
-   "out_tok": 60
+   "out_tok": 54
   },
   {
-   "observation": "Yellow header band with partially visible title text near top; target-like header area under gaze, text unclear.",
+   "observation": "Yellow top bar with faded title text; current gaze near a date label, title is blurred.",
    "decision": "fixate",
-   "x": 150,
-   "y": 50,
+   "x": 200,
+   "y": 55,
    "belief_present": 60,
    "fx": 273.9,
    "fy": 83.9,
-   "in_tok": 1409,
-   "out_tok": 65
+   "in_tok": 1403,
+   "out_tok": 62
   },
   {
-   "observation": "Gaze on yellow header; title 'Recent flight searches' appears at top, matches target; checking closely.",
-   "decision": "found",
-   "x": 133,
+   "observation": "Yellow top bar with title text 'flight searches' visible near gaze; need to confirm 'Recent' left part.",
+   "decision": "fixate",
+   "x": 110,
    "y": 52,
-   "belief_present": 90,
-   "fx": 133.8,
-   "fy": 58.0,
-   "in_tok": 1450,
-   "out_tok": 67
+   "belief_present": 75,
+   "fx": 190.0,
+   "fy": 59.9,
+   "in_tok": 1441,
+   "out_tok": 77
+  },
+  {
+   "observation": "Yellow top bar with hamburger icon and title 'Recent flight searches' now sharp near gaze; matches target.",
+   "decision": "found",
+   "x": 107,
+   "y": 47,
+   "belief_present": 95,
+   "fx": 107.4,
+   "fy": 47.2,
+   "in_tok": 1489,
+   "out_tok": 71
   }
  ]
 }

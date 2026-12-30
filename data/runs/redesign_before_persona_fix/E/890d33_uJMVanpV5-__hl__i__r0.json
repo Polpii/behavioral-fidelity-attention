@@ -1,0 +1,146 @@
+{
+ "agent": "E",
+ "task_id": "890d33_uJMVanpV5-__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c82cbb",
+  "patience": 17,
+  "speed": 0.413,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   200.0,
+   120.0
+  ],
+  [
+   600.0,
+   330.0
+  ],
+  [
+   700.0,
+   120.0
+  ],
+  [
+   400.0,
+   90.0
+  ],
+  [
+   292.0,
+   87.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:21:33+00:00",
+ "seconds": 10.4,
+ "W": 772,
+ "H": 540,
+ "fixations": [
+  [
+   386.0,
+   270.0
+  ],
+  [
+   186.6,
+   138.5
+  ],
+  [
+   615.2,
+   294.8
+  ],
+  [
+   691.6,
+   151.1
+  ],
+  [
+   360.8,
+   105.7
+  ],
+  [
+   288.3,
+   78.7
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  285,
+  87
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows file list with blurred text; no clear Remove button visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 386.0,
+   "fy": 270.0,
+   "in_tok": 1501,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at top-left file area; Add Folder button visible, no Remove button seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 330,
+   "belief_present": 40,
+   "fx": 186.6,
+   "fy": 138.5,
+   "in_tok": 1549,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right side shows file entries with paths; no Remove button seen yet clearly.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 615.2,
+   "fy": 294.8,
+   "in_tok": 1589,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze near Total Files area; the red-circled region shows no Remove button yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 691.6,
+   "fy": 151.1,
+   "in_tok": 1624,
+   "out_tok": 61
+  },
+  {
+   "observation": "Orange-highlighted Remove button sits at upper-left of the gaze circle; confirming it up close.",
+   "decision": "fixate",
+   "x": 292,
+   "y": 87,
+   "belief_present": 90,
+   "fx": 360.8,
+   "fy": 105.7,
+   "in_tok": 1661,
+   "out_tok": 322
+  },
+  {
+   "observation": "Remove button with orange highlight is under current gaze, matches target text.",
+   "decision": "found",
+   "x": 285,
+   "y": 87,
+   "belief_present": 92,
+   "fx": 288.3,
+   "fy": 78.7,
+   "in_tok": 1705,
+   "out_tok": 54
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "agent": "E",
+ "task_id": "da1d78_Cv6B91YBni",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "b07d73",
+  "patience": 18,
+  "speed": 0.113,
+  "hasty": 0.216,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   150.0,
+   120.0
+  ],
+  [
+   560.0,
+   600.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   430.0,
+   500.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   352.0,
+   490.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:25:03+00:00",
+ "seconds": 10.7,
+ "W": 660,
+ "H": 670,
+ "fixations": [
+  [
+   330.0,
+   335.0
+  ],
+  [
+   169.5,
+   155.3
+  ],
+  [
+   599.6,
+   627.4
+  ],
+  [
+   430.5,
+   633.0
+  ],
+  [
+   421.4,
+   491.8
+  ],
+  [
+   345.3,
+   297.2
+  ],
+  [
+   373.5,
+   477.0
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  330,
+  491
+ ],
+ "steps": [
+  {
+   "observation": "Central figure with green cape, blurred shapes elsewhere; no readable text yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 330.0,
+   "fy": 335.0,
+   "in_tok": 1509,
+   "out_tok": 62
+  },
+  {
+   "observation": "Peripheral view shows a left panel and blurred shapes; no readable Continue button yet",
+   "decision": "fixate",
+   "x": 560,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 169.5,
+   "fy": 155.3,
+   "in_tok": 1560,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at bottom-right corner; only blurred shapes visible, no readable Continue button yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 599.6,
+   "fy": 627.4,
+   "in_tok": 1599,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows a faint button near bottom center reading START and CONNECTED; no Continue yet.",
+   "decision": "fixate",
+   "x": 430,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 430.5,
+   "fy": 633.0,
+   "in_tok": 1642,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows a dropdown-like field with a plus button; no readable Continue yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 421.4,
+   "fy": 491.8,
+   "in_tok": 1686,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gray button near middle-bottom of panel looks like it may read Continue; needs closer look.",
+   "decision": "fixate",
+   "x": 352,
+   "y": 490,
+   "belief_present": 55,
+   "fx": 345.3,
+   "fy": 297.2,
+   "in_tok": 1726,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gray bar under email field at current gaze reads faintly like Continue; needs confirmation",
+   "decision": "found",
+   "x": 330,
+   "y": 491,
+   "belief_present": 85,
+   "fx": 373.5,
+   "fy": 477.0,
+   "in_tok": 1766,
+   "out_tok": 61
+  }
+ ]
+}

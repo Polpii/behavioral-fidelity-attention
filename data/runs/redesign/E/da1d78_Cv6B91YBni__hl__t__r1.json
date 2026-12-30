@@ -13,23 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "b07d73",
-  "patience": 18,
-  "speed": 0.113,
-  "hasty": 0.216,
+  "patience": 20,
+  "speed": 0.11,
+  "hasty": 0.219,
   "hasty_above_median": true
  },
  "intended": [
   [
    330.0,
-   470.0
-  ],
-  [
-   339.0,
-   487.0
+   480.0
   ]
  ],
- "recorded_at": "2026-12-10T16:29:37+00:00",
- "seconds": 4.6,
+ "recorded_at": "2026-12-30T16:07:36+00:00",
+ "seconds": 3.0,
  "W": 660,
  "H": 670,
  "fixations": [
@@ -38,52 +34,37 @@
    335.0
   ],
   [
-   339.4,
-   487.0
-  ],
-  [
-   339.0,
-   487.0
+   340.1,
+   498.3
   ]
  ],
  "decision": "found",
  "answer": [
-  339,
-  487
+  340,
+  492
  ],
  "steps": [
   {
-   "observation": "Central figure in red circle is a cartoon character, not a Continue button; blurred periphery shows no clear button.",
+   "observation": "Central cartoon figure with green globe above; no readable Continue button in periphery yet.",
    "decision": "fixate",
    "x": 330,
-   "y": 470,
+   "y": 480,
    "belief_present": 40,
    "fx": 330.0,
    "fy": 335.0,
    "in_tok": 1509,
-   "out_tok": 70
+   "out_tok": 62
   },
   {
-   "observation": "Gaze on button area shows a tan Continue button with faint text below email field.",
-   "decision": "fixate",
-   "x": 339,
-   "y": 487,
-   "belief_present": 60,
-   "fx": 339.4,
-   "fy": 487.0,
-   "in_tok": 1568,
-   "out_tok": 58
-  },
-  {
-   "observation": "Tan button at gaze reads Continue faintly; seems to be the target, confirming it.",
+   "observation": "Gaze near a button reading Continue, appears to be the target label beneath email field.",
    "decision": "found",
-   "x": 339,
-   "y": 487,
-   "belief_present": 90,
-   "fx": 339.0,
-   "fy": 487.0,
-   "in_tok": 1602,
-   "out_tok": 61
+   "x": 340,
+   "y": 492,
+   "belief_present": 85,
+   "fx": 340.1,
+   "fy": 498.3,
+   "in_tok": 1560,
+   "out_tok": 58
   }
  ]
 }

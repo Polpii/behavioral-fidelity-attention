@@ -14,22 +14,22 @@
  "persona": {
   "pid": "fbdb15",
   "patience": 46,
-  "speed": 0.084,
-  "hasty": 0.135,
-  "hasty_above_median": true
+  "speed": 0.102,
+  "hasty": 0.12,
+  "hasty_above_median": false
  },
  "intended": [
   [
    206.0,
-   620.0
+   600.0
   ],
   [
-   240.0,
-   560.0
+   210.0,
+   575.0
   ]
  ],
- "recorded_at": "2026-12-10T16:22:14+00:00",
- "seconds": 5.4,
+ "recorded_at": "2026-12-30T15:56:49+00:00",
+ "seconds": 4.4,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +38,52 @@
    366.0
   ],
   [
-   160.0,
-   679.9
+   163.6,
+   655.2
   ],
   [
-   243.2,
-   541.8
+   212.0,
+   563.3
   ]
  ],
  "decision": "found",
  "answer": [
-  243,
-  576
+  212,
+  570
  ],
  "steps": [
   {
-   "observation": "Blurred poster with central title text; no button visible yet in periphery.",
+   "observation": "Blurred poster with central figure and title; no button visible in periphery yet",
    "decision": "fixate",
    "x": 206,
-   "y": 620,
-   "belief_present": 45,
+   "y": 600,
+   "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
-   "in_tok": 1351,
-   "out_tok": 61
+   "in_tok": 1346,
+   "out_tok": 57
   },
   {
-   "observation": "Bottom area shows navigation icons; no ticket button visible; poster spans screen.",
+   "observation": "Orange-bordered GET TICKETS button visible in periphery near lower center, needs checking",
    "decision": "fixate",
-   "x": 240,
-   "y": 560,
-   "belief_present": 35,
-   "fx": 160.0,
-   "fy": 679.9,
-   "in_tok": 1396,
-   "out_tok": 62
+   "x": 210,
+   "y": 575,
+   "belief_present": 70,
+   "fx": 163.6,
+   "fy": 655.2,
+   "in_tok": 1392,
+   "out_tok": 69
   },
   {
-   "observation": "Current fixation shows TICKETS button in the red circle, matching target text",
+   "observation": "Gaze on GET TICKETS button region; text readable within circle, matches target wording",
    "decision": "found",
-   "x": 243,
-   "y": 576,
+   "x": 212,
+   "y": 570,
    "belief_present": 92,
-   "fx": 243.2,
-   "fy": 541.8,
-   "in_tok": 1434,
-   "out_tok": 60
+   "fx": 212.0,
+   "fy": 563.3,
+   "in_tok": 1432,
+   "out_tok": 59
   }
  ]
 }

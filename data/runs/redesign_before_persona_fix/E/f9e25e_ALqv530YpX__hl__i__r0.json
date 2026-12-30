@@ -1,0 +1,89 @@
+{
+ "agent": "E",
+ "task_id": "f9e25e_ALqv530YpX__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "4a02b6",
+  "patience": 21,
+  "speed": -0.197,
+  "hasty": 0.07,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   265.0,
+   380.0
+  ],
+  [
+   400.0,
+   200.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:19:57+00:00",
+ "seconds": 6.4,
+ "W": 530,
+ "H": 667,
+ "fixations": [
+  [
+   265.0,
+   333.5
+  ],
+  [
+   269.7,
+   375.0
+  ],
+  [
+   416.8,
+   208.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  455,
+  225
+ ],
+ "steps": [
+  {
+   "observation": "Central dropdown labeled Microsoft Sans Serif visible; a checkbox nearby; target 80% dropdown not seen yet",
+   "decision": "fixate",
+   "x": 265,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 265.0,
+   "fy": 333.5,
+   "in_tok": 1386,
+   "out_tok": 84
+  },
+  {
+   "observation": "Current view shows Microsoft Sans Serif and seconds dropdowns; no 80% dropdown seen yet",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 269.7,
+   "fy": 375.0,
+   "in_tok": 1454,
+   "out_tok": 72
+  },
+  {
+   "observation": "80% dropdown with chevron sits near gaze, inside the sharp region, highlighted orange",
+   "decision": "found",
+   "x": 455,
+   "y": 225,
+   "belief_present": 90,
+   "fx": 416.8,
+   "fy": 208.1,
+   "in_tok": 1502,
+   "out_tok": 282
+  }
+ ]
+}

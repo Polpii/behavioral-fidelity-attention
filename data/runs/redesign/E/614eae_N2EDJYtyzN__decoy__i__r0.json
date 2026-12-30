@@ -13,43 +13,35 @@
  "max_steps": 70,
  "persona": {
   "pid": "fdbc2d",
-  "patience": 26,
+  "patience": 34,
   "speed": 0.389,
-  "hasty": 0.103,
+  "hasty": 0.088,
   "hasty_above_median": false
  },
  "intended": [
   [
    206.0,
-   560.0
+   120.0
   ],
   [
-   300.0,
-   200.0
+   200.0,
+   600.0
   ],
   [
    330.0,
-   80.0
+   470.0
   ],
   [
-   300.0,
-   660.0
-  ],
-  [
-   340.0,
-   60.0
-  ],
-  [
-   300.0,
-   400.0
+   311.0,
+   300.0
   ],
   [
    205.0,
-   477.0
+   475.0
   ]
  ],
- "recorded_at": "2026-12-10T16:21:56+00:00",
- "seconds": 12.8,
+ "recorded_at": "2026-12-30T15:55:57+00:00",
+ "seconds": 8.3,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -58,127 +50,97 @@
    366.0
   ],
   [
-   195.0,
-   579.1
+   192.0,
+   144.3
   ],
   [
-   322.5,
-   223.7
+   226.1,
+   627.4
   ],
   [
-   315.7,
-   110.1
+   311.3,
+   509.5
   ],
   [
-   243.1,
-   692.3
+   289.3,
+   312.3
   ],
   [
-   411.0,
-   115.9
-  ],
-  [
-   269.8,
-   438.3
-  ],
-  [
-   196.4,
-   487.4
+   242.8,
+   491.0
   ]
  ],
  "decision": "found",
  "answer": [
-  196,
+  183,
   477
  ],
  "steps": [
   {
-   "observation": "Central title text and date line visible; no Share button seen yet in periphery.",
+   "observation": "Blurred article screen; title text and date visible near center, no Share button seen yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 560,
+   "y": 120,
    "belief_present": 40,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1338,
-   "out_tok": 57
+   "out_tok": 60
   },
   {
-   "observation": "Article body text under gaze; no Share button visible in periphery yet.",
+   "observation": "Logo at top center; no Share button visible yet in periphery; checking lower area.",
    "decision": "fixate",
-   "x": 300,
-   "y": 200,
+   "x": 200,
+   "y": 600,
    "belief_present": 40,
-   "fx": 195.0,
-   "fy": 579.1,
-   "in_tok": 1384,
-   "out_tok": 56
+   "fx": 192.0,
+   "fy": 144.3,
+   "in_tok": 1387,
+   "out_tok": 60
   },
   {
-   "observation": "Current view shows dark blue graphic at top; no Share button visible in periphery yet.",
+   "observation": "Ad banner at bottom and article text; no Share button seen in periphery yet",
    "decision": "fixate",
    "x": 330,
-   "y": 80,
+   "y": 470,
    "belief_present": 40,
-   "fx": 322.5,
-   "fy": 223.7,
-   "in_tok": 1416,
-   "out_tok": 67
+   "fx": 226.1,
+   "fy": 627.4,
+   "in_tok": 1423,
+   "out_tok": 59
   },
   {
-   "observation": "Blue graphic at top; no Share button visible in periphery; text regions unexamined near bottom.",
+   "observation": "Current gaze shows article body text and a blank button-like area; no Share label visible yet.",
    "decision": "fixate",
-   "x": 300,
-   "y": 660,
-   "belief_present": 45,
-   "fx": 315.7,
-   "fy": 110.1,
-   "in_tok": 1454,
-   "out_tok": 66
-  },
-  {
-   "observation": "Gaze on bottom ad bar and nav buttons; no Share button seen yet.",
-   "decision": "fixate",
-   "x": 340,
-   "y": 60,
-   "belief_present": 45,
-   "fx": 243.1,
-   "fy": 692.3,
-   "in_tok": 1496,
+   "x": 311,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 311.3,
+   "fy": 509.5,
+   "in_tok": 1458,
    "out_tok": 62
   },
   {
-   "observation": "Gaze at top-right corner; red circle shows partial icon, no Share text seen yet.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 400,
-   "belief_present": 40,
-   "fx": 411.0,
-   "fy": 115.9,
-   "in_tok": 1534,
-   "out_tok": 64
-  },
-  {
-   "observation": "Gaze at date line; a blurred button-like shape near 'hare' text below, possibly Share button.",
+   "observation": "Gaze on article title; no Share button seen yet; blurred periphery shows a grey button-like bar near middle",
    "decision": "fixate",
    "x": 205,
-   "y": 477,
-   "belief_present": 60,
-   "fx": 269.8,
-   "fy": 438.3,
-   "in_tok": 1574,
-   "out_tok": 67
+   "y": 475,
+   "belief_present": 40,
+   "fx": 289.3,
+   "fy": 312.3,
+   "in_tok": 1496,
+   "out_tok": 75
   },
   {
-   "observation": "Gaze on the Share-like button; text reads Share in center, appears to match target",
+   "observation": "Current gaze shows the Share button clearly inside red circle at center.",
    "decision": "found",
-   "x": 196,
+   "x": 183,
    "y": 477,
-   "belief_present": 92,
-   "fx": 196.4,
-   "fy": 487.4,
-   "in_tok": 1617,
-   "out_tok": 57
+   "belief_present": 95,
+   "fx": 242.8,
+   "fy": 491.0,
+   "in_tok": 1542,
+   "out_tok": 54
   }
  ]
 }

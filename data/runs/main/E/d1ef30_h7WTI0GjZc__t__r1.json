@@ -13,23 +13,35 @@
  "max_steps": 70,
  "persona": {
   "pid": "a68870",
-  "patience": 18,
-  "speed": 0.101,
-  "hasty": 0.228,
+  "patience": 17,
+  "speed": 0.102,
+  "hasty": 0.235,
   "hasty_above_median": true
  },
  "intended": [
   [
+   140.0,
+   358.0
+  ],
+  [
    150.0,
-   357.0
+   358.0
   ],
   [
    110.0,
    358.0
+  ],
+  [
+   150.0,
+   358.0
+  ],
+  [
+   50.0,
+   358.0
   ]
  ],
- "recorded_at": "2026-12-10T15:28:36+00:00",
- "seconds": 4.9,
+ "recorded_at": "2026-12-30T16:06:08+00:00",
+ "seconds": 10.1,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +50,97 @@
    366.0
   ],
   [
-   145.3,
-   359.3
+   134.5,
+   360.7
   ],
   [
-   105.7,
-   361.1
+   148.1,
+   359.4
+  ],
+  [
+   112.8,
+   367.3
+  ],
+  [
+   147.2,
+   355.2
+  ],
+  [
+   58.9,
+   356.5
   ]
  ],
  "decision": "found",
  "answer": [
-  105,
-  359
+  58,
+  356
  ],
  "steps": [
   {
-   "observation": "Central area shows blurred text 'or', 'from Address', and a faint '1212' to the left; need to check it.",
+   "observation": "Central area shows 'Enter one by one', 'or', 'from Address' and a faint '212' partial text left.",
    "decision": "fixate",
-   "x": 150,
-   "y": 357,
-   "belief_present": 40,
+   "x": 140,
+   "y": 358,
+   "belief_present": 60,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1343,
    "out_tok": 70
   },
   {
-   "observation": "Gaze on faint phone-like text near center; target likely the blurred '(212) 555-1212' line, not yet clearly read.",
+   "observation": "Phone number text near gaze shows '555-12' partially; target '(212) 555-1212' likely here but unclear.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 358,
+   "belief_present": 70,
+   "fx": 134.5,
+   "fy": 360.7,
+   "in_tok": 1402,
+   "out_tok": 72
+  },
+  {
+   "observation": "Phone text near gaze reads partially '(212) 555-12'; the full label looks like the target, but the last digits are still unclear.",
    "decision": "fixate",
    "x": 110,
    "y": 358,
    "belief_present": 70,
-   "fx": 145.3,
-   "fy": 359.3,
-   "in_tok": 1402,
+   "fx": 148.1,
+   "fy": 359.4,
+   "in_tok": 1450,
    "out_tok": 76
   },
   {
-   "observation": "Faint phone-like text at gaze; looks like target line but still unclear.",
+   "observation": "Phone field shows partial '(212) 555-12' near gaze; last digits still unclear, need closer look.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 358,
+   "belief_present": 75,
+   "fx": 112.8,
+   "fy": 367.3,
+   "in_tok": 1502,
+   "out_tok": 74
+  },
+  {
+   "observation": "Phone field text partly visible at left; start of label near x=50 unverified.",
+   "decision": "fixate",
+   "x": 50,
+   "y": 358,
+   "belief_present": 70,
+   "fx": 147.2,
+   "fy": 355.2,
+   "in_tok": 1547,
+   "out_tok": 327
+  },
+  {
+   "observation": "Phone field text '(212) 555-' visible near gaze; last digits still unverified, likely the target.",
    "decision": "found",
-   "x": 105,
-   "y": 359,
-   "belief_present": 80,
-   "fx": 105.7,
-   "fy": 361.1,
-   "in_tok": 1454,
-   "out_tok": 56
+   "x": 58,
+   "y": 356,
+   "belief_present": 85,
+   "fx": 58.9,
+   "fy": 356.5,
+   "in_tok": 1581,
+   "out_tok": 65
   }
  ]
 }

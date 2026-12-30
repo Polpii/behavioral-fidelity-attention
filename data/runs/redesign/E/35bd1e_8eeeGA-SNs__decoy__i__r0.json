@@ -13,19 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "2d10dd",
-  "patience": 30,
-  "speed": -0.173,
-  "hasty": 0.09,
+  "patience": 29,
+  "speed": -0.172,
+  "hasty": 0.093,
   "hasty_above_median": false
  },
  "intended": [
   [
    600.0,
-   520.0
+   517.0
   ]
  ],
- "recorded_at": "2026-12-10T16:17:40+00:00",
- "seconds": 4.3,
+ "recorded_at": "2026-12-30T15:51:21+00:00",
+ "seconds": 5.4,
  "W": 1200,
  "H": 900,
  "fixations": [
@@ -34,37 +34,37 @@
    450.0
   ],
   [
-   609.4,
-   513.8
+   609.0,
+   511.0
   ]
  ],
  "decision": "found",
  "answer": [
-  600,
-  515
+  608,
+  516
  ],
  "steps": [
   {
-   "observation": "Central cluster shows Translate this page and a Select Language dropdown partly visible below.",
+   "observation": "Central layout with Translate this page and a Select Language widget below; checking the language dropdown.",
    "decision": "fixate",
    "x": 600,
-   "y": 520,
-   "belief_present": 45,
+   "y": 517,
+   "belief_present": 60,
    "fx": 600.0,
    "fy": 450.0,
    "in_tok": 2349,
-   "out_tok": 62
+   "out_tok": 63
   },
   {
-   "observation": "Select Language dropdown visible at center, currently under gaze; verifying its exact match.",
+   "observation": "Select Language dropdown visible under gaze, text partially blurred; looks like target widget",
    "decision": "found",
-   "x": 600,
-   "y": 515,
+   "x": 608,
+   "y": 516,
    "belief_present": 85,
-   "fx": 609.4,
-   "fy": 513.8,
-   "in_tok": 2400,
-   "out_tok": 60
+   "fx": 609.0,
+   "fy": 511.0,
+   "in_tok": 2401,
+   "out_tok": 65
   }
  ]
 }

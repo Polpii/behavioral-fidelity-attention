@@ -13,27 +13,31 @@
  "max_steps": 70,
  "persona": {
   "pid": "a192ba",
-  "patience": 48,
-  "speed": 0.383,
-  "hasty": 0.107,
+  "patience": 49,
+  "speed": 0.386,
+  "hasty": 0.096,
   "hasty_above_median": false
  },
  "intended": [
   [
-   300.0,
-   120.0
+   200.0,
+   200.0
   ],
   [
-   300.0,
-   400.0
+   260.0,
+   180.0
   ],
   [
-   268.0,
+   400.0,
+   330.0
+  ],
+  [
+   270.0,
    325.0
   ]
  ],
- "recorded_at": "2026-12-10T16:29:27+00:00",
- "seconds": 6.1,
+ "recorded_at": "2026-12-30T16:07:33+00:00",
+ "seconds": 8.2,
  "W": 889,
  "H": 579,
  "fixations": [
@@ -42,67 +46,82 @@
    289.5
   ],
   [
-   282.4,
-   121.9
+   179.5,
+   202.2
   ],
   [
-   308.3,
-   407.9
+   262.5,
+   182.4
   ],
   [
-   254.7,
-   307.0
+   370.9,
+   290.6
+  ],
+  [
+   249.4,
+   323.9
   ]
  ],
  "decision": "found",
  "answer": [
-  262,
+  268,
   324
  ],
  "steps": [
   {
-   "observation": "Gaze at center shows horizontal gray lines; peripheral layout unclear, no text readable yet.",
+   "observation": "Blurred periphery with horizontal gray lines near gaze; no readable text yet.",
    "decision": "fixate",
-   "x": 300,
-   "y": 120,
+   "x": 200,
+   "y": 200,
    "belief_present": 50,
    "fx": 444.5,
    "fy": 289.5,
    "in_tok": 1594,
-   "out_tok": 68
+   "out_tok": 62
   },
   {
-   "observation": "Current view shows Dark Theme and Daily Notification toggles; no 25 minutes label visible yet.",
+   "observation": "Left edge blurred; toggles and small text near top-left, target not readable yet.",
    "decision": "fixate",
-   "x": 300,
-   "y": 400,
+   "x": 260,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 179.5,
+   "fy": 202.2,
+   "in_tok": 1645,
+   "out_tok": 65
+  },
+  {
+   "observation": "Daily Notification toggle visible near gaze; no '25 minutes' text here yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 330,
    "belief_present": 60,
-   "fx": 282.4,
-   "fy": 121.9,
-   "in_tok": 1651,
-   "out_tok": 69
+   "fx": 262.5,
+   "fy": 182.4,
+   "in_tok": 1681,
+   "out_tok": 63
   },
   {
-   "observation": "Current view shows 5 minutes and 15 minutes fields; the target 25 minutes may be above, near the orange-highlighted item.",
+   "observation": "Target Intervals dropdown visible; a highlighted orange item near 25 but text unreadable.",
    "decision": "fixate",
-   "x": 268,
+   "x": 270,
    "y": 325,
    "belief_present": 60,
-   "fx": 308.3,
-   "fy": 407.9,
-   "in_tok": 1696,
-   "out_tok": 78
+   "fx": 370.9,
+   "fy": 290.6,
+   "in_tok": 1720,
+   "out_tok": 66
   },
   {
-   "observation": "Gaze lands on the orange-highlighted field showing 25 minutes, reading it clearly now.",
+   "observation": "Gaze on Work Interval box; '25 minutes' appears readable within sharp circle.",
    "decision": "found",
-   "x": 262,
+   "x": 268,
    "y": 324,
-   "belief_present": 97,
-   "fx": 254.7,
-   "fy": 307.0,
-   "in_tok": 1750,
-   "out_tok": 65
+   "belief_present": 95,
+   "fx": 249.4,
+   "fy": 323.9,
+   "in_tok": 1762,
+   "out_tok": 62
   }
  ]
 }

@@ -13,23 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "fdbc2d",
-  "patience": 26,
+  "patience": 34,
   "speed": 0.389,
-  "hasty": 0.103,
+  "hasty": 0.088,
   "hasty_above_median": false
  },
  "intended": [
   [
    206.0,
-   160.0
+   200.0
   ],
   [
-   150.0,
-   92.0
+   160.0,
+   100.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:05+00:00",
- "seconds": 4.9,
+ "recorded_at": "2026-12-30T16:20:11+00:00",
+ "seconds": 4.1,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -38,52 +38,52 @@
    366.0
   ],
   [
-   198.0,
-   134.6
+   199.5,
+   179.5
   ],
   [
-   137.6,
-   100.2
+   142.9,
+   111.4
   ]
  ],
  "decision": "found",
  "answer": [
-  137,
-  100
+  142,
+  92
  ],
  "steps": [
   {
-   "observation": "Central keypad visible with digits 2, 5, 8; no target text readable yet.",
+   "observation": "Current view shows a PIN keypad digits 2, 5, 8 in center; no label visible yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 160,
+   "y": 200,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1336,
-   "out_tok": 61
+   "out_tok": 72
   },
   {
-   "observation": "Gaze on top input area showing 'Code' and hint text; target label not yet confirmed here.",
+   "observation": "Blurred text near top reads 'your initial pin code' and 'FotoX'; header area above field unclear",
    "decision": "fixate",
-   "x": 150,
-   "y": 92,
-   "belief_present": 60,
-   "fx": 198.0,
-   "fy": 134.6,
-   "in_tok": 1386,
-   "out_tok": 65
+   "x": 160,
+   "y": 100,
+   "belief_present": 45,
+   "fx": 199.5,
+   "fy": 179.5,
+   "in_tok": 1392,
+   "out_tok": 73
   },
   {
-   "observation": "Current gaze shows 'Enter Pin Code' label text clearly inside red circle at top.",
+   "observation": "Red circle shows 'er Pin Code' header text at top, matching target label area.",
    "decision": "found",
-   "x": 137,
-   "y": 100,
-   "belief_present": 95,
-   "fx": 137.6,
-   "fy": 100.2,
-   "in_tok": 1427,
-   "out_tok": 63
+   "x": 142,
+   "y": 92,
+   "belief_present": 90,
+   "fx": 142.9,
+   "fy": 111.4,
+   "in_tok": 1436,
+   "out_tok": 58
   }
  ]
 }

@@ -13,47 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "a68870",
-  "patience": 18,
-  "speed": 0.101,
-  "hasty": 0.228,
+  "patience": 17,
+  "speed": 0.102,
+  "hasty": 0.235,
   "hasty_above_median": true
  },
  "intended": [
   [
-   150.0,
+   140.0,
    330.0
   ],
   [
-   132.0,
-   180.0
+   120.0,
+   160.0
   ],
   [
-   230.0,
-   500.0
-  ],
-  [
-   262.0,
-   330.0
-  ],
-  [
-   150.0,
-   215.0
-  ],
-  [
-   150.0,
-   600.0
-  ],
-  [
-   200.0,
-   630.0
-  ],
-  [
-   100.0,
-   660.0
+   240.0,
+   270.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:26+00:00",
- "seconds": 14.4,
+ "recorded_at": "2026-12-30T16:07:42+00:00",
+ "seconds": 6.7,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -62,142 +42,67 @@
    366.0
   ],
   [
-   132.6,
-   327.2
+   120.3,
+   326.8
   ],
   [
-   138.8,
-   158.4
+   127.7,
+   135.5
   ],
   [
-   262.0,
-   499.7
-  ],
-  [
-   285.4,
-   321.0
-  ],
-  [
-   147.7,
-   205.5
-  ],
-  [
-   127.9,
-   555.7
-  ],
-  [
-   213.7,
-   639.8
-  ],
-  [
-   92.1,
-   662.5
+   255.9,
+   269.9
   ]
  ],
- "decision": "absent",
+ "decision": "found",
  "answer": [
-  92,
-  662
+  290,
+  219
  ],
  "steps": [
   {
-   "observation": "Central grid of colored tiles visible; labels partly unreadable in periphery; need to check nearby tiles.",
+   "observation": "Central menu grid with icons; text labels blurred; need to check nearby tiles for Seat map.",
    "decision": "fixate",
-   "x": 150,
+   "x": 140,
    "y": 330,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1339,
-   "out_tok": 70
-  },
-  {
-   "observation": "Current view shows Booking date, Budget hotels, Offline routes; no Seat map yet; check upper-left and lower tiles.",
-   "decision": "fixate",
-   "x": 132,
-   "y": 180,
-   "belief_present": 40,
-   "fx": 132.6,
-   "fy": 327.2,
-   "in_tok": 1398,
-   "out_tok": 77
-  },
-  {
-   "observation": "Current view shows Trains by no., PNR status, Station status; no Seat map seen yet",
-   "decision": "fixate",
-   "x": 230,
-   "y": 500,
-   "belief_present": 40,
-   "fx": 138.8,
-   "fy": 158.4,
-   "in_tok": 1451,
-   "out_tok": 63
-  },
-  {
-   "observation": "Current view shows Merged bus ticket, Uber rides; no Seat map visible yet",
-   "decision": "fixate",
-   "x": 262,
-   "y": 330,
-   "belief_present": 60,
-   "fx": 262.0,
-   "fy": 499.7,
-   "in_tok": 1490,
-   "out_tok": 63
-  },
-  {
-   "observation": "Current view shows Local & Metro, Station Alarm, Holiday packages; no Seat map seen yet.",
-   "decision": "fixate",
-   "x": 150,
-   "y": 215,
-   "belief_present": 40,
-   "fx": 285.4,
-   "fy": 321.0,
-   "in_tok": 1529,
-   "out_tok": 70
-  },
-  {
-   "observation": "Checked most tiles; no Seat map label seen; remaining unchecked areas lower screen",
-   "decision": "fixate",
-   "x": 150,
-   "y": 600,
-   "belief_present": 35,
-   "fx": 147.7,
-   "fy": 205.5,
-   "in_tok": 1575,
-   "out_tok": 64
-  },
-  {
-   "observation": "Checked most tiles; Seat map not seen; lower area near Install Credit unchecked.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 630,
-   "belief_present": 35,
-   "fx": 127.9,
-   "fy": 555.7,
-   "in_tok": 1615,
-   "out_tok": 64
-  },
-  {
-   "observation": "Lower area near Install Credit Karma checked partially; no Seat map label visible yet",
-   "decision": "fixate",
-   "x": 100,
-   "y": 660,
-   "belief_present": 40,
-   "fx": 213.7,
-   "fy": 639.8,
-   "in_tok": 1655,
-   "out_tok": 62
-  },
-  {
-   "observation": "Lower area near Install Credit Karma checked; no Seat map label seen; unchecked area remains.",
-   "decision": "absent",
-   "x": 92,
-   "y": 662,
-   "belief_present": 15,
-   "fx": 92.1,
-   "fy": 662.5,
-   "in_tok": 1693,
    "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Booking date and Offline routes; text readable only near gaze; Seat map not seen yet.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 160,
+   "belief_present": 50,
+   "fx": 120.3,
+   "fy": 326.8,
+   "in_tok": 1394,
+   "out_tok": 69
+  },
+  {
+   "observation": "Top-left tiles read PNR status and Trains by no.; no Seat map seen yet; check lower grid.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 270,
+   "belief_present": 45,
+   "fx": 127.7,
+   "fy": 135.5,
+   "in_tok": 1439,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current gaze shows Local & Metro label; Seat map label sits just left-up of gaze, near upper right tile.",
+   "decision": "found",
+   "x": 290,
+   "y": 219,
+   "belief_present": 85,
+   "fx": 255.9,
+   "fy": 269.9,
+   "in_tok": 1485,
+   "out_tok": 70
   }
  ]
 }

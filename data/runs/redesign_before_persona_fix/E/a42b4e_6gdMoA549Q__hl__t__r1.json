@@ -1,0 +1,355 @@
+{
+ "agent": "E",
+ "task_id": "a42b4e_6gdMoA549Q__hl",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "3b43f3",
+  "patience": 50,
+  "speed": 0.159,
+  "hasty": 0.322,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   206.0,
+   460.0
+  ],
+  [
+   202.0,
+   250.0
+  ],
+  [
+   233.0,
+   600.0
+  ],
+  [
+   230.0,
+   640.0
+  ],
+  [
+   230.0,
+   655.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   110.0,
+   650.0
+  ],
+  [
+   60.0,
+   640.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   100.0,
+   600.0
+  ],
+  [
+   80.0,
+   540.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   60.0,
+   355.0
+  ],
+  [
+   38.0,
+   292.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:31:06+00:00",
+ "seconds": 25.0,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   202.6,
+   474.6
+  ],
+  [
+   233.3,
+   242.3
+  ],
+  [
+   230.1,
+   604.2
+  ],
+  [
+   229.2,
+   641.7
+  ],
+  [
+   231.9,
+   654.2
+  ],
+  [
+   194.5,
+   561.1
+  ],
+  [
+   91.9,
+   665.9
+  ],
+  [
+   64.3,
+   633.0
+  ],
+  [
+   198.2,
+   616.0
+  ],
+  [
+   303.9,
+   599.7
+  ],
+  [
+   218.0,
+   562.9
+  ],
+  [
+   80.8,
+   595.3
+  ],
+  [
+   84.3,
+   531.0
+  ],
+  [
+   52.0,
+   422.9
+  ],
+  [
+   53.7,
+   358.3
+  ],
+  [
+   32.0,
+   298.5
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  32,
+  294
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue field with white and green blobs; center text unreadable at periphery.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 460,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1338,
+   "out_tok": 60
+  },
+  {
+   "observation": "Center shows login-style text 'items to your s...' on blue; no Beans label readable yet.",
+   "decision": "fixate",
+   "x": 202,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 202.6,
+   "fy": 474.6,
+   "in_tok": 1387,
+   "out_tok": 64
+  },
+  {
+   "observation": "Blue field with white top band and green top; no readable Beans label near gaze.",
+   "decision": "fixate",
+   "x": 233,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 233.3,
+   "fy": 242.3,
+   "in_tok": 1427,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze at lower center shows faint blurred button-like shape; text not yet readable, still uncertain.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 230.1,
+   "fy": 604.2,
+   "in_tok": 1461,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze at lower center shows a faint button-like shape; text still unreadable, bottom nav icons visible.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 655,
+   "belief_present": 45,
+   "fx": 229.2,
+   "fy": 641.7,
+   "in_tok": 1505,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on lower center shows faint button-like shape; text still unreadable, nothing clearly labelled Beans.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 231.9,
+   "fy": 654.2,
+   "in_tok": 1551,
+   "out_tok": 77
+  },
+  {
+   "observation": "Lower center shows faint button-like shape; text still unreadable, nothing labelled Beans clearly seen.",
+   "decision": "fixate",
+   "x": 110,
+   "y": 650,
+   "belief_present": 45,
+   "fx": 194.5,
+   "fy": 561.1,
+   "in_tok": 1599,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-left shows blurred text 'Cinnamon bread' area near gaze; need to check left button row",
+   "decision": "fixate",
+   "x": 60,
+   "y": 640,
+   "belief_present": 40,
+   "fx": 91.9,
+   "fy": 665.9,
+   "in_tok": 1645,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows lower-left blurred text 'Chicken breast' area; 'Beans' not readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 64.3,
+   "fy": 633.0,
+   "in_tok": 1689,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on lower-center area; blurred button-like shapes, text still unreadable, Beans not seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 198.2,
+   "fy": 616.0,
+   "in_tok": 1737,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at right-lower area shows blue FAB button and blurred list items; Beans label not readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 303.9,
+   "fy": 599.7,
+   "in_tok": 1784,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at center-lower area; list items blurred, Beans label still not readable, unexplored upper-left list region remains.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 218.0,
+   "fy": 562.9,
+   "in_tok": 1829,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on lower-left list shows Chicken breast text; Beans not readable yet, check row above.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 80.8,
+   "fy": 595.3,
+   "in_tok": 1878,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on left list shows Chicken text; upper-left list region near y=410-420 unexplored",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 84.3,
+   "fy": 531.0,
+   "in_tok": 1921,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on left list shows 'Brown sugar' area; Beans not readable, check the row above near Broccoli.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 355,
+   "belief_present": 40,
+   "fx": 52.0,
+   "fy": 422.9,
+   "in_tok": 1963,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze near Broccoli row; Beans label appears at top-left orange highlight, around y=294.",
+   "decision": "fixate",
+   "x": 38,
+   "y": 292,
+   "belief_present": 70,
+   "fx": 53.7,
+   "fy": 358.3,
+   "in_tok": 2011,
+   "out_tok": 67
+  },
+  {
+   "observation": "Beans label is in orange highlight at left, currently under gaze near y=294.",
+   "decision": "found",
+   "x": 32,
+   "y": 294,
+   "belief_present": 95,
+   "fx": 32.0,
+   "fy": 298.5,
+   "in_tok": 2054,
+   "out_tok": 57
+  }
+ ]
+}

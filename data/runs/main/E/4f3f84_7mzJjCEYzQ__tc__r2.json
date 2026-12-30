@@ -13,15 +13,43 @@
  "max_steps": 70,
  "persona": {
   "pid": "3b43f3",
-  "patience": 50,
-  "speed": 0.159,
-  "hasty": 0.322,
+  "patience": 56,
+  "speed": 0.155,
+  "hasty": 0.321,
   "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
-   120.0
+   150.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   330.0,
+   470.0
+  ],
+  [
+   80.0,
+   260.0
+  ],
+  [
+   60.0,
+   110.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   330.0,
+   580.0
   ],
   [
    100.0,
@@ -29,47 +57,47 @@
   ],
   [
    200.0,
-   600.0
-  ],
-  [
-   300.0,
    250.0
   ],
   [
-   360.0,
-   130.0
+   100.0,
+   540.0
   ],
   [
-   80.0,
-   250.0
-  ],
-  [
-   62.0,
-   480.0
-  ],
-  [
-   200.0,
-   640.0
-  ],
-  [
-   300.0,
-   200.0
-  ],
-  [
-   80.0,
-   200.0
-  ],
-  [
-   300.0,
-   280.0
+   250.0,
+   560.0
   ],
   [
    60.0,
-   110.0
+   400.0
+  ],
+  [
+   330.0,
+   230.0
+  ],
+  [
+   330.0,
+   420.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   330.0,
+   300.0
+  ],
+  [
+   330.0,
+   120.0
+  ],
+  [
+   200.0,
+   260.0
   ]
  ],
- "recorded_at": "2026-12-10T15:44:27+00:00",
- "seconds": 16.6,
+ "recorded_at": "2026-12-30T16:18:57+00:00",
+ "seconds": 27.0,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -78,202 +106,307 @@
    366.0
   ],
   [
-   191.4,
-   129.8
+   193.1,
+   158.6
   ],
   [
-   51.1,
-   523.8
+   148.5,
+   585.1
   ],
   [
-   222.6,
-   593.1
+   343.6,
+   286.6
   ],
   [
-   333.5,
-   276.9
+   347.5,
+   484.0
   ],
   [
-   351.9,
-   138.5
+   61.0,
+   279.9
   ],
   [
-   62.2,
-   298.0
+   49.7,
+   137.7
   ],
   [
-   57.8,
-   495.4
+   196.1,
+   74.4
   ],
   [
-   181.5,
-   660.2
+   282.2,
+   632.1
   ],
   [
-   298.1,
-   174.2
+   99.1,
+   487.8
   ],
   [
-   104.3,
-   182.9
+   228.6,
+   229.9
   ],
   [
-   306.7,
-   234.2
+   110.2,
+   469.6
   ],
   [
-   68.9,
-   83.9
+   255.4,
+   544.3
+  ],
+  [
+   95.3,
+   408.2
+  ],
+  [
+   330.1,
+   224.1
+  ],
+  [
+   342.3,
+   381.8
+  ],
+  [
+   288.0,
+   584.6
+  ],
+  [
+   353.4,
+   317.8
+  ],
+  [
+   320.3,
+   173.6
+  ],
+  [
+   202.7,
+   255.3
   ]
  ],
  "decision": "absent",
  "answer": [
-  206,
-  366
+  202,
+  255
  ],
  "steps": [
   {
-   "observation": "Central text fragment visible, dark background; no yellow region seen yet in periphery.",
+   "observation": "Blurred screen with centred text fragment; no yellow background visible yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 120,
+   "y": 150,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1347,
-   "out_tok": 61
-  },
-  {
-   "observation": "Dark screen with blurred text fragments; no yellow background visible in periphery yet.",
-   "decision": "fixate",
-   "x": 100,
-   "y": 500,
-   "belief_present": 40,
-   "fx": 191.4,
-   "fy": 129.8,
-   "in_tok": 1397,
-   "out_tok": 67
-  },
-  {
-   "observation": "Dark screen, no yellow background visible in periphery; need to scan other areas.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 600,
-   "belief_present": 40,
-   "fx": 51.1,
-   "fy": 523.8,
-   "in_tok": 1435,
-   "out_tok": 65
-  },
-  {
-   "observation": "Dark screen, no yellow background visible in periphery; try upper area.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 250,
-   "belief_present": 30,
-   "fx": 222.6,
-   "fy": 593.1,
-   "in_tok": 1471,
-   "out_tok": 62
-  },
-  {
-   "observation": "Dark screen everywhere so far; no yellow background visible in periphery yet.",
-   "decision": "fixate",
-   "x": 360,
-   "y": 130,
-   "belief_present": 40,
-   "fx": 333.5,
-   "fy": 276.9,
-   "in_tok": 1504,
-   "out_tok": 60
-  },
-  {
-   "observation": "Dark screen with blurred fragments everywhere; no yellow background visible in periphery yet.",
-   "decision": "fixate",
-   "x": 80,
-   "y": 250,
-   "belief_present": 40,
-   "fx": 351.9,
-   "fy": 138.5,
-   "in_tok": 1540,
-   "out_tok": 65
-  },
-  {
-   "observation": "Dark screen with blurred fragments; no yellow background visible in periphery yet.",
-   "decision": "fixate",
-   "x": 62,
-   "y": 480,
-   "belief_present": 40,
-   "fx": 62.2,
-   "fy": 298.0,
-   "in_tok": 1581,
-   "out_tok": 61
-  },
-  {
-   "observation": "Dark screen, no yellow background visible in periphery; unexplored areas remain at bottom and right.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 640,
-   "belief_present": 30,
-   "fx": 57.8,
-   "fy": 495.4,
-   "in_tok": 1618,
-   "out_tok": 67
-  },
-  {
-   "observation": "Current gaze shows dark background and nav bar; no yellow region seen in periphery yet.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 200,
-   "belief_present": 30,
-   "fx": 181.5,
-   "fy": 660.2,
-   "in_tok": 1661,
-   "out_tok": 64
-  },
-  {
-   "observation": "Dark screen everywhere explored; no yellow background seen; top-left area unexplored.",
-   "decision": "fixate",
-   "x": 80,
-   "y": 200,
-   "belief_present": 30,
-   "fx": 298.1,
-   "fy": 174.2,
-   "in_tok": 1701,
    "out_tok": 63
   },
   {
-   "observation": "Dark screen everywhere explored; no yellow background seen; current region is top-left, unexplored corners remain.",
+   "observation": "Dark screen with blurred text fragments; no yellow background visible yet in periphery.",
    "decision": "fixate",
-   "x": 300,
-   "y": 280,
-   "belief_present": 30,
-   "fx": 104.3,
-   "fy": 182.9,
-   "in_tok": 1740,
-   "out_tok": 70
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 193.1,
+   "fy": 158.6,
+   "in_tok": 1394,
+   "out_tok": 67
   },
   {
-   "observation": "Dark screen everywhere explored; no yellow background seen; top-left corner unexplored.",
+   "observation": "Dark screen, blurred text fragments; no yellow background visible in periphery.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 148.5,
+   "fy": 585.1,
+   "in_tok": 1432,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dark screen, no yellow background visible in periphery; right side unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 343.6,
+   "fy": 286.6,
+   "in_tok": 1468,
+   "out_tok": 59
+  },
+  {
+   "observation": "Dark screen, no yellow background visible in periphery; lower-left and left edges unexplored.",
+   "decision": "fixate",
+   "x": 80,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 347.5,
+   "fy": 484.0,
+   "in_tok": 1503,
+   "out_tok": 65
+  },
+  {
+   "observation": "Left edge area is dark grey; no yellow visible in periphery; checking upper-left region.",
    "decision": "fixate",
    "x": 60,
    "y": 110,
-   "belief_present": 35,
-   "fx": 306.7,
-   "fy": 234.2,
-   "in_tok": 1786,
-   "out_tok": 69
+   "belief_present": 40,
+   "fx": 61.0,
+   "fy": 279.9,
+   "in_tok": 1544,
+   "out_tok": 64
   },
   {
-   "observation": "Dark screen everywhere explored; no yellow background seen; top-left area now inspected, nothing yellow.",
-   "decision": "absent",
-   "x": 206,
-   "y": 366,
-   "belief_present": 8,
-   "fx": 68.9,
-   "fy": 83.9,
-   "in_tok": 1826,
+   "observation": "Upper-left region dark grey; no yellow visible; top band unexplored near title.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 30,
+   "fx": 49.7,
+   "fy": 137.7,
+   "in_tok": 1584,
+   "out_tok": 61
+  },
+  {
+   "observation": "Dark screen; no yellow background visible in periphery; top band near title seen, nothing yellow.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 580,
+   "belief_present": 25,
+   "fx": 196.1,
+   "fy": 74.4,
+   "in_tok": 1621,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current view shows dark screen with no yellow background anywhere; bottom-right area unexplored by sharp view.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 500,
+   "belief_present": 35,
+   "fx": 282.2,
+   "fy": 632.1,
+   "in_tok": 1663,
+   "out_tok": 70
+  },
+  {
+   "observation": "Dark screen everywhere so far; no yellow background seen; bottom-left area near gaze unexplored in sharp view.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 99.1,
+   "fy": 487.8,
+   "in_tok": 1709,
    "out_tok": 74
+  },
+  {
+   "observation": "Dark screen everywhere so far; no yellow background seen; center area sharp view empty.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 540,
+   "belief_present": 30,
+   "fx": 228.6,
+   "fy": 229.9,
+   "in_tok": 1759,
+   "out_tok": 63
+  },
+  {
+   "observation": "Dark screen everywhere explored; no yellow background seen; center-left and bottom remain unchecked.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 110.2,
+   "fy": 469.6,
+   "in_tok": 1798,
+   "out_tok": 68
+  },
+  {
+   "observation": "Dark screen everywhere explored; no yellow background visible; center-left and edges remain unchecked.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 255.4,
+   "fy": 544.3,
+   "in_tok": 1842,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dark screen everywhere explored; no yellow background seen; nothing matching target so far.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 230,
+   "belief_present": 25,
+   "fx": 95.3,
+   "fy": 408.2,
+   "in_tok": 1885,
+   "out_tok": 68
+  },
+  {
+   "observation": "Dark screen everywhere explored; no yellow background seen; remaining unchecked areas are the centre-right and lower-right.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 330.1,
+   "fy": 224.1,
+   "in_tok": 1924,
+   "out_tok": 80
+  },
+  {
+   "observation": "Dark screen everywhere explored; no yellow background seen; centre-right and lower-right remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 30,
+   "fx": 342.3,
+   "fy": 381.8,
+   "in_tok": 1975,
+   "out_tok": 66
+  },
+  {
+   "observation": "Dark screen everywhere explored; no yellow background seen; centre-right area near title unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 288.0,
+   "fy": 584.6,
+   "in_tok": 2017,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dark screen everywhere explored; no yellow background seen; centre-right area near title unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 120,
+   "belief_present": 25,
+   "fx": 353.4,
+   "fy": 317.8,
+   "in_tok": 2059,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dark screen everywhere explored; no yellow background seen; remaining unchecked area is the centre.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 260,
+   "belief_present": 25,
+   "fx": 320.3,
+   "fy": 173.6,
+   "in_tok": 2101,
+   "out_tok": 67
+  },
+  {
+   "observation": "Explored all peripheral regions; nothing yellow seen; centre area already sharp and empty.",
+   "decision": "absent",
+   "x": 202,
+   "y": 255,
+   "belief_present": 10,
+   "fx": 202.7,
+   "fy": 255.3,
+   "in_tok": 2144,
+   "out_tok": 64
   }
  ]
 }

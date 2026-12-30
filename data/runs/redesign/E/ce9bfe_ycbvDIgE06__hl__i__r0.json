@@ -14,18 +14,18 @@
  "persona": {
   "pid": "fbdb15",
   "patience": 46,
-  "speed": 0.084,
-  "hasty": 0.135,
-  "hasty_above_median": true
+  "speed": 0.102,
+  "hasty": 0.12,
+  "hasty_above_median": false
  },
  "intended": [
   [
    760.0,
-   530.0
+   528.0
   ]
  ],
- "recorded_at": "2026-12-10T16:17:00+00:00",
- "seconds": 4.7,
+ "recorded_at": "2026-12-30T15:50:39+00:00",
+ "seconds": 7.0,
  "W": 1350,
  "H": 900,
  "fixations": [
@@ -34,37 +34,37 @@
    450.0
   ],
   [
-   763.7,
-   540.1
+   763.6,
+   538.0
   ]
  ],
  "decision": "found",
  "answer": [
-  763,
+  755,
   530
  ],
  "steps": [
   {
-   "observation": "Central text block visible; peripheral shows colored blobs, orange button at right, no clear Find a Pro yet.",
+   "observation": "Gaze on centre text block; target 'Find a Pro' link not yet seen; check the orange-outlined button area below.",
    "decision": "fixate",
    "x": 760,
-   "y": 530,
+   "y": 528,
    "belief_present": 40,
    "fx": 675.0,
    "fy": 450.0,
-   "in_tok": 2552,
-   "out_tok": 71
+   "in_tok": 2547,
+   "out_tok": 73
   },
   {
-   "observation": "Orange-outlined button reading Find a Pro is sharp under gaze, matching target.",
+   "observation": "Gaze on the orange-outlined 'Find a Pro' button; text appears to match target.",
    "decision": "found",
-   "x": 763,
+   "x": 755,
    "y": 530,
-   "belief_present": 92,
-   "fx": 763.7,
-   "fy": 540.1,
-   "in_tok": 2612,
-   "out_tok": 61
+   "belief_present": 90,
+   "fx": 763.6,
+   "fy": 538.0,
+   "in_tok": 2609,
+   "out_tok": 62
   }
  ]
 }

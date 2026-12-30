@@ -13,19 +13,23 @@
  "max_steps": 70,
  "persona": {
   "pid": "0ebc10",
-  "patience": 14,
-  "speed": -0.14,
-  "hasty": 0.311,
+  "patience": 17,
+  "speed": -0.136,
+  "hasty": 0.279,
   "hasty_above_median": true
  },
  "intended": [
   [
-   200.0,
-   460.0
+   290.0,
+   470.0
+  ],
+  [
+   250.0,
+   457.0
   ]
  ],
- "recorded_at": "2026-12-10T16:30:27+00:00",
- "seconds": 2.6,
+ "recorded_at": "2026-12-30T16:07:51+00:00",
+ "seconds": 4.8,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -34,36 +38,51 @@
    366.0
   ],
   [
-   193.0,
-   465.5
+   280.0,
+   477.8
+  ],
+  [
+   252.8,
+   455.6
   ]
  ],
  "decision": "found",
  "answer": [
-  192,
-  458
+  252,
+  455
  ],
  "steps": [
   {
-   "observation": "Gaze on purple ad area; sharp text reads Download Vice City Zombie Mod; target not here yet.",
+   "observation": "Gaze on purple ad banner reading Download Vice City Zombie Mod; target not yet seen.",
    "decision": "fixate",
-   "x": 200,
-   "y": 460,
-   "belief_present": 60,
+   "x": 290,
+   "y": 470,
+   "belief_present": 45,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1344,
-   "out_tok": 71
+   "out_tok": 73
   },
   {
-   "observation": "Gaze on white ad reading Cheats GTA: VC - Play, close to target text.",
+   "observation": "Gaze on white banner reading 'GTA VC - Player' partly visible; text is blurred but looks like target.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 457,
+   "belief_present": 70,
+   "fx": 280.0,
+   "fy": 477.8,
+   "in_tok": 1401,
+   "out_tok": 76
+  },
+  {
+   "observation": "White banner text 'GTA VC - Player' near gaze looks like target, seems matching.",
    "decision": "found",
-   "x": 192,
-   "y": 458,
-   "belief_present": 90,
-   "fx": 193.0,
-   "fy": 465.5,
-   "in_tok": 1404,
+   "x": 252,
+   "y": 455,
+   "belief_present": 85,
+   "fx": 252.8,
+   "fy": 455.6,
+   "in_tok": 1448,
    "out_tok": 61
   }
  ]

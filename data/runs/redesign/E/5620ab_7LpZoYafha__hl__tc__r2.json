@@ -13,31 +13,27 @@
  "max_steps": 70,
  "persona": {
   "pid": "a03819",
-  "patience": 18,
-  "speed": -0.287,
+  "patience": 16,
+  "speed": -0.284,
   "hasty": 0.343,
   "hasty_above_median": true
  },
  "intended": [
   [
-   120.0,
-   300.0
+   180.0,
+   290.0
   ],
   [
-   120.0,
-   205.0
+   60.0,
+   470.0
   ],
   [
-   200.0,
-   120.0
-  ],
-  [
-   150.0,
-   48.0
+   60.0,
+   500.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:44+00:00",
- "seconds": 6.7,
+ "recorded_at": "2026-12-30T16:21:02+00:00",
+ "seconds": 5.7,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -46,82 +42,67 @@
    366.0
   ],
   [
-   108.6,
-   286.1
+   171.5,
+   279.7
   ],
   [
-   108.8,
-   205.1
+   29.8,
+   470.3
   ],
   [
-   199.6,
-   109.4
-  ],
-  [
-   147.5,
-   54.4
+   59.9,
+   496.4
   ]
  ],
  "decision": "found",
  "answer": [
-  147,
-  54
+  59,
+  496
  ],
  "steps": [
   {
-   "observation": "Center shows WiFi network text; peripheral list items like Radio, Usernames visible; target not yet seen",
+   "observation": "Central text reads 'seen WiFi networks'; target not visible yet, peripheral list items blurred.",
    "decision": "fixate",
-   "x": 120,
-   "y": 300,
-   "belief_present": 60,
+   "x": 180,
+   "y": 290,
+   "belief_present": 55,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1345,
-   "out_tok": 69
+   "out_tok": 73
   },
   {
-   "observation": "Peripheral view shows list items; top item near y=200 reads 'on Popwifi Network', possibly target area",
+   "observation": "Current view shows WiFi settings list items; no Popwifi Connect text visible yet.",
    "decision": "fixate",
-   "x": 120,
-   "y": 205,
-   "belief_present": 55,
-   "fx": 108.6,
-   "fy": 286.1,
-   "in_tok": 1403,
-   "out_tok": 75
-  },
-  {
-   "observation": "Current view shows Usage Stats item, sharp text reads Usage Stats, not target yet",
-   "decision": "fixate",
-   "x": 200,
-   "y": 120,
+   "x": 60,
+   "y": 470,
    "belief_present": 40,
-   "fx": 108.8,
-   "fy": 205.1,
-   "in_tok": 1449,
-   "out_tok": 64
-  },
-  {
-   "observation": "Top-left shows orange button partly reading 'nect', likely Popwifi Connect; need closer look.",
-   "decision": "fixate",
-   "x": 150,
-   "y": 48,
-   "belief_present": 60,
-   "fx": 199.6,
-   "fy": 109.4,
-   "in_tok": 1489,
+   "fx": 171.5,
+   "fy": 279.7,
+   "in_tok": 1402,
    "out_tok": 68
   },
   {
-   "observation": "Orange button at top reads 'Popwifi Connect' clearly now in sharp view.",
+   "observation": "Current sharp area shows 'Enable Popwi...' item; text partially readable, need confirm Popwifi Connect.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 29.8,
+   "fy": 470.3,
+   "in_tok": 1441,
+   "out_tok": 79
+  },
+  {
+   "observation": "Sharp area shows 'Enable Popwifi Con...' with subtitle 'Uncheck to disable'; likely the target item.",
    "decision": "found",
-   "x": 147,
-   "y": 54,
-   "belief_present": 95,
-   "fx": 147.5,
-   "fy": 54.4,
-   "in_tok": 1533,
-   "out_tok": 61
+   "x": 59,
+   "y": 496,
+   "belief_present": 85,
+   "fx": 59.9,
+   "fy": 496.4,
+   "in_tok": 1491,
+   "out_tok": 76
   }
  ]
 }

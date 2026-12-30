@@ -1,0 +1,127 @@
+{
+ "agent": "E",
+ "task_id": "174696_LqCmmj2ckb__hl",
+ "cue": "i",
+ "run": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "05c574",
+  "patience": 18,
+  "speed": -0.174,
+  "hasty": 0.063,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   206.0,
+   180.0
+  ],
+  [
+   120.0,
+   430.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   210.0,
+   120.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:22:13+00:00",
+ "seconds": 9.3,
+ "W": 412,
+ "H": 732,
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   205.3,
+   191.3
+  ],
+  [
+   104.0,
+   453.9
+  ],
+  [
+   210.9,
+   565.9
+  ],
+  [
+   172.3,
+   55.6
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  190,
+  47
+ ],
+ "steps": [
+  {
+   "observation": "Blurred text paragraphs visible; center shows route planning text, nothing matching target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1341,
+   "out_tok": 64
+  },
+  {
+   "observation": "Center shows paragraph about better user experience; no Disclaimer of Privacy text visible yet",
+   "decision": "fixate",
+   "x": 120,
+   "y": 430,
+   "belief_present": 45,
+   "fx": 205.3,
+   "fy": 191.3,
+   "in_tok": 1394,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current fixation shows Cautions text; no Disclaimer of Privacy visible; lower area unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 104.0,
+   "fy": 453.9,
+   "in_tok": 1435,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current fixation shows Cautions paragraph text; no Disclaimer of Privacy heading visible; top and bottom unexplored",
+   "decision": "fixate",
+   "x": 210,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 210.9,
+   "fy": 565.9,
+   "in_tok": 1481,
+   "out_tok": 77
+  },
+  {
+   "observation": "Header bar in sharp view reads Disclaimer of Priv, matching the target text.",
+   "decision": "found",
+   "x": 190,
+   "y": 47,
+   "belief_present": 92,
+   "fx": 172.3,
+   "fy": 55.6,
+   "in_tok": 1534,
+   "out_tok": 305
+  }
+ ]
+}

@@ -15,17 +15,21 @@
   "pid": "916ea3",
   "patience": 38,
   "speed": 0.032,
-  "hasty": 0.115,
-  "hasty_above_median": false
+  "hasty": 0.121,
+  "hasty_above_median": true
  },
  "intended": [
   [
    206.0,
-   470.0
+   440.0
+  ],
+  [
+   210.0,
+   477.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:09+00:00",
- "seconds": 3.5,
+ "recorded_at": "2026-12-30T16:20:21+00:00",
+ "seconds": 4.9,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -34,37 +38,52 @@
    366.0
   ],
   [
-   212.4,
-   472.3
+   210.6,
+   441.6
+  ],
+  [
+   214.8,
+   475.8
   ]
  ],
  "decision": "found",
  "answer": [
-  208,
+  210,
   477
  ],
  "steps": [
   {
-   "observation": "Central title text visible; no Share button seen yet; large blurred header and orange blob below.",
+   "observation": "Gaze on title text; blurred periphery shows no clear Share button yet.",
    "decision": "fixate",
    "x": 206,
-   "y": 470,
+   "y": 440,
    "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
-   "in_tok": 1322,
-   "out_tok": 62
+   "in_tok": 1335,
+   "out_tok": 59
   },
   {
-   "observation": "Share button is under my gaze, orange-outlined, label readable at center.",
+   "observation": "Share button visible in center-lower area, orange outline, grey-ish background; looks like target.",
+   "decision": "fixate",
+   "x": 210,
+   "y": 477,
+   "belief_present": 85,
+   "fx": 210.6,
+   "fy": 441.6,
+   "in_tok": 1383,
+   "out_tok": 68
+  },
+  {
+   "observation": "Share button clearly visible under gaze with orange outline and grey-ish background, matching target.",
    "decision": "found",
-   "x": 208,
+   "x": 210,
    "y": 477,
    "belief_present": 95,
-   "fx": 212.4,
-   "fy": 472.3,
-   "in_tok": 1373,
-   "out_tok": 60
+   "fx": 214.8,
+   "fy": 475.8,
+   "in_tok": 1422,
+   "out_tok": 66
   }
  ]
 }

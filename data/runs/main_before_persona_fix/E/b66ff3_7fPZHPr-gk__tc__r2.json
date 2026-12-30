@@ -1,0 +1,659 @@
+{
+ "agent": "E",
+ "task_id": "b66ff3_7fPZHPr-gk",
+ "cue": "tc",
+ "run": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "main",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "02c45e",
+  "patience": 22,
+  "speed": -0.042,
+  "hasty": 0.067,
+  "hasty_above_median": false
+ },
+ "intended": [
+  [
+   300.0,
+   300.0
+  ],
+  [
+   360.0,
+   360.0
+  ],
+  [
+   700.0,
+   380.0
+  ],
+  [
+   470.0,
+   200.0
+  ],
+  [
+   180.0,
+   420.0
+  ],
+  [
+   600.0,
+   70.0
+  ],
+  [
+   600.0,
+   700.0
+  ],
+  [
+   660.0,
+   770.0
+  ],
+  [
+   520.0,
+   745.0
+  ],
+  [
+   480.0,
+   745.0
+  ],
+  [
+   430.0,
+   697.0
+  ],
+  [
+   360.0,
+   700.0
+  ],
+  [
+   330.0,
+   655.0
+  ],
+  [
+   270.0,
+   580.0
+  ],
+  [
+   200.0,
+   630.0
+  ],
+  [
+   150.0,
+   700.0
+  ],
+  [
+   100.0,
+   745.0
+  ],
+  [
+   300.0,
+   800.0
+  ],
+  [
+   240.0,
+   600.0
+  ],
+  [
+   120.0,
+   620.0
+  ],
+  [
+   114.0,
+   618.0
+  ],
+  [
+   100.0,
+   560.0
+  ],
+  [
+   300.0,
+   620.0
+  ],
+  [
+   900.0,
+   700.0
+  ],
+  [
+   960.0,
+   660.0
+  ],
+  [
+   960.0,
+   590.0
+  ],
+  [
+   962.0,
+   520.0
+  ],
+  [
+   960.0,
+   430.0
+  ],
+  [
+   970.0,
+   370.0
+  ],
+  [
+   1000.0,
+   790.0
+  ],
+  [
+   1000.0,
+   840.0
+  ],
+  [
+   1000.0,
+   870.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T15:31:50+00:00",
+ "seconds": 94.5,
+ "W": 1200,
+ "H": 900,
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   302.9,
+   293.0
+  ],
+  [
+   360.6,
+   368.6
+  ],
+  [
+   700.6,
+   330.6
+  ],
+  [
+   472.5,
+   177.8
+  ],
+  [
+   150.6,
+   410.6
+  ],
+  [
+   671.3,
+   0.0
+  ],
+  [
+   577.6,
+   758.7
+  ],
+  [
+   666.8,
+   782.8
+  ],
+  [
+   524.7,
+   762.1
+  ],
+  [
+   479.4,
+   748.4
+  ],
+  [
+   424.9,
+   700.5
+  ],
+  [
+   367.8,
+   707.4
+  ],
+  [
+   330.9,
+   649.4
+  ],
+  [
+   279.2,
+   577.6
+  ],
+  [
+   206.6,
+   643.0
+  ],
+  [
+   157.2,
+   688.5
+  ],
+  [
+   107.6,
+   737.0
+  ],
+  [
+   317.2,
+   799.2
+  ],
+  [
+   253.1,
+   600.7
+  ],
+  [
+   114.7,
+   618.6
+  ],
+  [
+   114.0,
+   617.9
+  ],
+  [
+   98.4,
+   566.3
+  ],
+  [
+   255.7,
+   596.2
+  ],
+  [
+   913.9,
+   731.9
+  ],
+  [
+   970.9,
+   652.5
+  ],
+  [
+   962.5,
+   595.0
+  ],
+  [
+   959.8,
+   504.6
+  ],
+  [
+   958.9,
+   417.7
+  ],
+  [
+   980.4,
+   367.4
+  ],
+  [
+   1029.6,
+   789.4
+  ],
+  [
+   993.0,
+   842.0
+  ],
+  [
+   997.7,
+   866.1
+  ]
+ ],
+ "decision": "absent",
+ "answer": [
+  997,
+  866
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows blurred text fragments; no clear Tutorials label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2340,
+   "out_tok": 59
+  },
+  {
+   "observation": "Left area shows blurred text near thumbnails; 'Tutorials' not yet legible; check the text row below.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 360,
+   "belief_present": 60,
+   "fx": 302.9,
+   "fy": 293.0,
+   "in_tok": 2388,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current fixation reads LibreOffice text; no Tutorials label here; check the right-side panel.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 380,
+   "belief_present": 60,
+   "fx": 360.6,
+   "fy": 368.6,
+   "in_tok": 2434,
+   "out_tok": 66
+  },
+  {
+   "observation": "WinMount panel is sharp here; no Tutorials label visible, only WinMount text.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 700.6,
+   "fy": 330.6,
+   "in_tok": 2476,
+   "out_tok": 63
+  },
+  {
+   "observation": "Featured panels checked; no Tutorials label seen yet. Lower-left text area unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 420,
+   "belief_present": 50,
+   "fx": 472.5,
+   "fy": 177.8,
+   "in_tok": 2515,
+   "out_tok": 295
+  },
+  {
+   "observation": "Current fixation shows Genie Timeline text; no Tutorials label here. Checking top area next.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 70,
+   "belief_present": 50,
+   "fx": 150.6,
+   "fy": 410.6,
+   "in_tok": 2557,
+   "out_tok": 335
+  },
+  {
+   "observation": "Top area is dark blue banner with red circle; no Tutorials label visible; lower area unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 671.3,
+   "fy": 0.0,
+   "in_tok": 2599,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows Printing Applications and Youtube links; no Tutorials label visible yet nearby.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 770,
+   "belief_present": 45,
+   "fx": 577.6,
+   "fy": 758.7,
+   "in_tok": 2642,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on lower link row; 'Tutorials' not visible; line above reads Spam & Anti-Spy, unchecked left portion.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 745,
+   "belief_present": 40,
+   "fx": 666.8,
+   "fy": 782.8,
+   "in_tok": 2687,
+   "out_tok": 80
+  },
+  {
+   "observation": "Lower link rows read Printing Applications, Text Viewers; left portion of row unchecked",
+   "decision": "fixate",
+   "x": 480,
+   "y": 745,
+   "belief_present": 55,
+   "fx": 524.7,
+   "fy": 762.1,
+   "in_tok": 2743,
+   "out_tok": 64
+  },
+  {
+   "observation": "Lower link rows visible; left portion of top link row unchecked, Tutorials not yet seen",
+   "decision": "fixate",
+   "x": 430,
+   "y": 697,
+   "belief_present": 60,
+   "fx": 479.4,
+   "fy": 748.4,
+   "in_tok": 2783,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Access Control and AntiSpam links; Tutorials not visible yet, left link row unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 424.9,
+   "fy": 700.5,
+   "in_tok": 2824,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on link row; left portion of top row near Downloads still unchecked.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 655,
+   "belief_present": 45,
+   "fx": 367.8,
+   "fy": 707.4,
+   "in_tok": 2873,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Pop-Up & Ad Stoppers row; Tutorials not seen; left link rows around Downloads unchecked.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 580,
+   "belief_present": 45,
+   "fx": 330.9,
+   "fy": 649.4,
+   "in_tok": 2909,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current gaze on Audio CD Writers row; left portion of rows still blurred, Tutorials not seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 630,
+   "belief_present": 45,
+   "fx": 279.2,
+   "fy": 577.6,
+   "in_tok": 2966,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on Design downloads row; left portion of rows still blurred, Tutorials not seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 206.6,
+   "fy": 643.0,
+   "in_tok": 3012,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows Protection & Security row; left edge text still blurred, Tutorials not seen.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 745,
+   "belief_present": 55,
+   "fx": 157.2,
+   "fy": 688.5,
+   "in_tok": 3057,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze on Sys Utils row; left portion of lower rows still unchecked, no Tutorials seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 800,
+   "belief_present": 45,
+   "fx": 107.6,
+   "fy": 737.0,
+   "in_tok": 3100,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at Zero Install area; bottom-left tab region blurred, no Tutorials label visible yet.",
+   "decision": "fixate",
+   "x": 240,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 317.2,
+   "fy": 799.2,
+   "in_tok": 3147,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current gaze on left link rows; Tutorials not legible yet, mid-left row area unchecked.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 253.1,
+   "fy": 600.7,
+   "in_tok": 3193,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current gaze on Games Play row; left link rows still blurred, no Tutorials legible yet.",
+   "decision": "fixate",
+   "x": 114,
+   "y": 618,
+   "belief_present": 45,
+   "fx": 114.7,
+   "fy": 618.6,
+   "in_tok": 3236,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left link rows still blurred; Tutorials not legible; check top-left of link list area.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 114.0,
+   "fy": 617.9,
+   "in_tok": 3278,
+   "out_tok": 62
+  },
+  {
+   "observation": "Left link rows still blurred; Tutorials not legible; checking remaining unseen text near top-left list.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 40,
+   "fx": 98.4,
+   "fy": 566.3,
+   "in_tok": 3316,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows Games Play row; Tutorials still not legible; unchecked area near right-side link rows.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 255.7,
+   "fy": 596.2,
+   "in_tok": 3360,
+   "out_tok": 70
+  },
+  {
+   "observation": "Right-side panel shows blurred labels; Tutorials not legible here; checking the right panel top.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 660,
+   "belief_present": 60,
+   "fx": 913.9,
+   "fy": 731.9,
+   "in_tok": 3406,
+   "out_tok": 66
+  },
+  {
+   "observation": "Right panel top labels blurred; Tutorials not legible here. Checking the upper right panel area.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 590,
+   "belief_present": 35,
+   "fx": 970.9,
+   "fy": 652.5,
+   "in_tok": 3448,
+   "out_tok": 71
+  },
+  {
+   "observation": "Right panel labels blurred; Graphics, Internet Security, Live Communication, Mobiles visible; no Tutorials yet.",
+   "decision": "fixate",
+   "x": 962,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 962.5,
+   "fy": 595.0,
+   "in_tok": 3490,
+   "out_tok": 78
+  },
+  {
+   "observation": "Right panel upper labels blurred; Desktop, DVD, Economics visible but no Tutorials; top-right panel unchecked.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 430,
+   "belief_present": 40,
+   "fx": 959.8,
+   "fy": 504.6,
+   "in_tok": 3544,
+   "out_tok": 78
+  },
+  {
+   "observation": "Right panel labels visible but Tutorials not legible; upper right panel near Audio and Coding unchecked.",
+   "decision": "fixate",
+   "x": 970,
+   "y": 370,
+   "belief_present": 40,
+   "fx": 958.9,
+   "fy": 417.7,
+   "in_tok": 3598,
+   "out_tok": 75
+  },
+  {
+   "observation": "Right panel Audio and Coding labels sharp now; no Tutorials seen; lower-right panel unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 790,
+   "belief_present": 35,
+   "fx": 980.4,
+   "fy": 367.4,
+   "in_tok": 3644,
+   "out_tok": 73
+  },
+  {
+   "observation": "Bottom-right AVG panel is blurred; lower-right area near Web Design unchecked, Tutorials not seen.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 840,
+   "belief_present": 25,
+   "fx": 1029.6,
+   "fy": 789.4,
+   "in_tok": 3693,
+   "out_tok": 80
+  },
+  {
+   "observation": "AVG panel sharp near gaze; no Tutorials label here; bottom-right area mostly checked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 870,
+   "belief_present": 35,
+   "fx": 993.0,
+   "fy": 842.0,
+   "in_tok": 3743,
+   "out_tok": 69
+  },
+  {
+   "observation": "AVG panel sharp near gaze; no Tutorials label; bottom-right mostly checked, few areas remain unseen.",
+   "decision": "absent",
+   "x": 997,
+   "y": 866,
+   "belief_present": 12,
+   "fx": 997.7,
+   "fy": 866.1,
+   "in_tok": 3787,
+   "out_tok": 74
+  }
+ ]
+}

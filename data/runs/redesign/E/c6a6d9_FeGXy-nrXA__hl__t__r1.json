@@ -13,67 +13,75 @@
  "max_steps": 70,
  "persona": {
   "pid": "0ebc10",
-  "patience": 14,
-  "speed": -0.14,
-  "hasty": 0.311,
+  "patience": 17,
+  "speed": -0.136,
+  "hasty": 0.279,
   "hasty_above_median": true
  },
  "intended": [
   [
-   150.0,
-   420.0
+   180.0,
+   180.0
   ],
   [
    330.0,
-   330.0
+   80.0
   ],
   [
-   330.0,
-   120.0
+   560.0,
+   60.0
   ],
   [
-   200.0,
-   420.0
+   640.0,
+   40.0
   ],
   [
-   120.0,
-   395.0
+   700.0,
+   40.0
   ],
   [
-   400.0,
-   620.0
+   470.0,
+   20.0
   ],
   [
-   370.0,
-   640.0
+   600.0,
+   15.0
+  ],
+  [
+   520.0,
+   20.0
+  ],
+  [
+   640.0,
+   12.0
   ],
   [
    300.0,
    600.0
   ],
   [
-   620.0,
-   560.0
-  ],
-  [
-   700.0,
-   640.0
-  ],
-  [
-   700.0,
-   700.0
-  ],
-  [
-   700.0,
-   790.0
+   300.0,
+   620.0
   ],
   [
    560.0,
-   610.0
+   600.0
+  ],
+  [
+   150.0,
+   780.0
+  ],
+  [
+   200.0,
+   800.0
+  ],
+  [
+   150.0,
+   850.0
   ]
  ],
- "recorded_at": "2026-12-10T16:24:06+00:00",
- "seconds": 29.5,
+ "recorded_at": "2026-12-30T16:00:05+00:00",
+ "seconds": 30.9,
  "W": 810,
  "H": 900,
  "fixations": [
@@ -82,216 +90,246 @@
    450.0
   ],
   [
-   157.7,
-   435.7
+   190.6,
+   201.5
   ],
   [
-   361.6,
-   322.6
+   358.9,
+   73.2
   ],
   [
-   346.0,
-   109.4
+   575.7,
+   49.6
   ],
   [
-   223.8,
-   425.6
+   644.5,
+   41.1
   ],
   [
-   108.3,
-   388.7
+   694.0,
+   36.8
   ],
   [
-   423.2,
-   629.9
+   484.0,
+   25.9
   ],
   [
-   365.4,
-   642.8
+   590.1,
+   20.9
   ],
   [
-   295.5,
-   598.7
+   515.9,
+   18.8
   ],
   [
-   654.5,
-   491.4
+   653.1,
+   0.0
   ],
   [
-   710.1,
-   593.9
+   345.4,
+   393.4
   ],
   [
-   706.6,
-   707.6
+   314.2,
+   636.6
   ],
   [
-   703.1,
-   790.8
+   569.3,
+   602.4
   ],
   [
-   595.3,
-   590.5
+   219.7,
+   741.4
+  ],
+  [
+   199.2,
+   808.1
+  ],
+  [
+   142.0,
+   839.2
   ]
  ],
- "decision": "absent",
+ "decision": "found",
  "answer": [
-  595,
-  590
+  90,
+  872
  ],
  "steps": [
   {
-   "observation": "Blurred periphery shows people photo centre and pink blob left; no readable text yet.",
+   "observation": "Blurred periphery shows photo of people and colour blobs; no readable text near gaze.",
    "decision": "fixate",
-   "x": 150,
-   "y": 420,
-   "belief_present": 50,
+   "x": 180,
+   "y": 180,
+   "belief_present": 40,
    "fx": 405.0,
    "fy": 450.0,
    "in_tok": 1889,
-   "out_tok": 62
+   "out_tok": 68
   },
   {
-   "observation": "Gaze on pink panel with menu items; text reads 21st Century Education, Graduate Programs, Medical Education, not How Do I.",
+   "observation": "Current view shows a cheque graphic and 'Innovation Shark' text; no 'How Do I?' readable yet.",
    "decision": "fixate",
    "x": 330,
-   "y": 330,
+   "y": 80,
    "belief_present": 45,
-   "fx": 157.7,
-   "fy": 435.7,
-   "in_tok": 1940,
-   "out_tok": 84
+   "fx": 190.6,
+   "fy": 201.5,
+   "in_tok": 1941,
+   "out_tok": 78
   },
   {
-   "observation": "Top area near Health header and dots; no readable How Do I text yet",
+   "observation": "Sharp view shows 'ABOUT THE SCHOOL' nav label and photo; no 'How Do I?' visible yet.",
    "decision": "fixate",
-   "x": 330,
-   "y": 120,
-   "belief_present": 45,
-   "fx": 361.6,
-   "fy": 322.6,
-   "in_tok": 1995,
-   "out_tok": 60
-  },
-  {
-   "observation": "Top photo area shows ABOUT THE SCHOOL label; no How Do I text readable yet.",
-   "decision": "fixate",
-   "x": 200,
-   "y": 420,
-   "belief_present": 45,
-   "fx": 346.0,
-   "fy": 109.4,
-   "in_tok": 2026,
-   "out_tok": 67
-  },
-  {
-   "observation": "Pink panel menu visible but no How Do I text; left items partly seen.",
-   "decision": "fixate",
-   "x": 120,
-   "y": 395,
-   "belief_present": 45,
-   "fx": 223.8,
-   "fy": 425.6,
-   "in_tok": 2069,
-   "out_tok": 58
-  },
-  {
-   "observation": "Pink Education panel items read; no How Do I label visible yet; lower screen unexplored.",
-   "decision": "fixate",
-   "x": 400,
-   "y": 620,
+   "x": 560,
+   "y": 60,
    "belief_present": 60,
-   "fx": 108.3,
-   "fy": 388.7,
-   "in_tok": 2103,
-   "out_tok": 64
+   "fx": 358.9,
+   "fy": 73.2,
+   "in_tok": 1990,
+   "out_tok": 78
   },
   {
-   "observation": "Lower area near gaze shows pink block and partial 'ay' text; no How Do I readable yet.",
+   "observation": "Nav bar shows Information For, Research, Patient Care; 'How Do I?' not readable yet.",
    "decision": "fixate",
-   "x": 370,
-   "y": 640,
-   "belief_present": 45,
-   "fx": 423.2,
-   "fy": 629.9,
-   "in_tok": 2143,
+   "x": 640,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 575.7,
+   "fy": 49.6,
+   "in_tok": 2044,
+   "out_tok": 68
+  },
+  {
+   "observation": "Nav bar visible near top right; 'How Do I?' not yet readable, possibly beyond Find Faculty area.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 40,
+   "belief_present": 60,
+   "fx": 644.5,
+   "fy": 41.1,
+   "in_tok": 2088,
+   "out_tok": 73
+  },
+  {
+   "observation": "Nav bar near top right shows Make a Gift, Faculty, search icon; no How Do I? seen yet.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 20,
+   "belief_present": 55,
+   "fx": 694.0,
+   "fy": 36.8,
+   "in_tok": 2137,
+   "out_tok": 76
+  },
+  {
+   "observation": "Nav bar top shows Get Started, Information For, Make a Gift; 'How Do I?' not yet seen.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 15,
+   "belief_present": 60,
+   "fx": 484.0,
+   "fy": 25.9,
+   "in_tok": 2184,
    "out_tok": 72
   },
   {
-   "observation": "Lower area shows pink arrow button and partial 'day' text; no How Do I label yet.",
+   "observation": "Top nav shows Get Started, Information For, Make a Gift; no How Do I? seen yet",
+   "decision": "fixate",
+   "x": 520,
+   "y": 20,
+   "belief_present": 45,
+   "fx": 590.1,
+   "fy": 20.9,
+   "in_tok": 2232,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top nav has Get Started, Information For, Make a Gift; How Do I? not yet seen.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 12,
+   "belief_present": 55,
+   "fx": 515.9,
+   "fy": 18.8,
+   "in_tok": 2274,
+   "out_tok": 71
+  },
+  {
+   "observation": "Top nav explored; 'How Do I?' not seen yet; unexplored area remains near lower page content.",
    "decision": "fixate",
    "x": 300,
    "y": 600,
    "belief_present": 45,
-   "fx": 365.4,
-   "fy": 642.8,
-   "in_tok": 2186,
+   "fx": 653.1,
+   "fy": 0.0,
+   "in_tok": 2316,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on people photo; lower page content unexplored, no How Do I? seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 55,
+   "fx": 345.4,
+   "fy": 393.4,
+   "in_tok": 2360,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current view shows a Find Today button area; 'How Do I?' not seen, lower page unexplored.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 314.2,
+   "fy": 636.6,
+   "in_tok": 2399,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on lower right laptop image; nothing readable; top nav explored, lower-left areas unexplored.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 780,
+   "belief_present": 45,
+   "fx": 569.3,
+   "fy": 602.4,
+   "in_tok": 2442,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-left area near current gaze shows dark blue block and small text; unexplored bottom region",
+   "decision": "fixate",
+   "x": 200,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 219.7,
+   "fy": 741.4,
+   "in_tok": 2488,
    "out_tok": 64
   },
   {
-   "observation": "Current gaze shows Apply Today heading; no How Do I label seen yet; lower-right unexplored.",
+   "observation": "Current sharp view shows dark blue block with partial links; text cut off, likely menu area. Bottom-left still unclear.",
    "decision": "fixate",
-   "x": 620,
-   "y": 560,
-   "belief_present": 60,
-   "fx": 295.5,
-   "fy": 598.7,
-   "in_tok": 2226,
-   "out_tok": 69
-  },
-  {
-   "observation": "Gaze on right-side photo of men; no readable How Do I label; lower-right area unexplored.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 640,
+   "x": 150,
+   "y": 850,
    "belief_present": 45,
-   "fx": 654.5,
-   "fy": 491.4,
-   "in_tok": 2271,
-   "out_tok": 71
+   "fx": 199.2,
+   "fy": 808.1,
+   "in_tok": 2528,
+   "out_tok": 79
   },
   {
-   "observation": "Right side shows laptop photo; no How Do I label visible; lower-right area still unseen closely.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 700,
-   "belief_present": 45,
-   "fx": 710.1,
-   "fy": 593.9,
-   "in_tok": 2313,
-   "out_tok": 66
-  },
-  {
-   "observation": "Gaze at laptop lower-right; faint text near bottom right reads unclear, possibly lower-right caption.",
-   "decision": "fixate",
-   "x": 700,
-   "y": 790,
-   "belief_present": 55,
-   "fx": 706.6,
-   "fy": 707.6,
-   "in_tok": 2355,
-   "out_tok": 71
-  },
-  {
-   "observation": "Gaze at lower-right caption; text is faint and unclear, no How Do I label seen yet.",
-   "decision": "fixate",
-   "x": 560,
-   "y": 610,
-   "belief_present": 40,
-   "fx": 703.1,
-   "fy": 790.8,
-   "in_tok": 2402,
-   "out_tok": 71
-  },
-  {
-   "observation": "Lower-right caption faint; no How Do I label seen; top-left and top unexplored closely.",
-   "decision": "absent",
-   "x": 595,
-   "y": 590,
-   "belief_present": 15,
-   "fx": 595.3,
-   "fy": 590.5,
-   "in_tok": 2444,
+   "observation": "Current gaze shows an orange button labelled 'How Do I?' at lower left, partly readable.",
+   "decision": "found",
+   "x": 90,
+   "y": 872,
+   "belief_present": 92,
+   "fx": 142.0,
+   "fy": 839.2,
+   "in_tok": 2578,
    "out_tok": 64
   }
  ]

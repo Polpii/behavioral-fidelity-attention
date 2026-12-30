@@ -13,83 +13,91 @@
  "max_steps": 70,
  "persona": {
   "pid": "05c574",
-  "patience": 18,
-  "speed": -0.174,
-  "hasty": 0.063,
+  "patience": 19,
+  "speed": -0.181,
+  "hasty": 0.056,
   "hasty_above_median": false
  },
  "intended": [
   [
-   470.0,
+   545.0,
    335.0
   ],
   [
-   700.0,
-   330.0
-  ],
-  [
-   480.0,
-   440.0
-  ],
-  [
-   378.0,
-   550.0
-  ],
-  [
-   600.0,
-   500.0
-  ],
-  [
-   760.0,
-   470.0
-  ],
-  [
-   300.0,
-   200.0
-  ],
-  [
-   780.0,
-   200.0
+   660.0,
+   340.0
   ],
   [
    400.0,
+   340.0
+  ],
+  [
+   377.0,
+   437.0
+  ],
+  [
+   375.0,
+   545.0
+  ],
+  [
+   383.0,
+   546.0
+  ],
+  [
+   470.0,
+   200.0
+  ],
+  [
+   380.0,
    210.0
   ],
   [
+   720.0,
+   200.0
+  ],
+  [
    760.0,
-   240.0
-  ],
-  [
-   1000.0,
-   470.0
-  ],
-  [
-   1000.0,
-   540.0
-  ],
-  [
-   1100.0,
-   260.0
-  ],
-  [
-   1100.0,
-   600.0
-  ],
-  [
-   1150.0,
-   470.0
-  ],
-  [
-   1100.0,
-   300.0
-  ],
-  [
-   1000.0,
    420.0
+  ],
+  [
+   850.0,
+   400.0
+  ],
+  [
+   925.0,
+   440.0
+  ],
+  [
+   1000.0,
+   330.0
+  ],
+  [
+   1040.0,
+   470.0
+  ],
+  [
+   1000.0,
+   555.0
+  ],
+  [
+   1002.0,
+   565.0
+  ],
+  [
+   1130.0,
+   470.0
+  ],
+  [
+   1100.0,
+   440.0
+  ],
+  [
+   1104.0,
+   300.0
   ]
  ],
- "recorded_at": "2026-12-10T16:36:54+00:00",
- "seconds": 40.8,
+ "recorded_at": "2026-12-30T16:18:54+00:00",
+ "seconds": 42.3,
  "W": 1185,
  "H": 666,
  "fixations": [
@@ -98,277 +106,307 @@
    333.0
   ],
   [
-   478.9,
-   323.3
+   548.5,
+   330.5
   ],
   [
-   714.6,
-   355.4
+   667.4,
+   352.8
   ],
   [
-   469.3,
-   466.4
+   388.5,
+   368.3
   ],
   [
-   394.6,
-   571.6
+   386.3,
+   449.2
   ],
   [
-   619.6,
-   502.7
+   383.7,
+   546.2
   ],
   [
-   770.6,
-   453.3
+   383.1,
+   545.9
   ],
   [
-   417.0,
-   305.1
+   548.1,
+   270.1
   ],
   [
-   803.4,
-   182.8
+   391.0,
+   201.9
   ],
   [
-   422.0,
-   198.0
+   737.9,
+   190.3
   ],
   [
-   787.9,
-   268.3
+   778.9,
+   439.1
   ],
   [
-   971.1,
-   497.8
+   842.0,
+   407.7
   ],
   [
-   999.4,
-   537.9
+   923.9,
+   436.3
   ],
   [
-   1152.7,
-   248.2
+   1023.3,
+   324.8
   ],
   [
-   1088.8,
-   599.3
+   1035.4,
+   469.7
   ],
   [
-   1153.2,
-   485.6
+   1002.1,
+   565.0
   ],
   [
-   1086.2,
-   288.3
+   1002.0,
+   565.0
   ],
   [
-   982.0,
-   434.9
+   1111.8,
+   485.1
+  ],
+  [
+   1105.0,
+   436.2
+  ],
+  [
+   1107.8,
+   297.8
   ]
  ],
  "decision": "absent",
  "answer": [
-  981,
-  434
+  1107,
+  297
  ],
  "steps": [
   {
-   "observation": "Gaze on blurred center; text at left edge reads partially, dark panel with small text; check left panel.",
+   "observation": "Central area shows a partial text label near left edge and a red flag card; target not yet read.",
    "decision": "fixate",
-   "x": 470,
+   "x": 545,
    "y": 335,
-   "belief_present": 40,
+   "belief_present": 50,
    "fx": 592.5,
    "fy": 333.0,
    "in_tok": 1956,
-   "out_tok": 67
+   "out_tok": 61
   },
   {
-   "observation": "Gaze on Kids Pedia panel; text readable but not target; check the TuTiTu English panel next",
+   "observation": "Central area shows partial 'Pedia' text left and a red flag card right; target not read yet.",
    "decision": "fixate",
-   "x": 700,
-   "y": 330,
-   "belief_present": 40,
-   "fx": 478.9,
-   "fy": 323.3,
-   "in_tok": 2012,
-   "out_tok": 68
-  },
-  {
-   "observation": "TuTiTu Language Learn English to Chinese panel visible; not target. Need to check other panels.",
-   "decision": "fixate",
-   "x": 480,
-   "y": 440,
-   "belief_present": 55,
-   "fx": 714.6,
-   "fy": 355.4,
-   "in_tok": 2056,
-   "out_tok": 72
-  },
-  {
-   "observation": "Gaze on eLearn Box panel; not target. Hoopla tile below is unread.",
-   "decision": "fixate",
-   "x": 378,
-   "y": 550,
+   "x": 660,
+   "y": 340,
    "belief_present": 60,
-   "fx": 469.3,
-   "fy": 466.4,
-   "in_tok": 2099,
-   "out_tok": 63
+   "fx": 548.5,
+   "fy": 330.5,
+   "in_tok": 2006,
+   "out_tok": 64
   },
   {
-   "observation": "Hoopla Kidz panel under gaze, not target; no appu series visible yet",
-   "decision": "fixate",
-   "x": 600,
-   "y": 500,
-   "belief_present": 45,
-   "fx": 394.6,
-   "fy": 571.6,
-   "in_tok": 2138,
-   "out_tok": 66
-  },
-  {
-   "observation": "Current gaze shows TuTiTu panel bottom; target text not yet seen. Check remaining tiles.",
-   "decision": "fixate",
-   "x": 760,
-   "y": 470,
-   "belief_present": 55,
-   "fx": 619.6,
-   "fy": 502.7,
-   "in_tok": 2175,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze on TuTiTu SO panel bottom-right; text unreadable, no appu series seen yet.",
-   "decision": "fixate",
-   "x": 300,
-   "y": 200,
-   "belief_present": 45,
-   "fx": 770.6,
-   "fy": 453.3,
-   "in_tok": 2221,
-   "out_tok": 70
-  },
-  {
-   "observation": "Gaze on Kids Pedia tile; no appu series seen yet, remaining tiles unchecked at top and right.",
-   "decision": "fixate",
-   "x": 780,
-   "y": 200,
-   "belief_present": 60,
-   "fx": 417.0,
-   "fy": 305.1,
-   "in_tok": 2267,
-   "out_tok": 73
-  },
-  {
-   "observation": "Gaze on TuTiTu Language panel top; text readable but not appu series; remaining tiles unchecked",
+   "observation": "Central card reads TuTiTu Language, not appu series; peripheral blur hides other labels.",
    "decision": "fixate",
    "x": 400,
-   "y": 210,
-   "belief_present": 50,
-   "fx": 803.4,
-   "fy": 182.8,
-   "in_tok": 2316,
-   "out_tok": 70
-  },
-  {
-   "observation": "KidsTV 123 tile under gaze, not target; remaining tiles unchecked on right side",
-   "decision": "fixate",
-   "x": 760,
-   "y": 240,
+   "y": 340,
    "belief_present": 60,
-   "fx": 422.0,
-   "fy": 198.0,
-   "in_tok": 2362,
+   "fx": 667.4,
+   "fy": 352.8,
+   "in_tok": 2046,
    "out_tok": 65
   },
   {
-   "observation": "Checked most left and center tiles; right side tiles and bottom-right remain unread.",
+   "observation": "Kids Pedia card sharp; next card below shows partial text 'elu' not target yet.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 470,
-   "belief_present": 55,
-   "fx": 787.9,
-   "fy": 268.3,
-   "in_tok": 2403,
+   "x": 377,
+   "y": 437,
+   "belief_present": 60,
+   "fx": 388.5,
+   "fy": 368.3,
+   "in_tok": 2087,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current card reads Eleanor Box, not appu series; bottom card partially visible below.",
+   "decision": "fixate",
+   "x": 375,
+   "y": 545,
+   "belief_present": 60,
+   "fx": 386.3,
+   "fy": 449.2,
+   "in_tok": 2127,
    "out_tok": 62
   },
   {
-   "observation": "Gaze on TuTiTu Specials tile bottom-right; text partly visible, not yet clearly appu series.",
+   "observation": "Bottom card shows colorful cartoon image with partial text 'HOO...KIDZ'; label not fully read yet.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 540,
-   "belief_present": 45,
-   "fx": 971.1,
-   "fy": 497.8,
-   "in_tok": 2440,
-   "out_tok": 73
+   "x": 383,
+   "y": 546,
+   "belief_present": 55,
+   "fx": 383.7,
+   "fy": 546.2,
+   "in_tok": 2165,
+   "out_tok": 74
   },
   {
-   "observation": "Gaze on TuTiTu Specials tile; right edge tiles unchecked, appu series not seen yet",
+   "observation": "Bottom card reads 'HOO...KIDZ', not appu series; top card above Kids Pedia is blank.",
    "decision": "fixate",
-   "x": 1100,
-   "y": 260,
+   "x": 470,
+   "y": 200,
    "belief_present": 35,
-   "fx": 999.4,
-   "fy": 537.9,
-   "in_tok": 2488,
-   "out_tok": 76
+   "fx": 383.1,
+   "fy": 545.9,
+   "in_tok": 2215,
+   "out_tok": 72
   },
   {
-   "observation": "Right edge tile under gaze shows Toy video; appu series text not visible; lower right partly unchecked.",
+   "observation": "Top card above Kids Pedia has partial blurred label; need to check it.",
    "decision": "fixate",
-   "x": 1100,
-   "y": 600,
-   "belief_present": 35,
-   "fx": 1152.7,
-   "fy": 248.2,
-   "in_tok": 2535,
-   "out_tok": 70
+   "x": 380,
+   "y": 210,
+   "belief_present": 60,
+   "fx": 548.1,
+   "fy": 270.1,
+   "in_tok": 2263,
+   "out_tok": 58
   },
   {
-   "observation": "Bottom-right corner under gaze is dark; right tiles partly unread, no appu series seen yet.",
+   "observation": "Kids TV card read, not appu series; right-side cards still unchecked.",
    "decision": "fixate",
-   "x": 1150,
-   "y": 470,
+   "x": 720,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 391.0,
+   "fy": 201.9,
+   "in_tok": 2297,
+   "out_tok": 268
+  },
+  {
+   "observation": "Gaze on TuTiTu card; right-side cards and lower-right card still unchecked.",
+   "decision": "fixate",
+   "x": 760,
+   "y": 420,
    "belief_present": 45,
-   "fx": 1088.8,
-   "fy": 599.3,
-   "in_tok": 2581,
-   "out_tok": 69
+   "fx": 737.9,
+   "fy": 190.3,
+   "in_tok": 2331,
+   "out_tok": 64
   },
   {
-   "observation": "Right edge tiles partly unread; top-right tile and lower right remain; no appu series seen yet.",
+   "observation": "Gaze on lower-right red card with text partly visible; label not read yet, still unchecked cards remain.",
    "decision": "fixate",
-   "x": 1100,
-   "y": 300,
-   "belief_present": 40,
-   "fx": 1153.2,
-   "fy": 485.6,
-   "in_tok": 2626,
+   "x": 850,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 778.9,
+   "fy": 439.1,
+   "in_tok": 2371,
    "out_tok": 68
   },
   {
-   "observation": "Right tiles checked mostly; top-right Toy tile and bottom-right region read; no appu series seen yet",
+   "observation": "Right edge card at far right partially visible with blue text; unchecked, need to read label.",
    "decision": "fixate",
-   "x": 1000,
-   "y": 420,
-   "belief_present": 35,
-   "fx": 1086.2,
-   "fy": 288.3,
-   "in_tok": 2670,
-   "out_tok": 71
+   "x": 925,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 842.0,
+   "fy": 407.7,
+   "in_tok": 2415,
+   "out_tok": 66
   },
   {
-   "observation": "Most tiles checked; no appu series text seen; right edge partly unread, giving up soon.",
+   "observation": "Gaze on right-edge card showing blue 10 min; label still unread, need to check its text.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 923.9,
+   "fy": 436.3,
+   "in_tok": 2452,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current card at right is TuTiTu Spanish; remaining unchecked cards are lower-right and top-left area; no appu series seen yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 1023.3,
+   "fy": 324.8,
+   "in_tok": 2493,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on lower-right card with ball image; label text at bottom is blurred, unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 555,
+   "belief_present": 35,
+   "fx": 1035.4,
+   "fy": 469.7,
+   "in_tok": 2550,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on TuTiTu Specials card; label reads Sweets, not appu series. Upper-left and far-right cards unchecked.",
+   "decision": "fixate",
+   "x": 1002,
+   "y": 565,
+   "belief_present": 40,
+   "fx": 1002.1,
+   "fy": 565.0,
+   "in_tok": 2590,
+   "out_tok": 80
+  },
+  {
+   "observation": "Lower-right card read as TuTiTu Specials Sweets; no appu series seen; far-right area unchecked.",
+   "decision": "fixate",
+   "x": 1130,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 1002.0,
+   "fy": 565.0,
+   "in_tok": 2646,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on far-right card with candy image; label still unread, cards mostly checked, no appu series seen.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 440,
+   "belief_present": 35,
+   "fx": 1111.8,
+   "fy": 485.1,
+   "in_tok": 2695,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze on candy card; label still unread. Most cards checked, no appu series seen yet.",
+   "decision": "fixate",
+   "x": 1104,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1105.0,
+   "fy": 436.2,
+   "in_tok": 2740,
+   "out_tok": 66
+  },
+  {
+   "observation": "Far-right card still blurry; most cards checked, no appu series label seen yet.",
    "decision": "absent",
-   "x": 981,
-   "y": 434,
-   "belief_present": 12,
-   "fx": 982.0,
-   "fy": 434.9,
-   "in_tok": 2716,
-   "out_tok": 63
+   "x": 1107,
+   "y": 297,
+   "belief_present": 8,
+   "fx": 1107.8,
+   "fy": 297.8,
+   "in_tok": 2782,
+   "out_tok": 60
   }
  ]
 }

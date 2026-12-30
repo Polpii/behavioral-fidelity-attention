@@ -1,0 +1,222 @@
+{
+ "agent": "E",
+ "task_id": "8ed8ac_V5kzAQ-KcP__decoy",
+ "cue": "t",
+ "run": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "prompt_hash": "b193166dd6",
+ "landing_sd": 0.1,
+ "tag": "redesign",
+ "periphery_slope": 2.5,
+ "crowding": 3.5,
+ "max_steps": 70,
+ "persona": {
+  "pid": "c82cbb",
+  "patience": 17,
+  "speed": 0.413,
+  "hasty": 0.355,
+  "hasty_above_median": true
+ },
+ "intended": [
+  [
+   300.0,
+   120.0
+  ],
+  [
+   700.0,
+   330.0
+  ],
+  [
+   900.0,
+   200.0
+  ],
+  [
+   872.0,
+   280.0
+  ],
+  [
+   820.0,
+   160.0
+  ],
+  [
+   800.0,
+   362.0
+  ],
+  [
+   813.0,
+   500.0
+  ],
+  [
+   813.0,
+   570.0
+  ],
+  [
+   830.0,
+   603.0
+  ]
+ ],
+ "recorded_at": "2026-12-10T16:27:25+00:00",
+ "seconds": 26.2,
+ "W": 1151,
+ "H": 667,
+ "fixations": [
+  [
+   575.5,
+   333.5
+  ],
+  [
+   238.1,
+   214.8
+  ],
+  [
+   690.7,
+   337.5
+  ],
+  [
+   872.1,
+   206.8
+  ],
+  [
+   865.2,
+   289.1
+  ],
+  [
+   818.1,
+   158.3
+  ],
+  [
+   813.1,
+   378.9
+  ],
+  [
+   813.1,
+   509.6
+  ],
+  [
+   817.7,
+   559.7
+  ],
+  [
+   827.1,
+   598.1
+  ]
+ ],
+ "decision": "found",
+ "answer": [
+  828,
+  603
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows light panels; top dark-blue band, no readable text yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 575.5,
+   "fy": 333.5,
+   "in_tok": 1946,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze at a small Up/Down spinner control; nearby text unreadable, target not yet seen.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 238.1,
+   "fy": 214.8,
+   "in_tok": 1997,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows blank white panel; no target text visible yet in sharp region.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 690.7,
+   "fy": 337.5,
+   "in_tok": 2040,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows Win: Opacity Up item; target Monitor:Off not seen yet, list below may contain it.",
+   "decision": "fixate",
+   "x": 872,
+   "y": 280,
+   "belief_present": 60,
+   "fx": 872.1,
+   "fy": 206.8,
+   "in_tok": 2076,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows Send Key, Run Command, Send Text; no Monitor:Off visible here.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 160,
+   "belief_present": 45,
+   "fx": 865.2,
+   "fy": 289.1,
+   "in_tok": 2125,
+   "out_tok": 68
+  },
+  {
+   "observation": "Sharp region shows Enable checkbox and empty text box; Monitor:Off not visible yet, list below unread.",
+   "decision": "fixate",
+   "x": 800,
+   "y": 362,
+   "belief_present": 55,
+   "fx": 818.1,
+   "fy": 158.3,
+   "in_tok": 2169,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze shows Volume and Media items; no Monitor:Off yet, list continues below.",
+   "decision": "fixate",
+   "x": 813,
+   "y": 500,
+   "belief_present": 60,
+   "fx": 813.1,
+   "fy": 378.9,
+   "in_tok": 2217,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows Media and Win: Opacity items; Monitor:Off not seen, list below unread.",
+   "decision": "fixate",
+   "x": 813,
+   "y": 570,
+   "belief_present": 55,
+   "fx": 813.1,
+   "fy": 509.6,
+   "in_tok": 2258,
+   "out_tok": 69
+  },
+  {
+   "observation": "Monitor:Off appears in the list just below the gaze point, partly visible in periphery.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 603,
+   "belief_present": 80,
+   "fx": 817.7,
+   "fy": 559.7,
+   "in_tok": 2303,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze is near Monitor:Off text, red circle encloses it; looks like target",
+   "decision": "found",
+   "x": 828,
+   "y": 603,
+   "belief_present": 92,
+   "fx": 827.1,
+   "fy": 598.1,
+   "in_tok": 2342,
+   "out_tok": 60
+  }
+ ]
+}

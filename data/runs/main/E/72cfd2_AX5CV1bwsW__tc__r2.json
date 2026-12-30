@@ -13,23 +13,59 @@
  "max_steps": 70,
  "persona": {
   "pid": "05c574",
-  "patience": 18,
-  "speed": -0.174,
-  "hasty": 0.063,
+  "patience": 19,
+  "speed": -0.181,
+  "hasty": 0.056,
   "hasty_above_median": false
  },
  "intended": [
   [
-   300.0,
-   330.0
+   660.0,
+   345.0
   ],
   [
-   230.0,
-   330.0
+   480.0,
+   335.0
+  ],
+  [
+   380.0,
+   470.0
+  ],
+  [
+   373.0,
+   556.0
+  ],
+  [
+   700.0,
+   460.0
+  ],
+  [
+   850.0,
+   300.0
+  ],
+  [
+   1000.0,
+   300.0
+  ],
+  [
+   1120.0,
+   440.0
+  ],
+  [
+   1120.0,
+   500.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   720.0,
+   567.0
   ]
  ],
- "recorded_at": "2026-12-10T15:39:19+00:00",
- "seconds": 7.2,
+ "recorded_at": "2026-12-30T16:16:04+00:00",
+ "seconds": 27.5,
  "W": 1185,
  "H": 666,
  "fixations": [
@@ -38,52 +74,187 @@
    333.0
   ],
   [
-   321.3,
-   302.0
+   665.0,
+   338.4
   ],
   [
-   236.3,
-   341.0
+   492.2,
+   356.2
+  ],
+  [
+   373.1,
+   486.9
+  ],
+  [
+   382.3,
+   568.1
+  ],
+  [
+   730.2,
+   464.2
+  ],
+  [
+   864.9,
+   276.4
+  ],
+  [
+   1030.0,
+   327.0
+  ],
+  [
+   1128.9,
+   433.4
+  ],
+  [
+   1123.7,
+   498.0
+  ],
+  [
+   1010.4,
+   480.5
+  ],
+  [
+   690.1,
+   595.7
   ]
  ],
- "decision": "found",
+ "decision": "absent",
  "answer": [
-  236,
-  330
+  690,
+  595
  ],
  "steps": [
   {
-   "observation": "Center shows a dark blurred panel edge and a flag/English button; no readable target yet.",
+   "observation": "Blurred centre shows dark panel edge and a red-yellow flag element; text unreadable in periphery.",
    "decision": "fixate",
-   "x": 300,
-   "y": 330,
+   "x": 660,
+   "y": 345,
    "belief_present": 50,
    "fx": 592.5,
    "fy": 333.0,
    "in_tok": 1956,
-   "out_tok": 63
+   "out_tok": 69
   },
   {
-   "observation": "Current gaze shows KIDS PEDIA tile; text reads differently. Left-middle tile has faint 'appu series'-like text near x 230,y 330 but unclear.",
+   "observation": "Current fixation shows TuTiTu Language card; not the target. Blue-ish panel at left with faint text 'ia' near x=505.",
    "decision": "fixate",
-   "x": 230,
-   "y": 330,
-   "belief_present": 40,
-   "fx": 321.3,
-   "fy": 302.0,
-   "in_tok": 2008,
-   "out_tok": 92
+   "x": 480,
+   "y": 335,
+   "belief_present": 45,
+   "fx": 665.0,
+   "fy": 338.4,
+   "in_tok": 2014,
+   "out_tok": 84
   },
   {
-   "observation": "Current gaze shows Appu Series label clearly on left-middle tile, matches target text.",
-   "decision": "found",
-   "x": 236,
-   "y": 330,
-   "belief_present": 95,
-   "fx": 236.3,
-   "fy": 341.0,
-   "in_tok": 2076,
-   "out_tok": 61
+   "observation": "Current view shows Kids Pedia card and CLEARN text; no appu series label visible yet.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 492.2,
+   "fy": 356.2,
+   "in_tok": 2069,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current view shows Learn Box card; no appu series label readable yet.",
+   "decision": "fixate",
+   "x": 373,
+   "y": 556,
+   "belief_present": 60,
+   "fx": 373.1,
+   "fy": 486.9,
+   "in_tok": 2110,
+   "out_tok": 56
+  },
+  {
+   "observation": "Current view shows Hooray Kidz card; label partly visible, not appu series.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 460,
+   "belief_present": 60,
+   "fx": 382.3,
+   "fy": 568.1,
+   "in_tok": 2142,
+   "out_tok": 60
+  },
+  {
+   "observation": "Current gaze shows a colourful card with music notes; not the appu series label.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 730.2,
+   "fy": 464.2,
+   "in_tok": 2178,
+   "out_tok": 58
+  },
+  {
+   "observation": "Current view shows TuTiTu Language card with flags; no appu series label visible here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 864.9,
+   "fy": 276.4,
+   "in_tok": 2212,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows TuTiTu Spanish card; not the appu series label. Remaining unchecked area at right edge.",
+   "decision": "fixate",
+   "x": 1120,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 1030.0,
+   "fy": 327.0,
+   "in_tok": 2250,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current view shows a candy-striped card at right edge; label not readable yet.",
+   "decision": "fixate",
+   "x": 1120,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 1128.9,
+   "fy": 433.4,
+   "in_tok": 2299,
+   "out_tok": 64
+  },
+  {
+   "observation": "Candy-striped card at right edge checked; label at bottom still unreadable, text 'FESTS' visible.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 1123.7,
+   "fy": 498.0,
+   "in_tok": 2334,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom-right card label reads FESTS, not appu series; bottom-left card label unchecked.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 567,
+   "belief_present": 45,
+   "fx": 1010.4,
+   "fy": 480.5,
+   "in_tok": 2381,
+   "out_tok": 215
+  },
+  {
+   "observation": "Current gaze shows TuTiTu Songs recycling card; label is not appu series; remaining unchecked areas are few.",
+   "decision": "absent",
+   "x": 690,
+   "y": 595,
+   "belief_present": 10,
+   "fx": 690.1,
+   "fy": 595.7,
+   "in_tok": 2423,
+   "out_tok": 73
   }
  ]
 }

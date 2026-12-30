@@ -13,23 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "c82cbb",
-  "patience": 17,
-  "speed": 0.413,
-  "hasty": 0.355,
+  "patience": 16,
+  "speed": 0.411,
+  "hasty": 0.363,
   "hasty_above_median": true
  },
  "intended": [
   [
    700.0,
    520.0
-  ],
-  [
-   640.0,
-   541.0
   ]
  ],
- "recorded_at": "2026-12-10T16:28:47+00:00",
- "seconds": 5.8,
+ "recorded_at": "2026-12-30T16:06:56+00:00",
+ "seconds": 3.1,
  "W": 887,
  "H": 667,
  "fixations": [
@@ -40,10 +36,6 @@
   [
    695.5,
    564.1
-  ],
-  [
-   628.4,
-   538.3
   ]
  ],
  "decision": "found",
@@ -53,37 +45,26 @@
  ],
  "steps": [
   {
-   "observation": "Blurred Google logo at centre; peripheral layout shows no obvious settings link yet.",
+   "observation": "Google logo visible in centre; peripheral blur, no readable Settings link yet.",
    "decision": "fixate",
    "x": 700,
    "y": 520,
-   "belief_present": 50,
+   "belief_present": 40,
    "fx": 443.5,
    "fy": 333.5,
    "in_tok": 1701,
-   "out_tok": 64
+   "out_tok": 61
   },
   {
-   "observation": "Current gaze shows a box near bottom-right reading Settings, likely the target, but text is small.",
-   "decision": "fixate",
-   "x": 640,
-   "y": 541,
-   "belief_present": 70,
-   "fx": 695.5,
-   "fy": 564.1,
-   "in_tok": 1754,
-   "out_tok": 65
-  },
-  {
-   "observation": "Settings item with gear icon visible in orange box near bottom-right, gaze on it",
+   "observation": "Settings label visible near bottom-right, inside red circle, below Remove ads.",
    "decision": "found",
    "x": 651,
    "y": 541,
-   "belief_present": 90,
-   "fx": 628.4,
-   "fy": 538.3,
-   "in_tok": 1795,
-   "out_tok": 64
+   "belief_present": 92,
+   "fx": 695.5,
+   "fy": 564.1,
+   "in_tok": 1751,
+   "out_tok": 63
   }
  ]
 }

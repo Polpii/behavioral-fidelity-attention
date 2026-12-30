@@ -13,19 +13,19 @@
  "max_steps": 70,
  "persona": {
   "pid": "4a02b6",
-  "patience": 21,
-  "speed": -0.197,
-  "hasty": 0.07,
+  "patience": 20,
+  "speed": -0.202,
+  "hasty": 0.073,
   "hasty_above_median": false
  },
  "intended": [
   [
    206.0,
-   200.0
+   250.0
   ]
  ],
- "recorded_at": "2026-12-10T16:39:05+00:00",
- "seconds": 2.6,
+ "recorded_at": "2026-12-30T16:20:13+00:00",
+ "seconds": 3.4,
  "W": 412,
  "H": 732,
  "fixations": [
@@ -34,37 +34,37 @@
    366.0
   ],
   [
-   237.5,
-   213.5
+   228.0,
+   259.4
   ]
  ],
  "decision": "found",
  "answer": [
-  237,
+  218,
   228
  ],
  "steps": [
   {
-   "observation": "Gaze on Nursing/Pumping area; text readable nearby but target Measurements not seen yet.",
+   "observation": "Central area shows Nursing and Pumping labels; Measurements not yet seen, check below Pumping.",
    "decision": "fixate",
    "x": 206,
-   "y": 200,
-   "belief_present": 60,
+   "y": 250,
+   "belief_present": 50,
    "fx": 206.0,
    "fy": 366.0,
    "in_tok": 1328,
    "out_tok": 68
   },
   {
-   "observation": "Current gaze lands on Measurements label, which is clearly readable in the circle.",
+   "observation": "Measurements label is visible under the gaze circle near top, sharp enough to confirm.",
    "decision": "found",
-   "x": 237,
+   "x": 218,
    "y": 228,
    "belief_present": 95,
-   "fx": 237.5,
-   "fy": 213.5,
+   "fx": 228.0,
+   "fy": 259.4,
    "in_tok": 1385,
-   "out_tok": 63
+   "out_tok": 65
   }
  ]
 }

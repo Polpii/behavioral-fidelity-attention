@@ -15,21 +15,53 @@
   "pid": "916ea3",
   "patience": 38,
   "speed": 0.032,
-  "hasty": 0.115,
-  "hasty_above_median": false
+  "hasty": 0.121,
+  "hasty_above_median": true
  },
  "intended": [
   [
    300.0,
-   500.0
+   520.0
   ],
   [
    1000.0,
+   200.0
+  ],
+  [
+   1180.0,
+   420.0
+  ],
+  [
+   1000.0,
+   250.0
+  ],
+  [
+   700.0,
+   560.0
+  ],
+  [
+   300.0,
+   150.0
+  ],
+  [
+   180.0,
+   250.0
+  ],
+  [
+   1080.0,
    600.0
+  ],
+  [
+   1150.0,
+   600.0
+  ],
+  [
+   1068.0,
+   497.0
   ]
  ],
- "recorded_at": "2026-12-10T16:29:03+00:00",
- "seconds": 6.3,
+ "recorded_at": "2026-12-30T16:07:25+00:00",
+ "seconds": 23.9,
  "W": 1230,
  "H": 667,
  "fixations": [
@@ -38,52 +70,172 @@
    333.5
   ],
   [
-   289.3,
-   502.4
+   289.0,
+   522.5
   ],
   [
-   1104.9,
-   530.9
+   1114.2,
+   124.8
+  ],
+  [
+   1162.6,
+   386.0
+  ],
+  [
+   1030.2,
+   211.3
+  ],
+  [
+   685.5,
+   543.7
+  ],
+  [
+   373.9,
+   142.8
+  ],
+  [
+   182.2,
+   241.2
+  ],
+  [
+   1000.9,
+   559.6
+  ],
+  [
+   1129.7,
+   590.0
+  ],
+  [
+   1072.7,
+   503.7
   ]
  ],
  "decision": "found",
  "answer": [
-  1066,
+  1068,
   497
  ],
  "steps": [
   {
-   "observation": "Blurred abstract screen with a lip-print graphic at centre; no readable text in periphery.",
+   "observation": "Blurred periphery shows a lip-print blob at centre; no readable Undo label yet.",
    "decision": "fixate",
    "x": 300,
-   "y": 500,
+   "y": 520,
    "belief_present": 50,
    "fx": 615.0,
    "fy": 333.5,
-   "in_tok": 1969,
-   "out_tok": 65
+   "in_tok": 1982,
+   "out_tok": 64
   },
   {
-   "observation": "Peripheral view shows blurred scene with trees and lip graphic; no readable Undo button yet.",
+   "observation": "Peripheral view shows trees and a grey landscape at left; no readable Undo label nearby.",
    "decision": "fixate",
    "x": 1000,
-   "y": 600,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 289.0,
+   "fy": 522.5,
+   "in_tok": 2035,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows a blue-white area with a small image edge; no readable Undo label here.",
+   "decision": "fixate",
+   "x": 1180,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 1114.2,
+   "fy": 124.8,
+   "in_tok": 2077,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at pie menu with Pencil and Highlight Pen labels; no Undo label readable yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 1162.6,
+   "fy": 386.0,
+   "in_tok": 2117,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on a diagonal ruler; no readable Undo label; unchecked areas remain at bottom and left.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 560,
    "belief_present": 60,
-   "fx": 289.3,
-   "fy": 502.4,
-   "in_tok": 2023,
+   "fx": 1030.2,
+   "fy": 211.3,
+   "in_tok": 2163,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze shows ruler and grey area; no Undo label visible; unchecked regions remain top-left and bottom-right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 685.5,
+   "fy": 543.7,
+   "in_tok": 2210,
+   "out_tok": 75
+  },
+  {
+   "observation": "Current view shows snowy mountain image; no Undo label readable; unchecked top-left and bottom-right areas remain.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 250,
+   "belief_present": 60,
+   "fx": 373.9,
+   "fy": 142.8,
+   "in_tok": 2261,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze on mountain image; unchecked regions remain at bottom-right and top-right corners.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 182.2,
+   "fy": 241.2,
+   "in_tok": 2310,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows bottom-right blue area; no readable Undo label yet, unchecked corners remain.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 1000.9,
+   "fy": 559.6,
+   "in_tok": 2353,
    "out_tok": 68
   },
   {
-   "observation": "Undo button with orange highlight visible in sharp view near gaze, labelled Undo.",
-   "decision": "found",
-   "x": 1066,
+   "observation": "Pie menu has an orange-outlined icon near bottom-left; label may read Undo.",
+   "decision": "fixate",
+   "x": 1068,
    "y": 497,
-   "belief_present": 95,
-   "fx": 1104.9,
-   "fy": 530.9,
-   "in_tok": 2067,
-   "out_tok": 62
+   "belief_present": 60,
+   "fx": 1129.7,
+   "fy": 590.0,
+   "in_tok": 2397,
+   "out_tok": 179
+  },
+  {
+   "observation": "Orange-outlined icon in pie menu at gaze appears to read Undo; verify closely.",
+   "decision": "found",
+   "x": 1068,
+   "y": 497,
+   "belief_present": 85,
+   "fx": 1072.7,
+   "fy": 503.7,
+   "in_tok": 2437,
+   "out_tok": 69
   }
  ]
 }

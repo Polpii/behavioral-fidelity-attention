@@ -47,3 +47,12 @@ The persona bug (354 test-screen searches counted) is fixed. Agent E's eval and 
 fixed personas. Old and new results are both reported, whichever looks better. This is separate from the answer above.
 
 Budget for everything: a few dollars at Claude Haiku 5.5 list price ($0.10 / $0.50 per million tokens).
+
+## Addendum, 2026-12-30: rerun rule (written before the agent E rerun, after probe 1 was analysed)
+
+Only the agent E episodes whose persona text changed with the fix are rerun: 138 of 288 eval episodes and 210 of 432
+redesign episodes. The others were run with a byte-identical prompt (same participant, same prompt hash
+`b193166dd6`, same model id), so they stay. The choice depends only on the persona text, never on an outcome. The
+replaced episodes are kept in `data/runs/main_before_persona_fix` and `data/runs/redesign_before_persona_fix`.
+A first launch of probe 1 ran out of memory before saving any episode; the script was fixed (bounded number of live
+episodes) and the whole probe was run again. The permutation code was vectorised, same statistic.

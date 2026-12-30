@@ -196,6 +196,7 @@ async def main():
     ap.add_argument("--concurrency", type=int, default=8)
     ap.add_argument("--tag", default="main"); ap.add_argument("--slope", type=float, default=None)
     ap.add_argument("--present-only", action="store_true")
+    ap.add_argument("--max-cost", type=float, default=None, help="start no new episode past this list-price cost ($)")
     ap.add_argument("--crowd", type=float, default=None); ap.add_argument("--run-offset", type=int, default=0)
     a = ap.parse_args()
     src = PROCESSED / ("tasks_redesign.json" if a.split == "redesign" else "tasks.json")
@@ -220,6 +221,9 @@ async def main():
         nonlocal done
         try:
             async with ep_sem:
+                spent = R.usage["input"] / 1e6 * 0.10 + R.usage["output"] / 1e6 * 0.50
+                if a.max_cost is not None and spent > a.max_cost:
+                    return
                 await R.episode(*j)
         except Exception as e:
             print("FAILED", j[0], j[1]["task_id"], j[2], repr(e)[:200])

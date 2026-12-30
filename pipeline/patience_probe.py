@@ -117,16 +117,18 @@ async def main():
         return
     R = Runner(a.concurrency, a.tag)
     t0, done, failed = time.time(), 0, 0
+    live = asyncio.Semaphore(a.concurrency)   # at most this many episodes hold an image and its pyramid at once
 
     async def one(j):
         nonlocal done, failed
-        if cost_of(R.usage) > a.max_cost:
-            return
-        try:
-            await episode(R, j[0], a.probe, j[1], j[2], a.tag)
-        except Exception as e:  # noqa: BLE001
-            failed += 1
-            print("FAILED", j[0]["task_id"], j[1], j[2], repr(e)[:120], flush=True)
+        async with live:
+            if cost_of(R.usage) > a.max_cost:
+                return
+            try:
+                await episode(R, j[0], a.probe, j[1], j[2], a.tag)
+            except Exception as e:  # noqa: BLE001
+                failed += 1
+                print("FAILED", j[0]["task_id"], j[1], j[2], repr(e)[:120], flush=True)
         done += 1
         if done % 20 == 0 or done == len(todo):
             print(f"{done}/{len(todo)} episodes | {R.usage['calls']} calls | ${cost_of(R.usage):.3f} | "

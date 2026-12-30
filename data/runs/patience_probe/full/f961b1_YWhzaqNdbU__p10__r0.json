@@ -1,0 +1,430 @@
+{
+ "probe": "full",
+ "task_id": "f961b1_YWhzaqNdbU",
+ "absent": true,
+ "cue": "t",
+ "rep": 0,
+ "patience": 10,
+ "persona_pid": "e1d506",
+ "speed": "slow",
+ "hasty_above_median": true,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1350,
+ "H": 900,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:21:54+00:00",
+ "seconds": 46.9,
+ "first_decision": "fixate",
+ "first_xy": [
+  640,
+  410
+ ],
+ "n_fix": 21,
+ "decision": "absent",
+ "intended": [
+  [
+   640.0,
+   410.0
+  ],
+  [
+   620.0,
+   490.0
+  ],
+  [
+   590.0,
+   552.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   600.0,
+   640.0
+  ],
+  [
+   633.0,
+   470.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   640.0,
+   780.0
+  ],
+  [
+   648.0,
+   784.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   600.0,
+   200.0
+  ],
+  [
+   600.0,
+   150.0
+  ],
+  [
+   480.0,
+   60.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   600.0,
+   870.0
+  ],
+  [
+   700.0,
+   870.0
+  ],
+  [
+   700.0,
+   880.0
+  ],
+  [
+   698.0,
+   880.0
+  ]
+ ],
+ "fixations": [
+  [
+   675.0,
+   450.0
+  ],
+  [
+   639.8,
+   407.1
+  ],
+  [
+   624.9,
+   485.2
+  ],
+  [
+   599.4,
+   541.3
+  ],
+  [
+   602.8,
+   294.1
+  ],
+  [
+   633.1,
+   673.8
+  ],
+  [
+   639.0,
+   474.9
+  ],
+  [
+   653.5,
+   691.8
+  ],
+  [
+   648.5,
+   784.3
+  ],
+  [
+   648.0,
+   784.0
+  ],
+  [
+   603.0,
+   568.3
+  ],
+  [
+   591.4,
+   221.2
+  ],
+  [
+   599.1,
+   149.9
+  ],
+  [
+   476.3,
+   68.1
+  ],
+  [
+   994.4,
+   144.8
+  ],
+  [
+   731.1,
+   608.8
+  ],
+  [
+   358.2,
+   792.2
+  ],
+  [
+   574.7,
+   840.7
+  ],
+  [
+   705.1,
+   856.7
+  ],
+  [
+   698.0,
+   875.2
+  ],
+  [
+   698.0,
+   879.8
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Central links visible: partial 'Reference' above, 'Development, Site Prom' and 'Reviews' below; none read as Results yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 410,
+   "belief_present": 50,
+   "fx": 675.0,
+   "fy": 450.0,
+   "in_tok": 2550,
+   "out_tok": 79
+  },
+  {
+   "observation": "Central links read as 'Commands Reference' and 'Web Development'; no Results yet, check nearby links.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 490,
+   "belief_present": 55,
+   "fx": 639.8,
+   "fy": 407.1,
+   "in_tok": 2618,
+   "out_tok": 74
+  },
+  {
+   "observation": "Central links read as Commands Reference, Web Development, Technical Reviews; no Results yet. Check lower links.",
+   "decision": "fixate",
+   "x": 590,
+   "y": 552,
+   "belief_present": 45,
+   "fx": 624.9,
+   "fy": 485.2,
+   "in_tok": 2663,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current fixation shows 'Apache Web Server' link; no Results link read yet, check upper or lower areas.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 599.4,
+   "fy": 541.3,
+   "in_tok": 2710,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current fixation shows heading 'Tutorials' and paragraph text; no Results link visible here yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 602.8,
+   "fy": 294.1,
+   "in_tok": 2756,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current fixation shows lower links about time and currency; no Results link read yet.",
+   "decision": "fixate",
+   "x": 633,
+   "y": 470,
+   "belief_present": 60,
+   "fx": 633.1,
+   "fy": 673.8,
+   "in_tok": 2800,
+   "out_tok": 58
+  },
+  {
+   "observation": "Central links read as Commands Reference, Web Development, Technical Reviews; lower links unread; no Results yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 639.0,
+   "fy": 474.9,
+   "in_tok": 2834,
+   "out_tok": 71
+  },
+  {
+   "observation": "Lower links read about time, currency, decimal places; no Results link seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 653.5,
+   "fy": 691.8,
+   "in_tok": 2881,
+   "out_tok": 59
+  },
+  {
+   "observation": "Lower links about currency, numbers and files visible; no Results link read yet.",
+   "decision": "fixate",
+   "x": 648,
+   "y": 784,
+   "belief_present": 40,
+   "fx": 648.5,
+   "fy": 784.3,
+   "in_tok": 2916,
+   "out_tok": 58
+  },
+  {
+   "observation": "Lower links about currency, numbers and files read; no Results link yet; upper area unexplored near top.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 648.0,
+   "fy": 784.0,
+   "in_tok": 2950,
+   "out_tok": 66
+  },
+  {
+   "observation": "Central and lower links read; no Results link seen yet; upper area unexplored near top.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 603.0,
+   "fy": 568.3,
+   "in_tok": 2992,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows heading Tutorials; top area with blue nav buttons unexplored, Results may be there.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 150,
+   "belief_present": 45,
+   "fx": 591.4,
+   "fy": 221.2,
+   "in_tok": 3029,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top area shows a banner with blue nav text partly visible; Results may be in the top-left or right menu.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 60,
+   "belief_present": 40,
+   "fx": 599.1,
+   "fy": 149.9,
+   "in_tok": 3073,
+   "out_tok": 72
+  },
+  {
+   "observation": "Top banner and logo visible but no Results link read; right side unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 476.3,
+   "fy": 68.1,
+   "in_tok": 3116,
+   "out_tok": 58
+  },
+  {
+   "observation": "Right side is yellow banner with ad; no Results link visible there yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 994.4,
+   "fy": 144.8,
+   "in_tok": 3149,
+   "out_tok": 57
+  },
+  {
+   "observation": "Lower-left and bottom links read as tutorial titles; no Results link seen yet; check lower area.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 731.1,
+   "fy": 608.8,
+   "in_tok": 3182,
+   "out_tok": 67
+  },
+  {
+   "observation": "Lower-left bullet links read as tutorial questions; no Results link seen yet; bottom area unexplored.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 870,
+   "belief_present": 55,
+   "fx": 358.2,
+   "fy": 792.2,
+   "in_tok": 3225,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom links read as tutorial questions; no Results link seen; bottom edge unexplored near center.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 870,
+   "belief_present": 55,
+   "fx": 574.7,
+   "fy": 840.7,
+   "in_tok": 3271,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom links read as tutorial questions; no Results link seen yet; bottom edge unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 880,
+   "belief_present": 55,
+   "fx": 705.1,
+   "fy": 856.7,
+   "in_tok": 3314,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom area still shows tutorial questions; no Results link seen; bottom edge unexplored further down.",
+   "decision": "fixate",
+   "x": 698,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 698.0,
+   "fy": 875.2,
+   "in_tok": 3357,
+   "out_tok": 68
+  },
+  {
+   "observation": "Bottom edge still shows tutorial questions; no Results link visible; many areas explored.",
+   "decision": "absent",
+   "x": 698,
+   "y": 879,
+   "belief_present": 15,
+   "fx": 698.0,
+   "fy": 879.8,
+   "in_tok": 3401,
+   "out_tok": 67
+  }
+ ]
+}

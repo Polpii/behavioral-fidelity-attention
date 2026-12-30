@@ -1,0 +1,601 @@
+{
+ "probe": "full",
+ "task_id": "4f3f84_7mzJjCEYzQ",
+ "absent": true,
+ "cue": "t",
+ "rep": 1,
+ "patience": 60,
+ "persona_pid": "a6d924",
+ "speed": "fast",
+ "hasty_above_median": false,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 412,
+ "H": 732,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T15:59:13+00:00",
+ "seconds": 43.9,
+ "first_decision": "fixate",
+ "first_xy": [
+  206,
+  180
+ ],
+ "n_fix": 30,
+ "decision": "absent",
+ "intended": [
+  [
+   206.0,
+   180.0
+  ],
+  [
+   190.0,
+   540.0
+  ],
+  [
+   156.0,
+   240.0
+  ],
+  [
+   300.0,
+   460.0
+  ],
+  [
+   300.0,
+   250.0
+  ],
+  [
+   90.0,
+   120.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   330.0,
+   60.0
+  ],
+  [
+   60.0,
+   400.0
+  ],
+  [
+   60.0,
+   580.0
+  ],
+  [
+   40.0,
+   420.0
+  ],
+  [
+   30.0,
+   300.0
+  ],
+  [
+   60.0,
+   200.0
+  ],
+  [
+   200.0,
+   230.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   205.0,
+   690.0
+  ],
+  [
+   322.0,
+   707.0
+  ],
+  [
+   360.0,
+   500.0
+  ],
+  [
+   350.0,
+   300.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   270.0,
+   230.0
+  ],
+  [
+   200.0,
+   330.0
+  ],
+  [
+   111.0,
+   378.0
+  ],
+  [
+   250.0,
+   540.0
+  ],
+  [
+   350.0,
+   300.0
+  ],
+  [
+   130.0,
+   470.0
+  ],
+  [
+   60.0,
+   640.0
+  ]
+ ],
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   190.1,
+   167.8
+  ],
+  [
+   156.8,
+   555.5
+  ],
+  [
+   164.3,
+   269.1
+  ],
+  [
+   261.5,
+   452.8
+  ],
+  [
+   310.1,
+   277.3
+  ],
+  [
+   84.9,
+   160.1
+  ],
+  [
+   401.8,
+   636.0
+  ],
+  [
+   295.4,
+   605.1
+  ],
+  [
+   354.0,
+   86.4
+  ],
+  [
+   110.2,
+   378.6
+  ],
+  [
+   25.5,
+   583.8
+  ],
+  [
+   25.1,
+   433.6
+  ],
+  [
+   31.6,
+   290.6
+  ],
+  [
+   68.9,
+   226.8
+  ],
+  [
+   213.6,
+   211.8
+  ],
+  [
+   163.6,
+   503.7
+  ],
+  [
+   211.7,
+   618.6
+  ],
+  [
+   204.4,
+   685.7
+  ],
+  [
+   318.8,
+   694.5
+  ],
+  [
+   350.1,
+   491.5
+  ],
+  [
+   363.8,
+   292.6
+  ],
+  [
+   309.6,
+   386.2
+  ],
+  [
+   258.5,
+   241.7
+  ],
+  [
+   201.7,
+   327.8
+  ],
+  [
+   106.1,
+   362.9
+  ],
+  [
+   251.3,
+   581.4
+  ],
+  [
+   319.5,
+   324.4
+  ],
+  [
+   141.7,
+   466.7
+  ],
+  [
+   63.3,
+   663.8
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred centre shows text fragment 'phone had been connec'; no services text yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 180,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1324,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows blurred edges and a text line mid-screen; no services text seen yet.",
+   "decision": "fixate",
+   "x": 190,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 190.1,
+   "fy": 167.8,
+   "in_tok": 1375,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze near bottom-center; blurred periphery, no services text visible yet.",
+   "decision": "fixate",
+   "x": 156,
+   "y": 240,
+   "belief_present": 60,
+   "fx": 156.8,
+   "fy": 555.5,
+   "in_tok": 1413,
+   "out_tok": 60
+  },
+  {
+   "observation": "Centre shows blank dark area; no services text visible; top and bottom edges blurred.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 460,
+   "belief_present": 60,
+   "fx": 164.3,
+   "fy": 269.1,
+   "in_tok": 1449,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows blurred text fragment near center; no services text seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 250,
+   "belief_present": 50,
+   "fx": 261.5,
+   "fy": 452.8,
+   "in_tok": 1487,
+   "out_tok": 57
+  },
+  {
+   "observation": "Current view shows blank dark area; no services text in periphery; upper-left unexplored.",
+   "decision": "fixate",
+   "x": 90,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 310.1,
+   "fy": 277.3,
+   "in_tok": 1520,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at upper-left; blurred edges, no services text seen; unexplored areas remain at bottom-right.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 84.9,
+   "fy": 160.1,
+   "in_tok": 1558,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at bottom-right corner; unexplored areas remain; no services text seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 401.8,
+   "fy": 636.0,
+   "in_tok": 1605,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom-right; no services text in view; top-right region unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 60,
+   "belief_present": 55,
+   "fx": 295.4,
+   "fy": 605.1,
+   "in_tok": 1645,
+   "out_tok": 196
+  },
+  {
+   "observation": "Top-right explored now; no services text seen. Remaining unexplored areas: lower-left and left-middle.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 354.0,
+   "fy": 86.4,
+   "in_tok": 1681,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current view centre shows 'No phone had been connected'; lower-left and left-middle still unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 580,
+   "belief_present": 35,
+   "fx": 110.2,
+   "fy": 378.6,
+   "in_tok": 1726,
+   "out_tok": 72
+  },
+  {
+   "observation": "Lower-left region under gaze is blank dark; no services text visible yet; left-middle unexplored.",
+   "decision": "fixate",
+   "x": 40,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 25.5,
+   "fy": 583.8,
+   "in_tok": 1769,
+   "out_tok": 72
+  },
+  {
+   "observation": "Left-middle region under current gaze is blank; target text not yet seen anywhere.",
+   "decision": "fixate",
+   "x": 30,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 25.1,
+   "fy": 433.6,
+   "in_tok": 1812,
+   "out_tok": 61
+  },
+  {
+   "observation": "Left-middle explored; current gaze blank; remaining unexplored areas are sparse, mid-left and centre-top-left.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 200,
+   "belief_present": 35,
+   "fx": 31.6,
+   "fy": 290.6,
+   "in_tok": 1849,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at upper-left; blurred area, no services text visible; centre-top unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 230,
+   "belief_present": 40,
+   "fx": 68.9,
+   "fy": 226.8,
+   "in_tok": 1900,
+   "out_tok": 64
+  },
+  {
+   "observation": "Centre-top explored, nothing readable; mid-screen blank; remaining unexplored area is around the center-bottom near the nav bar.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 213.6,
+   "fy": 211.8,
+   "in_tok": 1940,
+   "out_tok": 79
+  },
+  {
+   "observation": "Centre-bottom region near red circle is blank; nav bar area unexplored, target not seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 163.6,
+   "fy": 503.7,
+   "in_tok": 1995,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at centre-bottom; blank dark area, bottom nav bar still unchecked; no services text seen",
+   "decision": "fixate",
+   "x": 205,
+   "y": 690,
+   "belief_present": 35,
+   "fx": 211.7,
+   "fy": 618.6,
+   "in_tok": 2038,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze at bottom nav bar; surrounding dots explored, no services text seen yet.",
+   "decision": "fixate",
+   "x": 322,
+   "y": 707,
+   "belief_present": 35,
+   "fx": 204.4,
+   "fy": 685.7,
+   "in_tok": 2084,
+   "out_tok": 64
+  },
+  {
+   "observation": "Most of the screen explored; right-middle and centre-lower areas still unchecked.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 500,
+   "belief_present": 30,
+   "fx": 318.8,
+   "fy": 694.5,
+   "in_tok": 2124,
+   "out_tok": 224
+  },
+  {
+   "observation": "Most screen explored; right-middle area near current gaze still unchecked, no services text seen.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 350.1,
+   "fy": 491.5,
+   "in_tok": 2161,
+   "out_tok": 63
+  },
+  {
+   "observation": "Most screen explored; right-middle near gaze blank; no services text seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 25,
+   "fx": 363.8,
+   "fy": 292.6,
+   "in_tok": 2200,
+   "out_tok": 60
+  },
+  {
+   "observation": "Centre still shows only the 'No phone' text; upper-middle right area unchecked.",
+   "decision": "fixate",
+   "x": 270,
+   "y": 230,
+   "belief_present": 30,
+   "fx": 309.6,
+   "fy": 386.2,
+   "in_tok": 2236,
+   "out_tok": 265
+  },
+  {
+   "observation": "Most screen explored; no services text seen; centre area near gaze blank, remaining unchecked spots sparse.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 330,
+   "belief_present": 25,
+   "fx": 258.5,
+   "fy": 241.7,
+   "in_tok": 2274,
+   "out_tok": 70
+  },
+  {
+   "observation": "Most screen explored; no services text found; centre gaze shows only No phone text",
+   "decision": "fixate",
+   "x": 111,
+   "y": 378,
+   "belief_present": 25,
+   "fx": 201.7,
+   "fy": 327.8,
+   "in_tok": 2320,
+   "out_tok": 58
+  },
+  {
+   "observation": "Most screen explored; no services text found; remaining unchecked spots sparse, nothing clear in periphery.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 540,
+   "belief_present": 25,
+   "fx": 106.1,
+   "fy": 362.9,
+   "in_tok": 2354,
+   "out_tok": 69
+  },
+  {
+   "observation": "Most screen explored; no services text seen; centre-right area near gaze blank.",
+   "decision": "fixate",
+   "x": 350,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 251.3,
+   "fy": 581.4,
+   "in_tok": 2399,
+   "out_tok": 59
+  },
+  {
+   "observation": "Most screen explored; no services text seen; centre-right area blank, unchecked spots sparse.",
+   "decision": "fixate",
+   "x": 130,
+   "y": 470,
+   "belief_present": 25,
+   "fx": 319.5,
+   "fy": 324.4,
+   "in_tok": 2434,
+   "out_tok": 65
+  },
+  {
+   "observation": "Most screen explored; no services text seen; remaining unchecked spots sparse, so one last check.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 640,
+   "belief_present": 25,
+   "fx": 141.7,
+   "fy": 466.7,
+   "in_tok": 2475,
+   "out_tok": 65
+  },
+  {
+   "observation": "Most screen explored; no services text seen; last unchecked spots sparse, nothing readable near gaze.",
+   "decision": "absent",
+   "x": 63,
+   "y": 663,
+   "belief_present": 12,
+   "fx": 63.3,
+   "fy": 663.8,
+   "in_tok": 2516,
+   "out_tok": 72
+  }
+ ]
+}

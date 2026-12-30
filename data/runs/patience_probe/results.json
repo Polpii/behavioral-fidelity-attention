@@ -1,0 +1,95 @@
+{
+ "probe1": {
+  "episodes": 1920,
+  "screens": 96,
+  "step1_decisions": {
+   "10": {
+    "fixate": 463,
+    "found": 17
+   },
+   "28": {
+    "fixate": 467,
+    "found": 13
+   },
+   "29": {
+    "fixate": 466,
+    "found": 14
+   },
+   "60": {
+    "fixate": 467,
+    "found": 13
+   }
+  },
+  "main_10_vs_60": {
+   "levels": [
+    10,
+    60
+   ],
+   "screens": 93,
+   "screens_dropped": 3,
+   "stat_px": 18.9,
+   "ci95_px": [
+    8.9,
+    29.6
+   ],
+   "p_perm": 0.0001,
+   "mean_within_px": 110.3,
+   "median_within_px": 30.0
+  },
+  "placebo_28_vs_29": {
+   "levels": [
+    28,
+    29
+   ],
+   "screens": 93,
+   "screens_dropped": 3,
+   "stat_px": 17.1,
+   "ci95_px": [
+    6.6,
+    29.0
+   ],
+   "p_perm": 0.0002,
+   "mean_within_px": 119.2,
+   "median_within_px": 40.0
+  },
+  "secondary_all_levels": {
+   "levels": [
+    10,
+    28,
+    29,
+    60
+   ],
+   "screens": 93,
+   "screens_dropped": 3,
+   "stat_px": 13.3,
+   "ci95_px": [
+    7.5,
+    20.0
+   ],
+   "p_perm": 0.0001,
+   "mean_within_px": 114.8,
+   "median_within_px": 36.1
+  }
+ },
+ "probe2": {
+  "episodes": 96,
+  "endings": {
+   "10": {
+    "absent": 48
+   },
+   "60": {
+    "absent": 46,
+    "found": 2
+   }
+  },
+  "median_fixations_before_absent": {
+   "10": 19.0,
+   "60": 44.0
+  },
+  "screens_with_both": 24,
+  "median_diff_60_minus_10": 20.2,
+  "wilcoxon_p": 2e-05,
+  "spearman_descriptive": 0.632
+ },
+ "smallest_shift_px": 75.0
+}

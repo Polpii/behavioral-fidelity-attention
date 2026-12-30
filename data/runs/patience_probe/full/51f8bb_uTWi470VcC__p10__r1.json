@@ -1,0 +1,221 @@
+{
+ "probe": "full",
+ "task_id": "51f8bb_uTWi470VcC",
+ "absent": true,
+ "cue": "t",
+ "rep": 1,
+ "patience": 10,
+ "persona_pid": "ba9a37",
+ "speed": "fast",
+ "hasty_above_median": true,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1024,
+ "H": 819,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:00:40+00:00",
+ "seconds": 20.1,
+ "first_decision": "fixate",
+ "first_xy": [
+  300,
+  400
+ ],
+ "n_fix": 10,
+ "decision": "absent",
+ "intended": [
+  [
+   300.0,
+   400.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   780.0,
+   380.0
+  ],
+  [
+   700.0,
+   600.0
+  ],
+  [
+   880.0,
+   600.0
+  ],
+  [
+   400.0,
+   540.0
+  ],
+  [
+   300.0,
+   700.0
+  ],
+  [
+   940.0,
+   700.0
+  ],
+  [
+   700.0,
+   500.0
+  ]
+ ],
+ "fixations": [
+  [
+   512.0,
+   409.5
+  ],
+  [
+   296.6,
+   394.1
+  ],
+  [
+   684.8,
+   275.9
+  ],
+  [
+   777.6,
+   383.5
+  ],
+  [
+   721.5,
+   625.7
+  ],
+  [
+   903.8,
+   586.2
+  ],
+  [
+   385.4,
+   539.5
+  ],
+  [
+   304.1,
+   716.4
+  ],
+  [
+   939.3,
+   786.2
+  ],
+  [
+   596.5,
+   567.8
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows grid of blurred numbers; no readable Brooklyn label yet; dark blurry band on left edge",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 50,
+   "fx": 512.0,
+   "fy": 409.5,
+   "in_tok": 2044,
+   "out_tok": 72
+  },
+  {
+   "observation": "Grid of numbers in sharp view; no Brooklyn label here; checking other areas of the blurred periphery.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 55,
+   "fx": 296.6,
+   "fy": 394.1,
+   "in_tok": 2105,
+   "out_tok": 76
+  },
+  {
+   "observation": "Current view shows numeric table with PageRank and Coefficient headers; no Brooklyn label visible yet.",
+   "decision": "fixate",
+   "x": 780,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 684.8,
+   "fy": 275.9,
+   "in_tok": 2152,
+   "out_tok": 75
+  },
+  {
+   "observation": "Numeric table visible; no Brooklyn label in sharp view yet; right side unexplored.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 600,
+   "belief_present": 50,
+   "fx": 777.6,
+   "fy": 383.5,
+   "in_tok": 2198,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp view shows numbers 0.135 and 5.869, no Brooklyn label here; right and lower areas unexplored.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 721.5,
+   "fy": 625.7,
+   "in_tok": 2239,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current sharp view shows only numbers like 7726 and 1561; no Brooklyn label.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 903.8,
+   "fy": 586.2,
+   "in_tok": 2291,
+   "out_tok": 65
+  },
+  {
+   "observation": "Sharp view shows only numeric table cells; no Brooklyn label here, lower-left unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 385.4,
+   "fy": 539.5,
+   "in_tok": 2332,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current sharp view shows only numbers near lower-left; no Brooklyn label; right-bottom area unexplored.",
+   "decision": "fixate",
+   "x": 940,
+   "y": 700,
+   "belief_present": 45,
+   "fx": 304.1,
+   "fy": 716.4,
+   "in_tok": 2376,
+   "out_tok": 72
+  },
+  {
+   "observation": "Sharp view at bottom right shows numbers 820, 3731; no Brooklyn label here.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 939.3,
+   "fy": 786.2,
+   "in_tok": 2424,
+   "out_tok": 66
+  },
+  {
+   "observation": "Sharp view shows only numeric table cells; no Brooklyn label here either.",
+   "decision": "absent",
+   "x": 596,
+   "y": 567,
+   "belief_present": 8,
+   "fx": 596.5,
+   "fy": 567.8,
+   "in_tok": 2466,
+   "out_tok": 59
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "probe": "full",
+ "task_id": "4f3f84_7mzJjCEYzQ",
+ "absent": true,
+ "cue": "t",
+ "rep": 1,
+ "patience": 10,
+ "persona_pid": "a6d924",
+ "speed": "fast",
+ "hasty_above_median": false,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 412,
+ "H": 732,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:23:52+00:00",
+ "seconds": 6.5,
+ "first_decision": "fixate",
+ "first_xy": [
+  206,
+  200
+ ],
+ "n_fix": 5,
+ "decision": "absent",
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   300.0,
+   280.0
+  ]
+ ],
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   191.8,
+   189.1
+  ],
+  [
+   167.0,
+   575.4
+  ],
+  [
+   202.9,
+   480.2
+  ],
+  [
+   263.4,
+   273.2
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred dark screen with centered text fragment 'phone had been connec'; no target visible yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1324,
+   "out_tok": 66
+  },
+  {
+   "observation": "Centered text fragment about phone connection; top and bottom look like noisy textures; target not seen.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 191.8,
+   "fy": 189.1,
+   "in_tok": 1379,
+   "out_tok": 65
+  },
+  {
+   "observation": "Bottom area is blurred dark background; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 50,
+   "fx": 167.0,
+   "fy": 575.4,
+   "in_tok": 1420,
+   "out_tok": 56
+  },
+  {
+   "observation": "Current view shows dark blurred area with no readable target text nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 280,
+   "belief_present": 50,
+   "fx": 202.9,
+   "fy": 480.2,
+   "in_tok": 1452,
+   "out_tok": 55
+  },
+  {
+   "observation": "Current view shows only blurred dark area; no target text visible yet.",
+   "decision": "absent",
+   "x": 263,
+   "y": 273,
+   "belief_present": 15,
+   "fx": 263.4,
+   "fy": 273.2,
+   "in_tok": 1483,
+   "out_tok": 54
+  }
+ ]
+}

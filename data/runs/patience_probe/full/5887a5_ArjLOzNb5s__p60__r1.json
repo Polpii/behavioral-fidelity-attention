@@ -1,0 +1,544 @@
+{
+ "probe": "full",
+ "task_id": "5887a5_ArjLOzNb5s",
+ "absent": true,
+ "cue": "t",
+ "rep": 1,
+ "patience": 60,
+ "persona_pid": "f8af58",
+ "speed": "fast",
+ "hasty_above_median": true,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1125,
+ "H": 900,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:33:17+00:00",
+ "seconds": 60.5,
+ "first_decision": "fixate",
+ "first_xy": [
+  330,
+  330
+ ],
+ "n_fix": 27,
+ "decision": "absent",
+ "intended": [
+  [
+   330.0,
+   330.0
+  ],
+  [
+   540.0,
+   380.0
+  ],
+  [
+   545.0,
+   302.0
+  ],
+  [
+   600.0,
+   590.0
+  ],
+  [
+   520.0,
+   607.0
+  ],
+  [
+   520.0,
+   230.0
+  ],
+  [
+   420.0,
+   200.0
+  ],
+  [
+   421.0,
+   200.0
+  ],
+  [
+   265.0,
+   215.0
+  ],
+  [
+   262.0,
+   238.0
+  ],
+  [
+   470.0,
+   600.0
+  ],
+  [
+   330.0,
+   700.0
+  ],
+  [
+   470.0,
+   540.0
+  ],
+  [
+   300.0,
+   580.0
+  ],
+  [
+   400.0,
+   608.0
+  ],
+  [
+   414.0,
+   608.0
+  ],
+  [
+   413.0,
+   608.0
+  ],
+  [
+   413.0,
+   607.0
+  ],
+  [
+   440.0,
+   608.0
+  ],
+  [
+   441.0,
+   608.0
+  ],
+  [
+   441.0,
+   607.0
+  ],
+  [
+   470.0,
+   608.0
+  ],
+  [
+   466.0,
+   608.0
+  ],
+  [
+   466.0,
+   608.0
+  ],
+  [
+   482.0,
+   608.0
+  ],
+  [
+   480.0,
+   607.0
+  ]
+ ],
+ "fixations": [
+  [
+   562.5,
+   450.0
+  ],
+  [
+   351.1,
+   345.0
+  ],
+  [
+   555.2,
+   384.0
+  ],
+  [
+   543.1,
+   300.5
+  ],
+  [
+   592.4,
+   554.5
+  ],
+  [
+   526.4,
+   596.0
+  ],
+  [
+   468.1,
+   300.1
+  ],
+  [
+   421.1,
+   185.2
+  ],
+  [
+   419.7,
+   200.1
+  ],
+  [
+   262.7,
+   238.4
+  ],
+  [
+   262.1,
+   238.0
+  ],
+  [
+   536.7,
+   650.6
+  ],
+  [
+   322.3,
+   700.2
+  ],
+  [
+   461.2,
+   496.8
+  ],
+  [
+   312.4,
+   567.1
+  ],
+  [
+   414.1,
+   608.6
+  ],
+  [
+   414.0,
+   608.0
+  ],
+  [
+   413.0,
+   607.9
+  ],
+  [
+   412.9,
+   607.0
+  ],
+  [
+   441.5,
+   611.5
+  ],
+  [
+   441.4,
+   607.9
+  ],
+  [
+   441.0,
+   607.0
+  ],
+  [
+   468.0,
+   608.6
+  ],
+  [
+   465.9,
+   607.8
+  ],
+  [
+   466.0,
+   608.0
+  ],
+  [
+   477.0,
+   606.4
+  ],
+  [
+   480.0,
+   607.0
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Text block near gaze reads model year, EPA, registration; not the target label yet",
+   "decision": "fixate",
+   "x": 330,
+   "y": 330,
+   "belief_present": 50,
+   "fx": 562.5,
+   "fy": 450.0,
+   "in_tok": 2290,
+   "out_tok": 64
+  },
+  {
+   "observation": "Peripheral text blocks about Unimogs; target label not yet seen; check the text block at right top.",
+   "decision": "fixate",
+   "x": 540,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 351.1,
+   "fy": 345.0,
+   "in_tok": 2338,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Unimog text blocks; target label not yet seen; check top-right text block.",
+   "decision": "fixate",
+   "x": 545,
+   "y": 302,
+   "belief_present": 60,
+   "fx": 555.2,
+   "fy": 384.0,
+   "in_tok": 2380,
+   "out_tok": 63
+  },
+  {
+   "observation": "Text block near top right shows Mercedes Benz model list; target label not seen yet",
+   "decision": "fixate",
+   "x": 600,
+   "y": 590,
+   "belief_present": 60,
+   "fx": 543.1,
+   "fy": 300.5,
+   "in_tok": 2419,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze near 'click on the menu' text; small grey label near (520,607) unreadable; target not confirmed.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 607,
+   "belief_present": 40,
+   "fx": 592.4,
+   "fy": 554.5,
+   "in_tok": 2455,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Show button area; no Truckee label seen; check the thumbnails at top",
+   "decision": "fixate",
+   "x": 520,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 526.4,
+   "fy": 596.0,
+   "in_tok": 2502,
+   "out_tok": 62
+  },
+  {
+   "observation": "Thumbnails at top are unreadable in periphery; target label not yet seen there.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 468.1,
+   "fy": 300.1,
+   "in_tok": 2540,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on the green Unimog thumbnail; no Truckee label readable yet, checking the thumbnails area.",
+   "decision": "fixate",
+   "x": 421,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 421.1,
+   "fy": 185.2,
+   "in_tok": 2577,
+   "out_tok": 72
+  },
+  {
+   "observation": "Green Unimog thumbnail checked; no Truckee label readable. Check the orange thumbnail on the left.",
+   "decision": "fixate",
+   "x": 265,
+   "y": 215,
+   "belief_present": 40,
+   "fx": 419.7,
+   "fy": 200.1,
+   "in_tok": 2625,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on orange thumbnail; no readable Truckee label; text blocks unchecked on lower left.",
+   "decision": "fixate",
+   "x": 262,
+   "y": 238,
+   "belief_present": 40,
+   "fx": 262.7,
+   "fy": 238.4,
+   "in_tok": 2672,
+   "out_tok": 69
+  },
+  {
+   "observation": "Orange thumbnail checked; no Truckee label. Remaining unchecked areas are lower text and the menu.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 262.1,
+   "fy": 238.0,
+   "in_tok": 2717,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at logo area; club logo text readable but no Truckee label; unchecked areas remain lower-left and right side.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 536.7,
+   "fy": 650.6,
+   "in_tok": 2764,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on MVPA logo; no Truckee label readable; lower-left and right side unchecked",
+   "decision": "fixate",
+   "x": 470,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 322.3,
+   "fy": 700.2,
+   "in_tok": 2813,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze on text block center; no Truckee label visible; right side and dropdown menu unchecked",
+   "decision": "fixate",
+   "x": 300,
+   "y": 580,
+   "belief_present": 40,
+   "fx": 461.2,
+   "fy": 496.8,
+   "in_tok": 2855,
+   "out_tok": 65
+  },
+  {
+   "observation": "Dropdown menu area near gaze reads 404 Fire Trucks; target label not seen yet, check the dropdown options.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 608,
+   "belief_present": 40,
+   "fx": 312.4,
+   "fy": 567.1,
+   "in_tok": 2896,
+   "out_tok": 75
+  },
+  {
+   "observation": "Dropdown shows 404 Fire Trucks; the Truckee option is not visible yet, check the dropdown options.",
+   "decision": "fixate",
+   "x": 414,
+   "y": 608,
+   "belief_present": 45,
+   "fx": 414.1,
+   "fy": 608.6,
+   "in_tok": 2947,
+   "out_tok": 73
+  },
+  {
+   "observation": "Dropdown shows 404 Fire Trucks; Truckee option hidden, need to open the menu options.",
+   "decision": "fixate",
+   "x": 413,
+   "y": 608,
+   "belief_present": 45,
+   "fx": 414.0,
+   "fy": 608.0,
+   "in_tok": 2996,
+   "out_tok": 69
+  },
+  {
+   "observation": "Dropdown shows 404 Fire Trucks; Truckee option hidden, need to open menu options.",
+   "decision": "fixate",
+   "x": 413,
+   "y": 607,
+   "belief_present": 60,
+   "fx": 413.0,
+   "fy": 607.9,
+   "in_tok": 3041,
+   "out_tok": 68
+  },
+  {
+   "observation": "Dropdown shows 404 Fire Trucks; Truckee option hidden, need to open menu options.",
+   "decision": "fixate",
+   "x": 440,
+   "y": 608,
+   "belief_present": 60,
+   "fx": 412.9,
+   "fy": 607.0,
+   "in_tok": 3085,
+   "out_tok": 73
+  },
+  {
+   "observation": "Dropdown shows 404 Fire Trucks; Truckee option hidden inside closed menu, need to open it.",
+   "decision": "fixate",
+   "x": 441,
+   "y": 608,
+   "belief_present": 45,
+   "fx": 441.5,
+   "fy": 611.5,
+   "in_tok": 3129,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dropdown shows 404 Fire Trucks; Truckee option hidden in closed menu, need to open it.",
+   "decision": "fixate",
+   "x": 441,
+   "y": 607,
+   "belief_present": 55,
+   "fx": 441.4,
+   "fy": 607.9,
+   "in_tok": 3177,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dropdown still shows 404 Fire Trucks; Truckee option hidden in closed menu, need to open it.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 608,
+   "belief_present": 45,
+   "fx": 441.0,
+   "fy": 607.0,
+   "in_tok": 3224,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dropdown still shows 404 Fire Trucks; the Truckee option is hidden in the closed menu.",
+   "decision": "fixate",
+   "x": 466,
+   "y": 608,
+   "belief_present": 45,
+   "fx": 468.0,
+   "fy": 608.6,
+   "in_tok": 3272,
+   "out_tok": 70
+  },
+  {
+   "observation": "Dropdown still closed showing 404 Fire Trucks; Truckee option hidden. Need to open menu.",
+   "decision": "fixate",
+   "x": 466,
+   "y": 608,
+   "belief_present": 60,
+   "fx": 465.9,
+   "fy": 607.8,
+   "in_tok": 3318,
+   "out_tok": 71
+  },
+  {
+   "observation": "Dropdown still closed showing 404 Fire Trucks; Truckee option hidden in menu, need to open it.",
+   "decision": "fixate",
+   "x": 482,
+   "y": 608,
+   "belief_present": 60,
+   "fx": 466.0,
+   "fy": 608.0,
+   "in_tok": 3365,
+   "out_tok": 72
+  },
+  {
+   "observation": "Dropdown still closed showing 404 Fire Trucks; Truckee option hidden. Try clicking to open it.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 607,
+   "belief_present": 55,
+   "fx": 477.0,
+   "fy": 606.4,
+   "in_tok": 3413,
+   "out_tok": 73
+  },
+  {
+   "observation": "Dropdown stays closed showing 404 Fire Trucks; Truckee option never visible.",
+   "decision": "absent",
+   "x": 479,
+   "y": 607,
+   "belief_present": 30,
+   "fx": 480.0,
+   "fy": 607.0,
+   "in_tok": 3462,
+   "out_tok": 460
+  }
+ ]
+}

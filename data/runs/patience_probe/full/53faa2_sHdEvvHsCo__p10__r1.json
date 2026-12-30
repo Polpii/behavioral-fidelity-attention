@@ -1,0 +1,487 @@
+{
+ "probe": "full",
+ "task_id": "53faa2_sHdEvvHsCo",
+ "absent": true,
+ "cue": "t",
+ "rep": 1,
+ "patience": 10,
+ "persona_pid": "a78aeb",
+ "speed": "slow",
+ "hasty_above_median": true,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1440,
+ "H": 900,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:29:12+00:00",
+ "seconds": 51.4,
+ "first_decision": "fixate",
+ "first_xy": [
+  720,
+  365
+ ],
+ "n_fix": 24,
+ "decision": "absent",
+ "intended": [
+  [
+   720.0,
+   365.0
+  ],
+  [
+   740.0,
+   312.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1003.0,
+   300.0
+  ],
+  [
+   700.0,
+   260.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   150.0,
+   120.0
+  ],
+  [
+   1200.0,
+   120.0
+  ],
+  [
+   1100.0,
+   780.0
+  ],
+  [
+   400.0,
+   700.0
+  ],
+  [
+   300.0,
+   790.0
+  ],
+  [
+   300.0,
+   880.0
+  ],
+  [
+   1000.0,
+   880.0
+  ],
+  [
+   1200.0,
+   600.0
+  ],
+  [
+   1200.0,
+   800.0
+  ],
+  [
+   1224.0,
+   840.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   400.0,
+   600.0
+  ],
+  [
+   600.0,
+   640.0
+  ],
+  [
+   880.0,
+   620.0
+  ],
+  [
+   400.0,
+   470.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   300.0,
+   620.0
+  ]
+ ],
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   740.7,
+   369.2
+  ],
+  [
+   739.5,
+   316.1
+  ],
+  [
+   1003.6,
+   561.3
+  ],
+  [
+   991.3,
+   320.7
+  ],
+  [
+   711.1,
+   223.4
+  ],
+  [
+   306.3,
+   251.4
+  ],
+  [
+   155.6,
+   85.2
+  ],
+  [
+   1124.1,
+   76.5
+  ],
+  [
+   1022.7,
+   820.5
+  ],
+  [
+   379.6,
+   710.8
+  ],
+  [
+   293.0,
+   792.3
+  ],
+  [
+   292.4,
+   878.4
+  ],
+  [
+   1031.9,
+   825.9
+  ],
+  [
+   1228.7,
+   603.7
+  ],
+  [
+   1224.3,
+   796.7
+  ],
+  [
+   1224.0,
+   846.6
+  ],
+  [
+   1110.8,
+   687.5
+  ],
+  [
+   373.5,
+   571.3
+  ],
+  [
+   597.8,
+   633.1
+  ],
+  [
+   880.7,
+   674.0
+  ],
+  [
+   400.6,
+   541.9
+  ],
+  [
+   193.6,
+   430.2
+  ],
+  [
+   300.9,
+   636.1
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral layout; blue text label above gaze is unreadable, possibly a button-like shape.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 365,
+   "belief_present": 40,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2657,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze shows 'How to download?' link, not target; peripheral text unreadable elsewhere",
+   "decision": "fixate",
+   "x": 740,
+   "y": 312,
+   "belief_present": 50,
+   "fx": 740.7,
+   "fy": 369.2,
+   "in_tok": 2715,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on Terms of Service and Privacy Policy links; not the target; check elsewhere.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 45,
+   "fx": 739.5,
+   "fy": 316.1,
+   "in_tok": 2757,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on gray text 'to use?' area; no target visible; peripheral lower areas unexplored.",
+   "decision": "fixate",
+   "x": 1003,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 1003.6,
+   "fy": 561.3,
+   "in_tok": 2800,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on Download button; text reads Download, not SEARCH TICKETS; search elsewhere.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 260,
+   "belief_present": 60,
+   "fx": 991.3,
+   "fy": 320.7,
+   "in_tok": 2844,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows blank input area; no SEARCH TICKETS label visible; upper-left and right areas unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 711.1,
+   "fy": 223.4,
+   "in_tok": 2888,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on left blank area; no SEARCH TICKETS label visible; upper-left unexplored",
+   "decision": "fixate",
+   "x": 150,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 306.3,
+   "fy": 251.4,
+   "in_tok": 2938,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at top-left corner; blurred periphery shows no clear button label; right side unexplored.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 155.6,
+   "fy": 85.2,
+   "in_tok": 2981,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at top-right Help area; no SEARCH TICKETS label visible; lower-right unexplored.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 1124.1,
+   "fy": 76.5,
+   "in_tok": 3024,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on links near bottom-right; text shows domain names, not SEARCH TICKETS; lower-left unexplored.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 700,
+   "belief_present": 30,
+   "fx": 1022.7,
+   "fy": 820.5,
+   "in_tok": 3071,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze on youtube.com link list; lower-left shows domain links, no SEARCH TICKETS label; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 790,
+   "belief_present": 30,
+   "fx": 379.6,
+   "fy": 710.8,
+   "in_tok": 3122,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on left footer links; facebook, soundcloud, bilibili visible, no SEARCH TICKETS label yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 880,
+   "belief_present": 40,
+   "fx": 293.0,
+   "fy": 792.3,
+   "in_tok": 3177,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on footer links; streamago and viu.com visible, no SEARCH TICKETS label; lower-right links unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 292.4,
+   "fy": 878.4,
+   "in_tok": 3229,
+   "out_tok": 83
+  },
+  {
+   "observation": "Gaze on bottom-right domain links; none read SEARCH TICKETS. Lower-right green area and mid-right remain unchecked.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 1031.9,
+   "fy": 825.9,
+   "in_tok": 3283,
+   "out_tok": 81
+  },
+  {
+   "observation": "Gaze on empty right area; green blob lower-right is blurred, no readable label yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 800,
+   "belief_present": 25,
+   "fx": 1228.7,
+   "fy": 603.7,
+   "in_tok": 3340,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on empty right area; green lower-right download button is blurred, label unreadable.",
+   "decision": "fixate",
+   "x": 1224,
+   "y": 840,
+   "belief_present": 40,
+   "fx": 1224.3,
+   "fy": 796.7,
+   "in_tok": 3380,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Chrome download button; label reads DOWNLOAD, not SEARCH TICKETS; unexplored areas remain mid-left and center-right.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 30,
+   "fx": 1224.0,
+   "fy": 846.6,
+   "in_tok": 3419,
+   "out_tok": 88
+  },
+  {
+   "observation": "Gaze on empty right area; mid-left and center-right remain unchecked, no label readable.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1110.8,
+   "fy": 687.5,
+   "in_tok": 3483,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on support area; no SEARCH TICKETS label readable nearby; mid-left and center-right unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 640,
+   "belief_present": 35,
+   "fx": 373.5,
+   "fy": 571.3,
+   "in_tok": 3523,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on center gap; no SEARCH TICKETS label readable; center-right and mid-left remain unchecked.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 597.8,
+   "fy": 633.1,
+   "in_tok": 3572,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on center-right empty area; no SEARCH TICKETS label readable; mid-left unchecked.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 880.7,
+   "fy": 674.0,
+   "in_tok": 3621,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Supported area; mid-left region unchecked, no SEARCH TICKETS label readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 400.6,
+   "fy": 541.9,
+   "in_tok": 3667,
+   "out_tok": 76
+  },
+  {
+   "observation": "Mid-left region around gaze is blank; no SEARCH TICKETS label visible nearby yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 620,
+   "belief_present": 30,
+   "fx": 193.6,
+   "fy": 430.2,
+   "in_tok": 3714,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on sendspace.com area; no SEARCH TICKETS label visible, many regions already checked.",
+   "decision": "absent",
+   "x": 300,
+   "y": 636,
+   "belief_present": 15,
+   "fx": 300.9,
+   "fy": 636.1,
+   "in_tok": 3758,
+   "out_tok": 73
+  }
+ ]
+}

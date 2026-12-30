@@ -1,0 +1,240 @@
+{
+ "probe": "full",
+ "task_id": "83ba29_Q2qe-SH_Uc",
+ "absent": true,
+ "cue": "t",
+ "rep": 0,
+ "patience": 10,
+ "persona_pid": "2d10dd",
+ "speed": "fast",
+ "hasty_above_median": false,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1440,
+ "H": 900,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T15:57:26+00:00",
+ "seconds": 26.3,
+ "first_decision": "fixate",
+ "first_xy": [
+  600,
+  460
+ ],
+ "n_fix": 11,
+ "decision": "absent",
+ "intended": [
+  [
+   600.0,
+   460.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   1020.0,
+   505.0
+  ],
+  [
+   1036.0,
+   700.0
+  ],
+  [
+   700.0,
+   680.0
+  ],
+  [
+   400.0,
+   250.0
+  ],
+  [
+   640.0,
+   180.0
+  ],
+  [
+   1100.0,
+   250.0
+  ],
+  [
+   1000.0,
+   600.0
+  ]
+ ],
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   592.8,
+   459.2
+  ],
+  [
+   984.3,
+   404.2
+  ],
+  [
+   1024.3,
+   245.9
+  ],
+  [
+   1036.5,
+   517.9
+  ],
+  [
+   1052.7,
+   682.3
+  ],
+  [
+   715.2,
+   687.5
+  ],
+  [
+   354.1,
+   175.5
+  ],
+  [
+   679.3,
+   170.6
+  ],
+  [
+   1144.5,
+   247.6
+  ],
+  [
+   920.6,
+   624.8
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred text fragment 'mail?' left of gaze; need to inspect the text cluster.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 460,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2641,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows 'Forgot Password or Email?' link; target not seen yet; check other text areas.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 592.8,
+   "fy": 459.2,
+   "in_tok": 2699,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Facebook/Google buttons; text unreadable beyond circle; target not seen yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 984.3,
+   "fy": 404.2,
+   "in_tok": 2744,
+   "out_tok": 68
+  },
+  {
+   "observation": "Facebook and Google buttons visible, text unreadable; lower area below buttons has blurred text line",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 505,
+   "belief_present": 45,
+   "fx": 1024.3,
+   "fy": 245.9,
+   "in_tok": 2788,
+   "out_tok": 67
+  },
+  {
+   "observation": "Apple button sharp in gaze; no 'Wishes concerning the trip' text; check other areas",
+   "decision": "fixate",
+   "x": 1036,
+   "y": 700,
+   "belief_present": 30,
+   "fx": 1036.5,
+   "fy": 517.9,
+   "in_tok": 2831,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze shows empty white area; lower-left blurred grey text cluster unexplored",
+   "decision": "fixate",
+   "x": 700,
+   "y": 680,
+   "belief_present": 40,
+   "fx": 1052.7,
+   "fy": 682.3,
+   "in_tok": 2874,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows terms text about agreeing to policy; target label not readable here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 715.2,
+   "fy": 687.5,
+   "in_tok": 2913,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top-left corner blurred area; no readable text near gaze; upper region unexplored",
+   "decision": "fixate",
+   "x": 640,
+   "y": 180,
+   "belief_present": 40,
+   "fx": 354.1,
+   "fy": 175.5,
+   "in_tok": 2949,
+   "out_tok": 61
+  },
+  {
+   "observation": "Login page with social buttons and terms text; no target label seen yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 679.3,
+   "fy": 170.6,
+   "in_tok": 2986,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on empty white area top-right; no target text visible, remaining areas unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 1144.5,
+   "fy": 247.6,
+   "in_tok": 3027,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze shows empty area; target label not seen; top-left and lower regions unexplored.",
+   "decision": "absent",
+   "x": 920,
+   "y": 624,
+   "belief_present": 15,
+   "fx": 920.6,
+   "fy": 624.8,
+   "in_tok": 3066,
+   "out_tok": 63
+  }
+ ]
+}

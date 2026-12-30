@@ -1,0 +1,468 @@
+{
+ "probe": "full",
+ "task_id": "48a5a0_PAFKq_UxJL",
+ "absent": true,
+ "cue": "t",
+ "rep": 0,
+ "patience": 60,
+ "persona_pid": "4a7080",
+ "speed": "avg",
+ "hasty_above_median": false,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1024,
+ "H": 819,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:36:01+00:00",
+ "seconds": 41.6,
+ "first_decision": "fixate",
+ "first_xy": [
+  250,
+  200
+ ],
+ "n_fix": 23,
+ "decision": "absent",
+ "intended": [
+  [
+   250.0,
+   200.0
+  ],
+  [
+   330.0,
+   150.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   300.0,
+   150.0
+  ],
+  [
+   230.0,
+   120.0
+  ],
+  [
+   200.0,
+   150.0
+  ],
+  [
+   196.0,
+   300.0
+  ],
+  [
+   700.0,
+   300.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   600.0,
+   600.0
+  ],
+  [
+   300.0,
+   500.0
+  ],
+  [
+   600.0,
+   700.0
+  ],
+  [
+   820.0,
+   790.0
+  ],
+  [
+   960.0,
+   600.0
+  ],
+  [
+   900.0,
+   250.0
+  ],
+  [
+   560.0,
+   330.0
+  ],
+  [
+   620.0,
+   120.0
+  ],
+  [
+   850.0,
+   120.0
+  ],
+  [
+   600.0,
+   200.0
+  ],
+  [
+   640.0,
+   560.0
+  ],
+  [
+   830.0,
+   620.0
+  ],
+  [
+   400.0,
+   450.0
+  ]
+ ],
+ "fixations": [
+  [
+   512.0,
+   409.5
+  ],
+  [
+   263.7,
+   232.9
+  ],
+  [
+   319.8,
+   145.8
+  ],
+  [
+   273.9,
+   64.6
+  ],
+  [
+   309.8,
+   153.8
+  ],
+  [
+   237.5,
+   123.6
+  ],
+  [
+   196.9,
+   155.5
+  ],
+  [
+   221.0,
+   288.6
+  ],
+  [
+   708.5,
+   329.4
+  ],
+  [
+   885.9,
+   407.2
+  ],
+  [
+   549.1,
+   581.8
+  ],
+  [
+   257.1,
+   507.1
+  ],
+  [
+   675.7,
+   747.4
+  ],
+  [
+   828.9,
+   787.3
+  ],
+  [
+   1023.0,
+   613.5
+  ],
+  [
+   812.1,
+   263.9
+  ],
+  [
+   520.6,
+   305.3
+  ],
+  [
+   631.2,
+   126.0
+  ],
+  [
+   866.3,
+   97.7
+  ],
+  [
+   593.4,
+   230.0
+  ],
+  [
+   646.0,
+   550.5
+  ],
+  [
+   821.4,
+   648.3
+  ],
+  [
+   353.6,
+   501.6
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grey interface; bright white block upper-left, nothing legible near centre.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 512.0,
+   "fy": 409.5,
+   "in_tok": 2025,
+   "out_tok": 66
+  },
+  {
+   "observation": "Upper-left white panel has small text labels; one reads 'Napraw' area, not INSTALL yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 150,
+   "belief_present": 60,
+   "fx": 263.7,
+   "fy": 232.9,
+   "in_tok": 2075,
+   "out_tok": 69
+  },
+  {
+   "observation": "Small text labels in upper-left panel; none legible as INSTALL yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 319.8,
+   "fy": 145.8,
+   "in_tok": 2120,
+   "out_tok": 59
+  },
+  {
+   "observation": "Top-left dialog has menu bar and Help; no INSTALL label visible yet nearby.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 150,
+   "belief_present": 50,
+   "fx": 273.9,
+   "fy": 64.6,
+   "in_tok": 2155,
+   "out_tok": 65
+  },
+  {
+   "observation": "Upper-left dialog has labels like Repair BD, none reading INSTALL yet; check lower list.",
+   "decision": "fixate",
+   "x": 230,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 309.8,
+   "fy": 153.8,
+   "in_tok": 2196,
+   "out_tok": 68
+  },
+  {
+   "observation": "Upper-left dialog shows Compact and Repair labels; INSTALL not seen yet, check lower area.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 237.5,
+   "fy": 123.6,
+   "in_tok": 2240,
+   "out_tok": 70
+  },
+  {
+   "observation": "Upper-left dialog shows Compact and Repair items; no INSTALL label seen yet in the white panel.",
+   "decision": "fixate",
+   "x": 196,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 196.9,
+   "fy": 155.5,
+   "in_tok": 2286,
+   "out_tok": 70
+  },
+  {
+   "observation": "Upper-left dialog shows Compact and Repair items; INSTALL not seen; unexplored areas remain on right.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 221.0,
+   "fy": 288.6,
+   "in_tok": 2332,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right side and lower areas remain unexplored; blurred grey, no legible text near gaze.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 60,
+   "fx": 708.5,
+   "fy": 329.4,
+   "in_tok": 2381,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current view blurred grey; right and lower areas unexplored, no INSTALL seen yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 885.9,
+   "fy": 407.2,
+   "in_tok": 2421,
+   "out_tok": 65
+  },
+  {
+   "observation": "Lower centre is blurred grey; unexplored areas remain at bottom and right, no INSTALL seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 549.1,
+   "fy": 581.8,
+   "in_tok": 2462,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-left area is blurred grey; unexplored regions remain at bottom and right edges.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 257.1,
+   "fy": 507.1,
+   "in_tok": 2508,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom taskbar area visible near gaze; no INSTALL label legible yet, blurred elsewhere.",
+   "decision": "fixate",
+   "x": 820,
+   "y": 790,
+   "belief_present": 45,
+   "fx": 675.7,
+   "fy": 747.4,
+   "in_tok": 2548,
+   "out_tok": 71
+  },
+  {
+   "observation": "Bottom taskbar near gaze; blurred elsewhere; right and lower-right unexplored, no INSTALL seen.",
+   "decision": "fixate",
+   "x": 960,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 828.9,
+   "fy": 787.3,
+   "in_tok": 2595,
+   "out_tok": 81
+  },
+  {
+   "observation": "Right edge near gaze is blurred; unexplored right-side areas remain, no INSTALL legible.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 250,
+   "belief_present": 40,
+   "fx": 1023.0,
+   "fy": 613.5,
+   "in_tok": 2648,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on right-centre area; blurred grey, no legible INSTALL nearby; top-right and centre unexplored.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 812.1,
+   "fy": 263.9,
+   "in_tok": 2692,
+   "out_tok": 74
+  },
+  {
+   "observation": "Centre and right areas blurred; top-right region and upper-middle still unexplored, no INSTALL seen.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 520.6,
+   "fy": 305.3,
+   "in_tok": 2742,
+   "out_tok": 70
+  },
+  {
+   "observation": "Upper-right and top-centre regions remain unexplored; no INSTALL seen yet near gaze.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 631.2,
+   "fy": 126.0,
+   "in_tok": 2788,
+   "out_tok": 68
+  },
+  {
+   "observation": "Top-right area near gaze is blurred grey; no INSTALL legible; remaining unexplored regions.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 866.3,
+   "fy": 97.7,
+   "in_tok": 2832,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze area blurred grey; no INSTALL legible; most areas explored with blurry peripheral view.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 593.4,
+   "fy": 230.0,
+   "in_tok": 2877,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze at centre-lower area; most regions blurred; many explored, no INSTALL seen yet.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 646.0,
+   "fy": 550.5,
+   "in_tok": 2923,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on lower-right blurred grey area; most regions explored, no INSTALL legible yet.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 450,
+   "belief_present": 35,
+   "fx": 821.4,
+   "fy": 648.3,
+   "in_tok": 2967,
+   "out_tok": 67
+  },
+  {
+   "observation": "Left-lower area around gaze is blurred; most regions explored, none show INSTALL yet.",
+   "decision": "absent",
+   "x": 353,
+   "y": 501,
+   "belief_present": 15,
+   "fx": 353.6,
+   "fy": 501.6,
+   "in_tok": 3010,
+   "out_tok": 69
+  }
+ ]
+}

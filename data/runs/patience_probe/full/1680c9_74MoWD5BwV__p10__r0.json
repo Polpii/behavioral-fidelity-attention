@@ -1,0 +1,221 @@
+{
+ "probe": "full",
+ "task_id": "1680c9_74MoWD5BwV",
+ "absent": true,
+ "cue": "t",
+ "rep": 0,
+ "patience": 10,
+ "persona_pid": "b65a82",
+ "speed": "avg",
+ "hasty_above_median": false,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 412,
+ "H": 732,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:35:20+00:00",
+ "seconds": 14.5,
+ "first_decision": "fixate",
+ "first_xy": [
+  206,
+  200
+ ],
+ "n_fix": 10,
+ "decision": "absent",
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   200.0,
+   470.0
+  ],
+  [
+   182.0,
+   620.0
+  ],
+  [
+   300.0,
+   180.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   330.0,
+   640.0
+  ],
+  [
+   300.0,
+   240.0
+  ],
+  [
+   380.0,
+   50.0
+  ],
+  [
+   340.0,
+   160.0
+  ]
+ ],
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   200.9,
+   201.8
+  ],
+  [
+   182.3,
+   445.5
+  ],
+  [
+   171.8,
+   603.9
+  ],
+  [
+   272.8,
+   94.9
+  ],
+  [
+   253.4,
+   297.8
+  ],
+  [
+   291.3,
+   648.3
+  ],
+  [
+   304.0,
+   306.9
+  ],
+  [
+   373.6,
+   81.8
+  ],
+  [
+   345.8,
+   155.2
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Gaze on blurred text reading San Francisco Showplace; target not yet seen.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1322,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows San Francisco result entries and map view button; no UK Weather text readable yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 200.9,
+   "fy": 201.8,
+   "in_tok": 1373,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current fixation shows San Francisco Showplace address text; no UK weather text visible here.",
+   "decision": "fixate",
+   "x": 182,
+   "y": 620,
+   "belief_present": 60,
+   "fx": 182.3,
+   "fy": 445.5,
+   "in_tok": 1413,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current fixation shows San Francisco - Folsom address; no UK Weather forecast visible; results all San Francisco.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 171.8,
+   "fy": 603.9,
+   "in_tok": 1452,
+   "out_tok": 78
+  },
+  {
+   "observation": "Gaze on San Francisco search bar; all visible results are San Francisco addresses, no UK Weather text seen.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 272.8,
+   "fy": 94.9,
+   "in_tok": 1501,
+   "out_tok": 77
+  },
+  {
+   "observation": "All results so far are San Francisco addresses; no UK Weather text seen yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 640,
+   "belief_present": 25,
+   "fx": 253.4,
+   "fy": 297.8,
+   "in_tok": 1549,
+   "out_tok": 65
+  },
+  {
+   "observation": "All results are San Francisco addresses; no UK weather text seen; bottom area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 240,
+   "belief_present": 35,
+   "fx": 291.3,
+   "fy": 648.3,
+   "in_tok": 1585,
+   "out_tok": 64
+  },
+  {
+   "observation": "All visible results are San Francisco addresses; top-right area and map toggle unchecked.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 50,
+   "belief_present": 35,
+   "fx": 304.0,
+   "fy": 306.9,
+   "in_tok": 1625,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-right menu and filter area unchecked; results all San Francisco addresses so far",
+   "decision": "fixate",
+   "x": 340,
+   "y": 160,
+   "belief_present": 25,
+   "fx": 373.6,
+   "fy": 81.8,
+   "in_tok": 1663,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current view shows Street view tab and search bar; all results San Francisco addresses, no UK Weather seen.",
+   "decision": "absent",
+   "x": 345,
+   "y": 155,
+   "belief_present": 12,
+   "fx": 345.8,
+   "fy": 155.2,
+   "in_tok": 1700,
+   "out_tok": 73
+  }
+ ]
+}

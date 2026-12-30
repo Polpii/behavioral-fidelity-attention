@@ -1,0 +1,430 @@
+{
+ "probe": "full",
+ "task_id": "5e2ff9_TSPKrhBSV7",
+ "absent": true,
+ "cue": "t",
+ "rep": 1,
+ "patience": 60,
+ "persona_pid": "578bc6",
+ "speed": "slow",
+ "hasty_above_median": true,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 412,
+ "H": 732,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:17:09+00:00",
+ "seconds": 28.4,
+ "first_decision": "fixate",
+ "first_xy": [
+  206,
+  120
+ ],
+ "n_fix": 21,
+ "decision": "absent",
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   185.0,
+   160.0
+  ],
+  [
+   300.0,
+   60.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   250.0,
+   450.0
+  ],
+  [
+   241.0,
+   600.0
+  ],
+  [
+   200.0,
+   640.0
+  ],
+  [
+   100.0,
+   660.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   150.0,
+   430.0
+  ],
+  [
+   300.0,
+   560.0
+  ],
+  [
+   360.0,
+   400.0
+  ],
+  [
+   340.0,
+   130.0
+  ],
+  [
+   150.0,
+   250.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   60.0,
+   250.0
+  ],
+  [
+   35.0,
+   300.0
+  ],
+  [
+   60.0,
+   520.0
+  ],
+  [
+   200.0,
+   560.0
+  ]
+ ],
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.1,
+   98.8
+  ],
+  [
+   185.1,
+   293.6
+  ],
+  [
+   183.0,
+   142.8
+  ],
+  [
+   317.4,
+   64.9
+  ],
+  [
+   299.7,
+   209.7
+  ],
+  [
+   241.9,
+   471.0
+  ],
+  [
+   242.9,
+   585.3
+  ],
+  [
+   213.5,
+   632.2
+  ],
+  [
+   107.9,
+   667.6
+  ],
+  [
+   308.2,
+   327.7
+  ],
+  [
+   144.8,
+   462.4
+  ],
+  [
+   284.8,
+   553.0
+  ],
+  [
+   352.1,
+   382.2
+  ],
+  [
+   359.1,
+   144.3
+  ],
+  [
+   167.9,
+   297.1
+  ],
+  [
+   35.3,
+   409.1
+  ],
+  [
+   35.6,
+   231.4
+  ],
+  [
+   29.7,
+   309.8
+  ],
+  [
+   42.0,
+   517.5
+  ],
+  [
+   195.2,
+   555.7
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows only large dark textured bands at top and bottom; center is plain white.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 64
+  },
+  {
+   "observation": "Text near gaze reads 'ebook' and 'ation'; likely nav links, not target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 206.1,
+   "fy": 98.8,
+   "in_tok": 1393,
+   "out_tok": 71
+  },
+  {
+   "observation": "Center is plain white; text at top reads 'ebook' and 'ation', no target seen yet.",
+   "decision": "fixate",
+   "x": 185,
+   "y": 160,
+   "belief_present": 40,
+   "fx": 185.1,
+   "fy": 293.6,
+   "in_tok": 1435,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on 'Location' text; no 'sign up for github' seen yet; nav text at top.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 50,
+   "fx": 183.0,
+   "fy": 142.8,
+   "in_tok": 1476,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at top-right; sharp area shows only status bar and blurred header, no target text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 317.4,
+   "fy": 64.9,
+   "in_tok": 1518,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze shows blank light area near middle-right; no target text visible yet; large unexplored lower middle region.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 450,
+   "belief_present": 45,
+   "fx": 299.7,
+   "fy": 209.7,
+   "in_tok": 1557,
+   "out_tok": 75
+  },
+  {
+   "observation": "Gaze in blank white middle area; lower half unexplored, no target text visible nearby.",
+   "decision": "fixate",
+   "x": 241,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 241.9,
+   "fy": 471.0,
+   "in_tok": 1603,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at bottom center; blurred blue band at bottom, no readable target text nearby yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 50,
+   "fx": 242.9,
+   "fy": 585.3,
+   "in_tok": 1642,
+   "out_tok": 66
+  },
+  {
+   "observation": "Gaze at bottom center; blurred blue band, no readable target text nearby yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 660,
+   "belief_present": 55,
+   "fx": 213.5,
+   "fy": 632.2,
+   "in_tok": 1684,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on blue Done button at bottom; no sign up text readable nearby; upper area mostly checked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 107.9,
+   "fy": 667.6,
+   "in_tok": 1722,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on blank white middle-right area; nothing readable nearby; no sign up text seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 430,
+   "belief_present": 60,
+   "fx": 308.2,
+   "fy": 327.7,
+   "in_tok": 1767,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on blank middle-left area; no sign up text visible; unexplored right side and lower-left remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 144.8,
+   "fy": 462.4,
+   "in_tok": 1810,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on blank area near bottom right; blurred periphery shows no readable target text yet.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 284.8,
+   "fy": 553.0,
+   "in_tok": 1855,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze in blank right-middle area; unexplored upper-right and left regions remain, no target text seen.",
+   "decision": "fixate",
+   "x": 340,
+   "y": 130,
+   "belief_present": 40,
+   "fx": 352.1,
+   "fy": 382.2,
+   "in_tok": 1895,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on blank right area near top; text unreadable, most of screen checked, few regions left.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 250,
+   "belief_present": 25,
+   "fx": 359.1,
+   "fy": 144.3,
+   "in_tok": 1939,
+   "out_tok": 69
+  },
+  {
+   "observation": "Most areas checked; no sign up text seen; remaining unexplored spots are sparse left-middle area.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 167.9,
+   "fy": 297.1,
+   "in_tok": 1979,
+   "out_tok": 68
+  },
+  {
+   "observation": "Most of screen checked; sparse left-middle area remains unread, nothing readable near gaze.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 250,
+   "belief_present": 30,
+   "fx": 35.3,
+   "fy": 409.1,
+   "in_tok": 2023,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze on Age field; text reads Age and May 09 2017, not target; most areas checked.",
+   "decision": "fixate",
+   "x": 35,
+   "y": 300,
+   "belief_present": 25,
+   "fx": 35.6,
+   "fy": 231.4,
+   "in_tok": 2064,
+   "out_tok": 66
+  },
+  {
+   "observation": "Most of screen checked; left-middle area near gaze is blank, nothing readable yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 29.7,
+   "fy": 309.8,
+   "in_tok": 2106,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at left-middle area; nothing readable; most of screen checked, remaining regions unclear.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 42.0,
+   "fy": 517.5,
+   "in_tok": 2145,
+   "out_tok": 67
+  },
+  {
+   "observation": "Most of screen checked; no sign up for github text seen; nothing readable near gaze.",
+   "decision": "absent",
+   "x": 195,
+   "y": 555,
+   "belief_present": 12,
+   "fx": 195.2,
+   "fy": 555.7,
+   "in_tok": 2188,
+   "out_tok": 61
+  }
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "probe": "full",
+ "task_id": "53faa2_sHdEvvHsCo",
+ "absent": true,
+ "cue": "t",
+ "rep": 0,
+ "patience": 10,
+ "persona_pid": "a78aeb",
+ "speed": "slow",
+ "hasty_above_median": true,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1440,
+ "H": 900,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:34:39+00:00",
+ "seconds": 63.8,
+ "first_decision": "fixate",
+ "first_xy": [
+  720,
+  370
+ ],
+ "n_fix": 29,
+ "decision": "absent",
+ "intended": [
+  [
+   720.0,
+   370.0
+  ],
+  [
+   400.0,
+   200.0
+  ],
+  [
+   1000.0,
+   260.0
+  ],
+  [
+   1020.0,
+   265.0
+  ],
+  [
+   560.0,
+   600.0
+  ],
+  [
+   1000.0,
+   600.0
+  ],
+  [
+   980.0,
+   540.0
+  ],
+  [
+   1100.0,
+   780.0
+  ],
+  [
+   1000.0,
+   840.0
+  ],
+  [
+   640.0,
+   790.0
+  ],
+  [
+   600.0,
+   830.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   300.0,
+   710.0
+  ],
+  [
+   300.0,
+   790.0
+  ],
+  [
+   300.0,
+   862.0
+  ],
+  [
+   1200.0,
+   820.0
+  ],
+  [
+   1210.0,
+   700.0
+  ],
+  [
+   1100.0,
+   560.0
+  ],
+  [
+   1200.0,
+   300.0
+  ],
+  [
+   1150.0,
+   120.0
+  ],
+  [
+   700.0,
+   150.0
+  ],
+  [
+   420.0,
+   60.0
+  ],
+  [
+   470.0,
+   430.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   900.0,
+   420.0
+  ],
+  [
+   1100.0,
+   600.0
+  ],
+  [
+   1000.0,
+   700.0
+  ],
+  [
+   1000.0,
+   760.0
+  ]
+ ],
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   724.2,
+   357.7
+  ],
+  [
+   354.8,
+   195.7
+  ],
+  [
+   1062.3,
+   395.6
+  ],
+  [
+   1029.9,
+   269.4
+  ],
+  [
+   613.6,
+   690.8
+  ],
+  [
+   1020.5,
+   606.7
+  ],
+  [
+   979.0,
+   536.7
+  ],
+  [
+   1098.4,
+   777.0
+  ],
+  [
+   978.7,
+   831.4
+  ],
+  [
+   634.7,
+   754.0
+  ],
+  [
+   588.7,
+   825.3
+  ],
+  [
+   304.3,
+   633.7
+  ],
+  [
+   312.3,
+   708.5
+  ],
+  [
+   293.2,
+   795.7
+  ],
+  [
+   292.4,
+   863.1
+  ],
+  [
+   1196.0,
+   815.6
+  ],
+  [
+   1203.9,
+   707.4
+  ],
+  [
+   1113.1,
+   522.8
+  ],
+  [
+   1175.0,
+   289.1
+  ],
+  [
+   1165.8,
+   125.5
+  ],
+  [
+   675.4,
+   154.0
+  ],
+  [
+   390.7,
+   62.0
+  ],
+  [
+   522.2,
+   371.1
+  ],
+  [
+   302.1,
+   445.8
+  ],
+  [
+   977.3,
+   395.7
+  ],
+  [
+   1092.4,
+   609.0
+  ],
+  [
+   984.0,
+   704.1
+  ],
+  [
+   1002.8,
+   772.1
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred blue text just above gaze reads like a button label; need closer look.",
+   "decision": "fixate",
+   "x": 720,
+   "y": 370,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2657,
+   "out_tok": 63
+  },
+  {
+   "observation": "Sharp text here reads 'How to download?' and nearby 'Of Service and Privacy' links; not the target.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 200,
+   "belief_present": 40,
+   "fx": 724.2,
+   "fy": 357.7,
+   "in_tok": 2704,
+   "out_tok": 71
+  },
+  {
+   "observation": "Blurred peripheral shapes; top-left area shows no readable button text near gaze.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 260,
+   "belief_present": 50,
+   "fx": 354.8,
+   "fy": 195.7,
+   "in_tok": 2751,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at right side shows blurred green shape; no readable button text nearby.",
+   "decision": "fixate",
+   "x": 1020,
+   "y": 265,
+   "belief_present": 45,
+   "fx": 1062.3,
+   "fy": 395.6,
+   "in_tok": 2790,
+   "out_tok": 60
+  },
+  {
+   "observation": "Green Download button under gaze reads 'Download', not target; need other areas checked.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 1029.9,
+   "fy": 269.4,
+   "in_tok": 2826,
+   "out_tok": 60
+  },
+  {
+   "observation": "Gaze on dailymotion link area; text here reads dailymotion, not target. Other regions unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 613.6,
+   "fy": 690.8,
+   "in_tok": 2862,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred grey text near gaze at right; unclear label, possibly 'Use?' area. Need closer look.",
+   "decision": "fixate",
+   "x": 980,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 1020.5,
+   "fy": 606.7,
+   "in_tok": 2908,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on 'How to use?' area; blurred text nearby, no 'SEARCH TICKETS' visible yet; bottom-right unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 780,
+   "belief_present": 40,
+   "fx": 979.0,
+   "fy": 536.7,
+   "in_tok": 2954,
+   "out_tok": 86
+  },
+  {
+   "observation": "Gaze on bottom-right links; blurred green shape nearby, no readable SEARCH TICKETS yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 840,
+   "belief_present": 40,
+   "fx": 1098.4,
+   "fy": 777.0,
+   "in_tok": 3016,
+   "out_tok": 73
+  },
+  {
+   "observation": "Current gaze shows openloadmovies link; no SEARCH TICKETS visible; blurred blue shape at lower-left unchecked.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 790,
+   "belief_present": 35,
+   "fx": 978.7,
+   "fy": 831.4,
+   "in_tok": 3064,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze on dailymotion area; sharp text here is not target; lower-left blurred links unchecked.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 830,
+   "belief_present": 45,
+   "fx": 634.7,
+   "fy": 754.0,
+   "in_tok": 3120,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current gaze shows vk, twitter, hotstar, tiktok links; none is SEARCH TICKETS; left-middle area unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 588.7,
+   "fy": 825.3,
+   "in_tok": 3164,
+   "out_tok": 82
+  },
+  {
+   "observation": "Current gaze shows sendspace note; no SEARCH TICKETS visible; left-middle and lower-left areas partly unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 710,
+   "belief_present": 40,
+   "fx": 304.3,
+   "fy": 633.7,
+   "in_tok": 3222,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze shows youtube and yandex links; no SEARCH TICKETS visible; lower-left blurred area unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 790,
+   "belief_present": 35,
+   "fx": 312.3,
+   "fy": 708.5,
+   "in_tok": 3277,
+   "out_tok": 77
+  },
+  {
+   "observation": "Lower-left links near gaze read streaming sites; no SEARCH TICKETS yet, bottom-left partly unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 862,
+   "belief_present": 35,
+   "fx": 293.2,
+   "fy": 795.7,
+   "in_tok": 3330,
+   "out_tok": 77
+  },
+  {
+   "observation": "Lower-left links read streaming sites; no SEARCH TICKETS seen; bottom-right green area unchecked.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 820,
+   "belief_present": 35,
+   "fx": 292.4,
+   "fy": 863.1,
+   "in_tok": 3383,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom-right Chrome download button is under gaze but text is blurred; checking it",
+   "decision": "fixate",
+   "x": 1210,
+   "y": 700,
+   "belief_present": 35,
+   "fx": 1196.0,
+   "fy": 815.6,
+   "in_tok": 3433,
+   "out_tok": 62
+  },
+  {
+   "observation": "Chrome download button under gaze reads blurred; right-middle and top areas unchecked, no SEARCH TICKETS seen yet.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 560,
+   "belief_present": 35,
+   "fx": 1203.9,
+   "fy": 707.4,
+   "in_tok": 3471,
+   "out_tok": 80
+  },
+  {
+   "observation": "Right-middle area near gaze is blank; top and upper-right regions still unchecked, no SEARCH TICKETS seen.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 1113.1,
+   "fy": 522.8,
+   "in_tok": 3527,
+   "out_tok": 77
+  },
+  {
+   "observation": "Gaze on empty right area; upper-right and top regions still unchecked, no SEARCH TICKETS seen.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 120,
+   "belief_present": 40,
+   "fx": 1175.0,
+   "fy": 289.1,
+   "in_tok": 3580,
+   "out_tok": 73
+  },
+  {
+   "observation": "Upper-right and top areas remain unchecked; no SEARCH TICKETS seen yet, scanning top-center.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 150,
+   "belief_present": 40,
+   "fx": 1165.8,
+   "fy": 125.5,
+   "in_tok": 3629,
+   "out_tok": 73
+  },
+  {
+   "observation": "Top-center area around title is blurred; no SEARCH TICKETS visible yet, scanning left-top.",
+   "decision": "fixate",
+   "x": 420,
+   "y": 60,
+   "belief_present": 35,
+   "fx": 675.4,
+   "fy": 154.0,
+   "in_tok": 3678,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze at top-left logo; no readable SEARCH TICKETS nearby, top-left area mostly checked, remaining unchecked regions are middle-left and center text.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 430,
+   "belief_present": 35,
+   "fx": 390.7,
+   "fy": 62.0,
+   "in_tok": 3723,
+   "out_tok": 95
+  },
+  {
+   "observation": "Gaze on empty center-left area; no readable SEARCH TICKETS nearby, middle-left region unchecked.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 35,
+   "fx": 522.2,
+   "fy": 371.1,
+   "in_tok": 3789,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on empty left-middle area; no readable SEARCH TICKETS nearby; remaining unchecked regions include middle-right and lower-middle.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 420,
+   "belief_present": 30,
+   "fx": 302.1,
+   "fy": 445.8,
+   "in_tok": 3838,
+   "out_tok": 85
+  },
+  {
+   "observation": "Gaze on empty right area; middle-right and lower-middle regions remain unchecked, no target seen.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 600,
+   "belief_present": 35,
+   "fx": 977.3,
+   "fy": 395.7,
+   "in_tok": 3899,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many regions checked; no SEARCH TICKETS seen; lower-middle area around 'How to use' unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 700,
+   "belief_present": 30,
+   "fx": 1092.4,
+   "fy": 609.0,
+   "in_tok": 3944,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze on vimeo link; blurred text nearby, no SEARCH TICKETS seen; lower-middle area unchecked.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 760,
+   "belief_present": 25,
+   "fx": 984.0,
+   "fy": 704.1,
+   "in_tok": 3993,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze on openload/odnoklassniki area; no SEARCH TICKETS seen after 28 fixations, most regions checked.",
+   "decision": "absent",
+   "x": 1002,
+   "y": 772,
+   "belief_present": 12,
+   "fx": 1002.8,
+   "fy": 772.1,
+   "in_tok": 4048,
+   "out_tok": 78
+  }
+ ]
+}

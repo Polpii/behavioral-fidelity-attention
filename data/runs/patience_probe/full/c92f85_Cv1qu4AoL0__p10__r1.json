@@ -1,0 +1,411 @@
+{
+ "probe": "full",
+ "task_id": "c92f85_Cv1qu4AoL0",
+ "absent": true,
+ "cue": "t",
+ "rep": 1,
+ "patience": 10,
+ "persona_pid": "de66b5",
+ "speed": "fast",
+ "hasty_above_median": true,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1188,
+ "H": 667,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:24:16+00:00",
+ "seconds": 37.1,
+ "first_decision": "fixate",
+ "first_xy": [
+  600,
+  120
+ ],
+ "n_fix": 20,
+ "decision": "absent",
+ "intended": [
+  [
+   600.0,
+   120.0
+  ],
+  [
+   560.0,
+   270.0
+  ],
+  [
+   540.0,
+   380.0
+  ],
+  [
+   533.0,
+   270.0
+  ],
+  [
+   540.0,
+   480.0
+  ],
+  [
+   520.0,
+   600.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   900.0,
+   400.0
+  ],
+  [
+   700.0,
+   520.0
+  ],
+  [
+   740.0,
+   527.0
+  ],
+  [
+   400.0,
+   520.0
+  ],
+  [
+   600.0,
+   380.0
+  ],
+  [
+   1000.0,
+   560.0
+  ],
+  [
+   1100.0,
+   610.0
+  ],
+  [
+   1040.0,
+   500.0
+  ],
+  [
+   1100.0,
+   300.0
+  ],
+  [
+   1100.0,
+   150.0
+  ],
+  [
+   1030.0,
+   140.0
+  ],
+  [
+   1000.0,
+   140.0
+  ]
+ ],
+ "fixations": [
+  [
+   594.0,
+   333.5
+  ],
+  [
+   605.3,
+   152.0
+  ],
+  [
+   553.7,
+   281.3
+  ],
+  [
+   534.0,
+   394.7
+  ],
+  [
+   530.1,
+   265.4
+  ],
+  [
+   520.9,
+   448.9
+  ],
+  [
+   558.7,
+   605.5
+  ],
+  [
+   619.1,
+   435.8
+  ],
+  [
+   842.4,
+   424.9
+  ],
+  [
+   671.8,
+   544.2
+  ],
+  [
+   741.9,
+   535.4
+  ],
+  [
+   440.1,
+   523.8
+  ],
+  [
+   631.7,
+   406.4
+  ],
+  [
+   1012.3,
+   536.3
+  ],
+  [
+   1103.9,
+   609.6
+  ],
+  [
+   1026.1,
+   490.7
+  ],
+  [
+   1094.2,
+   296.3
+  ],
+  [
+   1089.2,
+   175.3
+  ],
+  [
+   1036.4,
+   130.9
+  ],
+  [
+   1002.6,
+   136.9
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows bright blobs and dark bars; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 594.0,
+   "fy": 333.5,
+   "in_tok": 1963,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze shows a cartoon image with title text, not readable as Partners; checking the bar below",
+   "decision": "fixate",
+   "x": 560,
+   "y": 270,
+   "belief_present": 40,
+   "fx": 605.3,
+   "fy": 152.0,
+   "in_tok": 2015,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows a dark bar with no readable text; cartoon card above unreadable as Partners.",
+   "decision": "fixate",
+   "x": 540,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 553.7,
+   "fy": 281.3,
+   "in_tok": 2055,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on a dark bar with faint text below, unreadable; no Partners label seen yet",
+   "decision": "fixate",
+   "x": 533,
+   "y": 270,
+   "belief_present": 45,
+   "fx": 534.0,
+   "fy": 394.7,
+   "in_tok": 2098,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on dark bar; faint text near bottom center around (540,480) unreadable; need to check it",
+   "decision": "fixate",
+   "x": 540,
+   "y": 480,
+   "belief_present": 45,
+   "fx": 530.1,
+   "fy": 265.4,
+   "in_tok": 2138,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on lower area; legend items Fantasy, Film-Noir, History visible but no Partners yet.",
+   "decision": "fixate",
+   "x": 520,
+   "y": 600,
+   "belief_present": 55,
+   "fx": 520.9,
+   "fy": 448.9,
+   "in_tok": 2181,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Cancel button; legend and buttons visible but no Partners label seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 45,
+   "fx": 558.7,
+   "fy": 605.5,
+   "in_tok": 2227,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on empty dark area; genre legend and buttons seen, no Partners label yet",
+   "decision": "fixate",
+   "x": 900,
+   "y": 400,
+   "belief_present": 45,
+   "fx": 619.1,
+   "fy": 435.8,
+   "in_tok": 2267,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on empty dark area right; no readable Partners label nearby, legend text unreadable at right edge",
+   "decision": "fixate",
+   "x": 700,
+   "y": 520,
+   "belief_present": 40,
+   "fx": 842.4,
+   "fy": 424.9,
+   "in_tok": 2306,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze on Save button; genre checkboxes visible, no Partners label seen yet; right column partially unreadable",
+   "decision": "fixate",
+   "x": 740,
+   "y": 527,
+   "belief_present": 45,
+   "fx": 671.8,
+   "fy": 544.2,
+   "in_tok": 2350,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on War checkbox area; genre list visible, no Partners label seen yet; remaining unchecked region is lower-left and right edge",
+   "decision": "fixate",
+   "x": 400,
+   "y": 520,
+   "belief_present": 45,
+   "fx": 741.9,
+   "fy": 535.4,
+   "in_tok": 2397,
+   "out_tok": 79
+  },
+  {
+   "observation": "Genre checkboxes visible; Drama and Family region under gaze, no Partners label seen yet",
+   "decision": "fixate",
+   "x": 600,
+   "y": 380,
+   "belief_present": 35,
+   "fx": 440.1,
+   "fy": 523.8,
+   "in_tok": 2452,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on empty dark area center; many regions checked, no Partners label seen yet",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 560,
+   "belief_present": 25,
+   "fx": 631.7,
+   "fy": 406.4,
+   "in_tok": 2494,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze at right edge on dark area; unchecked regions remain at far right and bottom-right icons.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 610,
+   "belief_present": 45,
+   "fx": 1012.3,
+   "fy": 536.3,
+   "in_tok": 2532,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on Duplicate/Delete icons at bottom right; no Partners label readable nearby yet.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 500,
+   "belief_present": 40,
+   "fx": 1103.9,
+   "fy": 609.6,
+   "in_tok": 2576,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many regions checked; no Partners label seen; right-side dark area near edge still unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 1026.1,
+   "fy": 490.7,
+   "in_tok": 2622,
+   "out_tok": 65
+  },
+  {
+   "observation": "Right side dark area near gaze is empty; no Partners label visible yet, upper-right unchecked.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 150,
+   "belief_present": 35,
+   "fx": 1094.2,
+   "fy": 296.3,
+   "in_tok": 2663,
+   "out_tok": 73
+  },
+  {
+   "observation": "Right panel upper area has small text list near top-right, still unread; checking it.",
+   "decision": "fixate",
+   "x": 1030,
+   "y": 140,
+   "belief_present": 40,
+   "fx": 1089.2,
+   "fy": 175.3,
+   "in_tok": 2707,
+   "out_tok": 59
+  },
+  {
+   "observation": "Gaze at top-right shows small text xxxxx, not readable as Partners; checking remaining upper-right text.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 140,
+   "belief_present": 25,
+   "fx": 1036.4,
+   "fy": 130.9,
+   "in_tok": 2742,
+   "out_tok": 77
+  },
+  {
+   "observation": "Upper-right text list xxxxx is unreadable placeholder; Partners not seen after many fixations.",
+   "decision": "absent",
+   "x": 0,
+   "y": 0,
+   "belief_present": 12,
+   "fx": 1002.6,
+   "fy": 136.9,
+   "in_tok": 2790,
+   "out_tok": 67
+  }
+ ]
+}

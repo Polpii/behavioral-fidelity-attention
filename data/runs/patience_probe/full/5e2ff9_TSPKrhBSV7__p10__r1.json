@@ -1,0 +1,582 @@
+{
+ "probe": "full",
+ "task_id": "5e2ff9_TSPKrhBSV7",
+ "absent": true,
+ "cue": "t",
+ "rep": 1,
+ "patience": 10,
+ "persona_pid": "578bc6",
+ "speed": "slow",
+ "hasty_above_median": true,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 412,
+ "H": 732,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:36:35+00:00",
+ "seconds": 37.5,
+ "first_decision": "fixate",
+ "first_xy": [
+  206,
+  120
+ ],
+ "n_fix": 29,
+ "decision": "absent",
+ "intended": [
+  [
+   206.0,
+   120.0
+  ],
+  [
+   206.0,
+   300.0
+  ],
+  [
+   185.0,
+   140.0
+  ],
+  [
+   300.0,
+   200.0
+  ],
+  [
+   300.0,
+   480.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   300.0,
+   660.0
+  ],
+  [
+   150.0,
+   300.0
+  ],
+  [
+   100.0,
+   330.0
+  ],
+  [
+   60.0,
+   520.0
+  ],
+  [
+   360.0,
+   120.0
+  ],
+  [
+   330.0,
+   90.0
+  ],
+  [
+   150.0,
+   48.0
+  ],
+  [
+   60.0,
+   140.0
+  ],
+  [
+   200.0,
+   540.0
+  ],
+  [
+   330.0,
+   420.0
+  ],
+  [
+   360.0,
+   300.0
+  ],
+  [
+   360.0,
+   420.0
+  ],
+  [
+   60.0,
+   230.0
+  ],
+  [
+   200.0,
+   225.0
+  ],
+  [
+   100.0,
+   260.0
+  ],
+  [
+   200.0,
+   180.0
+  ],
+  [
+   60.0,
+   420.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   60.0,
+   300.0
+  ],
+  [
+   380.0,
+   540.0
+  ],
+  [
+   380.0,
+   620.0
+  ],
+  [
+   377.0,
+   615.0
+  ]
+ ],
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   206.1,
+   98.8
+  ],
+  [
+   185.1,
+   293.6
+  ],
+  [
+   182.7,
+   120.2
+  ],
+  [
+   317.2,
+   204.8
+  ],
+  [
+   299.3,
+   499.6
+  ],
+  [
+   195.3,
+   612.1
+  ],
+  [
+   301.7,
+   646.9
+  ],
+  [
+   223.8,
+   257.5
+  ],
+  [
+   109.7,
+   339.3
+  ],
+  [
+   63.7,
+   532.5
+  ],
+  [
+   346.0,
+   207.4
+  ],
+  [
+   320.2,
+   85.5
+  ],
+  [
+   141.9,
+   29.8
+  ],
+  [
+   70.4,
+   147.8
+  ],
+  [
+   231.6,
+   623.0
+  ],
+  [
+   295.9,
+   405.0
+  ],
+  [
+   341.4,
+   285.8
+  ],
+  [
+   349.6,
+   439.4
+  ],
+  [
+   29.6,
+   225.7
+  ],
+  [
+   195.0,
+   220.6
+  ],
+  [
+   88.3,
+   259.0
+  ],
+  [
+   222.4,
+   193.9
+  ],
+  [
+   70.0,
+   423.7
+  ],
+  [
+   228.9,
+   573.3
+  ],
+  [
+   41.0,
+   311.5
+  ],
+  [
+   411.0,
+   440.7
+  ],
+  [
+   377.3,
+   615.3
+  ],
+  [
+   377.0,
+   615.0
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows only textured bands at top and bottom; centre is plain white.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 120,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1340,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current fixation shows 'ebook' and 'ation' text at top; target not yet seen clearly.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 300,
+   "belief_present": 50,
+   "fx": 206.1,
+   "fy": 98.8,
+   "in_tok": 1391,
+   "out_tok": 72
+  },
+  {
+   "observation": "Current view shows 'ebook' and 'ation' text at top; middle plain, no target yet.",
+   "decision": "fixate",
+   "x": 185,
+   "y": 140,
+   "belief_present": 45,
+   "fx": 185.1,
+   "fy": 293.6,
+   "in_tok": 1434,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows 'ebook' and 'location' text near top; no sign-up element seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 182.7,
+   "fy": 120.2,
+   "in_tok": 1475,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze at right middle; sharp area shows only faint grey line, no readable text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 480,
+   "belief_present": 40,
+   "fx": 317.2,
+   "fy": 204.8,
+   "in_tok": 1516,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows blank white area; bottom textured band and top area unexplored near edges.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 299.3,
+   "fy": 499.6,
+   "in_tok": 1553,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze at bottom blue band; sharp area shows only blank blue gradient, no text.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 660,
+   "belief_present": 45,
+   "fx": 195.3,
+   "fy": 612.1,
+   "in_tok": 1592,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze at bottom blue band; sharp area shows blank gradient and a checkmark-like icon, no target text.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 301.7,
+   "fy": 646.9,
+   "in_tok": 1632,
+   "out_tok": 72
+  },
+  {
+   "observation": "Explored many areas; no sign up for github text seen yet; unexplored middle-left and lower areas remain.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 330,
+   "belief_present": 45,
+   "fx": 223.8,
+   "fy": 257.5,
+   "in_tok": 1680,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many areas checked; no sign up for github text seen; lower-left and middle-left unexplored",
+   "decision": "fixate",
+   "x": 60,
+   "y": 520,
+   "belief_present": 35,
+   "fx": 109.7,
+   "fy": 339.3,
+   "in_tok": 1725,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows blank white area; no sign up text; top-right and middle-right unexplored.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 63.7,
+   "fy": 532.5,
+   "in_tok": 1765,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on right middle shows faint grey line; top-right region and header area still unexplored.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 90,
+   "belief_present": 40,
+   "fx": 346.0,
+   "fy": 207.4,
+   "in_tok": 1806,
+   "out_tok": 63
+  },
+  {
+   "observation": "Top-right sharp area shows blank header; text 'ebook' at left top; no sign up text seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 48,
+   "belief_present": 40,
+   "fx": 320.2,
+   "fy": 85.5,
+   "in_tok": 1845,
+   "out_tok": 69
+  },
+  {
+   "observation": "Current gaze shows 'with Facebook' text at top; no sign up for github seen yet.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 140,
+   "belief_present": 40,
+   "fx": 141.9,
+   "fy": 29.8,
+   "in_tok": 1890,
+   "out_tok": 64
+  },
+  {
+   "observation": "Current gaze on location circle; text 'Custom Location' visible, no sign up for github seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 540,
+   "belief_present": 40,
+   "fx": 70.4,
+   "fy": 147.8,
+   "in_tok": 1930,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current gaze at bottom area shows blue band and red circle; no sign up text readable; unexplored middle-right.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 420,
+   "belief_present": 40,
+   "fx": 231.6,
+   "fy": 623.0,
+   "in_tok": 1973,
+   "out_tok": 71
+  },
+  {
+   "observation": "Many areas checked; middle-right and right edge remain unexplored; no sign up text seen.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 295.9,
+   "fy": 405.0,
+   "in_tok": 2020,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many areas checked; no sign up for github text seen; middle-right region near edge unexplored.",
+   "decision": "fixate",
+   "x": 360,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 341.4,
+   "fy": 285.8,
+   "in_tok": 2060,
+   "out_tok": 64
+  },
+  {
+   "observation": "Many areas checked; no sign up for github text seen; middle-left and age area unexplored.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 230,
+   "belief_present": 35,
+   "fx": 349.6,
+   "fy": 439.4,
+   "in_tok": 2100,
+   "out_tok": 63
+  },
+  {
+   "observation": "Current gaze on Age row; sharp area shows Age label, no sign up for github text seen; many areas checked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 225,
+   "belief_present": 35,
+   "fx": 29.6,
+   "fy": 225.7,
+   "in_tok": 2139,
+   "out_tok": 70
+  },
+  {
+   "observation": "Many areas checked; middle-left and age area remain; no sign up text seen yet.",
+   "decision": "fixate",
+   "x": 100,
+   "y": 260,
+   "belief_present": 40,
+   "fx": 195.0,
+   "fy": 220.6,
+   "in_tok": 2185,
+   "out_tok": 61
+  },
+  {
+   "observation": "Gaze on Age row shows date picker; no sign up for github text seen; most areas checked.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 180,
+   "belief_present": 35,
+   "fx": 88.3,
+   "fy": 259.0,
+   "in_tok": 2222,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze on middle area shows date picker and blue dots; no sign up text; unexplored bottom-left region remains.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 222.4,
+   "fy": 193.9,
+   "in_tok": 2262,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze on left middle area shows blurred content; target not seen; remaining unexplored regions are sparse.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 40,
+   "fx": 70.0,
+   "fy": 423.7,
+   "in_tok": 2310,
+   "out_tok": 69
+  },
+  {
+   "observation": "Bottom area checked; no sign up text visible; remaining unexplored regions are sparse, near edges.",
+   "decision": "fixate",
+   "x": 60,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 228.9,
+   "fy": 573.3,
+   "in_tok": 2355,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many areas checked; no sign up for github text seen; right edge and bottom-right corner remain unexplored.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 540,
+   "belief_present": 25,
+   "fx": 41.0,
+   "fy": 311.5,
+   "in_tok": 2399,
+   "out_tok": 69
+  },
+  {
+   "observation": "Many areas checked; right edge and bottom-right corner remain unexplored; no sign up text seen.",
+   "decision": "fixate",
+   "x": 380,
+   "y": 620,
+   "belief_present": 35,
+   "fx": 411.0,
+   "fy": 440.7,
+   "in_tok": 2444,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-right corner near checkmark button is blurred; no sign up text readable yet.",
+   "decision": "fixate",
+   "x": 377,
+   "y": 615,
+   "belief_present": 30,
+   "fx": 377.3,
+   "fy": 615.3,
+   "in_tok": 2487,
+   "out_tok": 63
+  },
+  {
+   "observation": "Bottom-right checkmark area blurred; most regions already checked, no sign up text seen.",
+   "decision": "absent",
+   "x": 377,
+   "y": 615,
+   "belief_present": 15,
+   "fx": 377.0,
+   "fy": 615.0,
+   "in_tok": 2526,
+   "out_tok": 63
+  }
+ ]
+}

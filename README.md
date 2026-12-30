@@ -96,7 +96,7 @@ How to read this honestly:
   The AI almost never does. That is the next thing to fix.
 - The personalities come from the same 84 people, measured on other screens. So this shows that a person's habits
   carry over to new screens, not to new people.
-- **Correction (December 2026), found by Yajie Yin:** the habits were meant to use only searches on non-test screens,
+- **Correction (December 2026):** the habits were meant to use only searches on non-test screens,
   but a bug in [pipeline/personas.py](pipeline/personas.py) removed only the `.png` extension before comparing image
   names. So 354 searches on test screens whose images are `.jpg` or `.jpeg` (out of 9,538) were counted too, and the
   patience of 35 of the 84 participants was off. The bug is fixed, and every final-AI search whose instructions changed
@@ -104,6 +104,7 @@ How to read this honestly:
   results before the fix: 6.5 looks to find the button, 25 before giving up, 85% found, 3% wrong clicks. The match with
   people holds, but the redesign effect below does not. The replaced searches are in
   `data/runs/*_before_persona_fix`, the old summaries in `data/before_persona_fix`.
+  Thanks to Yajie Yin for reporting the bug.
 
 ### Two extra experiments (in the web app)
 
@@ -117,6 +118,26 @@ How to read this honestly:
   I tested DeepGaze IIE, the best public model of this kind. It predicts where eyes land better than simple guesses,
   but it predicts how hard a search is less well than the AI agents (0.29 vs 0.34 to 0.47; people agree with each
   other at 0.46).
+
+### Does the patience number change where the AI looks first?
+
+A reader asked: with the same person and the same screen, if only the patience number changes, does even the first look
+move? I wrote the plan before running it ([docs/patience_probe_prereg.md](docs/patience_probe_prereg.md)).
+
+| What changes in the instructions | How far the first look moves | 95% interval |
+|---|---|---|
+| Patience 10 vs 60 | 18.9 px | 8.9 to 29.6 |
+| Patience 28 vs 29 (control: almost the same number) | 17.1 px | 6.6 to 29.0 |
+
+Distances are on top of the normal variation between two identical runs (1,920 calls, 96 screens). The first look moves a
+little, but just as much when the number barely changes. So the model reacts to the text being different, not to how
+patient it is told to be. Both shifts are well under the 75 px I had fixed as the smallest one that matters.
+
+The number does change when the AI stops. On the 24 screens without the button, it gives up after 19 looks when told 10,
+and after 44 when told 60 (medians, 96 searches, p = 0.00002). It follows the instruction, but not exactly.
+
+This holds for this model and this wording. It says nothing about people. Code: `pipeline/patience_probe.py` and
+`pipeline/patience_probe_analyze.py`.
 
 ## What is in this repo
 

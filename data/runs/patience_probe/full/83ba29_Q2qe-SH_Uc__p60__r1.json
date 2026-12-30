@@ -1,0 +1,316 @@
+{
+ "probe": "full",
+ "task_id": "83ba29_Q2qe-SH_Uc",
+ "absent": true,
+ "cue": "t",
+ "rep": 1,
+ "patience": 60,
+ "persona_pid": "2d10dd",
+ "speed": "fast",
+ "hasty_above_median": false,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1440,
+ "H": 900,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:19:48+00:00",
+ "seconds": 31.8,
+ "first_decision": "fixate",
+ "first_xy": [
+  1000,
+  380
+ ],
+ "n_fix": 15,
+ "decision": "absent",
+ "intended": [
+  [
+   1000.0,
+   380.0
+  ],
+  [
+   640.0,
+   240.0
+  ],
+  [
+   660.0,
+   530.0
+  ],
+  [
+   665.0,
+   640.0
+  ],
+  [
+   300.0,
+   600.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   470.0,
+   405.0
+  ],
+  [
+   1000.0,
+   470.0
+  ],
+  [
+   1100.0,
+   700.0
+  ],
+  [
+   1087.0,
+   691.0
+  ],
+  [
+   1150.0,
+   200.0
+  ],
+  [
+   1200.0,
+   420.0
+  ],
+  [
+   180.0,
+   90.0
+  ],
+  [
+   300.0,
+   60.0
+  ]
+ ],
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   964.8,
+   355.3
+  ],
+  [
+   660.4,
+   276.2
+  ],
+  [
+   665.8,
+   518.7
+  ],
+  [
+   673.1,
+   649.9
+  ],
+  [
+   283.5,
+   551.1
+  ],
+  [
+   402.4,
+   325.6
+  ],
+  [
+   464.5,
+   402.2
+  ],
+  [
+   1007.6,
+   476.3
+  ],
+  [
+   1087.0,
+   691.0
+  ],
+  [
+   1087.0,
+   691.0
+  ],
+  [
+   1153.6,
+   152.7
+  ],
+  [
+   1151.7,
+   460.0
+  ],
+  [
+   73.2,
+   142.3
+  ],
+  [
+   297.9,
+   62.4
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred text fragment 'mail?' near left; large blue clusters right side",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 380,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2641,
+   "out_tok": 69
+  },
+  {
+   "observation": "Sharp view shows 'Continue with Facebook' button; not the target text yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 964.8,
+   "fy": 355.3,
+   "in_tok": 2693,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view shows 'Don't have an account' text; target not seen yet, check lower area.",
+   "decision": "fixate",
+   "x": 660,
+   "y": 530,
+   "belief_present": 45,
+   "fx": 660.4,
+   "fy": 276.2,
+   "in_tok": 2730,
+   "out_tok": 67
+  },
+  {
+   "observation": "Central field shows 'Username or Email?' label; target not yet seen, check lower area.",
+   "decision": "fixate",
+   "x": 665,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 665.8,
+   "fy": 518.7,
+   "in_tok": 2768,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current view shows privacy paragraph text, not the target; left area unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 600,
+   "belief_present": 60,
+   "fx": 673.1,
+   "fy": 649.9,
+   "in_tok": 2806,
+   "out_tok": 59
+  },
+  {
+   "observation": "Login page; left area near Log In button sharp, no 'Wishes' text seen yet",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 40,
+   "fx": 283.5,
+   "fy": 551.1,
+   "in_tok": 2841,
+   "out_tok": 62
+  },
+  {
+   "observation": "Login page; current view shows password field area, no target text visible yet",
+   "decision": "fixate",
+   "x": 470,
+   "y": 405,
+   "belief_present": 40,
+   "fx": 402.4,
+   "fy": 325.6,
+   "in_tok": 2879,
+   "out_tok": 58
+  },
+  {
+   "observation": "Login page; password field sharp, no 'Wishes concerning the trip' text; unexplored areas remain",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 470,
+   "belief_present": 30,
+   "fx": 464.5,
+   "fy": 402.2,
+   "in_tok": 2908,
+   "out_tok": 69
+  },
+  {
+   "observation": "Login page; current view shows Apple button, no target text; right side unexplored",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 1007.6,
+   "fy": 476.3,
+   "in_tok": 2953,
+   "out_tok": 58
+  },
+  {
+   "observation": "Login page explored; no 'Wishes concerning the trip' text seen; bottom-right area unexplored",
+   "decision": "fixate",
+   "x": 1087,
+   "y": 691,
+   "belief_present": 30,
+   "fx": 1087.0,
+   "fy": 691.0,
+   "in_tok": 2987,
+   "out_tok": 69
+  },
+  {
+   "observation": "Login page explored; bottom-right sharp area empty; no wishes text seen; check top-right area.",
+   "decision": "fixate",
+   "x": 1150,
+   "y": 200,
+   "belief_present": 25,
+   "fx": 1087.0,
+   "fy": 691.0,
+   "in_tok": 3032,
+   "out_tok": 67
+  },
+  {
+   "observation": "Top-right area sharp view shows empty white space; no target text visible yet.",
+   "decision": "fixate",
+   "x": 1200,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 1153.6,
+   "fy": 152.7,
+   "in_tok": 3075,
+   "out_tok": 59
+  },
+  {
+   "observation": "Explored most areas; no wishes text seen; top-left and left-middle corners remain unchecked.",
+   "decision": "fixate",
+   "x": 180,
+   "y": 90,
+   "belief_present": 30,
+   "fx": 1151.7,
+   "fy": 460.0,
+   "in_tok": 3110,
+   "out_tok": 66
+  },
+  {
+   "observation": "Top-left corner now sharp; only blurred logo and empty white space visible here.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 60,
+   "belief_present": 25,
+   "fx": 73.2,
+   "fy": 142.3,
+   "in_tok": 3152,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top-left corner sharp earlier showed nothing; current view blurred, no target text visible here.",
+   "decision": "absent",
+   "x": 297,
+   "y": 62,
+   "belief_present": 10,
+   "fx": 297.9,
+   "fy": 62.4,
+   "in_tok": 3188,
+   "out_tok": 64
+  }
+ ]
+}

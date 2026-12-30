@@ -1,0 +1,354 @@
+{
+ "probe": "full",
+ "task_id": "48a5a0_PAFKq_UxJL",
+ "absent": true,
+ "cue": "t",
+ "rep": 0,
+ "patience": 10,
+ "persona_pid": "4a7080",
+ "speed": "avg",
+ "hasty_above_median": false,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1024,
+ "H": 819,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T15:59:30+00:00",
+ "seconds": 33.4,
+ "first_decision": "fixate",
+ "first_xy": [
+  300,
+  220
+ ],
+ "n_fix": 17,
+ "decision": "absent",
+ "intended": [
+  [
+   300.0,
+   220.0
+  ],
+  [
+   300.0,
+   130.0
+  ],
+  [
+   600.0,
+   300.0
+  ],
+  [
+   640.0,
+   560.0
+  ],
+  [
+   850.0,
+   380.0
+  ],
+  [
+   600.0,
+   200.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   200.0,
+   600.0
+  ],
+  [
+   480.0,
+   180.0
+  ],
+  [
+   640.0,
+   120.0
+  ],
+  [
+   300.0,
+   500.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   600.0,
+   780.0
+  ],
+  [
+   400.0,
+   780.0
+  ],
+  [
+   300.0,
+   400.0
+  ],
+  [
+   620.0,
+   330.0
+  ]
+ ],
+ "fixations": [
+  [
+   512.0,
+   409.5
+  ],
+  [
+   311.6,
+   247.9
+  ],
+  [
+   288.6,
+   125.3
+  ],
+  [
+   494.1,
+   318.8
+  ],
+  [
+   670.9,
+   571.9
+  ],
+  [
+   872.6,
+   390.8
+  ],
+  [
+   577.8,
+   239.9
+  ],
+  [
+   355.4,
+   374.6
+  ],
+  [
+   204.9,
+   616.8
+  ],
+  [
+   444.4,
+   198.1
+  ],
+  [
+   608.9,
+   108.9
+  ],
+  [
+   218.4,
+   513.6
+  ],
+  [
+   799.3,
+   762.2
+  ],
+  [
+   611.9,
+   776.4
+  ],
+  [
+   460.5,
+   792.5
+  ],
+  [
+   202.9,
+   415.4
+  ],
+  [
+   555.6,
+   289.7
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred grey field with bright white blob upper-left; no readable text near gaze.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 512.0,
+   "fy": 409.5,
+   "in_tok": 2025,
+   "out_tok": 61
+  },
+  {
+   "observation": "White blob upper-left with a small dark mark; text unreadable, no INSTALL seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 130,
+   "belief_present": 50,
+   "fx": 311.6,
+   "fy": 247.9,
+   "in_tok": 2075,
+   "out_tok": 66
+  },
+  {
+   "observation": "Current gaze shows Repair DB and similar repair labels; no INSTALL visible yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 288.6,
+   "fy": 125.3,
+   "in_tok": 2117,
+   "out_tok": 70
+  },
+  {
+   "observation": "Repair labels seen in upper-left dialog; INSTALL not yet found, rest of screen blurred grey.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 560,
+   "belief_present": 55,
+   "fx": 494.1,
+   "fy": 318.8,
+   "in_tok": 2158,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze on blurred grey field; lower-right region unexplored, no text readable here.",
+   "decision": "fixate",
+   "x": 850,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 670.9,
+   "fy": 571.9,
+   "in_tok": 2205,
+   "out_tok": 67
+  },
+  {
+   "observation": "Gaze on blurred grey field; upper-right and top areas unexplored, no text readable.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 45,
+   "fx": 872.6,
+   "fy": 390.8,
+   "in_tok": 2243,
+   "out_tok": 69
+  },
+  {
+   "observation": "Central area is blurred grey field; no readable text; upper-left dialog shows repair labels only.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 55,
+   "fx": 577.8,
+   "fy": 239.9,
+   "in_tok": 2283,
+   "out_tok": 65
+  },
+  {
+   "observation": "Blurred grey field around gaze; dialog upper-left shows repair labels, no INSTALL yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 355.4,
+   "fy": 374.6,
+   "in_tok": 2324,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze on blurred grey field lower-left; large unexplored areas remain, no INSTALL seen yet.",
+   "decision": "fixate",
+   "x": 480,
+   "y": 180,
+   "belief_present": 55,
+   "fx": 204.9,
+   "fy": 616.8,
+   "in_tok": 2369,
+   "out_tok": 76
+  },
+  {
+   "observation": "Gaze on blurred grey field; dialog upper-left shows repair labels, no INSTALL seen yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 120,
+   "belief_present": 60,
+   "fx": 444.4,
+   "fy": 198.1,
+   "in_tok": 2416,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze in upper-right blurred field; no readable text; dialog shows only repair labels.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 500,
+   "belief_present": 45,
+   "fx": 608.9,
+   "fy": 108.9,
+   "in_tok": 2463,
+   "out_tok": 64
+  },
+  {
+   "observation": "Gaze lower-left on blurred field; upper-left dialog shows only repair labels; INSTALL not seen yet.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 55,
+   "fx": 218.4,
+   "fy": 513.6,
+   "in_tok": 2503,
+   "out_tok": 74
+  },
+  {
+   "observation": "Bottom taskbar visible near gaze; buttons EasyCapture and Microsoft, no INSTALL readable yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 780,
+   "belief_present": 50,
+   "fx": 799.3,
+   "fy": 762.2,
+   "in_tok": 2553,
+   "out_tok": 76
+  },
+  {
+   "observation": "Taskbar buttons near gaze show Microsoft Ex, U:\\Data, EasyCapture; no INSTALL label readable here.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 780,
+   "belief_present": 35,
+   "fx": 611.9,
+   "fy": 776.4,
+   "in_tok": 2605,
+   "out_tok": 81
+  },
+  {
+   "observation": "Taskbar buttons near gaze readable; no INSTALL label seen yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 400,
+   "belief_present": 35,
+   "fx": 460.5,
+   "fy": 792.5,
+   "in_tok": 2661,
+   "out_tok": 70
+  },
+  {
+   "observation": "Blurred grey field around gaze; upper-left dialog only repair labels; unexplored areas remain on right and center.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 330,
+   "belief_present": 35,
+   "fx": 202.9,
+   "fy": 415.4,
+   "in_tok": 2707,
+   "out_tok": 77
+  },
+  {
+   "observation": "Central area blurred; no INSTALL readable; many regions searched, few remain unexplored.",
+   "decision": "absent",
+   "x": 555,
+   "y": 289,
+   "belief_present": 12,
+   "fx": 555.6,
+   "fy": 289.7,
+   "in_tok": 2755,
+   "out_tok": 63
+  }
+ ]
+}

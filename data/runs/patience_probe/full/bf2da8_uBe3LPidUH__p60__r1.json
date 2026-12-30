@@ -1,0 +1,107 @@
+{
+ "probe": "full",
+ "task_id": "bf2da8_uBe3LPidUH",
+ "absent": true,
+ "cue": "t",
+ "rep": 1,
+ "patience": 60,
+ "persona_pid": "b65a82",
+ "speed": "avg",
+ "hasty_above_median": false,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1306,
+ "H": 668,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:18:37+00:00",
+ "seconds": 8.7,
+ "first_decision": "fixate",
+ "first_xy": [
+  640,
+  240
+ ],
+ "n_fix": 4,
+ "decision": "found",
+ "intended": [
+  [
+   640.0,
+   240.0
+  ],
+  [
+   600.0,
+   200.0
+  ],
+  [
+   560.0,
+   204.0
+  ]
+ ],
+ "fixations": [
+  [
+   653.0,
+   334.0
+  ],
+  [
+   647.7,
+   242.8
+  ],
+  [
+   602.1,
+   195.0
+  ],
+  [
+   557.5,
+   202.7
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred periphery shows white page with colored header band; no readable text yet.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 240,
+   "belief_present": 50,
+   "fx": 653.0,
+   "fy": 334.0,
+   "in_tok": 2045,
+   "out_tok": 58
+  },
+  {
+   "observation": "Search box near top-left of header area; blue search icon at left of field, text unreadable.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 647.7,
+   "fy": 242.8,
+   "in_tok": 2092,
+   "out_tok": 61
+  },
+  {
+   "observation": "Search field with blue magnifier button under gaze; text inside field not yet readable clearly.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 204,
+   "belief_present": 60,
+   "fx": 602.1,
+   "fy": 195.0,
+   "in_tok": 2129,
+   "out_tok": 63
+  },
+  {
+   "observation": "Search field with placeholder under gaze; text partly visible, magnifier button right of it.",
+   "decision": "found",
+   "x": 557,
+   "y": 202,
+   "belief_present": 85,
+   "fx": 557.5,
+   "fy": 202.7,
+   "in_tok": 2168,
+   "out_tok": 60
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "probe": "full",
+ "task_id": "83ba29_Q2qe-SH_Uc",
+ "absent": true,
+ "cue": "t",
+ "rep": 0,
+ "patience": 60,
+ "persona_pid": "2d10dd",
+ "speed": "fast",
+ "hasty_above_median": false,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1440,
+ "H": 900,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T15:48:23+00:00",
+ "seconds": 39.9,
+ "first_decision": "fixate",
+ "first_xy": [
+  560,
+  460
+ ],
+ "n_fix": 16,
+ "decision": "absent",
+ "intended": [
+  [
+   560.0,
+   460.0
+  ],
+  [
+   300.0,
+   300.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   1000.0,
+   420.0
+  ],
+  [
+   1019.0,
+   362.0
+  ],
+  [
+   1025.0,
+   508.0
+  ],
+  [
+   1000.0,
+   200.0
+  ],
+  [
+   620.0,
+   200.0
+  ],
+  [
+   700.0,
+   650.0
+  ],
+  [
+   400.0,
+   560.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   120.0,
+   60.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   1100.0,
+   240.0
+  ],
+  [
+   830.0,
+   238.0
+  ]
+ ],
+ "fixations": [
+  [
+   720.0,
+   450.0
+  ],
+  [
+   550.4,
+   459.0
+  ],
+  [
+   288.7,
+   303.1
+  ],
+  [
+   1120.2,
+   130.0
+  ],
+  [
+   1020.0,
+   435.7
+  ],
+  [
+   1025.8,
+   354.8
+  ],
+  [
+   1031.6,
+   511.3
+  ],
+  [
+   973.4,
+   156.8
+  ],
+  [
+   668.9,
+   188.3
+  ],
+  [
+   748.1,
+   647.4
+  ],
+  [
+   325.2,
+   583.3
+  ],
+  [
+   353.1,
+   287.1
+  ],
+  [
+   87.1,
+   67.9
+  ],
+  [
+   733.5,
+   287.9
+  ],
+  [
+   1061.7,
+   258.8
+  ],
+  [
+   844.4,
+   241.3
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Central area shows blurred text fragment 'mail?' left of gaze; blue dense cluster right.",
+   "decision": "fixate",
+   "x": 560,
+   "y": 460,
+   "belief_present": 50,
+   "fx": 720.0,
+   "fy": 450.0,
+   "in_tok": 2641,
+   "out_tok": 67
+  },
+  {
+   "observation": "Current view shows 'Forgot Password or Email?' near gaze; target not seen yet, check other text areas.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 300,
+   "belief_present": 60,
+   "fx": 550.4,
+   "fy": 459.0,
+   "in_tok": 2697,
+   "out_tok": 70
+  },
+  {
+   "observation": "Current view shows 'Email' label and field; target text not here.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 288.7,
+   "fy": 303.1,
+   "in_tok": 2743,
+   "out_tok": 54
+  },
+  {
+   "observation": "Gaze in empty peripheral area; blurred clusters on right and bottom; no readable target text nearby.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 420,
+   "belief_present": 60,
+   "fx": 1120.2,
+   "fy": 130.0,
+   "in_tok": 2773,
+   "out_tok": 70
+  },
+  {
+   "observation": "Gaze on Google button; its text is readable but not the target; Facebook and Apple buttons are blurred.",
+   "decision": "fixate",
+   "x": 1019,
+   "y": 362,
+   "belief_present": 60,
+   "fx": 1020.0,
+   "fy": 435.7,
+   "in_tok": 2819,
+   "out_tok": 70
+  },
+  {
+   "observation": "Facebook button sharp, not target; Apple button below still blurred, unread.",
+   "decision": "fixate",
+   "x": 1025,
+   "y": 508,
+   "belief_present": 60,
+   "fx": 1025.8,
+   "fy": 354.8,
+   "in_tok": 2865,
+   "out_tok": 60
+  },
+  {
+   "observation": "Apple button under gaze reads 'Continue with Apple', not target; other areas still unread.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 1031.6,
+   "fy": 511.3,
+   "in_tok": 2901,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze in empty top-right area; large unread regions remain, like top-left and center text.",
+   "decision": "fixate",
+   "x": 620,
+   "y": 200,
+   "belief_present": 60,
+   "fx": 973.4,
+   "fy": 156.8,
+   "in_tok": 2941,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze on Log heading; target text not yet seen; unread areas remain like bottom center and lower left.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 650,
+   "belief_present": 60,
+   "fx": 668.9,
+   "fy": 188.3,
+   "in_tok": 2979,
+   "out_tok": 68
+  },
+  {
+   "observation": "Gaze on terms text; target not readable yet; left lower area unread.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 748.1,
+   "fy": 647.4,
+   "in_tok": 3023,
+   "out_tok": 57
+  },
+  {
+   "observation": "Log In button under gaze reads Log In, not target; remaining unread areas are sparse.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 325.2,
+   "fy": 583.3,
+   "in_tok": 3056,
+   "out_tok": 63
+  },
+  {
+   "observation": "Gaze on Email area; target text not readable here; top-left and sparse areas unread.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 353.1,
+   "fy": 287.1,
+   "in_tok": 3095,
+   "out_tok": 62
+  },
+  {
+   "observation": "Gaze in top-left corner logo area; target text not seen; remaining unread areas are sparse",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 87.1,
+   "fy": 67.9,
+   "in_tok": 3133,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze in center empty area; target label not seen; remaining unread areas near the heading and sign-up text.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 733.5,
+   "fy": 287.9,
+   "in_tok": 3174,
+   "out_tok": 69
+  },
+  {
+   "observation": "Gaze is on the empty top-right area; the sign-up link near the heading is still unread.",
+   "decision": "fixate",
+   "x": 830,
+   "y": 238,
+   "belief_present": 25,
+   "fx": 1061.7,
+   "fy": 258.8,
+   "in_tok": 3219,
+   "out_tok": 206
+  },
+  {
+   "observation": "Gaze on Sign Up link; reads 'Sign Up', not the target; remaining areas unread.",
+   "decision": "absent",
+   "x": 844,
+   "y": 241,
+   "belief_present": 12,
+   "fx": 844.4,
+   "fy": 241.3,
+   "in_tok": 3258,
+   "out_tok": 67
+  }
+ ]
+}

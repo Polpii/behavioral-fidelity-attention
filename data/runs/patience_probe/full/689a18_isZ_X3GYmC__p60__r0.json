@@ -1,0 +1,563 @@
+{
+ "probe": "full",
+ "task_id": "689a18_isZ_X3GYmC",
+ "absent": true,
+ "cue": "t",
+ "rep": 0,
+ "patience": 60,
+ "persona_pid": "916ea3",
+ "speed": "avg",
+ "hasty_above_median": true,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 1200,
+ "H": 900,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T15:56:41+00:00",
+ "seconds": 60.4,
+ "first_decision": "fixate",
+ "first_xy": [
+  600,
+  650
+ ],
+ "n_fix": 28,
+ "decision": "absent",
+ "intended": [
+  [
+   600.0,
+   650.0
+  ],
+  [
+   567.0,
+   780.0
+  ],
+  [
+   580.0,
+   899.0
+  ],
+  [
+   700.0,
+   700.0
+  ],
+  [
+   950.0,
+   700.0
+  ],
+  [
+   1080.0,
+   560.0
+  ],
+  [
+   1000.0,
+   540.0
+  ],
+  [
+   1040.0,
+   300.0
+  ],
+  [
+   300.0,
+   120.0
+  ],
+  [
+   600.0,
+   200.0
+  ],
+  [
+   250.0,
+   400.0
+  ],
+  [
+   150.0,
+   600.0
+  ],
+  [
+   200.0,
+   800.0
+  ],
+  [
+   900.0,
+   820.0
+  ],
+  [
+   1000.0,
+   820.0
+  ],
+  [
+   700.0,
+   860.0
+  ],
+  [
+   470.0,
+   880.0
+  ],
+  [
+   200.0,
+   860.0
+  ],
+  [
+   640.0,
+   420.0
+  ],
+  [
+   1000.0,
+   400.0
+  ],
+  [
+   700.0,
+   250.0
+  ],
+  [
+   400.0,
+   300.0
+  ],
+  [
+   250.0,
+   450.0
+  ],
+  [
+   470.0,
+   250.0
+  ],
+  [
+   880.0,
+   240.0
+  ],
+  [
+   1100.0,
+   60.0
+  ],
+  [
+   260.0,
+   270.0
+  ]
+ ],
+ "fixations": [
+  [
+   600.0,
+   450.0
+  ],
+  [
+   567.6,
+   627.5
+  ],
+  [
+   580.1,
+   775.7
+  ],
+  [
+   566.4,
+   899.0
+  ],
+  [
+   669.6,
+   687.1
+  ],
+  [
+   989.0,
+   702.0
+  ],
+  [
+   1065.7,
+   589.5
+  ],
+  [
+   996.9,
+   550.4
+  ],
+  [
+   1062.2,
+   301.2
+  ],
+  [
+   326.9,
+   86.0
+  ],
+  [
+   614.1,
+   218.4
+  ],
+  [
+   339.2,
+   368.5
+  ],
+  [
+   187.3,
+   623.1
+  ],
+  [
+   232.8,
+   758.7
+  ],
+  [
+   857.0,
+   851.2
+  ],
+  [
+   987.6,
+   837.1
+  ],
+  [
+   673.1,
+   845.8
+  ],
+  [
+   487.1,
+   882.9
+  ],
+  [
+   273.9,
+   787.8
+  ],
+  [
+   697.0,
+   473.3
+  ],
+  [
+   982.4,
+   369.1
+  ],
+  [
+   725.6,
+   188.6
+  ],
+  [
+   456.4,
+   362.6
+  ],
+  [
+   286.1,
+   412.9
+  ],
+  [
+   489.7,
+   234.5
+  ],
+  [
+   834.5,
+   166.6
+  ],
+  [
+   1119.4,
+   37.7
+  ],
+  [
+   212.0,
+   295.7
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred peripheral layout; green text banner near center, no clear button yet.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 650,
+   "belief_present": 50,
+   "fx": 600.0,
+   "fy": 450.0,
+   "in_tok": 2348,
+   "out_tok": 59
+  },
+  {
+   "observation": "Current view shows the Creations banner text; no clear Upgrade button visible yet.",
+   "decision": "fixate",
+   "x": 567,
+   "y": 780,
+   "belief_present": 60,
+   "fx": 567.6,
+   "fy": 627.5,
+   "in_tok": 2396,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current view is blurred; bottom area unexplored, no button visible yet.",
+   "decision": "fixate",
+   "x": 580,
+   "y": 900,
+   "belief_present": 60,
+   "fx": 580.1,
+   "fy": 775.7,
+   "in_tok": 2433,
+   "out_tok": 58
+  },
+  {
+   "observation": "Gaze at bottom edge; blurred periphery shows no clear button, unexplored lower area remains.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 700,
+   "belief_present": 60,
+   "fx": 566.4,
+   "fy": 899.0,
+   "in_tok": 2467,
+   "out_tok": 68
+  },
+  {
+   "observation": "Current view shows only the Creations banner; no button visible near gaze, right side unexplored.",
+   "decision": "fixate",
+   "x": 950,
+   "y": 700,
+   "belief_present": 50,
+   "fx": 669.6,
+   "fy": 687.1,
+   "in_tok": 2511,
+   "out_tok": 63
+  },
+  {
+   "observation": "Right side near gaze shows blank light area; no button visible yet.",
+   "decision": "fixate",
+   "x": 1080,
+   "y": 560,
+   "belief_present": 60,
+   "fx": 989.0,
+   "fy": 702.0,
+   "in_tok": 2550,
+   "out_tok": 56
+  },
+  {
+   "observation": "Right side near gaze shows partial text 'ated' but no clear Upgrade button yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 540,
+   "belief_present": 60,
+   "fx": 1065.7,
+   "fy": 589.5,
+   "in_tok": 2582,
+   "out_tok": 65
+  },
+  {
+   "observation": "Current gaze shows sophisticated text, no Upgrade button yet; unexplored top-right area remains.",
+   "decision": "fixate",
+   "x": 1040,
+   "y": 300,
+   "belief_present": 45,
+   "fx": 996.9,
+   "fy": 550.4,
+   "in_tok": 2622,
+   "out_tok": 70
+  },
+  {
+   "observation": "Top-right area near gaze is blank; upper-left and center unexplored for button.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 120,
+   "belief_present": 45,
+   "fx": 1062.2,
+   "fy": 301.2,
+   "in_tok": 2668,
+   "out_tok": 60
+  },
+  {
+   "observation": "Top-left shows Lizard Point logo; upper-center and left areas unexplored for an Upgrade button.",
+   "decision": "fixate",
+   "x": 600,
+   "y": 200,
+   "belief_present": 55,
+   "fx": 326.9,
+   "fy": 86.0,
+   "in_tok": 2704,
+   "out_tok": 70
+  },
+  {
+   "observation": "Center shows geography banner text; no Upgrade button visible yet; left-middle and lower-left unexplored.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 614.1,
+   "fy": 218.4,
+   "in_tok": 2750,
+   "out_tok": 75
+  },
+  {
+   "observation": "Left-middle and lower-left areas remain unexplored; no Upgrade button seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 600,
+   "belief_present": 45,
+   "fx": 339.2,
+   "fy": 368.5,
+   "in_tok": 2796,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-left area near gaze is blank; no Upgrade button visible yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 800,
+   "belief_present": 40,
+   "fx": 187.3,
+   "fy": 623.1,
+   "in_tok": 2837,
+   "out_tok": 60
+  },
+  {
+   "observation": "Lower-left explored; bottom-right and lower-middle areas largely unchecked, no Upgrade button seen yet.",
+   "decision": "fixate",
+   "x": 900,
+   "y": 820,
+   "belief_present": 45,
+   "fx": 232.8,
+   "fy": 758.7,
+   "in_tok": 2873,
+   "out_tok": 79
+  },
+  {
+   "observation": "Gaze at bottom-right; blurred periphery shows no clear button; lower-middle right unexplored.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 820,
+   "belief_present": 60,
+   "fx": 857.0,
+   "fy": 851.2,
+   "in_tok": 2923,
+   "out_tok": 70
+  },
+  {
+   "observation": "Bottom-right area blurred; no clear Upgrade button seen; lower-middle unexplored, bottom edge area remains.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 987.6,
+   "fy": 837.1,
+   "in_tok": 2968,
+   "out_tok": 76
+  },
+  {
+   "observation": "Bottom-middle area near gaze blurred; unexplored lower-middle region remains, no Upgrade button seen.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 880,
+   "belief_present": 35,
+   "fx": 673.1,
+   "fy": 845.8,
+   "in_tok": 3020,
+   "out_tok": 73
+  },
+  {
+   "observation": "Gaze at bottom-left edge; blurred periphery shows no button; bottom-left corner unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 860,
+   "belief_present": 45,
+   "fx": 487.1,
+   "fy": 882.9,
+   "in_tok": 3069,
+   "out_tok": 70
+  },
+  {
+   "observation": "Lower-left explored; no Upgrade button seen; remaining unexplored areas are sparse, few candidates left.",
+   "decision": "fixate",
+   "x": 640,
+   "y": 420,
+   "belief_present": 25,
+   "fx": 273.9,
+   "fy": 787.8,
+   "in_tok": 3115,
+   "out_tok": 72
+  },
+  {
+   "observation": "Center-right area near gaze shows blank banner area; no Upgrade button seen yet.",
+   "decision": "fixate",
+   "x": 1000,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 697.0,
+   "fy": 473.3,
+   "in_tok": 3163,
+   "out_tok": 64
+  },
+  {
+   "observation": "Right-middle area near gaze is blank; no Upgrade button visible yet; unexplored areas remain.",
+   "decision": "fixate",
+   "x": 700,
+   "y": 250,
+   "belief_present": 45,
+   "fx": 982.4,
+   "fy": 369.1,
+   "in_tok": 3202,
+   "out_tok": 69
+  },
+  {
+   "observation": "Central banner text visible but no Upgrade button seen; remaining unexplored area is upper-left and top edge.",
+   "decision": "fixate",
+   "x": 400,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 725.6,
+   "fy": 188.6,
+   "in_tok": 3247,
+   "out_tok": 70
+  },
+  {
+   "observation": "Center-left area blurred; no Upgrade button visible; upper-left region near banner unexplored.",
+   "decision": "fixate",
+   "x": 250,
+   "y": 450,
+   "belief_present": 35,
+   "fx": 456.4,
+   "fy": 362.6,
+   "in_tok": 3293,
+   "out_tok": 66
+  },
+  {
+   "observation": "Left-middle area blurred; no Upgrade button visible; top-left banner region unexplored.",
+   "decision": "fixate",
+   "x": 470,
+   "y": 250,
+   "belief_present": 25,
+   "fx": 286.1,
+   "fy": 412.9,
+   "in_tok": 3335,
+   "out_tok": 65
+  },
+  {
+   "observation": "Gaze on geography banner; no Upgrade button seen; unexplored top-right and top-edge areas remain.",
+   "decision": "fixate",
+   "x": 880,
+   "y": 240,
+   "belief_present": 45,
+   "fx": 489.7,
+   "fy": 234.5,
+   "in_tok": 3376,
+   "out_tok": 71
+  },
+  {
+   "observation": "Gaze at top-right banner area; no Upgrade button seen; unexplored regions remain near bottom-left edge and top-right corner.",
+   "decision": "fixate",
+   "x": 1100,
+   "y": 60,
+   "belief_present": 30,
+   "fx": 834.5,
+   "fy": 166.6,
+   "in_tok": 3423,
+   "out_tok": 80
+  },
+  {
+   "observation": "Gaze in top-right corner shows blank area; left-upper region near logo unexplored.",
+   "decision": "fixate",
+   "x": 260,
+   "y": 270,
+   "belief_present": 35,
+   "fx": 1119.4,
+   "fy": 37.7,
+   "in_tok": 3479,
+   "out_tok": 246
+  },
+  {
+   "observation": "Gaze on left-upper area; no Upgrade button visible in periphery; most regions checked.",
+   "decision": "absent",
+   "x": 212,
+   "y": 295,
+   "belief_present": 10,
+   "fx": 212.0,
+   "fy": 295.7,
+   "in_tok": 3518,
+   "out_tok": 64
+  }
+ ]
+}

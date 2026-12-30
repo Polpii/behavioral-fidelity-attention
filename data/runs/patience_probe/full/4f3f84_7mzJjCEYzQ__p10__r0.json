@@ -1,0 +1,202 @@
+{
+ "probe": "full",
+ "task_id": "4f3f84_7mzJjCEYzQ",
+ "absent": true,
+ "cue": "t",
+ "rep": 0,
+ "patience": 10,
+ "persona_pid": "a6d924",
+ "speed": "fast",
+ "hasty_above_median": false,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 412,
+ "H": 732,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:05:38+00:00",
+ "seconds": 13.3,
+ "first_decision": "fixate",
+ "first_xy": [
+  206,
+  200
+ ],
+ "n_fix": 9,
+ "decision": "absent",
+ "intended": [
+  [
+   206.0,
+   200.0
+  ],
+  [
+   200.0,
+   560.0
+  ],
+  [
+   300.0,
+   220.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   330.0,
+   380.0
+  ],
+  [
+   200.0,
+   60.0
+  ],
+  [
+   200.0,
+   620.0
+  ],
+  [
+   200.0,
+   640.0
+  ]
+ ],
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   199.2,
+   172.0
+  ],
+  [
+   106.1,
+   576.4
+  ],
+  [
+   283.6,
+   263.0
+  ],
+  [
+   285.0,
+   442.4
+  ],
+  [
+   328.6,
+   370.2
+  ],
+  [
+   166.7,
+   62.4
+  ],
+  [
+   298.5,
+   531.5
+  ],
+  [
+   217.6,
+   630.7
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Blurred screen with a line of text in centre; no clear target yet.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1324,
+   "out_tok": 56
+  },
+  {
+   "observation": "Blurred text line in centre reads 'phone had been connec'; no target seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 560,
+   "belief_present": 45,
+   "fx": 199.2,
+   "fy": 172.0,
+   "in_tok": 1369,
+   "out_tok": 67
+  },
+  {
+   "observation": "Bottom-left gaze shows blurred dark area; no readable target nearby yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 220,
+   "belief_present": 50,
+   "fx": 106.1,
+   "fy": 576.4,
+   "in_tok": 1407,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows blurred dark area; no target readable yet, top region unexplored.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 45,
+   "fx": 283.6,
+   "fy": 263.0,
+   "in_tok": 1445,
+   "out_tok": 62
+  },
+  {
+   "observation": "Current gaze shows blurred dark area; text line 'phone had been connected' visible but target not readable yet.",
+   "decision": "fixate",
+   "x": 330,
+   "y": 380,
+   "belief_present": 45,
+   "fx": 285.0,
+   "fy": 442.4,
+   "in_tok": 1483,
+   "out_tok": 74
+  },
+  {
+   "observation": "Gaze shows blurred text line; top region near header unexplored, target not seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 60,
+   "belief_present": 45,
+   "fx": 328.6,
+   "fy": 370.2,
+   "in_tok": 1528,
+   "out_tok": 67
+  },
+  {
+   "observation": "Header text 'Manage connected' in sharp view; no 'Our services include:' seen yet; check remaining areas.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 620,
+   "belief_present": 45,
+   "fx": 166.7,
+   "fy": 62.4,
+   "in_tok": 1566,
+   "out_tok": 77
+  },
+  {
+   "observation": "Current gaze region blurred dark; no target text seen; bottom area unexplored.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 640,
+   "belief_present": 45,
+   "fx": 298.5,
+   "fy": 531.5,
+   "in_tok": 1614,
+   "out_tok": 61
+  },
+  {
+   "observation": "Current gaze shows blurred dark area; bottom region near home button unexplored, no target text readable.",
+   "decision": "absent",
+   "x": 217,
+   "y": 630,
+   "belief_present": 25,
+   "fx": 217.6,
+   "fy": 630.7,
+   "in_tok": 1651,
+   "out_tok": 65
+  }
+ ]
+}

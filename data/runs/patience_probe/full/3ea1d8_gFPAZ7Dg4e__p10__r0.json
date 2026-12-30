@@ -1,0 +1,278 @@
+{
+ "probe": "full",
+ "task_id": "3ea1d8_gFPAZ7Dg4e",
+ "absent": true,
+ "cue": "t",
+ "rep": 0,
+ "patience": 10,
+ "persona_pid": "f8af58",
+ "speed": "fast",
+ "hasty_above_median": true,
+ "model": "claude-haiku-5-5",
+ "effort": "low",
+ "landing_sd": 0.1,
+ "crowding": 3.5,
+ "periphery_slope": 2.5,
+ "max_steps": 70,
+ "W": 412,
+ "H": 732,
+ "tag": "patience_probe",
+ "recorded_at": "2026-12-30T16:08:25+00:00",
+ "seconds": 20.9,
+ "first_decision": "fixate",
+ "first_xy": [
+  300,
+  520
+ ],
+ "n_fix": 13,
+ "decision": "absent",
+ "intended": [
+  [
+   300.0,
+   520.0
+  ],
+  [
+   120.0,
+   440.0
+  ],
+  [
+   370.0,
+   387.0
+  ],
+  [
+   150.0,
+   560.0
+  ],
+  [
+   206.0,
+   640.0
+  ],
+  [
+   217.0,
+   400.0
+  ],
+  [
+   120.0,
+   200.0
+  ],
+  [
+   300.0,
+   470.0
+  ],
+  [
+   360.0,
+   600.0
+  ],
+  [
+   300.0,
+   420.0
+  ],
+  [
+   390.0,
+   300.0
+  ],
+  [
+   200.0,
+   700.0
+  ]
+ ],
+ "fixations": [
+  [
+   206.0,
+   366.0
+  ],
+  [
+   308.2,
+   515.7
+  ],
+  [
+   92.9,
+   454.6
+  ],
+  [
+   381.5,
+   384.2
+  ],
+  [
+   160.5,
+   545.9
+  ],
+  [
+   217.4,
+   642.0
+  ],
+  [
+   229.8,
+   365.7
+  ],
+  [
+   128.7,
+   197.1
+  ],
+  [
+   305.2,
+   496.8
+  ],
+  [
+   364.5,
+   607.1
+  ],
+  [
+   273.7,
+   423.6
+  ],
+  [
+   372.3,
+   296.4
+  ],
+  [
+   169.5,
+   648.2
+  ]
+ ],
+ "steps": [
+  {
+   "observation": "Central region shows blurred text; Kidou Kyoushuushitsu and INFORMATION visible, no NEWEST seen yet.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 520,
+   "belief_present": 50,
+   "fx": 206.0,
+   "fy": 366.0,
+   "in_tok": 1337,
+   "out_tok": 79
+  },
+  {
+   "observation": "Current gaze shows dates 17 Mar and 10 Mar; no NEWEST label visible here, need to check other areas.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 440,
+   "belief_present": 40,
+   "fx": 308.2,
+   "fy": 515.7,
+   "in_tok": 1405,
+   "out_tok": 80
+  },
+  {
+   "observation": "Current view shows episode list; no NEWEST label visible; check the tab bar on the right.",
+   "decision": "fixate",
+   "x": 370,
+   "y": 387,
+   "belief_present": 50,
+   "fx": 92.9,
+   "fy": 454.6,
+   "in_tok": 1456,
+   "out_tok": 63
+  },
+  {
+   "observation": "Tabs show EPISODE, INFORMATION, SUMMARY; no NEWEST label seen yet.",
+   "decision": "fixate",
+   "x": 150,
+   "y": 560,
+   "belief_present": 50,
+   "fx": 381.5,
+   "fy": 384.2,
+   "in_tok": 1495,
+   "out_tok": 297
+  },
+  {
+   "observation": "Bottom area near y=640 shows faint text inside a green button, unread.",
+   "decision": "fixate",
+   "x": 206,
+   "y": 640,
+   "belief_present": 60,
+   "fx": 160.5,
+   "fy": 545.9,
+   "in_tok": 1542,
+   "out_tok": 190
+  },
+  {
+   "observation": "Green button text is unreadable here; no NEWEST label seen in explored areas yet.",
+   "decision": "fixate",
+   "x": 217,
+   "y": 400,
+   "belief_present": 40,
+   "fx": 217.4,
+   "fy": 642.0,
+   "in_tok": 1576,
+   "out_tok": 62
+  },
+  {
+   "observation": "Upper image area unexplored; no NEWEST label seen yet, checking top region.",
+   "decision": "fixate",
+   "x": 120,
+   "y": 200,
+   "belief_present": 50,
+   "fx": 229.8,
+   "fy": 365.7,
+   "in_tok": 1614,
+   "out_tok": 321
+  },
+  {
+   "observation": "Upper banner region is blurred; no NEWEST label seen; episode list checked, nothing new.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 470,
+   "belief_present": 40,
+   "fx": 128.7,
+   "fy": 197.1,
+   "in_tok": 1651,
+   "out_tok": 66
+  },
+  {
+   "observation": "Episode list and tabs checked; no NEWEST label found yet; unexplored area remains at right-bottom edge",
+   "decision": "fixate",
+   "x": 360,
+   "y": 600,
+   "belief_present": 40,
+   "fx": 305.2,
+   "fy": 496.8,
+   "in_tok": 1693,
+   "out_tok": 71
+  },
+  {
+   "observation": "Current gaze at right edge shows plus sign in red circle; no NEWEST label seen; unexplored areas remain near top-right and bottom.",
+   "decision": "fixate",
+   "x": 300,
+   "y": 420,
+   "belief_present": 35,
+   "fx": 364.5,
+   "fy": 607.1,
+   "in_tok": 1740,
+   "out_tok": 81
+  },
+  {
+   "observation": "Current view shows center around plus sign; no NEWEST label visible; unexplored top-right area remains.",
+   "decision": "fixate",
+   "x": 390,
+   "y": 300,
+   "belief_present": 35,
+   "fx": 273.7,
+   "fy": 423.6,
+   "in_tok": 1797,
+   "out_tok": 72
+  },
+  {
+   "observation": "Gaze at plus sign; top-right and bottom areas explored, no NEWEST label seen yet.",
+   "decision": "fixate",
+   "x": 200,
+   "y": 700,
+   "belief_present": 40,
+   "fx": 372.3,
+   "fy": 296.4,
+   "in_tok": 1840,
+   "out_tok": 68
+  },
+  {
+   "observation": "Many areas checked; no NEWEST label seen; unexplored left-middle and banner edges remain.",
+   "decision": "absent",
+   "x": 169,
+   "y": 648,
+   "belief_present": 15,
+   "fx": 169.5,
+   "fy": 648.2,
+   "in_tok": 1884,
+   "out_tok": 71
+  }
+ ]
+}
